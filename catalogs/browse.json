@@ -141,7 +141,16 @@
     "nfl rebranded": "NFL_REBRANDED",
     "nfl_rebranded": "NFL_REBRANDED",
     "nfl merged": "NFL_MERGED",
-    "nfl_merged": "NFL_MERGED"
+    "nfl_merged": "NFL_MERGED",
+    "ial 2026": "IAL_2026",
+    "ial_2026": "IAL_2026",
+    "ial active": "IAL_ACTIVE",
+    "ial_active": "IAL_ACTIVE",
+    "ial defunct": "IAL_DEFUNCT",
+    "ial_defunct": "IAL_DEFUNCT",
+    "ial never played": "IAL_NEVER_PLAYED",
+    "ial_never_played": "IAL_NEVER_PLAYED",
+    "international arena league": "IAL"
   },
   "pages": {
     "ALL": {
@@ -387,6 +396,26 @@
     "NFL_MERGED": {
       "title": "🇺🇸 Historical — Merged Teams",
       "body": "`NFL_STG_1943` — Steagles\n`NFL_CPP_1944` — Card-Pitt\n`NFL_YAN_1945` — Yanks\n`AAFC_NBY_1949` — Brooklyn-New York Yankees"
+    },
+    "IAL_2026": {
+      "title": "IAL — 2026 Teams",
+      "body": "`IAL_UG8_2026` — Utah Great 8's\n`IAL_PAB_2026` — Pennsylvania Benjamins\n`IAL_AZJ_2026` — Arizona Juggernauts\n`IAL_EUR_2026` — Euro Stars\n`IAL_ENG_2026` — England Eruptors\n`IAL_GLA_2026` — Glasgow Tartans\n`IAL_STU_2026` — Stuttgart Stallions\n`IAL_DUS_2026` — Düsseldorf Warriors\n`IAL_CIN_2026` — Cincinnati Slingers\n`IAL_LVR_2026` — Las Vegas Rockers\n`IAL_ZUR_2026` — Zürich Ibexx\n`IAL_SAS_2026` — Saskatoon Krushers\n`IAL_HAL_2026` — Halifax Highlanders"
+    },
+    "IAL_ACTIVE": {
+      "title": "IAL — Active Teams",
+      "body": "`IAL_UG8_2026` — Utah Great 8's\n`IAL_PAB_2026` — Pennsylvania Benjamins\n`IAL_AZJ_2026` — Arizona Juggernauts\n`IAL_EUR_2026` — Euro Stars"
+    },
+    "IAL_DEFUNCT": {
+      "title": "IAL — Defunct Teams",
+      "body": "`IAL_ENG_2026` — England Eruptors\n`IAL_GLA_2026` — Glasgow Tartans\n`IAL_STU_2026` — Stuttgart Stallions\n`IAL_DUS_2026` — Düsseldorf Warriors\n`IAL_CIN_2026` — Cincinnati Slingers\n`IAL_LVR_2026` — Las Vegas Rockers"
+    },
+    "IAL_NEVER_PLAYED": {
+      "title": "IAL — Never Played",
+      "body": "`IAL_ZUR_2026` — Zürich Ibexx\n`IAL_SAS_2026` — Saskatoon Krushers\n`IAL_HAL_2026` — Halifax Highlanders"
+    },
+    "IAL": {
+      "title": "International Arena League",
+      "body": "2026 — 13 franchises\n\n`!leagues IAL 2026`\n`!leagues IAL active`\n`!leagues IAL defunct`\n`!leagues IAL never played`"
     }
   }
 }
