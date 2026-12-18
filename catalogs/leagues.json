@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "version": "1.0",
+  "leagues": [
+    {
+      "id": "NFL",
+      "name": "National Football League",
+      "category": "professional",
+      "gender": "men",
+      "type": "outdoor",
+      "file": "teams/north_america/nfl.json"
+    },
+    {
+      "id": "CFL",
+      "name": "Canadian Football League",
+      "category": "professional",
+      "gender": "men",
+      "type": "canadian",
+      "file": "teams/north_america/cfl.json"
+    },
+    {
+      "id": "NCAA_FBS",
+      "name": "NCAA Division I FBS",
+      "aliases": ["NCAA", "FBS"],
+      "category": "college",
+      "gender": "men",
+      "type": "outdoor",
+      "file": "teams/north_america/ncaa_fbs.json"
+    },
+    {
+      "id": "UFL",
+      "name": "United Football League",
+      "category": "spring",
+      "gender": "men",
+      "type": "outdoor",
+      "file": "teams/north_america/ufl.json"
+    },
+    {
+      "id": "IFA",
+      "name": "International Football Alliance",
+      "category": "spring",
+      "gender": "men",
+      "type": "outdoor",
+      "file": "teams/north_america/ifa.json"
+    },
+    {
+      "id": "COFL",
+      "name": "Continental Football League",
+      "category": "spring",
+      "gender": "men",
+      "type": "hybrid",
+      "file": "teams/north_america/cofl.json"
+    },
+    {
+      "id": "USFL",
+      "name": "United States Football League",
+      "category": "spring",
+      "gender": "men",
+      "type": "outdoor",
+      "file": "teams/north_america/usfl.json"
+    },
+    {
+      "id": "AFLE",
+      "name": "American Football League Europe",
+      "category": "professional",
+      "gender": "men",
+      "type": "outdoor",
+      "file": "teams/europe/afle.json"
+    },
+    {
+      "id": "EFA",
+      "name": "European Football Alliance",
+      "category": "professional",
+      "gender": "men",
+      "type": "outdoor",
+      "file": "teams/europe/efa.json"
+    },
+    {
+      "id": "GFL",
+      "name": "German Football League",
+      "category": "national",
+      "gender": "men",
+      "type": "outdoor",
+      "file": "teams/europe/gfl.json"
+    },
+    {
+      "id": "HFL",
+      "name": "Hungarian Football League",
+      "category": "national",
+      "gender": "men",
+      "type": "outdoor",
+      "file": "teams/europe/hfl.json"
+    },
+    {
+      "id": "IAL",
+      "name": "International Arena League",
+      "category": "arena",
+      "gender": "men",
+      "type": "arena",
+      "file": "teams/arena/ial.json"
+    },
+    {
+      "id": "IFL",
+      "name": "Indoor Football League",
+      "category": "indoor",
+      "gender": "men",
+      "type": "indoor",
+      "file": "teams/arena/ifl.json"
+    },
+    {
+      "id": "AAL",
+      "name": "American Arena League",
+      "category": "arena",
+      "gender": "men",
+      "type": "arena",
+      "file": "teams/arena/aal.json"
+    },
+    {
+      "id": "AAL2",
+      "name": "American Arena League 2",
+      "category": "arena",
+      "gender": "men",
+      "type": "arena",
+      "file": "teams/arena/aal2.json"
+    }
+  ]
+}
