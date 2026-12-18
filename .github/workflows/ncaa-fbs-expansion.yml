@@ -1,4 +1,4 @@
-name: Register NCAA FBS Teams
+name: Register NCAA FBS Teams V2
 
 on:
   workflow_dispatch:
@@ -29,8 +29,17 @@ jobs:
 
           BASE = "https://site.api.espn.com/apis/site/v2/sports/football/college-football"
 
+          STANDINGS = (
+              "https://site.api.espn.com/apis/v2/sports/"
+              "football/college-football/standings"
+              f"?season={YEAR}&group=80"
+          )
+
           def fetch(url):
-              req = Request(url, headers={"User-Agent": "GridironNexus/1.1"})
+              req = Request(
+                  url,
+                  headers={"User-Agent": "Mozilla/5.0"}
+              )
               with urlopen(req, timeout=60) as response:
                   return json.load(response)
 
@@ -40,24 +49,12 @@ jobs:
           def save(path, data):
               p = Path(path)
               p.parent.mkdir(parents=True, exist_ok=True)
-              p.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+              p.write_text(
+                  json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+              )
 
           index = read(IDX)
           browse = read(BRW)
-
-          conferences = {
-              1: "ACC",
-              4: "BIG12",
-              5: "BIGTEN",
-              12: "CUSA",
-              18: "INDEPENDENT",
-              15: "MAC",
-              17: "MWC",
-              9: "PAC12",
-              8: "SEC",
-              37: "SUNBELT",
-              151: "AAC"
-          }
 
           fields = [
               "passing_offense",
@@ -68,99 +65,220 @@ jobs:
               "discipline"
           ]
 
+          conference_names = {
+              "ACC": "ACC",
+              "ATLANTICCOAST": "ACC",
+              "ATLANTICCOASTCONFERENCE": "ACC",
+              "BIG12": "BIG12",
+              "BIGXII": "BIG12",
+              "BIGTEN": "BIGTEN",
+              "BIG10": "BIGTEN",
+              "B1G": "BIGTEN",
+              "SEC": "SEC",
+              "SOUTHEASTERN": "SEC",
+              "SOUTHEASTERNCONFERENCE": "SEC",
+              "AAC": "AAC",
+              "AMERICAN": "AAC",
+              "AMERICANATHLETIC": "AAC",
+              "AMERICANATHLETICCONFERENCE": "AAC",
+              "CUSA": "CUSA",
+              "CONFERENCEUSA": "CUSA",
+              "MAC": "MAC",
+              "MIDAMERICAN": "MAC",
+              "MIDAMERICANCONFERENCE": "MAC",
+              "MW": "MWC",
+              "MWC": "MWC",
+              "MOUNTAINWEST": "MWC",
+              "MOUNTAINWESTCONFERENCE": "MWC",
+              "PAC12": "PAC12",
+              "SUNBELT": "SUNBELT",
+              "SBC": "SUNBELT",
+              "IND": "INDEPENDENT",
+              "INDEPENDENT": "INDEPENDENT",
+              "INDEPENDENTS": "INDEPENDENT",
+              "FBSINDEPENDENTS": "INDEPENDENT"
+          }
+
+          def normalize(value):
+              return re.sub(
+                  r"[^A-Z0-9]", "", str(value).upper()
+              )
+
+          def conference_code(group):
+              for field in ["abbreviation", "name", "shortName"]:
+                  value = normalize(group.get(field, ""))
+                  if value in conference_names:
+                      return conference_names[value]
+              return None
+
           imported = {}
           groups = defaultdict(list)
 
-          for gid, conference in conferences.items():
-              url = f"{BASE}/teams?groups={gid}&limit=200"
-              data = fetch(url)
+          standings = fetch(STANDINGS)
 
-              entries = data["sports"][0]["leagues"][0]["teams"]
+          def walk(group, inherited=None):
+              conference = conference_code(group) or inherited
 
-              for entry in entries:
-                  t = entry["team"]
-                  eid = str(t["id"])
+              entries = group.get(
+                  "standings", {}
+              ).get("entries", [])
 
-                  if eid in imported:
-                      raise ValueError(f"Duplicate team: {t['displayName']}")
+              if entries and conference:
+                  for entry in entries:
+                      yield conference, entry
 
-                  logos = t.get("logos", [])
-                  assert logos, f"No logo: {t['displayName']}"
+              for child in group.get("children", []):
+                  yield from walk(child, conference)
 
+          for conference, entry in walk(standings):
+              t = entry["team"]
+              eid = str(t["id"])
+
+              if eid in imported:
+                  previous = imported[eid]["conference"]
+                  assert previous == conference, (
+                      f"Conflicting conferences: {eid}"
+                  )
+                  continue
+
+              if not t.get("abbreviation"):
+                  details = fetch(f"{BASE}/teams/{eid}")
+                  t = details["team"]
+
+              name = t["displayName"]
+              code = normalize(t["abbreviation"])
+
+              assert code, f"Missing code: {name}"
+
+              logos = t.get("logos", [])
+
+              if logos:
                   logo = logos[0]["href"]
-                  assert logo.startswith("https://")
+              else:
+                  logo = (
+                      "https://a.espncdn.com/i/teamlogos/"
+                      f"ncaa/500/{eid}.png"
+                  )
 
-                  code = re.sub(r"[^A-Z0-9]", "", t["abbreviation"].upper())
-                  tid = f"NCAA_FBS_{code}"
-                  name = t["displayName"]
+              assert logo.startswith("https://")
 
-                  aliases = list(dict.fromkeys([
-                      name,
-                      t.get("location", name),
-                      t.get("shortDisplayName", name),
-                      t.get("name", name),
-                      code,
-                      f"NCAA {code}",
-                      f"FBS {code}",
-                      f"{name} {YEAR}"
-                  ]))
+              tid = f"NCAA_FBS_{code}"
 
-                  base = 105
+              aliases = list(dict.fromkeys([
+                  name,
+                  t.get("location") or name,
+                  t.get("shortDisplayName") or name,
+                  t.get("name") or name,
+                  code,
+                  f"NCAA {code}",
+                  f"FBS {code}",
+                  f"{name} {YEAR}"
+              ]))
 
-                  if conference in ["ACC", "BIG12", "BIGTEN", "SEC"]:
-                      base = 110
-                  elif conference in ["AAC", "PAC12", "MWC"]:
-                      base = 103
-                  elif conference in ["MAC", "CUSA", "SUNBELT"]:
-                      base = 98
+              base = 105
 
-                  stats = dict(zip(fields, [
-                      base + 2,
-                      base + 3,
-                      base,
-                      base + 1,
-                      base - 3,
-                      base - 3
-                  ]))
+              if conference in [
+                  "ACC", "BIG12", "BIGTEN", "SEC"
+              ]:
+                  base = 110
 
-                  team = {
-                      "id": tid,
-                      "code": code,
-                      "name": name,
-                      "aliases": aliases,
-                      "league": LEAGUE,
-                      "country": "United States",
-                      "season": YEAR,
-                      "conference": conference,
-                      "division": "FBS",
-                      "logo": logo,
-                      "logo_source": "ESPN",
-                      "espn_id": eid,
-                      "emoji_name": tid.lower(),
-                      "emoji_id": None,
-                      "stats": stats,
-                      "playable": True,
-                      "status": "active",
-                      "rating_status": "provisional",
-                      "rating_basis": "Initial conference baseline; individual ratings pending",
-                      "default_ruleset": "NCAA"
-                  }
+              elif conference in [
+                  "AAC", "PAC12", "MWC"
+              ]:
+                  base = 103
 
-                  imported[eid] = team
-                  groups[conference].append(team)
+              elif conference in [
+                  "MAC", "CUSA", "SUNBELT"
+              ]:
+                  base = 98
 
-              print(conference, len(groups[conference]))
+              stats = dict(zip(fields, [
+                  base + 2,
+                  base + 3,
+                  base,
+                  base + 1,
+                  base - 3,
+                  base - 3
+              ]))
 
-          teams = sorted(imported.values(), key=lambda t: t["name"])
+              team = {
+                  "id": tid,
+                  "code": code,
+                  "name": name,
+                  "aliases": aliases,
+                  "league": LEAGUE,
+                  "country": "United States",
+                  "season": YEAR,
+                  "conference": conference,
+                  "division": "FBS",
+                  "logo": logo,
+                  "logo_source": "ESPN",
+                  "espn_id": eid,
+                  "emoji_name": tid.lower(),
+                  "emoji_id": None,
+                  "stats": stats,
+                  "playable": True,
+                  "status": "active",
+                  "rating_status": "provisional",
+                  "rating_basis": "Initial FBS conference baseline",
+                  "default_ruleset": "NCAA"
+              }
 
-          assert 130 <= len(teams) <= 140, f"Unexpected FBS count: {len(teams)}"
+              imported[eid] = team
+              groups[conference].append(team)
 
-          keys = [f"{t['id']}_{YEAR}" for t in teams]
-          assert len(keys) == len(set(keys)), "Duplicate team codes"
+          teams = sorted(
+              imported.values(),
+              key=lambda t: t["name"]
+          )
+
+          print("Conference counts:")
+
+          for conference, members in sorted(groups.items()):
+              print(conference, len(members))
+
+          print("Total imported:", len(teams))
+
+          expected = {
+              "ACC",
+              "BIG12",
+              "BIGTEN",
+              "SEC",
+              "AAC",
+              "CUSA",
+              "MAC",
+              "MWC",
+              "PAC12",
+              "SUNBELT",
+              "INDEPENDENT"
+          }
+
+          assert expected == set(groups), (
+              f"Missing conferences: {expected - set(groups)}"
+          )
+
+          assert 130 <= len(teams) <= 140, (
+              f"Unexpected FBS count: {len(teams)}"
+          )
+
+          keys = [
+              f"{t['id']}_{YEAR}" for t in teams
+          ]
+
+          assert len(keys) == len(set(keys)), (
+              "Duplicate team codes"
+          )
+
+          for team in teams:
+              assert all(
+                  10 <= x <= 200
+                  for x in team["stats"].values()
+              )
 
           old_keys = {
               k for k, v in index["teams"].items()
-              if v["league"] == LEAGUE and v["season"] == YEAR
+              if v["league"] == LEAGUE
+              and v["season"] == YEAR
           }
 
           for key in old_keys:
@@ -168,7 +286,11 @@ jobs:
 
           for alias in list(index["lookup"]):
               entry = index["lookup"][alias]
-              entry["keys"] = [k for k in entry["keys"] if k not in old_keys]
+
+              entry["keys"] = [
+                  k for k in entry["keys"]
+                  if k not in old_keys
+              ]
 
               if not entry["keys"]:
                   del index["lookup"][alias]
@@ -186,14 +308,24 @@ jobs:
                   "position": pos
               }
 
-              for alias in set([key, team["id"], *team["aliases"]]):
-                  entry = index["lookup"].setdefault(alias.lower(), {"keys": []})
+              aliases = set([
+                  key,
+                  team["id"],
+                  *team["aliases"]
+              ])
+
+              for alias in aliases:
+                  entry = index["lookup"].setdefault(
+                      alias.lower(),
+                      {"keys": []}
+                  )
 
                   if key not in entry["keys"]:
                       entry["keys"].append(key)
 
           for entry in index["lookup"].values():
               entry["count"] = len(entry["keys"])
+
               entry["choices"] = "\n".join(
                   f"{index['teams'][k]['name']} "
                   f"({index['teams'][k]['league']}, "
@@ -208,12 +340,15 @@ jobs:
               "**Conferences**"
           ]
 
-          for conference, members in groups.items():
+          for conference, members in sorted(groups.items()):
               pid = f"NCAA_FBS_{conference}"
 
               body = "\n".join(
                   f"`{t['id']}_{YEAR}` — {t['name']}"
-                  for t in sorted(members, key=lambda t: t["name"])
+                  for t in sorted(
+                      members,
+                      key=lambda t: t["name"]
+                  )
               )
 
               assert len(body) <= 4096
@@ -223,18 +358,34 @@ jobs:
                   "body": body
               }
 
-              browse["aliases"][f"fbs {conference.lower()}"] = pid
-              browse["aliases"][f"ncaa {conference.lower()}"] = pid
+              browse["aliases"][
+                  f"fbs {conference.lower()}"
+              ] = pid
+
+              browse["aliases"][
+                  f"ncaa {conference.lower()}"
+              ] = pid
+
               browse["aliases"][pid.lower()] = pid
 
-              menu.append(f"`!leagues FBS {conference}` — {len(members)} teams")
+              menu.append(
+                  f"`!leagues FBS {conference}`"
+                  f" — {len(members)} teams"
+              )
 
           browse["pages"][LEAGUE] = {
               "title": "NCAA Division I FBS",
               "body": "\n".join(menu)
           }
 
-          for alias in ["ncaa", "fbs", "ncaa_fbs", "ncaa fbs", "fbs 2026", "ncaa division i fbs"]:
+          for alias in [
+              "ncaa",
+              "fbs",
+              "ncaa_fbs",
+              "ncaa fbs",
+              "fbs 2026",
+              "ncaa division i fbs"
+          ]:
               browse["aliases"][alias] = LEAGUE
 
           save(CAT, {
@@ -247,7 +398,9 @@ jobs:
           save(IDX, index)
           save(BRW, browse)
 
-          print(f"Successfully registered {len(teams)} FBS teams.")
+          print(
+              f"Successfully registered {len(teams)} FBS teams."
+          )
           PY
 
       - name: Commit NCAA FBS expansion
@@ -257,5 +410,5 @@ jobs:
           git add teams/north_america/ncaa_fbs.json
           git add catalogs/team_index.json
           git add catalogs/browse.json
-          git diff --cached --quiet || git commit -m "Register NCAA FBS teams"
+          git diff --cached --quiet || git commit -m "Register NCAA FBS teams V2"
           git push
