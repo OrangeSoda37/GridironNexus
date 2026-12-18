@@ -177,12 +177,13 @@
       "choices": "Hamilton Tiger-Cats (CFL, 2026) — `!stats CFL_HAM_2026`"
     },
     "ham": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "CFL_HAM_2026",
-        "NFL_HAM_1920"
+        "NFL_HAM_1920",
+        "ELF_HAM_2025"
       ],
-      "choices": "Hamilton Tiger-Cats (CFL, 2026) — `!stats CFL_HAM_2026`\nHammond Pros (NFL, 1920) — `!stats NFL_HAM_1920`"
+      "choices": "Hamilton Tiger-Cats (CFL, 2026) — `!stats CFL_HAM_2026`\nHammond Pros (NFL, 1920) — `!stats NFL_HAM_1920`\nHamburg Sea Devils (ELF, 2025) — `!stats ELF_HAM_2025`"
     },
     "hamilton tiger-cats": {
       "count": 1,
@@ -2279,11 +2280,12 @@
       "choices": "Michigan Panthers (UFL, 2025) — `!stats UFL_MCH_2025`"
     },
     "panthers": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "UFL_MCH_2025"
+        "UFL_MCH_2025",
+        "ELF_WRO_2025"
       ],
-      "choices": "Michigan Panthers (UFL, 2025) — `!stats UFL_MCH_2025`"
+      "choices": "Michigan Panthers (UFL, 2025) — `!stats UFL_MCH_2025`\nWrocław Panthers (ELF, 2025) — `!stats ELF_WRO_2025`"
     },
     "ufl_sab_2025": {
       "count": 1,
@@ -3877,18 +3879,20 @@
       "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`"
     },
     "fen": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "HFL_FEN_2022"
+        "HFL_FEN_2022",
+        "ELF_FEN_2025"
       ],
-      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`"
+      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`\nFehérvár Enthroners (ELF, 2025) — `!stats ELF_FEN_2025`"
     },
     "fehérvár enthroners": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "HFL_FEN_2022"
+        "HFL_FEN_2022",
+        "ELF_FEN_2025"
       ],
-      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`"
+      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`\nFehérvár Enthroners (ELF, 2025) — `!stats ELF_FEN_2025`"
     },
     "fehérvár_enthroners": {
       "count": 1,
@@ -3898,11 +3902,12 @@
       "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`"
     },
     "fehervar enthroners": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "HFL_FEN_2022"
+        "HFL_FEN_2022",
+        "ELF_FEN_2025"
       ],
-      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`"
+      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`\nFehérvár Enthroners (ELF, 2025) — `!stats ELF_FEN_2025`"
     },
     "fehervar_enthroners": {
       "count": 1,
@@ -3912,11 +3917,12 @@
       "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`"
     },
     "enthroners": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "HFL_FEN_2022"
+        "HFL_FEN_2022",
+        "ELF_FEN_2025"
       ],
-      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`"
+      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`\nFehérvár Enthroners (ELF, 2025) — `!stats ELF_FEN_2025`"
     },
     "fehérvár enthroners 2022": {
       "count": 1,
@@ -4495,10 +4501,11 @@
     },
     "mun": {
       "keys": [
-        "NFL_MUN_1920"
+        "NFL_MUN_1920",
+        "ELF_MUN_2025"
       ],
-      "count": 1,
-      "choices": "Muncie Flyers (NFL, 1920) — `!stats NFL_MUN_1920`"
+      "count": 2,
+      "choices": "Muncie Flyers (NFL, 1920) — `!stats NFL_MUN_1920`\nMunich Ravens (ELF, 2025) — `!stats ELF_MUN_2025`"
     },
     "muncie_flyers": {
       "keys": [
@@ -5357,10 +5364,11 @@
     },
     "mil": {
       "keys": [
-        "NFL_MIL_1922"
+        "NFL_MIL_1922",
+        "ELF_MIL_2024"
       ],
-      "count": 1,
-      "choices": "Milwaukee Badgers (NFL, 1922) — `!stats NFL_MIL_1922`"
+      "count": 2,
+      "choices": "Milwaukee Badgers (NFL, 1922) — `!stats NFL_MIL_1922`\nMilano Seamen (ELF, 2024) — `!stats ELF_MIL_2024`"
     },
     "milwaukee_badgers": {
       "keys": [
@@ -9932,10 +9940,11 @@
     },
     "stu": {
       "keys": [
-        "IAL_STU_2026"
+        "IAL_STU_2026",
+        "ELF_STU_2025"
       ],
-      "count": 1,
-      "choices": "Stuttgart Stallions (IAL, 2026) — `!stats IAL_STU_2026`"
+      "count": 2,
+      "choices": "Stuttgart Stallions (IAL, 2026) — `!stats IAL_STU_2026`\nStuttgart Surge (ELF, 2025) — `!stats ELF_STU_2025`"
     },
     "düsseldorf": {
       "keys": [
@@ -10272,6 +10281,1091 @@
       ],
       "count": 1,
       "choices": "Halifax Highlanders (IAL, 2026) — `!stats IAL_HAL_2026`"
+    },
+    "berlin thunder 2025": {
+      "keys": [
+        "ELF_BER_2025"
+      ],
+      "count": 1,
+      "choices": "Berlin Thunder (ELF, 2025) — `!stats ELF_BER_2025`"
+    },
+    "ber": {
+      "keys": [
+        "ELF_BER_2025"
+      ],
+      "count": 1,
+      "choices": "Berlin Thunder (ELF, 2025) — `!stats ELF_BER_2025`"
+    },
+    "elf ber": {
+      "keys": [
+        "ELF_BER_2025"
+      ],
+      "count": 1,
+      "choices": "Berlin Thunder (ELF, 2025) — `!stats ELF_BER_2025`"
+    },
+    "elf_ber_2025": {
+      "keys": [
+        "ELF_BER_2025"
+      ],
+      "count": 1,
+      "choices": "Berlin Thunder (ELF, 2025) — `!stats ELF_BER_2025`"
+    },
+    "berlin thunder": {
+      "keys": [
+        "ELF_BER_2025"
+      ],
+      "count": 1,
+      "choices": "Berlin Thunder (ELF, 2025) — `!stats ELF_BER_2025`"
+    },
+    "elf_ber": {
+      "keys": [
+        "ELF_BER_2025"
+      ],
+      "count": 1,
+      "choices": "Berlin Thunder (ELF, 2025) — `!stats ELF_BER_2025`"
+    },
+    "elf berlin thunder": {
+      "keys": [
+        "ELF_BER_2025"
+      ],
+      "count": 1,
+      "choices": "Berlin Thunder (ELF, 2025) — `!stats ELF_BER_2025`"
+    },
+    "thunder": {
+      "keys": [
+        "ELF_BER_2025"
+      ],
+      "count": 1,
+      "choices": "Berlin Thunder (ELF, 2025) — `!stats ELF_BER_2025`"
+    },
+    "elf cologne centurions": {
+      "keys": [
+        "ELF_CCE_2025"
+      ],
+      "count": 1,
+      "choices": "Cologne Centurions (ELF, 2025) — `!stats ELF_CCE_2025`"
+    },
+    "elf_cce": {
+      "keys": [
+        "ELF_CCE_2025"
+      ],
+      "count": 1,
+      "choices": "Cologne Centurions (ELF, 2025) — `!stats ELF_CCE_2025`"
+    },
+    "cce": {
+      "keys": [
+        "ELF_CCE_2025"
+      ],
+      "count": 1,
+      "choices": "Cologne Centurions (ELF, 2025) — `!stats ELF_CCE_2025`"
+    },
+    "centurions": {
+      "keys": [
+        "ELF_CCE_2025"
+      ],
+      "count": 1,
+      "choices": "Cologne Centurions (ELF, 2025) — `!stats ELF_CCE_2025`"
+    },
+    "elf cce": {
+      "keys": [
+        "ELF_CCE_2025"
+      ],
+      "count": 1,
+      "choices": "Cologne Centurions (ELF, 2025) — `!stats ELF_CCE_2025`"
+    },
+    "elf_cce_2025": {
+      "keys": [
+        "ELF_CCE_2025"
+      ],
+      "count": 1,
+      "choices": "Cologne Centurions (ELF, 2025) — `!stats ELF_CCE_2025`"
+    },
+    "cologne centurions 2025": {
+      "keys": [
+        "ELF_CCE_2025"
+      ],
+      "count": 1,
+      "choices": "Cologne Centurions (ELF, 2025) — `!stats ELF_CCE_2025`"
+    },
+    "cologne centurions": {
+      "keys": [
+        "ELF_CCE_2025"
+      ],
+      "count": 1,
+      "choices": "Cologne Centurions (ELF, 2025) — `!stats ELF_CCE_2025`"
+    },
+    "elf frankfurt galaxy": {
+      "keys": [
+        "ELF_FRA_2025"
+      ],
+      "count": 1,
+      "choices": "Frankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`"
+    },
+    "galaxy": {
+      "keys": [
+        "ELF_FRA_2025"
+      ],
+      "count": 1,
+      "choices": "Frankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`"
+    },
+    "frankfurt galaxy 2025": {
+      "keys": [
+        "ELF_FRA_2025"
+      ],
+      "count": 1,
+      "choices": "Frankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`"
+    },
+    "elf_fra": {
+      "keys": [
+        "ELF_FRA_2025"
+      ],
+      "count": 1,
+      "choices": "Frankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`"
+    },
+    "elf_fra_2025": {
+      "keys": [
+        "ELF_FRA_2025"
+      ],
+      "count": 1,
+      "choices": "Frankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`"
+    },
+    "frankfurt galaxy": {
+      "keys": [
+        "ELF_FRA_2025"
+      ],
+      "count": 1,
+      "choices": "Frankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`"
+    },
+    "fra": {
+      "keys": [
+        "ELF_FRA_2025"
+      ],
+      "count": 1,
+      "choices": "Frankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`"
+    },
+    "elf fra": {
+      "keys": [
+        "ELF_FRA_2025"
+      ],
+      "count": 1,
+      "choices": "Frankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`"
+    },
+    "elf ham": {
+      "keys": [
+        "ELF_HAM_2025"
+      ],
+      "count": 1,
+      "choices": "Hamburg Sea Devils (ELF, 2025) — `!stats ELF_HAM_2025`"
+    },
+    "elf hamburg sea devils": {
+      "keys": [
+        "ELF_HAM_2025"
+      ],
+      "count": 1,
+      "choices": "Hamburg Sea Devils (ELF, 2025) — `!stats ELF_HAM_2025`"
+    },
+    "elf_ham_2025": {
+      "keys": [
+        "ELF_HAM_2025"
+      ],
+      "count": 1,
+      "choices": "Hamburg Sea Devils (ELF, 2025) — `!stats ELF_HAM_2025`"
+    },
+    "hamburg sea devils 2025": {
+      "keys": [
+        "ELF_HAM_2025"
+      ],
+      "count": 1,
+      "choices": "Hamburg Sea Devils (ELF, 2025) — `!stats ELF_HAM_2025`"
+    },
+    "hamburg sea devils": {
+      "keys": [
+        "ELF_HAM_2025"
+      ],
+      "count": 1,
+      "choices": "Hamburg Sea Devils (ELF, 2025) — `!stats ELF_HAM_2025`"
+    },
+    "elf_ham": {
+      "keys": [
+        "ELF_HAM_2025"
+      ],
+      "count": 1,
+      "choices": "Hamburg Sea Devils (ELF, 2025) — `!stats ELF_HAM_2025`"
+    },
+    "devils": {
+      "keys": [
+        "ELF_HAM_2025"
+      ],
+      "count": 1,
+      "choices": "Hamburg Sea Devils (ELF, 2025) — `!stats ELF_HAM_2025`"
+    },
+    "leipzig kings": {
+      "keys": [
+        "ELF_LEI_2023"
+      ],
+      "count": 1,
+      "choices": "Leipzig Kings (ELF, 2023) — `!stats ELF_LEI_2023`"
+    },
+    "kings": {
+      "keys": [
+        "ELF_LEI_2023"
+      ],
+      "count": 1,
+      "choices": "Leipzig Kings (ELF, 2023) — `!stats ELF_LEI_2023`"
+    },
+    "leipzig kings 2023": {
+      "keys": [
+        "ELF_LEI_2023"
+      ],
+      "count": 1,
+      "choices": "Leipzig Kings (ELF, 2023) — `!stats ELF_LEI_2023`"
+    },
+    "elf leipzig kings": {
+      "keys": [
+        "ELF_LEI_2023"
+      ],
+      "count": 1,
+      "choices": "Leipzig Kings (ELF, 2023) — `!stats ELF_LEI_2023`"
+    },
+    "elf_lei_2023": {
+      "keys": [
+        "ELF_LEI_2023"
+      ],
+      "count": 1,
+      "choices": "Leipzig Kings (ELF, 2023) — `!stats ELF_LEI_2023`"
+    },
+    "elf lei": {
+      "keys": [
+        "ELF_LEI_2023"
+      ],
+      "count": 1,
+      "choices": "Leipzig Kings (ELF, 2023) — `!stats ELF_LEI_2023`"
+    },
+    "lei": {
+      "keys": [
+        "ELF_LEI_2023"
+      ],
+      "count": 1,
+      "choices": "Leipzig Kings (ELF, 2023) — `!stats ELF_LEI_2023`"
+    },
+    "elf_lei": {
+      "keys": [
+        "ELF_LEI_2023"
+      ],
+      "count": 1,
+      "choices": "Leipzig Kings (ELF, 2023) — `!stats ELF_LEI_2023`"
+    },
+    "elf_mun": {
+      "keys": [
+        "ELF_MUN_2025"
+      ],
+      "count": 1,
+      "choices": "Munich Ravens (ELF, 2025) — `!stats ELF_MUN_2025`"
+    },
+    "elf munich ravens": {
+      "keys": [
+        "ELF_MUN_2025"
+      ],
+      "count": 1,
+      "choices": "Munich Ravens (ELF, 2025) — `!stats ELF_MUN_2025`"
+    },
+    "munich ravens 2025": {
+      "keys": [
+        "ELF_MUN_2025"
+      ],
+      "count": 1,
+      "choices": "Munich Ravens (ELF, 2025) — `!stats ELF_MUN_2025`"
+    },
+    "elf_mun_2025": {
+      "keys": [
+        "ELF_MUN_2025"
+      ],
+      "count": 1,
+      "choices": "Munich Ravens (ELF, 2025) — `!stats ELF_MUN_2025`"
+    },
+    "ravens": {
+      "keys": [
+        "ELF_MUN_2025"
+      ],
+      "count": 1,
+      "choices": "Munich Ravens (ELF, 2025) — `!stats ELF_MUN_2025`"
+    },
+    "elf mun": {
+      "keys": [
+        "ELF_MUN_2025"
+      ],
+      "count": 1,
+      "choices": "Munich Ravens (ELF, 2025) — `!stats ELF_MUN_2025`"
+    },
+    "munich ravens": {
+      "keys": [
+        "ELF_MUN_2025"
+      ],
+      "count": 1,
+      "choices": "Munich Ravens (ELF, 2025) — `!stats ELF_MUN_2025`"
+    },
+    "elf_rhf_2025": {
+      "keys": [
+        "ELF_RHF_2025"
+      ],
+      "count": 1,
+      "choices": "Rhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`"
+    },
+    "rhein fire 2025": {
+      "keys": [
+        "ELF_RHF_2025"
+      ],
+      "count": 1,
+      "choices": "Rhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`"
+    },
+    "elf rhein fire": {
+      "keys": [
+        "ELF_RHF_2025"
+      ],
+      "count": 1,
+      "choices": "Rhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`"
+    },
+    "rhf": {
+      "keys": [
+        "ELF_RHF_2025"
+      ],
+      "count": 1,
+      "choices": "Rhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`"
+    },
+    "fire": {
+      "keys": [
+        "ELF_RHF_2025"
+      ],
+      "count": 1,
+      "choices": "Rhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`"
+    },
+    "elf_rhf": {
+      "keys": [
+        "ELF_RHF_2025"
+      ],
+      "count": 1,
+      "choices": "Rhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`"
+    },
+    "rhein fire": {
+      "keys": [
+        "ELF_RHF_2025"
+      ],
+      "count": 1,
+      "choices": "Rhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`"
+    },
+    "elf rhf": {
+      "keys": [
+        "ELF_RHF_2025"
+      ],
+      "count": 1,
+      "choices": "Rhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`"
+    },
+    "stuttgart surge 2025": {
+      "keys": [
+        "ELF_STU_2025"
+      ],
+      "count": 1,
+      "choices": "Stuttgart Surge (ELF, 2025) — `!stats ELF_STU_2025`"
+    },
+    "surge": {
+      "keys": [
+        "ELF_STU_2025"
+      ],
+      "count": 1,
+      "choices": "Stuttgart Surge (ELF, 2025) — `!stats ELF_STU_2025`"
+    },
+    "elf stu": {
+      "keys": [
+        "ELF_STU_2025"
+      ],
+      "count": 1,
+      "choices": "Stuttgart Surge (ELF, 2025) — `!stats ELF_STU_2025`"
+    },
+    "elf_stu_2025": {
+      "keys": [
+        "ELF_STU_2025"
+      ],
+      "count": 1,
+      "choices": "Stuttgart Surge (ELF, 2025) — `!stats ELF_STU_2025`"
+    },
+    "stuttgart surge": {
+      "keys": [
+        "ELF_STU_2025"
+      ],
+      "count": 1,
+      "choices": "Stuttgart Surge (ELF, 2025) — `!stats ELF_STU_2025`"
+    },
+    "elf_stu": {
+      "keys": [
+        "ELF_STU_2025"
+      ],
+      "count": 1,
+      "choices": "Stuttgart Surge (ELF, 2025) — `!stats ELF_STU_2025`"
+    },
+    "elf stuttgart surge": {
+      "keys": [
+        "ELF_STU_2025"
+      ],
+      "count": 1,
+      "choices": "Stuttgart Surge (ELF, 2025) — `!stats ELF_STU_2025`"
+    },
+    "elf raiders tirol": {
+      "keys": [
+        "ELF_RAI_2025"
+      ],
+      "count": 1,
+      "choices": "Raiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`"
+    },
+    "rai": {
+      "keys": [
+        "ELF_RAI_2025"
+      ],
+      "count": 1,
+      "choices": "Raiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`"
+    },
+    "tirol": {
+      "keys": [
+        "ELF_RAI_2025"
+      ],
+      "count": 1,
+      "choices": "Raiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`"
+    },
+    "raiders tirol 2025": {
+      "keys": [
+        "ELF_RAI_2025"
+      ],
+      "count": 1,
+      "choices": "Raiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`"
+    },
+    "elf rai": {
+      "keys": [
+        "ELF_RAI_2025"
+      ],
+      "count": 1,
+      "choices": "Raiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`"
+    },
+    "elf_rai": {
+      "keys": [
+        "ELF_RAI_2025"
+      ],
+      "count": 1,
+      "choices": "Raiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`"
+    },
+    "elf_rai_2025": {
+      "keys": [
+        "ELF_RAI_2025"
+      ],
+      "count": 1,
+      "choices": "Raiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`"
+    },
+    "raiders tirol": {
+      "keys": [
+        "ELF_RAI_2025"
+      ],
+      "count": 1,
+      "choices": "Raiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`"
+    },
+    "elf_vik": {
+      "keys": [
+        "ELF_VIK_2025"
+      ],
+      "count": 1,
+      "choices": "Vienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`"
+    },
+    "vikings": {
+      "keys": [
+        "ELF_VIK_2025"
+      ],
+      "count": 1,
+      "choices": "Vienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`"
+    },
+    "elf vienna vikings": {
+      "keys": [
+        "ELF_VIK_2025"
+      ],
+      "count": 1,
+      "choices": "Vienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`"
+    },
+    "vienna vikings": {
+      "keys": [
+        "ELF_VIK_2025"
+      ],
+      "count": 1,
+      "choices": "Vienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`"
+    },
+    "vik": {
+      "keys": [
+        "ELF_VIK_2025"
+      ],
+      "count": 1,
+      "choices": "Vienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`"
+    },
+    "elf vik": {
+      "keys": [
+        "ELF_VIK_2025"
+      ],
+      "count": 1,
+      "choices": "Vienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`"
+    },
+    "elf_vik_2025": {
+      "keys": [
+        "ELF_VIK_2025"
+      ],
+      "count": 1,
+      "choices": "Vienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`"
+    },
+    "vienna vikings 2025": {
+      "keys": [
+        "ELF_VIK_2025"
+      ],
+      "count": 1,
+      "choices": "Vienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`"
+    },
+    "elf_mad": {
+      "keys": [
+        "ELF_MAD_2025"
+      ],
+      "count": 1,
+      "choices": "Madrid Bravos (ELF, 2025) — `!stats ELF_MAD_2025`"
+    },
+    "elf mad": {
+      "keys": [
+        "ELF_MAD_2025"
+      ],
+      "count": 1,
+      "choices": "Madrid Bravos (ELF, 2025) — `!stats ELF_MAD_2025`"
+    },
+    "madrid bravos": {
+      "keys": [
+        "ELF_MAD_2025"
+      ],
+      "count": 1,
+      "choices": "Madrid Bravos (ELF, 2025) — `!stats ELF_MAD_2025`"
+    },
+    "elf_mad_2025": {
+      "keys": [
+        "ELF_MAD_2025"
+      ],
+      "count": 1,
+      "choices": "Madrid Bravos (ELF, 2025) — `!stats ELF_MAD_2025`"
+    },
+    "mad": {
+      "keys": [
+        "ELF_MAD_2025"
+      ],
+      "count": 1,
+      "choices": "Madrid Bravos (ELF, 2025) — `!stats ELF_MAD_2025`"
+    },
+    "elf madrid bravos": {
+      "keys": [
+        "ELF_MAD_2025"
+      ],
+      "count": 1,
+      "choices": "Madrid Bravos (ELF, 2025) — `!stats ELF_MAD_2025`"
+    },
+    "madrid bravos 2025": {
+      "keys": [
+        "ELF_MAD_2025"
+      ],
+      "count": 1,
+      "choices": "Madrid Bravos (ELF, 2025) — `!stats ELF_MAD_2025`"
+    },
+    "bravos": {
+      "keys": [
+        "ELF_MAD_2025"
+      ],
+      "count": 1,
+      "choices": "Madrid Bravos (ELF, 2025) — `!stats ELF_MAD_2025`"
+    },
+    "elf_hgu": {
+      "keys": [
+        "ELF_HGU_2023"
+      ],
+      "count": 1,
+      "choices": "Helvetic Guards (ELF, 2023) — `!stats ELF_HGU_2023`"
+    },
+    "elf hgu": {
+      "keys": [
+        "ELF_HGU_2023"
+      ],
+      "count": 1,
+      "choices": "Helvetic Guards (ELF, 2023) — `!stats ELF_HGU_2023`"
+    },
+    "hgu": {
+      "keys": [
+        "ELF_HGU_2023"
+      ],
+      "count": 1,
+      "choices": "Helvetic Guards (ELF, 2023) — `!stats ELF_HGU_2023`"
+    },
+    "helvetic guards 2023": {
+      "keys": [
+        "ELF_HGU_2023"
+      ],
+      "count": 1,
+      "choices": "Helvetic Guards (ELF, 2023) — `!stats ELF_HGU_2023`"
+    },
+    "guards": {
+      "keys": [
+        "ELF_HGU_2023"
+      ],
+      "count": 1,
+      "choices": "Helvetic Guards (ELF, 2023) — `!stats ELF_HGU_2023`"
+    },
+    "elf_hgu_2023": {
+      "keys": [
+        "ELF_HGU_2023"
+      ],
+      "count": 1,
+      "choices": "Helvetic Guards (ELF, 2023) — `!stats ELF_HGU_2023`"
+    },
+    "elf helvetic guards": {
+      "keys": [
+        "ELF_HGU_2023"
+      ],
+      "count": 1,
+      "choices": "Helvetic Guards (ELF, 2023) — `!stats ELF_HGU_2023`"
+    },
+    "helvetic guards": {
+      "keys": [
+        "ELF_HGU_2023"
+      ],
+      "count": 1,
+      "choices": "Helvetic Guards (ELF, 2023) — `!stats ELF_HGU_2023`"
+    },
+    "helvetic mercenaries": {
+      "keys": [
+        "ELF_HME_2025"
+      ],
+      "count": 1,
+      "choices": "Helvetic Mercenaries (ELF, 2025) — `!stats ELF_HME_2025`"
+    },
+    "elf helvetic mercenaries": {
+      "keys": [
+        "ELF_HME_2025"
+      ],
+      "count": 1,
+      "choices": "Helvetic Mercenaries (ELF, 2025) — `!stats ELF_HME_2025`"
+    },
+    "elf_hme": {
+      "keys": [
+        "ELF_HME_2025"
+      ],
+      "count": 1,
+      "choices": "Helvetic Mercenaries (ELF, 2025) — `!stats ELF_HME_2025`"
+    },
+    "mercenaries": {
+      "keys": [
+        "ELF_HME_2025"
+      ],
+      "count": 1,
+      "choices": "Helvetic Mercenaries (ELF, 2025) — `!stats ELF_HME_2025`"
+    },
+    "hme": {
+      "keys": [
+        "ELF_HME_2025"
+      ],
+      "count": 1,
+      "choices": "Helvetic Mercenaries (ELF, 2025) — `!stats ELF_HME_2025`"
+    },
+    "helvetic mercenaries 2025": {
+      "keys": [
+        "ELF_HME_2025"
+      ],
+      "count": 1,
+      "choices": "Helvetic Mercenaries (ELF, 2025) — `!stats ELF_HME_2025`"
+    },
+    "elf hme": {
+      "keys": [
+        "ELF_HME_2025"
+      ],
+      "count": 1,
+      "choices": "Helvetic Mercenaries (ELF, 2025) — `!stats ELF_HME_2025`"
+    },
+    "elf_hme_2025": {
+      "keys": [
+        "ELF_HME_2025"
+      ],
+      "count": 1,
+      "choices": "Helvetic Mercenaries (ELF, 2025) — `!stats ELF_HME_2025`"
+    },
+    "wrocław panthers": {
+      "keys": [
+        "ELF_WRO_2025"
+      ],
+      "count": 1,
+      "choices": "Wrocław Panthers (ELF, 2025) — `!stats ELF_WRO_2025`"
+    },
+    "wrocław panthers 2025": {
+      "keys": [
+        "ELF_WRO_2025"
+      ],
+      "count": 1,
+      "choices": "Wrocław Panthers (ELF, 2025) — `!stats ELF_WRO_2025`"
+    },
+    "elf_wro_2025": {
+      "keys": [
+        "ELF_WRO_2025"
+      ],
+      "count": 1,
+      "choices": "Wrocław Panthers (ELF, 2025) — `!stats ELF_WRO_2025`"
+    },
+    "wroclaw": {
+      "keys": [
+        "ELF_WRO_2025"
+      ],
+      "count": 1,
+      "choices": "Wrocław Panthers (ELF, 2025) — `!stats ELF_WRO_2025`"
+    },
+    "elf_wro": {
+      "keys": [
+        "ELF_WRO_2025"
+      ],
+      "count": 1,
+      "choices": "Wrocław Panthers (ELF, 2025) — `!stats ELF_WRO_2025`"
+    },
+    "elf wrocław panthers": {
+      "keys": [
+        "ELF_WRO_2025"
+      ],
+      "count": 1,
+      "choices": "Wrocław Panthers (ELF, 2025) — `!stats ELF_WRO_2025`"
+    },
+    "elf wro": {
+      "keys": [
+        "ELF_WRO_2025"
+      ],
+      "count": 1,
+      "choices": "Wrocław Panthers (ELF, 2025) — `!stats ELF_WRO_2025`"
+    },
+    "wroclaw panthers": {
+      "keys": [
+        "ELF_WRO_2025"
+      ],
+      "count": 1,
+      "choices": "Wrocław Panthers (ELF, 2025) — `!stats ELF_WRO_2025`"
+    },
+    "wro": {
+      "keys": [
+        "ELF_WRO_2025"
+      ],
+      "count": 1,
+      "choices": "Wrocław Panthers (ELF, 2025) — `!stats ELF_WRO_2025`"
+    },
+    "elf istanbul rams": {
+      "keys": [
+        "ELF_IST_2022"
+      ],
+      "count": 1,
+      "choices": "Istanbul Rams (ELF, 2022) — `!stats ELF_IST_2022`"
+    },
+    "ist": {
+      "keys": [
+        "ELF_IST_2022"
+      ],
+      "count": 1,
+      "choices": "Istanbul Rams (ELF, 2022) — `!stats ELF_IST_2022`"
+    },
+    "elf_ist_2022": {
+      "keys": [
+        "ELF_IST_2022"
+      ],
+      "count": 1,
+      "choices": "Istanbul Rams (ELF, 2022) — `!stats ELF_IST_2022`"
+    },
+    "elf ist": {
+      "keys": [
+        "ELF_IST_2022"
+      ],
+      "count": 1,
+      "choices": "Istanbul Rams (ELF, 2022) — `!stats ELF_IST_2022`"
+    },
+    "rams": {
+      "keys": [
+        "ELF_IST_2022"
+      ],
+      "count": 1,
+      "choices": "Istanbul Rams (ELF, 2022) — `!stats ELF_IST_2022`"
+    },
+    "istanbul rams 2022": {
+      "keys": [
+        "ELF_IST_2022"
+      ],
+      "count": 1,
+      "choices": "Istanbul Rams (ELF, 2022) — `!stats ELF_IST_2022`"
+    },
+    "istanbul rams": {
+      "keys": [
+        "ELF_IST_2022"
+      ],
+      "count": 1,
+      "choices": "Istanbul Rams (ELF, 2022) — `!stats ELF_IST_2022`"
+    },
+    "elf_ist": {
+      "keys": [
+        "ELF_IST_2022"
+      ],
+      "count": 1,
+      "choices": "Istanbul Rams (ELF, 2022) — `!stats ELF_IST_2022`"
+    },
+    "milano seamen": {
+      "keys": [
+        "ELF_MIL_2024"
+      ],
+      "count": 1,
+      "choices": "Milano Seamen (ELF, 2024) — `!stats ELF_MIL_2024`"
+    },
+    "seamen": {
+      "keys": [
+        "ELF_MIL_2024"
+      ],
+      "count": 1,
+      "choices": "Milano Seamen (ELF, 2024) — `!stats ELF_MIL_2024`"
+    },
+    "elf milano seamen": {
+      "keys": [
+        "ELF_MIL_2024"
+      ],
+      "count": 1,
+      "choices": "Milano Seamen (ELF, 2024) — `!stats ELF_MIL_2024`"
+    },
+    "elf_mil_2024": {
+      "keys": [
+        "ELF_MIL_2024"
+      ],
+      "count": 1,
+      "choices": "Milano Seamen (ELF, 2024) — `!stats ELF_MIL_2024`"
+    },
+    "milano seamen 2024": {
+      "keys": [
+        "ELF_MIL_2024"
+      ],
+      "count": 1,
+      "choices": "Milano Seamen (ELF, 2024) — `!stats ELF_MIL_2024`"
+    },
+    "elf_mil": {
+      "keys": [
+        "ELF_MIL_2024"
+      ],
+      "count": 1,
+      "choices": "Milano Seamen (ELF, 2024) — `!stats ELF_MIL_2024`"
+    },
+    "elf mil": {
+      "keys": [
+        "ELF_MIL_2024"
+      ],
+      "count": 1,
+      "choices": "Milano Seamen (ELF, 2024) — `!stats ELF_MIL_2024`"
+    },
+    "paris musketeers": {
+      "keys": [
+        "ELF_PAR_2025"
+      ],
+      "count": 1,
+      "choices": "Paris Musketeers (ELF, 2025) — `!stats ELF_PAR_2025`"
+    },
+    "par": {
+      "keys": [
+        "ELF_PAR_2025"
+      ],
+      "count": 1,
+      "choices": "Paris Musketeers (ELF, 2025) — `!stats ELF_PAR_2025`"
+    },
+    "elf par": {
+      "keys": [
+        "ELF_PAR_2025"
+      ],
+      "count": 1,
+      "choices": "Paris Musketeers (ELF, 2025) — `!stats ELF_PAR_2025`"
+    },
+    "elf_par_2025": {
+      "keys": [
+        "ELF_PAR_2025"
+      ],
+      "count": 1,
+      "choices": "Paris Musketeers (ELF, 2025) — `!stats ELF_PAR_2025`"
+    },
+    "musketeers": {
+      "keys": [
+        "ELF_PAR_2025"
+      ],
+      "count": 1,
+      "choices": "Paris Musketeers (ELF, 2025) — `!stats ELF_PAR_2025`"
+    },
+    "elf paris musketeers": {
+      "keys": [
+        "ELF_PAR_2025"
+      ],
+      "count": 1,
+      "choices": "Paris Musketeers (ELF, 2025) — `!stats ELF_PAR_2025`"
+    },
+    "paris musketeers 2025": {
+      "keys": [
+        "ELF_PAR_2025"
+      ],
+      "count": 1,
+      "choices": "Paris Musketeers (ELF, 2025) — `!stats ELF_PAR_2025`"
+    },
+    "elf_par": {
+      "keys": [
+        "ELF_PAR_2025"
+      ],
+      "count": 1,
+      "choices": "Paris Musketeers (ELF, 2025) — `!stats ELF_PAR_2025`"
+    },
+    "elf_pra": {
+      "keys": [
+        "ELF_PRA_2025"
+      ],
+      "count": 1,
+      "choices": "Prague Lions (ELF, 2025) — `!stats ELF_PRA_2025`"
+    },
+    "pra": {
+      "keys": [
+        "ELF_PRA_2025"
+      ],
+      "count": 1,
+      "choices": "Prague Lions (ELF, 2025) — `!stats ELF_PRA_2025`"
+    },
+    "elf pra": {
+      "keys": [
+        "ELF_PRA_2025"
+      ],
+      "count": 1,
+      "choices": "Prague Lions (ELF, 2025) — `!stats ELF_PRA_2025`"
+    },
+    "elf prague lions": {
+      "keys": [
+        "ELF_PRA_2025"
+      ],
+      "count": 1,
+      "choices": "Prague Lions (ELF, 2025) — `!stats ELF_PRA_2025`"
+    },
+    "lions": {
+      "keys": [
+        "ELF_PRA_2025"
+      ],
+      "count": 1,
+      "choices": "Prague Lions (ELF, 2025) — `!stats ELF_PRA_2025`"
+    },
+    "elf_pra_2025": {
+      "keys": [
+        "ELF_PRA_2025"
+      ],
+      "count": 1,
+      "choices": "Prague Lions (ELF, 2025) — `!stats ELF_PRA_2025`"
+    },
+    "prague lions": {
+      "keys": [
+        "ELF_PRA_2025"
+      ],
+      "count": 1,
+      "choices": "Prague Lions (ELF, 2025) — `!stats ELF_PRA_2025`"
+    },
+    "prague lions 2025": {
+      "keys": [
+        "ELF_PRA_2025"
+      ],
+      "count": 1,
+      "choices": "Prague Lions (ELF, 2025) — `!stats ELF_PRA_2025`"
+    },
+    "nor": {
+      "keys": [
+        "ELF_NOR_2025"
+      ],
+      "count": 1,
+      "choices": "Nordic Storm (ELF, 2025) — `!stats ELF_NOR_2025`"
+    },
+    "nordic storm": {
+      "keys": [
+        "ELF_NOR_2025"
+      ],
+      "count": 1,
+      "choices": "Nordic Storm (ELF, 2025) — `!stats ELF_NOR_2025`"
+    },
+    "elf nordic storm": {
+      "keys": [
+        "ELF_NOR_2025"
+      ],
+      "count": 1,
+      "choices": "Nordic Storm (ELF, 2025) — `!stats ELF_NOR_2025`"
+    },
+    "elf nor": {
+      "keys": [
+        "ELF_NOR_2025"
+      ],
+      "count": 1,
+      "choices": "Nordic Storm (ELF, 2025) — `!stats ELF_NOR_2025`"
+    },
+    "elf_nor_2025": {
+      "keys": [
+        "ELF_NOR_2025"
+      ],
+      "count": 1,
+      "choices": "Nordic Storm (ELF, 2025) — `!stats ELF_NOR_2025`"
+    },
+    "nordic storm 2025": {
+      "keys": [
+        "ELF_NOR_2025"
+      ],
+      "count": 1,
+      "choices": "Nordic Storm (ELF, 2025) — `!stats ELF_NOR_2025`"
+    },
+    "elf_nor": {
+      "keys": [
+        "ELF_NOR_2025"
+      ],
+      "count": 1,
+      "choices": "Nordic Storm (ELF, 2025) — `!stats ELF_NOR_2025`"
+    },
+    "storm": {
+      "keys": [
+        "ELF_NOR_2025"
+      ],
+      "count": 1,
+      "choices": "Nordic Storm (ELF, 2025) — `!stats ELF_NOR_2025`"
+    },
+    "elf_fen_2025": {
+      "keys": [
+        "ELF_FEN_2025"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (ELF, 2025) — `!stats ELF_FEN_2025`"
+    },
+    "fehérvár enthroners 2025": {
+      "keys": [
+        "ELF_FEN_2025"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (ELF, 2025) — `!stats ELF_FEN_2025`"
+    },
+    "elf fehérvár enthroners": {
+      "keys": [
+        "ELF_FEN_2025"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (ELF, 2025) — `!stats ELF_FEN_2025`"
+    },
+    "elf_fen": {
+      "keys": [
+        "ELF_FEN_2025"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (ELF, 2025) — `!stats ELF_FEN_2025`"
+    },
+    "elf fen": {
+      "keys": [
+        "ELF_FEN_2025"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (ELF, 2025) — `!stats ELF_FEN_2025`"
+    },
+    "elf enthroners": {
+      "keys": [
+        "ELF_FEN_2025"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (ELF, 2025) — `!stats ELF_FEN_2025`"
     }
   },
   "teams": {
@@ -12222,6 +13316,186 @@
       "code": "HAL",
       "file": "teams/international/ial.json",
       "position": 12
+    },
+    "ELF_BER_2025": {
+      "id": "ELF_BER",
+      "season": 2025,
+      "name": "Berlin Thunder",
+      "league": "ELF",
+      "code": "BER",
+      "file": "teams/international/elf.json",
+      "position": 0
+    },
+    "ELF_CCE_2025": {
+      "id": "ELF_CCE",
+      "season": 2025,
+      "name": "Cologne Centurions",
+      "league": "ELF",
+      "code": "CCE",
+      "file": "teams/international/elf.json",
+      "position": 1
+    },
+    "ELF_FRA_2025": {
+      "id": "ELF_FRA",
+      "season": 2025,
+      "name": "Frankfurt Galaxy",
+      "league": "ELF",
+      "code": "FRA",
+      "file": "teams/international/elf.json",
+      "position": 2
+    },
+    "ELF_HAM_2025": {
+      "id": "ELF_HAM",
+      "season": 2025,
+      "name": "Hamburg Sea Devils",
+      "league": "ELF",
+      "code": "HAM",
+      "file": "teams/international/elf.json",
+      "position": 3
+    },
+    "ELF_LEI_2023": {
+      "id": "ELF_LEI",
+      "season": 2023,
+      "name": "Leipzig Kings",
+      "league": "ELF",
+      "code": "LEI",
+      "file": "teams/international/elf.json",
+      "position": 4
+    },
+    "ELF_MUN_2025": {
+      "id": "ELF_MUN",
+      "season": 2025,
+      "name": "Munich Ravens",
+      "league": "ELF",
+      "code": "MUN",
+      "file": "teams/international/elf.json",
+      "position": 5
+    },
+    "ELF_RHF_2025": {
+      "id": "ELF_RHF",
+      "season": 2025,
+      "name": "Rhein Fire",
+      "league": "ELF",
+      "code": "RHF",
+      "file": "teams/international/elf.json",
+      "position": 6
+    },
+    "ELF_STU_2025": {
+      "id": "ELF_STU",
+      "season": 2025,
+      "name": "Stuttgart Surge",
+      "league": "ELF",
+      "code": "STU",
+      "file": "teams/international/elf.json",
+      "position": 7
+    },
+    "ELF_RAI_2025": {
+      "id": "ELF_RAI",
+      "season": 2025,
+      "name": "Raiders Tirol",
+      "league": "ELF",
+      "code": "RAI",
+      "file": "teams/international/elf.json",
+      "position": 8
+    },
+    "ELF_VIK_2025": {
+      "id": "ELF_VIK",
+      "season": 2025,
+      "name": "Vienna Vikings",
+      "league": "ELF",
+      "code": "VIK",
+      "file": "teams/international/elf.json",
+      "position": 9
+    },
+    "ELF_MAD_2025": {
+      "id": "ELF_MAD",
+      "season": 2025,
+      "name": "Madrid Bravos",
+      "league": "ELF",
+      "code": "MAD",
+      "file": "teams/international/elf.json",
+      "position": 10
+    },
+    "ELF_HGU_2023": {
+      "id": "ELF_HGU",
+      "season": 2023,
+      "name": "Helvetic Guards",
+      "league": "ELF",
+      "code": "HGU",
+      "file": "teams/international/elf.json",
+      "position": 11
+    },
+    "ELF_HME_2025": {
+      "id": "ELF_HME",
+      "season": 2025,
+      "name": "Helvetic Mercenaries",
+      "league": "ELF",
+      "code": "HME",
+      "file": "teams/international/elf.json",
+      "position": 12
+    },
+    "ELF_WRO_2025": {
+      "id": "ELF_WRO",
+      "season": 2025,
+      "name": "Wrocław Panthers",
+      "league": "ELF",
+      "code": "WRO",
+      "file": "teams/international/elf.json",
+      "position": 13
+    },
+    "ELF_IST_2022": {
+      "id": "ELF_IST",
+      "season": 2022,
+      "name": "Istanbul Rams",
+      "league": "ELF",
+      "code": "IST",
+      "file": "teams/international/elf.json",
+      "position": 14
+    },
+    "ELF_MIL_2024": {
+      "id": "ELF_MIL",
+      "season": 2024,
+      "name": "Milano Seamen",
+      "league": "ELF",
+      "code": "MIL",
+      "file": "teams/international/elf.json",
+      "position": 15
+    },
+    "ELF_PAR_2025": {
+      "id": "ELF_PAR",
+      "season": 2025,
+      "name": "Paris Musketeers",
+      "league": "ELF",
+      "code": "PAR",
+      "file": "teams/international/elf.json",
+      "position": 16
+    },
+    "ELF_PRA_2025": {
+      "id": "ELF_PRA",
+      "season": 2025,
+      "name": "Prague Lions",
+      "league": "ELF",
+      "code": "PRA",
+      "file": "teams/international/elf.json",
+      "position": 17
+    },
+    "ELF_NOR_2025": {
+      "id": "ELF_NOR",
+      "season": 2025,
+      "name": "Nordic Storm",
+      "league": "ELF",
+      "code": "NOR",
+      "file": "teams/international/elf.json",
+      "position": 18
+    },
+    "ELF_FEN_2025": {
+      "id": "ELF_FEN",
+      "season": 2025,
+      "name": "Fehérvár Enthroners",
+      "league": "ELF",
+      "code": "FEN",
+      "file": "teams/international/elf.json",
+      "position": 19
     }
   }
 }
