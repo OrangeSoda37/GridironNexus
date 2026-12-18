@@ -4,7 +4,37 @@
   "season": 0,
   "rating_status": "provisional_gameplay_estimates_not_official_statistics",
   "teams": [
-    {
+ {
+  "id": "NFL_BBI",
+  "code": "BBI",
+  "name": "Buffalo Bisons",
+  "aliases": [
+    "Buffalo_Bisons",
+    "Buffalo Bison"
+  ],
+  "league": "NFL",
+  "country": "USA",
+  "season": 1924,
+  "conference": "",
+  "division": "",
+  "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nfl_historical/aHR0cHM6Ly9jZG4uc3RhdG11c2UuY29tL2ltZy9uZmwvcGxheWVycy9kZWZ1bmN0X25mbF9idWYtLTBscmRvY3JsLnBuZz9iZz1FRkY0RjgmdD10d2l0dGVy.png",
+  "logo_source": "user_supplied_image",
+  "emoji_name": "nfl_bbi_1924",
+  "emoji_id": null,
+  "stats": {
+    "passing_offense": 70,
+    "rushing_offense": 110,
+    "passing_defense": 90,
+    "rushing_defense": 105,
+    "special_teams": 90,
+    "discipline": 95
+  },
+  "playable": true,
+  "rating_status": "provisional_gameplay_estimates_not_official_statistics",
+  "rating_basis": "Temporary era baseline; not team-specific",
+  "status": "historical"
+}, 
+  {
       "id": "NFL_MUN",
       "code": "MUN",
       "name": "Muncie Flyers",
