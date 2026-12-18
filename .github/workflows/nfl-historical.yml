@@ -1,58 +1,73 @@
-name: Fix Historical Football Logos V4
-
+name: Fix Historical Football Logos V5
 on:
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   fix:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Update historical logos
+      - name: Assign remaining logos
         run: |
           python - <<'PY'
           import json
           from pathlib import Path
-
-          path = Path("teams/historical/nfl_historical.json")
-          folder = Path("assets/logos/nfl_historical")
-          base = "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/"
-
+          path = Path('teams/historical/nfl_historical.json')
           data = json.loads(path.read_text())
-          changed = 0
-
-          for team in data["teams"]:
-              if "cdn.discordapp.com/embed/avatars/" not in team.get("logo", ""):
+          index = json.loads(Path('catalogs/team_index.json').read_text())['teams']
+          mapping = {
+              'NFL_LAR_1946': 'NFL_LAR_2026',
+              'NFL_LARAI_1982': 'NFL_LVR_2026',
+              'NFL_PHXC_1988': 'NFL_SLC_1960',
+              'NFL_OAK_2019': 'NFL_LVR_2026',
+              'AAFC_CBR_1946': 'NFL_CLE_2026',
+              'AAFC_SFF_1946': 'NFL_SFO_2026',
+              'AAFC_BUF_1946': 'NFL_BUF_2026',
+              'AAFC_BIB_1947': 'NFL_BUF_2026',
+              'AFL_BUF_1960': 'NFL_BUF_2026',
+              'AFL_DEN_1960': 'NFL_DEN_2026',
+              'AFL_OAK_1960': 'NFL_LVR_2026',
+              'AFL_KCC_1963': 'NFL_KCC_2026',
+              'AFL_NYJ_1963': 'NFL_NYJ_2026',
+              'AFL_MIA_1966': 'NFL_MIA_2026',
+              'AFL_CIN_1968': 'NFL_CIN_2026',
+          }
+          folder = Path('assets/logos/nfl_historical')
+          base = 'https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          def valid(url):
+              return bool(url) and 'cdn.discordapp.com/embed/avatars/' not in url
+          for team in data['teams']:
+              if valid(team.get('logo')):
                   continue
-
-              filename = team["id"].lower() + ".png"
-              image = folder / filename
-
+              key = f"{team['id']}_{team['season']}"
+              image = folder / (team['id'].lower() + '.png')
               if image.is_file():
-                  team["logo"] = base + image.as_posix()
-                  team["logo_source"] = "user_supplied_image"
-                  changed += 1
-                  print("Fixed:", team["name"], team["season"])
-
-          path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
-          print("Total logos fixed:", changed)
-
-          if changed == 0:
-              print("No matching placeholder logos found.")
+                  team['logo'] = base + image.as_posix()
+                  team['logo_source'] = 'user_supplied_image'
+              elif key in mapping:
+                  source = index[mapping[key]]
+                  catalog = json.loads(Path(source['file']).read_text())
+                  original = catalog['teams'][source['position']]
+                  assert original['id'] == source['id'] and str(original['season']) == str(source['season']), key
+                  assert valid(original.get('logo')), key
+                  team['logo'] = original['logo']
+                  team['logo_source'] = 'reused_franchise_logo'
+              else:
+                  continue
+              print('Fixed:', key)
+          missing = [t['id'] for t in data['teams'] if not valid(t.get('logo'))]
+          print('Remaining:', missing)
+          assert not missing, 'Missing logos: ' + str(missing)
+          path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + '\n')
+          print('All logos assigned:', len(data['teams']))
           PY
-
       - name: Save changes
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add teams/historical/nfl_historical.json
-          if git diff --cached --quiet; then
-            echo "No changes needed"
-          else
-            git commit -m "Repair historical team logos"
+          if ! git diff --cached --quiet; then
+            git commit -m 'Complete historical football logos'
             git push
           fi
