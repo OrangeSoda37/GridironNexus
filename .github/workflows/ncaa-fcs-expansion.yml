@@ -1,0 +1,429 @@
+name: Register NCAA FCS Teams
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Import NCAA FCS
+        run: |
+          python - <<'PY'
+          import json
+          import re
+          from pathlib import Path
+          from urllib.request import urlopen, Request
+          from collections import defaultdict
+
+          YEAR = 2026
+          LEAGUE = "NCAA_FCS"
+          CAT = "teams/north_america/ncaa_fcs.json"
+          IDX = "catalogs/team_index.json"
+          BRW = "catalogs/browse.json"
+
+          BASE = "https://site.api.espn.com/apis/site/v2/sports/football/college-football"
+
+          STANDINGS = (
+              "https://site.api.espn.com/apis/v2/sports/"
+              "football/college-football/standings"
+              f"?season={YEAR}&group=81"
+          )
+
+          def fetch(url):
+              req = Request(
+                  url,
+                  headers={"User-Agent": "Mozilla/5.0"}
+              )
+              with urlopen(req, timeout=60) as response:
+                  return json.load(response)
+
+          def read(path):
+              return json.loads(Path(path).read_text())
+
+          def save(path, data):
+              p = Path(path)
+              p.parent.mkdir(parents=True, exist_ok=True)
+              p.write_text(
+                  json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+              )
+
+          def normalize(value):
+              return re.sub(
+                  r"[^A-Z0-9]", "", str(value).upper()
+              )
+
+          index = read(IDX)
+          browse = read(BRW)
+          fbs = read("teams/north_america/ncaa_fbs.json")
+
+          fbs_ids = {
+              str(t["espn_id"])
+              for t in fbs["teams"]
+              if t.get("espn_id")
+          }
+
+          fields = [
+              "passing_offense",
+              "rushing_offense",
+              "passing_defense",
+              "rushing_defense",
+              "special_teams",
+              "discipline"
+          ]
+
+          conference_names = {
+              "BIGSKY": "BIGSKY",
+              "BIGSKYCONFERENCE": "BIGSKY",
+              "BIGSOUTHOVC": "BSOVC",
+              "BIGSOUTHOVCFOOTBALLASSOCIATION": "BSOVC",
+              "BSOVC": "BSOVC",
+              "CAA": "CAA",
+              "CAAFOOTBALL": "CAA",
+              "COASTALATHLETICASSOCIATION": "CAA",
+              "COLONIALATHLETICASSOCIATION": "CAA",
+              "IVY": "IVY",
+              "IVYLEAGUE": "IVY",
+              "MEAC": "MEAC",
+              "MIDEASTERNATHLETICCONFERENCE": "MEAC",
+              "MVFC": "MVFC",
+              "MISSOURIVALLEY": "MVFC",
+              "MISSOURIVALLEYFOOTBALLCONFERENCE": "MVFC",
+              "NEC": "NEC",
+              "NORTHEAST": "NEC",
+              "NORTHEASTCONFERENCE": "NEC",
+              "PATRIOT": "PATRIOT",
+              "PATRIOTLEAGUE": "PATRIOT",
+              "PFL": "PFL",
+              "PIONEER": "PFL",
+              "PIONEERFOOTBALLLEAGUE": "PFL",
+              "SOCON": "SOCON",
+              "SOUTHERN": "SOCON",
+              "SOUTHERNCONFERENCE": "SOCON",
+              "SOUTHLAND": "SOUTHLAND",
+              "SOUTHLANDCONFERENCE": "SOUTHLAND",
+              "SWAC": "SWAC",
+              "SOUTHWESTERNATHLETICCONFERENCE": "SWAC",
+              "UAC": "UAC",
+              "UNITEDATHLETIC": "UAC",
+              "UNITEDATHLETICCONFERENCE": "UAC",
+              "IND": "INDEPENDENT",
+              "INDEPENDENT": "INDEPENDENT",
+              "INDEPENDENTS": "INDEPENDENT",
+              "FCSINDEPENDENTS": "INDEPENDENT"
+          }
+
+          baselines = {
+              "BIGSKY": 97,
+              "MVFC": 98,
+              "CAA": 91,
+              "SOCON": 92,
+              "UAC": 91,
+              "SOUTHLAND": 89,
+              "IVY": 87,
+              "PATRIOT": 85,
+              "BSOVC": 86,
+              "SWAC": 85,
+              "MEAC": 81,
+              "NEC": 80,
+              "PFL": 76,
+              "INDEPENDENT": 85
+          }
+
+          def conference_code(group):
+              for field in ["abbreviation", "name", "shortName"]:
+                  value = normalize(group.get(field, ""))
+                  if value in conference_names:
+                      return conference_names[value]
+              return None
+
+          standings = fetch(STANDINGS)
+
+          def walk(group, inherited=None):
+              conference = conference_code(group) or inherited
+
+              entries = group.get(
+                  "standings", {}
+              ).get("entries", [])
+
+              if entries:
+                  if not conference:
+                      label = group.get("name", "")
+                      candidate = normalize(label)
+
+                      if candidate and candidate not in [
+                          "FCS", "NCAAFCS", "DIVISIONIFCS"
+                      ]:
+                          conference = candidate
+
+                  assert conference, (
+                      f"Unknown conference: {group.get('name')}"
+                  )
+
+                  for entry in entries:
+                      yield conference, entry
+
+              for child in group.get("children", []):
+                  yield from walk(child, conference)
+
+          imported = {}
+          groups = defaultdict(list)
+
+          for conference, entry in walk(standings):
+              t = entry["team"]
+              eid = str(t["id"])
+
+              if eid in fbs_ids:
+                  print("Skipping existing FBS team:", eid)
+                  continue
+
+              if eid in imported:
+                  assert imported[eid]["conference"] == conference
+                  continue
+
+              if not t.get("abbreviation"):
+                  details = fetch(f"{BASE}/teams/{eid}")
+                  t = details["team"]
+
+              name = t["displayName"]
+              code = normalize(t["abbreviation"])
+
+              assert code, f"Missing code: {name}"
+
+              logos = t.get("logos", [])
+
+              if logos:
+                  logo = logos[0]["href"]
+              else:
+                  logo = (
+                      "https://a.espncdn.com/i/teamlogos/"
+                      f"ncaa/500/{eid}.png"
+                  )
+
+              assert logo.startswith("https://")
+
+              tid = f"NCAA_FCS_{code}"
+
+              aliases = list(dict.fromkeys([
+                  name,
+                  t.get("location") or name,
+                  t.get("shortDisplayName") or name,
+                  t.get("name") or name,
+                  code,
+                  f"FCS {code}",
+                  f"FCS {name}",
+                  f"{name} {YEAR}",
+                  tid
+              ]))
+
+              base = baselines.get(conference, 85)
+
+              values = [
+                  base + 2,
+                  base + 3,
+                  base,
+                  base + 1,
+                  base - 3,
+                  base - 3
+              ]
+
+              team = {
+                  "id": tid,
+                  "code": code,
+                  "name": name,
+                  "aliases": aliases,
+                  "league": LEAGUE,
+                  "country": "United States",
+                  "season": YEAR,
+                  "conference": conference,
+                  "division": "FCS",
+                  "logo": logo,
+                  "logo_source": "ESPN",
+                  "espn_id": eid,
+                  "emoji_name": tid.lower(),
+                  "emoji_id": None,
+                  "stats": dict(zip(fields, values)),
+                  "overall": round(sum(values) / 6),
+                  "playable": True,
+                  "status": "active",
+                  "rating_status": "provisional",
+                  "rating_basis": "Initial FCS conference baseline",
+                  "default_ruleset": "NCAA"
+              }
+
+              imported[eid] = team
+              groups[conference].append(team)
+
+          teams = sorted(
+              imported.values(),
+              key=lambda t: t["name"]
+          )
+
+          print("Conference counts:")
+
+          for conference, members in sorted(groups.items()):
+              print(conference, len(members))
+
+          print("Total imported:", len(teams))
+
+          assert 115 <= len(teams) <= 145, (
+              f"Unexpected FCS count: {len(teams)}"
+          )
+
+          assert len(groups) >= 12, (
+              "Possible incomplete conference data"
+          )
+
+          assert {"BIGSKY", "MVFC", "SWAC"}.issubset(groups), (
+              "Missing major FCS conferences"
+          )
+
+          keys = [
+              f"{t['id']}_{YEAR}" for t in teams
+          ]
+
+          assert len(keys) == len(set(keys)), (
+              "Duplicate team codes"
+          )
+
+          assert not (set(imported) & fbs_ids)
+
+          old_keys = {
+              k for k, v in index["teams"].items()
+              if v["league"] == LEAGUE
+              and v["season"] == YEAR
+          }
+
+          for key in old_keys:
+              del index["teams"][key]
+
+          for alias in list(index["lookup"]):
+              entry = index["lookup"][alias]
+
+              entry["keys"] = [
+                  k for k in entry["keys"]
+                  if k not in old_keys
+              ]
+
+              if not entry["keys"]:
+                  del index["lookup"][alias]
+
+          for pos, team in enumerate(teams):
+              key = f"{team['id']}_{YEAR}"
+
+              index["teams"][key] = {
+                  "id": team["id"],
+                  "season": YEAR,
+                  "name": team["name"],
+                  "league": LEAGUE,
+                  "code": team["code"],
+                  "file": CAT,
+                  "position": pos
+              }
+
+              aliases = set([
+                  key,
+                  team["id"],
+                  *team["aliases"]
+              ])
+
+              for alias in aliases:
+                  entry = index["lookup"].setdefault(
+                      alias.strip().lower(),
+                      {"keys": []}
+                  )
+
+                  if key not in entry["keys"]:
+                      entry["keys"].append(key)
+
+          for entry in index["lookup"].values():
+              entry["count"] = len(entry["keys"])
+
+              entry["choices"] = "\n".join(
+                  f"{index['teams'][k]['name']} "
+                  f"({index['teams'][k]['league']}, "
+                  f"{index['teams'][k]['season']}) "
+                  f"— `!stats {k}`"
+                  for k in entry["keys"]
+              )
+
+          menu = [
+              f"**{YEAR} — {len(teams)} Playable Teams**",
+              "",
+              "**Conferences**"
+          ]
+
+          for conference, members in sorted(groups.items()):
+              pid = f"NCAA_FCS_{conference}"
+
+              body = "\n".join(
+                  f"`{t['id']}_{YEAR}` — {t['name']}"
+                  for t in sorted(
+                      members,
+                      key=lambda t: t["name"]
+                  )
+              )
+
+              assert len(body) <= 4096
+
+              browse["pages"][pid] = {
+                  "title": f"NCAA FCS — {conference}",
+                  "body": body
+              }
+
+              for alias in [
+                  f"fcs {conference.lower()}",
+                  f"ncaa fcs {conference.lower()}",
+                  pid.lower()
+              ]:
+                  browse["aliases"][alias] = pid
+
+              menu.append(
+                  f"`!leagues FCS {conference}`"
+                  f" — {len(members)} teams"
+              )
+
+          browse["pages"][LEAGUE] = {
+              "title": "NCAA Division I FCS",
+              "body": "\n".join(menu)
+          }
+
+          for alias in [
+              "fcs",
+              "ncaa_fcs",
+              "ncaa fcs",
+              "fcs 2026",
+              "ncaa division i fcs"
+          ]:
+              browse["aliases"][alias] = LEAGUE
+
+          save(CAT, {
+              "schema": 1,
+              "league": LEAGUE,
+              "season": YEAR,
+              "rating_version": "FCS_PROVISIONAL",
+              "teams": teams
+          })
+
+          save(IDX, index)
+          save(BRW, browse)
+
+          print(
+              f"Successfully registered {len(teams)} FCS teams."
+          )
+          PY
+
+      - name: Commit NCAA FCS expansion
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add teams/north_america/ncaa_fcs.json
+          git add catalogs/team_index.json
+          git add catalogs/browse.json
+          git diff --cached --quiet || git commit -m "Register NCAA FCS teams"
+          git push
