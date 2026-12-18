@@ -1,0 +1,359 @@
+name: Register AFLE Teams
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Register AFLE
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from urllib.parse import quote
+
+          BASE = "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/"
+          CAT = "teams/international/afle.json"
+          IDX = "catalogs/team_index.json"
+          BRW = "catalogs/browse.json"
+          LOGOS = "assets/logos/afle/"
+
+          def read(path):
+              return json.loads(Path(path).read_text())
+
+          def save(path, data):
+              p = Path(path)
+              p.parent.mkdir(parents=True, exist_ok=True)
+              p.write_text(
+                  json.dumps(data, indent=2, ensure_ascii=False) + "\n"
+              )
+
+          elf = read("teams/international/elf.json")
+          index = read(IDX)
+          browse = read(BRW)
+
+          source = {t["code"]: t for t in elf["teams"]}
+
+          fields = [
+              "passing_offense",
+              "rushing_offense",
+              "passing_defense",
+              "rushing_defense",
+              "special_teams",
+              "discipline"
+          ]
+
+          logos = {
+              "ALP": "Alpine_Rams_Logo(1).png",
+              "LON": "London_Warriors(1).webp",
+              "PAR": "ParisLightsLogo(1).webp",
+              "WAR": "Warsaw_Eagles(1).png",
+              "VOL": "images(2).png",
+              "GUE": "logo-guelfi-2024-1.png",
+              "HAM": "hamburg-neptunes.png",
+              "FRL": "Firenze_Red_Lions_Logo(1).webp"
+          }
+
+          for code, filename in logos.items():
+              assert Path(LOGOS + filename).is_file(), (
+                  f"Missing logo: {filename}"
+              )
+
+          rows = [
+              ("VIK", "Vienna Vikings", "Austria", 2026, "active",
+               [109, 103, 106, 105, 98, 103]),
+
+              ("RHF", "Rhein Fire", "Germany", 2026, "active",
+               [108, 105, 103, 104, 97, 101]),
+
+              ("NOR", "Nordic Storm", "Denmark", 2027, "expansion",
+               [106, 101, 103, 101, 96, 99]),
+
+              ("WAR", "Warsaw Eagles", "Poland", 2027, "expansion",
+               [96, 98, 94, 96, 89, 91]),
+
+              ("GUE", "Florence Guelfi", "Italy", 2027, "expansion",
+               [98, 94, 92, 95, 89, 90]),
+
+              ("WRO", "Panthers Wrocław", "Poland", 2026, "left",
+               [94, 92, 90, 93, 87, 90]),
+
+              ("PAR", "Paris Lights", "France", 2026, "active",
+               [96, 90, 91, 88, 87, 88]),
+
+              ("BER", "Berlin Thunder", "Germany", 2026, "folded",
+               [89, 83, 87, 84, 83, 84]),
+
+              ("LON", "London Warriors", "United Kingdom", 2026, "active",
+               [84, 89, 83, 86, 80, 82]),
+
+              ("ALP", "Alpine Rams", "Switzerland", 2026, "active",
+               [85, 84, 82, 85, 80, 82]),
+
+              ("HAM", "Hamburg Neptunes", "Germany", 2027, "expansion",
+               [83, 85, 82, 84, 78, 80]),
+
+              ("VOL", "Berlin Voltage", "Germany", 2027, "expansion",
+               [84, 79, 80, 79, 78, 80]),
+
+              ("FRL", "Firenze Red Lions", "Italy", 2026, "folded",
+               [77, 78, 75, 77, 74, 75])
+          ]
+
+          teams = []
+
+          for code, name, country, year, status, values in rows:
+              tid = f"AFLE_{code}"
+
+              if code in logos:
+                  logo = BASE + quote(LOGOS + logos[code], safe="/")
+                  logo_source = "user_supplied_image"
+              else:
+                  assert code in source, f"Missing ELF team: {code}"
+                  logo = source[code]["logo"]
+                  logo_source = "reused_elf_logo"
+
+              aliases = [
+                  name,
+                  code,
+                  name.split()[-1],
+                  f"AFLE {name}",
+                  f"AFLE {code}",
+                  f"{name} {year}",
+                  f"AFLE {name} {year}",
+                  f"{tid}_{year}"
+              ]
+
+              if code == "GUE":
+                  aliases += [
+                      "Firenze Guelfi",
+                      "Guelfi Firenze",
+                      "AFLE Firenze Guelfi"
+                  ]
+
+              if code == "WRO":
+                  aliases += [
+                      "Wrocław Panthers",
+                      "Wroclaw Panthers",
+                      "Panthers Wroclaw",
+                      "AFLE Wroclaw Panthers"
+                  ]
+
+              team = {
+                  "id": tid,
+                  "code": code,
+                  "name": name,
+                  "aliases": aliases,
+                  "league": "AFLE",
+                  "country": country,
+                  "season": year,
+                  "conference": "",
+                  "division": "",
+                  "logo": logo,
+                  "logo_source": logo_source,
+                  "emoji_name": tid.lower(),
+                  "emoji_id": None,
+                  "stats": dict(zip(fields, values)),
+                  "overall": round(sum(values) / 6),
+                  "playable": True,
+                  "status": status,
+                  "rating_status": "estimated",
+                  "rating_version": "AFLE_V1",
+                  "rating_basis": "AFLE Balance V1: ELF-level gameplay estimates",
+                  "default_ruleset": "AMERICAN"
+              }
+
+              if status == "expansion":
+                  team["expansion"] = True
+
+              if status == "left":
+                  team["historical_category"] = "former"
+
+              if status == "folded":
+                  team["historical_category"] = "defunct"
+
+              assert all(10 <= v <= 200 for v in values)
+
+              teams.append(team)
+              print("Prepared:", name, team["overall"], status)
+
+          assert len(teams) == 13
+
+          for rank, team in enumerate(
+              sorted(teams, key=lambda t: -t["overall"]), 1
+          ):
+              team["league_rank"] = rank
+
+          catalog = {
+              "schema": 1,
+              "league": "AFLE",
+              "season": 2026,
+              "rating_version": "AFLE_V1",
+              "teams": teams
+          }
+
+          for key in list(index["teams"]):
+              if index["teams"][key].get("league") == "AFLE":
+                  del index["teams"][key]
+
+          for alias in list(index["lookup"]):
+              entry = index["lookup"][alias]
+
+              keys = [
+                  k for k in entry["keys"]
+                  if k in index["teams"]
+              ]
+
+              if not keys:
+                  del index["lookup"][alias]
+              else:
+                  entry["keys"] = keys
+
+          for pos, team in enumerate(teams):
+              key = f'{team["id"]}_{team["season"]}'
+
+              index["teams"][key] = {
+                  "file": CAT,
+                  "position": pos,
+                  "id": team["id"],
+                  "season": team["season"],
+                  "name": team["name"],
+                  "league": "AFLE",
+                  "code": team["code"]
+              }
+
+              for alias in team["aliases"] + [key]:
+                  alias = alias.strip().lower()
+
+                  entry = index["lookup"].setdefault(
+                      alias,
+                      {"count": 0, "keys": [], "choices": ""}
+                  )
+
+                  if key not in entry["keys"]:
+                      entry["keys"].append(key)
+
+          for entry in index["lookup"].values():
+              entry["count"] = len(entry["keys"])
+
+              entry["choices"] = "\n".join(
+                  '{} ({}, {}) — `!stats {}`'.format(
+                      index["teams"][k]["name"],
+                      index["teams"][k]["league"],
+                      index["teams"][k]["season"],
+                      k
+                  )
+                  for k in entry["keys"]
+              )
+
+          def page(key, title, selected):
+              body = "\n".join(
+                  '`{}_{}` — {} | {} OVR'.format(
+                      t["id"],
+                      t["season"],
+                      t["name"],
+                      t["overall"]
+                  )
+                  for t in selected
+              )
+
+              browse["pages"][key] = {
+                  "title": title,
+                  "body": body or "No teams."
+              }
+
+          browse["pages"]["AFLE"] = {
+              "title": "American Football League Europe",
+              "body": (
+                  "**13 Playable Teams**\n\n"
+                  "`!leagues AFLE all`\n"
+                  "`!leagues AFLE active`\n"
+                  "`!leagues AFLE expansion`\n"
+                  "`!leagues AFLE former`\n"
+                  "`!leagues AFLE left`\n"
+                  "`!leagues AFLE folded`\n"
+                  "`!leagues AFLE 2026`\n"
+                  "`!leagues AFLE 2027`"
+              )
+          }
+
+          page("AFLE_ALL", "AFLE — All Teams", teams)
+
+          page(
+              "AFLE_ACTIVE",
+              "AFLE — Active Teams",
+              [t for t in teams if t["status"] == "active"]
+          )
+
+          page(
+              "AFLE_EXPANSION",
+              "AFLE — Expansion Teams",
+              [t for t in teams if t["status"] == "expansion"]
+          )
+
+          page(
+              "AFLE_FORMER",
+              "AFLE — Former Teams",
+              [t for t in teams if t["status"] in ["left", "folded"]]
+          )
+
+          page(
+              "AFLE_LEFT",
+              "AFLE — Departed Teams",
+              [t for t in teams if t["status"] == "left"]
+          )
+
+          page(
+              "AFLE_FOLDED",
+              "AFLE — Folded Teams",
+              [t for t in teams if t["status"] == "folded"]
+          )
+
+          for year in [2026, 2027]:
+              page(
+                  f"AFLE_{year}",
+                  f"AFLE — {year}",
+                  [t for t in teams if t["season"] == year]
+              )
+
+          browse["aliases"]["afle"] = "AFLE"
+          browse["aliases"]["american football league europe"] = "AFLE"
+
+          for suffix in [
+              "all",
+              "active",
+              "expansion",
+              "former",
+              "left",
+              "folded",
+              "2026",
+              "2027"
+          ]:
+              browse["aliases"][f"afle {suffix}"] = f"AFLE_{suffix.upper()}"
+              browse["aliases"][f"afle_{suffix}"] = f"AFLE_{suffix.upper()}"
+
+          browse["aliases"]["afle defunct"] = "AFLE_FOLDED"
+
+          save(CAT, catalog)
+          save(IDX, index)
+          save(BRW, browse)
+
+          print("Successfully registered all 13 AFLE teams.")
+          PY
+
+      - name: Commit AFLE expansion
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/international/afle.json
+          git add catalogs/team_index.json
+          git add catalogs/browse.json
+          git diff --cached --quiet || git commit -m "Register AFLE teams and ratings"
+          git push
