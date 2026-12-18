@@ -1,0 +1,786 @@
+{
+  "schema": 1,
+  "league": "NFL",
+  "season": 2026,
+  "rating_status": "provisional_gameplay_estimates_not_official_statistics",
+  "teams": [
+    {
+      "id": "NFL_BUF",
+      "code": "BUF",
+      "name": "Buffalo Bills",
+      "aliases": [
+        "Buffalo_Bills"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "AFC",
+      "division": "East",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+      "emoji_name": "nfl_buf",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 180,
+        "rushing_offense": 164,
+        "passing_defense": 158,
+        "rushing_defense": 153,
+        "special_teams": 161,
+        "discipline": 157
+      }
+    },
+    {
+      "id": "NFL_MIA",
+      "code": "MIA",
+      "name": "Miami Dolphins",
+      "aliases": [
+        "Miami_Dolphins"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "AFC",
+      "division": "East",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+      "emoji_name": "nfl_mia",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 160,
+        "rushing_offense": 153,
+        "passing_defense": 146,
+        "rushing_defense": 142,
+        "special_teams": 155,
+        "discipline": 145
+      }
+    },
+    {
+      "id": "NFL_NEP",
+      "code": "NEP",
+      "name": "New England Patriots",
+      "aliases": [
+        "New_England_Patriots",
+        "NE"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "AFC",
+      "division": "East",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+      "emoji_name": "nfl_nep",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 153,
+        "rushing_offense": 148,
+        "passing_defense": 156,
+        "rushing_defense": 155,
+        "special_teams": 154,
+        "discipline": 158
+      }
+    },
+    {
+      "id": "NFL_NYJ",
+      "code": "NYJ",
+      "name": "New York Jets",
+      "aliases": [
+        "New_York_Jets"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "AFC",
+      "division": "East",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+      "emoji_name": "nfl_nyj",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 144,
+        "rushing_offense": 151,
+        "passing_defense": 162,
+        "rushing_defense": 159,
+        "special_teams": 151,
+        "discipline": 143
+      }
+    },
+    {
+      "id": "NFL_BAL",
+      "code": "BAL",
+      "name": "Baltimore Ravens",
+      "aliases": [
+        "Baltimore_Ravens"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "AFC",
+      "division": "North",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+      "emoji_name": "nfl_bal",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 175,
+        "rushing_offense": 187,
+        "passing_defense": 167,
+        "rushing_defense": 173,
+        "special_teams": 165,
+        "discipline": 160
+      }
+    },
+    {
+      "id": "NFL_CIN",
+      "code": "CIN",
+      "name": "Cincinnati Bengals",
+      "aliases": [
+        "Cincinnati_Bengals"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "AFC",
+      "division": "North",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+      "emoji_name": "nfl_cin",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 180,
+        "rushing_offense": 149,
+        "passing_defense": 147,
+        "rushing_defense": 143,
+        "special_teams": 154,
+        "discipline": 152
+      }
+    },
+    {
+      "id": "NFL_CLE",
+      "code": "CLE",
+      "name": "Cleveland Browns",
+      "aliases": [
+        "Cleveland_Browns"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "AFC",
+      "division": "North",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+      "emoji_name": "nfl_cle",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 143,
+        "rushing_offense": 150,
+        "passing_defense": 168,
+        "rushing_defense": 162,
+        "special_teams": 151,
+        "discipline": 144
+      }
+    },
+    {
+      "id": "NFL_PIT",
+      "code": "PIT",
+      "name": "Pittsburgh Steelers",
+      "aliases": [
+        "Pittsburgh_Steelers"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "AFC",
+      "division": "North",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+      "emoji_name": "nfl_pit",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 150,
+        "rushing_offense": 158,
+        "passing_defense": 170,
+        "rushing_defense": 167,
+        "special_teams": 164,
+        "discipline": 159
+      }
+    },
+    {
+      "id": "NFL_HOU",
+      "code": "HOU",
+      "name": "Houston Texans",
+      "aliases": [
+        "Houston_Texans"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "AFC",
+      "division": "South",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+      "emoji_name": "nfl_hou",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 165,
+        "rushing_offense": 154,
+        "passing_defense": 166,
+        "rushing_defense": 158,
+        "special_teams": 155,
+        "discipline": 150
+      }
+    },
+    {
+      "id": "NFL_IND",
+      "code": "IND",
+      "name": "Indianapolis Colts",
+      "aliases": [
+        "Indianapolis_Colts"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "AFC",
+      "division": "South",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+      "emoji_name": "nfl_ind",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 151,
+        "rushing_offense": 168,
+        "passing_defense": 150,
+        "rushing_defense": 154,
+        "special_teams": 153,
+        "discipline": 148
+      }
+    },
+    {
+      "id": "NFL_JAX",
+      "code": "JAX",
+      "name": "Jacksonville Jaguars",
+      "aliases": [
+        "Jacksonville_Jaguars"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "AFC",
+      "division": "South",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+      "emoji_name": "nfl_jax",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 158,
+        "rushing_offense": 151,
+        "passing_defense": 151,
+        "rushing_defense": 155,
+        "special_teams": 156,
+        "discipline": 148
+      }
+    },
+    {
+      "id": "NFL_TEN",
+      "code": "TEN",
+      "name": "Tennessee Titans",
+      "aliases": [
+        "Tennessee_Titans"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "AFC",
+      "division": "South",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+      "emoji_name": "nfl_ten",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 141,
+        "rushing_offense": 154,
+        "passing_defense": 150,
+        "rushing_defense": 157,
+        "special_teams": 151,
+        "discipline": 146
+      }
+    },
+    {
+      "id": "NFL_DEN",
+      "code": "DEN",
+      "name": "Denver Broncos",
+      "aliases": [
+        "Denver_Broncos"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "AFC",
+      "division": "West",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+      "emoji_name": "nfl_den",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 157,
+        "rushing_offense": 150,
+        "passing_defense": 174,
+        "rushing_defense": 165,
+        "special_teams": 161,
+        "discipline": 157
+      }
+    },
+    {
+      "id": "NFL_KCC",
+      "code": "KCC",
+      "name": "Kansas City Chiefs",
+      "aliases": [
+        "Kansas_City_Chiefs",
+        "KC"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "AFC",
+      "division": "West",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+      "emoji_name": "nfl_kcc",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 175,
+        "rushing_offense": 154,
+        "passing_defense": 172,
+        "rushing_defense": 165,
+        "special_teams": 167,
+        "discipline": 165
+      }
+    },
+    {
+      "id": "NFL_LAC",
+      "code": "LAC",
+      "name": "Los Angeles Chargers",
+      "aliases": [
+        "Los_Angeles_Chargers"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "AFC",
+      "division": "West",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+      "emoji_name": "nfl_lac",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 168,
+        "rushing_offense": 156,
+        "passing_defense": 165,
+        "rushing_defense": 163,
+        "special_teams": 158,
+        "discipline": 164
+      }
+    },
+    {
+      "id": "NFL_LVR",
+      "code": "LVR",
+      "name": "Las Vegas Raiders",
+      "aliases": [
+        "Las_Vegas_Raiders",
+        "LV",
+        "LV"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "AFC",
+      "division": "West",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+      "emoji_name": "nfl_lvr",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 146,
+        "rushing_offense": 148,
+        "passing_defense": 153,
+        "rushing_defense": 154,
+        "special_teams": 157,
+        "discipline": 143
+      }
+    },
+    {
+      "id": "NFL_DAL",
+      "code": "DAL",
+      "name": "Dallas Cowboys",
+      "aliases": [
+        "Dallas_Cowboys"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "NFC",
+      "division": "East",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+      "emoji_name": "nfl_dal",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 165,
+        "rushing_offense": 151,
+        "passing_defense": 158,
+        "rushing_defense": 148,
+        "special_teams": 175,
+        "discipline": 145
+      }
+    },
+    {
+      "id": "NFL_NYG",
+      "code": "NYG",
+      "name": "New York Giants",
+      "aliases": [
+        "New_York_Giants"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "NFC",
+      "division": "East",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+      "emoji_name": "nfl_nyg",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 142,
+        "rushing_offense": 149,
+        "passing_defense": 153,
+        "rushing_defense": 155,
+        "special_teams": 150,
+        "discipline": 145
+      }
+    },
+    {
+      "id": "NFL_PHI",
+      "code": "PHI",
+      "name": "Philadelphia Eagles",
+      "aliases": [
+        "Philadelphia_Eagles"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "NFC",
+      "division": "East",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+      "emoji_name": "nfl_phi",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 173,
+        "rushing_offense": 187,
+        "passing_defense": 176,
+        "rushing_defense": 179,
+        "special_teams": 162,
+        "discipline": 164
+      }
+    },
+    {
+      "id": "NFL_WAS",
+      "code": "WAS",
+      "name": "Washington Commanders",
+      "aliases": [
+        "Washington_Commanders",
+        "WSH"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "NFC",
+      "division": "East",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+      "emoji_name": "nfl_was",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 169,
+        "rushing_offense": 164,
+        "passing_defense": 151,
+        "rushing_defense": 149,
+        "special_teams": 155,
+        "discipline": 154
+      }
+    },
+    {
+      "id": "NFL_CHI",
+      "code": "CHI",
+      "name": "Chicago Bears",
+      "aliases": [
+        "Chicago_Bears"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "NFC",
+      "division": "North",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+      "emoji_name": "nfl_chi",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 153,
+        "rushing_offense": 155,
+        "passing_defense": 159,
+        "rushing_defense": 157,
+        "special_teams": 154,
+        "discipline": 147
+      }
+    },
+    {
+      "id": "NFL_DET",
+      "code": "DET",
+      "name": "Detroit Lions",
+      "aliases": [
+        "Detroit_Lions"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "NFC",
+      "division": "North",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+      "emoji_name": "nfl_det",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 174,
+        "rushing_offense": 183,
+        "passing_defense": 159,
+        "rushing_defense": 169,
+        "special_teams": 160,
+        "discipline": 165
+      }
+    },
+    {
+      "id": "NFL_GNB",
+      "code": "GNB",
+      "name": "Green Bay Packers",
+      "aliases": [
+        "Green_Bay_Packers",
+        "GB"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "NFC",
+      "division": "North",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+      "emoji_name": "nfl_gnb",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 168,
+        "rushing_offense": 170,
+        "passing_defense": 164,
+        "rushing_defense": 162,
+        "special_teams": 156,
+        "discipline": 156
+      }
+    },
+    {
+      "id": "NFL_MIN",
+      "code": "MIN",
+      "name": "Minnesota Vikings",
+      "aliases": [
+        "Minnesota_Vikings"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "NFC",
+      "division": "North",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+      "emoji_name": "nfl_min",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 165,
+        "rushing_offense": 150,
+        "passing_defense": 168,
+        "rushing_defense": 163,
+        "special_teams": 159,
+        "discipline": 160
+      }
+    },
+    {
+      "id": "NFL_ATL",
+      "code": "ATL",
+      "name": "Atlanta Falcons",
+      "aliases": [
+        "Atlanta_Falcons"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "NFC",
+      "division": "South",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+      "emoji_name": "nfl_atl",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 155,
+        "rushing_offense": 171,
+        "passing_defense": 145,
+        "rushing_defense": 151,
+        "special_teams": 157,
+        "discipline": 148
+      }
+    },
+    {
+      "id": "NFL_CAR",
+      "code": "CAR",
+      "name": "Carolina Panthers",
+      "aliases": [
+        "Carolina_Panthers"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "NFC",
+      "division": "South",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+      "emoji_name": "nfl_car",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 147,
+        "rushing_offense": 158,
+        "passing_defense": 143,
+        "rushing_defense": 145,
+        "special_teams": 151,
+        "discipline": 146
+      }
+    },
+    {
+      "id": "NFL_NOS",
+      "code": "NOS",
+      "name": "New Orleans Saints",
+      "aliases": [
+        "New_Orleans_Saints",
+        "NO"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "NFC",
+      "division": "South",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+      "emoji_name": "nfl_nos",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 146,
+        "rushing_offense": 152,
+        "passing_defense": 153,
+        "rushing_defense": 150,
+        "special_teams": 154,
+        "discipline": 148
+      }
+    },
+    {
+      "id": "NFL_TBB",
+      "code": "TBB",
+      "name": "Tampa Bay Buccaneers",
+      "aliases": [
+        "Tampa_Bay_Buccaneers",
+        "TB"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "NFC",
+      "division": "South",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+      "emoji_name": "nfl_tbb",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 169,
+        "rushing_offense": 164,
+        "passing_defense": 151,
+        "rushing_defense": 163,
+        "special_teams": 157,
+        "discipline": 155
+      }
+    },
+    {
+      "id": "NFL_ARI",
+      "code": "ARI",
+      "name": "Arizona Cardinals",
+      "aliases": [
+        "Arizona_Cardinals"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "NFC",
+      "division": "West",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+      "emoji_name": "nfl_ari",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 156,
+        "rushing_offense": 167,
+        "passing_defense": 149,
+        "rushing_defense": 151,
+        "special_teams": 158,
+        "discipline": 149
+      }
+    },
+    {
+      "id": "NFL_LAR",
+      "code": "LAR",
+      "name": "Los Angeles Rams",
+      "aliases": [
+        "Los_Angeles_Rams",
+        "LA"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "NFC",
+      "division": "West",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+      "emoji_name": "nfl_lar",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 173,
+        "rushing_offense": 160,
+        "passing_defense": 158,
+        "rushing_defense": 156,
+        "special_teams": 155,
+        "discipline": 161
+      }
+    },
+    {
+      "id": "NFL_SFO",
+      "code": "SFO",
+      "name": "San Francisco 49ers",
+      "aliases": [
+        "San_Francisco_49ers",
+        "SF"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "NFC",
+      "division": "West",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "emoji_name": "nfl_sfo",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 170,
+        "rushing_offense": 178,
+        "passing_defense": 165,
+        "rushing_defense": 168,
+        "special_teams": 154,
+        "discipline": 157
+      }
+    },
+    {
+      "id": "NFL_SEA",
+      "code": "SEA",
+      "name": "Seattle Seahawks",
+      "aliases": [
+        "Seattle_Seahawks"
+      ],
+      "league": "NFL",
+      "country": "USA",
+      "season": 2026,
+      "conference": "NFC",
+      "division": "West",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+      "emoji_name": "nfl_sea",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 161,
+        "rushing_offense": 153,
+        "passing_defense": 167,
+        "rushing_defense": 159,
+        "special_teams": 158,
+        "discipline": 155
+      }
+    }
+  ]
+}
