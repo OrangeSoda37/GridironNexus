@@ -1,0 +1,46 @@
+name: Register NFL historical teams
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Merge historical catalog into existing indexes
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          def read(p): return json.loads(Path(p).read_text())
+          def save(p,v): Path(p).write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
+          p='teams/historical/nfl_historical.json'
+          ts=read(p)['teams']; ip='catalogs/team_index.json'; bp='catalogs/browse.json'
+          idx=read(ip); browse=read(bp)
+          for pos,t in enumerate(ts):
+              key=f"{t['id']}_{t['season']}"
+              idx['teams'][key]={k:t[k] for k in ('id','season','name','league','code')}
+              idx['teams'][key].update(file=p,position=pos)
+              for alias in set([key,t['id'],t['name'],t['code'],*t['aliases']]):
+                  a=alias.lower(); item=idx['lookup'].setdefault(a,{'keys':[]})
+                  if key not in item['keys']: item['keys'].append(key)
+                  item['count']=len(item['keys'])
+                  item['choices']='\n'.join(f"{idx['teams'][k]['name']} ({idx['teams'][k]['league']}, {idx['teams'][k]['season']}) — `!stats {k}`" for k in item['keys'])
+          for year in sorted({t['season'] for t in ts}):
+              page=f'NFL_{year}'; group=[t for t in ts if t['season']==year]
+              browse['pages'][page]={'title':f'🇺🇸 NFL Historical — {year}','body':'\n'.join(f"`{t['id']}_{year}` — {t['name']}" for t in group)}
+              browse['aliases'][f'nfl {year}']=page
+              browse['aliases'][page.lower()]=page
+          browse['pages']['NFL_HIST']={'title':'🇺🇸 NFL Historical','body':'\n'.join(f'`!leagues NFL {y}`' for y in sorted({t['season'] for t in ts}))}
+          browse['aliases']['nfl historical']='NFL_HIST'
+          browse['aliases']['nfl_hist']='NFL_HIST'
+          save(ip,idx); save(bp,browse)
+          PY
+      - name: Commit indexes
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add catalogs/team_index.json catalogs/browse.json
+          git diff --cached --quiet || git commit -m "Register historical NFL teams"
+          git push
