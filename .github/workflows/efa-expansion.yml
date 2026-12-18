@@ -1,4 +1,4 @@
-name: Register EFA Teams
+name: Register EFA Teams V2
 
 on:
   workflow_dispatch:
@@ -22,7 +22,7 @@ jobs:
           CAT = "teams/international/efa.json"
           IDX = "catalogs/team_index.json"
           BRW = "catalogs/browse.json"
-          LOGO = "assets/logos/elf/london_guard.png"
+          LOGO = "assets/logos/elf/LG-IconMark-Red.png"
 
           def read(path):
               return json.loads(Path(path).read_text())
@@ -33,6 +33,8 @@ jobs:
               p.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
 
           assert Path(LOGO).is_file(), "London Guard logo missing"
+
+          print("London Guard logo found.")
 
           elf = read("teams/international/elf.json")
           index = read(IDX)
@@ -76,7 +78,12 @@ jobs:
 
           for code, name, country, year, status, values in rows:
               tid = f"EFA_{code}"
-              logo = BASE + LOGO if code == "LON" else source[code]["logo"]
+
+              if code == "LON":
+                  logo = BASE + LOGO
+              else:
+                  assert code in source, f"Missing ELF team: {code}"
+                  logo = source[code]["logo"]
 
               aliases = [
                   name,
@@ -119,7 +126,10 @@ jobs:
               if code == "LON":
                   team["expansion"] = True
 
+              assert all(10 <= v <= 200 for v in values)
               teams.append(team)
+
+              print("Prepared:", name, team["overall"])
 
           assert len(teams) == 7
 
@@ -142,10 +152,12 @@ jobs:
 
           for alias in list(index["lookup"]):
               entry = index["lookup"][alias]
+
               keys = [
                   k for k in entry["keys"]
                   if k in index["teams"]
               ]
+
               if not keys:
                   del index["lookup"][alias]
               else:
@@ -168,7 +180,8 @@ jobs:
                   alias = alias.strip().lower()
 
                   entry = index["lookup"].setdefault(
-                      alias, {"count": 0, "keys": [], "choices": ""}
+                      alias,
+                      {"count": 0, "keys": [], "choices": ""}
                   )
 
                   if key not in entry["keys"]:
@@ -176,6 +189,7 @@ jobs:
 
           for entry in index["lookup"].values():
               entry["count"] = len(entry["keys"])
+
               entry["choices"] = "\n".join(
                   '{} ({}, {}) — `!stats {}`'.format(
                       index["teams"][k]["name"],
@@ -189,8 +203,10 @@ jobs:
           def page(key, title, selected):
               body = "\n".join(
                   '`{}_{}` — {} | {} OVR'.format(
-                      t["id"], t["season"],
-                      t["name"], t["overall"]
+                      t["id"],
+                      t["season"],
+                      t["name"],
+                      t["overall"]
                   )
                   for t in selected
               )
@@ -213,27 +229,48 @@ jobs:
               )
           }
 
-          page("EFA_ALL", "EFA — All Teams", teams)
+          page(
+              "EFA_ALL",
+              "EFA — All Teams",
+              teams
+          )
 
-          page("EFA_ACTIVE", "EFA — Active Teams",
-               [t for t in teams if t["status"] == "active"])
+          page(
+              "EFA_ACTIVE",
+              "EFA — Active Teams",
+              [t for t in teams if t["status"] == "active"]
+          )
 
-          page("EFA_FORMER", "EFA — Former Teams",
-               [t for t in teams if t["status"] == "former"])
+          page(
+              "EFA_FORMER",
+              "EFA — Former Teams",
+              [t for t in teams if t["status"] == "former"]
+          )
 
-          page("EFA_EXPANSION", "EFA — Expansion Teams",
-               [t for t in teams if t.get("expansion")])
+          page(
+              "EFA_EXPANSION",
+              "EFA — Expansion Teams",
+              [t for t in teams if t.get("expansion")]
+          )
 
           for year in [2026, 2027]:
-              page(f"EFA_{year}", f"EFA — {year}",
-                   [t for t in teams if t["season"] == year])
+              page(
+                  f"EFA_{year}",
+                  f"EFA — {year}",
+                  [t for t in teams if t["season"] == year]
+              )
 
           browse["aliases"]["efa"] = "EFA"
+
           browse["aliases"]["european football alliance"] = "EFA"
 
           for suffix in [
-              "all", "active", "former",
-              "expansion", "2026", "2027"
+              "all",
+              "active",
+              "former",
+              "expansion",
+              "2026",
+              "2027"
           ]:
               browse["aliases"][f"efa {suffix}"] = f"EFA_{suffix.upper()}"
               browse["aliases"][f"efa_{suffix}"] = f"EFA_{suffix.upper()}"
@@ -243,9 +280,13 @@ jobs:
           save(BRW, browse)
 
           for t in teams:
-              print(t["name"], t["overall"], t["status"])
+              print(
+                  t["name"],
+                  t["overall"],
+                  t["status"]
+              )
 
-          print("Successfully registered 7 EFA teams.")
+          print("Successfully registered all 7 EFA teams.")
           PY
 
       - name: Commit EFA expansion
