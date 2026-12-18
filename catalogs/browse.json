@@ -198,7 +198,20 @@
     "ncaa_fbs_sunbelt": "NCAA_FBS_SUNBELT",
     "ncaa fbs": "NCAA_FBS",
     "fbs 2026": "NCAA_FBS",
-    "ncaa division i fbs": "NCAA_FBS"
+    "ncaa division i fbs": "NCAA_FBS",
+    "european football alliance": "EFA",
+    "efa all": "EFA_ALL",
+    "efa_all": "EFA_ALL",
+    "efa active": "EFA_ACTIVE",
+    "efa_active": "EFA_ACTIVE",
+    "efa former": "EFA_FORMER",
+    "efa_former": "EFA_FORMER",
+    "efa expansion": "EFA_EXPANSION",
+    "efa_expansion": "EFA_EXPANSION",
+    "efa 2026": "EFA_2026",
+    "efa_2026": "EFA_2026",
+    "efa 2027": "EFA_2027",
+    "efa_2027": "EFA_2027"
   },
   "pages": {
     "ALL": {
@@ -536,6 +549,34 @@
     "NCAA_FBS": {
       "title": "NCAA Division I FBS",
       "body": "**2026 — 138 Playable Teams**\n\n**Conferences**\n`!leagues FBS AAC` — 14 teams\n`!leagues FBS ACC` — 17 teams\n`!leagues FBS BIG12` — 16 teams\n`!leagues FBS BIGTEN` — 18 teams\n`!leagues FBS CUSA` — 10 teams\n`!leagues FBS INDEPENDENT` — 2 teams\n`!leagues FBS MAC` — 13 teams\n`!leagues FBS MWC` — 10 teams\n`!leagues FBS PAC12` — 8 teams\n`!leagues FBS SEC` — 16 teams\n`!leagues FBS SUNBELT` — 14 teams"
+    },
+    "EFA": {
+      "title": "European Football Alliance",
+      "body": "**7 Playable Teams**\n\n`!leagues EFA all`\n`!leagues EFA active`\n`!leagues EFA former`\n`!leagues EFA expansion`\n`!leagues EFA 2026`\n`!leagues EFA 2027`"
+    },
+    "EFA_ALL": {
+      "title": "EFA — All Teams",
+      "body": "`EFA_NOR_2026` — Nordic Storm | 104 OVR\n`EFA_MUN_2026` — Munich Ravens | 103 OVR\n`EFA_PAR_2026` — Paris Musketeers | 94 OVR\n`EFA_FRA_2026` — Frankfurt Galaxy | 91 OVR\n`EFA_RAI_2026` — Raiders Tirol | 87 OVR\n`EFA_LON_2027` — London Guard | 82 OVR\n`EFA_PRA_2026` — Prague Lions | 77 OVR"
+    },
+    "EFA_ACTIVE": {
+      "title": "EFA — Active Teams",
+      "body": "`EFA_MUN_2026` — Munich Ravens | 103 OVR\n`EFA_PAR_2026` — Paris Musketeers | 94 OVR\n`EFA_FRA_2026` — Frankfurt Galaxy | 91 OVR\n`EFA_RAI_2026` — Raiders Tirol | 87 OVR\n`EFA_LON_2027` — London Guard | 82 OVR\n`EFA_PRA_2026` — Prague Lions | 77 OVR"
+    },
+    "EFA_FORMER": {
+      "title": "EFA — Former Teams",
+      "body": "`EFA_NOR_2026` — Nordic Storm | 104 OVR"
+    },
+    "EFA_EXPANSION": {
+      "title": "EFA — Expansion Teams",
+      "body": "`EFA_LON_2027` — London Guard | 82 OVR"
+    },
+    "EFA_2026": {
+      "title": "EFA — 2026",
+      "body": "`EFA_NOR_2026` — Nordic Storm | 104 OVR\n`EFA_MUN_2026` — Munich Ravens | 103 OVR\n`EFA_PAR_2026` — Paris Musketeers | 94 OVR\n`EFA_FRA_2026` — Frankfurt Galaxy | 91 OVR\n`EFA_RAI_2026` — Raiders Tirol | 87 OVR\n`EFA_PRA_2026` — Prague Lions | 77 OVR"
+    },
+    "EFA_2027": {
+      "title": "EFA — 2027",
+      "body": "`EFA_LON_2027` — London Guard | 82 OVR"
     }
   }
 }
