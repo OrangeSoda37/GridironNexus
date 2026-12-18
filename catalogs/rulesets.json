@@ -1,6 +1,7 @@
+
 {
   "schema": 1,
-  "version": "1.0",
+  "version": "1.1",
   "rulesets": [
     {
       "id": "AMERICAN",
@@ -141,6 +142,77 @@
       "three_point_accuracy": 0,
       "conversion_mode": "kick_or_two",
       "overtime": "paired_drives"
+    },
+    {
+      "id": "CLASSIC",
+      "name": "Classic American Football",
+      "emoji": "🕰️",
+      "quarters": 4,
+      "quarter_minutes": 15,
+      "drives_min": 8,
+      "drives_max": 12,
+      "td_chance": 1300,
+      "fg_chance": 1200,
+      "fg_accuracy": 4500,
+      "turnover_chance": 1800,
+      "safety_chance": 100,
+      "rouge_chance": 0,
+      "pat_accuracy": 7500,
+      "two_point_accuracy": 0,
+      "three_point_accuracy": 0,
+      "passing_weight": 5,
+      "rushing_weight": 24,
+      "conversion_mode": "kick_only",
+      "overtime": "none"
+    },
+    {
+      "id": "CONTINENTAL",
+      "name": "Continental Shift",
+      "emoji": "🌎",
+      "quarters": 4,
+      "quarter_minutes": 15,
+      "drives_min": 11,
+      "drives_max": 15,
+      "td_chance": 2500,
+      "fg_chance": 2100,
+      "fg_accuracy": 8500,
+      "turnover_chance": 1200,
+      "safety_chance": 50,
+      "rouge_chance": 0,
+      "pat_accuracy": 9500,
+      "two_point_accuracy": 4800,
+      "three_point_accuracy": 0,
+      "conversion_mode": "quarter_based",
+      "overtime": "canadian",
+      "quarter_rules": [
+        "AMERICAN",
+        "AMERICAN",
+        "AMERICAN",
+        "CANADIAN"
+      ]
+    },
+    {
+      "id": "LONDON1863",
+      "name": "London FA 1863 Code",
+      "emoji": "⚽",
+      "quarters": 4,
+      "quarter_minutes": 15,
+      "drives_min": 10,
+      "drives_max": 16,
+      "td_chance": 0,
+      "fg_chance": 0,
+      "fg_accuracy": 0,
+      "turnover_chance": 0,
+      "safety_chance": 0,
+      "rouge_chance": 0,
+      "pat_accuracy": 0,
+      "two_point_accuracy": 0,
+      "three_point_accuracy": 0,
+      "goal_chance": 1800,
+      "goal_value": 1,
+      "conversion_mode": "none",
+      "overtime": "none",
+      "scoring_mode": "goals_only"
     }
   ],
   "league_defaults": {
