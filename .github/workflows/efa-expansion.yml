@@ -1,0 +1,259 @@
+name: Register EFA Teams
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Register EFA
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          BASE = "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/"
+          CAT = "teams/international/efa.json"
+          IDX = "catalogs/team_index.json"
+          BRW = "catalogs/browse.json"
+          LOGO = "assets/logos/elf/london_guard.png"
+
+          def read(path):
+              return json.loads(Path(path).read_text())
+
+          def save(path, data):
+              p = Path(path)
+              p.parent.mkdir(parents=True, exist_ok=True)
+              p.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+
+          assert Path(LOGO).is_file(), "London Guard logo missing"
+
+          elf = read("teams/international/elf.json")
+          index = read(IDX)
+          browse = read(BRW)
+
+          source = {t["code"]: t for t in elf["teams"]}
+
+          fields = [
+              "passing_offense",
+              "rushing_offense",
+              "passing_defense",
+              "rushing_defense",
+              "special_teams",
+              "discipline"
+          ]
+
+          rows = [
+              ("NOR", "Nordic Storm", "Denmark", 2026, "former",
+               [108, 106, 105, 104, 101, 100]),
+
+              ("MUN", "Munich Ravens", "Germany", 2026, "active",
+               [111, 103, 104, 103, 98, 99]),
+
+              ("PAR", "Paris Musketeers", "France", 2026, "active",
+               [100, 94, 96, 93, 90, 91]),
+
+              ("FRA", "Frankfurt Galaxy", "Germany", 2026, "active",
+               [96, 90, 92, 92, 87, 89]),
+
+              ("RAI", "Raiders Tirol", "Austria", 2026, "active",
+               [90, 89, 88, 87, 83, 85]),
+
+              ("LON", "London Guard", "United Kingdom", 2027, "active",
+               [84, 83, 81, 82, 80, 82]),
+
+              ("PRA", "Prague Lions", "Czechia", 2026, "active",
+               [79, 77, 78, 76, 75, 77])
+          ]
+
+          teams = []
+
+          for code, name, country, year, status, values in rows:
+              tid = f"EFA_{code}"
+              logo = BASE + LOGO if code == "LON" else source[code]["logo"]
+
+              aliases = [
+                  name,
+                  code,
+                  name.split()[-1],
+                  f"EFA {name}",
+                  f"EFA {code}",
+                  f"{name} {year}",
+                  f"EFA {name} {year}",
+                  f"{tid}_{year}"
+              ]
+
+              team = {
+                  "id": tid,
+                  "code": code,
+                  "name": name,
+                  "aliases": aliases,
+                  "league": "EFA",
+                  "country": country,
+                  "season": year,
+                  "conference": "",
+                  "division": "",
+                  "logo": logo,
+                  "logo_source": "user_supplied_image" if code == "LON" else "reused_elf_logo",
+                  "emoji_name": tid.lower(),
+                  "emoji_id": None,
+                  "stats": dict(zip(fields, values)),
+                  "overall": round(sum(values) / 6),
+                  "playable": True,
+                  "status": status,
+                  "rating_status": "estimated",
+                  "rating_version": "EFA_V1",
+                  "rating_basis": "EFA Balance V1: team strength and ELF-level balance",
+                  "default_ruleset": "AMERICAN"
+              }
+
+              if code == "NOR":
+                  team["historical_category"] = "former"
+
+              if code == "LON":
+                  team["expansion"] = True
+
+              teams.append(team)
+
+          assert len(teams) == 7
+
+          for rank, team in enumerate(
+              sorted(teams, key=lambda t: -t["overall"]), 1
+          ):
+              team["league_rank"] = rank
+
+          catalog = {
+              "schema": 1,
+              "league": "EFA",
+              "season": 2026,
+              "rating_version": "EFA_V1",
+              "teams": teams
+          }
+
+          for key in list(index["teams"]):
+              if index["teams"][key].get("league") == "EFA":
+                  del index["teams"][key]
+
+          for alias in list(index["lookup"]):
+              entry = index["lookup"][alias]
+              keys = [
+                  k for k in entry["keys"]
+                  if k in index["teams"]
+              ]
+              if not keys:
+                  del index["lookup"][alias]
+              else:
+                  entry["keys"] = keys
+
+          for pos, team in enumerate(teams):
+              key = f'{team["id"]}_{team["season"]}'
+
+              index["teams"][key] = {
+                  "file": CAT,
+                  "position": pos,
+                  "id": team["id"],
+                  "season": team["season"],
+                  "name": team["name"],
+                  "league": "EFA",
+                  "code": team["code"]
+              }
+
+              for alias in team["aliases"] + [key]:
+                  alias = alias.strip().lower()
+
+                  entry = index["lookup"].setdefault(
+                      alias, {"count": 0, "keys": [], "choices": ""}
+                  )
+
+                  if key not in entry["keys"]:
+                      entry["keys"].append(key)
+
+          for entry in index["lookup"].values():
+              entry["count"] = len(entry["keys"])
+              entry["choices"] = "\n".join(
+                  '{} ({}, {}) — `!stats {}`'.format(
+                      index["teams"][k]["name"],
+                      index["teams"][k]["league"],
+                      index["teams"][k]["season"],
+                      k
+                  )
+                  for k in entry["keys"]
+              )
+
+          def page(key, title, selected):
+              body = "\n".join(
+                  '`{}_{}` — {} | {} OVR'.format(
+                      t["id"], t["season"],
+                      t["name"], t["overall"]
+                  )
+                  for t in selected
+              )
+
+              browse["pages"][key] = {
+                  "title": title,
+                  "body": body or "No teams."
+              }
+
+          browse["pages"]["EFA"] = {
+              "title": "European Football Alliance",
+              "body": (
+                  "**7 Playable Teams**\n\n"
+                  "`!leagues EFA all`\n"
+                  "`!leagues EFA active`\n"
+                  "`!leagues EFA former`\n"
+                  "`!leagues EFA expansion`\n"
+                  "`!leagues EFA 2026`\n"
+                  "`!leagues EFA 2027`"
+              )
+          }
+
+          page("EFA_ALL", "EFA — All Teams", teams)
+
+          page("EFA_ACTIVE", "EFA — Active Teams",
+               [t for t in teams if t["status"] == "active"])
+
+          page("EFA_FORMER", "EFA — Former Teams",
+               [t for t in teams if t["status"] == "former"])
+
+          page("EFA_EXPANSION", "EFA — Expansion Teams",
+               [t for t in teams if t.get("expansion")])
+
+          for year in [2026, 2027]:
+              page(f"EFA_{year}", f"EFA — {year}",
+                   [t for t in teams if t["season"] == year])
+
+          browse["aliases"]["efa"] = "EFA"
+          browse["aliases"]["european football alliance"] = "EFA"
+
+          for suffix in [
+              "all", "active", "former",
+              "expansion", "2026", "2027"
+          ]:
+              browse["aliases"][f"efa {suffix}"] = f"EFA_{suffix.upper()}"
+              browse["aliases"][f"efa_{suffix}"] = f"EFA_{suffix.upper()}"
+
+          save(CAT, catalog)
+          save(IDX, index)
+          save(BRW, browse)
+
+          for t in teams:
+              print(t["name"], t["overall"], t["status"])
+
+          print("Successfully registered 7 EFA teams.")
+          PY
+
+      - name: Commit EFA expansion
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/international/efa.json
+          git add catalogs/team_index.json
+          git add catalogs/browse.json
+          git diff --cached --quiet || git commit -m "Register EFA teams and ratings"
+          git push
