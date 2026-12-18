@@ -1,0 +1,109 @@
+
+name: ELF Balance V2
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  balance:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update ELF ratings
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          path = Path("teams/international/elf.json")
+          catalog = json.loads(path.read_text())
+
+          targets = {
+              "VIK": 104,
+              "RHF": 103,
+              "STU": 102,
+              "NOR": 101,
+              "PAR": 98,
+              "MUN": 97,
+              "RAI": 95,
+              "FRA": 94,
+              "MAD": 94,
+              "WRO": 91,
+              "HAM": 88,
+              "BER": 85,
+              "PRA": 84,
+              "LEI": 81,
+              "HGU": 80,
+              "MIL": 79,
+              "CCE": 78,
+              "FEN": 76,
+              "HME": 75,
+              "IST": 74
+          }
+
+          fields = [
+              "passing_offense",
+              "rushing_offense",
+              "passing_defense",
+              "rushing_defense",
+              "special_teams",
+              "discipline"
+          ]
+
+          assert len(catalog["teams"]) == 20
+          assert {t["code"] for t in catalog["teams"]} == set(targets)
+
+          for team in catalog["teams"]:
+              target = targets[team["code"]]
+              stats = team["stats"]
+
+              old = sum(stats[f] for f in fields) / 6
+
+              if team.get("rating_version") != "ELF_V2":
+                  new = {
+                      f: round(stats[f] * target / old)
+                      for f in fields
+                  }
+
+                  difference = target * 6 - sum(new.values())
+
+                  for i in range(abs(difference)):
+                      field = fields[i % 6]
+                      new[field] += 1 if difference > 0 else -1
+
+                  assert all(10 <= v <= 200 for v in new.values())
+                  assert sum(new.values()) == target * 6
+
+                  team["stats"].update(new)
+
+              team["rating_status"] = "estimated"
+              team["rating_version"] = "ELF_V2"
+              team["rating_basis"] = (
+                  "ELF Balance V2: reduced cross-league strength "
+                  "while preserving individual team attributes"
+              )
+
+              actual = sum(team["stats"][f] for f in fields) / 6
+              assert actual == target
+
+              print(f"{team['name']}: {old:.1f} -> {actual:.1f}")
+
+          path.write_text(
+              json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
+          )
+
+          print("Successfully balanced all 20 ELF teams.")
+          PY
+
+      - name: Commit ELF Balance V2
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add teams/international/elf.json
+          git diff --cached --quiet || git commit -m "ELF Balance V2"
+          git push
