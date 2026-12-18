@@ -44,7 +44,12 @@
     "canadian football league historical": "CFL_HIST",
     "cfl defunct": "CFL_DEFUNCT",
     "cfl_defunct": "CFL_DEFUNCT",
-    "canadian football league defunct": "CFL_DEFUNCT"
+    "canadian football league defunct": "CFL_DEFUNCT",
+    "hungarian football league": "HFL",
+    "hfl historical": "HFL_HIST",
+    "hfl_historical": "HFL_HIST",
+    "hfl former": "HFL_HIST",
+    "hungarian football league historical": "HFL_HIST"
   },
   "pages": {
     "ALL": {
@@ -102,6 +107,14 @@
     "CFL_DEFUNCT": {
       "title": "🇨🇦 CFL — Defunct Teams",
       "body": "`BBA` — Birmingham Barracudas (1995) — `CFL_BBA_1995`\n`LVP` — Las Vegas Posse (1994) — `CFL_LVP_1994`\n`MMD` — Memphis Mad Dogs (1995) — `CFL_MMD_1995`\n`ORR` — Ottawa Rough Riders (1996) — `CFL_ORR_1996`\n`OTR` — Ottawa Renegades (2005) — `CFL_OTR_2005`\n`SAT` — San Antonio Texans (1995) — `CFL_SAT_1995`\n`SHP` — Shreveport Pirates (1995) — `CFL_SHP_1995`\n\nUse `!leagues CFL historical` for all former identities and historical seasons."
+    },
+    "HFL": {
+      "title": "🇭🇺 Hungarian Football League",
+      "body": "**2026 TEAMS**\n`BCW` — 🇭🇺 Csepel TC Cowbells\n`BTT` — 🇭🇺 Budapest Titans\n`BWO` — 🇭🇺 Budapest Wolves\n`GYS` — 🇭🇺 Győr Sharks\n`UPB` — 🇭🇺 Újpest Bulldogs\n`BBD` — 🇷🇸 Belgrade Blue Dragons\n\n**Total Teams: 6**\n\nUse `!leagues HFL historical` for all 16 historical entries."
+    },
+    "HFL_HIST": {
+      "title": "🇭🇺 HFL — Historical Teams",
+      "body": "**FORMER HFL PARTICIPANTS**\n`BHC` — 🇭🇺 Budapest Hurricanes (2013)\n`UBR` — 🇭🇺 Újbuda Rebels (2014)\n`NYT` — 🇭🇺 Nyíregyháza Tigers (2018)\n`BRM` — 🇸🇰 Bratislava Monarchs (2015)\n`MST` — 🇭🇺 Miskolc Steelers (2016)\n`EGH` — 🇭🇺 Eger Heroes (2017)\n`DUG` — 🇭🇺 Dunaújváros Gorillaz (2018)\n`BEG` — 🇭🇺 Budapest Eagles (2018)\n`FEN` — 🇭🇺 Fehérvár Enthroners (2022)\n`KYC` — 🇺🇦 Kyiv Capitals (2019)\n`BOB` — 🇭🇺 Borsod Bobcats (2023)\n`HKG` — 🇭🇺 Hódkertész Guardians (2023)\n`SZC` — 🇭🇺 Szombathely Crushers (2023)\n`TAM` — 🇭🇺 Tatabánya Mustangs (2023)\n`VSD` — 🇭🇺 VSD Rangers (2025)\n`DIS` — 🇭🇺 Diósd Saints (2025)\n\n**Total Teams: 16**\nRepresentative historical seasons. All are registered for `!sim`."
     }
   }
 }
