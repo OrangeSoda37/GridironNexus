@@ -1,0 +1,108 @@
+name: IAL Balance V2
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-ratings:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update IAL ratings
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          path = Path("teams/international/ial.json")
+          data = json.loads(path.read_text())
+
+          fields = [
+              "passing_offense",
+              "rushing_offense",
+              "passing_defense",
+              "rushing_defense",
+              "special_teams",
+              "discipline"
+          ]
+
+          ratings = {
+              "IAL_UG8": [96, 78, 90, 82, 80, 84],
+              "IAL_CIN": [99, 76, 86, 79, 83, 87],
+              "IAL_AZJ": [89, 74, 80, 78, 72, 75],
+              "IAL_PAB": [81, 66, 73, 69, 67, 70],
+              "IAL_LVR": [79, 62, 69, 65, 66, 67],
+
+              "IAL_EUR": [62, 46, 55, 49, 48, 52],
+              "IAL_GLA": [57, 48, 59, 53, 45, 50],
+              "IAL_STU": [56, 44, 50, 47, 44, 47],
+              "IAL_DUS": [53, 42, 48, 46, 42, 45],
+              "IAL_ENG": [48, 37, 43, 40, 37, 41],
+
+              "IAL_SAS": [60, 50, 58, 52, 54, 56],
+              "IAL_HAL": [60, 50, 58, 52, 54, 56],
+              "IAL_ZUR": [50, 40, 48, 42, 44, 46]
+          }
+
+          updated = set()
+
+          for team in data["teams"]:
+              tid = team["id"]
+
+              if team["season"] != 2026:
+                  continue
+
+              if tid not in ratings:
+                  continue
+
+              values = ratings[tid]
+
+              assert len(values) == 6
+              assert all(10 <= v <= 200 for v in values)
+              assert tid not in updated
+
+              team["stats"] = dict(zip(fields, values))
+
+              if team["franchise_status"] == "never_played":
+                  team["rating_status"] = "hypothetical"
+                  team["rating_basis"] = (
+                      "IAL Balance V2 hypothetical baseline"
+                  )
+              else:
+                  team["rating_status"] = "estimated"
+                  team["rating_basis"] = (
+                      "IAL Balance V2 league strength "
+                      "and relative team performance estimates"
+                  )
+
+              updated.add(tid)
+
+              print(
+                  team["name"],
+                  "OVR:",
+                  round(sum(values) / 6, 1)
+              )
+
+          assert updated == set(ratings), (
+              f"Missing teams: {set(ratings) - updated}"
+          )
+
+          path.write_text(
+              json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+          )
+
+          print("Successfully updated all 13 IAL teams.")
+          PY
+
+      - name: Commit ratings
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add teams/international/ial.json
+          git diff --cached --quiet || git commit -m "IAL Balance V2"
+          git push
