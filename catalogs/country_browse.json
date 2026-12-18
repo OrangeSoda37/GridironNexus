@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "aliases": {
+    "all": "ALL",
+    "usa": "USA",
+    "us": "USA",
+    "america": "USA",
+    "united states": "USA",
+    "united_states": "USA",
+    "canada": "CAN",
+    "can": "CAN",
+    "germany": "GER",
+    "ger": "GER",
+    "deutschland": "GER",
+    "hungary": "HUN",
+    "hun": "HUN",
+    "magyarország": "HUN"
+  },
+  "pages": {
+    "ALL": {
+      "title": "🌐 Available Countries",
+      "body": "🇺🇸 United States\n🇨🇦 Canada\n🇩🇪 Germany\n🇭🇺 Hungary\n\nUse `!teams [country]` to browse leagues."
+    },
+    "USA": {
+      "title": "🇺🇸 United States Football",
+      "body": "**MEN'S FOOTBALL**\n\n**🏈 Outdoor Football**\n`NFL` — National Football League\n`NCAA_FBS` — NCAA Division I FBS\n`UFL` — United Football League\n`USFL` — United States Football League\n\n**🏟️ Arena Football**\n`AAL` — American Arena League\n`AAL2` — American Arena League 2\n\n**🏟️ Indoor Football**\n`IFL` — Indoor Football League\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 7**\n\nUse `!leagues NFL` to browse teams."
+    },
+    "CAN": {
+      "title": "🇨🇦 Canadian Football",
+      "body": "**MEN'S FOOTBALL**\n\n**🏈 Canadian Football**\n`CFL` — Canadian Football League\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 1**\n\nUse `!leagues CFL` to browse teams."
+    },
+    "GER": {
+      "title": "🇩🇪 German Football",
+      "body": "**MEN'S FOOTBALL**\n\n**🏈 Outdoor Football**\n`GFL` — German Football League\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 1**\n\nUse `!leagues GFL` to browse teams."
+    },
+    "HUN": {
+      "title": "🇭🇺 Hungarian Football",
+      "body": "**MEN'S FOOTBALL**\n\n**🏈 Outdoor Football**\n`HFL` — Hungarian Football League\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 1**\n\nUse `!leagues HFL` to browse teams."
+    }
+  }
+}
