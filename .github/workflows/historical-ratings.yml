@@ -1,0 +1,156 @@
+name: Historical Team Ratings V1
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ratings:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update historical ratings
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          path = Path("teams/historical/nfl_historical.json")
+          data = json.loads(path.read_text())
+
+          # Historical winning percentages
+          records = {
+              "NFL_BBI_1924": 0.545,
+              "NFL_MUN_1920": 0.000,
+              "NFL_CPH_1920": 0.250,
+              "NFL_HAM_1920": 0.286,
+              "NFL_CTG_1920": 0.286,
+              "NFL_CLT_1920": 0.333,
+              "NFL_DHE_1920": 0.400,
+              "NFL_CAN_1920": 0.636,
+              "NFL_ROC_1920": 0.667,
+              "NFL_DAY_1920": 0.714,
+              "NFL_RII_1920": 0.750,
+              "NFL_ARI_1920": 0.750,
+              "NFL_BAA_1920": 0.900,
+              "NFL_DST_1920": 0.909,
+              "NFL_AKP_1920": 1.000,
+
+              "NFL_NBG_1921": 0.000,
+              "NFL_LBR_1921": 0.000,
+              "NFL_TON_1921": 0.000,
+              "NFL_DTG_1921": 0.167,
+              "NFL_MMA_1921": 0.250,
+              "NFL_CCT_1921": 0.250,
+              "NFL_CLI_1921": 0.375,
+              "NFL_ECG_1921": 0.600,
+              "NFL_CST_1921": 0.900,
+              "NFL_WSE_1921": 0.333,
+
+              "NFL_CHI_1922": 0.750,
+              "NFL_OOR_1922": 0.333,
+              "NFL_MIL_1922": 0.333,
+              "NFL_RLE_1922": 0.600,
+              "NFL_TOL_1922": 0.714,
+
+              "NFL_CLI_1923": 0.750,
+              "NFL_SLA_1923": 0.250,
+              "NFL_DUK_1923": 0.500,
+              "NFL_COT_1923": 0.600,
+
+              "NFL_KEN_1924": 0.000,
+              "NFL_KCB_1924": 0.222,
+              "NFL_FYJ_1924": 0.846,
+
+              "NFL_KCW_1925": 0.286,
+              "NFL_PSR_1925": 0.600,
+              "NFL_POT_1925": 0.833,
+              "NFL_NYG_1925": 0.727,
+              "NFL_DPA_1925": 0.727,
+
+              "NFL_LCO_1926": 0.000,
+              "NFL_RTO_1926": 0.200,
+              "NFL_AKI_1926": 0.200,
+              "NFL_BLI_1926": 0.273,
+              "NFL_HBL_1926": 0.333,
+              "NFL_BRA_1926": 0.667,
+              "NFL_DUE_1926": 0.545,
+              "NFL_LAB_1926": 0.667
+          }
+
+          # Era-specific rating model
+          def clamp(value):
+              return max(10, min(200, round(value)))
+
+          updated = set()
+
+          for team in data["teams"]:
+              key = f'{team["id"]}_{team["season"]}'
+
+              if key not in records:
+                  continue
+
+              pct = records[key]
+              year = int(team["season"])
+              era = year - 1920
+              strength = (pct - 0.5) * 2
+
+              team["stats"] = {
+                  "passing_offense": clamp(
+                      65 + era * 2 + strength * 22
+                  ),
+                  "rushing_offense": clamp(
+                      108 + era + strength * 38
+                  ),
+                  "passing_defense": clamp(
+                      88 + era + strength * 28
+                  ),
+                  "rushing_defense": clamp(
+                      105 + era + strength * 38
+                  ),
+                  "special_teams": clamp(
+                      85 + era + strength * 20
+                  ),
+                  "discipline": clamp(
+                      90 + strength * 22
+                  )
+              }
+
+              team["rating_status"] = "estimated"
+              team["rating_basis"] = (
+                  "V1 season-strength estimate using "
+                  "historical standings and era adjustments"
+              )
+
+              updated.add(key)
+              print("Updated:", key, team["stats"])
+
+          assert updated == set(records), (
+              "Missing teams: " + str(set(records) - updated)
+          )
+
+          path.write_text(
+              json.dumps(data, indent=2, ensure_ascii=False)
+              + "\n"
+          )
+
+          print("Teams updated:", len(updated))
+          PY
+
+      - name: Save ratings
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add teams/historical/nfl_historical.json
+
+          if git diff --cached --quiet; then
+            echo "No changes needed"
+          else
+            git commit -m "Update historical NFL ratings V1"
+            git push
+          fi
