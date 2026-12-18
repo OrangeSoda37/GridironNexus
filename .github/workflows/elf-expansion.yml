@@ -1,0 +1,226 @@
+
+name: Register ELF Teams
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Register ELF
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from urllib.parse import quote
+
+          ROOT = "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/"
+          LOGOS = "assets/logos/elf/"
+          CAT = "teams/international/elf.json"
+          IDX = "catalogs/team_index.json"
+          BRW = "catalogs/browse.json"
+
+          def read(p):
+              return json.loads(Path(p).read_text())
+
+          def save(p, d):
+              Path(p).parent.mkdir(parents=True, exist_ok=True)
+              Path(p).write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
+
+          index = read(IDX)
+          browse = read(BRW)
+
+          rows = [
+              ("BER", "Berlin Thunder", "Germany", 2025, "Berlin_Thunder_Logo(1).png", [116,109,113,110,108,110]),
+              ("CCE", "Cologne Centurions", "Germany", 2025, "Cologne_Centurions_(ELF)_Logo.svg.png", [105,101,99,102,100,103]),
+              ("FRA", "Frankfurt Galaxy", "Germany", 2025, "Frankfurt_Galaxy_(ELF)_Logo.png", [128,120,124,122,117,121]),
+              ("HAM", "Hamburg Sea Devils", "Germany", 2025, "Hamburg_OnBright.svg.png", [111,118,116,119,110,112]),
+              ("LEI", "Leipzig Kings", "Germany", 2023, "Leipzig_Kings_Logo.svg(1).png", [106,104,108,107,103,105]),
+              ("MUN", "Munich Ravens", "Germany", 2025, "Munich-Ravens-Color.png", [134,123,126,124,118,123]),
+              ("RHF", "Rhein Fire", "Germany", 2025, "Rhein_Fire_(ELF)_Logo.svg(1).png", [137,135,132,134,125,130]),
+              ("STU", "Stuttgart Surge", "Germany", 2025, "Stuttgart_Surge_Logo.png", [138,129,135,132,124,130]),
+              ("RAI", "Raiders Tirol", "Austria", 2025, "Swarco_Raiders_Tirol_Logo.svg(1).png", [126,123,124,125,117,122]),
+              ("VIK", "Vienna Vikings", "Austria", 2025, "Vienna_Vikings_Logo(1).png", [139,132,136,134,126,132]),
+              ("MAD", "Madrid Bravos", "Spain", 2025, "MAD-Logo-on-Dark-Kopie-128x128.png", [130,121,123,122,116,119]),
+              ("HGU", "Helvetic Guards", "Switzerland", 2023, "Helvetic_Guards_Logo.png", [104,103,105,106,101,104]),
+              ("HME", "Helvetic Mercenaries", "Switzerland", 2025, "6789504dce3ce93c24b39f78_helvetic.png", [99,96,98,100,96,98]),
+              ("WRO", "Wrocław Panthers", "Poland", 2025, "Wrocław_Panthers_Logo.svg(1).png", [122,119,117,120,113,116]),
+              ("IST", "Istanbul Rams", "Turkey", 2022, "Istanbul_Rams_Logo.svg.png", [96,99,94,98,95,97]),
+              ("MIL", "Milano Seamen", "Italy", 2024, "Milano_Seamen_Logo(1).png", [105,101,103,102,100,104]),
+              ("PAR", "Paris Musketeers", "France", 2025, "Paris_Musketeers_Logo.png", [132,125,128,127,120,124]),
+              ("PRA", "Prague Lions", "Czechia", 2025, "images(9).png", [111,108,112,110,106,109]),
+              ("NOR", "Nordic Storm", "Denmark", 2025, "Nordic_Storm_Logo(1).png", [136,130,132,129,123,127]),
+              ("FEN", "Fehérvár Enthroners", "Hungary", 2025, None, [100,98,101,103,98,101])
+          ]
+
+          fields = [
+              "passing_offense",
+              "rushing_offense",
+              "passing_defense",
+              "rushing_defense",
+              "special_teams",
+              "discipline"
+          ]
+
+          hfl = index["teams"]["HFL_FEN_2022"]
+          enthroners = read(hfl["file"])["teams"][hfl["position"]]
+          assert enthroners["id"] == "HFL_FEN"
+
+          catalog = read(CAT) if Path(CAT).exists() else {
+              "schema": 1,
+              "league": "ELF",
+              "season": 2025,
+              "teams": []
+          }
+
+          positions = {
+              f"{t['id']}_{t['season']}": p
+              for p, t in enumerate(catalog["teams"])
+          }
+
+          for code, name, country, year, filename, ratings in rows:
+              tid = f"ELF_{code}"
+              key = f"{tid}_{year}"
+
+              if filename:
+                  path = LOGOS + filename
+                  assert Path(path).is_file(), f"Missing logo: {path}"
+                  logo = ROOT + quote(path)
+              else:
+                  logo = enthroners["logo"]
+
+              assert len(ratings) == 6
+              assert all(10 <= x <= 200 for x in ratings)
+
+              aliases = [
+                  name,
+                  name.split()[-1],
+                  f"{name} {year}",
+                  f"ELF {name}",
+                  f"ELF {code}"
+              ]
+
+              if code == "FEN":
+                  aliases += ["Fehervar Enthroners", "ELF Enthroners"]
+
+              if code == "WRO":
+                  aliases += ["Wroclaw Panthers", "Wroclaw"]
+
+              team = {
+                  "id": tid,
+                  "code": code,
+                  "name": name,
+                  "aliases": aliases,
+                  "league": "ELF",
+                  "country": country,
+                  "season": year,
+                  "conference": "",
+                  "division": "",
+                  "logo": logo,
+                  "logo_source": "user_supplied_image" if filename else "existing_hfl_logo",
+                  "emoji_name": tid.lower(),
+                  "emoji_id": None,
+                  "stats": dict(zip(fields, ratings)),
+                  "playable": True,
+                  "status": "historical",
+                  "historical_category": "historical_season",
+                  "rating_status": "estimated",
+                  "rating_basis": "Provisional ELF gameplay ratings with league strength adjustment",
+                  "default_ruleset": "AMERICAN"
+              }
+
+              if key not in positions:
+                  positions[key] = len(catalog["teams"])
+                  catalog["teams"].append(team)
+
+              pos = positions[key]
+
+              index["teams"][key] = {
+                  "id": tid,
+                  "season": year,
+                  "name": name,
+                  "league": "ELF",
+                  "code": code,
+                  "file": CAT,
+                  "position": pos
+              }
+
+              for alias in set([key, tid, code, *aliases]):
+                  entry = index["lookup"].setdefault(alias.lower(), {"keys": []})
+
+                  if key not in entry["keys"]:
+                      entry["keys"].append(key)
+
+                  entry["count"] = len(entry["keys"])
+                  entry["choices"] = "\n".join(
+                      f"{index['teams'][k]['name']} "
+                      f"({index['teams'][k]['league']}, "
+                      f"{index['teams'][k]['season']}) "
+                      f"— `!stats {k}`"
+                      for k in entry["keys"]
+                  )
+
+          teams = catalog["teams"]
+
+          def page(pid, title, group, aliases):
+              browse["pages"][pid] = {
+                  "title": title,
+                  "body": "\n".join(
+                      f"`{t['id']}_{t['season']}` — {t['name']}"
+                      for t in group
+                  )
+              }
+
+              for alias in aliases + [pid.lower()]:
+                  browse["aliases"][alias] = pid
+
+          page("ELF_ALL", "ELF — All Teams", teams, ["elf all"])
+
+          for year in [2022, 2023, 2024, 2025]:
+              page(
+                  f"ELF_{year}",
+                  f"ELF — {year} Entries",
+                  [t for t in teams if t["season"] == year],
+                  [f"elf {year}"]
+              )
+
+          browse["pages"]["ELF"] = {
+              "title": "European League of Football",
+              "body": "\n".join([
+                  "**20 Playable Teams**",
+                  "",
+                  "`!leagues ELF all`",
+                  "`!leagues ELF 2025`",
+                  "`!leagues ELF 2024`",
+                  "`!leagues ELF 2023`",
+                  "`!leagues ELF 2022`"
+              ])
+          }
+
+          browse["aliases"]["elf"] = "ELF"
+          browse["aliases"]["european league of football"] = "ELF"
+
+          assert len(teams) == 20
+
+          save(CAT, catalog)
+          save(IDX, index)
+          save(BRW, browse)
+
+          print("Successfully registered 20 ELF teams.")
+          PY
+
+      - name: Commit ELF expansion
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add teams/international/elf.json
+          git add catalogs/team_index.json
+          git add catalogs/browse.json
+          git diff --cached --quiet || git commit -m "Register ELF teams"
+          git push
