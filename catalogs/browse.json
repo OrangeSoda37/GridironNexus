@@ -162,7 +162,43 @@
     "elf 2025": "ELF_2025",
     "elf_2025": "ELF_2025",
     "elf": "ELF",
-    "european league of football": "ELF"
+    "european league of football": "ELF",
+    "fbs aac": "NCAA_FBS_AAC",
+    "ncaa aac": "NCAA_FBS_AAC",
+    "ncaa_fbs_aac": "NCAA_FBS_AAC",
+    "fbs acc": "NCAA_FBS_ACC",
+    "ncaa acc": "NCAA_FBS_ACC",
+    "ncaa_fbs_acc": "NCAA_FBS_ACC",
+    "fbs big12": "NCAA_FBS_BIG12",
+    "ncaa big12": "NCAA_FBS_BIG12",
+    "ncaa_fbs_big12": "NCAA_FBS_BIG12",
+    "fbs bigten": "NCAA_FBS_BIGTEN",
+    "ncaa bigten": "NCAA_FBS_BIGTEN",
+    "ncaa_fbs_bigten": "NCAA_FBS_BIGTEN",
+    "fbs cusa": "NCAA_FBS_CUSA",
+    "ncaa cusa": "NCAA_FBS_CUSA",
+    "ncaa_fbs_cusa": "NCAA_FBS_CUSA",
+    "fbs independent": "NCAA_FBS_INDEPENDENT",
+    "ncaa independent": "NCAA_FBS_INDEPENDENT",
+    "ncaa_fbs_independent": "NCAA_FBS_INDEPENDENT",
+    "fbs mac": "NCAA_FBS_MAC",
+    "ncaa mac": "NCAA_FBS_MAC",
+    "ncaa_fbs_mac": "NCAA_FBS_MAC",
+    "fbs mwc": "NCAA_FBS_MWC",
+    "ncaa mwc": "NCAA_FBS_MWC",
+    "ncaa_fbs_mwc": "NCAA_FBS_MWC",
+    "fbs pac12": "NCAA_FBS_PAC12",
+    "ncaa pac12": "NCAA_FBS_PAC12",
+    "ncaa_fbs_pac12": "NCAA_FBS_PAC12",
+    "fbs sec": "NCAA_FBS_SEC",
+    "ncaa sec": "NCAA_FBS_SEC",
+    "ncaa_fbs_sec": "NCAA_FBS_SEC",
+    "fbs sunbelt": "NCAA_FBS_SUNBELT",
+    "ncaa sunbelt": "NCAA_FBS_SUNBELT",
+    "ncaa_fbs_sunbelt": "NCAA_FBS_SUNBELT",
+    "ncaa fbs": "NCAA_FBS",
+    "fbs 2026": "NCAA_FBS",
+    "ncaa division i fbs": "NCAA_FBS"
   },
   "pages": {
     "ALL": {
@@ -452,6 +488,54 @@
     "ELF": {
       "title": "European League of Football",
       "body": "**20 Playable Teams**\n\n`!leagues ELF all`\n`!leagues ELF 2025`\n`!leagues ELF 2024`\n`!leagues ELF 2023`\n`!leagues ELF 2022`"
+    },
+    "NCAA_FBS_AAC": {
+      "title": "NCAA FBS — AAC",
+      "body": "`NCAA_FBS_ARMY_2026` — Army Black Knights\n`NCAA_FBS_CLT_2026` — Charlotte 49ers\n`NCAA_FBS_ECU_2026` — East Carolina Pirates\n`NCAA_FBS_FAU_2026` — Florida Atlantic Owls\n`NCAA_FBS_MEM_2026` — Memphis Tigers\n`NCAA_FBS_NAVY_2026` — Navy Midshipmen\n`NCAA_FBS_UNT_2026` — North Texas Mean Green\n`NCAA_FBS_RICE_2026` — Rice Owls\n`NCAA_FBS_USF_2026` — South Florida Bulls\n`NCAA_FBS_TEM_2026` — Temple Owls\n`NCAA_FBS_TULN_2026` — Tulane Green Wave\n`NCAA_FBS_TLSA_2026` — Tulsa Golden Hurricane\n`NCAA_FBS_UAB_2026` — UAB Blazers\n`NCAA_FBS_UTSA_2026` — UTSA Roadrunners"
+    },
+    "NCAA_FBS_ACC": {
+      "title": "NCAA FBS — ACC",
+      "body": "`NCAA_FBS_BC_2026` — Boston College Eagles\n`NCAA_FBS_CAL_2026` — California Golden Bears\n`NCAA_FBS_CLEM_2026` — Clemson Tigers\n`NCAA_FBS_DUKE_2026` — Duke Blue Devils\n`NCAA_FBS_FSU_2026` — Florida State Seminoles\n`NCAA_FBS_GT_2026` — Georgia Tech Yellow Jackets\n`NCAA_FBS_LOU_2026` — Louisville Cardinals\n`NCAA_FBS_MIA_2026` — Miami Hurricanes\n`NCAA_FBS_NCSU_2026` — NC State Wolfpack\n`NCAA_FBS_UNC_2026` — North Carolina Tar Heels\n`NCAA_FBS_PITT_2026` — Pittsburgh Panthers\n`NCAA_FBS_SMU_2026` — SMU Mustangs\n`NCAA_FBS_STAN_2026` — Stanford Cardinal\n`NCAA_FBS_SYR_2026` — Syracuse Orange\n`NCAA_FBS_UVA_2026` — Virginia Cavaliers\n`NCAA_FBS_VT_2026` — Virginia Tech Hokies\n`NCAA_FBS_WAKE_2026` — Wake Forest Demon Deacons"
+    },
+    "NCAA_FBS_BIG12": {
+      "title": "NCAA FBS — BIG12",
+      "body": "`NCAA_FBS_ASU_2026` — Arizona State Sun Devils\n`NCAA_FBS_ARIZ_2026` — Arizona Wildcats\n`NCAA_FBS_BYU_2026` — BYU Cougars\n`NCAA_FBS_BAY_2026` — Baylor Bears\n`NCAA_FBS_CIN_2026` — Cincinnati Bearcats\n`NCAA_FBS_COLO_2026` — Colorado Buffaloes\n`NCAA_FBS_HOU_2026` — Houston Cougars\n`NCAA_FBS_ISU_2026` — Iowa State Cyclones\n`NCAA_FBS_KU_2026` — Kansas Jayhawks\n`NCAA_FBS_KSU_2026` — Kansas State Wildcats\n`NCAA_FBS_OKST_2026` — Oklahoma State Cowboys\n`NCAA_FBS_TCU_2026` — TCU Horned Frogs\n`NCAA_FBS_TTU_2026` — Texas Tech Red Raiders\n`NCAA_FBS_UCF_2026` — UCF Knights\n`NCAA_FBS_UTAH_2026` — Utah Utes\n`NCAA_FBS_WVU_2026` — West Virginia Mountaineers"
+    },
+    "NCAA_FBS_BIGTEN": {
+      "title": "NCAA FBS — BIGTEN",
+      "body": "`NCAA_FBS_ILL_2026` — Illinois Fighting Illini\n`NCAA_FBS_IU_2026` — Indiana Hoosiers\n`NCAA_FBS_IOWA_2026` — Iowa Hawkeyes\n`NCAA_FBS_MD_2026` — Maryland Terrapins\n`NCAA_FBS_MSU_2026` — Michigan State Spartans\n`NCAA_FBS_MICH_2026` — Michigan Wolverines\n`NCAA_FBS_MINN_2026` — Minnesota Golden Gophers\n`NCAA_FBS_NEB_2026` — Nebraska Cornhuskers\n`NCAA_FBS_NU_2026` — Northwestern Wildcats\n`NCAA_FBS_OSU_2026` — Ohio State Buckeyes\n`NCAA_FBS_ORE_2026` — Oregon Ducks\n`NCAA_FBS_PSU_2026` — Penn State Nittany Lions\n`NCAA_FBS_PUR_2026` — Purdue Boilermakers\n`NCAA_FBS_RUTG_2026` — Rutgers Scarlet Knights\n`NCAA_FBS_UCLA_2026` — UCLA Bruins\n`NCAA_FBS_USC_2026` — USC Trojans\n`NCAA_FBS_WASH_2026` — Washington Huskies\n`NCAA_FBS_WIS_2026` — Wisconsin Badgers"
+    },
+    "NCAA_FBS_CUSA": {
+      "title": "NCAA FBS — CUSA",
+      "body": "`NCAA_FBS_DEL_2026` — Delaware Blue Hens\n`NCAA_FBS_FIU_2026` — Florida International Panthers\n`NCAA_FBS_JXST_2026` — Jacksonville State Gamecocks\n`NCAA_FBS_KENN_2026` — Kennesaw State Owls\n`NCAA_FBS_LIB_2026` — Liberty Flames\n`NCAA_FBS_MTSU_2026` — Middle Tennessee Blue Raiders\n`NCAA_FBS_MOST_2026` — Missouri State Bears\n`NCAA_FBS_NMSU_2026` — New Mexico State Aggies\n`NCAA_FBS_SHSU_2026` — Sam Houston Bearkats\n`NCAA_FBS_WKU_2026` — Western Kentucky Hilltoppers"
+    },
+    "NCAA_FBS_INDEPENDENT": {
+      "title": "NCAA FBS — INDEPENDENT",
+      "body": "`NCAA_FBS_ND_2026` — Notre Dame Fighting Irish\n`NCAA_FBS_CONN_2026` — UConn Huskies"
+    },
+    "NCAA_FBS_MAC": {
+      "title": "NCAA FBS — MAC",
+      "body": "`NCAA_FBS_AKR_2026` — Akron Zips\n`NCAA_FBS_BALL_2026` — Ball State Cardinals\n`NCAA_FBS_BGSU_2026` — Bowling Green Falcons\n`NCAA_FBS_BUFF_2026` — Buffalo Bulls\n`NCAA_FBS_CMU_2026` — Central Michigan Chippewas\n`NCAA_FBS_EMU_2026` — Eastern Michigan Eagles\n`NCAA_FBS_KENT_2026` — Kent State Golden Flashes\n`NCAA_FBS_MASS_2026` — Massachusetts Minutemen\n`NCAA_FBS_MOH_2026` — Miami (OH) RedHawks\n`NCAA_FBS_OHIO_2026` — Ohio Bobcats\n`NCAA_FBS_SAC_2026` — Sacramento State Hornets\n`NCAA_FBS_TOL_2026` — Toledo Rockets\n`NCAA_FBS_WMU_2026` — Western Michigan Broncos"
+    },
+    "NCAA_FBS_MWC": {
+      "title": "NCAA FBS — MWC",
+      "body": "`NCAA_FBS_AFA_2026` — Air Force Falcons\n`NCAA_FBS_HAW_2026` — Hawai'i Rainbow Warriors\n`NCAA_FBS_NEV_2026` — Nevada Wolf Pack\n`NCAA_FBS_UNM_2026` — New Mexico Lobos\n`NCAA_FBS_NDSU_2026` — North Dakota State Bison\n`NCAA_FBS_NIU_2026` — Northern Illinois Huskies\n`NCAA_FBS_SJSU_2026` — San José State Spartans\n`NCAA_FBS_UNLV_2026` — UNLV Rebels\n`NCAA_FBS_UTEP_2026` — UTEP Miners\n`NCAA_FBS_WYO_2026` — Wyoming Cowboys"
+    },
+    "NCAA_FBS_PAC12": {
+      "title": "NCAA FBS — PAC12",
+      "body": "`NCAA_FBS_BOIS_2026` — Boise State Broncos\n`NCAA_FBS_CSU_2026` — Colorado State Rams\n`NCAA_FBS_FRES_2026` — Fresno State Bulldogs\n`NCAA_FBS_ORST_2026` — Oregon State Beavers\n`NCAA_FBS_SDSU_2026` — San Diego State Aztecs\n`NCAA_FBS_TXST_2026` — Texas State Bobcats\n`NCAA_FBS_USU_2026` — Utah State Aggies\n`NCAA_FBS_WSU_2026` — Washington State Cougars"
+    },
+    "NCAA_FBS_SEC": {
+      "title": "NCAA FBS — SEC",
+      "body": "`NCAA_FBS_ALA_2026` — Alabama Crimson Tide\n`NCAA_FBS_ARK_2026` — Arkansas Razorbacks\n`NCAA_FBS_AUB_2026` — Auburn Tigers\n`NCAA_FBS_FLA_2026` — Florida Gators\n`NCAA_FBS_UGA_2026` — Georgia Bulldogs\n`NCAA_FBS_UK_2026` — Kentucky Wildcats\n`NCAA_FBS_LSU_2026` — LSU Tigers\n`NCAA_FBS_MSST_2026` — Mississippi State Bulldogs\n`NCAA_FBS_MIZ_2026` — Missouri Tigers\n`NCAA_FBS_OU_2026` — Oklahoma Sooners\n`NCAA_FBS_MISS_2026` — Ole Miss Rebels\n`NCAA_FBS_SC_2026` — South Carolina Gamecocks\n`NCAA_FBS_TENN_2026` — Tennessee Volunteers\n`NCAA_FBS_TAM_2026` — Texas A&M Aggies\n`NCAA_FBS_TEX_2026` — Texas Longhorns\n`NCAA_FBS_VAN_2026` — Vanderbilt Commodores"
+    },
+    "NCAA_FBS_SUNBELT": {
+      "title": "NCAA FBS — SUNBELT",
+      "body": "`NCAA_FBS_APP_2026` — App State Mountaineers\n`NCAA_FBS_ARST_2026` — Arkansas State Red Wolves\n`NCAA_FBS_CCU_2026` — Coastal Carolina Chanticleers\n`NCAA_FBS_GASO_2026` — Georgia Southern Eagles\n`NCAA_FBS_GAST_2026` — Georgia State Panthers\n`NCAA_FBS_JMU_2026` — James Madison Dukes\n`NCAA_FBS_UL_2026` — Louisiana Ragin' Cajuns\n`NCAA_FBS_LT_2026` — Louisiana Tech Bulldogs\n`NCAA_FBS_MRSH_2026` — Marshall Thundering Herd\n`NCAA_FBS_ODU_2026` — Old Dominion Monarchs\n`NCAA_FBS_USA_2026` — South Alabama Jaguars\n`NCAA_FBS_USM_2026` — Southern Miss Golden Eagles\n`NCAA_FBS_TROY_2026` — Troy Trojans\n`NCAA_FBS_ULM_2026` — UL Monroe Warhawks"
+    },
+    "NCAA_FBS": {
+      "title": "NCAA Division I FBS",
+      "body": "**2026 — 138 Playable Teams**\n\n**Conferences**\n`!leagues FBS AAC` — 14 teams\n`!leagues FBS ACC` — 17 teams\n`!leagues FBS BIG12` — 16 teams\n`!leagues FBS BIGTEN` — 18 teams\n`!leagues FBS CUSA` — 10 teams\n`!leagues FBS INDEPENDENT` — 2 teams\n`!leagues FBS MAC` — 13 teams\n`!leagues FBS MWC` — 10 teams\n`!leagues FBS PAC12` — 8 teams\n`!leagues FBS SEC` — 16 teams\n`!leagues FBS SUNBELT` — 14 teams"
     }
   }
 }
