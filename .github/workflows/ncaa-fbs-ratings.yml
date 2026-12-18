@@ -1,4 +1,4 @@
-name: NCAA FBS Balance V1
+name: NCAA FBS Balance V1.1
 
 on:
   workflow_dispatch:
@@ -16,6 +16,7 @@ jobs:
         run: |
           python - <<'PY'
           import json
+          import re
           from pathlib import Path
           from urllib.request import Request, urlopen
 
@@ -44,6 +45,11 @@ jobs:
 
           records = {}
 
+          def norm(value):
+              return re.sub(
+                  r"[^a-z0-9]", "", str(value).lower()
+              )
+
           def walk(group):
               entries = group.get(
                   "standings", {}
@@ -51,19 +57,82 @@ jobs:
 
               for entry in entries:
                   eid = str(entry["team"]["id"])
-
-                  stats = {
-                      s["name"]: s.get("value")
-                      for s in entry.get("stats", [])
-                  }
+                  data = entry.get("stats", [])
 
                   if eid not in records:
-                      records[eid] = stats
+                      records[eid] = data
 
               for child in group.get("children", []):
                   walk(child)
 
           walk(standings)
+
+          def number(stats, names):
+              names = {norm(n) for n in names}
+
+              for s in stats:
+                  labels = {
+                      norm(s.get("name", "")),
+                      norm(s.get("abbreviation", "")),
+                      norm(s.get("displayName", "")),
+                      norm(s.get("shortDisplayName", ""))
+                  }
+
+                  if names & labels:
+                      for key in ["value", "displayValue"]:
+                          try:
+                              return float(s[key])
+                          except (KeyError, TypeError, ValueError):
+                              pass
+
+              return None
+
+          def record(stats):
+              w = number(stats, ["wins", "W"])
+              l = number(stats, ["losses", "loss", "L"])
+              t = number(stats, ["ties", "T"]) or 0
+
+              if w is not None and l is not None:
+                  return w, l, t
+
+              for s in stats:
+                  name = norm(s.get("name", ""))
+                  typ = norm(s.get("type", ""))
+
+                  if name not in [
+                      "overall", "overallrecord", "total"
+                  ] and typ != "total":
+                      continue
+
+                  for field in ["summary", "displayValue"]:
+                      value = str(s.get(field, ""))
+
+                      match = re.fullmatch(
+                          r"(\d+)-(\d+)(?:-(\d+))?",
+                          value.strip()
+                      )
+
+                      if match:
+                          return (
+                              int(match[1]),
+                              int(match[2]),
+                              int(match[3] or 0)
+                          )
+
+              games = number(
+                  stats,
+                  ["gamesPlayed", "games", "GP"]
+              )
+
+              if games is not None:
+                  if w is not None:
+                      return w, games - w - t, t
+                  if l is not None:
+                      return games - l - t, l, t
+
+              raise ValueError(
+                  f"Cannot read overall record: {stats}"
+              )
 
           fields = [
               "passing_offense",
@@ -74,7 +143,7 @@ jobs:
               "discipline"
           ]
 
-          conference_strength = {
+          conf_strength = {
               "SEC": 1.00,
               "BIGTEN": 1.00,
               "BIG12": 0.85,
@@ -88,132 +157,126 @@ jobs:
               "CUSA": 0.45
           }
 
-          def clamp(value, low, high):
-              return max(low, min(high, value))
-
-          def stat(data, names):
-              for name in names:
-                  value = data.get(name)
-
-                  if isinstance(value, (int, float)):
-                      return float(value)
-
-              raise ValueError(
-                  f"Missing required statistic: {names}"
-              )
+          def clamp(x, low, high):
+              return max(low, min(high, x))
 
           ranked = []
 
           for team in teams:
               eid = str(team["espn_id"])
-
-              assert eid in records, (
-                  f"No standings for {team['name']}"
-              )
+              assert eid in records, team["name"]
 
               data = records[eid]
 
-              wins = stat(data, ["wins"])
-              losses = stat(data, ["losses"])
-              ties = data.get("ties") or 0
+              print("Reading:", team["name"])
 
-              games = wins + losses + ties
+              w, l, t = record(data)
+              games = w + l + t
 
               assert games > 0, team["name"]
+              assert min(w, l, t) >= 0
 
-              pf = stat(data, ["pointsFor"])
-              pa = stat(data, ["pointsAgainst"])
+              ppg = number(data, [
+                  "avgPointsFor",
+                  "pointsForPerGame",
+                  "pointsPerGame"
+              ])
 
-              win_pct = (wins + ties * 0.5) / games
-              ppg = pf / games
-              papg = pa / games
-              margin = ppg - papg
+              papg = number(data, [
+                  "avgPointsAgainst",
+                  "pointsAgainstPerGame"
+              ])
 
-              margin_score = clamp(
-                  (margin + 35) / 70,
-                  0,
-                  1
+              if ppg is None:
+                  pf = number(data, [
+                      "pointsFor",
+                      "totalPointsFor",
+                      "PF"
+                  ])
+
+                  if pf is not None:
+                      ppg = pf / games
+
+              if papg is None:
+                  pa = number(data, [
+                      "pointsAgainst",
+                      "totalPointsAgainst",
+                      "PA"
+                  ])
+
+                  if pa is not None:
+                      papg = pa / games
+
+              assert ppg is not None, (
+                  f"Missing points scored: {team['name']} {data}"
               )
 
-              conf = conference_strength[
-                  team["conference"]
-              ]
+              assert papg is not None, (
+                  f"Missing points allowed: {team['name']} {data}"
+              )
+
+              win_pct = (w + t * 0.5) / games
+
+              margin_score = clamp(
+                  (ppg - papg + 35) / 70,
+                  0, 1
+              )
 
               strength = (
                   0.50 * win_pct
                   + 0.35 * margin_score
-                  + 0.15 * conf
+                  + 0.15 * conf_strength[team["conference"]]
               )
 
-              ranked.append({
-                  "team": team,
-                  "strength": strength,
-                  "wins": wins,
-                  "losses": losses,
-                  "ppg": ppg,
-                  "papg": papg
-              })
+              ranked.append(
+                  (strength, team, w, l, t, ppg, papg)
+              )
 
           ranked.sort(
-              key=lambda x: (
-                  -x["strength"],
-                  x["team"]["name"]
+              key=lambda row: (
+                  -row[0], row[1]["name"]
               )
           )
 
-          def target_ovr(rank):
-              bands = [
-                  (1, 6, 125, 120),
-                  (7, 25, 119, 115),
-                  (26, 50, 114, 108),
-                  (51, 85, 107, 100),
-                  (86, 115, 99, 92),
-                  (116, 138, 91, 85)
-              ]
+          bands = [
+              (1, 6, 125, 120, "S"),
+              (7, 25, 119, 115, "A"),
+              (26, 50, 114, 108, "B"),
+              (51, 85, 107, 100, "C"),
+              (86, 115, 99, 92, "D"),
+              (116, 138, 91, 85, "E")
+          ]
 
-              for start, end, high, low in bands:
+          def rating(rank):
+              for start, end, high, low, tier in bands:
                   if start <= rank <= end:
                       progress = (
-                          (rank - start)
-                          / (end - start)
+                          (rank - start) / (end - start)
                       )
 
-                      return round(
-                          high - progress * (high - low)
+                      return (
+                          round(high - progress * (high - low)),
+                          tier
                       )
 
               raise ValueError("Invalid rank")
 
-          def tier(ovr):
-              if ovr >= 120:
-                  return "S"
-              if ovr >= 115:
-                  return "A"
-              if ovr >= 108:
-                  return "B"
-              if ovr >= 100:
-                  return "C"
-              if ovr >= 92:
-                  return "D"
-              return "E"
-
           for rank, row in enumerate(ranked, 1):
-              team = row["team"]
-              target = target_ovr(rank)
+              strength, team, w, l, t, ppg, papg = row
+
+              target, tier = rating(rank)
 
               offense = clamp(
-                  round((row["ppg"] - 27) * 0.45),
-                  -10,
-                  10
+                  round((ppg - 27) * 0.45),
+                  -10, 10
               )
 
               defense = clamp(
-                  round((27 - row["papg"]) * 0.45),
-                  -10,
-                  10
+                  round((27 - papg) * 0.45),
+                  -10, 10
               )
 
-              ratings = [
+              values = [
                   target + offense,
                   target + offense + 2,
                   target + defense,
@@ -222,66 +285,53 @@ jobs:
                   target - 4
               ]
 
-              difference = target * 6 - sum(ratings)
+              diff = target * 6 - sum(values)
 
-              for i in range(abs(difference)):
-                  ratings[i % 6] += (
-                      1 if difference > 0 else -1
+              for i in range(abs(diff)):
+                  values[i % 6] += (
+                      1 if diff > 0 else -1
                   )
 
               assert all(
-                  10 <= x <= 200 for x in ratings
+                  10 <= x <= 200 for x in values
               )
 
-              assert sum(ratings) == target * 6
+              assert sum(values) == target * 6
 
-              team["stats"] = dict(
-                  zip(fields, ratings)
-              )
-
+              team["stats"] = dict(zip(fields, values))
               team["national_rank"] = rank
-              team["rating_tier"] = tier(target)
+              team["rating_tier"] = tier
               team["overall"] = target
-
               team["rating_status"] = "estimated"
               team["rating_version"] = "FBS_V1"
 
               team["rating_basis"] = (
-                  "2026 ESPN standings, winning percentage, "
+                  "2026 ESPN standings with win percentage, "
                   "scoring margin and conference adjustment"
               )
 
               team["season_record"] = {
-                  "wins": int(row["wins"]),
-                  "losses": int(row["losses"])
+                  "wins": int(w),
+                  "losses": int(l),
+                  "ties": int(t)
               }
 
-              team["points_per_game"] = round(
-                  row["ppg"], 2
-              )
-
-              team["points_allowed_per_game"] = round(
-                  row["papg"], 2
-              )
+              team["points_per_game"] = round(ppg, 2)
+              team["points_allowed_per_game"] = round(papg, 2)
 
               print(
-                  f"#{rank:03} "
-                  f"{team['name']} "
-                  f"OVR {target} "
-                  f"Tier {tier(target)}"
+                  f"#{rank:03} {team['name']} "
+                  f"OVR {target} Tier {tier}"
               )
 
-          assert len({
+          assert len(ranked) == 138
+
+          assert {
               t["national_rank"] for t in teams
-          }) == 138
+          } == set(range(1, 139))
 
-          assert min(
-              t["overall"] for t in teams
-          ) == 85
-
-          assert max(
-              t["overall"] for t in teams
-          ) == 125
+          assert min(t["overall"] for t in teams) == 85
+          assert max(t["overall"] for t in teams) == 125
 
           catalog["rating_version"] = "FBS_V1"
 
