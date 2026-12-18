@@ -1,0 +1,385 @@
+
+name: Expand Historical NFL Teams
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  expand:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Add and register historical teams
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from urllib.parse import quote
+
+          ROOT = "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/"
+          LOGOS = "assets/logos/nfl_historical/"
+
+          catalog_path = "teams/historical/nfl_historical.json"
+          index_path = "catalogs/team_index.json"
+          browse_path = "catalogs/browse.json"
+
+          def read(path):
+              return json.loads(Path(path).read_text())
+
+          def save(path, data):
+              Path(path).write_text(
+                  json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+              )
+
+          catalog = read(catalog_path)
+          index = read(index_path)
+          browse = read(browse_path)
+
+          original_count = len(catalog["teams"])
+
+          # League, code, team name, representative season,
+          # category, existing logo filename.
+
+          additions = [
+              ("NFL", "NYY", "New York Yankees", 1927, "defunct", ""),
+              ("NFL", "BOSB", "Boston Bulldogs", 1929, "defunct", ""),
+              ("NFL", "SIS", "Staten Island Stapletons", 1929, "defunct", ""),
+              ("NFL", "ORT", "Orange Tornadoes", 1929, "defunct", "Tornadoeslogo.gif"),
+              ("NFL", "NWT", "Newark Tornadoes", 1930, "relocated", "Tornadoeslogo.gif"),
+              ("NFL", "POR", "Portsmouth Spartans", 1930, "relocated", ""),
+              ("NFL", "BRD", "Brooklyn Dodgers", 1930, "defunct", ""),
+              ("NFL", "BOB", "Boston Braves", 1932, "rebranded", "boston_braves_1932.png"),
+              ("NFL", "BOR", "Boston Redskins", 1933, "rebranded", ""),
+              ("NFL", "PIR", "Pittsburgh Pirates", 1933, "rebranded", ""),
+              ("NFL", "CIR", "Cincinnati Reds", 1933, "defunct", ""),
+              ("NFL", "SLG", "St. Louis Gunners", 1934, "defunct", ""),
+              ("NFL", "WASR", "Washington Redskins", 1937, "rebranded", ""),
+              ("NFL", "CLR", "Cleveland Rams", 1937, "relocated", "Cleveland_Rams_logo.gif"),
+              ("NFL", "STG", "Steagles", 1943, "merged", ""),
+              ("NFL", "CPP", "Card-Pitt", 1944, "merged", "Card-Pitt_logo.png"),
+              ("NFL", "BRT", "Brooklyn Tigers", 1944, "rebranded", "BrooklynTigers45.png"),
+              ("NFL", "BOY", "Boston Yanks", 1944, "defunct", "BostonYanks48.gif"),
+              ("NFL", "YAN", "Yanks", 1945, "merged", ""),
+              ("NFL", "LAR", "Los Angeles Rams", 1946, "historical", ""),
+              ("NFL", "NYB", "New York Bulldogs", 1949, "rebranded", ""),
+              ("NFL", "NYK", "New York Yanks", 1950, "defunct", "900_Row-One-Brand_1950_new_york_yanks_art_row_1.jpg"),
+              ("NFL", "BAC", "Baltimore Colts", 1950, "defunct", ""),
+              ("NFL", "DAT", "Dallas Texans", 1952, "defunct", ""),
+              ("NFL", "BALC", "Baltimore Colts", 1961, "relocated", "Baltimore_Colts_logo_1961-1978.gif"),
+              ("NFL", "SLC", "St. Louis Cardinals", 1960, "relocated", "St_Louis_Cardinals_NFL_logo.svg.png"),
+              ("NFL", "BOP", "Boston Patriots", 1970, "rebranded", "2445_boston_patriots-primary-1989.png"),
+              ("NFL", "HOUO", "Houston Oilers", 1970, "relocated", ""),
+              ("NFL", "SDC", "San Diego Chargers", 1970, "relocated", "NFL_Chargers_logo.svg.png"),
+              ("NFL", "LARAI", "Los Angeles Raiders", 1982, "relocated", ""),
+              ("NFL", "PHXC", "Phoenix Cardinals", 1988, "rebranded", ""),
+              ("NFL", "SLR", "St. Louis Rams", 1995, "relocated", "NFL_Rams_logo.svg(1).png"),
+              ("NFL", "TEN", "Tennessee Oilers", 1997, "rebranded", "Tennesseeoilersinauguralpatch.png"),
+              ("NFL", "OAK", "Oakland Raiders", 2019, "relocated", ""),
+              ("NFL", "WFT", "Washington Football Team", 2020, "rebranded", ""),
+
+              # All-America Football Conference
+
+              ("AAFC", "BBD", "Brooklyn Dodgers", 1946, "defunct", "00-logo-AAFC-Football-Brooklyn-Dodgers.jpg"),
+              ("AAFC", "CBR", "Cleveland Browns", 1946, "historical", ""),
+              ("AAFC", "SFF", "San Francisco 49ers", 1946, "historical", ""),
+              ("AAFC", "NYA", "New York Yankees", 1946, "defunct", "NY_Yankees_Football_Logo.jpg"),
+              ("AAFC", "BUF", "Buffalo Bisons", 1946, "rebranded", ""),
+              ("AAFC", "CHI", "Chicago Rockets", 1946, "rebranded", ""),
+              ("AAFC", "LAD", "Los Angeles Dons", 1946, "defunct", ""),
+              ("AAFC", "MIA", "Miami Seahawks", 1946, "defunct", ""),
+              ("AAFC", "BAL", "Baltimore Colts", 1947, "defunct", ""),
+              ("AAFC", "BIB", "Buffalo Bills", 1947, "defunct", ""),
+              ("AAFC", "CHH", "Chicago Hornets", 1949, "defunct", ""),
+              ("AAFC", "NBY", "Brooklyn-New York Yankees", 1949, "merged", "NY_Yankees_Football_Logo.jpg"),
+
+              # American Football League
+
+              ("AFL", "BOP", "Boston Patriots", 1960, "historical", ""),
+              ("AFL", "BUF", "Buffalo Bills", 1960, "historical", ""),
+              ("AFL", "DAT", "Dallas Texans", 1960, "relocated", ""),
+              ("AFL", "DEN", "Denver Broncos", 1960, "historical", ""),
+              ("AFL", "HOU", "Houston Oilers", 1960, "historical", ""),
+              ("AFL", "LAC", "Los Angeles Chargers", 1960, "relocated", ""),
+              ("AFL", "NYT", "Titans of New York", 1960, "rebranded", ""),
+              ("AFL", "OAK", "Oakland Raiders", 1960, "historical", ""),
+              ("AFL", "SDC", "San Diego Chargers", 1961, "historical", "NFL_Chargers_logo.svg.png"),
+              ("AFL", "KCC", "Kansas City Chiefs", 1963, "historical", ""),
+              ("AFL", "NYJ", "New York Jets", 1963, "historical", ""),
+              ("AFL", "MIA", "Miami Dolphins", 1966, "historical", ""),
+              ("AFL", "CIN", "Cincinnati Bengals", 1968, "historical", ""),
+          ]
+
+          def era_stats(year):
+              if year <= 1932:
+                  values = [70, 110, 90, 105, 90, 95]
+              elif year <= 1949:
+                  values = [85, 115, 100, 110, 100, 100]
+              elif year <= 1969:
+                  values = [105, 125, 115, 120, 110, 110]
+              elif year <= 1989:
+                  values = [125, 135, 125, 135, 125, 120]
+              elif year <= 2009:
+                  values = [140, 140, 140, 140, 135, 135]
+              else:
+                  values = [150, 145, 150, 145, 145, 145]
+
+              return dict(zip([
+                  "passing_offense",
+                  "rushing_offense",
+                  "passing_defense",
+                  "rushing_defense",
+                  "special_teams",
+                  "discipline"
+              ], values))
+
+          existing = {
+              (t["league"], t["name"].lower(), t["season"])
+              for t in catalog["teams"]
+          }
+
+          existing_keys = {
+              f"{t['id']}_{t['season']}"
+              for t in catalog["teams"]
+          }
+
+          # Reuse the previously registered Dayton Triangles logo.
+
+          dayton = next(
+              (t for t in catalog["teams"]
+               if t["name"] == "Dayton Triangles"),
+              None
+          )
+
+          if dayton:
+              additions.append(
+                  ("NFL", "DAY", "Dayton Triangles", 1929,
+                   "historical", "")
+              )
+
+          added = 0
+          pending_logos = []
+
+          for league, code, name, year, category, filename in additions:
+
+              identity = (league, name.lower(), year)
+              team_id = f"{league}_{code}"
+              key = f"{team_id}_{year}"
+
+              if identity in existing:
+                  continue
+
+              if key in existing_keys:
+                  raise ValueError(f"Duplicate team key: {key}")
+
+              logo = "https://cdn.discordapp.com/embed/avatars/0.png"
+              logo_source = "temporary_placeholder"
+
+              if filename and Path(LOGOS + filename).is_file():
+                  logo = ROOT + LOGOS + quote(filename)
+                  logo_source = "user_supplied_image"
+
+              if name == "Dayton Triangles" and dayton:
+                  logo = dayton["logo"]
+                  logo_source = "existing_catalog_image"
+
+              if logo_source == "temporary_placeholder":
+                  pending_logos.append(key)
+
+              aliases = [
+                  name.replace(" ", "_"),
+                  f"{name} {year}",
+                  f"{league} {name}",
+                  f"{league} {name} {year}",
+                  f"{code} {year}"
+              ]
+
+              if name == "Steagles":
+                  aliases.extend([
+                      "Philadelphia Pittsburgh Steagles",
+                      "Phil-Pitt",
+                      "Philadelphia-Pittsburgh Steagles"
+                  ])
+
+              if name == "Card-Pitt":
+                  aliases.extend([
+                      "Card Pitt",
+                      "Chicago Pittsburgh",
+                      "Cardinals Steelers"
+                  ])
+
+              if name == "Yanks":
+                  aliases.append("Boston Brooklyn Yanks")
+
+              if name == "Titans of New York":
+                  aliases.append("New York Titans")
+
+              team = {
+                  "id": team_id,
+                  "code": code,
+                  "name": name,
+                  "aliases": aliases,
+                  "league": league,
+                  "country": "USA",
+                  "season": year,
+                  "conference": "",
+                  "division": "",
+                  "logo": logo,
+                  "logo_source": logo_source,
+                  "emoji_name": f"{league.lower()}_{code.lower()}_{year}",
+                  "emoji_id": None,
+                  "stats": era_stats(year),
+                  "playable": True,
+                  "rating_status": "provisional_gameplay_estimates_not_official_statistics",
+                  "rating_basis": "Temporary era baseline; not team-specific",
+                  "status": "historical",
+                  "historical_category": category
+              }
+
+              catalog["teams"].append(team)
+              existing.add(identity)
+              existing_keys.add(key)
+              added += 1
+
+          # Register every historical team without deleting
+          # existing modern teams or other leagues.
+
+          for pos, team in enumerate(catalog["teams"]):
+
+              key = f"{team['id']}_{team['season']}"
+
+              index["teams"][key] = {
+                  k: team[k]
+                  for k in ("id", "season", "name", "league", "code")
+              }
+
+              index["teams"][key].update(
+                  file=catalog_path,
+                  position=pos
+              )
+
+              aliases = set([
+                  key,
+                  team["id"],
+                  team["name"],
+                  team["code"],
+                  *team["aliases"]
+              ])
+
+              for alias in aliases:
+                  lookup = index["lookup"].setdefault(
+                      alias.lower(), {"keys": []}
+                  )
+
+                  if key not in lookup["keys"]:
+                      lookup["keys"].append(key)
+
+                  lookup["count"] = len(lookup["keys"])
+
+                  lookup["choices"] = "\n".join(
+                      f"{index['teams'][k]['name']} "
+                      f"({index['teams'][k]['league']}, "
+                      f"{index['teams'][k]['season']}) "
+                      f"— `!stats {k}`"
+                      for k in lookup["keys"]
+                  )
+
+          # Create separate league and season browse pages.
+
+          for league in ("NFL", "AAFC", "AFL"):
+
+              teams = [
+                  t for t in catalog["teams"]
+                  if t["league"] == league
+              ]
+
+              years = sorted({t["season"] for t in teams})
+
+              for year in years:
+                  page = f"{league}_{year}"
+
+                  group = [
+                      t for t in teams
+                      if t["season"] == year
+                  ]
+
+                  browse["pages"][page] = {
+                      "title": f"🇺🇸 {league} Historical — {year}",
+                      "body": "\n".join(
+                          f"`{t['id']}_{year}` — {t['name']}"
+                          for t in group
+                      )
+                  }
+
+                  browse["aliases"][f"{league.lower()} {year}"] = page
+                  browse["aliases"][page.lower()] = page
+
+              page = f"{league}_HIST"
+
+              browse["pages"][page] = {
+                  "title": f"🇺🇸 {league} Historical",
+                  "body": "\n".join(
+                      f"`!leagues {league} {year}`"
+                      for year in years
+                  )
+              }
+
+              browse["aliases"][f"{league.lower()} historical"] = page
+              browse["aliases"][page.lower()] = page
+
+              if league != "NFL":
+                  browse["aliases"][league.lower()] = page
+
+          # Create historical franchise category pages.
+
+          for category in (
+              "defunct", "relocated", "rebranded", "merged"
+          ):
+
+              group = [
+                  t for t in catalog["teams"]
+                  if t.get("historical_category") == category
+              ]
+
+              page = f"NFL_{category.upper()}"
+
+              browse["pages"][page] = {
+                  "title": f"🇺🇸 Historical — {category.title()} Teams",
+                  "body": "\n".join(
+                      f"`{t['id']}_{t['season']}` — {t['name']}"
+                      for t in group
+                  )
+              }
+
+              browse["aliases"][f"nfl {category}"] = page
+              browse["aliases"][page.lower()] = page
+
+          save(catalog_path, catalog)
+          save(index_path, index)
+          save(browse_path, browse)
+
+          print(f"Original teams: {original_count}")
+          print(f"New teams added: {added}")
+          print(f"Total historical teams: {len(catalog['teams'])}")
+          print(f"New teams with temporary logos: {len(pending_logos)}")
+
+          for key in pending_logos:
+              print(f"Pending logo: {key}")
+
+          PY
+
+      - name: Commit historical expansion
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+
+          git add teams/historical/nfl_historical.json
+          git add catalogs/team_index.json
+          git add catalogs/browse.json
+
+          git diff --cached --quiet || git commit -m "Expand historical NFL AAFC and AFL teams"
+          git push
