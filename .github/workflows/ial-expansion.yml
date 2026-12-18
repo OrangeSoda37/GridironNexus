@@ -1,0 +1,200 @@
+name: Register IAL Teams
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Register IAL 2026
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          ROOT = "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/"
+          LOGOS = "assets/logos/ial/"
+          CAT = "teams/international/ial.json"
+          IDX = "catalogs/team_index.json"
+          BRW = "catalogs/browse.json"
+
+          def read(p):
+              return json.loads(Path(p).read_text())
+
+          def save(p, d):
+              Path(p).parent.mkdir(parents=True, exist_ok=True)
+              Path(p).write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
+
+          index = read(IDX)
+          browse = read(BRW)
+
+          rows = [
+              ("UG8", "Utah Great 8's", "USA", "active", [112,98,108,105,102,108], ["Utah", "Great 8s", "Utah Great 8s"]),
+              ("PAB", "Pennsylvania Benjamins", "USA", "active", [118,103,112,108,105,110], ["Pennsylvania", "Benjamins"]),
+              ("AZJ", "Arizona Juggernauts", "USA", "active", [115,105,110,112,103,107], ["Arizona", "Juggernauts"]),
+              ("EUR", "Euro Stars", "Europe", "active", [108,96,104,101,99,102], ["European Stars", "Eurostars"]),
+              ("ENG", "England Eruptors", "UK", "defunct", [101,92,98,96,94,97], ["England", "Eruptors"]),
+              ("GLA", "Glasgow Tartans", "UK", "defunct", [98,94,96,99,93,96], ["Glasgow", "Tartans"]),
+              ("STU", "Stuttgart Stallions", "Germany", "defunct", [105,99,102,104,97,100], ["Stuttgart", "Stallions"]),
+              ("DUS", "Düsseldorf Warriors", "Germany", "defunct", [103,97,101,103,96,99], ["Dusseldorf Warriors", "Dusseldorf", "Düsseldorf"]),
+              ("CIN", "Cincinnati Slingers", "USA", "defunct", [106,96,101,99,97,98], ["Cincinnati", "Slingers"]),
+              ("LVR", "Las Vegas Rockers", "USA", "defunct", [104,95,100,98,96,97], ["Las Vegas", "Rockers"]),
+              ("ZUR", "Zürich Ibexx", "Switzerland", "never_played", [100,95,100,95,95,95], ["Zurich Ibexx", "Zurich", "Ibexx"]),
+              ("SAS", "Saskatoon Krushers", "Canada", "never_played", [100,95,100,95,95,95], ["Saskatoon", "Krushers"]),
+              ("HAL", "Halifax Highlanders", "Canada", "never_played", [100,95,100,95,95,95], ["Halifax", "Highlanders"]),
+          ]
+
+          fields = [
+              "passing_offense",
+              "rushing_offense",
+              "passing_defense",
+              "rushing_defense",
+              "special_teams",
+              "discipline"
+          ]
+
+          catalog = read(CAT) if Path(CAT).exists() else {
+              "schema": 1,
+              "league": "IAL",
+              "season": 2026,
+              "teams": []
+          }
+
+          positions = {
+              f"{t['id']}_{t['season']}": p
+              for p, t in enumerate(catalog["teams"])
+          }
+
+          for code, name, country, status, ratings, aliases in rows:
+              tid = f"IAL_{code}"
+              key = f"{tid}_2026"
+              logo = LOGOS + tid.lower() + ".png"
+
+              assert Path(logo).is_file(), f"Missing logo: {logo}"
+              assert all(10 <= x <= 200 for x in ratings)
+
+              team = {
+                  "id": tid,
+                  "code": code,
+                  "name": name,
+                  "aliases": aliases + [name + " 2026", "IAL " + name],
+                  "league": "IAL",
+                  "country": country,
+                  "season": 2026,
+                  "conference": "",
+                  "division": "",
+                  "logo": ROOT + logo,
+                  "logo_source": "user_supplied_image",
+                  "emoji_name": tid.lower(),
+                  "emoji_id": None,
+                  "stats": dict(zip(fields, ratings)),
+                  "playable": True,
+                  "status": "active" if status == "active" else "historical",
+                  "franchise_status": status,
+                  "historical_category": "" if status == "active" else status,
+                  "rating_status": "hypothetical" if status == "never_played" else "estimated",
+                  "rating_basis": "Provisional IAL gameplay baseline; not verified season statistics"
+              }
+
+              if key not in positions:
+                  positions[key] = len(catalog["teams"])
+                  catalog["teams"].append(team)
+
+              pos = positions[key]
+              team = catalog["teams"][pos]
+
+              index["teams"][key] = {
+                  "id": tid,
+                  "season": 2026,
+                  "name": name,
+                  "league": "IAL",
+                  "code": code,
+                  "file": CAT,
+                  "position": pos
+              }
+
+              for alias in set([key, tid, code, name, *team["aliases"]]):
+                  entry = index["lookup"].setdefault(alias.lower(), {"keys": []})
+
+                  if key not in entry["keys"]:
+                      entry["keys"].append(key)
+
+                  entry["count"] = len(entry["keys"])
+                  entry["choices"] = "\n".join(
+                      f"{index['teams'][k]['name']} "
+                      f"({index['teams'][k]['league']}, "
+                      f"{index['teams'][k]['season']}) "
+                      f"— `!stats {k}`"
+                      for k in entry["keys"]
+                  )
+
+          teams = [
+              t for t in catalog["teams"]
+              if t["season"] == 2026
+          ]
+
+          def page(pid, title, group, aliases):
+              browse["pages"][pid] = {
+                  "title": title,
+                  "body": "\n".join(
+                      f"`{t['id']}_{t['season']}` — {t['name']}"
+                      for t in group
+                  )
+              }
+
+              for alias in aliases + [pid.lower()]:
+                  browse["aliases"][alias] = pid
+
+          page("IAL_2026", "IAL — 2026 Teams", teams, ["ial 2026"])
+
+          page("IAL_ACTIVE", "IAL — Active Teams",
+               [t for t in teams if t["franchise_status"] == "active"],
+               ["ial active"])
+
+          page("IAL_DEFUNCT", "IAL — Defunct Teams",
+               [t for t in teams if t["franchise_status"] == "defunct"],
+               ["ial defunct"])
+
+          page("IAL_NEVER_PLAYED", "IAL — Never Played",
+               [t for t in teams if t["franchise_status"] == "never_played"],
+               ["ial never played"])
+
+          browse["pages"]["IAL"] = {
+              "title": "International Arena League",
+              "body": "\n".join([
+                  "2026 — 13 franchises",
+                  "",
+                  "`!leagues IAL 2026`",
+                  "`!leagues IAL active`",
+                  "`!leagues IAL defunct`",
+                  "`!leagues IAL never played`"
+              ])
+          }
+
+          browse["aliases"]["ial"] = "IAL"
+          browse["aliases"]["international arena league"] = "IAL"
+
+          assert len(teams) == 13
+
+          save(CAT, catalog)
+          save(IDX, index)
+          save(BRW, browse)
+
+          print("Successfully registered 13 IAL teams.")
+          PY
+
+      - name: Commit IAL expansion
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add teams/international/ial.json
+          git add catalogs/team_index.json
+          git add catalogs/browse.json
+          git diff --cached --quiet || git commit -m "Register IAL 2026 teams"
+          git push
