@@ -38,7 +38,13 @@
     "united football league": "UFL",
     "ufl historical": "UFL_HIST",
     "ufl defunct": "UFL_DEFUNCT",
-    "ufl former": "UFL_HIST"
+    "ufl former": "UFL_HIST",
+    "cfl historical": "CFL_HIST",
+    "cfl_historical": "CFL_HIST",
+    "canadian football league historical": "CFL_HIST",
+    "cfl defunct": "CFL_DEFUNCT",
+    "cfl_defunct": "CFL_DEFUNCT",
+    "canadian football league defunct": "CFL_DEFUNCT"
   },
   "pages": {
     "ALL": {
@@ -75,7 +81,7 @@
     },
     "CFL": {
       "title": "🇨🇦 Canadian Football League",
-      "body": "**EAST DIVISION**\n`HAM` — Hamilton Tiger-Cats\n`MTL` — Montreal Alouettes\n`OTT` — Ottawa Redblacks\n`TOR` — Toronto Argonauts\n\n**WEST DIVISION**\n`BCL` — BC Lions\n`CGY` — Calgary Stampeders\n`EDM` — Edmonton Elks\n`SSK` — Saskatchewan Roughriders\n`WPG` — Winnipeg Blue Bombers\n\n**Total Teams: 9**"
+      "body": "**EAST DIVISION**\n`HAM` — Hamilton Tiger-Cats\n`MTL` — Montreal Alouettes\n`OTT` — Ottawa Redblacks\n`TOR` — Toronto Argonauts\n\n**WEST DIVISION**\n`BCL` — BC Lions\n`CGY` — Calgary Stampeders\n`EDM` — Edmonton Elks\n`SSK` — Saskatchewan Roughriders\n`WPG` — Winnipeg Blue Bombers\n\n**Total Teams: 9**\n\nUse `!leagues CFL historical` for 11 historical entries."
     },
     "UFL": {
       "title": "🏈 United Football League",
@@ -88,6 +94,14 @@
     "UFL_DEFUNCT": {
       "title": "🏈 UFL — Discontinued Teams",
       "body": "`BIR` — Birmingham Stallions\n`HOU` — Houston Gamblers\n`MEM` — Memphis Showboats\n`MCH` — Michigan Panthers\n`SAB` — San Antonio Brahmas\n\nUse `!leagues UFL historical` to include rebranded identities."
+    },
+    "CFL_HIST": {
+      "title": "🇨🇦 CFL — Historical Teams",
+      "body": "**DEFUNCT TEAMS**\n`BBA` — Birmingham Barracudas (1995) — `CFL_BBA_1995`\n`LVP` — Las Vegas Posse (1994) — `CFL_LVP_1994`\n`MMD` — Memphis Mad Dogs (1995) — `CFL_MMD_1995`\n`ORR` — Ottawa Rough Riders (1996) — `CFL_ORR_1996`\n`OTR` — Ottawa Renegades (2005) — `CFL_OTR_2005`\n`SAT` — San Antonio Texans (1995) — `CFL_SAT_1995`\n`SHP` — Shreveport Pirates (1995) — `CFL_SHP_1995`\n\n**RELOCATED IDENTITIES**\n`BTS` — Baltimore Stallions (1995) — `CFL_BTS_1995`\n`SGM` — Sacramento Gold Miners (1994) — `CFL_SGM_1994`\n\n**REBRANDED IDENTITIES**\n`MTC` — Montreal Concordes (1985) — `CFL_MTC_1985`\n\n**HISTORICAL SEASON**\n`MTL` — Montreal Alouettes (1977) — `CFL_MTL_1977`\n\n**Total Teams: 11**\nAll remain playable in `!sim`."
+    },
+    "CFL_DEFUNCT": {
+      "title": "🇨🇦 CFL — Defunct Teams",
+      "body": "`BBA` — Birmingham Barracudas (1995) — `CFL_BBA_1995`\n`LVP` — Las Vegas Posse (1994) — `CFL_LVP_1994`\n`MMD` — Memphis Mad Dogs (1995) — `CFL_MMD_1995`\n`ORR` — Ottawa Rough Riders (1996) — `CFL_ORR_1996`\n`OTR` — Ottawa Renegades (2005) — `CFL_OTR_2005`\n`SAT` — San Antonio Texans (1995) — `CFL_SAT_1995`\n`SHP` — Shreveport Pirates (1995) — `CFL_SHP_1995`\n\nUse `!leagues CFL historical` for all former identities and historical seasons."
     }
   }
 }
