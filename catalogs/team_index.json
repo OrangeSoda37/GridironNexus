@@ -569,11 +569,12 @@
       "choices": "Baltimore Ravens (NFL, 2026) — `!stats NFL_BAL_2026`"
     },
     "bal": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_BAL_2026"
+        "NFL_BAL_2026",
+        "AAFC_BAL_1947"
       ],
-      "choices": "Baltimore Ravens (NFL, 2026) — `!stats NFL_BAL_2026`"
+      "choices": "Baltimore Ravens (NFL, 2026) — `!stats NFL_BAL_2026`\nBaltimore Colts (AAFC, 1947) — `!stats AAFC_BAL_1947`"
     },
     "baltimore ravens": {
       "count": 1,
@@ -604,25 +605,31 @@
       "choices": "Buffalo Bills (NFL, 2026) — `!stats NFL_BUF_2026`"
     },
     "buf": {
-      "count": 1,
+      "count": 3,
       "keys": [
-        "NFL_BUF_2026"
+        "NFL_BUF_2026",
+        "AAFC_BUF_1946",
+        "AFL_BUF_1960"
       ],
-      "choices": "Buffalo Bills (NFL, 2026) — `!stats NFL_BUF_2026`"
+      "choices": "Buffalo Bills (NFL, 2026) — `!stats NFL_BUF_2026`\nBuffalo Bisons (AAFC, 1946) — `!stats AAFC_BUF_1946`\nBuffalo Bills (AFL, 1960) — `!stats AFL_BUF_1960`"
     },
     "buffalo bills": {
-      "count": 1,
+      "count": 3,
       "keys": [
-        "NFL_BUF_2026"
+        "NFL_BUF_2026",
+        "AAFC_BIB_1947",
+        "AFL_BUF_1960"
       ],
-      "choices": "Buffalo Bills (NFL, 2026) — `!stats NFL_BUF_2026`"
+      "choices": "Buffalo Bills (NFL, 2026) — `!stats NFL_BUF_2026`\nBuffalo Bills (AAFC, 1947) — `!stats AAFC_BIB_1947`\nBuffalo Bills (AFL, 1960) — `!stats AFL_BUF_1960`"
     },
     "buffalo_bills": {
-      "count": 1,
+      "count": 3,
       "keys": [
-        "NFL_BUF_2026"
+        "NFL_BUF_2026",
+        "AAFC_BIB_1947",
+        "AFL_BUF_1960"
       ],
-      "choices": "Buffalo Bills (NFL, 2026) — `!stats NFL_BUF_2026`"
+      "choices": "Buffalo Bills (NFL, 2026) — `!stats NFL_BUF_2026`\nBuffalo Bills (AAFC, 1947) — `!stats AAFC_BIB_1947`\nBuffalo Bills (AFL, 1960) — `!stats AFL_BUF_1960`"
     },
     "nfl_car_2026": {
       "count": 1,
@@ -675,12 +682,13 @@
       "choices": "Chicago Bears (NFL, 2026) — `!stats NFL_CHI_2026`\nChicago Bears (NFL, 1922) — `!stats NFL_CHI_1922`"
     },
     "chi": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NFL_CHI_2026",
-        "NFL_CHI_1922"
+        "NFL_CHI_1922",
+        "AAFC_CHI_1946"
       ],
-      "choices": "Chicago Bears (NFL, 2026) — `!stats NFL_CHI_2026`\nChicago Bears (NFL, 1922) — `!stats NFL_CHI_1922`"
+      "choices": "Chicago Bears (NFL, 2026) — `!stats NFL_CHI_2026`\nChicago Bears (NFL, 1922) — `!stats NFL_CHI_1922`\nChicago Rockets (AAFC, 1946) — `!stats AAFC_CHI_1946`"
     },
     "chicago bears": {
       "count": 2,
@@ -713,25 +721,28 @@
       "choices": "Cincinnati Bengals (NFL, 2026) — `!stats NFL_CIN_2026`"
     },
     "cin": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_CIN_2026"
+        "NFL_CIN_2026",
+        "AFL_CIN_1968"
       ],
-      "choices": "Cincinnati Bengals (NFL, 2026) — `!stats NFL_CIN_2026`"
+      "choices": "Cincinnati Bengals (NFL, 2026) — `!stats NFL_CIN_2026`\nCincinnati Bengals (AFL, 1968) — `!stats AFL_CIN_1968`"
     },
     "cincinnati bengals": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_CIN_2026"
+        "NFL_CIN_2026",
+        "AFL_CIN_1968"
       ],
-      "choices": "Cincinnati Bengals (NFL, 2026) — `!stats NFL_CIN_2026`"
+      "choices": "Cincinnati Bengals (NFL, 2026) — `!stats NFL_CIN_2026`\nCincinnati Bengals (AFL, 1968) — `!stats AFL_CIN_1968`"
     },
     "cincinnati_bengals": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_CIN_2026"
+        "NFL_CIN_2026",
+        "AFL_CIN_1968"
       ],
-      "choices": "Cincinnati Bengals (NFL, 2026) — `!stats NFL_CIN_2026`"
+      "choices": "Cincinnati Bengals (NFL, 2026) — `!stats NFL_CIN_2026`\nCincinnati Bengals (AFL, 1968) — `!stats AFL_CIN_1968`"
     },
     "nfl_cle_2026": {
       "count": 1,
@@ -755,18 +766,20 @@
       "choices": "Cleveland Browns (NFL, 2026) — `!stats NFL_CLE_2026`"
     },
     "cleveland browns": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_CLE_2026"
+        "NFL_CLE_2026",
+        "AAFC_CBR_1946"
       ],
-      "choices": "Cleveland Browns (NFL, 2026) — `!stats NFL_CLE_2026`"
+      "choices": "Cleveland Browns (NFL, 2026) — `!stats NFL_CLE_2026`\nCleveland Browns (AAFC, 1946) — `!stats AAFC_CBR_1946`"
     },
     "cleveland_browns": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_CLE_2026"
+        "NFL_CLE_2026",
+        "AAFC_CBR_1946"
       ],
-      "choices": "Cleveland Browns (NFL, 2026) — `!stats NFL_CLE_2026`"
+      "choices": "Cleveland Browns (NFL, 2026) — `!stats NFL_CLE_2026`\nCleveland Browns (AAFC, 1946) — `!stats AAFC_CBR_1946`"
     },
     "nfl_dal_2026": {
       "count": 1,
@@ -819,25 +832,28 @@
       "choices": "Denver Broncos (NFL, 2026) — `!stats NFL_DEN_2026`"
     },
     "den": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_DEN_2026"
+        "NFL_DEN_2026",
+        "AFL_DEN_1960"
       ],
-      "choices": "Denver Broncos (NFL, 2026) — `!stats NFL_DEN_2026`"
+      "choices": "Denver Broncos (NFL, 2026) — `!stats NFL_DEN_2026`\nDenver Broncos (AFL, 1960) — `!stats AFL_DEN_1960`"
     },
     "denver broncos": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_DEN_2026"
+        "NFL_DEN_2026",
+        "AFL_DEN_1960"
       ],
-      "choices": "Denver Broncos (NFL, 2026) — `!stats NFL_DEN_2026`"
+      "choices": "Denver Broncos (NFL, 2026) — `!stats NFL_DEN_2026`\nDenver Broncos (AFL, 1960) — `!stats AFL_DEN_1960`"
     },
     "denver_broncos": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_DEN_2026"
+        "NFL_DEN_2026",
+        "AFL_DEN_1960"
       ],
-      "choices": "Denver Broncos (NFL, 2026) — `!stats NFL_DEN_2026`"
+      "choices": "Denver Broncos (NFL, 2026) — `!stats NFL_DEN_2026`\nDenver Broncos (AFL, 1960) — `!stats AFL_DEN_1960`"
     },
     "nfl_det_2026": {
       "count": 1,
@@ -931,12 +947,13 @@
       "choices": "Houston Texans (NFL, 2026) — `!stats NFL_HOU_2026`"
     },
     "hou": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NFL_HOU_2026",
-        "UFL_HOU_2026"
+        "UFL_HOU_2026",
+        "AFL_HOU_1960"
       ],
-      "choices": "Houston Texans (NFL, 2026) — `!stats NFL_HOU_2026`\nHouston Gamblers (UFL, 2026) — `!stats UFL_HOU_2026`"
+      "choices": "Houston Texans (NFL, 2026) — `!stats NFL_HOU_2026`\nHouston Gamblers (UFL, 2026) — `!stats UFL_HOU_2026`\nHouston Oilers (AFL, 1960) — `!stats AFL_HOU_1960`"
     },
     "houston texans": {
       "count": 1,
@@ -1037,25 +1054,28 @@
       "choices": "Kansas City Chiefs (NFL, 2026) — `!stats NFL_KCC_2026`"
     },
     "kcc": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_KCC_2026"
+        "NFL_KCC_2026",
+        "AFL_KCC_1963"
       ],
-      "choices": "Kansas City Chiefs (NFL, 2026) — `!stats NFL_KCC_2026`"
+      "choices": "Kansas City Chiefs (NFL, 2026) — `!stats NFL_KCC_2026`\nKansas City Chiefs (AFL, 1963) — `!stats AFL_KCC_1963`"
     },
     "kansas city chiefs": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_KCC_2026"
+        "NFL_KCC_2026",
+        "AFL_KCC_1963"
       ],
-      "choices": "Kansas City Chiefs (NFL, 2026) — `!stats NFL_KCC_2026`"
+      "choices": "Kansas City Chiefs (NFL, 2026) — `!stats NFL_KCC_2026`\nKansas City Chiefs (AFL, 1963) — `!stats AFL_KCC_1963`"
     },
     "kansas_city_chiefs": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_KCC_2026"
+        "NFL_KCC_2026",
+        "AFL_KCC_1963"
       ],
-      "choices": "Kansas City Chiefs (NFL, 2026) — `!stats NFL_KCC_2026`"
+      "choices": "Kansas City Chiefs (NFL, 2026) — `!stats NFL_KCC_2026`\nKansas City Chiefs (AFL, 1963) — `!stats AFL_KCC_1963`"
     },
     "kc": {
       "count": 1,
@@ -1079,25 +1099,28 @@
       "choices": "Los Angeles Chargers (NFL, 2026) — `!stats NFL_LAC_2026`"
     },
     "lac": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_LAC_2026"
+        "NFL_LAC_2026",
+        "AFL_LAC_1960"
       ],
-      "choices": "Los Angeles Chargers (NFL, 2026) — `!stats NFL_LAC_2026`"
+      "choices": "Los Angeles Chargers (NFL, 2026) — `!stats NFL_LAC_2026`\nLos Angeles Chargers (AFL, 1960) — `!stats AFL_LAC_1960`"
     },
     "los angeles chargers": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_LAC_2026"
+        "NFL_LAC_2026",
+        "AFL_LAC_1960"
       ],
-      "choices": "Los Angeles Chargers (NFL, 2026) — `!stats NFL_LAC_2026`"
+      "choices": "Los Angeles Chargers (NFL, 2026) — `!stats NFL_LAC_2026`\nLos Angeles Chargers (AFL, 1960) — `!stats AFL_LAC_1960`"
     },
     "los_angeles_chargers": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_LAC_2026"
+        "NFL_LAC_2026",
+        "AFL_LAC_1960"
       ],
-      "choices": "Los Angeles Chargers (NFL, 2026) — `!stats NFL_LAC_2026`"
+      "choices": "Los Angeles Chargers (NFL, 2026) — `!stats NFL_LAC_2026`\nLos Angeles Chargers (AFL, 1960) — `!stats AFL_LAC_1960`"
     },
     "nfl_lar_2026": {
       "count": 1,
@@ -1107,32 +1130,36 @@
       "choices": "Los Angeles Rams (NFL, 2026) — `!stats NFL_LAR_2026`"
     },
     "nfl_lar": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_LAR_2026"
+        "NFL_LAR_2026",
+        "NFL_LAR_1946"
       ],
-      "choices": "Los Angeles Rams (NFL, 2026) — `!stats NFL_LAR_2026`"
+      "choices": "Los Angeles Rams (NFL, 2026) — `!stats NFL_LAR_2026`\nLos Angeles Rams (NFL, 1946) — `!stats NFL_LAR_1946`"
     },
     "lar": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_LAR_2026"
+        "NFL_LAR_2026",
+        "NFL_LAR_1946"
       ],
-      "choices": "Los Angeles Rams (NFL, 2026) — `!stats NFL_LAR_2026`"
+      "choices": "Los Angeles Rams (NFL, 2026) — `!stats NFL_LAR_2026`\nLos Angeles Rams (NFL, 1946) — `!stats NFL_LAR_1946`"
     },
     "los angeles rams": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_LAR_2026"
+        "NFL_LAR_2026",
+        "NFL_LAR_1946"
       ],
-      "choices": "Los Angeles Rams (NFL, 2026) — `!stats NFL_LAR_2026`"
+      "choices": "Los Angeles Rams (NFL, 2026) — `!stats NFL_LAR_2026`\nLos Angeles Rams (NFL, 1946) — `!stats NFL_LAR_1946`"
     },
     "los_angeles_rams": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_LAR_2026"
+        "NFL_LAR_2026",
+        "NFL_LAR_1946"
       ],
-      "choices": "Los Angeles Rams (NFL, 2026) — `!stats NFL_LAR_2026`"
+      "choices": "Los Angeles Rams (NFL, 2026) — `!stats NFL_LAR_2026`\nLos Angeles Rams (NFL, 1946) — `!stats NFL_LAR_1946`"
     },
     "la": {
       "count": 1,
@@ -1198,25 +1225,29 @@
       "choices": "Miami Dolphins (NFL, 2026) — `!stats NFL_MIA_2026`"
     },
     "mia": {
-      "count": 1,
+      "count": 3,
       "keys": [
-        "NFL_MIA_2026"
+        "NFL_MIA_2026",
+        "AAFC_MIA_1946",
+        "AFL_MIA_1966"
       ],
-      "choices": "Miami Dolphins (NFL, 2026) — `!stats NFL_MIA_2026`"
+      "choices": "Miami Dolphins (NFL, 2026) — `!stats NFL_MIA_2026`\nMiami Seahawks (AAFC, 1946) — `!stats AAFC_MIA_1946`\nMiami Dolphins (AFL, 1966) — `!stats AFL_MIA_1966`"
     },
     "miami dolphins": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_MIA_2026"
+        "NFL_MIA_2026",
+        "AFL_MIA_1966"
       ],
-      "choices": "Miami Dolphins (NFL, 2026) — `!stats NFL_MIA_2026`"
+      "choices": "Miami Dolphins (NFL, 2026) — `!stats NFL_MIA_2026`\nMiami Dolphins (AFL, 1966) — `!stats AFL_MIA_1966`"
     },
     "miami_dolphins": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_MIA_2026"
+        "NFL_MIA_2026",
+        "AFL_MIA_1966"
       ],
-      "choices": "Miami Dolphins (NFL, 2026) — `!stats NFL_MIA_2026`"
+      "choices": "Miami Dolphins (NFL, 2026) — `!stats NFL_MIA_2026`\nMiami Dolphins (AFL, 1966) — `!stats AFL_MIA_1966`"
     },
     "nfl_min_2026": {
       "count": 1,
@@ -1391,25 +1422,28 @@
       "choices": "New York Jets (NFL, 2026) — `!stats NFL_NYJ_2026`"
     },
     "nyj": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_NYJ_2026"
+        "NFL_NYJ_2026",
+        "AFL_NYJ_1963"
       ],
-      "choices": "New York Jets (NFL, 2026) — `!stats NFL_NYJ_2026`"
+      "choices": "New York Jets (NFL, 2026) — `!stats NFL_NYJ_2026`\nNew York Jets (AFL, 1963) — `!stats AFL_NYJ_1963`"
     },
     "new york jets": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_NYJ_2026"
+        "NFL_NYJ_2026",
+        "AFL_NYJ_1963"
       ],
-      "choices": "New York Jets (NFL, 2026) — `!stats NFL_NYJ_2026`"
+      "choices": "New York Jets (NFL, 2026) — `!stats NFL_NYJ_2026`\nNew York Jets (AFL, 1963) — `!stats AFL_NYJ_1963`"
     },
     "new_york_jets": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_NYJ_2026"
+        "NFL_NYJ_2026",
+        "AFL_NYJ_1963"
       ],
-      "choices": "New York Jets (NFL, 2026) — `!stats NFL_NYJ_2026`"
+      "choices": "New York Jets (NFL, 2026) — `!stats NFL_NYJ_2026`\nNew York Jets (AFL, 1963) — `!stats AFL_NYJ_1963`"
     },
     "nfl_phi_2026": {
       "count": 1,
@@ -1538,18 +1572,20 @@
       "choices": "San Francisco 49ers (NFL, 2026) — `!stats NFL_SFO_2026`"
     },
     "san francisco 49ers": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_SFO_2026"
+        "NFL_SFO_2026",
+        "AAFC_SFF_1946"
       ],
-      "choices": "San Francisco 49ers (NFL, 2026) — `!stats NFL_SFO_2026`"
+      "choices": "San Francisco 49ers (NFL, 2026) — `!stats NFL_SFO_2026`\nSan Francisco 49ers (AAFC, 1946) — `!stats AAFC_SFF_1946`"
     },
     "san_francisco_49ers": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_SFO_2026"
+        "NFL_SFO_2026",
+        "AAFC_SFF_1946"
       ],
-      "choices": "San Francisco 49ers (NFL, 2026) — `!stats NFL_SFO_2026`"
+      "choices": "San Francisco 49ers (NFL, 2026) — `!stats NFL_SFO_2026`\nSan Francisco 49ers (AAFC, 1946) — `!stats AAFC_SFF_1946`"
     },
     "sf": {
       "count": 1,
@@ -1608,18 +1644,20 @@
       "choices": "Tennessee Titans (NFL, 2026) — `!stats NFL_TEN_2026`"
     },
     "nfl_ten": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_TEN_2026"
+        "NFL_TEN_2026",
+        "NFL_TEN_1997"
       ],
-      "choices": "Tennessee Titans (NFL, 2026) — `!stats NFL_TEN_2026`"
+      "choices": "Tennessee Titans (NFL, 2026) — `!stats NFL_TEN_2026`\nTennessee Oilers (NFL, 1997) — `!stats NFL_TEN_1997`"
     },
     "ten": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_TEN_2026"
+        "NFL_TEN_2026",
+        "NFL_TEN_1997"
       ],
-      "choices": "Tennessee Titans (NFL, 2026) — `!stats NFL_TEN_2026`"
+      "choices": "Tennessee Titans (NFL, 2026) — `!stats NFL_TEN_2026`\nTennessee Oilers (NFL, 1997) — `!stats NFL_TEN_1997`"
     },
     "tennessee titans": {
       "count": 1,
@@ -3240,11 +3278,12 @@
       "choices": "Belgrade Blue Dragons (HFL, 2026) — `!stats HFL_BBD_2026`"
     },
     "bbd": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "HFL_BBD_2026"
+        "HFL_BBD_2026",
+        "AAFC_BBD_1946"
       ],
-      "choices": "Belgrade Blue Dragons (HFL, 2026) — `!stats HFL_BBD_2026`"
+      "choices": "Belgrade Blue Dragons (HFL, 2026) — `!stats HFL_BBD_2026`\nBrooklyn Dodgers (AAFC, 1946) — `!stats AAFC_BBD_1946`"
     },
     "belgrade blue dragons": {
       "count": 1,
@@ -3415,11 +3454,12 @@
       "choices": "Nyíregyháza Tigers (HFL, 2018) — `!stats HFL_NYT_2018`"
     },
     "nyt": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "HFL_NYT_2018"
+        "HFL_NYT_2018",
+        "AFL_NYT_1960"
       ],
-      "choices": "Nyíregyháza Tigers (HFL, 2018) — `!stats HFL_NYT_2018`"
+      "choices": "Nyíregyháza Tigers (HFL, 2018) — `!stats HFL_NYT_2018`\nTitans of New York (AFL, 1960) — `!stats AFL_NYT_1960`"
     },
     "nyíregyháza tigers": {
       "count": 1,
@@ -3996,11 +4036,12 @@
       "choices": "Borsod Bobcats (HFL, 2023) — `!stats HFL_BOB_2023`"
     },
     "bob": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "HFL_BOB_2023"
+        "HFL_BOB_2023",
+        "NFL_BOB_1932"
       ],
-      "choices": "Borsod Bobcats (HFL, 2023) — `!stats HFL_BOB_2023`"
+      "choices": "Borsod Bobcats (HFL, 2023) — `!stats HFL_BOB_2023`\nBoston Braves (NFL, 1932) — `!stats NFL_BOB_1932`"
     },
     "borsod bobcats": {
       "count": 1,
@@ -4704,31 +4745,35 @@
     },
     "day": {
       "keys": [
-        "NFL_DAY_1920"
+        "NFL_DAY_1920",
+        "NFL_DAY_1929"
       ],
-      "count": 1,
-      "choices": "Dayton Triangles (NFL, 1920) — `!stats NFL_DAY_1920`"
+      "count": 2,
+      "choices": "Dayton Triangles (NFL, 1920) — `!stats NFL_DAY_1920`\nDayton Triangles (NFL, 1929) — `!stats NFL_DAY_1929`"
     },
     "dayton_triangles": {
       "keys": [
-        "NFL_DAY_1920"
+        "NFL_DAY_1920",
+        "NFL_DAY_1929"
       ],
-      "count": 1,
-      "choices": "Dayton Triangles (NFL, 1920) — `!stats NFL_DAY_1920`"
+      "count": 2,
+      "choices": "Dayton Triangles (NFL, 1920) — `!stats NFL_DAY_1920`\nDayton Triangles (NFL, 1929) — `!stats NFL_DAY_1929`"
     },
     "dayton triangles": {
       "keys": [
-        "NFL_DAY_1920"
+        "NFL_DAY_1920",
+        "NFL_DAY_1929"
       ],
-      "count": 1,
-      "choices": "Dayton Triangles (NFL, 1920) — `!stats NFL_DAY_1920`"
+      "count": 2,
+      "choices": "Dayton Triangles (NFL, 1920) — `!stats NFL_DAY_1920`\nDayton Triangles (NFL, 1929) — `!stats NFL_DAY_1929`"
     },
     "nfl_day": {
       "keys": [
-        "NFL_DAY_1920"
+        "NFL_DAY_1920",
+        "NFL_DAY_1929"
       ],
-      "count": 1,
-      "choices": "Dayton Triangles (NFL, 1920) — `!stats NFL_DAY_1920`"
+      "count": 2,
+      "choices": "Dayton Triangles (NFL, 1920) — `!stats NFL_DAY_1920`\nDayton Triangles (NFL, 1929) — `!stats NFL_DAY_1929`"
     },
     "nfl_day_1920": {
       "keys": [
@@ -6052,10 +6097,11 @@
     },
     "buffalo bisons": {
       "keys": [
-        "NFL_BBI_1924"
+        "NFL_BBI_1924",
+        "AAFC_BUF_1946"
       ],
-      "count": 1,
-      "choices": "Buffalo Bisons (NFL, 1924) — `!stats NFL_BBI_1924`"
+      "count": 2,
+      "choices": "Buffalo Bisons (NFL, 1924) — `!stats NFL_BBI_1924`\nBuffalo Bisons (AAFC, 1946) — `!stats AAFC_BUF_1946`"
     },
     "nfl_bbi": {
       "keys": [
@@ -6066,10 +6112,11 @@
     },
     "buffalo_bisons": {
       "keys": [
-        "NFL_BBI_1924"
+        "NFL_BBI_1924",
+        "AAFC_BUF_1946"
       ],
-      "count": 1,
-      "choices": "Buffalo Bisons (NFL, 1924) — `!stats NFL_BBI_1924`"
+      "count": 2,
+      "choices": "Buffalo Bisons (NFL, 1924) — `!stats NFL_BBI_1924`\nBuffalo Bisons (AAFC, 1946) — `!stats AAFC_BUF_1946`"
     },
     "bbi": {
       "keys": [
@@ -6077,6 +6124,3417 @@
       ],
       "count": 1,
       "choices": "Buffalo Bisons (NFL, 1924) — `!stats NFL_BBI_1924`"
+    },
+    "new york yankees": {
+      "keys": [
+        "NFL_NYY_1927",
+        "AAFC_NYA_1946"
+      ],
+      "count": 2,
+      "choices": "New York Yankees (NFL, 1927) — `!stats NFL_NYY_1927`\nNew York Yankees (AAFC, 1946) — `!stats AAFC_NYA_1946`"
+    },
+    "new_york_yankees": {
+      "keys": [
+        "NFL_NYY_1927",
+        "AAFC_NYA_1946"
+      ],
+      "count": 2,
+      "choices": "New York Yankees (NFL, 1927) — `!stats NFL_NYY_1927`\nNew York Yankees (AAFC, 1946) — `!stats AAFC_NYA_1946`"
+    },
+    "nfl new york yankees 1927": {
+      "keys": [
+        "NFL_NYY_1927"
+      ],
+      "count": 1,
+      "choices": "New York Yankees (NFL, 1927) — `!stats NFL_NYY_1927`"
+    },
+    "nyy": {
+      "keys": [
+        "NFL_NYY_1927"
+      ],
+      "count": 1,
+      "choices": "New York Yankees (NFL, 1927) — `!stats NFL_NYY_1927`"
+    },
+    "nfl_nyy": {
+      "keys": [
+        "NFL_NYY_1927"
+      ],
+      "count": 1,
+      "choices": "New York Yankees (NFL, 1927) — `!stats NFL_NYY_1927`"
+    },
+    "nyy 1927": {
+      "keys": [
+        "NFL_NYY_1927"
+      ],
+      "count": 1,
+      "choices": "New York Yankees (NFL, 1927) — `!stats NFL_NYY_1927`"
+    },
+    "new york yankees 1927": {
+      "keys": [
+        "NFL_NYY_1927"
+      ],
+      "count": 1,
+      "choices": "New York Yankees (NFL, 1927) — `!stats NFL_NYY_1927`"
+    },
+    "nfl_nyy_1927": {
+      "keys": [
+        "NFL_NYY_1927"
+      ],
+      "count": 1,
+      "choices": "New York Yankees (NFL, 1927) — `!stats NFL_NYY_1927`"
+    },
+    "nfl new york yankees": {
+      "keys": [
+        "NFL_NYY_1927"
+      ],
+      "count": 1,
+      "choices": "New York Yankees (NFL, 1927) — `!stats NFL_NYY_1927`"
+    },
+    "nfl_bosb_1929": {
+      "keys": [
+        "NFL_BOSB_1929"
+      ],
+      "count": 1,
+      "choices": "Boston Bulldogs (NFL, 1929) — `!stats NFL_BOSB_1929`"
+    },
+    "boston bulldogs": {
+      "keys": [
+        "NFL_BOSB_1929"
+      ],
+      "count": 1,
+      "choices": "Boston Bulldogs (NFL, 1929) — `!stats NFL_BOSB_1929`"
+    },
+    "boston_bulldogs": {
+      "keys": [
+        "NFL_BOSB_1929"
+      ],
+      "count": 1,
+      "choices": "Boston Bulldogs (NFL, 1929) — `!stats NFL_BOSB_1929`"
+    },
+    "nfl boston bulldogs": {
+      "keys": [
+        "NFL_BOSB_1929"
+      ],
+      "count": 1,
+      "choices": "Boston Bulldogs (NFL, 1929) — `!stats NFL_BOSB_1929`"
+    },
+    "nfl_bosb": {
+      "keys": [
+        "NFL_BOSB_1929"
+      ],
+      "count": 1,
+      "choices": "Boston Bulldogs (NFL, 1929) — `!stats NFL_BOSB_1929`"
+    },
+    "boston bulldogs 1929": {
+      "keys": [
+        "NFL_BOSB_1929"
+      ],
+      "count": 1,
+      "choices": "Boston Bulldogs (NFL, 1929) — `!stats NFL_BOSB_1929`"
+    },
+    "nfl boston bulldogs 1929": {
+      "keys": [
+        "NFL_BOSB_1929"
+      ],
+      "count": 1,
+      "choices": "Boston Bulldogs (NFL, 1929) — `!stats NFL_BOSB_1929`"
+    },
+    "bosb": {
+      "keys": [
+        "NFL_BOSB_1929"
+      ],
+      "count": 1,
+      "choices": "Boston Bulldogs (NFL, 1929) — `!stats NFL_BOSB_1929`"
+    },
+    "bosb 1929": {
+      "keys": [
+        "NFL_BOSB_1929"
+      ],
+      "count": 1,
+      "choices": "Boston Bulldogs (NFL, 1929) — `!stats NFL_BOSB_1929`"
+    },
+    "sis": {
+      "keys": [
+        "NFL_SIS_1929"
+      ],
+      "count": 1,
+      "choices": "Staten Island Stapletons (NFL, 1929) — `!stats NFL_SIS_1929`"
+    },
+    "staten island stapletons": {
+      "keys": [
+        "NFL_SIS_1929"
+      ],
+      "count": 1,
+      "choices": "Staten Island Stapletons (NFL, 1929) — `!stats NFL_SIS_1929`"
+    },
+    "staten island stapletons 1929": {
+      "keys": [
+        "NFL_SIS_1929"
+      ],
+      "count": 1,
+      "choices": "Staten Island Stapletons (NFL, 1929) — `!stats NFL_SIS_1929`"
+    },
+    "nfl staten island stapletons": {
+      "keys": [
+        "NFL_SIS_1929"
+      ],
+      "count": 1,
+      "choices": "Staten Island Stapletons (NFL, 1929) — `!stats NFL_SIS_1929`"
+    },
+    "sis 1929": {
+      "keys": [
+        "NFL_SIS_1929"
+      ],
+      "count": 1,
+      "choices": "Staten Island Stapletons (NFL, 1929) — `!stats NFL_SIS_1929`"
+    },
+    "staten_island_stapletons": {
+      "keys": [
+        "NFL_SIS_1929"
+      ],
+      "count": 1,
+      "choices": "Staten Island Stapletons (NFL, 1929) — `!stats NFL_SIS_1929`"
+    },
+    "nfl_sis_1929": {
+      "keys": [
+        "NFL_SIS_1929"
+      ],
+      "count": 1,
+      "choices": "Staten Island Stapletons (NFL, 1929) — `!stats NFL_SIS_1929`"
+    },
+    "nfl_sis": {
+      "keys": [
+        "NFL_SIS_1929"
+      ],
+      "count": 1,
+      "choices": "Staten Island Stapletons (NFL, 1929) — `!stats NFL_SIS_1929`"
+    },
+    "nfl staten island stapletons 1929": {
+      "keys": [
+        "NFL_SIS_1929"
+      ],
+      "count": 1,
+      "choices": "Staten Island Stapletons (NFL, 1929) — `!stats NFL_SIS_1929`"
+    },
+    "nfl orange tornadoes 1929": {
+      "keys": [
+        "NFL_ORT_1929"
+      ],
+      "count": 1,
+      "choices": "Orange Tornadoes (NFL, 1929) — `!stats NFL_ORT_1929`"
+    },
+    "nfl_ort_1929": {
+      "keys": [
+        "NFL_ORT_1929"
+      ],
+      "count": 1,
+      "choices": "Orange Tornadoes (NFL, 1929) — `!stats NFL_ORT_1929`"
+    },
+    "orange tornadoes 1929": {
+      "keys": [
+        "NFL_ORT_1929"
+      ],
+      "count": 1,
+      "choices": "Orange Tornadoes (NFL, 1929) — `!stats NFL_ORT_1929`"
+    },
+    "ort": {
+      "keys": [
+        "NFL_ORT_1929"
+      ],
+      "count": 1,
+      "choices": "Orange Tornadoes (NFL, 1929) — `!stats NFL_ORT_1929`"
+    },
+    "orange tornadoes": {
+      "keys": [
+        "NFL_ORT_1929"
+      ],
+      "count": 1,
+      "choices": "Orange Tornadoes (NFL, 1929) — `!stats NFL_ORT_1929`"
+    },
+    "ort 1929": {
+      "keys": [
+        "NFL_ORT_1929"
+      ],
+      "count": 1,
+      "choices": "Orange Tornadoes (NFL, 1929) — `!stats NFL_ORT_1929`"
+    },
+    "nfl orange tornadoes": {
+      "keys": [
+        "NFL_ORT_1929"
+      ],
+      "count": 1,
+      "choices": "Orange Tornadoes (NFL, 1929) — `!stats NFL_ORT_1929`"
+    },
+    "nfl_ort": {
+      "keys": [
+        "NFL_ORT_1929"
+      ],
+      "count": 1,
+      "choices": "Orange Tornadoes (NFL, 1929) — `!stats NFL_ORT_1929`"
+    },
+    "orange_tornadoes": {
+      "keys": [
+        "NFL_ORT_1929"
+      ],
+      "count": 1,
+      "choices": "Orange Tornadoes (NFL, 1929) — `!stats NFL_ORT_1929`"
+    },
+    "newark tornadoes 1930": {
+      "keys": [
+        "NFL_NWT_1930"
+      ],
+      "count": 1,
+      "choices": "Newark Tornadoes (NFL, 1930) — `!stats NFL_NWT_1930`"
+    },
+    "nfl_nwt_1930": {
+      "keys": [
+        "NFL_NWT_1930"
+      ],
+      "count": 1,
+      "choices": "Newark Tornadoes (NFL, 1930) — `!stats NFL_NWT_1930`"
+    },
+    "nfl newark tornadoes 1930": {
+      "keys": [
+        "NFL_NWT_1930"
+      ],
+      "count": 1,
+      "choices": "Newark Tornadoes (NFL, 1930) — `!stats NFL_NWT_1930`"
+    },
+    "nwt 1930": {
+      "keys": [
+        "NFL_NWT_1930"
+      ],
+      "count": 1,
+      "choices": "Newark Tornadoes (NFL, 1930) — `!stats NFL_NWT_1930`"
+    },
+    "newark tornadoes": {
+      "keys": [
+        "NFL_NWT_1930"
+      ],
+      "count": 1,
+      "choices": "Newark Tornadoes (NFL, 1930) — `!stats NFL_NWT_1930`"
+    },
+    "nwt": {
+      "keys": [
+        "NFL_NWT_1930"
+      ],
+      "count": 1,
+      "choices": "Newark Tornadoes (NFL, 1930) — `!stats NFL_NWT_1930`"
+    },
+    "newark_tornadoes": {
+      "keys": [
+        "NFL_NWT_1930"
+      ],
+      "count": 1,
+      "choices": "Newark Tornadoes (NFL, 1930) — `!stats NFL_NWT_1930`"
+    },
+    "nfl newark tornadoes": {
+      "keys": [
+        "NFL_NWT_1930"
+      ],
+      "count": 1,
+      "choices": "Newark Tornadoes (NFL, 1930) — `!stats NFL_NWT_1930`"
+    },
+    "nfl_nwt": {
+      "keys": [
+        "NFL_NWT_1930"
+      ],
+      "count": 1,
+      "choices": "Newark Tornadoes (NFL, 1930) — `!stats NFL_NWT_1930`"
+    },
+    "portsmouth spartans": {
+      "keys": [
+        "NFL_POR_1930"
+      ],
+      "count": 1,
+      "choices": "Portsmouth Spartans (NFL, 1930) — `!stats NFL_POR_1930`"
+    },
+    "por 1930": {
+      "keys": [
+        "NFL_POR_1930"
+      ],
+      "count": 1,
+      "choices": "Portsmouth Spartans (NFL, 1930) — `!stats NFL_POR_1930`"
+    },
+    "portsmouth_spartans": {
+      "keys": [
+        "NFL_POR_1930"
+      ],
+      "count": 1,
+      "choices": "Portsmouth Spartans (NFL, 1930) — `!stats NFL_POR_1930`"
+    },
+    "nfl_por": {
+      "keys": [
+        "NFL_POR_1930"
+      ],
+      "count": 1,
+      "choices": "Portsmouth Spartans (NFL, 1930) — `!stats NFL_POR_1930`"
+    },
+    "por": {
+      "keys": [
+        "NFL_POR_1930"
+      ],
+      "count": 1,
+      "choices": "Portsmouth Spartans (NFL, 1930) — `!stats NFL_POR_1930`"
+    },
+    "nfl portsmouth spartans": {
+      "keys": [
+        "NFL_POR_1930"
+      ],
+      "count": 1,
+      "choices": "Portsmouth Spartans (NFL, 1930) — `!stats NFL_POR_1930`"
+    },
+    "nfl_por_1930": {
+      "keys": [
+        "NFL_POR_1930"
+      ],
+      "count": 1,
+      "choices": "Portsmouth Spartans (NFL, 1930) — `!stats NFL_POR_1930`"
+    },
+    "portsmouth spartans 1930": {
+      "keys": [
+        "NFL_POR_1930"
+      ],
+      "count": 1,
+      "choices": "Portsmouth Spartans (NFL, 1930) — `!stats NFL_POR_1930`"
+    },
+    "nfl portsmouth spartans 1930": {
+      "keys": [
+        "NFL_POR_1930"
+      ],
+      "count": 1,
+      "choices": "Portsmouth Spartans (NFL, 1930) — `!stats NFL_POR_1930`"
+    },
+    "nfl_brd": {
+      "keys": [
+        "NFL_BRD_1930"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Dodgers (NFL, 1930) — `!stats NFL_BRD_1930`"
+    },
+    "nfl brooklyn dodgers 1930": {
+      "keys": [
+        "NFL_BRD_1930"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Dodgers (NFL, 1930) — `!stats NFL_BRD_1930`"
+    },
+    "brd": {
+      "keys": [
+        "NFL_BRD_1930"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Dodgers (NFL, 1930) — `!stats NFL_BRD_1930`"
+    },
+    "brooklyn dodgers 1930": {
+      "keys": [
+        "NFL_BRD_1930"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Dodgers (NFL, 1930) — `!stats NFL_BRD_1930`"
+    },
+    "nfl_brd_1930": {
+      "keys": [
+        "NFL_BRD_1930"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Dodgers (NFL, 1930) — `!stats NFL_BRD_1930`"
+    },
+    "brooklyn_dodgers": {
+      "keys": [
+        "NFL_BRD_1930",
+        "AAFC_BBD_1946"
+      ],
+      "count": 2,
+      "choices": "Brooklyn Dodgers (NFL, 1930) — `!stats NFL_BRD_1930`\nBrooklyn Dodgers (AAFC, 1946) — `!stats AAFC_BBD_1946`"
+    },
+    "brooklyn dodgers": {
+      "keys": [
+        "NFL_BRD_1930",
+        "AAFC_BBD_1946"
+      ],
+      "count": 2,
+      "choices": "Brooklyn Dodgers (NFL, 1930) — `!stats NFL_BRD_1930`\nBrooklyn Dodgers (AAFC, 1946) — `!stats AAFC_BBD_1946`"
+    },
+    "brd 1930": {
+      "keys": [
+        "NFL_BRD_1930"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Dodgers (NFL, 1930) — `!stats NFL_BRD_1930`"
+    },
+    "nfl brooklyn dodgers": {
+      "keys": [
+        "NFL_BRD_1930"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Dodgers (NFL, 1930) — `!stats NFL_BRD_1930`"
+    },
+    "nfl_bob_1932": {
+      "keys": [
+        "NFL_BOB_1932"
+      ],
+      "count": 1,
+      "choices": "Boston Braves (NFL, 1932) — `!stats NFL_BOB_1932`"
+    },
+    "bob 1932": {
+      "keys": [
+        "NFL_BOB_1932"
+      ],
+      "count": 1,
+      "choices": "Boston Braves (NFL, 1932) — `!stats NFL_BOB_1932`"
+    },
+    "boston_braves": {
+      "keys": [
+        "NFL_BOB_1932"
+      ],
+      "count": 1,
+      "choices": "Boston Braves (NFL, 1932) — `!stats NFL_BOB_1932`"
+    },
+    "boston braves 1932": {
+      "keys": [
+        "NFL_BOB_1932"
+      ],
+      "count": 1,
+      "choices": "Boston Braves (NFL, 1932) — `!stats NFL_BOB_1932`"
+    },
+    "boston braves": {
+      "keys": [
+        "NFL_BOB_1932"
+      ],
+      "count": 1,
+      "choices": "Boston Braves (NFL, 1932) — `!stats NFL_BOB_1932`"
+    },
+    "nfl_bob": {
+      "keys": [
+        "NFL_BOB_1932"
+      ],
+      "count": 1,
+      "choices": "Boston Braves (NFL, 1932) — `!stats NFL_BOB_1932`"
+    },
+    "nfl boston braves": {
+      "keys": [
+        "NFL_BOB_1932"
+      ],
+      "count": 1,
+      "choices": "Boston Braves (NFL, 1932) — `!stats NFL_BOB_1932`"
+    },
+    "nfl boston braves 1932": {
+      "keys": [
+        "NFL_BOB_1932"
+      ],
+      "count": 1,
+      "choices": "Boston Braves (NFL, 1932) — `!stats NFL_BOB_1932`"
+    },
+    "boston_redskins": {
+      "keys": [
+        "NFL_BOR_1933"
+      ],
+      "count": 1,
+      "choices": "Boston Redskins (NFL, 1933) — `!stats NFL_BOR_1933`"
+    },
+    "boston redskins": {
+      "keys": [
+        "NFL_BOR_1933"
+      ],
+      "count": 1,
+      "choices": "Boston Redskins (NFL, 1933) — `!stats NFL_BOR_1933`"
+    },
+    "nfl_bor_1933": {
+      "keys": [
+        "NFL_BOR_1933"
+      ],
+      "count": 1,
+      "choices": "Boston Redskins (NFL, 1933) — `!stats NFL_BOR_1933`"
+    },
+    "boston redskins 1933": {
+      "keys": [
+        "NFL_BOR_1933"
+      ],
+      "count": 1,
+      "choices": "Boston Redskins (NFL, 1933) — `!stats NFL_BOR_1933`"
+    },
+    "nfl boston redskins": {
+      "keys": [
+        "NFL_BOR_1933"
+      ],
+      "count": 1,
+      "choices": "Boston Redskins (NFL, 1933) — `!stats NFL_BOR_1933`"
+    },
+    "bor": {
+      "keys": [
+        "NFL_BOR_1933"
+      ],
+      "count": 1,
+      "choices": "Boston Redskins (NFL, 1933) — `!stats NFL_BOR_1933`"
+    },
+    "nfl_bor": {
+      "keys": [
+        "NFL_BOR_1933"
+      ],
+      "count": 1,
+      "choices": "Boston Redskins (NFL, 1933) — `!stats NFL_BOR_1933`"
+    },
+    "bor 1933": {
+      "keys": [
+        "NFL_BOR_1933"
+      ],
+      "count": 1,
+      "choices": "Boston Redskins (NFL, 1933) — `!stats NFL_BOR_1933`"
+    },
+    "nfl boston redskins 1933": {
+      "keys": [
+        "NFL_BOR_1933"
+      ],
+      "count": 1,
+      "choices": "Boston Redskins (NFL, 1933) — `!stats NFL_BOR_1933`"
+    },
+    "pittsburgh pirates 1933": {
+      "keys": [
+        "NFL_PIR_1933"
+      ],
+      "count": 1,
+      "choices": "Pittsburgh Pirates (NFL, 1933) — `!stats NFL_PIR_1933`"
+    },
+    "pittsburgh_pirates": {
+      "keys": [
+        "NFL_PIR_1933"
+      ],
+      "count": 1,
+      "choices": "Pittsburgh Pirates (NFL, 1933) — `!stats NFL_PIR_1933`"
+    },
+    "pittsburgh pirates": {
+      "keys": [
+        "NFL_PIR_1933"
+      ],
+      "count": 1,
+      "choices": "Pittsburgh Pirates (NFL, 1933) — `!stats NFL_PIR_1933`"
+    },
+    "nfl_pir_1933": {
+      "keys": [
+        "NFL_PIR_1933"
+      ],
+      "count": 1,
+      "choices": "Pittsburgh Pirates (NFL, 1933) — `!stats NFL_PIR_1933`"
+    },
+    "nfl pittsburgh pirates": {
+      "keys": [
+        "NFL_PIR_1933"
+      ],
+      "count": 1,
+      "choices": "Pittsburgh Pirates (NFL, 1933) — `!stats NFL_PIR_1933`"
+    },
+    "nfl pittsburgh pirates 1933": {
+      "keys": [
+        "NFL_PIR_1933"
+      ],
+      "count": 1,
+      "choices": "Pittsburgh Pirates (NFL, 1933) — `!stats NFL_PIR_1933`"
+    },
+    "pir": {
+      "keys": [
+        "NFL_PIR_1933"
+      ],
+      "count": 1,
+      "choices": "Pittsburgh Pirates (NFL, 1933) — `!stats NFL_PIR_1933`"
+    },
+    "pir 1933": {
+      "keys": [
+        "NFL_PIR_1933"
+      ],
+      "count": 1,
+      "choices": "Pittsburgh Pirates (NFL, 1933) — `!stats NFL_PIR_1933`"
+    },
+    "nfl_pir": {
+      "keys": [
+        "NFL_PIR_1933"
+      ],
+      "count": 1,
+      "choices": "Pittsburgh Pirates (NFL, 1933) — `!stats NFL_PIR_1933`"
+    },
+    "nfl cincinnati reds 1933": {
+      "keys": [
+        "NFL_CIR_1933"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Reds (NFL, 1933) — `!stats NFL_CIR_1933`"
+    },
+    "cincinnati_reds": {
+      "keys": [
+        "NFL_CIR_1933"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Reds (NFL, 1933) — `!stats NFL_CIR_1933`"
+    },
+    "nfl_cir": {
+      "keys": [
+        "NFL_CIR_1933"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Reds (NFL, 1933) — `!stats NFL_CIR_1933`"
+    },
+    "cincinnati reds": {
+      "keys": [
+        "NFL_CIR_1933"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Reds (NFL, 1933) — `!stats NFL_CIR_1933`"
+    },
+    "cir 1933": {
+      "keys": [
+        "NFL_CIR_1933"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Reds (NFL, 1933) — `!stats NFL_CIR_1933`"
+    },
+    "cincinnati reds 1933": {
+      "keys": [
+        "NFL_CIR_1933"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Reds (NFL, 1933) — `!stats NFL_CIR_1933`"
+    },
+    "cir": {
+      "keys": [
+        "NFL_CIR_1933"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Reds (NFL, 1933) — `!stats NFL_CIR_1933`"
+    },
+    "nfl_cir_1933": {
+      "keys": [
+        "NFL_CIR_1933"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Reds (NFL, 1933) — `!stats NFL_CIR_1933`"
+    },
+    "nfl cincinnati reds": {
+      "keys": [
+        "NFL_CIR_1933"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Reds (NFL, 1933) — `!stats NFL_CIR_1933`"
+    },
+    "nfl_slg": {
+      "keys": [
+        "NFL_SLG_1934"
+      ],
+      "count": 1,
+      "choices": "St. Louis Gunners (NFL, 1934) — `!stats NFL_SLG_1934`"
+    },
+    "nfl st. louis gunners 1934": {
+      "keys": [
+        "NFL_SLG_1934"
+      ],
+      "count": 1,
+      "choices": "St. Louis Gunners (NFL, 1934) — `!stats NFL_SLG_1934`"
+    },
+    "nfl_slg_1934": {
+      "keys": [
+        "NFL_SLG_1934"
+      ],
+      "count": 1,
+      "choices": "St. Louis Gunners (NFL, 1934) — `!stats NFL_SLG_1934`"
+    },
+    "slg 1934": {
+      "keys": [
+        "NFL_SLG_1934"
+      ],
+      "count": 1,
+      "choices": "St. Louis Gunners (NFL, 1934) — `!stats NFL_SLG_1934`"
+    },
+    "st._louis_gunners": {
+      "keys": [
+        "NFL_SLG_1934"
+      ],
+      "count": 1,
+      "choices": "St. Louis Gunners (NFL, 1934) — `!stats NFL_SLG_1934`"
+    },
+    "nfl st. louis gunners": {
+      "keys": [
+        "NFL_SLG_1934"
+      ],
+      "count": 1,
+      "choices": "St. Louis Gunners (NFL, 1934) — `!stats NFL_SLG_1934`"
+    },
+    "st. louis gunners 1934": {
+      "keys": [
+        "NFL_SLG_1934"
+      ],
+      "count": 1,
+      "choices": "St. Louis Gunners (NFL, 1934) — `!stats NFL_SLG_1934`"
+    },
+    "slg": {
+      "keys": [
+        "NFL_SLG_1934"
+      ],
+      "count": 1,
+      "choices": "St. Louis Gunners (NFL, 1934) — `!stats NFL_SLG_1934`"
+    },
+    "st. louis gunners": {
+      "keys": [
+        "NFL_SLG_1934"
+      ],
+      "count": 1,
+      "choices": "St. Louis Gunners (NFL, 1934) — `!stats NFL_SLG_1934`"
+    },
+    "wasr 1937": {
+      "keys": [
+        "NFL_WASR_1937"
+      ],
+      "count": 1,
+      "choices": "Washington Redskins (NFL, 1937) — `!stats NFL_WASR_1937`"
+    },
+    "nfl_wasr": {
+      "keys": [
+        "NFL_WASR_1937"
+      ],
+      "count": 1,
+      "choices": "Washington Redskins (NFL, 1937) — `!stats NFL_WASR_1937`"
+    },
+    "washington redskins": {
+      "keys": [
+        "NFL_WASR_1937"
+      ],
+      "count": 1,
+      "choices": "Washington Redskins (NFL, 1937) — `!stats NFL_WASR_1937`"
+    },
+    "washington redskins 1937": {
+      "keys": [
+        "NFL_WASR_1937"
+      ],
+      "count": 1,
+      "choices": "Washington Redskins (NFL, 1937) — `!stats NFL_WASR_1937`"
+    },
+    "nfl washington redskins": {
+      "keys": [
+        "NFL_WASR_1937"
+      ],
+      "count": 1,
+      "choices": "Washington Redskins (NFL, 1937) — `!stats NFL_WASR_1937`"
+    },
+    "nfl washington redskins 1937": {
+      "keys": [
+        "NFL_WASR_1937"
+      ],
+      "count": 1,
+      "choices": "Washington Redskins (NFL, 1937) — `!stats NFL_WASR_1937`"
+    },
+    "washington_redskins": {
+      "keys": [
+        "NFL_WASR_1937"
+      ],
+      "count": 1,
+      "choices": "Washington Redskins (NFL, 1937) — `!stats NFL_WASR_1937`"
+    },
+    "nfl_wasr_1937": {
+      "keys": [
+        "NFL_WASR_1937"
+      ],
+      "count": 1,
+      "choices": "Washington Redskins (NFL, 1937) — `!stats NFL_WASR_1937`"
+    },
+    "wasr": {
+      "keys": [
+        "NFL_WASR_1937"
+      ],
+      "count": 1,
+      "choices": "Washington Redskins (NFL, 1937) — `!stats NFL_WASR_1937`"
+    },
+    "clr": {
+      "keys": [
+        "NFL_CLR_1937"
+      ],
+      "count": 1,
+      "choices": "Cleveland Rams (NFL, 1937) — `!stats NFL_CLR_1937`"
+    },
+    "clr 1937": {
+      "keys": [
+        "NFL_CLR_1937"
+      ],
+      "count": 1,
+      "choices": "Cleveland Rams (NFL, 1937) — `!stats NFL_CLR_1937`"
+    },
+    "cleveland rams 1937": {
+      "keys": [
+        "NFL_CLR_1937"
+      ],
+      "count": 1,
+      "choices": "Cleveland Rams (NFL, 1937) — `!stats NFL_CLR_1937`"
+    },
+    "nfl_clr": {
+      "keys": [
+        "NFL_CLR_1937"
+      ],
+      "count": 1,
+      "choices": "Cleveland Rams (NFL, 1937) — `!stats NFL_CLR_1937`"
+    },
+    "cleveland rams": {
+      "keys": [
+        "NFL_CLR_1937"
+      ],
+      "count": 1,
+      "choices": "Cleveland Rams (NFL, 1937) — `!stats NFL_CLR_1937`"
+    },
+    "nfl cleveland rams 1937": {
+      "keys": [
+        "NFL_CLR_1937"
+      ],
+      "count": 1,
+      "choices": "Cleveland Rams (NFL, 1937) — `!stats NFL_CLR_1937`"
+    },
+    "nfl_clr_1937": {
+      "keys": [
+        "NFL_CLR_1937"
+      ],
+      "count": 1,
+      "choices": "Cleveland Rams (NFL, 1937) — `!stats NFL_CLR_1937`"
+    },
+    "nfl cleveland rams": {
+      "keys": [
+        "NFL_CLR_1937"
+      ],
+      "count": 1,
+      "choices": "Cleveland Rams (NFL, 1937) — `!stats NFL_CLR_1937`"
+    },
+    "cleveland_rams": {
+      "keys": [
+        "NFL_CLR_1937"
+      ],
+      "count": 1,
+      "choices": "Cleveland Rams (NFL, 1937) — `!stats NFL_CLR_1937`"
+    },
+    "phil-pitt": {
+      "keys": [
+        "NFL_STG_1943"
+      ],
+      "count": 1,
+      "choices": "Steagles (NFL, 1943) — `!stats NFL_STG_1943`"
+    },
+    "nfl_stg": {
+      "keys": [
+        "NFL_STG_1943"
+      ],
+      "count": 1,
+      "choices": "Steagles (NFL, 1943) — `!stats NFL_STG_1943`"
+    },
+    "stg 1943": {
+      "keys": [
+        "NFL_STG_1943"
+      ],
+      "count": 1,
+      "choices": "Steagles (NFL, 1943) — `!stats NFL_STG_1943`"
+    },
+    "steagles 1943": {
+      "keys": [
+        "NFL_STG_1943"
+      ],
+      "count": 1,
+      "choices": "Steagles (NFL, 1943) — `!stats NFL_STG_1943`"
+    },
+    "nfl_stg_1943": {
+      "keys": [
+        "NFL_STG_1943"
+      ],
+      "count": 1,
+      "choices": "Steagles (NFL, 1943) — `!stats NFL_STG_1943`"
+    },
+    "nfl steagles 1943": {
+      "keys": [
+        "NFL_STG_1943"
+      ],
+      "count": 1,
+      "choices": "Steagles (NFL, 1943) — `!stats NFL_STG_1943`"
+    },
+    "stg": {
+      "keys": [
+        "NFL_STG_1943"
+      ],
+      "count": 1,
+      "choices": "Steagles (NFL, 1943) — `!stats NFL_STG_1943`"
+    },
+    "philadelphia pittsburgh steagles": {
+      "keys": [
+        "NFL_STG_1943"
+      ],
+      "count": 1,
+      "choices": "Steagles (NFL, 1943) — `!stats NFL_STG_1943`"
+    },
+    "nfl steagles": {
+      "keys": [
+        "NFL_STG_1943"
+      ],
+      "count": 1,
+      "choices": "Steagles (NFL, 1943) — `!stats NFL_STG_1943`"
+    },
+    "philadelphia-pittsburgh steagles": {
+      "keys": [
+        "NFL_STG_1943"
+      ],
+      "count": 1,
+      "choices": "Steagles (NFL, 1943) — `!stats NFL_STG_1943`"
+    },
+    "steagles": {
+      "keys": [
+        "NFL_STG_1943"
+      ],
+      "count": 1,
+      "choices": "Steagles (NFL, 1943) — `!stats NFL_STG_1943`"
+    },
+    "card pitt": {
+      "keys": [
+        "NFL_CPP_1944"
+      ],
+      "count": 1,
+      "choices": "Card-Pitt (NFL, 1944) — `!stats NFL_CPP_1944`"
+    },
+    "cpp": {
+      "keys": [
+        "NFL_CPP_1944"
+      ],
+      "count": 1,
+      "choices": "Card-Pitt (NFL, 1944) — `!stats NFL_CPP_1944`"
+    },
+    "cpp 1944": {
+      "keys": [
+        "NFL_CPP_1944"
+      ],
+      "count": 1,
+      "choices": "Card-Pitt (NFL, 1944) — `!stats NFL_CPP_1944`"
+    },
+    "cardinals steelers": {
+      "keys": [
+        "NFL_CPP_1944"
+      ],
+      "count": 1,
+      "choices": "Card-Pitt (NFL, 1944) — `!stats NFL_CPP_1944`"
+    },
+    "nfl_cpp_1944": {
+      "keys": [
+        "NFL_CPP_1944"
+      ],
+      "count": 1,
+      "choices": "Card-Pitt (NFL, 1944) — `!stats NFL_CPP_1944`"
+    },
+    "nfl_cpp": {
+      "keys": [
+        "NFL_CPP_1944"
+      ],
+      "count": 1,
+      "choices": "Card-Pitt (NFL, 1944) — `!stats NFL_CPP_1944`"
+    },
+    "card-pitt 1944": {
+      "keys": [
+        "NFL_CPP_1944"
+      ],
+      "count": 1,
+      "choices": "Card-Pitt (NFL, 1944) — `!stats NFL_CPP_1944`"
+    },
+    "nfl card-pitt 1944": {
+      "keys": [
+        "NFL_CPP_1944"
+      ],
+      "count": 1,
+      "choices": "Card-Pitt (NFL, 1944) — `!stats NFL_CPP_1944`"
+    },
+    "nfl card-pitt": {
+      "keys": [
+        "NFL_CPP_1944"
+      ],
+      "count": 1,
+      "choices": "Card-Pitt (NFL, 1944) — `!stats NFL_CPP_1944`"
+    },
+    "chicago pittsburgh": {
+      "keys": [
+        "NFL_CPP_1944"
+      ],
+      "count": 1,
+      "choices": "Card-Pitt (NFL, 1944) — `!stats NFL_CPP_1944`"
+    },
+    "card-pitt": {
+      "keys": [
+        "NFL_CPP_1944"
+      ],
+      "count": 1,
+      "choices": "Card-Pitt (NFL, 1944) — `!stats NFL_CPP_1944`"
+    },
+    "brooklyn tigers 1944": {
+      "keys": [
+        "NFL_BRT_1944"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Tigers (NFL, 1944) — `!stats NFL_BRT_1944`"
+    },
+    "brooklyn tigers": {
+      "keys": [
+        "NFL_BRT_1944"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Tigers (NFL, 1944) — `!stats NFL_BRT_1944`"
+    },
+    "nfl_brt": {
+      "keys": [
+        "NFL_BRT_1944"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Tigers (NFL, 1944) — `!stats NFL_BRT_1944`"
+    },
+    "brt": {
+      "keys": [
+        "NFL_BRT_1944"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Tigers (NFL, 1944) — `!stats NFL_BRT_1944`"
+    },
+    "brooklyn_tigers": {
+      "keys": [
+        "NFL_BRT_1944"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Tigers (NFL, 1944) — `!stats NFL_BRT_1944`"
+    },
+    "nfl brooklyn tigers": {
+      "keys": [
+        "NFL_BRT_1944"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Tigers (NFL, 1944) — `!stats NFL_BRT_1944`"
+    },
+    "nfl_brt_1944": {
+      "keys": [
+        "NFL_BRT_1944"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Tigers (NFL, 1944) — `!stats NFL_BRT_1944`"
+    },
+    "nfl brooklyn tigers 1944": {
+      "keys": [
+        "NFL_BRT_1944"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Tigers (NFL, 1944) — `!stats NFL_BRT_1944`"
+    },
+    "brt 1944": {
+      "keys": [
+        "NFL_BRT_1944"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Tigers (NFL, 1944) — `!stats NFL_BRT_1944`"
+    },
+    "boy": {
+      "keys": [
+        "NFL_BOY_1944"
+      ],
+      "count": 1,
+      "choices": "Boston Yanks (NFL, 1944) — `!stats NFL_BOY_1944`"
+    },
+    "nfl boston yanks": {
+      "keys": [
+        "NFL_BOY_1944"
+      ],
+      "count": 1,
+      "choices": "Boston Yanks (NFL, 1944) — `!stats NFL_BOY_1944`"
+    },
+    "boy 1944": {
+      "keys": [
+        "NFL_BOY_1944"
+      ],
+      "count": 1,
+      "choices": "Boston Yanks (NFL, 1944) — `!stats NFL_BOY_1944`"
+    },
+    "nfl_boy_1944": {
+      "keys": [
+        "NFL_BOY_1944"
+      ],
+      "count": 1,
+      "choices": "Boston Yanks (NFL, 1944) — `!stats NFL_BOY_1944`"
+    },
+    "boston_yanks": {
+      "keys": [
+        "NFL_BOY_1944"
+      ],
+      "count": 1,
+      "choices": "Boston Yanks (NFL, 1944) — `!stats NFL_BOY_1944`"
+    },
+    "boston yanks 1944": {
+      "keys": [
+        "NFL_BOY_1944"
+      ],
+      "count": 1,
+      "choices": "Boston Yanks (NFL, 1944) — `!stats NFL_BOY_1944`"
+    },
+    "nfl boston yanks 1944": {
+      "keys": [
+        "NFL_BOY_1944"
+      ],
+      "count": 1,
+      "choices": "Boston Yanks (NFL, 1944) — `!stats NFL_BOY_1944`"
+    },
+    "boston yanks": {
+      "keys": [
+        "NFL_BOY_1944"
+      ],
+      "count": 1,
+      "choices": "Boston Yanks (NFL, 1944) — `!stats NFL_BOY_1944`"
+    },
+    "nfl_boy": {
+      "keys": [
+        "NFL_BOY_1944"
+      ],
+      "count": 1,
+      "choices": "Boston Yanks (NFL, 1944) — `!stats NFL_BOY_1944`"
+    },
+    "yanks": {
+      "keys": [
+        "NFL_YAN_1945"
+      ],
+      "count": 1,
+      "choices": "Yanks (NFL, 1945) — `!stats NFL_YAN_1945`"
+    },
+    "boston brooklyn yanks": {
+      "keys": [
+        "NFL_YAN_1945"
+      ],
+      "count": 1,
+      "choices": "Yanks (NFL, 1945) — `!stats NFL_YAN_1945`"
+    },
+    "nfl_yan": {
+      "keys": [
+        "NFL_YAN_1945"
+      ],
+      "count": 1,
+      "choices": "Yanks (NFL, 1945) — `!stats NFL_YAN_1945`"
+    },
+    "yan 1945": {
+      "keys": [
+        "NFL_YAN_1945"
+      ],
+      "count": 1,
+      "choices": "Yanks (NFL, 1945) — `!stats NFL_YAN_1945`"
+    },
+    "nfl yanks": {
+      "keys": [
+        "NFL_YAN_1945"
+      ],
+      "count": 1,
+      "choices": "Yanks (NFL, 1945) — `!stats NFL_YAN_1945`"
+    },
+    "nfl_yan_1945": {
+      "keys": [
+        "NFL_YAN_1945"
+      ],
+      "count": 1,
+      "choices": "Yanks (NFL, 1945) — `!stats NFL_YAN_1945`"
+    },
+    "nfl yanks 1945": {
+      "keys": [
+        "NFL_YAN_1945"
+      ],
+      "count": 1,
+      "choices": "Yanks (NFL, 1945) — `!stats NFL_YAN_1945`"
+    },
+    "yan": {
+      "keys": [
+        "NFL_YAN_1945"
+      ],
+      "count": 1,
+      "choices": "Yanks (NFL, 1945) — `!stats NFL_YAN_1945`"
+    },
+    "yanks 1945": {
+      "keys": [
+        "NFL_YAN_1945"
+      ],
+      "count": 1,
+      "choices": "Yanks (NFL, 1945) — `!stats NFL_YAN_1945`"
+    },
+    "nfl los angeles rams": {
+      "keys": [
+        "NFL_LAR_1946"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Rams (NFL, 1946) — `!stats NFL_LAR_1946`"
+    },
+    "lar 1946": {
+      "keys": [
+        "NFL_LAR_1946"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Rams (NFL, 1946) — `!stats NFL_LAR_1946`"
+    },
+    "nfl_lar_1946": {
+      "keys": [
+        "NFL_LAR_1946"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Rams (NFL, 1946) — `!stats NFL_LAR_1946`"
+    },
+    "nfl los angeles rams 1946": {
+      "keys": [
+        "NFL_LAR_1946"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Rams (NFL, 1946) — `!stats NFL_LAR_1946`"
+    },
+    "los angeles rams 1946": {
+      "keys": [
+        "NFL_LAR_1946"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Rams (NFL, 1946) — `!stats NFL_LAR_1946`"
+    },
+    "new york bulldogs 1949": {
+      "keys": [
+        "NFL_NYB_1949"
+      ],
+      "count": 1,
+      "choices": "New York Bulldogs (NFL, 1949) — `!stats NFL_NYB_1949`"
+    },
+    "nyb": {
+      "keys": [
+        "NFL_NYB_1949"
+      ],
+      "count": 1,
+      "choices": "New York Bulldogs (NFL, 1949) — `!stats NFL_NYB_1949`"
+    },
+    "nfl_nyb": {
+      "keys": [
+        "NFL_NYB_1949"
+      ],
+      "count": 1,
+      "choices": "New York Bulldogs (NFL, 1949) — `!stats NFL_NYB_1949`"
+    },
+    "nfl new york bulldogs": {
+      "keys": [
+        "NFL_NYB_1949"
+      ],
+      "count": 1,
+      "choices": "New York Bulldogs (NFL, 1949) — `!stats NFL_NYB_1949`"
+    },
+    "nfl new york bulldogs 1949": {
+      "keys": [
+        "NFL_NYB_1949"
+      ],
+      "count": 1,
+      "choices": "New York Bulldogs (NFL, 1949) — `!stats NFL_NYB_1949`"
+    },
+    "new york bulldogs": {
+      "keys": [
+        "NFL_NYB_1949"
+      ],
+      "count": 1,
+      "choices": "New York Bulldogs (NFL, 1949) — `!stats NFL_NYB_1949`"
+    },
+    "nfl_nyb_1949": {
+      "keys": [
+        "NFL_NYB_1949"
+      ],
+      "count": 1,
+      "choices": "New York Bulldogs (NFL, 1949) — `!stats NFL_NYB_1949`"
+    },
+    "new_york_bulldogs": {
+      "keys": [
+        "NFL_NYB_1949"
+      ],
+      "count": 1,
+      "choices": "New York Bulldogs (NFL, 1949) — `!stats NFL_NYB_1949`"
+    },
+    "nyb 1949": {
+      "keys": [
+        "NFL_NYB_1949"
+      ],
+      "count": 1,
+      "choices": "New York Bulldogs (NFL, 1949) — `!stats NFL_NYB_1949`"
+    },
+    "new york yanks": {
+      "keys": [
+        "NFL_NYK_1950"
+      ],
+      "count": 1,
+      "choices": "New York Yanks (NFL, 1950) — `!stats NFL_NYK_1950`"
+    },
+    "nfl new york yanks 1950": {
+      "keys": [
+        "NFL_NYK_1950"
+      ],
+      "count": 1,
+      "choices": "New York Yanks (NFL, 1950) — `!stats NFL_NYK_1950`"
+    },
+    "new york yanks 1950": {
+      "keys": [
+        "NFL_NYK_1950"
+      ],
+      "count": 1,
+      "choices": "New York Yanks (NFL, 1950) — `!stats NFL_NYK_1950`"
+    },
+    "nfl_nyk_1950": {
+      "keys": [
+        "NFL_NYK_1950"
+      ],
+      "count": 1,
+      "choices": "New York Yanks (NFL, 1950) — `!stats NFL_NYK_1950`"
+    },
+    "nyk": {
+      "keys": [
+        "NFL_NYK_1950"
+      ],
+      "count": 1,
+      "choices": "New York Yanks (NFL, 1950) — `!stats NFL_NYK_1950`"
+    },
+    "new_york_yanks": {
+      "keys": [
+        "NFL_NYK_1950"
+      ],
+      "count": 1,
+      "choices": "New York Yanks (NFL, 1950) — `!stats NFL_NYK_1950`"
+    },
+    "nfl new york yanks": {
+      "keys": [
+        "NFL_NYK_1950"
+      ],
+      "count": 1,
+      "choices": "New York Yanks (NFL, 1950) — `!stats NFL_NYK_1950`"
+    },
+    "nyk 1950": {
+      "keys": [
+        "NFL_NYK_1950"
+      ],
+      "count": 1,
+      "choices": "New York Yanks (NFL, 1950) — `!stats NFL_NYK_1950`"
+    },
+    "nfl_nyk": {
+      "keys": [
+        "NFL_NYK_1950"
+      ],
+      "count": 1,
+      "choices": "New York Yanks (NFL, 1950) — `!stats NFL_NYK_1950`"
+    },
+    "bac": {
+      "keys": [
+        "NFL_BAC_1950"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (NFL, 1950) — `!stats NFL_BAC_1950`"
+    },
+    "nfl baltimore colts 1950": {
+      "keys": [
+        "NFL_BAC_1950"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (NFL, 1950) — `!stats NFL_BAC_1950`"
+    },
+    "baltimore_colts": {
+      "keys": [
+        "NFL_BAC_1950",
+        "NFL_BALC_1961",
+        "AAFC_BAL_1947"
+      ],
+      "count": 3,
+      "choices": "Baltimore Colts (NFL, 1950) — `!stats NFL_BAC_1950`\nBaltimore Colts (NFL, 1961) — `!stats NFL_BALC_1961`\nBaltimore Colts (AAFC, 1947) — `!stats AAFC_BAL_1947`"
+    },
+    "baltimore colts 1950": {
+      "keys": [
+        "NFL_BAC_1950"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (NFL, 1950) — `!stats NFL_BAC_1950`"
+    },
+    "nfl baltimore colts": {
+      "keys": [
+        "NFL_BAC_1950",
+        "NFL_BALC_1961"
+      ],
+      "count": 2,
+      "choices": "Baltimore Colts (NFL, 1950) — `!stats NFL_BAC_1950`\nBaltimore Colts (NFL, 1961) — `!stats NFL_BALC_1961`"
+    },
+    "bac 1950": {
+      "keys": [
+        "NFL_BAC_1950"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (NFL, 1950) — `!stats NFL_BAC_1950`"
+    },
+    "baltimore colts": {
+      "keys": [
+        "NFL_BAC_1950",
+        "NFL_BALC_1961",
+        "AAFC_BAL_1947"
+      ],
+      "count": 3,
+      "choices": "Baltimore Colts (NFL, 1950) — `!stats NFL_BAC_1950`\nBaltimore Colts (NFL, 1961) — `!stats NFL_BALC_1961`\nBaltimore Colts (AAFC, 1947) — `!stats AAFC_BAL_1947`"
+    },
+    "nfl_bac_1950": {
+      "keys": [
+        "NFL_BAC_1950"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (NFL, 1950) — `!stats NFL_BAC_1950`"
+    },
+    "nfl_bac": {
+      "keys": [
+        "NFL_BAC_1950"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (NFL, 1950) — `!stats NFL_BAC_1950`"
+    },
+    "dallas texans 1952": {
+      "keys": [
+        "NFL_DAT_1952"
+      ],
+      "count": 1,
+      "choices": "Dallas Texans (NFL, 1952) — `!stats NFL_DAT_1952`"
+    },
+    "dat 1952": {
+      "keys": [
+        "NFL_DAT_1952"
+      ],
+      "count": 1,
+      "choices": "Dallas Texans (NFL, 1952) — `!stats NFL_DAT_1952`"
+    },
+    "nfl dallas texans": {
+      "keys": [
+        "NFL_DAT_1952"
+      ],
+      "count": 1,
+      "choices": "Dallas Texans (NFL, 1952) — `!stats NFL_DAT_1952`"
+    },
+    "nfl dallas texans 1952": {
+      "keys": [
+        "NFL_DAT_1952"
+      ],
+      "count": 1,
+      "choices": "Dallas Texans (NFL, 1952) — `!stats NFL_DAT_1952`"
+    },
+    "dat": {
+      "keys": [
+        "NFL_DAT_1952",
+        "AFL_DAT_1960"
+      ],
+      "count": 2,
+      "choices": "Dallas Texans (NFL, 1952) — `!stats NFL_DAT_1952`\nDallas Texans (AFL, 1960) — `!stats AFL_DAT_1960`"
+    },
+    "dallas_texans": {
+      "keys": [
+        "NFL_DAT_1952",
+        "AFL_DAT_1960"
+      ],
+      "count": 2,
+      "choices": "Dallas Texans (NFL, 1952) — `!stats NFL_DAT_1952`\nDallas Texans (AFL, 1960) — `!stats AFL_DAT_1960`"
+    },
+    "nfl_dat": {
+      "keys": [
+        "NFL_DAT_1952"
+      ],
+      "count": 1,
+      "choices": "Dallas Texans (NFL, 1952) — `!stats NFL_DAT_1952`"
+    },
+    "nfl_dat_1952": {
+      "keys": [
+        "NFL_DAT_1952"
+      ],
+      "count": 1,
+      "choices": "Dallas Texans (NFL, 1952) — `!stats NFL_DAT_1952`"
+    },
+    "dallas texans": {
+      "keys": [
+        "NFL_DAT_1952",
+        "AFL_DAT_1960"
+      ],
+      "count": 2,
+      "choices": "Dallas Texans (NFL, 1952) — `!stats NFL_DAT_1952`\nDallas Texans (AFL, 1960) — `!stats AFL_DAT_1960`"
+    },
+    "baltimore colts 1961": {
+      "keys": [
+        "NFL_BALC_1961"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (NFL, 1961) — `!stats NFL_BALC_1961`"
+    },
+    "balc": {
+      "keys": [
+        "NFL_BALC_1961"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (NFL, 1961) — `!stats NFL_BALC_1961`"
+    },
+    "nfl_balc_1961": {
+      "keys": [
+        "NFL_BALC_1961"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (NFL, 1961) — `!stats NFL_BALC_1961`"
+    },
+    "nfl baltimore colts 1961": {
+      "keys": [
+        "NFL_BALC_1961"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (NFL, 1961) — `!stats NFL_BALC_1961`"
+    },
+    "balc 1961": {
+      "keys": [
+        "NFL_BALC_1961"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (NFL, 1961) — `!stats NFL_BALC_1961`"
+    },
+    "nfl_balc": {
+      "keys": [
+        "NFL_BALC_1961"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (NFL, 1961) — `!stats NFL_BALC_1961`"
+    },
+    "slc 1960": {
+      "keys": [
+        "NFL_SLC_1960"
+      ],
+      "count": 1,
+      "choices": "St. Louis Cardinals (NFL, 1960) — `!stats NFL_SLC_1960`"
+    },
+    "st._louis_cardinals": {
+      "keys": [
+        "NFL_SLC_1960"
+      ],
+      "count": 1,
+      "choices": "St. Louis Cardinals (NFL, 1960) — `!stats NFL_SLC_1960`"
+    },
+    "st. louis cardinals": {
+      "keys": [
+        "NFL_SLC_1960"
+      ],
+      "count": 1,
+      "choices": "St. Louis Cardinals (NFL, 1960) — `!stats NFL_SLC_1960`"
+    },
+    "slc": {
+      "keys": [
+        "NFL_SLC_1960"
+      ],
+      "count": 1,
+      "choices": "St. Louis Cardinals (NFL, 1960) — `!stats NFL_SLC_1960`"
+    },
+    "nfl_slc_1960": {
+      "keys": [
+        "NFL_SLC_1960"
+      ],
+      "count": 1,
+      "choices": "St. Louis Cardinals (NFL, 1960) — `!stats NFL_SLC_1960`"
+    },
+    "nfl st. louis cardinals 1960": {
+      "keys": [
+        "NFL_SLC_1960"
+      ],
+      "count": 1,
+      "choices": "St. Louis Cardinals (NFL, 1960) — `!stats NFL_SLC_1960`"
+    },
+    "nfl st. louis cardinals": {
+      "keys": [
+        "NFL_SLC_1960"
+      ],
+      "count": 1,
+      "choices": "St. Louis Cardinals (NFL, 1960) — `!stats NFL_SLC_1960`"
+    },
+    "nfl_slc": {
+      "keys": [
+        "NFL_SLC_1960"
+      ],
+      "count": 1,
+      "choices": "St. Louis Cardinals (NFL, 1960) — `!stats NFL_SLC_1960`"
+    },
+    "st. louis cardinals 1960": {
+      "keys": [
+        "NFL_SLC_1960"
+      ],
+      "count": 1,
+      "choices": "St. Louis Cardinals (NFL, 1960) — `!stats NFL_SLC_1960`"
+    },
+    "nfl_bop_1970": {
+      "keys": [
+        "NFL_BOP_1970"
+      ],
+      "count": 1,
+      "choices": "Boston Patriots (NFL, 1970) — `!stats NFL_BOP_1970`"
+    },
+    "boston_patriots": {
+      "keys": [
+        "NFL_BOP_1970",
+        "AFL_BOP_1960"
+      ],
+      "count": 2,
+      "choices": "Boston Patriots (NFL, 1970) — `!stats NFL_BOP_1970`\nBoston Patriots (AFL, 1960) — `!stats AFL_BOP_1960`"
+    },
+    "bop": {
+      "keys": [
+        "NFL_BOP_1970",
+        "AFL_BOP_1960"
+      ],
+      "count": 2,
+      "choices": "Boston Patriots (NFL, 1970) — `!stats NFL_BOP_1970`\nBoston Patriots (AFL, 1960) — `!stats AFL_BOP_1960`"
+    },
+    "nfl boston patriots": {
+      "keys": [
+        "NFL_BOP_1970"
+      ],
+      "count": 1,
+      "choices": "Boston Patriots (NFL, 1970) — `!stats NFL_BOP_1970`"
+    },
+    "nfl_bop": {
+      "keys": [
+        "NFL_BOP_1970"
+      ],
+      "count": 1,
+      "choices": "Boston Patriots (NFL, 1970) — `!stats NFL_BOP_1970`"
+    },
+    "boston patriots": {
+      "keys": [
+        "NFL_BOP_1970",
+        "AFL_BOP_1960"
+      ],
+      "count": 2,
+      "choices": "Boston Patriots (NFL, 1970) — `!stats NFL_BOP_1970`\nBoston Patriots (AFL, 1960) — `!stats AFL_BOP_1960`"
+    },
+    "bop 1970": {
+      "keys": [
+        "NFL_BOP_1970"
+      ],
+      "count": 1,
+      "choices": "Boston Patriots (NFL, 1970) — `!stats NFL_BOP_1970`"
+    },
+    "nfl boston patriots 1970": {
+      "keys": [
+        "NFL_BOP_1970"
+      ],
+      "count": 1,
+      "choices": "Boston Patriots (NFL, 1970) — `!stats NFL_BOP_1970`"
+    },
+    "boston patriots 1970": {
+      "keys": [
+        "NFL_BOP_1970"
+      ],
+      "count": 1,
+      "choices": "Boston Patriots (NFL, 1970) — `!stats NFL_BOP_1970`"
+    },
+    "nfl_houo": {
+      "keys": [
+        "NFL_HOUO_1970"
+      ],
+      "count": 1,
+      "choices": "Houston Oilers (NFL, 1970) — `!stats NFL_HOUO_1970`"
+    },
+    "houo 1970": {
+      "keys": [
+        "NFL_HOUO_1970"
+      ],
+      "count": 1,
+      "choices": "Houston Oilers (NFL, 1970) — `!stats NFL_HOUO_1970`"
+    },
+    "nfl houston oilers 1970": {
+      "keys": [
+        "NFL_HOUO_1970"
+      ],
+      "count": 1,
+      "choices": "Houston Oilers (NFL, 1970) — `!stats NFL_HOUO_1970`"
+    },
+    "houston_oilers": {
+      "keys": [
+        "NFL_HOUO_1970",
+        "AFL_HOU_1960"
+      ],
+      "count": 2,
+      "choices": "Houston Oilers (NFL, 1970) — `!stats NFL_HOUO_1970`\nHouston Oilers (AFL, 1960) — `!stats AFL_HOU_1960`"
+    },
+    "nfl_houo_1970": {
+      "keys": [
+        "NFL_HOUO_1970"
+      ],
+      "count": 1,
+      "choices": "Houston Oilers (NFL, 1970) — `!stats NFL_HOUO_1970`"
+    },
+    "houston oilers 1970": {
+      "keys": [
+        "NFL_HOUO_1970"
+      ],
+      "count": 1,
+      "choices": "Houston Oilers (NFL, 1970) — `!stats NFL_HOUO_1970`"
+    },
+    "nfl houston oilers": {
+      "keys": [
+        "NFL_HOUO_1970"
+      ],
+      "count": 1,
+      "choices": "Houston Oilers (NFL, 1970) — `!stats NFL_HOUO_1970`"
+    },
+    "houston oilers": {
+      "keys": [
+        "NFL_HOUO_1970",
+        "AFL_HOU_1960"
+      ],
+      "count": 2,
+      "choices": "Houston Oilers (NFL, 1970) — `!stats NFL_HOUO_1970`\nHouston Oilers (AFL, 1960) — `!stats AFL_HOU_1960`"
+    },
+    "houo": {
+      "keys": [
+        "NFL_HOUO_1970"
+      ],
+      "count": 1,
+      "choices": "Houston Oilers (NFL, 1970) — `!stats NFL_HOUO_1970`"
+    },
+    "nfl_sdc_1970": {
+      "keys": [
+        "NFL_SDC_1970"
+      ],
+      "count": 1,
+      "choices": "San Diego Chargers (NFL, 1970) — `!stats NFL_SDC_1970`"
+    },
+    "san diego chargers 1970": {
+      "keys": [
+        "NFL_SDC_1970"
+      ],
+      "count": 1,
+      "choices": "San Diego Chargers (NFL, 1970) — `!stats NFL_SDC_1970`"
+    },
+    "san_diego_chargers": {
+      "keys": [
+        "NFL_SDC_1970",
+        "AFL_SDC_1961"
+      ],
+      "count": 2,
+      "choices": "San Diego Chargers (NFL, 1970) — `!stats NFL_SDC_1970`\nSan Diego Chargers (AFL, 1961) — `!stats AFL_SDC_1961`"
+    },
+    "sdc 1970": {
+      "keys": [
+        "NFL_SDC_1970"
+      ],
+      "count": 1,
+      "choices": "San Diego Chargers (NFL, 1970) — `!stats NFL_SDC_1970`"
+    },
+    "sdc": {
+      "keys": [
+        "NFL_SDC_1970",
+        "AFL_SDC_1961"
+      ],
+      "count": 2,
+      "choices": "San Diego Chargers (NFL, 1970) — `!stats NFL_SDC_1970`\nSan Diego Chargers (AFL, 1961) — `!stats AFL_SDC_1961`"
+    },
+    "nfl san diego chargers": {
+      "keys": [
+        "NFL_SDC_1970"
+      ],
+      "count": 1,
+      "choices": "San Diego Chargers (NFL, 1970) — `!stats NFL_SDC_1970`"
+    },
+    "nfl_sdc": {
+      "keys": [
+        "NFL_SDC_1970"
+      ],
+      "count": 1,
+      "choices": "San Diego Chargers (NFL, 1970) — `!stats NFL_SDC_1970`"
+    },
+    "nfl san diego chargers 1970": {
+      "keys": [
+        "NFL_SDC_1970"
+      ],
+      "count": 1,
+      "choices": "San Diego Chargers (NFL, 1970) — `!stats NFL_SDC_1970`"
+    },
+    "san diego chargers": {
+      "keys": [
+        "NFL_SDC_1970",
+        "AFL_SDC_1961"
+      ],
+      "count": 2,
+      "choices": "San Diego Chargers (NFL, 1970) — `!stats NFL_SDC_1970`\nSan Diego Chargers (AFL, 1961) — `!stats AFL_SDC_1961`"
+    },
+    "nfl_larai": {
+      "keys": [
+        "NFL_LARAI_1982"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Raiders (NFL, 1982) — `!stats NFL_LARAI_1982`"
+    },
+    "los angeles raiders": {
+      "keys": [
+        "NFL_LARAI_1982"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Raiders (NFL, 1982) — `!stats NFL_LARAI_1982`"
+    },
+    "nfl los angeles raiders 1982": {
+      "keys": [
+        "NFL_LARAI_1982"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Raiders (NFL, 1982) — `!stats NFL_LARAI_1982`"
+    },
+    "larai": {
+      "keys": [
+        "NFL_LARAI_1982"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Raiders (NFL, 1982) — `!stats NFL_LARAI_1982`"
+    },
+    "los_angeles_raiders": {
+      "keys": [
+        "NFL_LARAI_1982"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Raiders (NFL, 1982) — `!stats NFL_LARAI_1982`"
+    },
+    "larai 1982": {
+      "keys": [
+        "NFL_LARAI_1982"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Raiders (NFL, 1982) — `!stats NFL_LARAI_1982`"
+    },
+    "los angeles raiders 1982": {
+      "keys": [
+        "NFL_LARAI_1982"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Raiders (NFL, 1982) — `!stats NFL_LARAI_1982`"
+    },
+    "nfl los angeles raiders": {
+      "keys": [
+        "NFL_LARAI_1982"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Raiders (NFL, 1982) — `!stats NFL_LARAI_1982`"
+    },
+    "nfl_larai_1982": {
+      "keys": [
+        "NFL_LARAI_1982"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Raiders (NFL, 1982) — `!stats NFL_LARAI_1982`"
+    },
+    "nfl_phxc_1988": {
+      "keys": [
+        "NFL_PHXC_1988"
+      ],
+      "count": 1,
+      "choices": "Phoenix Cardinals (NFL, 1988) — `!stats NFL_PHXC_1988`"
+    },
+    "phoenix_cardinals": {
+      "keys": [
+        "NFL_PHXC_1988"
+      ],
+      "count": 1,
+      "choices": "Phoenix Cardinals (NFL, 1988) — `!stats NFL_PHXC_1988`"
+    },
+    "phoenix cardinals 1988": {
+      "keys": [
+        "NFL_PHXC_1988"
+      ],
+      "count": 1,
+      "choices": "Phoenix Cardinals (NFL, 1988) — `!stats NFL_PHXC_1988`"
+    },
+    "phxc": {
+      "keys": [
+        "NFL_PHXC_1988"
+      ],
+      "count": 1,
+      "choices": "Phoenix Cardinals (NFL, 1988) — `!stats NFL_PHXC_1988`"
+    },
+    "nfl phoenix cardinals": {
+      "keys": [
+        "NFL_PHXC_1988"
+      ],
+      "count": 1,
+      "choices": "Phoenix Cardinals (NFL, 1988) — `!stats NFL_PHXC_1988`"
+    },
+    "nfl phoenix cardinals 1988": {
+      "keys": [
+        "NFL_PHXC_1988"
+      ],
+      "count": 1,
+      "choices": "Phoenix Cardinals (NFL, 1988) — `!stats NFL_PHXC_1988`"
+    },
+    "phoenix cardinals": {
+      "keys": [
+        "NFL_PHXC_1988"
+      ],
+      "count": 1,
+      "choices": "Phoenix Cardinals (NFL, 1988) — `!stats NFL_PHXC_1988`"
+    },
+    "phxc 1988": {
+      "keys": [
+        "NFL_PHXC_1988"
+      ],
+      "count": 1,
+      "choices": "Phoenix Cardinals (NFL, 1988) — `!stats NFL_PHXC_1988`"
+    },
+    "nfl_phxc": {
+      "keys": [
+        "NFL_PHXC_1988"
+      ],
+      "count": 1,
+      "choices": "Phoenix Cardinals (NFL, 1988) — `!stats NFL_PHXC_1988`"
+    },
+    "st. louis rams": {
+      "keys": [
+        "NFL_SLR_1995"
+      ],
+      "count": 1,
+      "choices": "St. Louis Rams (NFL, 1995) — `!stats NFL_SLR_1995`"
+    },
+    "st. louis rams 1995": {
+      "keys": [
+        "NFL_SLR_1995"
+      ],
+      "count": 1,
+      "choices": "St. Louis Rams (NFL, 1995) — `!stats NFL_SLR_1995`"
+    },
+    "slr 1995": {
+      "keys": [
+        "NFL_SLR_1995"
+      ],
+      "count": 1,
+      "choices": "St. Louis Rams (NFL, 1995) — `!stats NFL_SLR_1995`"
+    },
+    "nfl_slr": {
+      "keys": [
+        "NFL_SLR_1995"
+      ],
+      "count": 1,
+      "choices": "St. Louis Rams (NFL, 1995) — `!stats NFL_SLR_1995`"
+    },
+    "nfl_slr_1995": {
+      "keys": [
+        "NFL_SLR_1995"
+      ],
+      "count": 1,
+      "choices": "St. Louis Rams (NFL, 1995) — `!stats NFL_SLR_1995`"
+    },
+    "slr": {
+      "keys": [
+        "NFL_SLR_1995"
+      ],
+      "count": 1,
+      "choices": "St. Louis Rams (NFL, 1995) — `!stats NFL_SLR_1995`"
+    },
+    "nfl st. louis rams 1995": {
+      "keys": [
+        "NFL_SLR_1995"
+      ],
+      "count": 1,
+      "choices": "St. Louis Rams (NFL, 1995) — `!stats NFL_SLR_1995`"
+    },
+    "st._louis_rams": {
+      "keys": [
+        "NFL_SLR_1995"
+      ],
+      "count": 1,
+      "choices": "St. Louis Rams (NFL, 1995) — `!stats NFL_SLR_1995`"
+    },
+    "nfl st. louis rams": {
+      "keys": [
+        "NFL_SLR_1995"
+      ],
+      "count": 1,
+      "choices": "St. Louis Rams (NFL, 1995) — `!stats NFL_SLR_1995`"
+    },
+    "nfl tennessee oilers": {
+      "keys": [
+        "NFL_TEN_1997"
+      ],
+      "count": 1,
+      "choices": "Tennessee Oilers (NFL, 1997) — `!stats NFL_TEN_1997`"
+    },
+    "ten 1997": {
+      "keys": [
+        "NFL_TEN_1997"
+      ],
+      "count": 1,
+      "choices": "Tennessee Oilers (NFL, 1997) — `!stats NFL_TEN_1997`"
+    },
+    "nfl tennessee oilers 1997": {
+      "keys": [
+        "NFL_TEN_1997"
+      ],
+      "count": 1,
+      "choices": "Tennessee Oilers (NFL, 1997) — `!stats NFL_TEN_1997`"
+    },
+    "tennessee oilers": {
+      "keys": [
+        "NFL_TEN_1997"
+      ],
+      "count": 1,
+      "choices": "Tennessee Oilers (NFL, 1997) — `!stats NFL_TEN_1997`"
+    },
+    "tennessee_oilers": {
+      "keys": [
+        "NFL_TEN_1997"
+      ],
+      "count": 1,
+      "choices": "Tennessee Oilers (NFL, 1997) — `!stats NFL_TEN_1997`"
+    },
+    "tennessee oilers 1997": {
+      "keys": [
+        "NFL_TEN_1997"
+      ],
+      "count": 1,
+      "choices": "Tennessee Oilers (NFL, 1997) — `!stats NFL_TEN_1997`"
+    },
+    "nfl_ten_1997": {
+      "keys": [
+        "NFL_TEN_1997"
+      ],
+      "count": 1,
+      "choices": "Tennessee Oilers (NFL, 1997) — `!stats NFL_TEN_1997`"
+    },
+    "nfl_oak_2019": {
+      "keys": [
+        "NFL_OAK_2019"
+      ],
+      "count": 1,
+      "choices": "Oakland Raiders (NFL, 2019) — `!stats NFL_OAK_2019`"
+    },
+    "oakland_raiders": {
+      "keys": [
+        "NFL_OAK_2019",
+        "AFL_OAK_1960"
+      ],
+      "count": 2,
+      "choices": "Oakland Raiders (NFL, 2019) — `!stats NFL_OAK_2019`\nOakland Raiders (AFL, 1960) — `!stats AFL_OAK_1960`"
+    },
+    "oakland raiders 2019": {
+      "keys": [
+        "NFL_OAK_2019"
+      ],
+      "count": 1,
+      "choices": "Oakland Raiders (NFL, 2019) — `!stats NFL_OAK_2019`"
+    },
+    "nfl oakland raiders": {
+      "keys": [
+        "NFL_OAK_2019"
+      ],
+      "count": 1,
+      "choices": "Oakland Raiders (NFL, 2019) — `!stats NFL_OAK_2019`"
+    },
+    "oak 2019": {
+      "keys": [
+        "NFL_OAK_2019"
+      ],
+      "count": 1,
+      "choices": "Oakland Raiders (NFL, 2019) — `!stats NFL_OAK_2019`"
+    },
+    "oakland raiders": {
+      "keys": [
+        "NFL_OAK_2019",
+        "AFL_OAK_1960"
+      ],
+      "count": 2,
+      "choices": "Oakland Raiders (NFL, 2019) — `!stats NFL_OAK_2019`\nOakland Raiders (AFL, 1960) — `!stats AFL_OAK_1960`"
+    },
+    "nfl_oak": {
+      "keys": [
+        "NFL_OAK_2019"
+      ],
+      "count": 1,
+      "choices": "Oakland Raiders (NFL, 2019) — `!stats NFL_OAK_2019`"
+    },
+    "oak": {
+      "keys": [
+        "NFL_OAK_2019",
+        "AFL_OAK_1960"
+      ],
+      "count": 2,
+      "choices": "Oakland Raiders (NFL, 2019) — `!stats NFL_OAK_2019`\nOakland Raiders (AFL, 1960) — `!stats AFL_OAK_1960`"
+    },
+    "nfl oakland raiders 2019": {
+      "keys": [
+        "NFL_OAK_2019"
+      ],
+      "count": 1,
+      "choices": "Oakland Raiders (NFL, 2019) — `!stats NFL_OAK_2019`"
+    },
+    "nfl_wft_2020": {
+      "keys": [
+        "NFL_WFT_2020"
+      ],
+      "count": 1,
+      "choices": "Washington Football Team (NFL, 2020) — `!stats NFL_WFT_2020`"
+    },
+    "washington_football_team": {
+      "keys": [
+        "NFL_WFT_2020"
+      ],
+      "count": 1,
+      "choices": "Washington Football Team (NFL, 2020) — `!stats NFL_WFT_2020`"
+    },
+    "wft": {
+      "keys": [
+        "NFL_WFT_2020"
+      ],
+      "count": 1,
+      "choices": "Washington Football Team (NFL, 2020) — `!stats NFL_WFT_2020`"
+    },
+    "nfl_wft": {
+      "keys": [
+        "NFL_WFT_2020"
+      ],
+      "count": 1,
+      "choices": "Washington Football Team (NFL, 2020) — `!stats NFL_WFT_2020`"
+    },
+    "wft 2020": {
+      "keys": [
+        "NFL_WFT_2020"
+      ],
+      "count": 1,
+      "choices": "Washington Football Team (NFL, 2020) — `!stats NFL_WFT_2020`"
+    },
+    "washington football team": {
+      "keys": [
+        "NFL_WFT_2020"
+      ],
+      "count": 1,
+      "choices": "Washington Football Team (NFL, 2020) — `!stats NFL_WFT_2020`"
+    },
+    "nfl washington football team 2020": {
+      "keys": [
+        "NFL_WFT_2020"
+      ],
+      "count": 1,
+      "choices": "Washington Football Team (NFL, 2020) — `!stats NFL_WFT_2020`"
+    },
+    "nfl washington football team": {
+      "keys": [
+        "NFL_WFT_2020"
+      ],
+      "count": 1,
+      "choices": "Washington Football Team (NFL, 2020) — `!stats NFL_WFT_2020`"
+    },
+    "washington football team 2020": {
+      "keys": [
+        "NFL_WFT_2020"
+      ],
+      "count": 1,
+      "choices": "Washington Football Team (NFL, 2020) — `!stats NFL_WFT_2020`"
+    },
+    "brooklyn dodgers 1946": {
+      "keys": [
+        "AAFC_BBD_1946"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Dodgers (AAFC, 1946) — `!stats AAFC_BBD_1946`"
+    },
+    "aafc brooklyn dodgers": {
+      "keys": [
+        "AAFC_BBD_1946"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Dodgers (AAFC, 1946) — `!stats AAFC_BBD_1946`"
+    },
+    "aafc_bbd_1946": {
+      "keys": [
+        "AAFC_BBD_1946"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Dodgers (AAFC, 1946) — `!stats AAFC_BBD_1946`"
+    },
+    "aafc_bbd": {
+      "keys": [
+        "AAFC_BBD_1946"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Dodgers (AAFC, 1946) — `!stats AAFC_BBD_1946`"
+    },
+    "bbd 1946": {
+      "keys": [
+        "AAFC_BBD_1946"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Dodgers (AAFC, 1946) — `!stats AAFC_BBD_1946`"
+    },
+    "aafc brooklyn dodgers 1946": {
+      "keys": [
+        "AAFC_BBD_1946"
+      ],
+      "count": 1,
+      "choices": "Brooklyn Dodgers (AAFC, 1946) — `!stats AAFC_BBD_1946`"
+    },
+    "aafc_cbr": {
+      "keys": [
+        "AAFC_CBR_1946"
+      ],
+      "count": 1,
+      "choices": "Cleveland Browns (AAFC, 1946) — `!stats AAFC_CBR_1946`"
+    },
+    "aafc cleveland browns 1946": {
+      "keys": [
+        "AAFC_CBR_1946"
+      ],
+      "count": 1,
+      "choices": "Cleveland Browns (AAFC, 1946) — `!stats AAFC_CBR_1946`"
+    },
+    "cbr": {
+      "keys": [
+        "AAFC_CBR_1946"
+      ],
+      "count": 1,
+      "choices": "Cleveland Browns (AAFC, 1946) — `!stats AAFC_CBR_1946`"
+    },
+    "aafc_cbr_1946": {
+      "keys": [
+        "AAFC_CBR_1946"
+      ],
+      "count": 1,
+      "choices": "Cleveland Browns (AAFC, 1946) — `!stats AAFC_CBR_1946`"
+    },
+    "cbr 1946": {
+      "keys": [
+        "AAFC_CBR_1946"
+      ],
+      "count": 1,
+      "choices": "Cleveland Browns (AAFC, 1946) — `!stats AAFC_CBR_1946`"
+    },
+    "cleveland browns 1946": {
+      "keys": [
+        "AAFC_CBR_1946"
+      ],
+      "count": 1,
+      "choices": "Cleveland Browns (AAFC, 1946) — `!stats AAFC_CBR_1946`"
+    },
+    "aafc cleveland browns": {
+      "keys": [
+        "AAFC_CBR_1946"
+      ],
+      "count": 1,
+      "choices": "Cleveland Browns (AAFC, 1946) — `!stats AAFC_CBR_1946`"
+    },
+    "aafc san francisco 49ers 1946": {
+      "keys": [
+        "AAFC_SFF_1946"
+      ],
+      "count": 1,
+      "choices": "San Francisco 49ers (AAFC, 1946) — `!stats AAFC_SFF_1946`"
+    },
+    "aafc_sff_1946": {
+      "keys": [
+        "AAFC_SFF_1946"
+      ],
+      "count": 1,
+      "choices": "San Francisco 49ers (AAFC, 1946) — `!stats AAFC_SFF_1946`"
+    },
+    "aafc san francisco 49ers": {
+      "keys": [
+        "AAFC_SFF_1946"
+      ],
+      "count": 1,
+      "choices": "San Francisco 49ers (AAFC, 1946) — `!stats AAFC_SFF_1946`"
+    },
+    "sff 1946": {
+      "keys": [
+        "AAFC_SFF_1946"
+      ],
+      "count": 1,
+      "choices": "San Francisco 49ers (AAFC, 1946) — `!stats AAFC_SFF_1946`"
+    },
+    "san francisco 49ers 1946": {
+      "keys": [
+        "AAFC_SFF_1946"
+      ],
+      "count": 1,
+      "choices": "San Francisco 49ers (AAFC, 1946) — `!stats AAFC_SFF_1946`"
+    },
+    "aafc_sff": {
+      "keys": [
+        "AAFC_SFF_1946"
+      ],
+      "count": 1,
+      "choices": "San Francisco 49ers (AAFC, 1946) — `!stats AAFC_SFF_1946`"
+    },
+    "sff": {
+      "keys": [
+        "AAFC_SFF_1946"
+      ],
+      "count": 1,
+      "choices": "San Francisco 49ers (AAFC, 1946) — `!stats AAFC_SFF_1946`"
+    },
+    "nya 1946": {
+      "keys": [
+        "AAFC_NYA_1946"
+      ],
+      "count": 1,
+      "choices": "New York Yankees (AAFC, 1946) — `!stats AAFC_NYA_1946`"
+    },
+    "aafc new york yankees": {
+      "keys": [
+        "AAFC_NYA_1946"
+      ],
+      "count": 1,
+      "choices": "New York Yankees (AAFC, 1946) — `!stats AAFC_NYA_1946`"
+    },
+    "new york yankees 1946": {
+      "keys": [
+        "AAFC_NYA_1946"
+      ],
+      "count": 1,
+      "choices": "New York Yankees (AAFC, 1946) — `!stats AAFC_NYA_1946`"
+    },
+    "aafc_nya_1946": {
+      "keys": [
+        "AAFC_NYA_1946"
+      ],
+      "count": 1,
+      "choices": "New York Yankees (AAFC, 1946) — `!stats AAFC_NYA_1946`"
+    },
+    "nya": {
+      "keys": [
+        "AAFC_NYA_1946"
+      ],
+      "count": 1,
+      "choices": "New York Yankees (AAFC, 1946) — `!stats AAFC_NYA_1946`"
+    },
+    "aafc new york yankees 1946": {
+      "keys": [
+        "AAFC_NYA_1946"
+      ],
+      "count": 1,
+      "choices": "New York Yankees (AAFC, 1946) — `!stats AAFC_NYA_1946`"
+    },
+    "aafc_nya": {
+      "keys": [
+        "AAFC_NYA_1946"
+      ],
+      "count": 1,
+      "choices": "New York Yankees (AAFC, 1946) — `!stats AAFC_NYA_1946`"
+    },
+    "aafc buffalo bisons 1946": {
+      "keys": [
+        "AAFC_BUF_1946"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bisons (AAFC, 1946) — `!stats AAFC_BUF_1946`"
+    },
+    "aafc_buf_1946": {
+      "keys": [
+        "AAFC_BUF_1946"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bisons (AAFC, 1946) — `!stats AAFC_BUF_1946`"
+    },
+    "aafc_buf": {
+      "keys": [
+        "AAFC_BUF_1946"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bisons (AAFC, 1946) — `!stats AAFC_BUF_1946`"
+    },
+    "aafc buffalo bisons": {
+      "keys": [
+        "AAFC_BUF_1946"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bisons (AAFC, 1946) — `!stats AAFC_BUF_1946`"
+    },
+    "buffalo bisons 1946": {
+      "keys": [
+        "AAFC_BUF_1946"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bisons (AAFC, 1946) — `!stats AAFC_BUF_1946`"
+    },
+    "buf 1946": {
+      "keys": [
+        "AAFC_BUF_1946"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bisons (AAFC, 1946) — `!stats AAFC_BUF_1946`"
+    },
+    "aafc_chi": {
+      "keys": [
+        "AAFC_CHI_1946"
+      ],
+      "count": 1,
+      "choices": "Chicago Rockets (AAFC, 1946) — `!stats AAFC_CHI_1946`"
+    },
+    "chicago_rockets": {
+      "keys": [
+        "AAFC_CHI_1946"
+      ],
+      "count": 1,
+      "choices": "Chicago Rockets (AAFC, 1946) — `!stats AAFC_CHI_1946`"
+    },
+    "chicago rockets": {
+      "keys": [
+        "AAFC_CHI_1946"
+      ],
+      "count": 1,
+      "choices": "Chicago Rockets (AAFC, 1946) — `!stats AAFC_CHI_1946`"
+    },
+    "aafc chicago rockets": {
+      "keys": [
+        "AAFC_CHI_1946"
+      ],
+      "count": 1,
+      "choices": "Chicago Rockets (AAFC, 1946) — `!stats AAFC_CHI_1946`"
+    },
+    "chicago rockets 1946": {
+      "keys": [
+        "AAFC_CHI_1946"
+      ],
+      "count": 1,
+      "choices": "Chicago Rockets (AAFC, 1946) — `!stats AAFC_CHI_1946`"
+    },
+    "aafc chicago rockets 1946": {
+      "keys": [
+        "AAFC_CHI_1946"
+      ],
+      "count": 1,
+      "choices": "Chicago Rockets (AAFC, 1946) — `!stats AAFC_CHI_1946`"
+    },
+    "aafc_chi_1946": {
+      "keys": [
+        "AAFC_CHI_1946"
+      ],
+      "count": 1,
+      "choices": "Chicago Rockets (AAFC, 1946) — `!stats AAFC_CHI_1946`"
+    },
+    "chi 1946": {
+      "keys": [
+        "AAFC_CHI_1946"
+      ],
+      "count": 1,
+      "choices": "Chicago Rockets (AAFC, 1946) — `!stats AAFC_CHI_1946`"
+    },
+    "aafc los angeles dons": {
+      "keys": [
+        "AAFC_LAD_1946"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Dons (AAFC, 1946) — `!stats AAFC_LAD_1946`"
+    },
+    "los angeles dons": {
+      "keys": [
+        "AAFC_LAD_1946"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Dons (AAFC, 1946) — `!stats AAFC_LAD_1946`"
+    },
+    "lad": {
+      "keys": [
+        "AAFC_LAD_1946"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Dons (AAFC, 1946) — `!stats AAFC_LAD_1946`"
+    },
+    "aafc_lad": {
+      "keys": [
+        "AAFC_LAD_1946"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Dons (AAFC, 1946) — `!stats AAFC_LAD_1946`"
+    },
+    "lad 1946": {
+      "keys": [
+        "AAFC_LAD_1946"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Dons (AAFC, 1946) — `!stats AAFC_LAD_1946`"
+    },
+    "los angeles dons 1946": {
+      "keys": [
+        "AAFC_LAD_1946"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Dons (AAFC, 1946) — `!stats AAFC_LAD_1946`"
+    },
+    "aafc_lad_1946": {
+      "keys": [
+        "AAFC_LAD_1946"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Dons (AAFC, 1946) — `!stats AAFC_LAD_1946`"
+    },
+    "los_angeles_dons": {
+      "keys": [
+        "AAFC_LAD_1946"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Dons (AAFC, 1946) — `!stats AAFC_LAD_1946`"
+    },
+    "aafc los angeles dons 1946": {
+      "keys": [
+        "AAFC_LAD_1946"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Dons (AAFC, 1946) — `!stats AAFC_LAD_1946`"
+    },
+    "aafc_mia": {
+      "keys": [
+        "AAFC_MIA_1946"
+      ],
+      "count": 1,
+      "choices": "Miami Seahawks (AAFC, 1946) — `!stats AAFC_MIA_1946`"
+    },
+    "miami seahawks": {
+      "keys": [
+        "AAFC_MIA_1946"
+      ],
+      "count": 1,
+      "choices": "Miami Seahawks (AAFC, 1946) — `!stats AAFC_MIA_1946`"
+    },
+    "mia 1946": {
+      "keys": [
+        "AAFC_MIA_1946"
+      ],
+      "count": 1,
+      "choices": "Miami Seahawks (AAFC, 1946) — `!stats AAFC_MIA_1946`"
+    },
+    "miami seahawks 1946": {
+      "keys": [
+        "AAFC_MIA_1946"
+      ],
+      "count": 1,
+      "choices": "Miami Seahawks (AAFC, 1946) — `!stats AAFC_MIA_1946`"
+    },
+    "aafc miami seahawks 1946": {
+      "keys": [
+        "AAFC_MIA_1946"
+      ],
+      "count": 1,
+      "choices": "Miami Seahawks (AAFC, 1946) — `!stats AAFC_MIA_1946`"
+    },
+    "aafc miami seahawks": {
+      "keys": [
+        "AAFC_MIA_1946"
+      ],
+      "count": 1,
+      "choices": "Miami Seahawks (AAFC, 1946) — `!stats AAFC_MIA_1946`"
+    },
+    "aafc_mia_1946": {
+      "keys": [
+        "AAFC_MIA_1946"
+      ],
+      "count": 1,
+      "choices": "Miami Seahawks (AAFC, 1946) — `!stats AAFC_MIA_1946`"
+    },
+    "miami_seahawks": {
+      "keys": [
+        "AAFC_MIA_1946"
+      ],
+      "count": 1,
+      "choices": "Miami Seahawks (AAFC, 1946) — `!stats AAFC_MIA_1946`"
+    },
+    "aafc_bal_1947": {
+      "keys": [
+        "AAFC_BAL_1947"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (AAFC, 1947) — `!stats AAFC_BAL_1947`"
+    },
+    "bal 1947": {
+      "keys": [
+        "AAFC_BAL_1947"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (AAFC, 1947) — `!stats AAFC_BAL_1947`"
+    },
+    "baltimore colts 1947": {
+      "keys": [
+        "AAFC_BAL_1947"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (AAFC, 1947) — `!stats AAFC_BAL_1947`"
+    },
+    "aafc baltimore colts 1947": {
+      "keys": [
+        "AAFC_BAL_1947"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (AAFC, 1947) — `!stats AAFC_BAL_1947`"
+    },
+    "aafc_bal": {
+      "keys": [
+        "AAFC_BAL_1947"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (AAFC, 1947) — `!stats AAFC_BAL_1947`"
+    },
+    "aafc baltimore colts": {
+      "keys": [
+        "AAFC_BAL_1947"
+      ],
+      "count": 1,
+      "choices": "Baltimore Colts (AAFC, 1947) — `!stats AAFC_BAL_1947`"
+    },
+    "aafc_bib_1947": {
+      "keys": [
+        "AAFC_BIB_1947"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bills (AAFC, 1947) — `!stats AAFC_BIB_1947`"
+    },
+    "bib 1947": {
+      "keys": [
+        "AAFC_BIB_1947"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bills (AAFC, 1947) — `!stats AAFC_BIB_1947`"
+    },
+    "aafc buffalo bills 1947": {
+      "keys": [
+        "AAFC_BIB_1947"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bills (AAFC, 1947) — `!stats AAFC_BIB_1947`"
+    },
+    "buffalo bills 1947": {
+      "keys": [
+        "AAFC_BIB_1947"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bills (AAFC, 1947) — `!stats AAFC_BIB_1947`"
+    },
+    "bib": {
+      "keys": [
+        "AAFC_BIB_1947"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bills (AAFC, 1947) — `!stats AAFC_BIB_1947`"
+    },
+    "aafc buffalo bills": {
+      "keys": [
+        "AAFC_BIB_1947"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bills (AAFC, 1947) — `!stats AAFC_BIB_1947`"
+    },
+    "aafc_bib": {
+      "keys": [
+        "AAFC_BIB_1947"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bills (AAFC, 1947) — `!stats AAFC_BIB_1947`"
+    },
+    "aafc_chh_1949": {
+      "keys": [
+        "AAFC_CHH_1949"
+      ],
+      "count": 1,
+      "choices": "Chicago Hornets (AAFC, 1949) — `!stats AAFC_CHH_1949`"
+    },
+    "chicago_hornets": {
+      "keys": [
+        "AAFC_CHH_1949"
+      ],
+      "count": 1,
+      "choices": "Chicago Hornets (AAFC, 1949) — `!stats AAFC_CHH_1949`"
+    },
+    "chicago hornets": {
+      "keys": [
+        "AAFC_CHH_1949"
+      ],
+      "count": 1,
+      "choices": "Chicago Hornets (AAFC, 1949) — `!stats AAFC_CHH_1949`"
+    },
+    "aafc_chh": {
+      "keys": [
+        "AAFC_CHH_1949"
+      ],
+      "count": 1,
+      "choices": "Chicago Hornets (AAFC, 1949) — `!stats AAFC_CHH_1949`"
+    },
+    "aafc chicago hornets": {
+      "keys": [
+        "AAFC_CHH_1949"
+      ],
+      "count": 1,
+      "choices": "Chicago Hornets (AAFC, 1949) — `!stats AAFC_CHH_1949`"
+    },
+    "chh": {
+      "keys": [
+        "AAFC_CHH_1949"
+      ],
+      "count": 1,
+      "choices": "Chicago Hornets (AAFC, 1949) — `!stats AAFC_CHH_1949`"
+    },
+    "chh 1949": {
+      "keys": [
+        "AAFC_CHH_1949"
+      ],
+      "count": 1,
+      "choices": "Chicago Hornets (AAFC, 1949) — `!stats AAFC_CHH_1949`"
+    },
+    "aafc chicago hornets 1949": {
+      "keys": [
+        "AAFC_CHH_1949"
+      ],
+      "count": 1,
+      "choices": "Chicago Hornets (AAFC, 1949) — `!stats AAFC_CHH_1949`"
+    },
+    "chicago hornets 1949": {
+      "keys": [
+        "AAFC_CHH_1949"
+      ],
+      "count": 1,
+      "choices": "Chicago Hornets (AAFC, 1949) — `!stats AAFC_CHH_1949`"
+    },
+    "brooklyn-new york yankees": {
+      "keys": [
+        "AAFC_NBY_1949"
+      ],
+      "count": 1,
+      "choices": "Brooklyn-New York Yankees (AAFC, 1949) — `!stats AAFC_NBY_1949`"
+    },
+    "nby 1949": {
+      "keys": [
+        "AAFC_NBY_1949"
+      ],
+      "count": 1,
+      "choices": "Brooklyn-New York Yankees (AAFC, 1949) — `!stats AAFC_NBY_1949`"
+    },
+    "nby": {
+      "keys": [
+        "AAFC_NBY_1949"
+      ],
+      "count": 1,
+      "choices": "Brooklyn-New York Yankees (AAFC, 1949) — `!stats AAFC_NBY_1949`"
+    },
+    "aafc_nby": {
+      "keys": [
+        "AAFC_NBY_1949"
+      ],
+      "count": 1,
+      "choices": "Brooklyn-New York Yankees (AAFC, 1949) — `!stats AAFC_NBY_1949`"
+    },
+    "aafc brooklyn-new york yankees": {
+      "keys": [
+        "AAFC_NBY_1949"
+      ],
+      "count": 1,
+      "choices": "Brooklyn-New York Yankees (AAFC, 1949) — `!stats AAFC_NBY_1949`"
+    },
+    "aafc brooklyn-new york yankees 1949": {
+      "keys": [
+        "AAFC_NBY_1949"
+      ],
+      "count": 1,
+      "choices": "Brooklyn-New York Yankees (AAFC, 1949) — `!stats AAFC_NBY_1949`"
+    },
+    "brooklyn-new york yankees 1949": {
+      "keys": [
+        "AAFC_NBY_1949"
+      ],
+      "count": 1,
+      "choices": "Brooklyn-New York Yankees (AAFC, 1949) — `!stats AAFC_NBY_1949`"
+    },
+    "aafc_nby_1949": {
+      "keys": [
+        "AAFC_NBY_1949"
+      ],
+      "count": 1,
+      "choices": "Brooklyn-New York Yankees (AAFC, 1949) — `!stats AAFC_NBY_1949`"
+    },
+    "brooklyn-new_york_yankees": {
+      "keys": [
+        "AAFC_NBY_1949"
+      ],
+      "count": 1,
+      "choices": "Brooklyn-New York Yankees (AAFC, 1949) — `!stats AAFC_NBY_1949`"
+    },
+    "afl_bop_1960": {
+      "keys": [
+        "AFL_BOP_1960"
+      ],
+      "count": 1,
+      "choices": "Boston Patriots (AFL, 1960) — `!stats AFL_BOP_1960`"
+    },
+    "boston patriots 1960": {
+      "keys": [
+        "AFL_BOP_1960"
+      ],
+      "count": 1,
+      "choices": "Boston Patriots (AFL, 1960) — `!stats AFL_BOP_1960`"
+    },
+    "afl boston patriots 1960": {
+      "keys": [
+        "AFL_BOP_1960"
+      ],
+      "count": 1,
+      "choices": "Boston Patriots (AFL, 1960) — `!stats AFL_BOP_1960`"
+    },
+    "afl_bop": {
+      "keys": [
+        "AFL_BOP_1960"
+      ],
+      "count": 1,
+      "choices": "Boston Patriots (AFL, 1960) — `!stats AFL_BOP_1960`"
+    },
+    "bop 1960": {
+      "keys": [
+        "AFL_BOP_1960"
+      ],
+      "count": 1,
+      "choices": "Boston Patriots (AFL, 1960) — `!stats AFL_BOP_1960`"
+    },
+    "afl boston patriots": {
+      "keys": [
+        "AFL_BOP_1960"
+      ],
+      "count": 1,
+      "choices": "Boston Patriots (AFL, 1960) — `!stats AFL_BOP_1960`"
+    },
+    "afl_buf": {
+      "keys": [
+        "AFL_BUF_1960"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bills (AFL, 1960) — `!stats AFL_BUF_1960`"
+    },
+    "afl_buf_1960": {
+      "keys": [
+        "AFL_BUF_1960"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bills (AFL, 1960) — `!stats AFL_BUF_1960`"
+    },
+    "buf 1960": {
+      "keys": [
+        "AFL_BUF_1960"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bills (AFL, 1960) — `!stats AFL_BUF_1960`"
+    },
+    "afl buffalo bills": {
+      "keys": [
+        "AFL_BUF_1960"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bills (AFL, 1960) — `!stats AFL_BUF_1960`"
+    },
+    "afl buffalo bills 1960": {
+      "keys": [
+        "AFL_BUF_1960"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bills (AFL, 1960) — `!stats AFL_BUF_1960`"
+    },
+    "buffalo bills 1960": {
+      "keys": [
+        "AFL_BUF_1960"
+      ],
+      "count": 1,
+      "choices": "Buffalo Bills (AFL, 1960) — `!stats AFL_BUF_1960`"
+    },
+    "dallas texans 1960": {
+      "keys": [
+        "AFL_DAT_1960"
+      ],
+      "count": 1,
+      "choices": "Dallas Texans (AFL, 1960) — `!stats AFL_DAT_1960`"
+    },
+    "afl_dat_1960": {
+      "keys": [
+        "AFL_DAT_1960"
+      ],
+      "count": 1,
+      "choices": "Dallas Texans (AFL, 1960) — `!stats AFL_DAT_1960`"
+    },
+    "dat 1960": {
+      "keys": [
+        "AFL_DAT_1960"
+      ],
+      "count": 1,
+      "choices": "Dallas Texans (AFL, 1960) — `!stats AFL_DAT_1960`"
+    },
+    "afl dallas texans": {
+      "keys": [
+        "AFL_DAT_1960"
+      ],
+      "count": 1,
+      "choices": "Dallas Texans (AFL, 1960) — `!stats AFL_DAT_1960`"
+    },
+    "afl dallas texans 1960": {
+      "keys": [
+        "AFL_DAT_1960"
+      ],
+      "count": 1,
+      "choices": "Dallas Texans (AFL, 1960) — `!stats AFL_DAT_1960`"
+    },
+    "afl_dat": {
+      "keys": [
+        "AFL_DAT_1960"
+      ],
+      "count": 1,
+      "choices": "Dallas Texans (AFL, 1960) — `!stats AFL_DAT_1960`"
+    },
+    "afl denver broncos 1960": {
+      "keys": [
+        "AFL_DEN_1960"
+      ],
+      "count": 1,
+      "choices": "Denver Broncos (AFL, 1960) — `!stats AFL_DEN_1960`"
+    },
+    "den 1960": {
+      "keys": [
+        "AFL_DEN_1960"
+      ],
+      "count": 1,
+      "choices": "Denver Broncos (AFL, 1960) — `!stats AFL_DEN_1960`"
+    },
+    "afl denver broncos": {
+      "keys": [
+        "AFL_DEN_1960"
+      ],
+      "count": 1,
+      "choices": "Denver Broncos (AFL, 1960) — `!stats AFL_DEN_1960`"
+    },
+    "afl_den_1960": {
+      "keys": [
+        "AFL_DEN_1960"
+      ],
+      "count": 1,
+      "choices": "Denver Broncos (AFL, 1960) — `!stats AFL_DEN_1960`"
+    },
+    "afl_den": {
+      "keys": [
+        "AFL_DEN_1960"
+      ],
+      "count": 1,
+      "choices": "Denver Broncos (AFL, 1960) — `!stats AFL_DEN_1960`"
+    },
+    "denver broncos 1960": {
+      "keys": [
+        "AFL_DEN_1960"
+      ],
+      "count": 1,
+      "choices": "Denver Broncos (AFL, 1960) — `!stats AFL_DEN_1960`"
+    },
+    "afl_hou": {
+      "keys": [
+        "AFL_HOU_1960"
+      ],
+      "count": 1,
+      "choices": "Houston Oilers (AFL, 1960) — `!stats AFL_HOU_1960`"
+    },
+    "afl houston oilers": {
+      "keys": [
+        "AFL_HOU_1960"
+      ],
+      "count": 1,
+      "choices": "Houston Oilers (AFL, 1960) — `!stats AFL_HOU_1960`"
+    },
+    "afl_hou_1960": {
+      "keys": [
+        "AFL_HOU_1960"
+      ],
+      "count": 1,
+      "choices": "Houston Oilers (AFL, 1960) — `!stats AFL_HOU_1960`"
+    },
+    "houston oilers 1960": {
+      "keys": [
+        "AFL_HOU_1960"
+      ],
+      "count": 1,
+      "choices": "Houston Oilers (AFL, 1960) — `!stats AFL_HOU_1960`"
+    },
+    "afl houston oilers 1960": {
+      "keys": [
+        "AFL_HOU_1960"
+      ],
+      "count": 1,
+      "choices": "Houston Oilers (AFL, 1960) — `!stats AFL_HOU_1960`"
+    },
+    "hou 1960": {
+      "keys": [
+        "AFL_HOU_1960"
+      ],
+      "count": 1,
+      "choices": "Houston Oilers (AFL, 1960) — `!stats AFL_HOU_1960`"
+    },
+    "afl_lac": {
+      "keys": [
+        "AFL_LAC_1960"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Chargers (AFL, 1960) — `!stats AFL_LAC_1960`"
+    },
+    "los angeles chargers 1960": {
+      "keys": [
+        "AFL_LAC_1960"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Chargers (AFL, 1960) — `!stats AFL_LAC_1960`"
+    },
+    "afl los angeles chargers": {
+      "keys": [
+        "AFL_LAC_1960"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Chargers (AFL, 1960) — `!stats AFL_LAC_1960`"
+    },
+    "afl_lac_1960": {
+      "keys": [
+        "AFL_LAC_1960"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Chargers (AFL, 1960) — `!stats AFL_LAC_1960`"
+    },
+    "afl los angeles chargers 1960": {
+      "keys": [
+        "AFL_LAC_1960"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Chargers (AFL, 1960) — `!stats AFL_LAC_1960`"
+    },
+    "lac 1960": {
+      "keys": [
+        "AFL_LAC_1960"
+      ],
+      "count": 1,
+      "choices": "Los Angeles Chargers (AFL, 1960) — `!stats AFL_LAC_1960`"
+    },
+    "titans of new york 1960": {
+      "keys": [
+        "AFL_NYT_1960"
+      ],
+      "count": 1,
+      "choices": "Titans of New York (AFL, 1960) — `!stats AFL_NYT_1960`"
+    },
+    "nyt 1960": {
+      "keys": [
+        "AFL_NYT_1960"
+      ],
+      "count": 1,
+      "choices": "Titans of New York (AFL, 1960) — `!stats AFL_NYT_1960`"
+    },
+    "afl_nyt": {
+      "keys": [
+        "AFL_NYT_1960"
+      ],
+      "count": 1,
+      "choices": "Titans of New York (AFL, 1960) — `!stats AFL_NYT_1960`"
+    },
+    "afl titans of new york": {
+      "keys": [
+        "AFL_NYT_1960"
+      ],
+      "count": 1,
+      "choices": "Titans of New York (AFL, 1960) — `!stats AFL_NYT_1960`"
+    },
+    "afl titans of new york 1960": {
+      "keys": [
+        "AFL_NYT_1960"
+      ],
+      "count": 1,
+      "choices": "Titans of New York (AFL, 1960) — `!stats AFL_NYT_1960`"
+    },
+    "afl_nyt_1960": {
+      "keys": [
+        "AFL_NYT_1960"
+      ],
+      "count": 1,
+      "choices": "Titans of New York (AFL, 1960) — `!stats AFL_NYT_1960`"
+    },
+    "titans_of_new_york": {
+      "keys": [
+        "AFL_NYT_1960"
+      ],
+      "count": 1,
+      "choices": "Titans of New York (AFL, 1960) — `!stats AFL_NYT_1960`"
+    },
+    "titans of new york": {
+      "keys": [
+        "AFL_NYT_1960"
+      ],
+      "count": 1,
+      "choices": "Titans of New York (AFL, 1960) — `!stats AFL_NYT_1960`"
+    },
+    "new york titans": {
+      "keys": [
+        "AFL_NYT_1960"
+      ],
+      "count": 1,
+      "choices": "Titans of New York (AFL, 1960) — `!stats AFL_NYT_1960`"
+    },
+    "afl_oak": {
+      "keys": [
+        "AFL_OAK_1960"
+      ],
+      "count": 1,
+      "choices": "Oakland Raiders (AFL, 1960) — `!stats AFL_OAK_1960`"
+    },
+    "oakland raiders 1960": {
+      "keys": [
+        "AFL_OAK_1960"
+      ],
+      "count": 1,
+      "choices": "Oakland Raiders (AFL, 1960) — `!stats AFL_OAK_1960`"
+    },
+    "oak 1960": {
+      "keys": [
+        "AFL_OAK_1960"
+      ],
+      "count": 1,
+      "choices": "Oakland Raiders (AFL, 1960) — `!stats AFL_OAK_1960`"
+    },
+    "afl oakland raiders 1960": {
+      "keys": [
+        "AFL_OAK_1960"
+      ],
+      "count": 1,
+      "choices": "Oakland Raiders (AFL, 1960) — `!stats AFL_OAK_1960`"
+    },
+    "afl oakland raiders": {
+      "keys": [
+        "AFL_OAK_1960"
+      ],
+      "count": 1,
+      "choices": "Oakland Raiders (AFL, 1960) — `!stats AFL_OAK_1960`"
+    },
+    "afl_oak_1960": {
+      "keys": [
+        "AFL_OAK_1960"
+      ],
+      "count": 1,
+      "choices": "Oakland Raiders (AFL, 1960) — `!stats AFL_OAK_1960`"
+    },
+    "sdc 1961": {
+      "keys": [
+        "AFL_SDC_1961"
+      ],
+      "count": 1,
+      "choices": "San Diego Chargers (AFL, 1961) — `!stats AFL_SDC_1961`"
+    },
+    "afl_sdc": {
+      "keys": [
+        "AFL_SDC_1961"
+      ],
+      "count": 1,
+      "choices": "San Diego Chargers (AFL, 1961) — `!stats AFL_SDC_1961`"
+    },
+    "san diego chargers 1961": {
+      "keys": [
+        "AFL_SDC_1961"
+      ],
+      "count": 1,
+      "choices": "San Diego Chargers (AFL, 1961) — `!stats AFL_SDC_1961`"
+    },
+    "afl san diego chargers": {
+      "keys": [
+        "AFL_SDC_1961"
+      ],
+      "count": 1,
+      "choices": "San Diego Chargers (AFL, 1961) — `!stats AFL_SDC_1961`"
+    },
+    "afl san diego chargers 1961": {
+      "keys": [
+        "AFL_SDC_1961"
+      ],
+      "count": 1,
+      "choices": "San Diego Chargers (AFL, 1961) — `!stats AFL_SDC_1961`"
+    },
+    "afl_sdc_1961": {
+      "keys": [
+        "AFL_SDC_1961"
+      ],
+      "count": 1,
+      "choices": "San Diego Chargers (AFL, 1961) — `!stats AFL_SDC_1961`"
+    },
+    "afl_kcc_1963": {
+      "keys": [
+        "AFL_KCC_1963"
+      ],
+      "count": 1,
+      "choices": "Kansas City Chiefs (AFL, 1963) — `!stats AFL_KCC_1963`"
+    },
+    "kansas city chiefs 1963": {
+      "keys": [
+        "AFL_KCC_1963"
+      ],
+      "count": 1,
+      "choices": "Kansas City Chiefs (AFL, 1963) — `!stats AFL_KCC_1963`"
+    },
+    "afl kansas city chiefs": {
+      "keys": [
+        "AFL_KCC_1963"
+      ],
+      "count": 1,
+      "choices": "Kansas City Chiefs (AFL, 1963) — `!stats AFL_KCC_1963`"
+    },
+    "afl kansas city chiefs 1963": {
+      "keys": [
+        "AFL_KCC_1963"
+      ],
+      "count": 1,
+      "choices": "Kansas City Chiefs (AFL, 1963) — `!stats AFL_KCC_1963`"
+    },
+    "afl_kcc": {
+      "keys": [
+        "AFL_KCC_1963"
+      ],
+      "count": 1,
+      "choices": "Kansas City Chiefs (AFL, 1963) — `!stats AFL_KCC_1963`"
+    },
+    "kcc 1963": {
+      "keys": [
+        "AFL_KCC_1963"
+      ],
+      "count": 1,
+      "choices": "Kansas City Chiefs (AFL, 1963) — `!stats AFL_KCC_1963`"
+    },
+    "new york jets 1963": {
+      "keys": [
+        "AFL_NYJ_1963"
+      ],
+      "count": 1,
+      "choices": "New York Jets (AFL, 1963) — `!stats AFL_NYJ_1963`"
+    },
+    "afl new york jets 1963": {
+      "keys": [
+        "AFL_NYJ_1963"
+      ],
+      "count": 1,
+      "choices": "New York Jets (AFL, 1963) — `!stats AFL_NYJ_1963`"
+    },
+    "afl_nyj_1963": {
+      "keys": [
+        "AFL_NYJ_1963"
+      ],
+      "count": 1,
+      "choices": "New York Jets (AFL, 1963) — `!stats AFL_NYJ_1963`"
+    },
+    "afl new york jets": {
+      "keys": [
+        "AFL_NYJ_1963"
+      ],
+      "count": 1,
+      "choices": "New York Jets (AFL, 1963) — `!stats AFL_NYJ_1963`"
+    },
+    "afl_nyj": {
+      "keys": [
+        "AFL_NYJ_1963"
+      ],
+      "count": 1,
+      "choices": "New York Jets (AFL, 1963) — `!stats AFL_NYJ_1963`"
+    },
+    "nyj 1963": {
+      "keys": [
+        "AFL_NYJ_1963"
+      ],
+      "count": 1,
+      "choices": "New York Jets (AFL, 1963) — `!stats AFL_NYJ_1963`"
+    },
+    "afl miami dolphins 1966": {
+      "keys": [
+        "AFL_MIA_1966"
+      ],
+      "count": 1,
+      "choices": "Miami Dolphins (AFL, 1966) — `!stats AFL_MIA_1966`"
+    },
+    "afl miami dolphins": {
+      "keys": [
+        "AFL_MIA_1966"
+      ],
+      "count": 1,
+      "choices": "Miami Dolphins (AFL, 1966) — `!stats AFL_MIA_1966`"
+    },
+    "miami dolphins 1966": {
+      "keys": [
+        "AFL_MIA_1966"
+      ],
+      "count": 1,
+      "choices": "Miami Dolphins (AFL, 1966) — `!stats AFL_MIA_1966`"
+    },
+    "mia 1966": {
+      "keys": [
+        "AFL_MIA_1966"
+      ],
+      "count": 1,
+      "choices": "Miami Dolphins (AFL, 1966) — `!stats AFL_MIA_1966`"
+    },
+    "afl_mia_1966": {
+      "keys": [
+        "AFL_MIA_1966"
+      ],
+      "count": 1,
+      "choices": "Miami Dolphins (AFL, 1966) — `!stats AFL_MIA_1966`"
+    },
+    "afl_mia": {
+      "keys": [
+        "AFL_MIA_1966"
+      ],
+      "count": 1,
+      "choices": "Miami Dolphins (AFL, 1966) — `!stats AFL_MIA_1966`"
+    },
+    "cin 1968": {
+      "keys": [
+        "AFL_CIN_1968"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Bengals (AFL, 1968) — `!stats AFL_CIN_1968`"
+    },
+    "afl cincinnati bengals": {
+      "keys": [
+        "AFL_CIN_1968"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Bengals (AFL, 1968) — `!stats AFL_CIN_1968`"
+    },
+    "afl_cin_1968": {
+      "keys": [
+        "AFL_CIN_1968"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Bengals (AFL, 1968) — `!stats AFL_CIN_1968`"
+    },
+    "afl_cin": {
+      "keys": [
+        "AFL_CIN_1968"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Bengals (AFL, 1968) — `!stats AFL_CIN_1968`"
+    },
+    "cincinnati bengals 1968": {
+      "keys": [
+        "AFL_CIN_1968"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Bengals (AFL, 1968) — `!stats AFL_CIN_1968`"
+    },
+    "afl cincinnati bengals 1968": {
+      "keys": [
+        "AFL_CIN_1968"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Bengals (AFL, 1968) — `!stats AFL_CIN_1968`"
+    },
+    "day 1929": {
+      "keys": [
+        "NFL_DAY_1929"
+      ],
+      "count": 1,
+      "choices": "Dayton Triangles (NFL, 1929) — `!stats NFL_DAY_1929`"
+    },
+    "dayton triangles 1929": {
+      "keys": [
+        "NFL_DAY_1929"
+      ],
+      "count": 1,
+      "choices": "Dayton Triangles (NFL, 1929) — `!stats NFL_DAY_1929`"
+    },
+    "nfl dayton triangles 1929": {
+      "keys": [
+        "NFL_DAY_1929"
+      ],
+      "count": 1,
+      "choices": "Dayton Triangles (NFL, 1929) — `!stats NFL_DAY_1929`"
+    },
+    "nfl_day_1929": {
+      "keys": [
+        "NFL_DAY_1929"
+      ],
+      "count": 1,
+      "choices": "Dayton Triangles (NFL, 1929) — `!stats NFL_DAY_1929`"
+    },
+    "nfl dayton triangles": {
+      "keys": [
+        "NFL_DAY_1929"
+      ],
+      "count": 1,
+      "choices": "Dayton Triangles (NFL, 1929) — `!stats NFL_DAY_1929`"
     }
   },
   "teams": {
@@ -7361,6 +10819,555 @@
       "code": "BBI",
       "file": "teams/historical/nfl_historical.json",
       "position": 0
+    },
+    "NFL_NYY_1927": {
+      "id": "NFL_NYY",
+      "season": 1927,
+      "name": "New York Yankees",
+      "league": "NFL",
+      "code": "NYY",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 50
+    },
+    "NFL_BOSB_1929": {
+      "id": "NFL_BOSB",
+      "season": 1929,
+      "name": "Boston Bulldogs",
+      "league": "NFL",
+      "code": "BOSB",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 51
+    },
+    "NFL_SIS_1929": {
+      "id": "NFL_SIS",
+      "season": 1929,
+      "name": "Staten Island Stapletons",
+      "league": "NFL",
+      "code": "SIS",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 52
+    },
+    "NFL_ORT_1929": {
+      "id": "NFL_ORT",
+      "season": 1929,
+      "name": "Orange Tornadoes",
+      "league": "NFL",
+      "code": "ORT",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 53
+    },
+    "NFL_NWT_1930": {
+      "id": "NFL_NWT",
+      "season": 1930,
+      "name": "Newark Tornadoes",
+      "league": "NFL",
+      "code": "NWT",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 54
+    },
+    "NFL_POR_1930": {
+      "id": "NFL_POR",
+      "season": 1930,
+      "name": "Portsmouth Spartans",
+      "league": "NFL",
+      "code": "POR",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 55
+    },
+    "NFL_BRD_1930": {
+      "id": "NFL_BRD",
+      "season": 1930,
+      "name": "Brooklyn Dodgers",
+      "league": "NFL",
+      "code": "BRD",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 56
+    },
+    "NFL_BOB_1932": {
+      "id": "NFL_BOB",
+      "season": 1932,
+      "name": "Boston Braves",
+      "league": "NFL",
+      "code": "BOB",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 57
+    },
+    "NFL_BOR_1933": {
+      "id": "NFL_BOR",
+      "season": 1933,
+      "name": "Boston Redskins",
+      "league": "NFL",
+      "code": "BOR",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 58
+    },
+    "NFL_PIR_1933": {
+      "id": "NFL_PIR",
+      "season": 1933,
+      "name": "Pittsburgh Pirates",
+      "league": "NFL",
+      "code": "PIR",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 59
+    },
+    "NFL_CIR_1933": {
+      "id": "NFL_CIR",
+      "season": 1933,
+      "name": "Cincinnati Reds",
+      "league": "NFL",
+      "code": "CIR",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 60
+    },
+    "NFL_SLG_1934": {
+      "id": "NFL_SLG",
+      "season": 1934,
+      "name": "St. Louis Gunners",
+      "league": "NFL",
+      "code": "SLG",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 61
+    },
+    "NFL_WASR_1937": {
+      "id": "NFL_WASR",
+      "season": 1937,
+      "name": "Washington Redskins",
+      "league": "NFL",
+      "code": "WASR",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 62
+    },
+    "NFL_CLR_1937": {
+      "id": "NFL_CLR",
+      "season": 1937,
+      "name": "Cleveland Rams",
+      "league": "NFL",
+      "code": "CLR",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 63
+    },
+    "NFL_STG_1943": {
+      "id": "NFL_STG",
+      "season": 1943,
+      "name": "Steagles",
+      "league": "NFL",
+      "code": "STG",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 64
+    },
+    "NFL_CPP_1944": {
+      "id": "NFL_CPP",
+      "season": 1944,
+      "name": "Card-Pitt",
+      "league": "NFL",
+      "code": "CPP",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 65
+    },
+    "NFL_BRT_1944": {
+      "id": "NFL_BRT",
+      "season": 1944,
+      "name": "Brooklyn Tigers",
+      "league": "NFL",
+      "code": "BRT",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 66
+    },
+    "NFL_BOY_1944": {
+      "id": "NFL_BOY",
+      "season": 1944,
+      "name": "Boston Yanks",
+      "league": "NFL",
+      "code": "BOY",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 67
+    },
+    "NFL_YAN_1945": {
+      "id": "NFL_YAN",
+      "season": 1945,
+      "name": "Yanks",
+      "league": "NFL",
+      "code": "YAN",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 68
+    },
+    "NFL_LAR_1946": {
+      "id": "NFL_LAR",
+      "season": 1946,
+      "name": "Los Angeles Rams",
+      "league": "NFL",
+      "code": "LAR",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 69
+    },
+    "NFL_NYB_1949": {
+      "id": "NFL_NYB",
+      "season": 1949,
+      "name": "New York Bulldogs",
+      "league": "NFL",
+      "code": "NYB",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 70
+    },
+    "NFL_NYK_1950": {
+      "id": "NFL_NYK",
+      "season": 1950,
+      "name": "New York Yanks",
+      "league": "NFL",
+      "code": "NYK",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 71
+    },
+    "NFL_BAC_1950": {
+      "id": "NFL_BAC",
+      "season": 1950,
+      "name": "Baltimore Colts",
+      "league": "NFL",
+      "code": "BAC",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 72
+    },
+    "NFL_DAT_1952": {
+      "id": "NFL_DAT",
+      "season": 1952,
+      "name": "Dallas Texans",
+      "league": "NFL",
+      "code": "DAT",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 73
+    },
+    "NFL_BALC_1961": {
+      "id": "NFL_BALC",
+      "season": 1961,
+      "name": "Baltimore Colts",
+      "league": "NFL",
+      "code": "BALC",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 74
+    },
+    "NFL_SLC_1960": {
+      "id": "NFL_SLC",
+      "season": 1960,
+      "name": "St. Louis Cardinals",
+      "league": "NFL",
+      "code": "SLC",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 75
+    },
+    "NFL_BOP_1970": {
+      "id": "NFL_BOP",
+      "season": 1970,
+      "name": "Boston Patriots",
+      "league": "NFL",
+      "code": "BOP",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 76
+    },
+    "NFL_HOUO_1970": {
+      "id": "NFL_HOUO",
+      "season": 1970,
+      "name": "Houston Oilers",
+      "league": "NFL",
+      "code": "HOUO",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 77
+    },
+    "NFL_SDC_1970": {
+      "id": "NFL_SDC",
+      "season": 1970,
+      "name": "San Diego Chargers",
+      "league": "NFL",
+      "code": "SDC",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 78
+    },
+    "NFL_LARAI_1982": {
+      "id": "NFL_LARAI",
+      "season": 1982,
+      "name": "Los Angeles Raiders",
+      "league": "NFL",
+      "code": "LARAI",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 79
+    },
+    "NFL_PHXC_1988": {
+      "id": "NFL_PHXC",
+      "season": 1988,
+      "name": "Phoenix Cardinals",
+      "league": "NFL",
+      "code": "PHXC",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 80
+    },
+    "NFL_SLR_1995": {
+      "id": "NFL_SLR",
+      "season": 1995,
+      "name": "St. Louis Rams",
+      "league": "NFL",
+      "code": "SLR",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 81
+    },
+    "NFL_TEN_1997": {
+      "id": "NFL_TEN",
+      "season": 1997,
+      "name": "Tennessee Oilers",
+      "league": "NFL",
+      "code": "TEN",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 82
+    },
+    "NFL_OAK_2019": {
+      "id": "NFL_OAK",
+      "season": 2019,
+      "name": "Oakland Raiders",
+      "league": "NFL",
+      "code": "OAK",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 83
+    },
+    "NFL_WFT_2020": {
+      "id": "NFL_WFT",
+      "season": 2020,
+      "name": "Washington Football Team",
+      "league": "NFL",
+      "code": "WFT",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 84
+    },
+    "AAFC_BBD_1946": {
+      "id": "AAFC_BBD",
+      "season": 1946,
+      "name": "Brooklyn Dodgers",
+      "league": "AAFC",
+      "code": "BBD",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 85
+    },
+    "AAFC_CBR_1946": {
+      "id": "AAFC_CBR",
+      "season": 1946,
+      "name": "Cleveland Browns",
+      "league": "AAFC",
+      "code": "CBR",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 86
+    },
+    "AAFC_SFF_1946": {
+      "id": "AAFC_SFF",
+      "season": 1946,
+      "name": "San Francisco 49ers",
+      "league": "AAFC",
+      "code": "SFF",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 87
+    },
+    "AAFC_NYA_1946": {
+      "id": "AAFC_NYA",
+      "season": 1946,
+      "name": "New York Yankees",
+      "league": "AAFC",
+      "code": "NYA",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 88
+    },
+    "AAFC_BUF_1946": {
+      "id": "AAFC_BUF",
+      "season": 1946,
+      "name": "Buffalo Bisons",
+      "league": "AAFC",
+      "code": "BUF",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 89
+    },
+    "AAFC_CHI_1946": {
+      "id": "AAFC_CHI",
+      "season": 1946,
+      "name": "Chicago Rockets",
+      "league": "AAFC",
+      "code": "CHI",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 90
+    },
+    "AAFC_LAD_1946": {
+      "id": "AAFC_LAD",
+      "season": 1946,
+      "name": "Los Angeles Dons",
+      "league": "AAFC",
+      "code": "LAD",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 91
+    },
+    "AAFC_MIA_1946": {
+      "id": "AAFC_MIA",
+      "season": 1946,
+      "name": "Miami Seahawks",
+      "league": "AAFC",
+      "code": "MIA",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 92
+    },
+    "AAFC_BAL_1947": {
+      "id": "AAFC_BAL",
+      "season": 1947,
+      "name": "Baltimore Colts",
+      "league": "AAFC",
+      "code": "BAL",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 93
+    },
+    "AAFC_BIB_1947": {
+      "id": "AAFC_BIB",
+      "season": 1947,
+      "name": "Buffalo Bills",
+      "league": "AAFC",
+      "code": "BIB",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 94
+    },
+    "AAFC_CHH_1949": {
+      "id": "AAFC_CHH",
+      "season": 1949,
+      "name": "Chicago Hornets",
+      "league": "AAFC",
+      "code": "CHH",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 95
+    },
+    "AAFC_NBY_1949": {
+      "id": "AAFC_NBY",
+      "season": 1949,
+      "name": "Brooklyn-New York Yankees",
+      "league": "AAFC",
+      "code": "NBY",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 96
+    },
+    "AFL_BOP_1960": {
+      "id": "AFL_BOP",
+      "season": 1960,
+      "name": "Boston Patriots",
+      "league": "AFL",
+      "code": "BOP",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 97
+    },
+    "AFL_BUF_1960": {
+      "id": "AFL_BUF",
+      "season": 1960,
+      "name": "Buffalo Bills",
+      "league": "AFL",
+      "code": "BUF",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 98
+    },
+    "AFL_DAT_1960": {
+      "id": "AFL_DAT",
+      "season": 1960,
+      "name": "Dallas Texans",
+      "league": "AFL",
+      "code": "DAT",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 99
+    },
+    "AFL_DEN_1960": {
+      "id": "AFL_DEN",
+      "season": 1960,
+      "name": "Denver Broncos",
+      "league": "AFL",
+      "code": "DEN",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 100
+    },
+    "AFL_HOU_1960": {
+      "id": "AFL_HOU",
+      "season": 1960,
+      "name": "Houston Oilers",
+      "league": "AFL",
+      "code": "HOU",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 101
+    },
+    "AFL_LAC_1960": {
+      "id": "AFL_LAC",
+      "season": 1960,
+      "name": "Los Angeles Chargers",
+      "league": "AFL",
+      "code": "LAC",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 102
+    },
+    "AFL_NYT_1960": {
+      "id": "AFL_NYT",
+      "season": 1960,
+      "name": "Titans of New York",
+      "league": "AFL",
+      "code": "NYT",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 103
+    },
+    "AFL_OAK_1960": {
+      "id": "AFL_OAK",
+      "season": 1960,
+      "name": "Oakland Raiders",
+      "league": "AFL",
+      "code": "OAK",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 104
+    },
+    "AFL_SDC_1961": {
+      "id": "AFL_SDC",
+      "season": 1961,
+      "name": "San Diego Chargers",
+      "league": "AFL",
+      "code": "SDC",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 105
+    },
+    "AFL_KCC_1963": {
+      "id": "AFL_KCC",
+      "season": 1963,
+      "name": "Kansas City Chiefs",
+      "league": "AFL",
+      "code": "KCC",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 106
+    },
+    "AFL_NYJ_1963": {
+      "id": "AFL_NYJ",
+      "season": 1963,
+      "name": "New York Jets",
+      "league": "AFL",
+      "code": "NYJ",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 107
+    },
+    "AFL_MIA_1966": {
+      "id": "AFL_MIA",
+      "season": 1966,
+      "name": "Miami Dolphins",
+      "league": "AFL",
+      "code": "MIA",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 108
+    },
+    "AFL_CIN_1968": {
+      "id": "AFL_CIN",
+      "season": 1968,
+      "name": "Cincinnati Bengals",
+      "league": "AFL",
+      "code": "CIN",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 109
+    },
+    "NFL_DAY_1929": {
+      "id": "NFL_DAY",
+      "season": 1929,
+      "name": "Dayton Triangles",
+      "league": "NFL",
+      "code": "DAY",
+      "file": "teams/historical/nfl_historical.json",
+      "position": 110
     }
   }
 }
