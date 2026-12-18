@@ -49,7 +49,23 @@
     "hfl historical": "HFL_HIST",
     "hfl_historical": "HFL_HIST",
     "hfl former": "HFL_HIST",
-    "hungarian football league historical": "HFL_HIST"
+    "hungarian football league historical": "HFL_HIST",
+    "nfl 1920": "NFL_1920",
+    "nfl_1920": "NFL_1920",
+    "nfl 1921": "NFL_1921",
+    "nfl_1921": "NFL_1921",
+    "nfl 1922": "NFL_1922",
+    "nfl_1922": "NFL_1922",
+    "nfl 1923": "NFL_1923",
+    "nfl_1923": "NFL_1923",
+    "nfl 1924": "NFL_1924",
+    "nfl_1924": "NFL_1924",
+    "nfl 1925": "NFL_1925",
+    "nfl_1925": "NFL_1925",
+    "nfl 1926": "NFL_1926",
+    "nfl_1926": "NFL_1926",
+    "nfl historical": "NFL_HIST",
+    "nfl_hist": "NFL_HIST"
   },
   "pages": {
     "ALL": {
@@ -115,6 +131,38 @@
     "HFL_HIST": {
       "title": "🇭🇺 HFL — Historical Teams",
       "body": "**FORMER HFL PARTICIPANTS**\n`BHC` — 🇭🇺 Budapest Hurricanes (2013)\n`UBR` — 🇭🇺 Újbuda Rebels (2014)\n`NYT` — 🇭🇺 Nyíregyháza Tigers (2018)\n`BRM` — 🇸🇰 Bratislava Monarchs (2015)\n`MST` — 🇭🇺 Miskolc Steelers (2016)\n`EGH` — 🇭🇺 Eger Heroes (2017)\n`DUG` — 🇭🇺 Dunaújváros Gorillaz (2018)\n`BEG` — 🇭🇺 Budapest Eagles (2018)\n`FEN` — 🇭🇺 Fehérvár Enthroners (2022)\n`KYC` — 🇺🇦 Kyiv Capitals (2019)\n`BOB` — 🇭🇺 Borsod Bobcats (2023)\n`HKG` — 🇭🇺 Hódkertész Guardians (2023)\n`SZC` — 🇭🇺 Szombathely Crushers (2023)\n`TAM` — 🇭🇺 Tatabánya Mustangs (2023)\n`VSD` — 🇭🇺 VSD Rangers (2025)\n`DIS` — 🇭🇺 Diósd Saints (2025)\n\n**Total Teams: 16**\nRepresentative historical seasons. All are registered for `!sim`."
+    },
+    "NFL_1920": {
+      "title": "🇺🇸 NFL Historical — 1920",
+      "body": "`NFL_MUN_1920` — Muncie Flyers\n`NFL_CPH_1920` — Columbus Panhandles\n`NFL_HAM_1920` — Hammond Pros\n`NFL_CTG_1920` — Chicago Tigers\n`NFL_CLT_1920` — Cleveland Tigers\n`NFL_DHE_1920` — Detroit Heralds\n`NFL_CAN_1920` — Canton Bulldogs\n`NFL_ROC_1920` — Rochester Jeffersons\n`NFL_DAY_1920` — Dayton Triangles\n`NFL_RII_1920` — Rock Island Independents\n`NFL_ARI_1920` — Chicago Cardinals\n`NFL_BAA_1920` — Buffalo All-Americans\n`NFL_DST_1920` — Decatur Staleys\n`NFL_AKP_1920` — Akron Pros"
+    },
+    "NFL_1921": {
+      "title": "🇺🇸 NFL Historical — 1921",
+      "body": "`NFL_NBG_1921` — New York Brickley Giants\n`NFL_LBR_1921` — Louisville Brecks\n`NFL_TON_1921` — Tonawanda Kardex\n`NFL_DTG_1921` — Detroit Tigers\n`NFL_MMA_1921` — Minneapolis Marines\n`NFL_CCT_1921` — Cincinnati Celts\n`NFL_CLI_1921` — Cleveland Indians\n`NFL_ECG_1921` — Evansville Crimson Giants\n`NFL_CST_1921` — Chicago Staleys\n`NFL_WSE_1921` — Washington Senators"
+    },
+    "NFL_1922": {
+      "title": "🇺🇸 NFL Historical — 1922",
+      "body": "`NFL_CHI_1922` — Chicago Bears\n`NFL_OOR_1922` — Oorang Indians\n`NFL_MIL_1922` — Milwaukee Badgers\n`NFL_RLE_1922` — Racine Legion\n`NFL_TOL_1922` — Toledo Maroons"
+    },
+    "NFL_1923": {
+      "title": "🇺🇸 NFL Historical — 1923",
+      "body": "`NFL_CLI_1923` — Cleveland Indians\n`NFL_SLA_1923` — St. Louis All-Stars\n`NFL_DUK_1923` — Duluth Kelleys\n`NFL_COT_1923` — Columbus Tigers"
+    },
+    "NFL_1924": {
+      "title": "🇺🇸 NFL Historical — 1924",
+      "body": "`NFL_KEN_1924` — Kenosha Maroons\n`NFL_KCB_1924` — Kansas City Blues\n`NFL_FYJ_1924` — Frankford Yellow Jackets"
+    },
+    "NFL_1925": {
+      "title": "🇺🇸 NFL Historical — 1925",
+      "body": "`NFL_KCW_1925` — Kansas City Cowboys\n`NFL_PSR_1925` — Providence Steam Roller\n`NFL_POT_1925` — Pottsville Maroons\n`NFL_NYG_1925` — New York Giants\n`NFL_DPA_1925` — Detroit Panthers"
+    },
+    "NFL_1926": {
+      "title": "🇺🇸 NFL Historical — 1926",
+      "body": "`NFL_LCO_1926` — Louisville Colonels\n`NFL_RTO_1926` — Racine Tornadoes\n`NFL_AKI_1926` — Akron Indians\n`NFL_BLI_1926` — Brooklyn Lions\n`NFL_HBL_1926` — Hartford Blues\n`NFL_BRA_1926` — Buffalo Rangers\n`NFL_DUE_1926` — Duluth Eskimos\n`NFL_LAB_1926` — Los Angeles Buccaneers"
+    },
+    "NFL_HIST": {
+      "title": "🇺🇸 NFL Historical",
+      "body": "`!leagues NFL 1920`\n`!leagues NFL 1921`\n`!leagues NFL 1922`\n`!leagues NFL 1923`\n`!leagues NFL 1924`\n`!leagues NFL 1925`\n`!leagues NFL 1926`"
     }
   }
 }
