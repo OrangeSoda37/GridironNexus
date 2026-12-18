@@ -34,7 +34,11 @@
     "ifl": "IFL",
     "aal": "AAL",
     "aal2": "AAL2",
-    "canadian football league": "CFL"
+    "canadian football league": "CFL",
+    "united football league": "UFL",
+    "ufl historical": "UFL_HIST",
+    "ufl defunct": "UFL_DEFUNCT",
+    "ufl former": "UFL_HIST"
   },
   "pages": {
     "ALL": {
@@ -72,6 +76,18 @@
     "CFL": {
       "title": "🇨🇦 Canadian Football League",
       "body": "**EAST DIVISION**\n`HAM` — Hamilton Tiger-Cats\n`MTL` — Montreal Alouettes\n`OTT` — Ottawa Redblacks\n`TOR` — Toronto Argonauts\n\n**WEST DIVISION**\n`BCL` — BC Lions\n`CGY` — Calgary Stampeders\n`EDM` — Edmonton Elks\n`SSK` — Saskatchewan Roughriders\n`WPG` — Winnipeg Blue Bombers\n\n**Total Teams: 9**"
+    },
+    "UFL": {
+      "title": "🏈 United Football League",
+      "body": "**2027 LINEUP**\n`CST` — Colorado Stampede (upcoming)\n`COL` — Columbus Aviators\n`DCD` — DC Defenders\n`DAL` — Dallas Renegades\n`LOU` — Louisville Kings\n`ORL` — Orlando Storm\n`RIB` — Rhode Island Breakers (upcoming)\n`STL` — St. Louis Battlehawks\n\n**Total Teams: 8**\nContinuing teams use 2026 rating baselines.\n\nUse `!leagues UFL historical` for all 7 former identities."
+    },
+    "UFL_HIST": {
+      "title": "🏈 UFL — Historical Teams",
+      "body": "**DISCONTINUED TEAM IDENTITIES**\n`BIR` — Birmingham Stallions (2024–2026)\n`HOU` — Houston Gamblers (2026)\n`MEM` — Memphis Showboats (2024–2025)\n`MCH` — Michigan Panthers (2024–2025)\n`SAB` — San Antonio Brahmas (2024–2025)\n\n**REBRANDED IDENTITIES**\n`ARL` — Arlington Renegades (2024–2025)\n`HRN` — Houston Roughnecks (2024–2025)\n\n**Total Teams: 7**\nAll remain playable in `!sim`."
+    },
+    "UFL_DEFUNCT": {
+      "title": "🏈 UFL — Discontinued Teams",
+      "body": "`BIR` — Birmingham Stallions\n`HOU` — Houston Gamblers\n`MEM` — Memphis Showboats\n`MCH` — Michigan Panthers\n`SAB` — San Antonio Brahmas\n\nUse `!leagues UFL historical` to include rebranded identities."
     }
   }
 }
