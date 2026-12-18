@@ -1,0 +1,25 @@
+$nomention
+$disableInnerSpaceRemoval
+
+$httpGet[https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/catalogs/browse.json]
+
+$onlyIf[$httpStatus==200;❌ Unable to load the GridironNexus browsing catalog.]
+
+$jsonParse[$httpResult]
+
+$var[query;$toLowercase[$trimSpace[$message]]]
+
+$if[$var[query]==]
+$var[query;all]
+$endif
+
+$onlyIf[$jsonExists[aliases;$var[query]]==true;❌ Continent or league not found. Use `!leagues` to browse available continents.]
+
+$var[target;$json[aliases;$var[query]]]
+
+$onlyIf[$jsonExists[pages;$var[target]]==true;🚧 This league is registered but its team catalog is not available yet.]
+
+$title[$json[pages;$var[target];title]]
+$description[$json[pages;$var[target];body]]
+$color[#123B70]
+$footer[GridironNexus • V1.0]
