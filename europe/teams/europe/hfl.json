@@ -1,187 +1,414 @@
-{
-  "schema": 1,
-  "league": "HFL",
-  "season": 2026,
-  "rating_status": "provisional_gameplay_estimates_not_official_statistics",
-  "teams": [
-    {
-      "id": "HFL_BCW",
-      "code": "BCW",
-      "name": "Csepel TC Cowbells",
-      "aliases": [
-        "Csepel_TC_Cowbells",
-        "Budapest Cowbells",
-        "Csepel Cowbells",
-        "Budapest_Cowbells",
-        "Csepel_Cowbells"
-      ],
-      "league": "HFL",
-      "country": "HUN",
-      "season": 2026,
-      "conference": "",
-      "division": "",
-      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/hfl/Budapest_Cowbells_Logo.png",
-      "logo_source": "user_supplied_image",
-      "emoji_name": "hfl_bcw",
-      "emoji_id": null,
-      "stats": {
-        "passing_offense": 94,
-        "rushing_offense": 92,
-        "passing_defense": 83,
-        "rushing_defense": 85,
-        "special_teams": 83,
-        "discipline": 85
-      },
-      "playable": true,
-      "rating_status": "provisional_gameplay_estimates_not_official_statistics",
-      "rating_basis": "2026 HFL champion; approved long-term balance"
-    },
-    {
-      "id": "HFL_BTT",
-      "code": "BTT",
-      "name": "Budapest Titans",
-      "aliases": [
-        "Budapest_Titans"
-      ],
-      "league": "HFL",
-      "country": "HUN",
-      "season": 2026,
-      "conference": "",
-      "division": "",
-      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/hfl/images%282%29.png",
-      "logo_source": "user_supplied_image",
-      "emoji_name": "hfl_btt",
-      "emoji_id": null,
-      "stats": {
-        "passing_offense": 84,
-        "rushing_offense": 83,
-        "passing_defense": 59,
-        "rushing_defense": 61,
-        "special_teams": 66,
-        "discipline": 67
-      },
-      "playable": true,
-      "rating_status": "provisional_gameplay_estimates_not_official_statistics",
-      "rating_basis": "2026 HFL; offense-heavy provisional profile"
-    },
-    {
-      "id": "HFL_BWO",
-      "code": "BWO",
-      "name": "Budapest Wolves",
-      "aliases": [
-        "Budapest_Wolves",
-        "Docler Wolves",
-        "Docler_Wolves"
-      ],
-      "league": "HFL",
-      "country": "HUN",
-      "season": 2026,
-      "conference": "",
-      "division": "",
-      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/hfl/Wolves.png",
-      "logo_source": "user_supplied_image",
-      "emoji_name": "hfl_bwo",
-      "emoji_id": null,
-      "stats": {
-        "passing_offense": 89,
-        "rushing_offense": 86,
-        "passing_defense": 88,
-        "rushing_defense": 87,
-        "special_teams": 88,
-        "discipline": 90
-      },
-      "playable": true,
-      "rating_status": "provisional_gameplay_estimates_not_official_statistics",
-      "rating_basis": "2026 HFL and long-term club strength"
-    },
-    {
-      "id": "HFL_GYS",
-      "code": "GYS",
-      "name": "Győr Sharks",
-      "aliases": [
-        "Győr_Sharks",
-        "Gyor Sharks",
-        "Gyor_Sharks"
-      ],
-      "league": "HFL",
-      "country": "HUN",
-      "season": 2026,
-      "conference": "",
-      "division": "",
-      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/hfl/Hungary-2017-Gyor-Sharks.-logo.jpg",
-      "logo_source": "user_supplied_image",
-      "emoji_name": "hfl_gys",
-      "emoji_id": null,
-      "stats": {
-        "passing_offense": 81,
-        "rushing_offense": 80,
-        "passing_defense": 76,
-        "rushing_defense": 77,
-        "special_teams": 76,
-        "discipline": 78
-      },
-      "playable": true,
-      "rating_status": "provisional_gameplay_estimates_not_official_statistics",
-      "rating_basis": "2026 HFL runner-up"
-    },
-    {
-      "id": "HFL_UPB",
-      "code": "UPB",
-      "name": "Újpest Bulldogs",
-      "aliases": [
-        "Újpest_Bulldogs",
-        "Ujpest Bulldogs",
-        "Ujpest_Bulldogs"
-      ],
-      "league": "HFL",
-      "country": "HUN",
-      "season": 2026,
-      "conference": "",
-      "division": "",
-      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/hfl/nNSjkcYA-UJPRxiuN.png",
-      "logo_source": "user_supplied_image",
-      "emoji_name": "hfl_upb",
-      "emoji_id": null,
-      "stats": {
-        "passing_offense": 80,
-        "rushing_offense": 78,
-        "passing_defense": 77,
-        "rushing_defense": 77,
-        "special_teams": 73,
-        "discipline": 77
-      },
-      "playable": true,
-      "rating_status": "provisional_gameplay_estimates_not_official_statistics",
-      "rating_basis": "2026 HFL"
-    },
-    {
-      "id": "HFL_BBD",
-      "code": "BBD",
-      "name": "Belgrade Blue Dragons",
-      "aliases": [
-        "Belgrade_Blue_Dragons"
-      ],
-      "league": "HFL",
-      "country": "SRB",
-      "season": 2026,
-      "conference": "",
-      "division": "",
-      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/hfl/Beograd_Blue_Dragons_Logo.svg%281%29.png",
-      "logo_source": "user_supplied_image",
-      "emoji_name": "hfl_bbd",
-      "emoji_id": null,
-      "stats": {
-        "passing_offense": 68,
-        "rushing_offense": 70,
-        "passing_defense": 62,
-        "rushing_defense": 63,
-        "special_teams": 66,
-        "discipline": 67
-      },
-      "playable": true,
-      "rating_status": "provisional_gameplay_estimates_not_official_statistics",
-      "rating_basis": "2026 HFL"
-    }
-  ],
-  "balance_revision": "1.0"
-}
+name: Register NCAA FBS Teams V2
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Import NCAA FBS
+        run: |
+          python - <<'PY'
+          import json
+          import re
+          from pathlib import Path
+          from urllib.request import urlopen, Request
+          from collections import defaultdict
+
+          YEAR = 2026
+          LEAGUE = "NCAA_FBS"
+          CAT = "teams/north_america/ncaa_fbs.json"
+          IDX = "catalogs/team_index.json"
+          BRW = "catalogs/browse.json"
+
+          BASE = "https://site.api.espn.com/apis/site/v2/sports/football/college-football"
+
+          STANDINGS = (
+              "https://site.api.espn.com/apis/v2/sports/"
+              "football/college-football/standings"
+              f"?season={YEAR}&group=80"
+          )
+
+          def fetch(url):
+              req = Request(
+                  url,
+                  headers={"User-Agent": "Mozilla/5.0"}
+              )
+              with urlopen(req, timeout=60) as response:
+                  return json.load(response)
+
+          def read(path):
+              return json.loads(Path(path).read_text())
+
+          def save(path, data):
+              p = Path(path)
+              p.parent.mkdir(parents=True, exist_ok=True)
+              p.write_text(
+                  json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+              )
+
+          index = read(IDX)
+          browse = read(BRW)
+
+          fields = [
+              "passing_offense",
+              "rushing_offense",
+              "passing_defense",
+              "rushing_defense",
+              "special_teams",
+              "discipline"
+          ]
+
+          conference_names = {
+              "ACC": "ACC",
+              "ATLANTICCOAST": "ACC",
+              "ATLANTICCOASTCONFERENCE": "ACC",
+              "BIG12": "BIG12",
+              "BIGXII": "BIG12",
+              "BIGTEN": "BIGTEN",
+              "BIG10": "BIGTEN",
+              "B1G": "BIGTEN",
+              "SEC": "SEC",
+              "SOUTHEASTERN": "SEC",
+              "SOUTHEASTERNCONFERENCE": "SEC",
+              "AAC": "AAC",
+              "AMERICAN": "AAC",
+              "AMERICANATHLETIC": "AAC",
+              "AMERICANATHLETICCONFERENCE": "AAC",
+              "CUSA": "CUSA",
+              "CONFERENCEUSA": "CUSA",
+              "MAC": "MAC",
+              "MIDAMERICAN": "MAC",
+              "MIDAMERICANCONFERENCE": "MAC",
+              "MW": "MWC",
+              "MWC": "MWC",
+              "MOUNTAINWEST": "MWC",
+              "MOUNTAINWESTCONFERENCE": "MWC",
+              "PAC12": "PAC12",
+              "SUNBELT": "SUNBELT",
+              "SBC": "SUNBELT",
+              "IND": "INDEPENDENT",
+              "INDEPENDENT": "INDEPENDENT",
+              "INDEPENDENTS": "INDEPENDENT",
+              "FBSINDEPENDENTS": "INDEPENDENT"
+          }
+
+          def normalize(value):
+              return re.sub(
+                  r"[^A-Z0-9]", "", str(value).upper()
+              )
+
+          def conference_code(group):
+              for field in ["abbreviation", "name", "shortName"]:
+                  value = normalize(group.get(field, ""))
+                  if value in conference_names:
+                      return conference_names[value]
+              return None
+
+          imported = {}
+          groups = defaultdict(list)
+
+          standings = fetch(STANDINGS)
+
+          def walk(group, inherited=None):
+              conference = conference_code(group) or inherited
+
+              entries = group.get(
+                  "standings", {}
+              ).get("entries", [])
+
+              if entries and conference:
+                  for entry in entries:
+                      yield conference, entry
+
+              for child in group.get("children", []):
+                  yield from walk(child, conference)
+
+          for conference, entry in walk(standings):
+              t = entry["team"]
+              eid = str(t["id"])
+
+              if eid in imported:
+                  previous = imported[eid]["conference"]
+                  assert previous == conference, (
+                      f"Conflicting conferences: {eid}"
+                  )
+                  continue
+
+              if not t.get("abbreviation"):
+                  details = fetch(f"{BASE}/teams/{eid}")
+                  t = details["team"]
+
+              name = t["displayName"]
+              code = normalize(t["abbreviation"])
+
+              assert code, f"Missing code: {name}"
+
+              logos = t.get("logos", [])
+
+              if logos:
+                  logo = logos[0]["href"]
+              else:
+                  logo = (
+                      "https://a.espncdn.com/i/teamlogos/"
+                      f"ncaa/500/{eid}.png"
+                  )
+
+              assert logo.startswith("https://")
+
+              tid = f"NCAA_FBS_{code}"
+
+              aliases = list(dict.fromkeys([
+                  name,
+                  t.get("location") or name,
+                  t.get("shortDisplayName") or name,
+                  t.get("name") or name,
+                  code,
+                  f"NCAA {code}",
+                  f"FBS {code}",
+                  f"{name} {YEAR}"
+              ]))
+
+              base = 105
+
+              if conference in [
+                  "ACC", "BIG12", "BIGTEN", "SEC"
+              ]:
+                  base = 110
+
+              elif conference in [
+                  "AAC", "PAC12", "MWC"
+              ]:
+                  base = 103
+
+              elif conference in [
+                  "MAC", "CUSA", "SUNBELT"
+              ]:
+                  base = 98
+
+              stats = dict(zip(fields, [
+                  base + 2,
+                  base + 3,
+                  base,
+                  base + 1,
+                  base - 3,
+                  base - 3
+              ]))
+
+              team = {
+                  "id": tid,
+                  "code": code,
+                  "name": name,
+                  "aliases": aliases,
+                  "league": LEAGUE,
+                  "country": "United States",
+                  "season": YEAR,
+                  "conference": conference,
+                  "division": "FBS",
+                  "logo": logo,
+                  "logo_source": "ESPN",
+                  "espn_id": eid,
+                  "emoji_name": tid.lower(),
+                  "emoji_id": None,
+                  "stats": stats,
+                  "playable": True,
+                  "status": "active",
+                  "rating_status": "provisional",
+                  "rating_basis": "Initial FBS conference baseline",
+                  "default_ruleset": "NCAA"
+              }
+
+              imported[eid] = team
+              groups[conference].append(team)
+
+          teams = sorted(
+              imported.values(),
+              key=lambda t: t["name"]
+          )
+
+          print("Conference counts:")
+
+          for conference, members in sorted(groups.items()):
+              print(conference, len(members))
+
+          print("Total imported:", len(teams))
+
+          expected = {
+              "ACC",
+              "BIG12",
+              "BIGTEN",
+              "SEC",
+              "AAC",
+              "CUSA",
+              "MAC",
+              "MWC",
+              "PAC12",
+              "SUNBELT",
+              "INDEPENDENT"
+          }
+
+          assert expected == set(groups), (
+              f"Missing conferences: {expected - set(groups)}"
+          )
+
+          assert 130 <= len(teams) <= 140, (
+              f"Unexpected FBS count: {len(teams)}"
+          )
+
+          keys = [
+              f"{t['id']}_{YEAR}" for t in teams
+          ]
+
+          assert len(keys) == len(set(keys)), (
+              "Duplicate team codes"
+          )
+
+          for team in teams:
+              assert all(
+                  10 <= x <= 200
+                  for x in team["stats"].values()
+              )
+
+          old_keys = {
+              k for k, v in index["teams"].items()
+              if v["league"] == LEAGUE
+              and v["season"] == YEAR
+          }
+
+          for key in old_keys:
+              del index["teams"][key]
+
+          for alias in list(index["lookup"]):
+              entry = index["lookup"][alias]
+
+              entry["keys"] = [
+                  k for k in entry["keys"]
+                  if k not in old_keys
+              ]
+
+              if not entry["keys"]:
+                  del index["lookup"][alias]
+
+          for pos, team in enumerate(teams):
+              key = f"{team['id']}_{YEAR}"
+
+              index["teams"][key] = {
+                  "id": team["id"],
+                  "season": YEAR,
+                  "name": team["name"],
+                  "league": LEAGUE,
+                  "code": team["code"],
+                  "file": CAT,
+                  "position": pos
+              }
+
+              aliases = set([
+                  key,
+                  team["id"],
+                  *team["aliases"]
+              ])
+
+              for alias in aliases:
+                  entry = index["lookup"].setdefault(
+                      alias.lower(),
+                      {"keys": []}
+                  )
+
+                  if key not in entry["keys"]:
+                      entry["keys"].append(key)
+
+          for entry in index["lookup"].values():
+              entry["count"] = len(entry["keys"])
+
+              entry["choices"] = "\n".join(
+                  f"{index['teams'][k]['name']} "
+                  f"({index['teams'][k]['league']}, "
+                  f"{index['teams'][k]['season']}) "
+                  f"— `!stats {k}`"
+                  for k in entry["keys"]
+              )
+
+          menu = [
+              f"**{YEAR} — {len(teams)} Playable Teams**",
+              "",
+              "**Conferences**"
+          ]
+
+          for conference, members in sorted(groups.items()):
+              pid = f"NCAA_FBS_{conference}"
+
+              body = "\n".join(
+                  f"`{t['id']}_{YEAR}` — {t['name']}"
+                  for t in sorted(
+                      members,
+                      key=lambda t: t["name"]
+                  )
+              )
+
+              assert len(body) <= 4096
+
+              browse["pages"][pid] = {
+                  "title": f"NCAA FBS — {conference}",
+                  "body": body
+              }
+
+              browse["aliases"][
+                  f"fbs {conference.lower()}"
+              ] = pid
+
+              browse["aliases"][
+                  f"ncaa {conference.lower()}"
+              ] = pid
+
+              browse["aliases"][pid.lower()] = pid
+
+              menu.append(
+                  f"`!leagues FBS {conference}`"
+                  f" — {len(members)} teams"
+              )
+
+          browse["pages"][LEAGUE] = {
+              "title": "NCAA Division I FBS",
+              "body": "\n".join(menu)
+          }
+
+          for alias in [
+              "ncaa",
+              "fbs",
+              "ncaa_fbs",
+              "ncaa fbs",
+              "fbs 2026",
+              "ncaa division i fbs"
+          ]:
+              browse["aliases"][alias] = LEAGUE
+
+          save(CAT, {
+              "schema": 1,
+              "league": LEAGUE,
+              "season": YEAR,
+              "teams": teams
+          })
+
+          save(IDX, index)
+          save(BRW, browse)
+
+          print(
+              f"Successfully registered {len(teams)} FBS teams."
+          )
+          PY
+
+      - name: Commit NCAA FBS expansion
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add teams/north_america/ncaa_fbs.json
+          git add catalogs/team_index.json
+          git add catalogs/browse.json
+          git diff --cached --quiet || git commit -m "Register NCAA FBS teams V2"
+          git push
