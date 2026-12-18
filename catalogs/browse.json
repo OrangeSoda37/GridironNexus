@@ -211,7 +211,25 @@
     "efa 2026": "EFA_2026",
     "efa_2026": "EFA_2026",
     "efa 2027": "EFA_2027",
-    "efa_2027": "EFA_2027"
+    "efa_2027": "EFA_2027",
+    "american football league europe": "AFLE",
+    "afle all": "AFLE_ALL",
+    "afle_all": "AFLE_ALL",
+    "afle active": "AFLE_ACTIVE",
+    "afle_active": "AFLE_ACTIVE",
+    "afle expansion": "AFLE_EXPANSION",
+    "afle_expansion": "AFLE_EXPANSION",
+    "afle former": "AFLE_FORMER",
+    "afle_former": "AFLE_FORMER",
+    "afle left": "AFLE_LEFT",
+    "afle_left": "AFLE_LEFT",
+    "afle folded": "AFLE_FOLDED",
+    "afle_folded": "AFLE_FOLDED",
+    "afle 2026": "AFLE_2026",
+    "afle_2026": "AFLE_2026",
+    "afle 2027": "AFLE_2027",
+    "afle_2027": "AFLE_2027",
+    "afle defunct": "AFLE_FOLDED"
   },
   "pages": {
     "ALL": {
@@ -577,6 +595,42 @@
     "EFA_2027": {
       "title": "EFA — 2027",
       "body": "`EFA_LON_2027` — London Guard | 82 OVR"
+    },
+    "AFLE": {
+      "title": "American Football League Europe",
+      "body": "**13 Playable Teams**\n\n`!leagues AFLE all`\n`!leagues AFLE active`\n`!leagues AFLE expansion`\n`!leagues AFLE former`\n`!leagues AFLE left`\n`!leagues AFLE folded`\n`!leagues AFLE 2026`\n`!leagues AFLE 2027`"
+    },
+    "AFLE_ALL": {
+      "title": "AFLE — All Teams",
+      "body": "`AFLE_VIK_2026` — Vienna Vikings | 104 OVR\n`AFLE_RHF_2026` — Rhein Fire | 103 OVR\n`AFLE_NOR_2027` — Nordic Storm | 101 OVR\n`AFLE_WAR_2027` — Warsaw Eagles | 94 OVR\n`AFLE_GUE_2027` — Florence Guelfi | 93 OVR\n`AFLE_WRO_2026` — Panthers Wrocław | 91 OVR\n`AFLE_PAR_2026` — Paris Lights | 90 OVR\n`AFLE_BER_2026` — Berlin Thunder | 85 OVR\n`AFLE_LON_2026` — London Warriors | 84 OVR\n`AFLE_ALP_2026` — Alpine Rams | 83 OVR\n`AFLE_HAM_2027` — Hamburg Neptunes | 82 OVR\n`AFLE_VOL_2027` — Berlin Voltage | 80 OVR\n`AFLE_FRL_2026` — Firenze Red Lions | 76 OVR"
+    },
+    "AFLE_ACTIVE": {
+      "title": "AFLE — Active Teams",
+      "body": "`AFLE_VIK_2026` — Vienna Vikings | 104 OVR\n`AFLE_RHF_2026` — Rhein Fire | 103 OVR\n`AFLE_PAR_2026` — Paris Lights | 90 OVR\n`AFLE_LON_2026` — London Warriors | 84 OVR\n`AFLE_ALP_2026` — Alpine Rams | 83 OVR"
+    },
+    "AFLE_EXPANSION": {
+      "title": "AFLE — Expansion Teams",
+      "body": "`AFLE_NOR_2027` — Nordic Storm | 101 OVR\n`AFLE_WAR_2027` — Warsaw Eagles | 94 OVR\n`AFLE_GUE_2027` — Florence Guelfi | 93 OVR\n`AFLE_HAM_2027` — Hamburg Neptunes | 82 OVR\n`AFLE_VOL_2027` — Berlin Voltage | 80 OVR"
+    },
+    "AFLE_FORMER": {
+      "title": "AFLE — Former Teams",
+      "body": "`AFLE_WRO_2026` — Panthers Wrocław | 91 OVR\n`AFLE_BER_2026` — Berlin Thunder | 85 OVR\n`AFLE_FRL_2026` — Firenze Red Lions | 76 OVR"
+    },
+    "AFLE_LEFT": {
+      "title": "AFLE — Departed Teams",
+      "body": "`AFLE_WRO_2026` — Panthers Wrocław | 91 OVR"
+    },
+    "AFLE_FOLDED": {
+      "title": "AFLE — Folded Teams",
+      "body": "`AFLE_BER_2026` — Berlin Thunder | 85 OVR\n`AFLE_FRL_2026` — Firenze Red Lions | 76 OVR"
+    },
+    "AFLE_2026": {
+      "title": "AFLE — 2026",
+      "body": "`AFLE_VIK_2026` — Vienna Vikings | 104 OVR\n`AFLE_RHF_2026` — Rhein Fire | 103 OVR\n`AFLE_WRO_2026` — Panthers Wrocław | 91 OVR\n`AFLE_PAR_2026` — Paris Lights | 90 OVR\n`AFLE_BER_2026` — Berlin Thunder | 85 OVR\n`AFLE_LON_2026` — London Warriors | 84 OVR\n`AFLE_ALP_2026` — Alpine Rams | 83 OVR\n`AFLE_FRL_2026` — Firenze Red Lions | 76 OVR"
+    },
+    "AFLE_2027": {
+      "title": "AFLE — 2027",
+      "body": "`AFLE_NOR_2027` — Nordic Storm | 101 OVR\n`AFLE_WAR_2027` — Warsaw Eagles | 94 OVR\n`AFLE_GUE_2027` — Florence Guelfi | 93 OVR\n`AFLE_HAM_2027` — Hamburg Neptunes | 82 OVR\n`AFLE_VOL_2027` — Berlin Voltage | 80 OVR"
     }
   }
 }
