@@ -1,0 +1,190 @@
+name: GFL 1 Expansion
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Register GFL 1 teams
+        run: |
+          python3 <<'PY'
+          import json
+          from pathlib import Path
+          from urllib.parse import quote
+
+          CAT = 'teams/europe/gfl.json'
+          IDX = 'catalogs/team_index.json'
+          BRW = 'catalogs/browse.json'
+          RAW = 'https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          LOGOS = Path('assets/logos/gfl')
+          fields = ['passing_offense', 'rushing_offense', 'passing_defense',
+                    'rushing_defense', 'special_teams', 'discipline']
+          def load(p):
+              return json.loads(Path(p).read_text(encoding='utf-8'))
+          def save(p, obj):
+              Path(p).parent.mkdir(parents=True, exist_ok=True)
+              Path(p).write_text(json.dumps(obj, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+
+          # 2026 regular season: code, name, group, wins, losses, margin/game,
+          # alternate names, estimated gameplay rating (not official statistics).
+          roster = [
+              ('BER','Berlin Rebels','North',2,10,-14.7,[],77),
+              ('BSL','Braunschweig Lions','North',4,8,-12.6,['Lions Braunschweig'],81),
+              ('DRM','Dresden Monarchs','North',12,0,24.9,[],101),
+              ('HIL','Hildesheim Invaders','North',9,3,6.3,[],91),
+              ('KBH','Kiel Baltic Hurricanes','North',3,9,-16.0,['Baltic Hurricanes','Kiel Hurricanes'],79),
+              ('POT','Potsdam Royals','North',11,1,42.0,[],101),
+              ('RAV','Ravensburg Razorbacks','South',8,4,15.8,['ifm Razorbacks Ravensburg','Razorbacks Ravensburg'],93),
+              ('MUC','Munich Cowboys','South',6,6,-4.6,['München Cowboys','Munchen Cowboys'],86),
+              ('PFW','Pforzheim Wilddogs','South',8,4,19.9,['Pforzheim Wild Dogs'],95),
+              ('REG','Regensburg Phoenix','South',5,7,-6.9,['Phoenix Regensburg'],83),
+              ('SHU','Schwäbisch Hall Unicorns','South',12,0,28.2,['Schwaebisch Hall Unicorns','Schwabisch Hall Unicorns'],99),
+              ('DUP','Düsseldorf Panther','North',6,6,-2.1,['Duesseldorf Panther','Dusseldorf Panther'],87),
+              ('SAH','Saarland Hurricanes','South',2,10,-24.0,[],74),
+              ('ALC','Allgäu Comets','South',2,10,-33.5,['Allgaeu Comets','Allgau Comets'],72),
+              ('STS','Straubing Spiders','South',0,12,-22.8,[],71),
+          ]
+          promoted = ('KRE','Krefeld Ravens','South',None,None,None,[],83)
+          departures = {'DUP':'withdrew','SAH':'withdrew','ALC':'relegated','STS':'relegated'}
+          old = [
+              ('NYL','New Yorker Lions','North',2025,['New Yorker Lions Braunschweig','Braunschweig New Yorker Lions'],88,'Former sponsored name of Braunschweig Lions; 2025 representative season'),
+              ('PAD','Paderborn Dolphins','North',2025,[],72,'2025 GFL participant; 1-11'),
+              ('KWC','Kirchdorf Wildcats','South',2024,[],72,'2024 GFL participant; 1-11'),
+              ('BAD','Berlin Adler','North',2024,[],70,'2024 GFL participant; withdrew during season'),
+              ('FUV','Frankfurt Universe','South',2018,[],99,'2018 German Bowl runner-up'),
+          ]
+          offsets = {
+              'DRM':[4,0,2,0,-3,-3], 'POT':[6,3,1,-1,-5,-4],
+              'SHU':[0,2,4,1,-4,-3], 'HIL':[3,0,0,-2,-1,0],
+              'PFW':[3,2,0,-1,-2,-2], 'RAV':[0,4,1,0,-3,-2],
+              'NYL':[0,3,2,-1,-2,-2],
+          }
+          def make(code,name,group,year,aliases,value,status,basis,record=None):
+              key = f'GFL_{code}_{year}'
+              # Logos can be added later as assets/logos/gfl/CODE.png (or .jpg/.webp).
+              paths = [LOGOS / (code+ext) for ext in ('.png','.jpg','.jpeg','.webp')]
+              if code == 'NYL':
+                  paths += [LOGOS / ('BSL'+ext) for ext in ('.png','.jpg','.jpeg','.webp')]
+              logo_path = next((p for p in paths if p.is_file()), None)
+              stats = dict(zip(fields,[value+x for x in offsets.get(code,[2,0,1,-1,-1,-1])]))
+              team = dict(id=f'GFL_{code}', code=code, name=name,
+                          aliases=list(dict.fromkeys([name,name.replace(' ','_'),*aliases,
+                              *[a.replace(' ','_') for a in aliases],f'GFL {code}',f'{name} {year}',key])),
+                          league='GFL', country='GER', season=year, conference=group,
+                          division='GFL 1', logo=RAW+quote(logo_path.as_posix()) if logo_path else '',
+                          logo_source='user_supplied_image' if logo_path else 'pending_user_supplied_logo',
+                          emoji_name=f'gfl_{code.lower()}', emoji_id=None,
+                          stats=stats, overall=round(sum(stats.values())/6), playable=True,
+                          status=status, rating_status='estimated', rating_version='GFL_V1',
+                          rating_basis=basis, default_ruleset='AMERICAN')
+              if status in ('former','historical'):
+                  team['historical_category'] = departures.get(code,'historical_season')
+              if record is not None: team['season_record'] = record
+              return team
+
+          teams = []
+          for c,n,g,w,l,m,a,v in [r for r in roster if r[0] not in departures]+[promoted]:
+              basis = '2027 promoted GFL2 team; provisional rating' if c=='KRE' else '2027 preseason projection based on 2026 results'
+              teams.append(make(c,n,g,2027,a,v,'active',basis))
+          for c,n,g,w,l,m,a,v in roster:
+              teams.append(make(c,n,g,2026,a,v,'former' if c in departures else 'historical',
+                  f'2026 GFL regular season {w}-{l}; margin {m} per game; estimated gameplay attributes',f'{w}-{l}'))
+          for c,n,g,y,a,v,b in old:
+              teams.append(make(c,n,g,y,a,v,'historical',b))
+
+          index, browse, leagues = load(IDX), load(BRW), load('catalogs/leagues.json')
+          assert any(l['id']=='GFL' and l['file']==CAT for l in leagues['leagues']), 'GFL registry path changed; aborting'
+          # Replace only GFL entries on rerun, never other leagues.
+          prior = {k for k,t in index['teams'].items() if t['league']=='GFL'}
+          for k in prior: del index['teams'][k]
+          def choice(k):
+              t=index['teams'][k]
+              return f"{t['name']} ({t['league']}, {t['season']}) — `!stats {k}`"
+          for a,item in list(index['lookup'].items()):
+              if prior.intersection(item['keys']):
+                  keys=[k for k in item['keys'] if k not in prior]
+                  if keys: index['lookup'][a]={'count':len(keys),'keys':keys,'choices':'\n'.join(map(choice,keys))}
+                  else: del index['lookup'][a]
+          count_before=len(index['teams'])
+          def add_alias(a,k):
+              a=a.strip().lower()
+              if not a: return
+              keys=list(dict.fromkeys(index['lookup'].get(a,{}).get('keys',[])+[k]))
+              index['lookup'][a]={'count':len(keys),'keys':keys,'choices':'\n'.join(map(choice,keys))}
+          latest={}
+          for pos,t in enumerate(teams):
+              k=f"{t['id']}_{t['season']}"
+              assert k not in index['teams'], f'Duplicate: {k}'
+              index['teams'][k]=dict(file=CAT,position=pos,id=t['id'],season=t['season'],name=t['name'],league='GFL',code=t['code'])
+              latest.setdefault(t['code'],k)
+          for t in teams:
+              c,n,y=t['code'],t['name'],t['season']
+              k=f"{t['id']}_{y}"
+              year_aliases=[k,f'GFL {c} {y}',f'{c} {y}',f'{n} {y}',f"{n.replace(' ','_')}_{y}",f'GFL {n} {y}']
+              for a in year_aliases: add_alias(a,k)
+              if latest[c]==k:
+                  for a in [t['id'],c,n,*t['aliases'],f'GFL {n}',f'GFL {c}']: add_alias(a,k)
+
+          def line(t):
+              champion=' 🏆' if t['code']=='DRM' and t['season']==2026 else ''
+              return f"`{t['id']}_{t['season']}` — 🇩🇪 {t['name']}{champion} | {t['overall']} OVR"
+          def page(key,title,body):
+              assert len(body)<=4000, f'Page too long: {key}'
+              browse['pages'][key]={'title':title,'body':body}
+          def season_page(y):
+              ts=[t for t in teams if t['season']==y]
+              body='\n\n'.join('**'+g.upper()+'**\n'+'\n'.join(line(t) for t in ts if t['conference']==g) for g in ('North','South'))
+              body+=f'\n\n**Total Teams: {len(ts)}**'
+              if y==2027: body+='\nAnnounced lineup; preseason estimates.'
+              page(f'GFL_{y}',f'🇩🇪 GFL 1 — {y}',body)
+          page('GFL','🇩🇪 German Football League 1','**12 planned 2027 teams • 15 teams from 2026 • 5 older entries**\n\n`!leagues GFL 2027` — Planned current lineup\n`!leagues GFL 2026` — Completed season\n`!leagues GFL historical` — Former clubs and names\n`!leagues GFL all` — All 32 playable season entries')
+          season_page(2027)
+          season_page(2026)
+          historical=[t for t in teams if t['status']=='former' or t['season']<2026]
+          page('GFL_HIST','🇩🇪 GFL 1 — Historical Teams','**FORMER GFL 1 PARTICIPANTS & HISTORICAL NAME**\n'+'\n'.join(map(line,historical))+'\n\nNew Yorker Lions is a historical name of Braunschweig Lions.\nUse `!leagues GFL 2026` for the complete 2026 season.')
+          all_body='\n\n'.join('**'+heading+'**\n'+'\n'.join(map(line,ts)) for heading,ts in [('2027',[t for t in teams if t['season']==2027]),('2026',[t for t in teams if t['season']==2026]),('OLDER ENTRIES',[t for t in teams if t['season']<2026])])
+          page('GFL_ALL','🇩🇪 GFL 1 — All Teams',all_body+'\n\n**Total: 32 season entries**')
+          for key,aliases in {
+              'GFL':['gfl','gfl1','gfl 1','gfl_1','german football league','german football league 1'],
+              'GFL_2027':['gfl 2027','gfl_2027','gfl1 2027','gfl active'],
+              'GFL_2026':['gfl 2026','gfl_2026','gfl1 2026'],
+              'GFL_HIST':['gfl historical','gfl_historical','gfl former','gfl historical teams'],
+              'GFL_ALL':['gfl all','gfl_all'],
+          }.items():
+              for a in aliases: browse['aliases'][a]=key
+          assert len(teams)==32 and len(index['teams'])==count_before+32
+          assert len([t for t in teams if t['season']==2027])==12
+          assert len([t for t in teams if t['season']==2026])==15
+          for t in teams:
+              k=f"{t['id']}_{t['season']}"
+              assert teams[index['teams'][k]['position']]==t
+              assert index['lookup'][k.lower()]['keys']==[k]
+              assert all(10<=v<=200 for v in t['stats'].values())
+          catalog={'schema':1,'league':'GFL','season':2027,'rating_status':'provisional_gameplay_estimates_not_official_statistics','rating_version':'GFL_V1','sources':[
+              'https://gfl.info/gfl-plant-2027-mit-26-teams/',
+              'https://www.americanfootball.report/gfl/final-results/',
+              'https://en.wikipedia.org/wiki/2024_German_Football_League',
+              'https://en.wikipedia.org/wiki/2025_German_Football_League',
+              'https://en.wikipedia.org/wiki/Frankfurt_Universe'], 'teams':teams}
+          save(CAT,catalog)
+          save(IDX,index)
+          save(BRW,browse)
+          print(f'GFL entries: {len(teams)}; total index: {len(index["teams"])}')
+          print(f'Logos present: {sum(bool(t["logo"]) for t in teams)} / 32 season entries')
+          print('GFL registration validation passed.')
+          PY
+      - name: Commit GFL 1 expansion
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add teams/europe/gfl.json catalogs/team_index.json catalogs/browse.json
+          git diff --cached --quiet || git commit -m "Register GFL 1 current and historical teams"
+          git push origin HEAD:main
