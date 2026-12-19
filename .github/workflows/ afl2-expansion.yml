@@ -1,0 +1,153 @@
+name: AFL Division 2 Expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridiron-catalog-main
+  cancel-in-progress: false
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install image validation dependency
+        run: python3 -m pip install Pillow
+      - name: Register Division 2 teams and logos
+        run: |
+          python3 <<'PYTHON'
+          import json, os, io, urllib.request, re
+          from pathlib import Path
+          from PIL import Image
+          L='AFL_AT_D2'; CAT='teams/europe/afl_at_d2.json'; IDX='catalogs/team_index.json'; BRW='catalogs/browse.json'
+          ROOT='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          BASE='https://football.at/wp-content/uploads/'
+          FIELDS=['passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline']
+          # code, name, conference, official logo path, previous record, 2026 overall, 2027 overall, estimated unit offsets, aliases
+          ROSTER=[
+           ('RGL','AFC Ried Gladiators','A','2026/03/gladiators_logo.png','5-3',68,68,[4,3,1,0,-4,-4],['Gladiators Ried','Ried Gladiators','UAFC Monobunt Gladiators Ried']),
+           ('EBM','Ebenfurth Mustangs','B','2020/09/mustangs_logo_300x300.jpg','8-0',67,67,[2,1,4,3,-5,-5],['AFC Mustangs','Mustangs Ebenfurth']),
+           ('AFG','AFC Grizzlies','B','2023/01/Logo_Grizzlies.png','6-2',66,66,[0,1,4,3,-4,-4],['Stockerau Grizzlies','Korneuburg Grizzlies','Grizzlies']),
+           ('CBD','Cineplexx Blue Devils','A','2020/09/logo_300x300_0000_blue-devils-logo.jpg','4-4',62,62,[3,2,-2,-3,0,0],['Blue Devils','Hohenems Blue Devils']),
+           ('BLH','Blue Hawks','B','2020/09/asperhofenbluehawkslogo_300x300.jpg','3-5',61,61,[0,-2,4,3,-3,-2],['AFC Blue Hawks','Schönfeld Blue Hawks','Asperhofen Blue Hawks']),
+           ('GOR','Goldwörth Raccoons','A','2022/05/racoons_300x300.png',None,None,60,[2,1,3,0,-3,-3],['Sportunion Goldwörth Raccoons','Goldworth Raccoons','Goldwoerth Raccoons']),
+           ('SHM','Schwaz Hammers','A','2023/12/Logo-Hammers.jpg','3-5',59,59,[-1,-2,3,2,-1,-1],['Hammers Schwaz']),
+           ('SRE','Styrian Reavers','B','2023/02/Reavers_300x300.jpg','3-5',58,58,[1,0,-1,2,-1,-1],['Reavers']),
+           ('PST','Predators Steyr','B','2020/09/predators_logo_300x300.jpg',None,None,57,[3,2,0,-1,-2,-2],['Steyr Predators']),
+           ('STT','Steelsharks Traun','A','2023/01/Logo_Steelsharks.png','1-7',53,53,[-3,-2,-1,-2,4,4],['Traun Steelsharks','Steelsharks Traun KM']),
+           ('MOD','Mostviertel Dukes','A','2026/02/Dukes_Logo.jpg','7-1',69,None,[3,5,2,0,-5,-5],['Mostviertel Bastards','Dukes']),
+           ('DD2','Danube Dragons II','B','2023/03/Dragons_Logo_neu.jpg','2-6',None,None,[-1,1,-3,-2,2,3],['Danube Dragons 2','Danube Dragons Future Team','Danube Dragons Reserve'])]
+          NOTES={'RGL':'2026 Iron Bowl runner-up; 2025 regular season 3-5','EBM':'2026 and 2025 unbeaten regular seasons; lost 2026 semifinal; 2026 record includes two administrative wins','AFG':'2026 semifinalist; 2025 6-2; 2026 record includes two administrative wins','CBD':'2026 mid-table, offense-leaning estimate','BLH':'2026 record includes two administrative wins; defensive profile based on points allowed; 2025 5-3','GOR':'2026 Division 3 champion; promoted to Division 2','SHM':'2026 3-5; 2025 4-4','SRE':'2026 record includes two administrative wins; transitional squad','PST':'2026 Division 3 runner-up; promoted to Division 2','STT':'2026 1-7; 2025 5-2; prior form moderates low rating','MOD':'2026 Iron Bowl champion; promoted to Division 1','DD2':'2025 Division 2 2-6; withdrew before 2026 season; actual reserve squad, not rated on 2026 forfeits'}
+          SOURCES=['https://football.at/2026/12/das-sind-die-spielplaene-der-tackle-football-ligen-2027/','https://football.at/2026/12/das-war-das-football-jahr-2026/','https://football-austria.com/spielplan-tabelle-division-2-2026/','https://football-austria.com/spielplan-division2-2025/','https://football-austria.com/dragons-2-rueckzug-prolongiert-absagen-serie-im-afboe/','https://football.at/verband/vereine/']
+          def load(p):return json.loads(Path(p).read_text(encoding='utf-8'))
+          def save(p,d):
+           p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def valid(p):
+           try:
+            with Image.open(p) as im:im.verify();return im.format=='PNG'
+           except Exception:return False
+          def download(url):
+           req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'})
+           with urllib.request.urlopen(req,timeout=25) as r:data=r.read(12_000_001)
+           if len(data)>12_000_000:raise ValueError('Image too large')
+           with Image.open(io.BytesIO(data)) as im:return im.convert('RGBA')
+          def main():
+           idx=load(IDX);b=load(BRW);leagues=load('catalogs/leagues.json');countries=load('catalogs/countries.json');cb=load('catalogs/country_browse.json')
+           old={k for k,t in idx['teams'].items() if t['league']==L};before=len(idx['teams'])-len(old)
+           for k in old:del idx['teams'][k]
+           def rebuild(a):
+            e=idx['lookup'][a];e['count']=len(e['keys']);e['choices']='\n'.join(f"{idx['teams'][k]['name']} ({idx['teams'][k]['league']}, {idx['teams'][k]['season']}) — `!stats {k}`" for k in e['keys'])
+           for a,e in list(idx['lookup'].items()):
+            if old.intersection(e['keys']):
+             e['keys']=[k for k in e['keys'] if k not in old]
+             if e['keys']:rebuild(a)
+             else:del idx['lookup'][a]
+           logos={};failures=[]
+           for c,n,conf,src,*_ in ROSTER:
+            p=Path(f'assets/logos/afl_at_d2/{c.lower()}.png');url=BASE+src;source=url
+            try:
+             if not valid(p):
+              if os.getenv('AFL_D2_TEST')=='1':im=Image.new('RGBA',(16,16))
+              else:
+               try:im=download(url)
+               except Exception:
+                local={'MOD':'assets/logos/afl_at_d1/mod.png','DD2':'assets/logos/afl_at/ddr.png'}.get(c)
+                if not local:raise
+                with Image.open(local) as raw:im=raw.convert('RGBA')
+                source=ROOT+local
+              im.thumbnail((768,768));p.parent.mkdir(parents=True,exist_ok=True);im.save(p,'PNG')
+             assert valid(p);logos[c]=(ROOT+str(p),source)
+            except Exception as exc:failures.append(f'{n}: {exc}');logos[c]=('','missing_logo')
+           teams=[]
+           for y in (2027,2026,2025):
+            for c,n,conf,src,rec,v26,v27,off,extra in ROSTER:
+             v=v27 if y==2027 else v26 if y==2026 else 55 if c=='DD2' else None
+             if v is None:continue
+             vals=[v+x for x in off];assert sum(vals)==v*6 and len(set(vals))>1 and all(10<=x<=200 for x in vals)
+             aliases=list(dict.fromkeys([n,n.replace(' ','_'),c,*extra,f'AFL2 {c}',f'{L} {c}',f'{n} {y}']))
+             status='active' if y==2027 else 'former' if c in ('MOD','DD2') else 'historical'
+             t=dict(id=f'{L}_{c}',code=c,name=n,aliases=aliases,league=L,country='AUT',season=y,conference=conf,division='AFL Division 2',logo=logos[c][0],logo_source=logos[c][1],emoji_name=f'afl_at_d2_{c.lower()}',emoji_id=None,stats=dict(zip(FIELDS,vals)),overall=v,playable=True,status=status,rating_status='estimated',rating_version='AFL_AT_D2_V1',rating_basis=NOTES[c]+'; estimated gameplay attributes, not measured unit statistics',default_ruleset='AMERICAN',squad_type='reserve' if c=='DD2' else 'senior')
+             if y!=2027:t.update(season_record=rec,historical_category='promoted' if c=='MOD' else 'withdrew_before_2026' if c=='DD2' else 'historical_season')
+             teams.append(t)
+           assert len(teams)==20
+           latest={};touched=set()
+           for i,t in enumerate(teams):
+            k=f"{t['id']}_{t['season']}";assert k not in idx['teams'];latest.setdefault(t['code'],k);idx['teams'][k]={f:t[f] for f in ['id','season','name','league','code']}|{'file':CAT,'position':i}
+           def add(a,k):
+            a=a.strip().lower();e=idx['lookup'].setdefault(a,{'keys':[]})
+            if k not in e['keys']:e['keys'].append(k)
+            touched.add(a)
+           for t in teams:
+            c,n,y=t['code'],t['name'],t['season'];k=f"{t['id']}_{y}"
+            for a in [k,f'{L} {c} {y}',f'AFL2 {c} {y}',f'{n} {y}',f'{c} {y}',f'{n.replace(" ","_")}_{y}']:add(a,k)
+            if latest[c]==k:
+             for a in [t['id'],*t['aliases']]:add(a,k)
+           for a in touched:rebuild(a)
+           def line(t):return f"`{t['id']}_{t['season']}` — 🇦🇹 {t['name']}"+(' 🏆' if t['code']=='MOD' and t['season']==2026 else '')+f" | {t['overall']} OVR"
+           def page(k,title,body):
+            assert len(body)<4096;b['pages'][k]=dict(title=title,body=body)
+           page(L,'🇦🇹 AFL Division 2','**10 announced 2027 teams • 9 played in 2026 • 1 older reserve squad**\n\n`!leagues AFL2 2027` — Current lineup\n`!leagues AFL2 2026` — Completed season\n`!leagues AFL2 historical` — Former teams\n`!leagues AFL2 all` — All 20 entries\n`!leagues AFL2 rankings` — 2027 rankings\n`!leagues AFL2 rankings 2026` — 2026 rankings')
+           for y in (2027,2026):
+            ts=[t for t in teams if t['season']==y];ranked=sorted(ts,key=lambda t:-t['overall'])
+            for i,t in enumerate(ranked,1):t['league_rank']=i
+            body='\n\n'.join(f'**CONFERENCE {conf}**\n'+'\n'.join(line(t) for t in ts if t['conference']==conf) for conf in ('A','B'))+f'\n\n**Total Teams: {len(ts)}**'
+            if y==2026:body+='\nDanube Dragons II withdrew before kickoff; eight forfeits, not a played season. See historical for 2025.'
+            page(f'{L}_{y}',f'🇦🇹 AFL Division 2 — {y}',body)
+            page(f'{L}_RANK_{y}',f'🇦🇹 AFL Division 2 — {y} Power Rankings','**'+('Preseason projections' if y==2027 else 'Completed season estimates')+' • V1**\n\n'+'\n'.join(f"{t['league_rank']}. {line(t)}" for t in ranked))
+           page(f'{L}_HIST','🇦🇹 AFL Division 2 — Former Teams','\n'.join(line(t) for t in teams if t['status']=='former')+'\n\nDukes promoted to Division 1. Danube Dragons II withdrew before the 2026 season; 2025 playable representative.')
+           page(f'{L}_2025','🇦🇹 AFL Division 2 — 2025 Historical Entry','\n'.join(line(t) for t in teams if t['season']==2025)+'\n\nSelected historical entry; not a complete 2025 roster.')
+           page(f'{L}_ALL','🇦🇹 AFL Division 2 — All Entries','\n\n'.join(f'**{y}**\n'+'\n'.join(line(t) for t in teams if t['season']==y) for y in (2027,2026,2025)))
+           for k,suffixes in {L:[''],L+'_2027':[' 2027'],L+'_2026':[' 2026'],L+'_2025':[' 2025'],L+'_HIST':[' historical',' former'],L+'_ALL':[' all'],L+'_RANK_2027':[' rankings',' rankings 2027'],L+'_RANK_2026':[' rankings 2026']}.items():
+            for prefix in ('afl2','afl 2','afl_at_d2','afl division 2','afl div2','afl austria division 2','austrian football league division 2'):
+             for suffix in suffixes:
+              alias=prefix+suffix
+              if alias in b['aliases'] and b['aliases'][alias]!=k:raise ValueError('Existing conflicting browse alias: '+alias)
+              b['aliases'][alias]=k
+           if not any(t['id']==L for t in leagues['leagues']):leagues['leagues'].append(dict(id=L,name='Austrian Football League Division 2',aliases=['AFL2','AFL Division 2'],category='national',gender='men',type='outdoor',file=CAT))
+           country=next(t for t in countries['countries'] if t['id']=='AUT')
+           if L not in country['leagues']:country['leagues'].append(L)
+           body=cb['pages']['AUT']['body'];label=f'`{L}` — Austrian Football League Division 2'
+           if f'`{L}`' not in body:
+            needle='`AFL_AT_D1` — Austrian Football League Division 1'
+            if needle in body:body=body.replace(needle,needle+'\n'+label,1)
+            else:body=body.replace('**🏈 Outdoor Football**','**🏈 Outdoor Football**\n'+label,1)
+           cb['pages']['AUT']['body']=re.sub(r'Total Registered Leagues: \d+',f"Total Registered Leagues: {len(country['leagues'])}",body)
+           assert len(idx['teams'])==before+20
+           for t in teams:
+            k=f"{t['id']}_{t['season']}";assert teams[idx['teams'][k]['position']]==t and k in idx['lookup'][k.lower()]['keys']
+           save(CAT,dict(schema=1,league=L,season=2027,rating_version='AFL_AT_D2_V1',rating_status='provisional_gameplay_estimates_not_official_statistics',sources=SOURCES,teams=teams))
+           for p,d in [(IDX,idx),(BRW,b),('catalogs/leagues.json',leagues),('catalogs/countries.json',countries),('catalogs/country_browse.json',cb)]:save(p,d)
+           msg=f'AFL Division 2: {len(teams)} entries; {sum(bool(v[0]) for v in logos.values())}/12 logos; {len(idx["teams"])} total entries.';print(msg)
+           if failures:print('Missing logos:\n'+'\n'.join(failures))
+           if os.getenv('GITHUB_STEP_SUMMARY'):
+            with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:f.write(msg+'\n\n'+'\n'.join('- '+x for x in failures)+'\n')
+          main()
+          PYTHON
+      - name: Commit expansion
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add teams/europe/afl_at_d2.json catalogs/team_index.json catalogs/browse.json catalogs/leagues.json catalogs/countries.json catalogs/country_browse.json
+          if [ -d assets/logos/afl_at_d2 ]; then git add assets/logos/afl_at_d2; fi
+          git diff --cached --quiet || git commit -m "Register AFL Division 2 teams and logos"
+          git push origin HEAD:main
