@@ -1,0 +1,388 @@
+name: NCAA FCS Balance V1
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ratings:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Calculate FCS ratings
+        run: |
+          python - <<'PY'
+          import json
+          import re
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+
+          YEAR = 2026
+          CAT = Path("teams/north_america/ncaa_fcs.json")
+
+          URL = (
+              "https://site.api.espn.com/apis/v2/sports/"
+              "football/college-football/standings"
+              f"?season={YEAR}&group=81"
+          )
+
+          req = Request(
+              URL,
+              headers={"User-Agent": "Mozilla/5.0"}
+          )
+
+          with urlopen(req, timeout=60) as response:
+              standings = json.load(response)
+
+          catalog = json.loads(CAT.read_text())
+          teams = catalog["teams"]
+
+          assert len(teams) == 128
+          assert catalog["season"] == YEAR
+
+          records = {}
+
+          def norm(value):
+              return re.sub(
+                  r"[^a-z0-9]", "", str(value).lower()
+              )
+
+          def walk(group):
+              entries = group.get(
+                  "standings", {}
+              ).get("entries", [])
+
+              for entry in entries:
+                  eid = str(entry["team"]["id"])
+
+                  if eid not in records:
+                      records[eid] = entry.get("stats", [])
+
+              for child in group.get("children", []):
+                  walk(child)
+
+          walk(standings)
+
+          def number(stats, names):
+              names = {norm(n) for n in names}
+
+              for s in stats:
+                  labels = {
+                      norm(s.get("name", "")),
+                      norm(s.get("abbreviation", "")),
+                      norm(s.get("displayName", "")),
+                      norm(s.get("shortDisplayName", ""))
+                  }
+
+                  if names & labels:
+                      for key in ["value", "displayValue"]:
+                          try:
+                              return float(s[key])
+                          except (KeyError, TypeError, ValueError):
+                              pass
+
+              return None
+
+          def record(stats):
+              w = number(stats, ["wins", "W"])
+              l = number(stats, ["losses", "loss", "L"])
+              t = number(stats, ["ties", "T"]) or 0
+
+              if w is not None and l is not None:
+                  return w, l, t
+
+              for s in stats:
+                  name = norm(s.get("name", ""))
+                  typ = norm(s.get("type", ""))
+
+                  if name not in [
+                      "overall", "overallrecord", "total"
+                  ] and typ != "total":
+                      continue
+
+                  for field in ["summary", "displayValue"]:
+                      value = str(s.get(field, ""))
+
+                      match = re.fullmatch(
+                          r"(\d+)-(\d+)(?:-(\d+))?",
+                          value.strip()
+                      )
+
+                      if match:
+                          return (
+                              int(match[1]),
+                              int(match[2]),
+                              int(match[3] or 0)
+                          )
+
+              games = number(
+                  stats,
+                  ["gamesPlayed", "games", "GP"]
+              )
+
+              if games is not None:
+                  if w is not None:
+                      return w, games - w - t, t
+                  if l is not None:
+                      return games - l - t, l, t
+
+              raise ValueError(
+                  f"Cannot read overall record: {stats}"
+              )
+
+          fields = [
+              "passing_offense",
+              "rushing_offense",
+              "passing_defense",
+              "rushing_defense",
+              "special_teams",
+              "discipline"
+          ]
+
+          conf_strength = {
+              "MVFC": 1.00,
+              "BIGSKY": 0.98,
+              "UAC": 0.82,
+              "SOCON": 0.80,
+              "CAA": 0.78,
+              "SOUTHLAND": 0.75,
+              "BSOVC": 0.65,
+              "OHIOVALLEYCONFERENCE": 0.65,
+              "IVY": 0.65,
+              "PATRIOT": 0.62,
+              "SWAC": 0.58,
+              "MEAC": 0.50,
+              "NEC": 0.45,
+              "PFL": 0.35,
+              "INDEPENDENT": 0.45
+          }
+
+          def clamp(x, low, high):
+              return max(low, min(high, x))
+
+          ranked = []
+
+          for team in teams:
+              eid = str(team["espn_id"])
+
+              assert eid in records, (
+                  f"Missing ESPN record: {team['name']}"
+              )
+
+              data = records[eid]
+
+              print("Reading:", team["name"])
+
+              w, l, t = record(data)
+              games = w + l + t
+
+              assert min(w, l, t) >= 0
+
+              ppg = number(data, [
+                  "avgPointsFor",
+                  "pointsForPerGame",
+                  "pointsPerGame"
+              ])
+
+              papg = number(data, [
+                  "avgPointsAgainst",
+                  "pointsAgainstPerGame"
+              ])
+
+              if games > 0:
+                  if ppg is None:
+                      pf = number(data, [
+                          "pointsFor",
+                          "totalPointsFor",
+                          "PF"
+                      ])
+
+                      if pf is not None:
+                          ppg = pf / games
+
+                  if papg is None:
+                      pa = number(data, [
+                          "pointsAgainst",
+                          "totalPointsAgainst",
+                          "PA"
+                      ])
+
+                      if pa is not None:
+                          papg = pa / games
+
+                  assert ppg is not None, (
+                      f"Missing scoring data: {team['name']}"
+                  )
+
+                  assert papg is not None, (
+                      f"Missing defensive data: {team['name']}"
+                  )
+
+                  win_pct = (w + t * 0.5) / games
+
+              else:
+                  ppg = 20
+                  papg = 30
+                  win_pct = 0.25
+
+                  print(
+                      "WARNING: No games played;",
+                      "using provisional estimate."
+                  )
+
+              offense_score = clamp(
+                  ppg / 50, 0, 1
+              )
+
+              defense_score = clamp(
+                  (50 - papg) / 50, 0, 1
+              )
+
+              conference_score = conf_strength.get(
+                  team["conference"], 0.50
+              )
+
+              strength = (
+                  0.35 * win_pct
+                  + 0.25 * offense_score
+                  + 0.25 * defense_score
+                  + 0.15 * conference_score
+              )
+
+              ranked.append(
+                  (strength, team, w, l, t, ppg, papg)
+              )
+
+          ranked.sort(
+              key=lambda row: (
+                  -row[0], row[1]["name"]
+              )
+          )
+
+          bands = [
+              (1, 6, 114, 110, "S"),
+              (7, 24, 109, 102, "A"),
+              (25, 44, 101, 97, "B"),
+              (45, 84, 96, 86, "C"),
+              (85, 108, 85, 79, "D"),
+              (109, 128, 78, 65, "E")
+          ]
+
+          def rating(rank):
+              for start, end, high, low, tier in bands:
+                  if start <= rank <= end:
+                      progress = (
+                          (rank - start) / (end - start)
+                      )
+
+                      return (
+                          round(high - progress * (high - low)),
+                          tier
+                      )
+
+              raise ValueError("Invalid rank")
+
+          for rank, row in enumerate(ranked, 1):
+              strength, team, w, l, t, ppg, papg = row
+
+              target, tier = rating(rank)
+
+              offense = clamp(
+                  round((ppg - 27) * 0.50),
+                  -12, 12
+              )
+
+              defense = clamp(
+                  round((27 - papg) * 0.50),
+                  -12, 12
+              )
+
+              values = [
+                  target + offense,
+                  target + offense + 2,
+                  target + defense,
+                  target + defense + 1,
+                  target - 3,
+                  target - 4
+              ]
+
+              diff = target * 6 - sum(values)
+
+              for i in range(abs(diff)):
+                  values[i % 6] += (
+                      1 if diff > 0 else -1
+                  )
+
+              assert all(
+                  10 <= x <= 200 for x in values
+              )
+
+              assert sum(values) == target * 6
+
+              team["stats"] = dict(zip(fields, values))
+              team["national_rank"] = rank
+              team["rating_tier"] = tier
+              team["overall"] = target
+              team["rating_version"] = "FCS_V1"
+
+              team["rating_status"] = (
+                  "estimated" if w + l + t > 0
+                  else "provisional"
+              )
+
+              team["rating_basis"] = (
+                  "2026 ESPN standings with win percentage, "
+                  "scoring offense, scoring defense and "
+                  "estimated conference strength"
+              )
+
+              team["season_record"] = {
+                  "wins": int(w),
+                  "losses": int(l),
+                  "ties": int(t)
+              }
+
+              if w + l + t > 0:
+                  team["points_per_game"] = round(ppg, 2)
+                  team["points_allowed_per_game"] = round(papg, 2)
+              else:
+                  team["points_per_game"] = None
+                  team["points_allowed_per_game"] = None
+
+              print(
+                  f"#{rank:03} {team['name']} "
+                  f"OVR {target} Tier {tier}"
+              )
+
+          assert len(ranked) == 128
+
+          assert {
+              t["national_rank"] for t in teams
+          } == set(range(1, 129))
+
+          assert min(t["overall"] for t in teams) == 65
+          assert max(t["overall"] for t in teams) == 114
+
+          catalog["rating_version"] = "FCS_V1"
+
+          CAT.write_text(
+              json.dumps(
+                  catalog,
+                  ensure_ascii=False,
+                  indent=2
+              ) + "\n"
+          )
+
+          print("Successfully rated all 128 FCS teams.")
+          PY
+
+      - name: Commit FCS ratings
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add teams/north_america/ncaa_fcs.json
+          git diff --cached --quiet || git commit -m "Apply NCAA FCS Balance V1"
+          git push
