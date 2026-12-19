@@ -2,7 +2,7 @@
   "schema": 1,
   "league": "NCAA_FCS",
   "season": 2026,
-  "rating_version": "FCS_PROVISIONAL",
+  "rating_version": "FCS_V1",
   "teams": [
     {
       "id": "NCAA_FCS_ACU",
@@ -30,19 +30,29 @@
       "emoji_name": "ncaa_fcs_acu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 96,
+        "rushing_offense": 98,
+        "passing_defense": 96,
+        "rushing_defense": 97,
+        "special_teams": 92,
+        "discipline": 91
       },
-      "overall": 91,
+      "overall": 95,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 47,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 26.67,
+      "points_allowed_per_game": 26.42
     },
     {
       "id": "NCAA_FCS_AAMU",
@@ -69,19 +79,29 @@
       "emoji_name": "ncaa_fcs_aamu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 109,
+        "rushing_offense": 111,
+        "passing_defense": 105,
+        "rushing_defense": 106,
+        "special_teams": 100,
+        "discipline": 99
       },
-      "overall": 85,
+      "overall": 105,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 16,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 9,
+        "losses": 4,
+        "ties": 0
+      },
+      "points_per_game": 38.85,
+      "points_allowed_per_game": 23.31
     },
     {
       "id": "NCAA_FCS_ALST",
@@ -109,19 +129,29 @@
       "emoji_name": "ncaa_fcs_alst",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 96,
+        "rushing_offense": 98,
+        "passing_defense": 100,
+        "rushing_defense": 101,
+        "special_teams": 94,
+        "discipline": 93
       },
-      "overall": 85,
+      "overall": 97,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 42,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 7,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 26.42,
+      "points_allowed_per_game": 20.92
     },
     {
       "id": "NCAA_FCS_ALCN",
@@ -149,19 +179,29 @@
       "emoji_name": "ncaa_fcs_alcn",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 101,
+        "rushing_offense": 103,
+        "passing_defense": 91,
+        "rushing_defense": 92,
+        "special_teams": 92,
+        "discipline": 91
       },
-      "overall": 85,
+      "overall": 95,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 50,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 41.08,
+      "points_allowed_per_game": 35.67
     },
     {
       "id": "NCAA_FCS_UAPB",
@@ -189,19 +229,29 @@
       "emoji_name": "ncaa_fcs_uapb",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 102,
+        "rushing_offense": 104,
+        "passing_defense": 98,
+        "rushing_defense": 99,
+        "special_teams": 96,
+        "discipline": 95
       },
-      "overall": 85,
+      "overall": 99,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 33,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 7,
+        "losses": 4,
+        "ties": 0
+      },
+      "points_per_game": 34.36,
+      "points_allowed_per_game": 27.18
     },
     {
       "id": "NCAA_FCS_APSU",
@@ -228,19 +278,29 @@
       "emoji_name": "ncaa_fcs_apsu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 107,
+        "rushing_offense": 109,
+        "passing_defense": 104,
+        "rushing_defense": 105,
+        "special_teams": 100,
+        "discipline": 99
       },
-      "overall": 91,
+      "overall": 104,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 19,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 10,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 34.2,
+      "points_allowed_per_game": 24.87
     },
     {
       "id": "NCAA_FCS_BCU",
@@ -268,19 +328,29 @@
       "emoji_name": "ncaa_fcs_bcu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
+        "passing_offense": 84,
+        "rushing_offense": 86,
+        "passing_defense": 82,
+        "rushing_defense": 83,
         "special_teams": 82,
-        "discipline": 82
+        "discipline": 81
       },
-      "overall": 85,
+      "overall": 83,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 91,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 24.67,
+      "points_allowed_per_game": 32.67
     },
     {
       "id": "NCAA_FCS_BRWN",
@@ -307,19 +377,29 @@
       "emoji_name": "ncaa_fcs_brwn",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 89,
-        "rushing_offense": 90,
-        "passing_defense": 87,
-        "rushing_defense": 88,
-        "special_teams": 84,
-        "discipline": 84
+        "passing_offense": 95,
+        "rushing_offense": 97,
+        "passing_defense": 103,
+        "rushing_defense": 104,
+        "special_teams": 95,
+        "discipline": 94
       },
-      "overall": 87,
+      "overall": 98,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 40,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 4,
+        "ties": 0
+      },
+      "points_per_game": 20.8,
+      "points_allowed_per_game": 17.1
     },
     {
       "id": "NCAA_FCS_BRY",
@@ -346,19 +426,29 @@
       "emoji_name": "ncaa_fcs_bry",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 99,
+        "rushing_offense": 101,
+        "passing_defense": 103,
+        "rushing_defense": 104,
+        "special_teams": 97,
+        "discipline": 96
       },
-      "overall": 91,
+      "overall": 100,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 32,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 8,
+        "losses": 4,
+        "ties": 0
+      },
+      "points_per_game": 22.33,
+      "points_allowed_per_game": 21.0
     },
     {
       "id": "NCAA_FCS_BUCK",
@@ -385,19 +475,29 @@
       "emoji_name": "ncaa_fcs_buck",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 65,
+        "rushing_offense": 67,
+        "passing_defense": 70,
+        "rushing_defense": 71,
+        "special_teams": 68,
+        "discipline": 67
       },
-      "overall": 85,
+      "overall": 68,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 124,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 1,
+        "losses": 11,
+        "ties": 0
+      },
+      "points_per_game": 13.5,
+      "points_allowed_per_game": 28.33
     },
     {
       "id": "NCAA_FCS_BTLR",
@@ -424,19 +524,29 @@
       "emoji_name": "ncaa_fcs_btlr",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 78,
-        "rushing_offense": 79,
-        "passing_defense": 76,
-        "rushing_defense": 77,
-        "special_teams": 73,
-        "discipline": 73
+        "passing_offense": 108,
+        "rushing_offense": 110,
+        "passing_defense": 110,
+        "rushing_defense": 111,
+        "special_teams": 102,
+        "discipline": 101
       },
-      "overall": 76,
+      "overall": 107,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 12,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 10,
+        "losses": 2,
+        "ties": 0
+      },
+      "points_per_game": 32.17,
+      "points_allowed_per_game": 16.92
     },
     {
       "id": "NCAA_FCS_CP",
@@ -463,19 +573,29 @@
       "emoji_name": "ncaa_fcs_cp",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 99,
-        "rushing_offense": 100,
-        "passing_defense": 97,
-        "rushing_defense": 98,
-        "special_teams": 94,
-        "discipline": 94
+        "passing_offense": 88,
+        "rushing_offense": 90,
+        "passing_defense": 84,
+        "rushing_defense": 85,
+        "special_teams": 85,
+        "discipline": 84
       },
-      "overall": 97,
+      "overall": 86,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 84,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 25.92,
+      "points_allowed_per_game": 35.5
     },
     {
       "id": "NCAA_FCS_CAM",
@@ -502,19 +622,29 @@
       "emoji_name": "ncaa_fcs_cam",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 105,
+        "rushing_offense": 107,
+        "passing_defense": 99,
+        "rushing_defense": 100,
+        "special_teams": 98,
+        "discipline": 97
       },
-      "overall": 91,
+      "overall": 101,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 26,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 8,
+        "losses": 4,
+        "ties": 0
+      },
+      "points_per_game": 34.92,
+      "points_allowed_per_game": 30.17
     },
     {
       "id": "NCAA_FCS_CARK",
@@ -542,19 +672,29 @@
       "emoji_name": "ncaa_fcs_cark",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
+        "passing_offense": 92,
         "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_defense": 93,
+        "rushing_defense": 94,
+        "special_teams": 90,
+        "discipline": 89
       },
-      "overall": 91,
+      "overall": 92,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 62,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 25.58,
+      "points_allowed_per_game": 27.17
     },
     {
       "id": "NCAA_FCS_CCSU",
@@ -582,19 +722,29 @@
       "emoji_name": "ncaa_fcs_ccsu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 82,
-        "rushing_offense": 83,
-        "passing_defense": 80,
-        "rushing_defense": 81,
-        "special_teams": 77,
-        "discipline": 77
+        "passing_offense": 96,
+        "rushing_offense": 98,
+        "passing_defense": 92,
+        "rushing_defense": 93,
+        "special_teams": 90,
+        "discipline": 89
       },
-      "overall": 80,
+      "overall": 93,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 56,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 32.0,
+      "points_allowed_per_game": 28.18
     },
     {
       "id": "NCAA_FCS_CHSO",
@@ -622,19 +772,29 @@
       "emoji_name": "ncaa_fcs_chso",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
+        "passing_offense": 83,
+        "rushing_offense": 85,
+        "passing_defense": 86,
+        "rushing_defense": 87,
         "special_teams": 82,
-        "discipline": 82
+        "discipline": 81
       },
-      "overall": 85,
+      "overall": 84,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 88,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 22.17,
+      "points_allowed_per_game": 24.25
     },
     {
       "id": "NCAA_FCS_UTC",
@@ -661,19 +821,29 @@
       "emoji_name": "ncaa_fcs_utc",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 94,
-        "rushing_offense": 95,
-        "passing_defense": 92,
-        "rushing_defense": 93,
-        "special_teams": 89,
-        "discipline": 89
+        "passing_offense": 95,
+        "rushing_offense": 97,
+        "passing_defense": 105,
+        "rushing_defense": 106,
+        "special_teams": 96,
+        "discipline": 95
       },
-      "overall": 92,
+      "overall": 99,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 35,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 7,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 19.08,
+      "points_allowed_per_game": 15.58
     },
     {
       "id": "NCAA_FCS_CHST",
@@ -701,19 +871,29 @@
       "emoji_name": "ncaa_fcs_chst",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 81,
+        "rushing_offense": 83,
+        "passing_defense": 76,
+        "rushing_defense": 77,
+        "special_teams": 76,
+        "discipline": 75
       },
-      "overall": 85,
+      "overall": 78,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 109,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 3,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 29.36,
+      "points_allowed_per_game": 35.64
     },
     {
       "id": "NCAA_FCS_COLG",
@@ -740,19 +920,29 @@
       "emoji_name": "ncaa_fcs_colg",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 94,
+        "rushing_offense": 96,
+        "passing_defense": 104,
+        "rushing_defense": 105,
+        "special_teams": 95,
+        "discipline": 94
       },
-      "overall": 85,
+      "overall": 98,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 41,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 7,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 20.08,
+      "points_allowed_per_game": 15.42
     },
     {
       "id": "NCAA_FCS_COLU",
@@ -779,19 +969,29 @@
       "emoji_name": "ncaa_fcs_colu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 89,
-        "rushing_offense": 90,
+        "passing_offense": 87,
+        "rushing_offense": 89,
         "passing_defense": 87,
         "rushing_defense": 88,
-        "special_teams": 84,
-        "discipline": 84
+        "special_teams": 86,
+        "discipline": 85
       },
       "overall": 87,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 81,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 22.8,
+      "points_allowed_per_game": 31.5
     },
     {
       "id": "NCAA_FCS_COR",
@@ -818,19 +1018,29 @@
       "emoji_name": "ncaa_fcs_cor",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 89,
-        "rushing_offense": 90,
-        "passing_defense": 87,
-        "rushing_defense": 88,
-        "special_teams": 84,
-        "discipline": 84
+        "passing_offense": 92,
+        "rushing_offense": 94,
+        "passing_defense": 90,
+        "rushing_defense": 91,
+        "special_teams": 87,
+        "discipline": 86
       },
-      "overall": 87,
+      "overall": 90,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 69,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 28.6,
+      "points_allowed_per_game": 27.1
     },
     {
       "id": "NCAA_FCS_DART",
@@ -857,19 +1067,29 @@
       "emoji_name": "ncaa_fcs_dart",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 89,
-        "rushing_offense": 90,
-        "passing_defense": 87,
-        "rushing_defense": 88,
-        "special_teams": 84,
-        "discipline": 84
+        "passing_offense": 91,
+        "rushing_offense": 93,
+        "passing_defense": 97,
+        "rushing_defense": 98,
+        "special_teams": 90,
+        "discipline": 89
       },
-      "overall": 87,
+      "overall": 93,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 57,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 20.3,
+      "points_allowed_per_game": 19.4
     },
     {
       "id": "NCAA_FCS_DAV",
@@ -896,19 +1116,29 @@
       "emoji_name": "ncaa_fcs_dav",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 78,
-        "rushing_offense": 79,
-        "passing_defense": 76,
-        "rushing_defense": 77,
+        "passing_offense": 73,
+        "rushing_offense": 75,
+        "passing_defense": 72,
+        "rushing_defense": 73,
         "special_teams": 73,
-        "discipline": 73
+        "discipline": 72
       },
-      "overall": 76,
+      "overall": 73,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 116,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 20.08,
+      "points_allowed_per_game": 34.83
     },
     {
       "id": "NCAA_FCS_DAY",
@@ -935,19 +1165,29 @@
       "emoji_name": "ncaa_fcs_day",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 78,
-        "rushing_offense": 79,
-        "passing_defense": 76,
-        "rushing_defense": 77,
-        "special_teams": 73,
-        "discipline": 73
+        "passing_offense": 103,
+        "rushing_offense": 105,
+        "passing_defense": 106,
+        "rushing_defense": 107,
+        "special_teams": 99,
+        "discipline": 98
       },
-      "overall": 76,
+      "overall": 103,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 22,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 10,
+        "losses": 2,
+        "ties": 0
+      },
+      "points_per_game": 31.08,
+      "points_allowed_per_game": 19.92
     },
     {
       "id": "NCAA_FCS_DSU",
@@ -975,19 +1215,29 @@
       "emoji_name": "ncaa_fcs_dsu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 83,
-        "rushing_offense": 84,
-        "passing_defense": 81,
-        "rushing_defense": 82,
-        "special_teams": 78,
-        "discipline": 78
+        "passing_offense": 87,
+        "rushing_offense": 89,
+        "passing_defense": 90,
+        "rushing_defense": 91,
+        "special_teams": 86,
+        "discipline": 85
       },
-      "overall": 81,
+      "overall": 88,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 78,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 23.0,
+      "points_allowed_per_game": 25.92
     },
     {
       "id": "NCAA_FCS_DRKE",
@@ -1014,19 +1264,29 @@
       "emoji_name": "ncaa_fcs_drke",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 78,
+        "passing_offense": 77,
         "rushing_offense": 79,
-        "passing_defense": 76,
-        "rushing_defense": 77,
+        "passing_defense": 71,
+        "rushing_defense": 72,
         "special_teams": 73,
-        "discipline": 73
+        "discipline": 72
       },
-      "overall": 76,
+      "overall": 74,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 115,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 3,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 26.64,
+      "points_allowed_per_game": 36.73
     },
     {
       "id": "NCAA_FCS_DUQ",
@@ -1053,19 +1313,29 @@
       "emoji_name": "ncaa_fcs_duq",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 82,
-        "rushing_offense": 83,
-        "passing_defense": 80,
-        "rushing_defense": 81,
-        "special_teams": 77,
-        "discipline": 77
+        "passing_offense": 90,
+        "rushing_offense": 92,
+        "passing_defense": 94,
+        "rushing_defense": 95,
+        "special_teams": 88,
+        "discipline": 87
       },
-      "overall": 80,
+      "overall": 91,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 63,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 22.55,
+      "points_allowed_per_game": 22.82
     },
     {
       "id": "NCAA_FCS_ETSU",
@@ -1092,19 +1362,29 @@
       "emoji_name": "ncaa_fcs_etsu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 94,
-        "rushing_offense": 95,
-        "passing_defense": 92,
-        "rushing_defense": 93,
-        "special_teams": 89,
-        "discipline": 89
+        "passing_offense": 101,
+        "rushing_offense": 103,
+        "passing_defense": 101,
+        "rushing_defense": 102,
+        "special_teams": 97,
+        "discipline": 96
       },
-      "overall": 92,
+      "overall": 100,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 30,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 7,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 30.33,
+      "points_allowed_per_game": 23.42
     },
     {
       "id": "NCAA_FCS_ETAM",
@@ -1131,19 +1411,29 @@
       "emoji_name": "ncaa_fcs_etam",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 91,
-        "rushing_offense": 92,
-        "passing_defense": 89,
-        "rushing_defense": 90,
-        "special_teams": 86,
-        "discipline": 86
+        "passing_offense": 76,
+        "rushing_offense": 78,
+        "passing_defense": 77,
+        "rushing_defense": 78,
+        "special_teams": 77,
+        "discipline": 76
       },
-      "overall": 89,
+      "overall": 77,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 110,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 3,
+        "losses": 9,
+        "ties": 0
+      },
+      "points_per_game": 18.08,
+      "points_allowed_per_game": 32.5
     },
     {
       "id": "NCAA_FCS_EIU",
@@ -1171,19 +1461,29 @@
       "emoji_name": "ncaa_fcs_eiu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
+        "passing_offense": 82,
+        "rushing_offense": 84,
+        "passing_defense": 84,
+        "rushing_defense": 85,
         "special_teams": 82,
-        "discipline": 82
+        "discipline": 81
       },
-      "overall": 85,
+      "overall": 83,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 94,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 19.5,
+      "points_allowed_per_game": 28.58
     },
     {
       "id": "NCAA_FCS_EKU",
@@ -1211,19 +1511,29 @@
       "emoji_name": "ncaa_fcs_eku",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 84,
+        "rushing_offense": 86,
+        "passing_defense": 84,
+        "rushing_defense": 85,
+        "special_teams": 83,
+        "discipline": 82
       },
-      "overall": 91,
+      "overall": 84,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 90,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 23.33,
+      "points_allowed_per_game": 31.33
     },
     {
       "id": "NCAA_FCS_EWU",
@@ -1251,19 +1561,29 @@
       "emoji_name": "ncaa_fcs_ewu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 99,
-        "rushing_offense": 100,
-        "passing_defense": 97,
-        "rushing_defense": 98,
-        "special_teams": 94,
-        "discipline": 94
+        "passing_offense": 87,
+        "rushing_offense": 89,
+        "passing_defense": 79,
+        "rushing_defense": 80,
+        "special_teams": 82,
+        "discipline": 81
       },
-      "overall": 97,
+      "overall": 83,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 93,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 3,
+        "losses": 9,
+        "ties": 0
+      },
+      "points_per_game": 29.08,
+      "points_allowed_per_game": 39.75
     },
     {
       "id": "NCAA_FCS_ELON",
@@ -1290,19 +1610,29 @@
       "emoji_name": "ncaa_fcs_elon",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 94,
+        "rushing_offense": 96,
+        "passing_defense": 100,
+        "rushing_defense": 101,
+        "special_teams": 93,
+        "discipline": 92
       },
-      "overall": 91,
+      "overall": 96,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 46,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 22.75,
+      "points_allowed_per_game": 18.92
     },
     {
       "id": "NCAA_FCS_FAMU",
@@ -1329,19 +1659,29 @@
       "emoji_name": "ncaa_fcs_famu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 79,
+        "rushing_offense": 81,
+        "passing_defense": 81,
+        "rushing_defense": 82,
+        "special_teams": 79,
+        "discipline": 78
       },
-      "overall": 85,
+      "overall": 80,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 104,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 19.75,
+      "points_allowed_per_game": 31.33
     },
     {
       "id": "NCAA_FCS_FOR",
@@ -1368,19 +1708,29 @@
       "emoji_name": "ncaa_fcs_for",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 80,
+        "rushing_offense": 82,
+        "passing_defense": 84,
+        "rushing_defense": 85,
+        "special_teams": 81,
+        "discipline": 80
       },
-      "overall": 85,
+      "overall": 82,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 95,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 19.0,
+      "points_allowed_per_game": 27.5
     },
     {
       "id": "NCAA_FCS_FUR",
@@ -1407,19 +1757,29 @@
       "emoji_name": "ncaa_fcs_fur",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 94,
-        "rushing_offense": 95,
+        "passing_offense": 83,
+        "rushing_offense": 85,
         "passing_defense": 92,
         "rushing_defense": 93,
-        "special_teams": 89,
-        "discipline": 89
+        "special_teams": 85,
+        "discipline": 84
       },
-      "overall": 92,
+      "overall": 87,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 82,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 17.33,
+      "points_allowed_per_game": 19.25
     },
     {
       "id": "NCAA_FCS_GWEB",
@@ -1446,19 +1806,29 @@
       "emoji_name": "ncaa_fcs_gweb",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
+        "passing_offense": 80,
+        "rushing_offense": 82,
         "passing_defense": 85,
         "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "special_teams": 80,
+        "discipline": 79
       },
-      "overall": 85,
+      "overall": 82,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 97,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 3,
+        "losses": 9,
+        "ties": 0
+      },
+      "points_per_game": 19.25,
+      "points_allowed_per_game": 23.75
     },
     {
       "id": "NCAA_FCS_GTWN",
@@ -1485,19 +1855,29 @@
       "emoji_name": "ncaa_fcs_gtwn",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 79,
+        "rushing_offense": 81,
+        "passing_defense": 83,
+        "rushing_defense": 84,
+        "special_teams": 80,
+        "discipline": 79
       },
-      "overall": 85,
+      "overall": 81,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 99,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 3,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 19.4,
+      "points_allowed_per_game": 28.0
     },
     {
       "id": "NCAA_FCS_GRAM",
@@ -1524,19 +1904,29 @@
       "emoji_name": "ncaa_fcs_gram",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 93,
+        "rushing_offense": 95,
+        "passing_defense": 86,
+        "rushing_defense": 87,
+        "special_teams": 87,
+        "discipline": 86
       },
-      "overall": 85,
+      "overall": 89,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 74,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 33.64,
+      "points_allowed_per_game": 35.0
     },
     {
       "id": "NCAA_FCS_HAMP",
@@ -1563,19 +1953,29 @@
       "emoji_name": "ncaa_fcs_hamp",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 65,
+        "rushing_offense": 67,
+        "passing_defense": 67,
+        "rushing_defense": 68,
+        "special_teams": 68,
+        "discipline": 67
       },
-      "overall": 91,
+      "overall": 67,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 125,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 1,
+        "losses": 11,
+        "ties": 0
+      },
+      "points_per_game": 14.92,
+      "points_allowed_per_game": 34.92
     },
     {
       "id": "NCAA_FCS_HARV",
@@ -1602,19 +2002,29 @@
       "emoji_name": "ncaa_fcs_harv",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 89,
-        "rushing_offense": 90,
-        "passing_defense": 87,
-        "rushing_defense": 88,
-        "special_teams": 84,
-        "discipline": 84
+        "passing_offense": 105,
+        "rushing_offense": 107,
+        "passing_defense": 108,
+        "rushing_defense": 109,
+        "special_teams": 101,
+        "discipline": 100
       },
-      "overall": 87,
+      "overall": 105,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 17,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 9,
+        "losses": 3,
+        "ties": 0
+      },
+      "points_per_game": 28.08,
+      "points_allowed_per_game": 18.92
     },
     {
       "id": "NCAA_FCS_HC",
@@ -1641,19 +2051,29 @@
       "emoji_name": "ncaa_fcs_hc",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 93,
+        "rushing_offense": 95,
+        "passing_defense": 96,
+        "rushing_defense": 97,
+        "special_teams": 92,
+        "discipline": 91
       },
-      "overall": 85,
+      "overall": 94,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 51,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 7,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 23.75,
+      "points_allowed_per_game": 25.42
     },
     {
       "id": "NCAA_FCS_HCU",
@@ -1681,19 +2101,29 @@
       "emoji_name": "ncaa_fcs_hcu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 91,
-        "rushing_offense": 92,
-        "passing_defense": 89,
-        "rushing_defense": 90,
-        "special_teams": 86,
-        "discipline": 86
+        "passing_offense": 89,
+        "rushing_offense": 91,
+        "passing_defense": 92,
+        "rushing_defense": 93,
+        "special_teams": 88,
+        "discipline": 87
       },
-      "overall": 89,
+      "overall": 90,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 68,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 23.25,
+      "points_allowed_per_game": 25.58
     },
     {
       "id": "NCAA_FCS_HOW",
@@ -1720,19 +2150,29 @@
       "emoji_name": "ncaa_fcs_how",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 83,
-        "rushing_offense": 84,
-        "passing_defense": 81,
-        "rushing_defense": 82,
-        "special_teams": 78,
-        "discipline": 78
+        "passing_offense": 81,
+        "rushing_offense": 83,
+        "passing_defense": 83,
+        "rushing_defense": 84,
+        "special_teams": 81,
+        "discipline": 80
       },
-      "overall": 81,
+      "overall": 82,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 96,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 19.0,
+      "points_allowed_per_game": 30.58
     },
     {
       "id": "NCAA_FCS_IDST",
@@ -1760,19 +2200,29 @@
       "emoji_name": "ncaa_fcs_idst",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 99,
-        "rushing_offense": 100,
-        "passing_defense": 97,
-        "rushing_defense": 98,
-        "special_teams": 94,
-        "discipline": 94
+        "passing_offense": 102,
+        "rushing_offense": 104,
+        "passing_defense": 102,
+        "rushing_defense": 103,
+        "special_teams": 98,
+        "discipline": 97
       },
-      "overall": 97,
+      "overall": 101,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 25,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 7,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 31.85,
+      "points_allowed_per_game": 23.46
     },
     {
       "id": "NCAA_FCS_IDHO",
@@ -1799,19 +2249,29 @@
       "emoji_name": "ncaa_fcs_idho",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 99,
-        "rushing_offense": 100,
-        "passing_defense": 97,
-        "rushing_defense": 98,
-        "special_teams": 94,
-        "discipline": 94
+        "passing_offense": 96,
+        "rushing_offense": 98,
+        "passing_defense": 91,
+        "rushing_defense": 92,
+        "special_teams": 91,
+        "discipline": 90
       },
-      "overall": 97,
+      "overall": 93,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 55,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 30.67,
+      "points_allowed_per_game": 32.92
     },
     {
       "id": "NCAA_FCS_ILST",
@@ -1839,19 +2299,29 @@
       "emoji_name": "ncaa_fcs_ilst",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 100,
-        "rushing_offense": 101,
-        "passing_defense": 98,
-        "rushing_defense": 99,
-        "special_teams": 95,
-        "discipline": 95
+        "passing_offense": 108,
+        "rushing_offense": 110,
+        "passing_defense": 109,
+        "rushing_defense": 110,
+        "special_teams": 103,
+        "discipline": 102
       },
-      "overall": 98,
+      "overall": 107,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 13,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 8,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 31.08,
+      "points_allowed_per_game": 21.0
     },
     {
       "id": "NCAA_FCS_UIW",
@@ -1878,19 +2348,29 @@
       "emoji_name": "ncaa_fcs_uiw",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 91,
-        "rushing_offense": 92,
-        "passing_defense": 89,
-        "rushing_defense": 90,
-        "special_teams": 86,
-        "discipline": 86
+        "passing_offense": 109,
+        "rushing_offense": 111,
+        "passing_defense": 103,
+        "rushing_defense": 104,
+        "special_teams": 99,
+        "discipline": 98
       },
-      "overall": 89,
+      "overall": 104,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 20,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 8,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 40.38,
+      "points_allowed_per_game": 25.46
     },
     {
       "id": "NCAA_FCS_INST",
@@ -1918,19 +2398,29 @@
       "emoji_name": "ncaa_fcs_inst",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 100,
-        "rushing_offense": 101,
-        "passing_defense": 98,
-        "rushing_defense": 99,
-        "special_teams": 95,
-        "discipline": 95
+        "passing_offense": 81,
+        "rushing_offense": 83,
+        "passing_defense": 76,
+        "rushing_defense": 77,
+        "special_teams": 79,
+        "discipline": 78
       },
-      "overall": 98,
+      "overall": 79,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 108,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 2,
+        "losses": 10,
+        "ties": 0
+      },
+      "points_per_game": 22.83,
+      "points_allowed_per_game": 38.0
     },
     {
       "id": "NCAA_FCS_JKST",
@@ -1958,19 +2448,29 @@
       "emoji_name": "ncaa_fcs_jkst",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 108,
+        "rushing_offense": 110,
+        "passing_defense": 107,
+        "rushing_defense": 108,
+        "special_teams": 102,
+        "discipline": 101
       },
-      "overall": 85,
+      "overall": 106,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 14,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 8,
+        "losses": 3,
+        "ties": 0
+      },
+      "points_per_game": 35.45,
+      "points_allowed_per_game": 22.09
     },
     {
       "id": "NCAA_FCS_LAF",
@@ -1997,19 +2497,29 @@
       "emoji_name": "ncaa_fcs_laf",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
+        "passing_offense": 83,
+        "rushing_offense": 85,
+        "passing_defense": 83,
+        "rushing_defense": 84,
         "special_teams": 82,
-        "discipline": 82
+        "discipline": 81
       },
-      "overall": 85,
+      "overall": 83,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 92,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 23.73,
+      "points_allowed_per_game": 30.45
     },
     {
       "id": "NCAA_FCS_LAM",
@@ -2036,19 +2546,29 @@
       "emoji_name": "ncaa_fcs_lam",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 91,
-        "rushing_offense": 92,
-        "passing_defense": 89,
-        "rushing_defense": 90,
-        "special_teams": 86,
-        "discipline": 86
+        "passing_offense": 111,
+        "rushing_offense": 113,
+        "passing_defense": 108,
+        "rushing_defense": 109,
+        "special_teams": 104,
+        "discipline": 103
       },
-      "overall": 89,
+      "overall": 108,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 9,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 10,
+        "losses": 3,
+        "ties": 0
+      },
+      "points_per_game": 34.15,
+      "points_allowed_per_game": 24.38
     },
     {
       "id": "NCAA_FCS_LEH",
@@ -2075,19 +2595,29 @@
       "emoji_name": "ncaa_fcs_leh",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 106,
+        "rushing_offense": 108,
+        "passing_defense": 108,
+        "rushing_defense": 109,
+        "special_teams": 103,
+        "discipline": 102
       },
-      "overall": 85,
+      "overall": 106,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 15,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 11,
+        "losses": 3,
+        "ties": 0
+      },
+      "points_per_game": 29.86,
+      "points_allowed_per_game": 22.0
     },
     {
       "id": "NCAA_FCS_LIN",
@@ -2114,19 +2644,29 @@
       "emoji_name": "ncaa_fcs_lin",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 89,
+        "rushing_offense": 91,
+        "passing_defense": 90,
+        "rushing_defense": 91,
+        "special_teams": 87,
+        "discipline": 86
       },
-      "overall": 85,
+      "overall": 89,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 71,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 23.55,
+      "points_allowed_per_game": 26.36
     },
     {
       "id": "NCAA_FCS_LIU",
@@ -2154,19 +2694,29 @@
       "emoji_name": "ncaa_fcs_liu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 82,
-        "rushing_offense": 83,
-        "passing_defense": 80,
-        "rushing_defense": 81,
-        "special_teams": 77,
-        "discipline": 77
+        "passing_offense": 78,
+        "rushing_offense": 80,
+        "passing_defense": 84,
+        "rushing_defense": 85,
+        "special_teams": 80,
+        "discipline": 79
       },
-      "overall": 80,
+      "overall": 81,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 101,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 15.62,
+      "points_allowed_per_game": 25.77
     },
     {
       "id": "NCAA_FCS_ME",
@@ -2193,19 +2743,29 @@
       "emoji_name": "ncaa_fcs_me",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 67,
+        "rushing_offense": 69,
+        "passing_defense": 72,
+        "rushing_defense": 73,
+        "special_teams": 70,
+        "discipline": 69
       },
-      "overall": 91,
+      "overall": 70,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 121,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 1,
+        "losses": 10,
+        "ties": 0
+      },
+      "points_per_game": 13.09,
+      "points_allowed_per_game": 28.36
     },
     {
       "id": "NCAA_FCS_MRST",
@@ -2232,19 +2792,29 @@
       "emoji_name": "ncaa_fcs_mrst",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 78,
-        "rushing_offense": 79,
-        "passing_defense": 76,
-        "rushing_defense": 77,
-        "special_teams": 73,
-        "discipline": 73
+        "passing_offense": 87,
+        "rushing_offense": 89,
+        "passing_defense": 91,
+        "rushing_defense": 92,
+        "special_teams": 85,
+        "discipline": 84
       },
-      "overall": 76,
+      "overall": 88,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 76,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 23.67,
+      "points_allowed_per_game": 21.75
     },
     {
       "id": "NCAA_FCS_MCN",
@@ -2271,19 +2841,29 @@
       "emoji_name": "ncaa_fcs_mcn",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 91,
-        "rushing_offense": 92,
-        "passing_defense": 89,
-        "rushing_defense": 90,
-        "special_teams": 86,
-        "discipline": 86
+        "passing_offense": 88,
+        "rushing_offense": 90,
+        "passing_defense": 93,
+        "rushing_defense": 94,
+        "special_teams": 88,
+        "discipline": 87
       },
-      "overall": 89,
+      "overall": 90,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 70,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 20.33,
+      "points_allowed_per_game": 23.42
     },
     {
       "id": "NCAA_FCS_MER",
@@ -2310,19 +2890,29 @@
       "emoji_name": "ncaa_fcs_mer",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 94,
-        "rushing_offense": 95,
-        "passing_defense": 92,
-        "rushing_defense": 93,
-        "special_teams": 89,
-        "discipline": 89
+        "passing_offense": 109,
+        "rushing_offense": 111,
+        "passing_defense": 112,
+        "rushing_defense": 113,
+        "special_teams": 105,
+        "discipline": 104
       },
-      "overall": 92,
+      "overall": 109,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 7,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 11,
+        "losses": 3,
+        "ties": 0
+      },
+      "points_per_game": 29.36,
+      "points_allowed_per_game": 19.86
     },
     {
       "id": "NCAA_FCS_MERC",
@@ -2349,19 +2939,29 @@
       "emoji_name": "ncaa_fcs_merc",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 82,
-        "rushing_offense": 83,
-        "passing_defense": 80,
-        "rushing_defense": 81,
-        "special_teams": 77,
-        "discipline": 77
+        "passing_offense": 70,
+        "rushing_offense": 72,
+        "passing_defense": 67,
+        "rushing_defense": 68,
+        "special_teams": 69,
+        "discipline": 68
       },
-      "overall": 80,
+      "overall": 69,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 122,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 2,
+        "losses": 10,
+        "ties": 0
+      },
+      "points_per_game": 21.83,
+      "points_allowed_per_game": 36.17
     },
     {
       "id": "NCAA_FCS_MRMK",
@@ -2388,19 +2988,29 @@
       "emoji_name": "ncaa_fcs_mrmk",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 77,
+        "rushing_offense": 79,
+        "passing_defense": 80,
+        "rushing_defense": 81,
+        "special_teams": 79,
+        "discipline": 78
       },
-      "overall": 85,
+      "overall": 79,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 107,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 16.75,
+      "points_allowed_per_game": 32.0
     },
     {
       "id": "NCAA_FCS_MVSU",
@@ -2428,19 +3038,29 @@
       "emoji_name": "ncaa_fcs_mvsu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 69,
+        "rushing_offense": 71,
+        "passing_defense": 70,
+        "rushing_defense": 71,
+        "special_teams": 70,
+        "discipline": 69
       },
-      "overall": 85,
+      "overall": 70,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 120,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 3,
+        "losses": 9,
+        "ties": 0
+      },
+      "points_per_game": 16.5,
+      "points_allowed_per_game": 35.83
     },
     {
       "id": "NCAA_FCS_MONM",
@@ -2467,19 +3087,29 @@
       "emoji_name": "ncaa_fcs_monm",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 105,
+        "rushing_offense": 107,
+        "passing_defense": 99,
+        "rushing_defense": 100,
+        "special_teams": 98,
+        "discipline": 97
       },
-      "overall": 91,
+      "overall": 101,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 27,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 9,
+        "losses": 4,
+        "ties": 0
+      },
+      "points_per_game": 32.46,
+      "points_allowed_per_game": 30.0
     },
     {
       "id": "NCAA_FCS_MONT",
@@ -2506,19 +3136,29 @@
       "emoji_name": "ncaa_fcs_mont",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 99,
-        "rushing_offense": 100,
-        "passing_defense": 97,
-        "rushing_defense": 98,
-        "special_teams": 94,
-        "discipline": 94
+        "passing_offense": 107,
+        "rushing_offense": 109,
+        "passing_defense": 101,
+        "rushing_defense": 102,
+        "special_teams": 100,
+        "discipline": 99
       },
-      "overall": 97,
+      "overall": 103,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 21,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 9,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 36.93,
+      "points_allowed_per_game": 31.0
     },
     {
       "id": "NCAA_FCS_MTST",
@@ -2546,19 +3186,29 @@
       "emoji_name": "ncaa_fcs_mtst",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 99,
-        "rushing_offense": 100,
-        "passing_defense": 97,
-        "rushing_defense": 98,
-        "special_teams": 94,
-        "discipline": 94
+        "passing_offense": 117,
+        "rushing_offense": 119,
+        "passing_defense": 114,
+        "rushing_defense": 115,
+        "special_teams": 107,
+        "discipline": 106
       },
-      "overall": 97,
+      "overall": 113,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 2,
+      "rating_tier": "S",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 13,
+        "losses": 1,
+        "ties": 0
+      },
+      "points_per_game": 40.79,
+      "points_allowed_per_game": 18.21
     },
     {
       "id": "NCAA_FCS_MORE",
@@ -2586,19 +3236,29 @@
       "emoji_name": "ncaa_fcs_more",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 78,
-        "rushing_offense": 79,
-        "passing_defense": 76,
-        "rushing_defense": 77,
-        "special_teams": 73,
-        "discipline": 73
+        "passing_offense": 73,
+        "rushing_offense": 75,
+        "passing_defense": 69,
+        "rushing_defense": 70,
+        "special_teams": 70,
+        "discipline": 69
       },
-      "overall": 76,
+      "overall": 71,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 119,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 3,
+        "losses": 9,
+        "ties": 0
+      },
+      "points_per_game": 25.58,
+      "points_allowed_per_game": 37.83
     },
     {
       "id": "NCAA_FCS_MORG",
@@ -2626,19 +3286,29 @@
       "emoji_name": "ncaa_fcs_morg",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 83,
-        "rushing_offense": 84,
-        "passing_defense": 81,
-        "rushing_defense": 82,
-        "special_teams": 78,
-        "discipline": 78
+        "passing_offense": 88,
+        "rushing_offense": 90,
+        "passing_defense": 87,
+        "rushing_defense": 88,
+        "special_teams": 85,
+        "discipline": 84
       },
-      "overall": 81,
+      "overall": 87,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 80,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 24.5,
+      "points_allowed_per_game": 28.25
     },
     {
       "id": "NCAA_FCS_MUR",
@@ -2666,19 +3336,29 @@
       "emoji_name": "ncaa_fcs_mur",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 100,
-        "rushing_offense": 101,
-        "passing_defense": 98,
-        "rushing_defense": 99,
-        "special_teams": 95,
-        "discipline": 95
+        "passing_offense": 83,
+        "rushing_offense": 85,
+        "passing_defense": 80,
+        "rushing_defense": 81,
+        "special_teams": 82,
+        "discipline": 81
       },
-      "overall": 98,
+      "overall": 82,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 98,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 3,
+        "losses": 9,
+        "ties": 0
+      },
+      "points_per_game": 21.83,
+      "points_allowed_per_game": 38.25
     },
     {
       "id": "NCAA_FCS_UNH",
@@ -2705,19 +3385,29 @@
       "emoji_name": "ncaa_fcs_unh",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 84,
+        "rushing_offense": 86,
+        "passing_defense": 86,
+        "rushing_defense": 87,
+        "special_teams": 84,
+        "discipline": 83
       },
-      "overall": 91,
+      "overall": 85,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 85,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 20.17,
+      "points_allowed_per_game": 29.83
     },
     {
       "id": "NCAA_FCS_NH",
@@ -2744,19 +3434,29 @@
       "emoji_name": "ncaa_fcs_nh",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 82,
-        "rushing_offense": 83,
-        "passing_defense": 80,
-        "rushing_defense": 81,
-        "special_teams": 77,
-        "discipline": 77
+        "passing_offense": 70,
+        "rushing_offense": 72,
+        "passing_defense": 76,
+        "rushing_defense": 77,
+        "special_teams": 72,
+        "discipline": 71
       },
-      "overall": 80,
+      "overall": 73,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 117,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 3,
+        "losses": 9,
+        "ties": 0
+      },
+      "points_per_game": 14.67,
+      "points_allowed_per_game": 27.33
     },
     {
       "id": "NCAA_FCS_NICH",
@@ -2783,19 +3483,29 @@
       "emoji_name": "ncaa_fcs_nich",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 91,
-        "rushing_offense": 92,
-        "passing_defense": 89,
-        "rushing_defense": 90,
-        "special_teams": 86,
-        "discipline": 86
+        "passing_offense": 76,
+        "rushing_offense": 78,
+        "passing_defense": 76,
+        "rushing_defense": 77,
+        "special_teams": 78,
+        "discipline": 77
       },
-      "overall": 89,
+      "overall": 77,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 111,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 16.5,
+      "points_allowed_per_game": 36.92
     },
     {
       "id": "NCAA_FCS_NORF",
@@ -2823,19 +3533,29 @@
       "emoji_name": "ncaa_fcs_norf",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 83,
-        "rushing_offense": 84,
-        "passing_defense": 81,
-        "rushing_defense": 82,
-        "special_teams": 78,
-        "discipline": 78
+        "passing_offense": 91,
+        "rushing_offense": 93,
+        "passing_defense": 93,
+        "rushing_defense": 94,
+        "special_teams": 88,
+        "discipline": 87
       },
-      "overall": 81,
+      "overall": 91,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 64,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 29.75,
+      "points_allowed_per_game": 22.92
     },
     {
       "id": "NCAA_FCS_UNA",
@@ -2862,19 +3582,29 @@
       "emoji_name": "ncaa_fcs_una",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 98,
+        "rushing_offense": 100,
+        "passing_defense": 102,
+        "rushing_defense": 103,
+        "special_teams": 96,
+        "discipline": 95
       },
-      "overall": 91,
+      "overall": 99,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 36,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 7,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 23.75,
+      "points_allowed_per_game": 21.08
     },
     {
       "id": "NCAA_FCS_NCAT",
@@ -2902,19 +3632,29 @@
       "emoji_name": "ncaa_fcs_ncat",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
+        "passing_offense": 86,
+        "rushing_offense": 88,
         "passing_defense": 91,
         "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "special_teams": 86,
+        "discipline": 85
       },
-      "overall": 91,
+      "overall": 88,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 77,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 20.0,
+      "points_allowed_per_game": 25.42
     },
     {
       "id": "NCAA_FCS_NCCU",
@@ -2942,19 +3682,29 @@
       "emoji_name": "ncaa_fcs_nccu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 83,
-        "rushing_offense": 84,
-        "passing_defense": 81,
-        "rushing_defense": 82,
-        "special_teams": 78,
-        "discipline": 78
+        "passing_offense": 92,
+        "rushing_offense": 94,
+        "passing_defense": 92,
+        "rushing_defense": 93,
+        "special_teams": 88,
+        "discipline": 87
       },
-      "overall": 81,
+      "overall": 91,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 66,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 26.67,
+      "points_allowed_per_game": 26.67
     },
     {
       "id": "NCAA_FCS_UND",
@@ -2981,19 +3731,29 @@
       "emoji_name": "ncaa_fcs_und",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 100,
-        "rushing_offense": 101,
-        "passing_defense": 98,
-        "rushing_defense": 99,
-        "special_teams": 95,
-        "discipline": 95
+        "passing_offense": 107,
+        "rushing_offense": 109,
+        "passing_defense": 103,
+        "rushing_defense": 104,
+        "special_teams": 101,
+        "discipline": 100
       },
-      "overall": 98,
+      "overall": 104,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 18,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 9,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 34.0,
+      "points_allowed_per_game": 28.21
     },
     {
       "id": "NCAA_FCS_NAU",
@@ -3021,19 +3781,29 @@
       "emoji_name": "ncaa_fcs_nau",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 99,
-        "rushing_offense": 100,
-        "passing_defense": 97,
-        "rushing_defense": 98,
-        "special_teams": 94,
-        "discipline": 94
+        "passing_offense": 110,
+        "rushing_offense": 112,
+        "passing_defense": 108,
+        "rushing_defense": 109,
+        "special_teams": 105,
+        "discipline": 104
       },
-      "overall": 97,
+      "overall": 108,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 10,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 10,
+        "losses": 4,
+        "ties": 0
+      },
+      "points_per_game": 32.71,
+      "points_allowed_per_game": 27.14
     },
     {
       "id": "NCAA_FCS_UNCO",
@@ -3061,19 +3831,29 @@
       "emoji_name": "ncaa_fcs_unco",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 99,
-        "rushing_offense": 100,
-        "passing_defense": 97,
-        "rushing_defense": 98,
-        "special_teams": 94,
-        "discipline": 94
+        "passing_offense": 84,
+        "rushing_offense": 86,
+        "passing_defense": 85,
+        "rushing_defense": 86,
+        "special_teams": 82,
+        "discipline": 81
       },
-      "overall": 97,
+      "overall": 84,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 87,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 3,
+        "losses": 9,
+        "ties": 0
+      },
+      "points_per_game": 22.17,
+      "points_allowed_per_game": 27.83
     },
     {
       "id": "NCAA_FCS_UNI",
@@ -3100,19 +3880,29 @@
       "emoji_name": "ncaa_fcs_uni",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 100,
-        "rushing_offense": 101,
-        "passing_defense": 98,
-        "rushing_defense": 99,
-        "special_teams": 95,
-        "discipline": 95
+        "passing_offense": 90,
+        "rushing_offense": 92,
+        "passing_defense": 89,
+        "rushing_defense": 90,
+        "special_teams": 87,
+        "discipline": 86
       },
-      "overall": 98,
+      "overall": 89,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 72,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 25.0,
+      "points_allowed_per_game": 32.0
     },
     {
       "id": "NCAA_FCS_NWST",
@@ -3140,19 +3930,29 @@
       "emoji_name": "ncaa_fcs_nwst",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 91,
-        "rushing_offense": 92,
-        "passing_defense": 89,
-        "rushing_defense": 90,
-        "special_teams": 86,
-        "discipline": 86
+        "passing_offense": 66,
+        "rushing_offense": 68,
+        "passing_defense": 61,
+        "rushing_defense": 62,
+        "special_teams": 67,
+        "discipline": 66
       },
-      "overall": 89,
+      "overall": 65,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 128,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 0,
+        "losses": 12,
+        "ties": 0
+      },
+      "points_per_game": 16.83,
+      "points_allowed_per_game": 47.5
     },
     {
       "id": "NCAA_FCS_PENN",
@@ -3181,18 +3981,28 @@
       "emoji_id": null,
       "stats": {
         "passing_offense": 89,
-        "rushing_offense": 90,
-        "passing_defense": 87,
-        "rushing_defense": 88,
-        "special_teams": 84,
-        "discipline": 84
+        "rushing_offense": 91,
+        "passing_defense": 96,
+        "rushing_defense": 97,
+        "special_teams": 90,
+        "discipline": 89
       },
-      "overall": 87,
+      "overall": 92,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 61,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 18.6,
+      "points_allowed_per_game": 20.9
     },
     {
       "id": "NCAA_FCS_PRST",
@@ -3220,19 +4030,29 @@
       "emoji_name": "ncaa_fcs_prst",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 99,
-        "rushing_offense": 100,
-        "passing_defense": 97,
-        "rushing_defense": 98,
-        "special_teams": 94,
-        "discipline": 94
+        "passing_offense": 82,
+        "rushing_offense": 84,
+        "passing_defense": 77,
+        "rushing_defense": 78,
+        "special_teams": 80,
+        "discipline": 79
       },
-      "overall": 97,
+      "overall": 80,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 106,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 3,
+        "losses": 9,
+        "ties": 0
+      },
+      "points_per_game": 22.75,
+      "points_allowed_per_game": 41.83
     },
     {
       "id": "NCAA_FCS_PV",
@@ -3260,19 +4080,29 @@
       "emoji_name": "ncaa_fcs_pv",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 100,
+        "rushing_offense": 102,
+        "passing_defense": 98,
+        "rushing_defense": 99,
+        "special_teams": 95,
+        "discipline": 94
       },
-      "overall": 85,
+      "overall": 98,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 39,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 9,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 30.93,
+      "points_allowed_per_game": 27.57
     },
     {
       "id": "NCAA_FCS_PRES",
@@ -3299,19 +4129,29 @@
       "emoji_name": "ncaa_fcs_pres",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 78,
+        "passing_offense": 77,
         "rushing_offense": 79,
-        "passing_defense": 76,
-        "rushing_defense": 77,
-        "special_teams": 73,
-        "discipline": 73
+        "passing_defense": 75,
+        "rushing_defense": 76,
+        "special_teams": 75,
+        "discipline": 74
       },
       "overall": 76,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 112,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 24.0,
+      "points_allowed_per_game": 35.45
     },
     {
       "id": "NCAA_FCS_PRIN",
@@ -3338,19 +4178,29 @@
       "emoji_name": "ncaa_fcs_prin",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 89,
-        "rushing_offense": 90,
-        "passing_defense": 87,
-        "rushing_defense": 88,
-        "special_teams": 84,
-        "discipline": 84
+        "passing_offense": 93,
+        "rushing_offense": 95,
+        "passing_defense": 103,
+        "rushing_defense": 104,
+        "special_teams": 94,
+        "discipline": 93
       },
-      "overall": 87,
+      "overall": 97,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 44,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 4,
+        "ties": 0
+      },
+      "points_per_game": 17.6,
+      "points_allowed_per_game": 16.7
     },
     {
       "id": "NCAA_FCS_URI",
@@ -3377,19 +4227,29 @@
       "emoji_name": "ncaa_fcs_uri",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
+        "passing_offense": 88,
+        "rushing_offense": 90,
+        "passing_defense": 93,
+        "rushing_defense": 94,
         "special_teams": 88,
-        "discipline": 88
+        "discipline": 87
       },
-      "overall": 91,
+      "overall": 90,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 67,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 21.17,
+      "points_allowed_per_game": 24.0
     },
     {
       "id": "NCAA_FCS_RICH",
@@ -3416,19 +4276,29 @@
       "emoji_name": "ncaa_fcs_rich",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 89,
+        "rushing_offense": 91,
+        "passing_defense": 95,
+        "rushing_defense": 96,
+        "special_teams": 91,
+        "discipline": 90
       },
-      "overall": 85,
+      "overall": 92,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 60,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 7,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 17.67,
+      "points_allowed_per_game": 24.58
     },
     {
       "id": "NCAA_FCS_RMU",
@@ -3455,19 +4325,29 @@
       "emoji_name": "ncaa_fcs_rmu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 82,
-        "rushing_offense": 83,
-        "passing_defense": 80,
-        "rushing_defense": 81,
-        "special_teams": 77,
-        "discipline": 77
+        "passing_offense": 85,
+        "rushing_offense": 87,
+        "passing_defense": 90,
+        "rushing_defense": 91,
+        "special_teams": 85,
+        "discipline": 84
       },
-      "overall": 80,
+      "overall": 87,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 79,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 21.75,
+      "points_allowed_per_game": 23.25
     },
     {
       "id": "NCAA_FCS_SELA",
@@ -3494,19 +4374,29 @@
       "emoji_name": "ncaa_fcs_sela",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 91,
-        "rushing_offense": 92,
-        "passing_defense": 89,
-        "rushing_defense": 90,
-        "special_teams": 86,
-        "discipline": 86
+        "passing_offense": 94,
+        "rushing_offense": 96,
+        "passing_defense": 95,
+        "rushing_defense": 96,
+        "special_teams": 92,
+        "discipline": 91
       },
-      "overall": 89,
+      "overall": 94,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 54,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 25.42,
+      "points_allowed_per_game": 26.25
     },
     {
       "id": "NCAA_FCS_SHU",
@@ -3533,19 +4423,29 @@
       "emoji_name": "ncaa_fcs_shu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
+        "passing_offense": 92,
         "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
+        "passing_defense": 94,
+        "rushing_defense": 95,
+        "special_teams": 89,
         "discipline": 88
       },
-      "overall": 91,
+      "overall": 92,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 59,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 24.64,
+      "points_allowed_per_game": 25.91
     },
     {
       "id": "NCAA_FCS_SAM",
@@ -3572,19 +4472,29 @@
       "emoji_name": "ncaa_fcs_sam",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 94,
-        "rushing_offense": 95,
-        "passing_defense": 92,
-        "rushing_defense": 93,
-        "special_teams": 89,
-        "discipline": 89
+        "passing_offense": 82,
+        "rushing_offense": 84,
+        "passing_defense": 87,
+        "rushing_defense": 88,
+        "special_teams": 82,
+        "discipline": 81
       },
-      "overall": 92,
+      "overall": 84,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 89,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 18.25,
+      "points_allowed_per_game": 25.42
     },
     {
       "id": "NCAA_FCS_USD",
@@ -3611,19 +4521,29 @@
       "emoji_name": "ncaa_fcs_usd",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 78,
-        "rushing_offense": 79,
-        "passing_defense": 76,
-        "rushing_defense": 77,
-        "special_teams": 73,
-        "discipline": 73
+        "passing_offense": 93,
+        "rushing_offense": 95,
+        "passing_defense": 86,
+        "rushing_defense": 87,
+        "special_teams": 87,
+        "discipline": 86
       },
-      "overall": 76,
+      "overall": 89,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 73,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 33.82,
+      "points_allowed_per_game": 34.18
     },
     {
       "id": "NCAA_FCS_SCST",
@@ -3651,19 +4571,29 @@
       "emoji_name": "ncaa_fcs_scst",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 83,
-        "rushing_offense": 84,
-        "passing_defense": 81,
-        "rushing_defense": 82,
-        "special_teams": 78,
-        "discipline": 78
+        "passing_offense": 112,
+        "rushing_offense": 114,
+        "passing_defense": 110,
+        "rushing_defense": 111,
+        "special_teams": 104,
+        "discipline": 103
       },
-      "overall": 81,
+      "overall": 109,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 8,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 10,
+        "losses": 3,
+        "ties": 0
+      },
+      "points_per_game": 39.31,
+      "points_allowed_per_game": 20.77
     },
     {
       "id": "NCAA_FCS_SDAK",
@@ -3690,19 +4620,29 @@
       "emoji_name": "ncaa_fcs_sdak",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 100,
-        "rushing_offense": 101,
-        "passing_defense": 98,
-        "rushing_defense": 99,
-        "special_teams": 95,
-        "discipline": 95
+        "passing_offense": 114,
+        "rushing_offense": 116,
+        "passing_defense": 111,
+        "rushing_defense": 112,
+        "special_teams": 107,
+        "discipline": 106
       },
-      "overall": 98,
+      "overall": 111,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 5,
+      "rating_tier": "S",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 11,
+        "losses": 3,
+        "ties": 0
+      },
+      "points_per_game": 34.57,
+      "points_allowed_per_game": 24.36
     },
     {
       "id": "NCAA_FCS_SDST",
@@ -3730,19 +4670,29 @@
       "emoji_name": "ncaa_fcs_sdst",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 100,
-        "rushing_offense": 101,
-        "passing_defense": 98,
-        "rushing_defense": 99,
-        "special_teams": 95,
-        "discipline": 95
+        "passing_offense": 115,
+        "rushing_offense": 117,
+        "passing_defense": 114,
+        "rushing_defense": 115,
+        "special_teams": 106,
+        "discipline": 105
       },
-      "overall": 98,
+      "overall": 112,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 3,
+      "rating_tier": "S",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 12,
+        "losses": 2,
+        "ties": 0
+      },
+      "points_per_game": 40.57,
+      "points_allowed_per_game": 17.21
     },
     {
       "id": "NCAA_FCS_SEMO",
@@ -3770,19 +4720,29 @@
       "emoji_name": "ncaa_fcs_semo",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 97,
+        "rushing_offense": 99,
+        "passing_defense": 97,
+        "rushing_defense": 98,
+        "special_teams": 93,
+        "discipline": 92
       },
-      "overall": 85,
+      "overall": 96,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 45,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 7,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 27.33,
+      "points_allowed_per_game": 25.42
     },
     {
       "id": "NCAA_FCS_SIU",
@@ -3810,19 +4770,29 @@
       "emoji_name": "ncaa_fcs_siu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 100,
-        "rushing_offense": 101,
-        "passing_defense": 98,
-        "rushing_defense": 99,
-        "special_teams": 95,
-        "discipline": 95
+        "passing_offense": 93,
+        "rushing_offense": 95,
+        "passing_defense": 94,
+        "rushing_defense": 95,
+        "special_teams": 91,
+        "discipline": 90
       },
-      "overall": 98,
+      "overall": 93,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 58,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 23.25,
+      "points_allowed_per_game": 28.08
     },
     {
       "id": "NCAA_FCS_SOU",
@@ -3849,19 +4819,29 @@
       "emoji_name": "ncaa_fcs_sou",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 96,
+        "rushing_offense": 98,
+        "passing_defense": 94,
+        "rushing_defense": 95,
+        "special_teams": 91,
+        "discipline": 90
       },
-      "overall": 85,
+      "overall": 94,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 52,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 7,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 28.5,
+      "points_allowed_per_game": 29.58
     },
     {
       "id": "NCAA_FCS_SUU",
@@ -3888,19 +4868,29 @@
       "emoji_name": "ncaa_fcs_suu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 99,
-        "rushing_offense": 100,
-        "passing_defense": 97,
-        "rushing_defense": 98,
-        "special_teams": 94,
-        "discipline": 94
+        "passing_offense": 102,
+        "rushing_offense": 104,
+        "passing_defense": 98,
+        "rushing_defense": 99,
+        "special_teams": 96,
+        "discipline": 95
       },
-      "overall": 97,
+      "overall": 99,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 34,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 33.33,
+      "points_allowed_per_game": 28.92
     },
     {
       "id": "NCAA_FCS_STMN",
@@ -3928,19 +4918,29 @@
       "emoji_name": "ncaa_fcs_stmn",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 78,
-        "rushing_offense": 79,
-        "passing_defense": 76,
-        "rushing_defense": 77,
-        "special_teams": 73,
-        "discipline": 73
+        "passing_offense": 103,
+        "rushing_offense": 105,
+        "passing_defense": 100,
+        "rushing_defense": 101,
+        "special_teams": 96,
+        "discipline": 95
       },
-      "overall": 76,
+      "overall": 100,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 31,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 9,
+        "losses": 3,
+        "ties": 0
+      },
+      "points_per_game": 34.33,
+      "points_allowed_per_game": 25.58
     },
     {
       "id": "NCAA_FCS_SFA",
@@ -3968,19 +4968,29 @@
       "emoji_name": "ncaa_fcs_sfa",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 91,
-        "rushing_offense": 92,
-        "passing_defense": 89,
-        "rushing_defense": 90,
-        "special_teams": 86,
-        "discipline": 86
+        "passing_offense": 118,
+        "rushing_offense": 120,
+        "passing_defense": 116,
+        "rushing_defense": 117,
+        "special_teams": 107,
+        "discipline": 106
       },
-      "overall": 89,
+      "overall": 114,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 1,
+      "rating_tier": "S",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 13,
+        "losses": 1,
+        "ties": 0
+      },
+      "points_per_game": 43.64,
+      "points_allowed_per_game": 14.14
     },
     {
       "id": "NCAA_FCS_STET",
@@ -4007,19 +5017,29 @@
       "emoji_name": "ncaa_fcs_stet",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 78,
-        "rushing_offense": 79,
-        "passing_defense": 76,
-        "rushing_defense": 77,
-        "special_teams": 73,
-        "discipline": 73
+        "passing_offense": 68,
+        "rushing_offense": 70,
+        "passing_defense": 62,
+        "rushing_defense": 63,
+        "special_teams": 67,
+        "discipline": 66
       },
-      "overall": 76,
+      "overall": 66,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 126,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 1,
+        "losses": 11,
+        "ties": 0
+      },
+      "points_per_game": 23.83,
+      "points_allowed_per_game": 42.92
     },
     {
       "id": "NCAA_FCS_STO",
@@ -4046,19 +5066,29 @@
       "emoji_name": "ncaa_fcs_sto",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 82,
-        "rushing_offense": 83,
-        "passing_defense": 80,
-        "rushing_defense": 81,
-        "special_teams": 77,
-        "discipline": 77
+        "passing_offense": 78,
+        "rushing_offense": 80,
+        "passing_defense": 85,
+        "rushing_defense": 86,
+        "special_teams": 79,
+        "discipline": 78
       },
-      "overall": 80,
+      "overall": 81,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 100,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 17.58,
+      "points_allowed_per_game": 23.58
     },
     {
       "id": "NCAA_FCS_STBK",
@@ -4085,19 +5115,29 @@
       "emoji_name": "ncaa_fcs_stbk",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 98,
+        "rushing_offense": 100,
+        "passing_defense": 94,
+        "rushing_defense": 95,
+        "special_teams": 92,
+        "discipline": 91
       },
-      "overall": 91,
+      "overall": 95,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 49,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 30.5,
+      "points_allowed_per_game": 29.42
     },
     {
       "id": "NCAA_FCS_TAR",
@@ -4125,19 +5165,29 @@
       "emoji_name": "ncaa_fcs_tar",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 116,
+        "rushing_offense": 118,
+        "passing_defense": 112,
+        "rushing_defense": 113,
+        "special_teams": 107,
+        "discipline": 106
       },
-      "overall": 91,
+      "overall": 112,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 4,
+      "rating_tier": "S",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 13,
+        "losses": 1,
+        "ties": 0
+      },
+      "points_per_game": 38.93,
+      "points_allowed_per_game": 23.21
     },
     {
       "id": "NCAA_FCS_TNST",
@@ -4165,19 +5215,29 @@
       "emoji_name": "ncaa_fcs_tnst",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 78,
+        "rushing_offense": 80,
+        "passing_defense": 84,
+        "rushing_defense": 85,
+        "special_teams": 80,
+        "discipline": 79
       },
-      "overall": 85,
+      "overall": 81,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 102,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 15.25,
+      "points_allowed_per_game": 27.92
     },
     {
       "id": "NCAA_FCS_TNTC",
@@ -4204,19 +5264,29 @@
       "emoji_name": "ncaa_fcs_tntc",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 94,
-        "rushing_offense": 95,
-        "passing_defense": 92,
-        "rushing_defense": 93,
-        "special_teams": 89,
-        "discipline": 89
+        "passing_offense": 109,
+        "rushing_offense": 111,
+        "passing_defense": 108,
+        "rushing_defense": 109,
+        "special_teams": 103,
+        "discipline": 102
       },
-      "overall": 92,
+      "overall": 107,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 11,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 10,
+        "losses": 4,
+        "ties": 0
+      },
+      "points_per_game": 33.5,
+      "points_allowed_per_game": 23.29
     },
     {
       "id": "NCAA_FCS_TXSO",
@@ -4243,19 +5313,29 @@
       "emoji_name": "ncaa_fcs_txso",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 77,
+        "rushing_offense": 79,
+        "passing_defense": 72,
+        "rushing_defense": 73,
+        "special_teams": 75,
+        "discipline": 74
       },
-      "overall": 85,
+      "overall": 75,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 114,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 3,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 22.82,
+      "points_allowed_per_game": 39.27
     },
     {
       "id": "NCAA_FCS_CIT",
@@ -4282,19 +5362,29 @@
       "emoji_name": "ncaa_fcs_cit",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 94,
-        "rushing_offense": 95,
-        "passing_defense": 92,
-        "rushing_defense": 93,
-        "special_teams": 89,
-        "discipline": 89
+        "passing_offense": 79,
+        "rushing_offense": 81,
+        "passing_defense": 81,
+        "rushing_defense": 82,
+        "special_teams": 79,
+        "discipline": 78
       },
-      "overall": 92,
+      "overall": 80,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 105,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 3,
+        "losses": 9,
+        "ties": 0
+      },
+      "points_per_game": 19.0,
+      "points_allowed_per_game": 31.75
     },
     {
       "id": "NCAA_FCS_TOW",
@@ -4321,19 +5411,29 @@
       "emoji_name": "ncaa_fcs_tow",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 87,
+        "rushing_offense": 89,
+        "passing_defense": 84,
+        "rushing_defense": 85,
+        "special_teams": 83,
+        "discipline": 82
       },
-      "overall": 91,
+      "overall": 85,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 86,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 26.17,
+      "points_allowed_per_game": 30.92
     },
     {
       "id": "NCAA_FCS_ALB",
@@ -4360,19 +5460,29 @@
       "emoji_name": "ncaa_fcs_alb",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 99,
+        "rushing_offense": 101,
+        "passing_defense": 103,
+        "rushing_defense": 104,
+        "special_teams": 97,
+        "discipline": 96
       },
-      "overall": 91,
+      "overall": 100,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 28,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 8,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 26.23,
+      "points_allowed_per_game": 18.92
     },
     {
       "id": "NCAA_FCS_UCD",
@@ -4399,19 +5509,29 @@
       "emoji_name": "ncaa_fcs_ucd",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 99,
-        "rushing_offense": 100,
-        "passing_defense": 97,
-        "rushing_defense": 98,
-        "special_teams": 94,
-        "discipline": 94
+        "passing_offense": 105,
+        "rushing_offense": 107,
+        "passing_defense": 101,
+        "rushing_defense": 102,
+        "special_teams": 99,
+        "discipline": 98
       },
-      "overall": 97,
+      "overall": 102,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 24,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 8,
+        "losses": 4,
+        "ties": 0
+      },
+      "points_per_game": 30.5,
+      "points_allowed_per_game": 30.83
     },
     {
       "id": "NCAA_FCS_UTM",
@@ -4438,19 +5558,29 @@
       "emoji_name": "ncaa_fcs_utm",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 90,
+        "rushing_offense": 92,
+        "passing_defense": 87,
+        "rushing_defense": 88,
+        "special_teams": 86,
+        "discipline": 85
       },
-      "overall": 85,
+      "overall": 88,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 75,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 26.17,
+      "points_allowed_per_game": 33.08
     },
     {
       "id": "NCAA_FCS_RGV",
@@ -4478,19 +5608,29 @@
       "emoji_name": "ncaa_fcs_rgv",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 91,
-        "rushing_offense": 92,
-        "passing_defense": 89,
-        "rushing_defense": 90,
-        "special_teams": 86,
-        "discipline": 86
+        "passing_offense": 94,
+        "rushing_offense": 96,
+        "passing_defense": 96,
+        "rushing_defense": 97,
+        "special_teams": 91,
+        "discipline": 90
       },
-      "overall": 89,
+      "overall": 94,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 53,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 24.33,
+      "points_allowed_per_game": 24.83
     },
     {
       "id": "NCAA_FCS_UTU",
@@ -4517,19 +5657,29 @@
       "emoji_name": "ncaa_fcs_utu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 99,
-        "rushing_offense": 100,
-        "passing_defense": 97,
-        "rushing_defense": 98,
-        "special_teams": 94,
-        "discipline": 94
+        "passing_offense": 73,
+        "rushing_offense": 75,
+        "passing_defense": 70,
+        "rushing_defense": 71,
+        "special_teams": 72,
+        "discipline": 71
       },
-      "overall": 97,
+      "overall": 72,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 118,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 1,
+        "losses": 11,
+        "ties": 0
+      },
+      "points_per_game": 20.25,
+      "points_allowed_per_game": 37.17
     },
     {
       "id": "NCAA_FCS_VMI",
@@ -4555,19 +5705,29 @@
       "emoji_name": "ncaa_fcs_vmi",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 94,
-        "rushing_offense": 95,
-        "passing_defense": 92,
-        "rushing_defense": 93,
-        "special_teams": 89,
-        "discipline": 89
+        "passing_offense": 63,
+        "rushing_offense": 65,
+        "passing_defense": 66,
+        "rushing_defense": 67,
+        "special_teams": 68,
+        "discipline": 67
       },
-      "overall": 92,
+      "overall": 66,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 127,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 0,
+        "losses": 12,
+        "ties": 0
+      },
+      "points_per_game": 9.33,
+      "points_allowed_per_game": 39.92
     },
     {
       "id": "NCAA_FCS_VAL",
@@ -4594,19 +5754,29 @@
       "emoji_name": "ncaa_fcs_val",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 78,
-        "rushing_offense": 79,
-        "passing_defense": 76,
-        "rushing_defense": 77,
-        "special_teams": 73,
-        "discipline": 73
+        "passing_offense": 86,
+        "rushing_offense": 88,
+        "passing_defense": 88,
+        "rushing_defense": 89,
+        "special_teams": 83,
+        "discipline": 82
       },
-      "overall": 76,
+      "overall": 86,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 83,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 6,
+        "ties": 0
+      },
+      "points_per_game": 25.18,
+      "points_allowed_per_game": 22.55
     },
     {
       "id": "NCAA_FCS_VILL",
@@ -4633,19 +5803,29 @@
       "emoji_name": "ncaa_fcs_vill",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 98,
+        "rushing_offense": 100,
+        "passing_defense": 98,
+        "rushing_defense": 99,
+        "special_teams": 94,
+        "discipline": 93
       },
-      "overall": 85,
+      "overall": 97,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 43,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 7,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 27.92,
+      "points_allowed_per_game": 24.25
     },
     {
       "id": "NCAA_FCS_WAG",
@@ -4672,19 +5852,29 @@
       "emoji_name": "ncaa_fcs_wag",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 82,
-        "rushing_offense": 83,
-        "passing_defense": 80,
-        "rushing_defense": 81,
-        "special_teams": 77,
-        "discipline": 77
+        "passing_offense": 74,
+        "rushing_offense": 76,
+        "passing_defense": 75,
+        "rushing_defense": 76,
+        "special_teams": 75,
+        "discipline": 74
       },
-      "overall": 80,
+      "overall": 75,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 113,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 16.75,
+      "points_allowed_per_game": 33.17
     },
     {
       "id": "NCAA_FCS_WEB",
@@ -4712,19 +5902,29 @@
       "emoji_name": "ncaa_fcs_web",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 99,
-        "rushing_offense": 100,
-        "passing_defense": 97,
-        "rushing_defense": 98,
-        "special_teams": 94,
-        "discipline": 94
+        "passing_offense": 106,
+        "rushing_offense": 108,
+        "passing_defense": 100,
+        "rushing_defense": 101,
+        "special_teams": 99,
+        "discipline": 98
       },
-      "overall": 97,
+      "overall": 102,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 23,
+      "rating_tier": "A",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 9,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 35.14,
+      "points_allowed_per_game": 31.57
     },
     {
       "id": "NCAA_FCS_UWF",
@@ -4751,19 +5951,29 @@
       "emoji_name": "ncaa_fcs_uwf",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 94,
+        "rushing_offense": 96,
+        "passing_defense": 98,
+        "rushing_defense": 99,
+        "special_teams": 92,
+        "discipline": 91
       },
-      "overall": 91,
+      "overall": 95,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 48,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 23.1,
+      "points_allowed_per_game": 22.9
     },
     {
       "id": "NCAA_FCS_WES",
@@ -4790,19 +6000,29 @@
       "emoji_name": "ncaa_fcs_wes",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 94,
-        "passing_defense": 91,
-        "rushing_defense": 92,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 66,
+        "rushing_offense": 68,
+        "passing_defense": 68,
+        "rushing_defense": 69,
+        "special_teams": 69,
+        "discipline": 68
       },
-      "overall": 91,
+      "overall": 68,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 123,
+      "rating_tier": "E",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 1,
+        "losses": 11,
+        "ties": 0
+      },
+      "points_per_game": 13.83,
+      "points_allowed_per_game": 34.5
     },
     {
       "id": "NCAA_FCS_WCU",
@@ -4830,19 +6050,29 @@
       "emoji_name": "ncaa_fcs_wcu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 94,
-        "rushing_offense": 95,
-        "passing_defense": 92,
-        "rushing_defense": 93,
-        "special_teams": 89,
-        "discipline": 89
+        "passing_offense": 100,
+        "rushing_offense": 102,
+        "passing_defense": 98,
+        "rushing_defense": 99,
+        "special_teams": 95,
+        "discipline": 94
       },
-      "overall": 92,
+      "overall": 98,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 38,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 7,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 28.92,
+      "points_allowed_per_game": 27.67
     },
     {
       "id": "NCAA_FCS_WIU",
@@ -4870,19 +6100,29 @@
       "emoji_name": "ncaa_fcs_wiu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 103,
+        "rushing_offense": 105,
+        "passing_defense": 100,
+        "rushing_defense": 101,
+        "special_teams": 96,
+        "discipline": 95
       },
-      "overall": 85,
+      "overall": 100,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 29,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 8,
+        "losses": 5,
+        "ties": 0
+      },
+      "points_per_game": 35.23,
+      "points_allowed_per_game": 24.69
     },
     {
       "id": "NCAA_FCS_WM",
@@ -4909,19 +6149,29 @@
       "emoji_name": "ncaa_fcs_wm",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 87,
-        "rushing_offense": 88,
-        "passing_defense": 85,
-        "rushing_defense": 86,
-        "special_teams": 82,
-        "discipline": 82
+        "passing_offense": 79,
+        "rushing_offense": 81,
+        "passing_defense": 80,
+        "rushing_defense": 81,
+        "special_teams": 80,
+        "discipline": 79
       },
-      "overall": 85,
+      "overall": 80,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 103,
+      "rating_tier": "D",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 4,
+        "losses": 8,
+        "ties": 0
+      },
+      "points_per_game": 20.0,
+      "points_allowed_per_game": 32.08
     },
     {
       "id": "NCAA_FCS_WOF",
@@ -4948,19 +6198,29 @@
       "emoji_name": "ncaa_fcs_wof",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 94,
-        "rushing_offense": 95,
-        "passing_defense": 92,
-        "rushing_defense": 93,
+        "passing_offense": 90,
+        "rushing_offense": 92,
+        "passing_defense": 93,
+        "rushing_defense": 94,
         "special_teams": 89,
-        "discipline": 89
+        "discipline": 88
       },
-      "overall": 92,
+      "overall": 91,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 65,
+      "rating_tier": "C",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 5,
+        "losses": 7,
+        "ties": 0
+      },
+      "points_per_game": 21.75,
+      "points_allowed_per_game": 24.33
     },
     {
       "id": "NCAA_FCS_YALE",
@@ -4987,19 +6247,29 @@
       "emoji_name": "ncaa_fcs_yale",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 89,
-        "rushing_offense": 90,
-        "passing_defense": 87,
-        "rushing_defense": 88,
-        "special_teams": 84,
-        "discipline": 84
+        "passing_offense": 97,
+        "rushing_offense": 99,
+        "passing_defense": 101,
+        "rushing_defense": 102,
+        "special_teams": 95,
+        "discipline": 94
       },
-      "overall": 87,
+      "overall": 98,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 37,
+      "rating_tier": "B",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 6,
+        "losses": 4,
+        "ties": 0
+      },
+      "points_per_game": 27.0,
+      "points_allowed_per_game": 21.1
     },
     {
       "id": "NCAA_FCS_YSU",
@@ -5027,19 +6297,29 @@
       "emoji_name": "ncaa_fcs_ysu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 100,
-        "rushing_offense": 101,
-        "passing_defense": 98,
-        "rushing_defense": 99,
-        "special_teams": 95,
-        "discipline": 95
+        "passing_offense": 114,
+        "rushing_offense": 116,
+        "passing_defense": 109,
+        "rushing_defense": 110,
+        "special_teams": 106,
+        "discipline": 105
       },
-      "overall": 98,
+      "overall": 110,
       "playable": true,
       "status": "active",
-      "rating_status": "provisional",
-      "rating_basis": "Initial FCS conference baseline",
-      "default_ruleset": "NCAA"
+      "rating_status": "estimated",
+      "rating_basis": "2026 ESPN standings with win percentage, scoring offense, scoring defense and estimated conference strength",
+      "default_ruleset": "NCAA",
+      "national_rank": 6,
+      "rating_tier": "S",
+      "rating_version": "FCS_V1",
+      "season_record": {
+        "wins": 9,
+        "losses": 4,
+        "ties": 0
+      },
+      "points_per_game": 38.46,
+      "points_allowed_per_game": 26.92
     }
   ]
 }
