@@ -1,0 +1,367 @@
+name: NAIA Logo Check
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-logos:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4 pillow
+
+      - name: Find NAIA Team Logos
+        run: |
+          python3 <<'PY'
+          import requests
+          import json
+          import re
+          import io
+          import time
+          from pathlib import Path
+          from urllib.parse import urljoin, unquote
+          from bs4 import BeautifulSoup
+          from PIL import Image
+
+          YEAR = 2026
+          EXPECTED = 96
+
+          WIKI = (
+              "https://en.wikipedia.org/wiki/"
+              "List_of_NAIA_football_programs"
+          )
+
+          ESPN = (
+              "https://site.api.espn.com/apis/site/v2/"
+              "sports/football/college-football/teams"
+              "?limit=1000"
+          )
+
+          RAW = (
+              "https://raw.githubusercontent.com/"
+              "OrangeSoda37/GridironNexus/main/"
+          )
+
+          LOGOS = Path("assets/logos/naia")
+          OUTPUT = Path("naia-report")
+          OUTPUT.mkdir(exist_ok=True)
+
+          headers = {
+              "User-Agent": "GridironNexus/1.0 (football catalog logo audit)"
+          }
+
+          def get(url):
+              r = requests.get(
+                  url,
+                  headers=headers,
+                  timeout=20
+              )
+              r.raise_for_status()
+              return r
+
+          def norm(value):
+              return re.sub(
+                  r"[^a-z0-9]", "", value.lower()
+              )
+
+          def valid_image(url):
+              try:
+                  r = get(url)
+                  with Image.open(io.BytesIO(r.content)) as img:
+                      width, height = img.size
+                      img.verify()
+                  return width >= 40 and height >= 40
+              except Exception:
+                  return False
+
+          def page_links(cell):
+              return [
+                  urljoin(WIKI, a["href"])
+                  for a in cell.select("a[href]")
+                  if "/wiki/" in urljoin(WIKI, a["href"])
+              ]
+
+          print("Loading 2026 NAIA programs...")
+
+          soup = BeautifulSoup(
+              get(WIKI).text, "html.parser"
+          )
+
+          table = None
+
+          for candidate in soup.select("table.wikitable"):
+              heading = candidate.get_text(
+                  " ", strip=True
+              )[:300].lower()
+
+              if "nickname" in heading and "established" in heading:
+                  table = candidate
+                  break
+
+          assert table is not None, "Roster table not found"
+
+          teams = []
+
+          for row in table.select("tr"):
+              cells = row.find_all(
+                  ["td", "th"], recursive=False
+              )
+
+              if len(cells) < 6 or not row.find("td"):
+                  continue
+
+              school = cells[0].get_text(" ", strip=True)
+              mascot = cells[1].get_text(" ", strip=True)
+              city = cells[2].get_text(" ", strip=True)
+              state = cells[3].get_text(" ", strip=True)
+              conference = cells[5].get_text(" ", strip=True)
+
+              if conference.startswith("Independent"):
+                  conference = "Independent"
+
+              short = re.sub(
+                  r"^University of (the )?",
+                  "",
+                  school,
+                  flags=re.I
+              )
+
+              short = re.sub(
+                  r" (University|College)$",
+                  "",
+                  short,
+                  flags=re.I
+              )
+
+              slug = norm(school) + "_" + norm(state)
+
+              teams.append({
+                  "school": school,
+                  "mascot": mascot,
+                  "name": short + " " + mascot,
+                  "city": city,
+                  "state": state,
+                  "conference": conference,
+                  "season": YEAR,
+                  "slug": slug,
+                  "pages": page_links(cells[1]) + page_links(cells[0]),
+                  "logo": "",
+                  "logo_source": "",
+                  "status": "missing"
+              })
+
+          assert len(teams) == EXPECTED, (
+              f"Expected {EXPECTED} teams, found {len(teams)}"
+          )
+
+          assert len({t["slug"] for t in teams}) == EXPECTED
+
+          print(f"Found {len(teams)} NAIA teams.")
+
+          espn_teams = {}
+
+          try:
+              data = get(ESPN).json()
+
+              for sport in data.get("sports", []):
+                  for league in sport.get("leagues", []):
+                      for entry in league.get("teams", []):
+                          team = entry.get("team", {})
+
+                          key = norm(team.get("displayName", ""))
+
+                          if key:
+                              espn_teams.setdefault(key, []).append(team)
+
+          except Exception as e:
+              print("ESPN unavailable:", e)
+
+          def wiki_logos(team):
+              candidates = []
+
+              for url in dict.fromkeys(team["pages"]):
+                  try:
+                      time.sleep(0.3)
+
+                      page = BeautifulSoup(
+                          get(url).text,
+                          "html.parser"
+                      )
+
+                      for img in page.select(
+                          "table.infobox img"
+                      ):
+                          src = img.get("src", "")
+
+                          filename = unquote(
+                              src.split("/")[-1]
+                          ).lower()
+
+                          description = (
+                              filename + " " +
+                              img.get("alt", "").lower()
+                          )
+
+                          if not any(
+                              x in description
+                              for x in [
+                                  "logo", "athletics", "athletic"
+                              ]
+                          ):
+                              continue
+
+                          if any(
+                              x in description
+                              for x in [
+                                  "seal", "wordmark", "flag",
+                                  "academic", "conference"
+                              ]
+                          ):
+                              continue
+
+                          if src:
+                              candidates.append(
+                                  urljoin(url, src)
+                              )
+
+                  except Exception:
+                      continue
+
+              return candidates
+
+          for team in teams:
+
+              candidates = []
+
+              # First check manually uploaded logos.
+
+              for ext in [".png", ".jpg", ".jpeg", ".webp"]:
+                  path = LOGOS / (team["slug"] + ext)
+
+                  if path.is_file():
+                      candidates.append((
+                          RAW + path.as_posix(),
+                          "GitHub"
+                      ))
+
+              # Look for an exact ESPN team-name match.
+
+              matches = espn_teams.get(
+                  norm(team["name"]), []
+              )
+
+              if len(matches) == 1:
+                  for logo in matches[0].get("logos", []):
+                      if logo.get("href"):
+                          candidates.append((
+                              logo["href"], "ESPN"
+                          ))
+
+              # Look for athletics logo candidates on Wikipedia.
+
+              for url in wiki_logos(team):
+                  candidates.append((url, "Wikipedia"))
+
+              for url, source in candidates:
+                  if valid_image(url):
+                      team["logo"] = url
+                      team["logo_source"] = source
+                      team["status"] = "review"
+                      break
+
+              if team["logo"]:
+                  print(
+                      f"FOUND | {team['name']} | "
+                      f"{team['logo_source']}"
+                  )
+              else:
+                  print(f"MISSING | {team['name']}")
+
+              del team["pages"]
+
+          # Flag shared images for review.
+
+          used = {}
+
+          for team in teams:
+              if team["logo"]:
+                  used.setdefault(team["logo"], []).append(team)
+
+          for url, members in used.items():
+              if len(members) > 1:
+                  for team in members:
+                      team["status"] = "duplicate_review"
+
+          found = [t for t in teams if t["logo"]]
+          missing = [t for t in teams if not t["logo"]]
+
+          (OUTPUT / "naia_logos.json").write_text(
+              json.dumps({
+                  "schema": 1,
+                  "league": "NAIA",
+                  "season": YEAR,
+                  "teams": teams
+              }, indent=2, ensure_ascii=False) + "\n"
+          )
+
+          report = [
+              "# NAIA Logo Check",
+              "",
+              f"Total teams: {len(teams)}",
+              f"Working image candidates: {len(found)}",
+              f"Missing logos: {len(missing)}",
+              "",
+              "## Missing logos",
+              ""
+          ]
+
+          for t in missing:
+              report.append(
+                  f"- {t['school']} ({t['state']})"
+                  f" — upload as `{t['slug']}.png`"
+              )
+
+          report += ["", "## Found logo candidates", ""]
+
+          for t in found:
+              report.append(
+                  f"- {t['name']} — "
+                  f"[{t['logo_source']}]({t['logo']})"
+                  f" — {t['status']}"
+              )
+
+          result = "\n".join(report)
+
+          (OUTPUT / "naia_logo_report.md").write_text(
+              result + "\n"
+          )
+
+          import os
+
+          with open(
+              os.environ["GITHUB_STEP_SUMMARY"],
+              "a"
+          ) as f:
+              f.write(result + "\n")
+
+          print("\n==============================")
+          print("NAIA LOGO CHECK COMPLETE")
+          print("==============================")
+          print(f"Total: {len(teams)}")
+          print(f"Found: {len(found)}")
+          print(f"Missing: {len(missing)}")
+          print("==============================")
+
+          PY
+
+      - name: Upload Logo Report
+        uses: actions/upload-artifact@v4
+        with:
+          name: naia-logo-report
+          path: naia-report/
