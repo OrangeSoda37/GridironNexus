@@ -1,0 +1,281 @@
+name: Register IFA Teams
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Register IFA teams
+        run: |
+          python3 <<'PY'
+          import json
+          from pathlib import Path
+          from urllib.parse import quote
+
+          CAT = "teams/north_america/ifa.json"
+          BASE = "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/"
+
+          def load(path):
+              return json.loads(Path(path).read_text())
+
+          def save(path, data):
+              Path(path).parent.mkdir(parents=True, exist_ok=True)
+              Path(path).write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+
+          index = load("catalogs/team_index.json")
+          browse = load("catalogs/browse.json")
+
+          logos = sorted(Path("assets/logos/ifa").glob("*.png"))
+          assert len(logos) == 22, "Expected 22 logos"
+
+          rows = [
+              ("DAP", "Dallas Prime", "USA", 72),
+              ("FWD", "Fort Worth Drive", "USA", 62),
+              ("GER", "Georgia Rebels", "USA", 60),
+              ("SAS", "San Angelo Stampede", "USA", 58),
+              ("HUA", "Huntsville Astros", "USA", 57),
+              ("TBT", "Tampa Bay Tornadoes", "USA", 59),
+              ("CHR", "Chihuahua Rebelión", "Mexico", 58),
+              ("DPI", "Dallas Pioneros", "USA", 57),
+              ("GUT", "Guadalajara Tequileros", "Mexico", 57),
+              ("CAS", "Cancun Sharks", "Mexico", 56),
+              ("LVK", "Las Vegas Kings", "USA", 56),
+              ("BAL", "Baltimore Lightning", "USA", 55),
+              ("ALB", "Alabama Beavers", "USA", 55),
+              ("ARS", "Arkansas Storm", "USA", 55),
+              ("PNW", "PNW Football", "USA", 54),
+              ("ERE", "Erie Express", "USA", 60),
+              ("TEH", "Tennessee Hornets", "USA", 55),
+              ("UP1", "Up 1 Athletic Showcase", "USA", 52),
+              ("SAC", "San Antonio Caballeros", "USA", 55),
+              ("MIB", "Michigan Bills", "USA", 55),
+              ("MSB", "Mississippi Brawlers", "USA", 55),
+              ("WAH", "Washington Hawks", "USA", 55),
+              ("TXH", "Texas Herd", "USA", 58),
+              ("OVI", "Ohio Valley Ironmen", "USA", 64),
+              ("CIN", "Cincinnati Dukes", "USA", 60)
+          ]
+
+          reuse = {
+              "TXH": "COFL_TXH_2026",
+              "OVI": "COFL_OVI_2026",
+              "CIN": "COFL_CIN_2026"
+          }
+
+          fields = [
+              "passing_offense",
+              "rushing_offense",
+              "passing_defense",
+              "rushing_defense",
+              "special_teams",
+              "discipline"
+          ]
+
+          teams = []
+
+          for i, (code, name, country, rating) in enumerate(rows):
+              tid = "IFA_" + code
+              year = 2026
+
+              if code in reuse:
+                  old = index["teams"][reuse[code]]
+                  source = load(old["file"])["teams"][old["position"]]
+                  logo = source["logo"]
+              else:
+                  logo = BASE + quote(logos[i].as_posix())
+
+              values = [
+                  rating + 2,
+                  rating + 3,
+                  rating,
+                  rating + 1,
+                  rating - 3,
+                  rating - 3
+              ]
+
+              never = code in {
+                  "SAC", "MIB", "MSB", "WAH", "TXH"
+              }
+
+              team = {
+                  "id": tid,
+                  "code": code,
+                  "name": name,
+                  "aliases": [
+                      name,
+                      code,
+                      name.split()[-1],
+                      "IFA " + name,
+                      "IFA " + code,
+                      name + " 2026",
+                      tid + "_2026"
+                  ],
+                  "league": "IFA",
+                  "country": country,
+                  "season": year,
+                  "conference": "",
+                  "division": "",
+                  "logo": logo,
+                  "logo_source": logo,
+                  "emoji_name": tid.lower(),
+                  "emoji_id": None,
+                  "stats": dict(zip(fields, values)),
+                  "overall": rating,
+                  "playable": True,
+                  "status": "never_played" if never else "historical",
+                  "historical_category": "never_played" if never else "historical_season",
+                  "rating_status": "estimated",
+                  "rating_version": "IFA_V1",
+                  "rating_basis": "Preliminary IFA gameplay estimates",
+                  "default_ruleset": "AMERICAN"
+              }
+
+              teams.append(team)
+              print(name, rating, logo)
+
+          assert len(teams) == 25
+
+          save(CAT, {
+              "schema": 1,
+              "league": "IFA",
+              "season": 2026,
+              "rating_version": "IFA_V1",
+              "teams": teams
+          })
+
+          for key in list(index["teams"]):
+              if index["teams"][key]["league"] == "IFA":
+                  del index["teams"][key]
+
+          for alias in list(index["lookup"]):
+              entry = index["lookup"][alias]
+              entry["keys"] = [
+                  k for k in entry["keys"]
+                  if k in index["teams"]
+              ]
+              if not entry["keys"]:
+                  del index["lookup"][alias]
+
+          for pos, team in enumerate(teams):
+              key = team["id"] + "_2026"
+
+              index["teams"][key] = {
+                  "file": CAT,
+                  "position": pos,
+                  "id": team["id"],
+                  "season": 2026,
+                  "name": team["name"],
+                  "league": "IFA",
+                  "code": team["code"]
+              }
+
+              for alias in team["aliases"]:
+                  alias = alias.strip().lower()
+
+                  entry = index["lookup"].setdefault(
+                      alias,
+                      {"count": 0, "keys": [], "choices": ""}
+                  )
+
+                  if key not in entry["keys"]:
+                      entry["keys"].append(key)
+
+          for entry in index["lookup"].values():
+              entry["count"] = len(entry["keys"])
+              entry["choices"] = "\n".join(
+                  "{} ({}, {}) — `!stats {}`".format(
+                      index["teams"][k]["name"],
+                      index["teams"][k]["league"],
+                      index["teams"][k]["season"],
+                      k
+                  )
+                  for k in entry["keys"]
+              )
+
+          save("catalogs/team_index.json", index)
+
+          def page(key, title, body, aliases):
+              browse["pages"][key] = {
+                  "title": title,
+                  "body": body
+              }
+              for alias in aliases:
+                  browse["aliases"][alias.lower()] = key
+
+          def listing(group):
+              return "\n".join(
+                  "`{}_2026` — {} | OVR {}".format(
+                      t["id"], t["name"], t["overall"]
+                  )
+                  for t in sorted(
+                      group,
+                      key=lambda x: -x["overall"]
+                  )
+              )
+
+          page(
+              "IFA",
+              "International Football Alliance",
+              "2026 — 25 playable teams\n\n"
+              "!leagues IFA all\n"
+              "!leagues IFA historical\n"
+              "!leagues IFA never played\n"
+              "!leagues IFA 2026",
+              ["ifa"]
+          )
+
+          page(
+              "IFA_ALL",
+              "IFA — All Teams",
+              listing(teams),
+              ["ifa all", "ifa 2026"]
+          )
+
+          page(
+              "IFA_HISTORICAL",
+              "IFA — Historical Teams",
+              listing([
+                  t for t in teams
+                  if t["status"] == "historical"
+              ]),
+              ["ifa historical"]
+          )
+
+          page(
+              "IFA_NEVER_PLAYED",
+              "IFA — Never Played",
+              listing([
+                  t for t in teams
+                  if t["status"] == "never_played"
+              ]),
+              ["ifa never played"]
+          )
+
+          save("catalogs/browse.json", browse)
+
+          print("Successfully registered 25 IFA teams")
+          PY
+
+      - name: Commit IFA expansion
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add teams/north_america/ifa.json
+          git add catalogs/team_index.json
+          git add catalogs/browse.json
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Register 25 IFA teams"
+            git push origin HEAD:main
+          fi
