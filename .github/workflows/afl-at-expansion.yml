@@ -1,0 +1,148 @@
+name: AFL Austria Expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridiron-catalog-main
+  cancel-in-progress: false
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install image validation dependency
+        run: python3 -m pip install Pillow
+      - name: Register Austrian teams and logos
+        run: |
+          python3 <<'PYTHON'
+          import json, os, io, urllib.request, re
+          from pathlib import Path
+          from PIL import Image
+          ROOT='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          BASE='https://football.at/wp-content/uploads/'
+          CAT='teams/europe/afl_at.json'; IDX='catalogs/team_index.json'; BRW='catalogs/browse.json'
+          L='AFL_AT'; FIELDS=['passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline']
+          # code, name, nation, logo source, 2026 record, PF/G, PA/G, 2026 rating, 2027 rating, provisional attributes offsets
+          ROSTER=[
+          ('GRG','Graz Giants','AUT','2020/09/logo_300x300_0002_GIANTS-Logo-hoch-4c.jpg','7-3',30.0,12.6,96,96,[2,1,4,3,-5,-5]),
+          ('DDR','Danube Dragons','AUT','2023/03/Dragons_Logo_neu.jpg','8-2',24.3,14.4,94,94,[0,0,4,3,-3,-4]),
+          ('PBP','Prague Black Panthers','CZE','2020/09/logo_300x300_0001_Ebene-1.jpg','8-2',28.6,20.9,92,92,[3,2,0,0,-2,-3]),
+          ('AVV','AFC Vienna Vikings (Domestic)','AUT','2020/10/Vikings_logo_300x300_minimal.jpg','6-4',19.3,19.0,89,89,[0,1,2,1,-2,-2]),
+          ('VKN','Vienna Knights','AUT','2026/10/design-ohne-titel-8.png','7-3',33.2,28.8,88,88,[6,5,-4,-4,-1,-2]),
+          ('FEN','Fehérvár Enthroners','HUN','2020/09/enthroners_logo_300x300.jpg','2-8',14.6,24.1,81,81,[-3,-2,3,2,0,0]),
+          ('SDU','Salzburg Ducks','AUT','2020/09/ducks_logo_300x300.jpg','2-8',18.6,32.7,74,None,[3,2,-3,-3,1,0]),
+          ('SRT','Swarco Raiders Tirol (Domestic)','AUT','2020/09/logo_300x300_0013_raiders.jpg','0-10',14.4,30.5,72,None,[1,0,-1,-2,1,1]),
+          ]
+          FLAGS={'AUT':'🇦🇹','HUN':'🇭🇺','CZE':'🇨🇿'}
+          EXTRA={'AVV':['AFC Vienna Vikings','Vienna Vikings','Vienna Vikings Domestic','Vienna Vikings AFL','Vienna Vikings B','Vikings AFL'],'SRT':['Swarco Raiders Tirol','Raiders Tirol','Raiders Tirol Domestic','Raiders Tirol AFL','Raiders Tirol B'],'FEN':['Fehervar Enthroners','Fehervar_Enthroners'],'VKN':['Speedfit Vienna Knights','ASC Vienna Knights']}
+          def load(p): return json.loads(Path(p).read_text(encoding='utf-8'))
+          def save(p,d):
+           p=Path(p); p.parent.mkdir(parents=True,exist_ok=True); p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def valid(p):
+           try:
+            with Image.open(p) as im: im.verify(); return im.format=='PNG'
+           except Exception: return False
+          
+          def main():
+           idx=load(IDX); b=load(BRW); leagues=load('catalogs/leagues.json'); countries=load('catalogs/countries.json'); cb=load('catalogs/country_browse.json')
+           old={k for k,t in idx['teams'].items() if t['league']==L}; before=len(idx['teams'])-len(old)
+           for k in old: del idx['teams'][k]
+           def rebuild(a):
+            e=idx['lookup'][a]; e['count']=len(e['keys']); e['choices']='\n'.join(f"{idx['teams'][k]['name']} ({idx['teams'][k]['league']}, {idx['teams'][k]['season']}) — `!stats {k}`" for k in e['keys'])
+           for a,e in list(idx['lookup'].items()):
+            if old.intersection(e['keys']):
+             e['keys']=[k for k in e['keys'] if k not in old]
+             if e['keys']: rebuild(a)
+             else: del idx['lookup'][a]
+           logos={}; failures=[]
+           for c,n,nation,src,*_ in ROSTER:
+            p=Path(f'assets/logos/afl_at/{c.lower()}.png'); url=BASE+src
+            try:
+             if not valid(p):
+              if os.getenv('AFL_AT_TEST')=='1': im=Image.new('RGBA',(16,16))
+              else:
+               req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'})
+               with urllib.request.urlopen(req,timeout=25) as r: data=r.read(12_000_001)
+               if len(data)>12_000_000: raise ValueError('image too large')
+               with Image.open(io.BytesIO(data)) as raw: im=raw.convert('RGBA')
+               im.thumbnail((768,768))
+              p.parent.mkdir(parents=True,exist_ok=True); im.save(p,'PNG')
+             assert valid(p); logos[c]=(ROOT+str(p),url)
+            except Exception as exc: failures.append(f'{n}: {exc}'); logos[c]=('','missing_logo')
+           teams=[]
+           for year in (2027,2026):
+            for c,n,nation,src,rec,pf,pa,v26,v27,off in ROSTER:
+             v=v27 if year==2027 else v26
+             if v is None: continue
+             # Same prior-season ratings for preseason until fresh results/roster evidence is available.
+             vals=[v+x for x in off]; assert sum(vals)==v*6 and all(10<=x<=200 for x in vals)
+             aliases=list(dict.fromkeys([n,n.replace(' ','_'),c,*EXTRA.get(c,[]),f'AFL Austria {c}',f'AFL_AT {c}',f'{n} {year}']))
+             t=dict(id=f'{L}_{c}',code=c,name=n,aliases=aliases,league=L,country=nation,season=year,conference='',division='AFL',logo=logos[c][0],logo_source=logos[c][1],emoji_name=f'afl_at_{c.lower()}',emoji_id=None,stats=dict(zip(FIELDS,vals)),overall=v,playable=True,status='active' if year==2027 else ('former' if v27 is None else 'historical'),rating_status='estimated',rating_version='AFL_AT_V1',rating_basis=f'2026 record {rec}; PF/G {pf}; PA/G {pa}; playoff and historical context; estimated attributes, not measured unit stats',default_ruleset='AMERICAN',squad_type='domestic_senior' if c in ('AVV','SRT') else 'senior')
+             if c=='GRG': t['rating_basis']+='; 2026 Austrian Bowl champion'
+             if c=='DDR': t['rating_basis']+='; 2026 runner-up'
+             if year==2026:
+              t['season_record']=rec
+              t['historical_category']='moved_to_division_1' if v27 is None else 'historical_season'
+             teams.append(t)
+           assert len(teams)==14
+           latest={}; touched=set()
+           for i,t in enumerate(teams):
+            k=f"{t['id']}_{t['season']}"; assert k not in idx['teams']; latest.setdefault(t['code'],k); idx['teams'][k]={f:t[f] for f in ['id','season','name','league','code']}|{'file':CAT,'position':i}
+           def add(a,k):
+            a=a.strip().lower(); e=idx['lookup'].setdefault(a,{'keys':[]});
+            if k not in e['keys']: e['keys'].append(k)
+            touched.add(a)
+           for t in teams:
+            c,n,y=t['code'],t['name'],t['season']; k=f"{t['id']}_{y}"
+            for a in [k,f'{L} {c} {y}',f'AFL Austria {c} {y}',f'{n} {y}',f'{c} {y}',f'{n.replace(" ","_")}_{y}']: add(a,k)
+            if latest[c]==k:
+             for a in [t['id'],*t['aliases']]: add(a,k)
+           for a in touched: rebuild(a)
+           def line(t): return f"`{t['id']}_{t['season']}` — {FLAGS[t['country']]} {t['name']}"+(' 🏆' if t['code']=='GRG' and t['season']==2026 else '')+f" | {t['overall']} OVR"
+           def page(k,title,body):
+            assert len(body)<4096; b['pages'][k]=dict(title=title,body=body)
+           page(L,'🇦🇹 Austrian Football League','**6 announced 2027 teams • 8 teams from 2026**\n\n`!leagues AFL Austria 2027` — Current lineup\n`!leagues AFL Austria 2026` — Completed season\n`!leagues AFL Austria historical` — Departing teams\n`!leagues AFL Austria all` — All 14 entries\n`!leagues AFL Austria rankings` — 2027 rankings\n`!leagues AFL Austria rankings 2026` — 2026 rankings')
+           for y in (2027,2026):
+            ts=[t for t in teams if t['season']==y]; ranked=sorted(ts,key=lambda t:-t['overall'])
+            for i,t in enumerate(ranked,1): t['league_rank']=i
+            page(f'{L}_{y}',f'🇦🇹 AFL — {y}','\n'.join(line(t) for t in ts)+f'\n\n**Total Teams: {len(ts)}**')
+            page(f'{L}_RANK_{y}',f'🇦🇹 AFL — {y} Power Rankings','**'+('Preseason projections' if y==2027 else 'Completed season estimates')+' • AFL Austria V1**\n\n'+'\n'.join(f"{t['league_rank']}. {line(t)}" for t in ranked))
+           page(f'{L}_HIST','🇦🇹 AFL — Departing Teams','\n'.join(line(t) for t in teams if t['status']=='former')+'\n\nBoth moved to Division 1 for 2027.')
+           page(f'{L}_ALL','🇦🇹 AFL — All Entries','\n\n'.join(f'**{y}**\n'+'\n'.join(line(t) for t in teams if t['season']==y) for y in (2027,2026)))
+           for k,suffixes in {L:[''],L+'_2027':[' 2027'],L+'_2026':[' 2026'],L+'_HIST':[' historical',' former'],L+'_ALL':[' all'],L+'_RANK_2027':[' rankings',' rankings 2027'],L+'_RANK_2026':[' rankings 2026']}.items():
+            for prefix in ('afl austria','afl_at','austrian football league','austrian afl'):
+             for suffix in suffixes: b['aliases'][prefix+suffix]=k
+           # Keep the old American Football League aliases, especially bare 'afl', intact.
+           if not any(t['id']==L for t in leagues['leagues']): leagues['leagues'].append(dict(id=L,name='Austrian Football League',aliases=['AFL Austria','Austrian AFL'],category='national',gender='men',type='outdoor',file=CAT))
+           for code,name,aliases in [('AUT','Austria',['Österreich','Oesterreich']),('CZE','Czech Republic',['Czechia','Česko']),('HUN','Hungary',['Magyarország'])]:
+            country=next((t for t in countries['countries'] if t['id']==code),None)
+            if country is None: country=dict(id=code,name=name,aliases=aliases,continent='EU',emoji=FLAGS[code],leagues=[]); countries['countries'].append(country)
+            if L not in country['leagues']: country['leagues'].append(L)
+            for a in [code,name,*aliases]: cb['aliases'][a.lower()]=code
+            if code not in cb['pages']: cb['pages'][code]=dict(title=f'{FLAGS[code]} {name} Football',body="**MEN'S FOOTBALL**\n\n**🏈 Outdoor Football**\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 0**")
+            body=cb['pages'][code]['body']; label='`AFL_AT` — Austrian Football League'+(' (cross-border participation)' if code!='AUT' else '')
+            if '`AFL_AT`' not in body: body=body.replace('**🏈 Outdoor Football**','**🏈 Outdoor Football**\n'+label,1)
+            body=re.sub(r'Total Registered Leagues: \d+',f"Total Registered Leagues: {len(country['leagues'])}",body); cb['pages'][code]['body']=body
+            entry=f'{FLAGS[code]} {name}'
+            for obj in [cb['pages']['ALL'],b['pages']['EU']]:
+             if entry not in obj['body']: obj['body']=obj['body'].replace('\n\nUse',f'\n{entry}\n\nUse',1)
+           assert len(idx['teams'])==before+14
+           for t in teams:
+            k=f"{t['id']}_{t['season']}"; assert teams[idx['teams'][k]['position']]==t and k in idx['lookup'][k.lower()]['keys']
+           save(CAT,dict(schema=1,league=L,season=2027,rating_version='AFL_AT_V1',rating_status='provisional_gameplay_estimates_not_official_statistics',sources=['https://football.at/2026/12/das-sind-die-spielplaene-der-tackle-football-ligen-2027/','https://www.americanfootball.report/leagues/austria/team-stats/','https://sport.orf.at/tabellen/stories/2288222','https://football.at/verband/vereine/'],teams=teams))
+           for p,d in [(IDX,idx),(BRW,b),('catalogs/leagues.json',leagues),('catalogs/countries.json',countries),('catalogs/country_browse.json',cb)]: save(p,d)
+           msg=f'AFL Austria: {len(teams)} entries; {sum(bool(v[0]) for v in logos.values())}/8 logos; {len(idx["teams"])} total entries.'; print(msg)
+           if failures: print('Missing logos:\n'+'\n'.join(failures))
+           if os.getenv('GITHUB_STEP_SUMMARY'):
+            with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write(msg+'\n\n'+'\n'.join('- '+x for x in failures)+'\n')
+          main()
+          PYTHON
+      - name: Commit expansion
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add teams/europe/afl_at.json catalogs/team_index.json catalogs/browse.json catalogs/leagues.json catalogs/countries.json catalogs/country_browse.json
+          if [ -d assets/logos/afl_at ]; then git add assets/logos/afl_at; fi
+          git diff --cached --quiet || git commit -m "Register Austrian Football League teams and logos"
+          git push origin HEAD:main
