@@ -2,7 +2,7 @@
   "schema": 1,
   "league": "NCAA_DII",
   "season": 2026,
-  "rating_version": "DII_V1",
+  "rating_version": "DII_V2",
   "teams": [
     {
       "id": "NCAA_DII_ADSU",
@@ -33,8 +33,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 1,
@@ -42,16 +42,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 63,
+        "rushing_offense": 65,
+        "passing_defense": 55,
+        "rushing_defense": 56,
+        "special_teams": 64,
+        "discipline": 63
+      },
+      "overall": 61,
+      "national_rank": 152,
+      "rating_tier": "E",
+      "balance_v1_rank": 155,
+      "balance_v1_stats": {
         "passing_offense": 58,
         "rushing_offense": 60,
         "passing_defense": 50,
         "rushing_defense": 51,
         "special_teams": 59,
         "discipline": 58
-      },
-      "overall": 56,
-      "national_rank": 155,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_ABSU",
@@ -82,8 +91,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -100,7 +109,16 @@
       },
       "overall": 82,
       "national_rank": 67,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 67,
+      "balance_v1_stats": {
+        "passing_offense": 81,
+        "rushing_offense": 83,
+        "passing_defense": 86,
+        "rushing_defense": 87,
+        "special_teams": 78,
+        "discipline": 77
+      }
     },
     {
       "id": "NCAA_DII_ALNU",
@@ -130,8 +148,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -148,7 +166,16 @@
       },
       "overall": 74,
       "national_rank": 104,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 104,
+      "balance_v1_stats": {
+        "passing_offense": 74,
+        "rushing_offense": 76,
+        "passing_defense": 76,
+        "rushing_defense": 77,
+        "special_teams": 71,
+        "discipline": 70
+      }
     },
     {
       "id": "NCAA_DII_AIC",
@@ -179,8 +206,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -188,16 +215,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 70,
+        "rushing_offense": 72,
+        "passing_defense": 75,
+        "rushing_defense": 76,
+        "special_teams": 70,
+        "discipline": 69
+      },
+      "overall": 72,
+      "national_rank": 109,
+      "rating_tier": "D",
+      "balance_v1_rank": 109,
+      "balance_v1_stats": {
         "passing_offense": 71,
         "rushing_offense": 73,
         "passing_defense": 76,
         "rushing_defense": 77,
         "special_teams": 71,
         "discipline": 70
-      },
-      "overall": 73,
-      "national_rank": 109,
-      "rating_tier": "D"
+      }
     },
     {
       "id": "NCAA_DII_ANSC",
@@ -227,8 +263,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -245,7 +281,16 @@
       },
       "overall": 77,
       "national_rank": 90,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 90,
+      "balance_v1_stats": {
+        "passing_offense": 75,
+        "rushing_offense": 77,
+        "passing_defense": 80,
+        "rushing_defense": 81,
+        "special_teams": 75,
+        "discipline": 74
+      }
     },
     {
       "id": "NCAA_DII_AGSU",
@@ -276,8 +321,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -294,7 +339,16 @@
       },
       "overall": 81,
       "national_rank": 71,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 71,
+      "balance_v1_stats": {
+        "passing_offense": 80,
+        "rushing_offense": 82,
+        "passing_defense": 84,
+        "rushing_defense": 85,
+        "special_teams": 78,
+        "discipline": 77
+      }
     },
     {
       "id": "NCAA_DII_UAM",
@@ -325,8 +379,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 3,
@@ -343,7 +397,16 @@
       },
       "overall": 70,
       "national_rank": 121,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 121,
+      "balance_v1_stats": {
+        "passing_offense": 73,
+        "rushing_offense": 75,
+        "passing_defense": 67,
+        "rushing_defense": 68,
+        "special_teams": 69,
+        "discipline": 68
+      }
     },
     {
       "id": "NCAA_DII_ARTE",
@@ -373,8 +436,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -391,7 +454,16 @@
       },
       "overall": 76,
       "national_rank": 96,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 96,
+      "balance_v1_stats": {
+        "passing_offense": 79,
+        "rushing_offense": 81,
+        "passing_defense": 74,
+        "rushing_defense": 75,
+        "special_teams": 74,
+        "discipline": 73
+      }
     },
     {
       "id": "NCAA_DII_ASH",
@@ -421,8 +493,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -439,7 +511,16 @@
       },
       "overall": 78,
       "national_rank": 85,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 85,
+      "balance_v1_stats": {
+        "passing_offense": 77,
+        "rushing_offense": 79,
+        "passing_defense": 82,
+        "rushing_defense": 83,
+        "special_teams": 74,
+        "discipline": 73
+      }
     },
     {
       "id": "NCAA_DII_ASP",
@@ -469,8 +550,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -487,7 +568,16 @@
       },
       "overall": 87,
       "national_rank": 43,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 43,
+      "balance_v1_stats": {
+        "passing_offense": 88,
+        "rushing_offense": 90,
+        "passing_defense": 89,
+        "rushing_defense": 90,
+        "special_teams": 83,
+        "discipline": 82
+      }
     },
     {
       "id": "NCAA_DII_AUSD",
@@ -517,8 +607,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 9,
@@ -526,16 +616,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 96,
+        "rushing_offense": 98,
+        "passing_defense": 91,
+        "rushing_defense": 92,
+        "special_teams": 88,
+        "discipline": 87
+      },
+      "overall": 92,
+      "national_rank": 21,
+      "rating_tier": "A",
+      "balance_v1_rank": 20,
+      "balance_v1_stats": {
         "passing_offense": 97,
         "rushing_offense": 99,
         "passing_defense": 92,
         "rushing_defense": 93,
         "special_teams": 89,
         "discipline": 88
-      },
-      "overall": 93,
-      "national_rank": 20,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_BART",
@@ -565,8 +664,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 1,
@@ -574,16 +673,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 59,
+        "rushing_offense": 61,
+        "passing_defense": 64,
+        "rushing_defense": 65,
+        "special_teams": 62,
+        "discipline": 61
+      },
+      "overall": 62,
+      "national_rank": 149,
+      "rating_tier": "E",
+      "balance_v1_rank": 150,
+      "balance_v1_stats": {
         "passing_offense": 56,
         "rushing_offense": 58,
         "passing_defense": 61,
         "rushing_defense": 62,
         "special_teams": 59,
         "discipline": 58
-      },
-      "overall": 59,
-      "national_rank": 150,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_BST",
@@ -614,8 +722,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -632,7 +740,16 @@
       },
       "overall": 85,
       "national_rank": 54,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 54,
+      "balance_v1_stats": {
+        "passing_offense": 85,
+        "rushing_offense": 87,
+        "passing_defense": 87,
+        "rushing_defense": 88,
+        "special_teams": 82,
+        "discipline": 81
+      }
     },
     {
       "id": "NCAA_DII_BEN",
@@ -662,8 +779,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 10,
@@ -671,16 +788,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 90,
+        "rushing_offense": 92,
+        "passing_defense": 91,
+        "rushing_defense": 92,
+        "special_teams": 85,
+        "discipline": 84
+      },
+      "overall": 89,
+      "national_rank": 31,
+      "rating_tier": "B",
+      "balance_v1_rank": 31,
+      "balance_v1_stats": {
         "passing_offense": 91,
         "rushing_offense": 93,
         "passing_defense": 92,
         "rushing_defense": 93,
         "special_teams": 86,
         "discipline": 85
-      },
-      "overall": 90,
-      "national_rank": 31,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_BENT",
@@ -710,8 +836,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 7,
@@ -728,7 +854,16 @@
       },
       "overall": 87,
       "national_rank": 44,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 44,
+      "balance_v1_stats": {
+        "passing_offense": 89,
+        "rushing_offense": 91,
+        "passing_defense": 88,
+        "rushing_defense": 89,
+        "special_teams": 83,
+        "discipline": 82
+      }
     },
     {
       "id": "NCAA_DII_BHSU",
@@ -759,8 +894,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -777,7 +912,16 @@
       },
       "overall": 78,
       "national_rank": 86,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 86,
+      "balance_v1_stats": {
+        "passing_offense": 79,
+        "rushing_offense": 81,
+        "passing_defense": 78,
+        "rushing_defense": 79,
+        "special_teams": 76,
+        "discipline": 75
+      }
     },
     {
       "id": "NCAA_DII_BBU",
@@ -807,8 +951,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 7,
@@ -825,7 +969,16 @@
       },
       "overall": 84,
       "national_rank": 57,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 57,
+      "balance_v1_stats": {
+        "passing_offense": 82,
+        "rushing_offense": 84,
+        "passing_defense": 88,
+        "rushing_defense": 89,
+        "special_teams": 81,
+        "discipline": 80
+      }
     },
     {
       "id": "NCAA_DII_BLUS",
@@ -856,8 +1009,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 1,
@@ -865,16 +1018,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 59,
+        "rushing_offense": 61,
+        "passing_defense": 58,
+        "rushing_defense": 59,
+        "special_teams": 62,
+        "discipline": 61
+      },
+      "overall": 60,
+      "national_rank": 153,
+      "rating_tier": "E",
+      "balance_v1_rank": 156,
+      "balance_v1_stats": {
         "passing_offense": 55,
         "rushing_offense": 57,
         "passing_defense": 54,
         "rushing_defense": 55,
         "special_teams": 58,
         "discipline": 57
-      },
-      "overall": 56,
-      "national_rank": 156,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_BOWE",
@@ -905,8 +1067,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -914,16 +1076,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 72,
+        "rushing_offense": 74,
+        "passing_defense": 76,
+        "rushing_defense": 77,
+        "special_teams": 73,
+        "discipline": 72
+      },
+      "overall": 74,
+      "national_rank": 103,
+      "rating_tier": "C",
+      "balance_v1_rank": 103,
+      "balance_v1_stats": {
         "passing_offense": 73,
         "rushing_offense": 75,
         "passing_defense": 77,
         "rushing_defense": 78,
         "special_teams": 74,
         "discipline": 73
-      },
-      "overall": 75,
-      "national_rank": 103,
-      "rating_tier": "C"
+      }
     },
     {
       "id": "NCAA_DII_CSUP",
@@ -953,8 +1124,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 13,
@@ -962,16 +1133,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 98,
+        "rushing_offense": 100,
+        "passing_defense": 98,
+        "rushing_defense": 99,
+        "special_teams": 91,
+        "discipline": 90
+      },
+      "overall": 96,
+      "national_rank": 6,
+      "rating_tier": "S",
+      "balance_v1_rank": 5,
+      "balance_v1_stats": {
         "passing_offense": 101,
         "rushing_offense": 103,
         "passing_defense": 101,
         "rushing_defense": 102,
         "special_teams": 94,
         "discipline": 93
-      },
-      "overall": 99,
-      "national_rank": 5,
-      "rating_tier": "S"
+      }
     },
     {
       "id": "NCAA_DII_CAPA",
@@ -1002,8 +1182,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 9,
@@ -1020,7 +1200,16 @@
       },
       "overall": 88,
       "national_rank": 37,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 37,
+      "balance_v1_stats": {
+        "passing_offense": 87,
+        "rushing_offense": 89,
+        "passing_defense": 91,
+        "rushing_defense": 92,
+        "special_teams": 85,
+        "discipline": 84
+      }
     },
     {
       "id": "NCAA_DII_CN",
@@ -1050,8 +1239,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 11,
@@ -1059,16 +1248,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 93,
+        "rushing_offense": 95,
+        "passing_defense": 94,
+        "rushing_defense": 95,
+        "special_teams": 88,
+        "discipline": 87
+      },
+      "overall": 92,
+      "national_rank": 22,
+      "rating_tier": "A",
+      "balance_v1_rank": 21,
+      "balance_v1_stats": {
         "passing_offense": 94,
         "rushing_offense": 96,
         "passing_defense": 95,
         "rushing_defense": 96,
         "special_teams": 89,
         "discipline": 88
-      },
-      "overall": 93,
-      "national_rank": 21,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_CAT",
@@ -1098,8 +1296,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -1116,7 +1314,16 @@
       },
       "overall": 77,
       "national_rank": 91,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 91,
+      "balance_v1_stats": {
+        "passing_offense": 78,
+        "rushing_offense": 80,
+        "passing_defense": 78,
+        "rushing_defense": 79,
+        "special_teams": 74,
+        "discipline": 73
+      }
     },
     {
       "id": "NCAA_DII_UCM",
@@ -1147,8 +1354,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -1164,8 +1371,17 @@
         "discipline": 86
       },
       "overall": 91,
-      "national_rank": 26,
-      "rating_tier": "A"
+      "national_rank": 27,
+      "rating_tier": "A",
+      "balance_v1_rank": 26,
+      "balance_v1_stats": {
+        "passing_offense": 95,
+        "rushing_offense": 97,
+        "passing_defense": 90,
+        "rushing_defense": 91,
+        "special_teams": 87,
+        "discipline": 86
+      }
     },
     {
       "id": "NCAA_DII_UCO",
@@ -1196,8 +1412,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -1214,7 +1430,16 @@
       },
       "overall": 81,
       "national_rank": 70,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 70,
+      "balance_v1_stats": {
+        "passing_offense": 81,
+        "rushing_offense": 83,
+        "passing_defense": 83,
+        "rushing_defense": 84,
+        "special_teams": 78,
+        "discipline": 77
+      }
     },
     {
       "id": "NCAA_DII_CNSU",
@@ -1245,8 +1470,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -1263,7 +1488,16 @@
       },
       "overall": 79,
       "national_rank": 79,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 79,
+      "balance_v1_stats": {
+        "passing_offense": 83,
+        "rushing_offense": 85,
+        "passing_defense": 77,
+        "rushing_defense": 78,
+        "special_teams": 76,
+        "discipline": 75
+      }
     },
     {
       "id": "NCAA_DII_CWAU",
@@ -1294,8 +1528,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 10,
@@ -1303,16 +1537,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 97,
+        "rushing_offense": 99,
+        "passing_defense": 93,
+        "rushing_defense": 94,
+        "special_teams": 88,
+        "discipline": 87
+      },
+      "overall": 93,
+      "national_rank": 14,
+      "rating_tier": "A",
+      "balance_v1_rank": 13,
+      "balance_v1_stats": {
         "passing_offense": 100,
         "rushing_offense": 102,
         "passing_defense": 96,
         "rushing_defense": 97,
         "special_teams": 91,
         "discipline": 90
-      },
-      "overall": 96,
-      "national_rank": 13,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_CHAD",
@@ -1343,8 +1586,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -1361,7 +1604,16 @@
       },
       "overall": 83,
       "national_rank": 60,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 60,
+      "balance_v1_stats": {
+        "passing_offense": 83,
+        "rushing_offense": 85,
+        "passing_defense": 85,
+        "rushing_defense": 86,
+        "special_teams": 80,
+        "discipline": 79
+      }
     },
     {
       "id": "NCAA_DII_UCWV",
@@ -1392,8 +1644,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -1410,7 +1662,16 @@
       },
       "overall": 75,
       "national_rank": 100,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 100,
+      "balance_v1_stats": {
+        "passing_offense": 78,
+        "rushing_offense": 80,
+        "passing_defense": 72,
+        "rushing_defense": 73,
+        "special_teams": 74,
+        "discipline": 73
+      }
     },
     {
       "id": "NCAA_DII_CWAN",
@@ -1440,8 +1701,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -1449,16 +1710,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 78,
+        "rushing_offense": 80,
+        "passing_defense": 80,
+        "rushing_defense": 81,
+        "special_teams": 75,
+        "discipline": 74
+      },
+      "overall": 78,
+      "national_rank": 83,
+      "rating_tier": "C",
+      "balance_v1_rank": 83,
+      "balance_v1_stats": {
         "passing_offense": 79,
         "rushing_offense": 81,
         "passing_defense": 81,
         "rushing_defense": 82,
         "special_teams": 76,
         "discipline": 75
-      },
-      "overall": 79,
-      "national_rank": 83,
-      "rating_tier": "C"
+      }
     },
     {
       "id": "NCAA_DII_CLRN",
@@ -1488,8 +1758,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -1506,7 +1776,16 @@
       },
       "overall": 82,
       "national_rank": 65,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 65,
+      "balance_v1_stats": {
+        "passing_offense": 85,
+        "rushing_offense": 87,
+        "passing_defense": 81,
+        "rushing_defense": 82,
+        "special_teams": 79,
+        "discipline": 78
+      }
     },
     {
       "id": "NCAA_DII_CKGA",
@@ -1537,8 +1816,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 3,
@@ -1546,16 +1825,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 64,
+        "rushing_offense": 66,
+        "passing_defense": 67,
+        "rushing_defense": 68,
+        "special_teams": 66,
+        "discipline": 65
+      },
+      "overall": 66,
+      "national_rank": 139,
+      "rating_tier": "E",
+      "balance_v1_rank": 139,
+      "balance_v1_stats": {
         "passing_offense": 63,
         "rushing_offense": 65,
         "passing_defense": 66,
         "rushing_defense": 67,
         "special_teams": 65,
         "discipline": 64
-      },
-      "overall": 65,
-      "national_rank": 139,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_COMU",
@@ -1585,8 +1873,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 7,
@@ -1603,7 +1891,16 @@
       },
       "overall": 86,
       "national_rank": 47,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 47,
+      "balance_v1_stats": {
+        "passing_offense": 88,
+        "rushing_offense": 90,
+        "passing_defense": 86,
+        "rushing_defense": 87,
+        "special_teams": 83,
+        "discipline": 82
+      }
     },
     {
       "id": "NCAA_DII_CMIN",
@@ -1634,8 +1931,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 7,
@@ -1643,16 +1940,25 @@
         "ties": 1
       },
       "stats": {
+        "passing_offense": 89,
+        "rushing_offense": 91,
+        "passing_defense": 90,
+        "rushing_defense": 91,
+        "special_teams": 84,
+        "discipline": 83
+      },
+      "overall": 88,
+      "national_rank": 34,
+      "rating_tier": "B",
+      "balance_v1_rank": 34,
+      "balance_v1_stats": {
         "passing_offense": 90,
         "rushing_offense": 92,
         "passing_defense": 91,
         "rushing_defense": 92,
         "special_teams": 85,
         "discipline": 84
-      },
-      "overall": 89,
-      "national_rank": 34,
-      "rating_tier": "B"
+      }
     },
     {
       "id": "NCAA_DII_CONC",
@@ -1682,8 +1988,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -1691,16 +1997,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 90,
+        "rushing_offense": 92,
+        "passing_defense": 84,
+        "rushing_defense": 85,
+        "special_teams": 83,
+        "discipline": 82
+      },
+      "overall": 86,
+      "national_rank": 46,
+      "rating_tier": "B",
+      "balance_v1_rank": 46,
+      "balance_v1_stats": {
         "passing_offense": 91,
         "rushing_offense": 93,
         "passing_defense": 85,
         "rushing_defense": 86,
         "special_teams": 84,
         "discipline": 83
-      },
-      "overall": 87,
-      "national_rank": 46,
-      "rating_tier": "B"
+      }
     },
     {
       "id": "NCAA_DII_CSP",
@@ -1731,8 +2046,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -1749,7 +2064,16 @@
       },
       "overall": 71,
       "national_rank": 115,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 115,
+      "balance_v1_stats": {
+        "passing_offense": 72,
+        "rushing_offense": 74,
+        "passing_defense": 70,
+        "rushing_defense": 71,
+        "special_teams": 70,
+        "discipline": 69
+      }
     },
     {
       "id": "NCAA_DII_DVPT",
@@ -1779,8 +2103,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -1788,16 +2112,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 92,
+        "rushing_offense": 94,
+        "passing_defense": 95,
+        "rushing_defense": 96,
+        "special_teams": 88,
+        "discipline": 87
+      },
+      "overall": 92,
+      "national_rank": 17,
+      "rating_tier": "A",
+      "balance_v1_rank": 16,
+      "balance_v1_stats": {
         "passing_offense": 95,
         "rushing_offense": 97,
         "passing_defense": 98,
         "rushing_defense": 99,
         "special_teams": 91,
         "discipline": 90
-      },
-      "overall": 95,
-      "national_rank": 16,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_DLST",
@@ -1828,8 +2161,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -1846,7 +2179,16 @@
       },
       "overall": 80,
       "national_rank": 74,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 74,
+      "balance_v1_stats": {
+        "passing_offense": 78,
+        "rushing_offense": 80,
+        "passing_defense": 82,
+        "rushing_defense": 83,
+        "special_teams": 79,
+        "discipline": 78
+      }
     },
     {
       "id": "NCAA_DII_ECNU",
@@ -1876,8 +2218,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 7,
@@ -1894,7 +2236,16 @@
       },
       "overall": 86,
       "national_rank": 52,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 52,
+      "balance_v1_stats": {
+        "passing_offense": 88,
+        "rushing_offense": 90,
+        "passing_defense": 86,
+        "rushing_defense": 87,
+        "special_teams": 83,
+        "discipline": 82
+      }
     },
     {
       "id": "NCAA_DII_ESU",
@@ -1925,8 +2276,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 10,
@@ -1934,16 +2285,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 93,
+        "rushing_offense": 95,
+        "passing_defense": 94,
+        "rushing_defense": 95,
+        "special_teams": 88,
+        "discipline": 87
+      },
+      "overall": 92,
+      "national_rank": 20,
+      "rating_tier": "A",
+      "balance_v1_rank": 19,
+      "balance_v1_stats": {
         "passing_offense": 95,
         "rushing_offense": 97,
         "passing_defense": 96,
         "rushing_defense": 97,
         "special_teams": 90,
         "discipline": 89
-      },
-      "overall": 94,
-      "national_rank": 19,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_ENMU",
@@ -1974,8 +2334,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: approved bottom seven and winless season records",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 0,
@@ -1983,16 +2343,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 63,
+        "rushing_offense": 65,
+        "passing_defense": 53,
+        "rushing_defense": 54,
+        "special_teams": 60,
+        "discipline": 59
+      },
+      "overall": 59,
+      "national_rank": 155,
+      "rating_tier": "E",
+      "balance_v1_rank": 149,
+      "balance_v1_stats": {
         "passing_offense": 64,
         "rushing_offense": 66,
         "passing_defense": 54,
         "rushing_defense": 55,
         "special_teams": 61,
         "discipline": 60
-      },
-      "overall": 60,
-      "national_rank": 149,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_EDBR",
@@ -2022,8 +2391,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -2040,7 +2409,16 @@
       },
       "overall": 73,
       "national_rank": 108,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 108,
+      "balance_v1_stats": {
+        "passing_offense": 74,
+        "rushing_offense": 76,
+        "passing_defense": 72,
+        "rushing_defense": 73,
+        "special_teams": 72,
+        "discipline": 71
+      }
     },
     {
       "id": "NCAA_DII_EDW",
@@ -2070,8 +2448,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 7,
@@ -2088,7 +2466,16 @@
       },
       "overall": 80,
       "national_rank": 77,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 77,
+      "balance_v1_stats": {
+        "passing_offense": 86,
+        "rushing_offense": 88,
+        "passing_defense": 76,
+        "rushing_defense": 77,
+        "special_teams": 77,
+        "discipline": 76
+      }
     },
     {
       "id": "NCAA_DII_ECSU",
@@ -2119,8 +2506,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -2137,7 +2524,16 @@
       },
       "overall": 73,
       "national_rank": 107,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 107,
+      "balance_v1_stats": {
+        "passing_offense": 71,
+        "rushing_offense": 73,
+        "passing_defense": 76,
+        "rushing_defense": 77,
+        "special_teams": 71,
+        "discipline": 70
+      }
     },
     {
       "id": "NCAA_DII_EHC",
@@ -2167,8 +2563,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -2185,7 +2581,16 @@
       },
       "overall": 79,
       "national_rank": 82,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 82,
+      "balance_v1_stats": {
+        "passing_offense": 78,
+        "rushing_offense": 80,
+        "passing_defense": 82,
+        "rushing_defense": 83,
+        "special_teams": 76,
+        "discipline": 75
+      }
     },
     {
       "id": "NCAA_DII_EMSU",
@@ -2216,8 +2621,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -2234,7 +2639,16 @@
       },
       "overall": 90,
       "national_rank": 30,
-      "rating_tier": "A"
+      "rating_tier": "A",
+      "balance_v1_rank": 30,
+      "balance_v1_stats": {
+        "passing_offense": 91,
+        "rushing_offense": 93,
+        "passing_defense": 91,
+        "rushing_defense": 92,
+        "special_teams": 87,
+        "discipline": 86
+      }
     },
     {
       "id": "NCAA_DII_ERSK",
@@ -2264,8 +2678,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -2282,7 +2696,16 @@
       },
       "overall": 69,
       "national_rank": 126,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 126,
+      "balance_v1_stats": {
+        "passing_offense": 69,
+        "rushing_offense": 71,
+        "passing_defense": 69,
+        "rushing_defense": 70,
+        "special_teams": 68,
+        "discipline": 67
+      }
     },
     {
       "id": "NCAA_DII_FMSU",
@@ -2313,8 +2736,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -2331,7 +2754,16 @@
       },
       "overall": 72,
       "national_rank": 112,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 112,
+      "balance_v1_stats": {
+        "passing_offense": 74,
+        "rushing_offense": 76,
+        "passing_defense": 71,
+        "rushing_defense": 72,
+        "special_teams": 70,
+        "discipline": 69
+      }
     },
     {
       "id": "NCAA_DII_FAYU",
@@ -2362,8 +2794,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -2380,7 +2812,16 @@
       },
       "overall": 84,
       "national_rank": 58,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 58,
+      "balance_v1_stats": {
+        "passing_offense": 82,
+        "rushing_offense": 84,
+        "passing_defense": 88,
+        "rushing_defense": 89,
+        "special_teams": 81,
+        "discipline": 80
+      }
     },
     {
       "id": "NCAA_DII_FRST",
@@ -2411,8 +2852,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: approved national ranking and team-specific attributes",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 15,
@@ -2420,16 +2861,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 105,
+        "rushing_offense": 108,
+        "passing_defense": 106,
+        "rushing_defense": 108,
+        "special_teams": 93,
+        "discipline": 92
+      },
+      "overall": 102,
+      "national_rank": 1,
+      "rating_tier": "S",
+      "balance_v1_rank": 1,
+      "balance_v1_stats": {
         "passing_offense": 106,
         "rushing_offense": 108,
         "passing_defense": 105,
         "rushing_defense": 106,
         "special_teams": 94,
         "discipline": 93
-      },
-      "overall": 102,
-      "national_rank": 1,
-      "rating_tier": "S"
+      }
     },
     {
       "id": "NCAA_DII_FC",
@@ -2459,8 +2909,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 3,
@@ -2477,7 +2927,16 @@
       },
       "overall": 68,
       "national_rank": 133,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 133,
+      "balance_v1_stats": {
+        "passing_offense": 66,
+        "rushing_offense": 68,
+        "passing_defense": 70,
+        "rushing_defense": 71,
+        "special_teams": 67,
+        "discipline": 66
+      }
     },
     {
       "id": "NCAA_DII_UF",
@@ -2507,8 +2966,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 11,
@@ -2516,16 +2975,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 94,
+        "rushing_offense": 96,
+        "passing_defense": 98,
+        "rushing_defense": 99,
+        "special_teams": 89,
+        "discipline": 88
+      },
+      "overall": 94,
+      "national_rank": 11,
+      "rating_tier": "A",
+      "balance_v1_rank": 10,
+      "balance_v1_stats": {
         "passing_offense": 97,
         "rushing_offense": 99,
         "passing_defense": 101,
         "rushing_defense": 102,
         "special_teams": 92,
         "discipline": 91
-      },
-      "overall": 97,
-      "national_rank": 10,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_FHSU",
@@ -2555,8 +3023,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -2573,7 +3041,16 @@
       },
       "overall": 78,
       "national_rank": 87,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 87,
+      "balance_v1_stats": {
+        "passing_offense": 78,
+        "rushing_offense": 80,
+        "passing_defense": 80,
+        "rushing_defense": 81,
+        "special_teams": 75,
+        "discipline": 74
+      }
     },
     {
       "id": "NCAA_DII_FLWC",
@@ -2603,8 +3080,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 2,
@@ -2621,7 +3098,16 @@
       },
       "overall": 67,
       "national_rank": 135,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 135,
+      "balance_v1_stats": {
+        "passing_offense": 65,
+        "rushing_offense": 67,
+        "passing_defense": 68,
+        "rushing_defense": 69,
+        "special_teams": 67,
+        "discipline": 66
+      }
     },
     {
       "id": "NCAA_DII_FVSU",
@@ -2652,8 +3138,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 2,
@@ -2661,16 +3147,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 64,
+        "rushing_offense": 66,
+        "passing_defense": 66,
+        "rushing_defense": 67,
+        "special_teams": 64,
+        "discipline": 63
+      },
+      "overall": 65,
+      "national_rank": 140,
+      "rating_tier": "E",
+      "balance_v1_rank": 140,
+      "balance_v1_stats": {
         "passing_offense": 63,
         "rushing_offense": 65,
         "passing_defense": 65,
         "rushing_defense": 66,
         "special_teams": 63,
         "discipline": 62
-      },
-      "overall": 64,
-      "national_rank": 140,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_FP",
@@ -2701,8 +3196,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -2719,7 +3214,16 @@
       },
       "overall": 80,
       "national_rank": 75,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 75,
+      "balance_v1_stats": {
+        "passing_offense": 81,
+        "rushing_offense": 83,
+        "passing_defense": 81,
+        "rushing_defense": 82,
+        "special_teams": 77,
+        "discipline": 76
+      }
     },
     {
       "id": "NCAA_DII_FSTU",
@@ -2750,8 +3254,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -2768,7 +3272,16 @@
       },
       "overall": 76,
       "national_rank": 97,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 97,
+      "balance_v1_stats": {
+        "passing_offense": 78,
+        "rushing_offense": 80,
+        "passing_defense": 76,
+        "rushing_defense": 77,
+        "special_teams": 73,
+        "discipline": 72
+      }
     },
     {
       "id": "NCAA_DII_GANN",
@@ -2798,8 +3311,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 2,
@@ -2816,7 +3329,16 @@
       },
       "overall": 68,
       "national_rank": 131,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 131,
+      "balance_v1_stats": {
+        "passing_offense": 67,
+        "rushing_offense": 69,
+        "passing_defense": 70,
+        "rushing_defense": 71,
+        "special_teams": 66,
+        "discipline": 65
+      }
     },
     {
       "id": "NCAA_DII_GVLS",
@@ -2847,8 +3369,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 2,
@@ -2856,16 +3378,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 64,
+        "rushing_offense": 66,
+        "passing_defense": 63,
+        "rushing_defense": 64,
+        "special_teams": 64,
+        "discipline": 63
+      },
+      "overall": 64,
+      "national_rank": 144,
+      "rating_tier": "E",
+      "balance_v1_rank": 144,
+      "balance_v1_stats": {
         "passing_offense": 62,
         "rushing_offense": 64,
         "passing_defense": 61,
         "rushing_defense": 62,
         "special_teams": 62,
         "discipline": 61
-      },
-      "overall": 62,
-      "national_rank": 144,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_GVSU",
@@ -2896,8 +3427,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 9,
@@ -2905,16 +3436,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 98,
+        "rushing_offense": 100,
+        "passing_defense": 95,
+        "rushing_defense": 96,
+        "special_teams": 88,
+        "discipline": 87
+      },
+      "overall": 94,
+      "national_rank": 10,
+      "rating_tier": "A",
+      "balance_v1_rank": 9,
+      "balance_v1_stats": {
         "passing_offense": 101,
         "rushing_offense": 103,
         "passing_defense": 98,
         "rushing_defense": 99,
         "special_teams": 91,
         "discipline": 90
-      },
-      "overall": 97,
-      "national_rank": 9,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_HARD",
@@ -2944,8 +3484,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: approved national ranking and team-specific attributes",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 15,
@@ -2953,16 +3493,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 79,
+        "rushing_offense": 133,
+        "passing_defense": 100,
+        "rushing_defense": 105,
+        "special_teams": 93,
+        "discipline": 96
+      },
+      "overall": 101,
+      "national_rank": 2,
+      "rating_tier": "S",
+      "balance_v1_rank": 2,
+      "balance_v1_stats": {
         "passing_offense": 108,
         "rushing_offense": 110,
         "passing_defense": 101,
         "rushing_defense": 102,
         "special_teams": 93,
         "discipline": 92
-      },
-      "overall": 101,
-      "national_rank": 2,
-      "rating_tier": "S"
+      }
     },
     {
       "id": "NCAA_DII_HSTU",
@@ -2993,8 +3542,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -3002,16 +3551,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 94,
+        "rushing_offense": 96,
+        "passing_defense": 91,
+        "rushing_defense": 92,
+        "special_teams": 87,
+        "discipline": 86
+      },
+      "overall": 91,
+      "national_rank": 25,
+      "rating_tier": "A",
+      "balance_v1_rank": 24,
+      "balance_v1_stats": {
         "passing_offense": 95,
         "rushing_offense": 97,
         "passing_defense": 92,
         "rushing_defense": 93,
         "special_teams": 88,
         "discipline": 87
-      },
-      "overall": 92,
-      "national_rank": 24,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_HLDL",
@@ -3041,8 +3599,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -3050,16 +3608,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 94,
+        "rushing_offense": 96,
+        "passing_defense": 95,
+        "rushing_defense": 96,
+        "special_teams": 86,
+        "discipline": 85
+      },
+      "overall": 92,
+      "national_rank": 18,
+      "rating_tier": "A",
+      "balance_v1_rank": 17,
+      "balance_v1_stats": {
         "passing_offense": 96,
         "rushing_offense": 98,
         "passing_defense": 97,
         "rushing_defense": 98,
         "special_teams": 88,
         "discipline": 87
-      },
-      "overall": 94,
-      "national_rank": 17,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_IUP",
@@ -3090,8 +3657,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -3108,7 +3675,16 @@
       },
       "overall": 78,
       "national_rank": 84,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 84,
+      "balance_v1_stats": {
+        "passing_offense": 78,
+        "rushing_offense": 80,
+        "passing_defense": 79,
+        "rushing_defense": 80,
+        "special_teams": 76,
+        "discipline": 75
+      }
     },
     {
       "id": "NCAA_DII_INDY",
@@ -3138,8 +3714,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 7,
@@ -3156,7 +3732,16 @@
       },
       "overall": 88,
       "national_rank": 38,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 38,
+      "balance_v1_stats": {
+        "passing_offense": 91,
+        "rushing_offense": 93,
+        "passing_defense": 89,
+        "rushing_defense": 90,
+        "special_teams": 83,
+        "discipline": 82
+      }
     },
     {
       "id": "NCAA_DII_UJ",
@@ -3186,8 +3771,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: approved bottom seven and winless season records",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 0,
@@ -3203,8 +3788,17 @@
         "discipline": 57
       },
       "overall": 57,
-      "national_rank": 154,
-      "rating_tier": "E"
+      "national_rank": 157,
+      "rating_tier": "E",
+      "balance_v1_rank": 154,
+      "balance_v1_stats": {
+        "passing_offense": 53,
+        "rushing_offense": 55,
+        "passing_defense": 59,
+        "rushing_defense": 60,
+        "special_teams": 58,
+        "discipline": 57
+      }
     },
     {
       "id": "NCAA_DII_JCSU",
@@ -3235,8 +3829,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -3253,7 +3847,16 @@
       },
       "overall": 89,
       "national_rank": 32,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 32,
+      "balance_v1_stats": {
+        "passing_offense": 88,
+        "rushing_offense": 90,
+        "passing_defense": 94,
+        "rushing_defense": 95,
+        "special_teams": 84,
+        "discipline": 83
+      }
     },
     {
       "id": "NCAA_DII_KYSU",
@@ -3284,8 +3887,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -3302,7 +3905,16 @@
       },
       "overall": 86,
       "national_rank": 50,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 50,
+      "balance_v1_stats": {
+        "passing_offense": 88,
+        "rushing_offense": 90,
+        "passing_defense": 87,
+        "rushing_defense": 88,
+        "special_teams": 82,
+        "discipline": 81
+      }
     },
     {
       "id": "NCAA_DII_KWC",
@@ -3333,8 +3945,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: approved bottom seven and winless season records",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 0,
@@ -3342,16 +3954,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 54,
+        "rushing_offense": 56,
+        "passing_defense": 52,
+        "rushing_defense": 53,
+        "special_teams": 58,
+        "discipline": 57
+      },
+      "overall": 55,
+      "national_rank": 159,
+      "rating_tier": "E",
+      "balance_v1_rank": 161,
+      "balance_v1_stats": {
         "passing_offense": 52,
         "rushing_offense": 54,
         "passing_defense": 50,
         "rushing_defense": 51,
         "special_teams": 56,
         "discipline": 55
-      },
-      "overall": 53,
-      "national_rank": 161,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_KUTZ",
@@ -3381,8 +4002,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 12,
@@ -3390,16 +4011,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 99,
+        "rushing_offense": 101,
+        "passing_defense": 98,
+        "rushing_defense": 99,
+        "special_teams": 90,
+        "discipline": 89
+      },
+      "overall": 96,
+      "national_rank": 7,
+      "rating_tier": "S",
+      "balance_v1_rank": 6,
+      "balance_v1_stats": {
         "passing_offense": 102,
         "rushing_offense": 104,
         "passing_defense": 101,
         "rushing_defense": 102,
         "special_teams": 93,
         "discipline": 92
-      },
-      "overall": 99,
-      "national_rank": 6,
-      "rating_tier": "S"
+      }
     },
     {
       "id": "NCAA_DII_LACK",
@@ -3429,8 +4059,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: approved bottom seven and winless season records",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 0,
@@ -3438,16 +4068,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 51,
+        "rushing_offense": 53,
+        "passing_defense": 51,
+        "rushing_defense": 52,
+        "special_teams": 56,
+        "discipline": 55
+      },
+      "overall": 53,
+      "national_rank": 161,
+      "rating_tier": "E",
+      "balance_v1_rank": 159,
+      "balance_v1_stats": {
         "passing_offense": 52,
         "rushing_offense": 54,
         "passing_defense": 52,
         "rushing_defense": 53,
         "special_teams": 57,
         "discipline": 56
-      },
-      "overall": 54,
-      "national_rank": 159,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_LKER",
@@ -3477,8 +4116,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -3495,7 +4134,16 @@
       },
       "overall": 71,
       "national_rank": 118,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 118,
+      "balance_v1_stats": {
+        "passing_offense": 68,
+        "rushing_offense": 70,
+        "passing_defense": 74,
+        "rushing_defense": 75,
+        "special_teams": 70,
+        "discipline": 69
+      }
     },
     {
       "id": "NCAA_DII_LANE",
@@ -3525,8 +4173,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 1,
@@ -3534,16 +4182,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 55,
+        "rushing_offense": 57,
+        "passing_defense": 65,
+        "rushing_defense": 66,
+        "special_teams": 62,
+        "discipline": 61
+      },
+      "overall": 61,
+      "national_rank": 151,
+      "rating_tier": "E",
+      "balance_v1_rank": 153,
+      "balance_v1_stats": {
         "passing_offense": 51,
         "rushing_offense": 53,
         "passing_defense": 61,
         "rushing_defense": 62,
         "special_teams": 58,
         "discipline": 57
-      },
-      "overall": 57,
-      "national_rank": 153,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_LENR",
@@ -3573,8 +4230,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -3591,7 +4248,16 @@
       },
       "overall": 83,
       "national_rank": 63,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 63,
+      "balance_v1_stats": {
+        "passing_offense": 82,
+        "rushing_offense": 84,
+        "passing_defense": 86,
+        "rushing_defense": 87,
+        "special_teams": 80,
+        "discipline": 79
+      }
     },
     {
       "id": "NCAA_DII_LNMO",
@@ -3621,8 +4287,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 2,
@@ -3630,16 +4296,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 65,
+        "rushing_offense": 67,
+        "passing_defense": 62,
+        "rushing_defense": 63,
+        "special_teams": 64,
+        "discipline": 63
+      },
+      "overall": 64,
+      "national_rank": 142,
+      "rating_tier": "E",
+      "balance_v1_rank": 142,
+      "balance_v1_stats": {
         "passing_offense": 64,
         "rushing_offense": 66,
         "passing_defense": 61,
         "rushing_defense": 62,
         "special_teams": 63,
         "discipline": 62
-      },
-      "overall": 63,
-      "national_rank": 142,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_LNPA",
@@ -3669,8 +4344,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 1,
@@ -3678,16 +4353,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 61,
+        "rushing_offense": 63,
+        "passing_defense": 62,
+        "rushing_defense": 63,
+        "special_teams": 62,
+        "discipline": 61
+      },
+      "overall": 62,
+      "national_rank": 148,
+      "rating_tier": "E",
+      "balance_v1_rank": 148,
+      "balance_v1_stats": {
         "passing_offense": 59,
         "rushing_offense": 61,
         "passing_defense": 60,
         "rushing_defense": 61,
         "special_teams": 60,
         "discipline": 59
-      },
-      "overall": 60,
-      "national_rank": 148,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_LIV",
@@ -3717,8 +4401,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 3,
@@ -3726,16 +4410,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 69,
+        "rushing_offense": 71,
+        "passing_defense": 69,
+        "rushing_defense": 70,
+        "special_teams": 68,
+        "discipline": 67
+      },
+      "overall": 69,
+      "national_rank": 129,
+      "rating_tier": "D",
+      "balance_v1_rank": 129,
+      "balance_v1_stats": {
         "passing_offense": 68,
         "rushing_offense": 70,
         "passing_defense": 68,
         "rushing_defense": 69,
         "special_teams": 67,
         "discipline": 66
-      },
-      "overall": 68,
-      "national_rank": 129,
-      "rating_tier": "D"
+      }
     },
     {
       "id": "NCAA_DII_LHU",
@@ -3765,8 +4458,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -3783,7 +4476,16 @@
       },
       "overall": 80,
       "national_rank": 78,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 78,
+      "balance_v1_stats": {
+        "passing_offense": 81,
+        "rushing_offense": 83,
+        "passing_defense": 80,
+        "rushing_defense": 81,
+        "special_teams": 78,
+        "discipline": 77
+      }
     },
     {
       "id": "NCAA_DII_MHU",
@@ -3813,8 +4515,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -3831,7 +4533,16 @@
       },
       "overall": 79,
       "national_rank": 81,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 81,
+      "balance_v1_stats": {
+        "passing_offense": 75,
+        "rushing_offense": 77,
+        "passing_defense": 85,
+        "rushing_defense": 86,
+        "special_teams": 76,
+        "discipline": 75
+      }
     },
     {
       "id": "NCAA_DII_MCK",
@@ -3861,8 +4572,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 3,
@@ -3879,7 +4590,16 @@
       },
       "overall": 69,
       "national_rank": 127,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 127,
+      "balance_v1_stats": {
+        "passing_offense": 72,
+        "rushing_offense": 74,
+        "passing_defense": 66,
+        "rushing_defense": 67,
+        "special_teams": 68,
+        "discipline": 67
+      }
     },
     {
       "id": "NCAA_DII_MTU",
@@ -3909,8 +4629,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 11,
@@ -3918,16 +4638,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 96,
+        "rushing_offense": 98,
+        "passing_defense": 93,
+        "rushing_defense": 94,
+        "special_teams": 89,
+        "discipline": 88
+      },
+      "overall": 93,
+      "national_rank": 16,
+      "rating_tier": "A",
+      "balance_v1_rank": 15,
+      "balance_v1_stats": {
         "passing_offense": 98,
         "rushing_offense": 100,
         "passing_defense": 95,
         "rushing_defense": 96,
         "special_teams": 91,
         "discipline": 90
-      },
-      "overall": 95,
-      "national_rank": 15,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_MWSU",
@@ -3958,8 +4687,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 9,
@@ -3967,16 +4696,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 98,
+        "rushing_offense": 100,
+        "passing_defense": 89,
+        "rushing_defense": 90,
+        "special_teams": 88,
+        "discipline": 87
+      },
+      "overall": 92,
+      "national_rank": 19,
+      "rating_tier": "A",
+      "balance_v1_rank": 18,
+      "balance_v1_stats": {
         "passing_offense": 100,
         "rushing_offense": 102,
         "passing_defense": 91,
         "rushing_defense": 92,
         "special_teams": 90,
         "discipline": 89
-      },
-      "overall": 94,
-      "national_rank": 18,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_MILE",
@@ -4006,8 +4744,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -4024,7 +4762,16 @@
       },
       "overall": 71,
       "national_rank": 116,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 116,
+      "balance_v1_stats": {
+        "passing_offense": 71,
+        "rushing_offense": 73,
+        "passing_defense": 71,
+        "rushing_defense": 72,
+        "special_teams": 70,
+        "discipline": 69
+      }
     },
     {
       "id": "NCAA_DII_MILL",
@@ -4054,8 +4801,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 1,
@@ -4063,16 +4810,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 63,
+        "rushing_offense": 65,
+        "passing_defense": 62,
+        "rushing_defense": 63,
+        "special_teams": 63,
+        "discipline": 62
+      },
+      "overall": 63,
+      "national_rank": 147,
+      "rating_tier": "E",
+      "balance_v1_rank": 147,
+      "balance_v1_stats": {
         "passing_offense": 61,
         "rushing_offense": 63,
         "passing_defense": 60,
         "rushing_defense": 61,
         "special_teams": 61,
         "discipline": 60
-      },
-      "overall": 61,
-      "national_rank": 147,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_UMD",
@@ -4103,8 +4859,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 7,
@@ -4121,7 +4877,16 @@
       },
       "overall": 88,
       "national_rank": 39,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 39,
+      "balance_v1_stats": {
+        "passing_offense": 88,
+        "rushing_offense": 90,
+        "passing_defense": 90,
+        "rushing_defense": 91,
+        "special_teams": 85,
+        "discipline": 84
+      }
     },
     {
       "id": "NCAA_DII_MSUM",
@@ -4152,8 +4917,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 7,
@@ -4170,7 +4935,16 @@
       },
       "overall": 87,
       "national_rank": 45,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 45,
+      "balance_v1_stats": {
+        "passing_offense": 88,
+        "rushing_offense": 90,
+        "passing_defense": 88,
+        "rushing_defense": 89,
+        "special_teams": 84,
+        "discipline": 83
+      }
     },
     {
       "id": "NCAA_DII_MNST",
@@ -4201,8 +4975,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 9,
@@ -4210,16 +4984,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 94,
+        "rushing_offense": 96,
+        "passing_defense": 96,
+        "rushing_defense": 97,
+        "special_teams": 88,
+        "discipline": 87
+      },
+      "overall": 93,
+      "national_rank": 13,
+      "rating_tier": "A",
+      "balance_v1_rank": 12,
+      "balance_v1_stats": {
         "passing_offense": 97,
         "rushing_offense": 99,
         "passing_defense": 99,
         "rushing_defense": 100,
         "special_teams": 91,
         "discipline": 90
-      },
-      "overall": 96,
-      "national_rank": 12,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_MINS",
@@ -4250,8 +5033,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -4268,7 +5051,16 @@
       },
       "overall": 77,
       "national_rank": 89,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 89,
+      "balance_v1_stats": {
+        "passing_offense": 81,
+        "rushing_offense": 83,
+        "passing_defense": 75,
+        "rushing_defense": 76,
+        "special_teams": 74,
+        "discipline": 73
+      }
     },
     {
       "id": "NCAA_DII_MST",
@@ -4298,8 +5090,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 2,
@@ -4316,7 +5108,16 @@
       },
       "overall": 68,
       "national_rank": 132,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 132,
+      "balance_v1_stats": {
+        "passing_offense": 70,
+        "rushing_offense": 72,
+        "passing_defense": 66,
+        "rushing_defense": 67,
+        "special_teams": 67,
+        "discipline": 66
+      }
     },
     {
       "id": "NCAA_DII_MSSU",
@@ -4347,8 +5148,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -4356,16 +5157,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 73,
+        "rushing_offense": 75,
+        "passing_defense": 77,
+        "rushing_defense": 78,
+        "special_teams": 74,
+        "discipline": 73
+      },
+      "overall": 75,
+      "national_rank": 98,
+      "rating_tier": "C",
+      "balance_v1_rank": 98,
+      "balance_v1_stats": {
         "passing_offense": 74,
         "rushing_offense": 76,
         "passing_defense": 78,
         "rushing_defense": 79,
         "special_teams": 75,
         "discipline": 74
-      },
-      "overall": 76,
-      "national_rank": 98,
-      "rating_tier": "C"
+      }
     },
     {
       "id": "NCAA_DII_MOWE",
@@ -4396,8 +5206,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 3,
@@ -4414,7 +5224,16 @@
       },
       "overall": 71,
       "national_rank": 117,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 117,
+      "balance_v1_stats": {
+        "passing_offense": 75,
+        "rushing_offense": 77,
+        "passing_defense": 67,
+        "rushing_defense": 68,
+        "special_teams": 70,
+        "discipline": 69
+      }
     },
     {
       "id": "NCAA_DII_MRHO",
@@ -4444,8 +5263,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 3,
@@ -4453,16 +5272,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 71,
+        "rushing_offense": 73,
+        "passing_defense": 70,
+        "rushing_defense": 71,
+        "special_teams": 68,
+        "discipline": 67
+      },
+      "overall": 70,
+      "national_rank": 124,
+      "rating_tier": "D",
+      "balance_v1_rank": 124,
+      "balance_v1_stats": {
         "passing_offense": 70,
         "rushing_offense": 72,
         "passing_defense": 69,
         "rushing_defense": 70,
         "special_teams": 67,
         "discipline": 66
-      },
-      "overall": 69,
-      "national_rank": 124,
-      "rating_tier": "D"
+      }
     },
     {
       "id": "NCAA_DII_NEBK",
@@ -4493,8 +5321,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 2,
@@ -4511,7 +5339,16 @@
       },
       "overall": 68,
       "national_rank": 130,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 130,
+      "balance_v1_stats": {
+        "passing_offense": 66,
+        "rushing_offense": 68,
+        "passing_defense": 70,
+        "rushing_defense": 71,
+        "special_teams": 67,
+        "discipline": 66
+      }
     },
     {
       "id": "NCAA_DII_NMHU",
@@ -4542,8 +5379,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -4560,7 +5397,16 @@
       },
       "overall": 70,
       "national_rank": 120,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 120,
+      "balance_v1_stats": {
+        "passing_offense": 76,
+        "rushing_offense": 78,
+        "passing_defense": 63,
+        "rushing_defense": 64,
+        "special_teams": 70,
+        "discipline": 69
+      }
     },
     {
       "id": "NCAA_DII_NBRY",
@@ -4590,8 +5436,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 10,
@@ -4599,16 +5445,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 91,
+        "rushing_offense": 93,
+        "passing_defense": 94,
+        "rushing_defense": 95,
+        "special_teams": 87,
+        "discipline": 86
+      },
+      "overall": 91,
+      "national_rank": 26,
+      "rating_tier": "A",
+      "balance_v1_rank": 25,
+      "balance_v1_stats": {
         "passing_offense": 92,
         "rushing_offense": 94,
         "passing_defense": 95,
         "rushing_defense": 96,
         "special_teams": 88,
         "discipline": 87
-      },
-      "overall": 92,
-      "national_rank": 25,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_NGU",
@@ -4639,8 +5494,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -4657,7 +5512,16 @@
       },
       "overall": 88,
       "national_rank": 40,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 40,
+      "balance_v1_stats": {
+        "passing_offense": 89,
+        "rushing_offense": 91,
+        "passing_defense": 90,
+        "rushing_defense": 91,
+        "special_teams": 84,
+        "discipline": 83
+      }
     },
     {
       "id": "NCAA_DII_NESU",
@@ -4688,8 +5552,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -4706,7 +5570,16 @@
       },
       "overall": 87,
       "national_rank": 41,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 41,
+      "balance_v1_stats": {
+        "passing_offense": 89,
+        "rushing_offense": 91,
+        "passing_defense": 88,
+        "rushing_defense": 89,
+        "special_teams": 83,
+        "discipline": 82
+      }
     },
     {
       "id": "NCAA_DII_NMI",
@@ -4737,8 +5610,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 2,
@@ -4746,16 +5619,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 63,
+        "rushing_offense": 65,
+        "passing_defense": 62,
+        "rushing_defense": 63,
+        "special_teams": 66,
+        "discipline": 65
+      },
+      "overall": 64,
+      "national_rank": 143,
+      "rating_tier": "E",
+      "balance_v1_rank": 143,
+      "balance_v1_stats": {
         "passing_offense": 62,
         "rushing_offense": 64,
         "passing_defense": 61,
         "rushing_defense": 62,
         "special_teams": 65,
         "discipline": 64
-      },
-      "overall": 63,
-      "national_rank": 143,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_NSU",
@@ -4786,8 +5668,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -4804,7 +5686,16 @@
       },
       "overall": 90,
       "national_rank": 29,
-      "rating_tier": "A"
+      "rating_tier": "A",
+      "balance_v1_rank": 29,
+      "balance_v1_stats": {
+        "passing_offense": 90,
+        "rushing_offense": 92,
+        "passing_defense": 92,
+        "rushing_defense": 93,
+        "special_teams": 87,
+        "discipline": 86
+      }
     },
     {
       "id": "NCAA_DII_MWMO",
@@ -4835,8 +5726,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 10,
@@ -4844,16 +5735,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 99,
+        "rushing_offense": 101,
+        "passing_defense": 100,
+        "rushing_defense": 101,
+        "special_teams": 91,
+        "discipline": 90
+      },
+      "overall": 97,
+      "national_rank": 5,
+      "rating_tier": "S",
+      "balance_v1_rank": 4,
+      "balance_v1_stats": {
         "passing_offense": 102,
         "rushing_offense": 104,
         "passing_defense": 103,
         "rushing_defense": 104,
         "special_teams": 94,
         "discipline": 93
-      },
-      "overall": 100,
-      "national_rank": 4,
-      "rating_tier": "S"
+      }
     },
     {
       "id": "NCAA_DII_NWOK",
@@ -4884,8 +5784,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: approved bottom seven and winless season records",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 0,
@@ -4901,8 +5801,17 @@
         "discipline": 58
       },
       "overall": 58,
-      "national_rank": 152,
-      "rating_tier": "E"
+      "national_rank": 156,
+      "rating_tier": "E",
+      "balance_v1_rank": 152,
+      "balance_v1_stats": {
+        "passing_offense": 60,
+        "rushing_offense": 62,
+        "passing_defense": 54,
+        "rushing_defense": 55,
+        "special_teams": 59,
+        "discipline": 58
+      }
     },
     {
       "id": "NCAA_DII_NWD",
@@ -4932,8 +5841,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 11,
@@ -4941,16 +5850,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 94,
+        "rushing_offense": 96,
+        "passing_defense": 96,
+        "rushing_defense": 97,
+        "special_teams": 88,
+        "discipline": 87
+      },
+      "overall": 93,
+      "national_rank": 12,
+      "rating_tier": "A",
+      "balance_v1_rank": 11,
+      "balance_v1_stats": {
         "passing_offense": 97,
         "rushing_offense": 99,
         "passing_defense": 99,
         "rushing_defense": 100,
         "special_teams": 91,
         "discipline": 90
-      },
-      "overall": 96,
-      "national_rank": 11,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_OHDU",
@@ -4980,8 +5898,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -4998,7 +5916,16 @@
       },
       "overall": 75,
       "national_rank": 99,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 99,
+      "balance_v1_stats": {
+        "passing_offense": 76,
+        "rushing_offense": 78,
+        "passing_defense": 75,
+        "rushing_defense": 76,
+        "special_teams": 73,
+        "discipline": 72
+      }
     },
     {
       "id": "NCAA_DII_OKBU",
@@ -5029,8 +5956,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -5047,7 +5974,16 @@
       },
       "overall": 72,
       "national_rank": 111,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 111,
+      "balance_v1_stats": {
+        "passing_offense": 73,
+        "rushing_offense": 75,
+        "passing_defense": 71,
+        "rushing_defense": 72,
+        "special_teams": 71,
+        "discipline": 70
+      }
     },
     {
       "id": "NCAA_DII_OBU",
@@ -5078,8 +6014,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 9,
@@ -5087,16 +6023,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 93,
+        "rushing_offense": 95,
+        "passing_defense": 92,
+        "rushing_defense": 93,
+        "special_teams": 87,
+        "discipline": 86
+      },
+      "overall": 91,
+      "national_rank": 23,
+      "rating_tier": "A",
+      "balance_v1_rank": 22,
+      "balance_v1_stats": {
         "passing_offense": 95,
         "rushing_offense": 97,
         "passing_defense": 94,
         "rushing_defense": 95,
         "special_teams": 89,
         "discipline": 88
-      },
-      "overall": 93,
-      "national_rank": 22,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_PACE",
@@ -5126,8 +6071,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -5144,7 +6089,16 @@
       },
       "overall": 82,
       "national_rank": 66,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 66,
+      "balance_v1_stats": {
+        "passing_offense": 82,
+        "rushing_offense": 84,
+        "passing_defense": 84,
+        "rushing_defense": 85,
+        "special_teams": 79,
+        "discipline": 78
+      }
     },
     {
       "id": "NCAA_DII_PTSU",
@@ -5175,8 +6129,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -5193,7 +6147,16 @@
       },
       "overall": 76,
       "national_rank": 95,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 95,
+      "balance_v1_stats": {
+        "passing_offense": 77,
+        "rushing_offense": 79,
+        "passing_defense": 76,
+        "rushing_defense": 77,
+        "special_teams": 74,
+        "discipline": 73
+      }
     },
     {
       "id": "NCAA_DII_POST",
@@ -5223,8 +6186,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: approved bottom seven and winless season records",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 0,
@@ -5232,16 +6195,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 52,
+        "rushing_offense": 54,
+        "passing_defense": 54,
+        "rushing_defense": 55,
+        "special_teams": 55,
+        "discipline": 54
+      },
+      "overall": 54,
+      "national_rank": 160,
+      "rating_tier": "E",
+      "balance_v1_rank": 158,
+      "balance_v1_stats": {
         "passing_offense": 53,
         "rushing_offense": 55,
         "passing_defense": 55,
         "rushing_defense": 56,
         "special_teams": 56,
         "discipline": 55
-      },
-      "overall": 55,
-      "national_rank": 158,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_QUI",
@@ -5271,8 +6243,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 3,
@@ -5289,7 +6261,16 @@
       },
       "overall": 69,
       "national_rank": 128,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 128,
+      "balance_v1_stats": {
+        "passing_offense": 74,
+        "rushing_offense": 76,
+        "passing_defense": 64,
+        "rushing_defense": 65,
+        "special_teams": 68,
+        "discipline": 67
+      }
     },
     {
       "id": "NCAA_DII_RSVT",
@@ -5319,8 +6300,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -5337,7 +6318,16 @@
       },
       "overall": 77,
       "national_rank": 92,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 92,
+      "balance_v1_stats": {
+        "passing_offense": 81,
+        "rushing_offense": 83,
+        "passing_defense": 73,
+        "rushing_defense": 74,
+        "special_teams": 76,
+        "discipline": 75
+      }
     },
     {
       "id": "NCAA_DII_SVSU",
@@ -5368,8 +6358,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -5386,7 +6376,16 @@
       },
       "overall": 86,
       "national_rank": 48,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 48,
+      "balance_v1_stats": {
+        "passing_offense": 88,
+        "rushing_offense": 90,
+        "passing_defense": 86,
+        "rushing_defense": 87,
+        "special_teams": 83,
+        "discipline": 82
+      }
     },
     {
       "id": "NCAA_DII_SANS",
@@ -5416,8 +6415,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 1,
@@ -5425,16 +6424,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 58,
+        "rushing_offense": 60,
+        "passing_defense": 59,
+        "rushing_defense": 60,
+        "special_teams": 62,
+        "discipline": 61
+      },
+      "overall": 60,
+      "national_rank": 154,
+      "rating_tier": "E",
+      "balance_v1_rank": 157,
+      "balance_v1_stats": {
         "passing_offense": 53,
         "rushing_offense": 55,
         "passing_defense": 54,
         "rushing_defense": 55,
         "special_teams": 57,
         "discipline": 56
-      },
-      "overall": 55,
-      "national_rank": 157,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_SAV",
@@ -5465,8 +6473,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 2,
@@ -5474,16 +6482,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 63,
+        "rushing_offense": 65,
+        "passing_defense": 62,
+        "rushing_defense": 63,
+        "special_teams": 63,
+        "discipline": 62
+      },
+      "overall": 63,
+      "national_rank": 145,
+      "rating_tier": "E",
+      "balance_v1_rank": 145,
+      "balance_v1_stats": {
         "passing_offense": 62,
         "rushing_offense": 64,
         "passing_defense": 61,
         "rushing_defense": 62,
         "special_teams": 62,
         "discipline": 61
-      },
-      "overall": 62,
-      "national_rank": 145,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_SEHI",
@@ -5513,8 +6530,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -5531,7 +6548,16 @@
       },
       "overall": 72,
       "national_rank": 113,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 113,
+      "balance_v1_stats": {
+        "passing_offense": 70,
+        "rushing_offense": 72,
+        "passing_defense": 74,
+        "rushing_defense": 75,
+        "special_teams": 71,
+        "discipline": 70
+      }
     },
     {
       "id": "NCAA_DII_SHAW",
@@ -5561,8 +6587,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -5579,7 +6605,16 @@
       },
       "overall": 69,
       "national_rank": 125,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 125,
+      "balance_v1_stats": {
+        "passing_offense": 71,
+        "rushing_offense": 73,
+        "passing_defense": 66,
+        "rushing_defense": 67,
+        "special_teams": 69,
+        "discipline": 68
+      }
     },
     {
       "id": "NCAA_DII_SHEP",
@@ -5609,8 +6644,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -5618,16 +6653,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 90,
+        "rushing_offense": 92,
+        "passing_defense": 93,
+        "rushing_defense": 94,
+        "special_teams": 86,
+        "discipline": 85
+      },
+      "overall": 90,
+      "national_rank": 28,
+      "rating_tier": "A",
+      "balance_v1_rank": 27,
+      "balance_v1_stats": {
         "passing_offense": 91,
         "rushing_offense": 93,
         "passing_defense": 94,
         "rushing_defense": 95,
         "special_teams": 87,
         "discipline": 86
-      },
-      "overall": 91,
-      "national_rank": 27,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_SHIP",
@@ -5657,8 +6701,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -5675,7 +6719,16 @@
       },
       "overall": 74,
       "national_rank": 105,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 105,
+      "balance_v1_stats": {
+        "passing_offense": 75,
+        "rushing_offense": 77,
+        "passing_defense": 74,
+        "rushing_defense": 75,
+        "special_teams": 72,
+        "discipline": 71
+      }
     },
     {
       "id": "NCAA_DII_SHOU",
@@ -5705,8 +6758,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 3,
@@ -5723,7 +6776,16 @@
       },
       "overall": 70,
       "national_rank": 122,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 122,
+      "balance_v1_stats": {
+        "passing_offense": 69,
+        "rushing_offense": 71,
+        "passing_defense": 72,
+        "rushing_defense": 73,
+        "special_teams": 68,
+        "discipline": 67
+      }
     },
     {
       "id": "NCAA_DII_SFU",
@@ -5753,8 +6815,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 7,
@@ -5771,7 +6833,16 @@
       },
       "overall": 85,
       "national_rank": 53,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 53,
+      "balance_v1_stats": {
+        "passing_offense": 86,
+        "rushing_offense": 88,
+        "passing_defense": 86,
+        "rushing_defense": 87,
+        "special_teams": 82,
+        "discipline": 81
+      }
     },
     {
       "id": "NCAA_DII_SRU",
@@ -5801,8 +6872,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: approved national ranking and team-specific attributes",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 14,
@@ -5810,16 +6881,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 100,
+        "rushing_offense": 101,
+        "passing_defense": 97,
+        "rushing_defense": 98,
+        "special_teams": 95,
+        "discipline": 97
+      },
+      "overall": 98,
+      "national_rank": 3,
+      "rating_tier": "S",
+      "balance_v1_rank": 3,
+      "balance_v1_stats": {
         "passing_offense": 108,
         "rushing_offense": 110,
         "passing_defense": 100,
         "rushing_defense": 101,
         "special_teams": 94,
         "discipline": 93
-      },
-      "overall": 101,
-      "national_rank": 3,
-      "rating_tier": "S"
+      }
     },
     {
       "id": "NCAA_DII_SDMT",
@@ -5850,8 +6930,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -5859,16 +6939,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 77,
+        "rushing_offense": 79,
+        "passing_defense": 78,
+        "rushing_defense": 79,
+        "special_teams": 75,
+        "discipline": 74
+      },
+      "overall": 77,
+      "national_rank": 88,
+      "rating_tier": "C",
+      "balance_v1_rank": 88,
+      "balance_v1_stats": {
         "passing_offense": 78,
         "rushing_offense": 80,
         "passing_defense": 79,
         "rushing_defense": 80,
         "special_teams": 76,
         "discipline": 75
-      },
-      "overall": 78,
-      "national_rank": 88,
-      "rating_tier": "C"
+      }
     },
     {
       "id": "NCAA_DII_SEOK",
@@ -5899,8 +6988,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -5917,7 +7006,16 @@
       },
       "overall": 88,
       "national_rank": 36,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 36,
+      "balance_v1_stats": {
+        "passing_offense": 87,
+        "rushing_offense": 89,
+        "passing_defense": 91,
+        "rushing_defense": 92,
+        "special_teams": 85,
+        "discipline": 84
+      }
     },
     {
       "id": "NCAA_DII_SAR",
@@ -5948,8 +7046,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 3,
@@ -5966,7 +7064,16 @@
       },
       "overall": 70,
       "national_rank": 119,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 119,
+      "balance_v1_stats": {
+        "passing_offense": 71,
+        "rushing_offense": 73,
+        "passing_defense": 69,
+        "rushing_defense": 70,
+        "special_teams": 69,
+        "discipline": 68
+      }
     },
     {
       "id": "NCAA_DII_SCTS",
@@ -5997,8 +7104,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -6015,7 +7122,16 @@
       },
       "overall": 72,
       "national_rank": 110,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 110,
+      "balance_v1_stats": {
+        "passing_offense": 72,
+        "rushing_offense": 74,
+        "passing_defense": 74,
+        "rushing_defense": 75,
+        "special_teams": 69,
+        "discipline": 68
+      }
     },
     {
       "id": "NCAA_DII_SNU",
@@ -6046,8 +7162,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 3,
@@ -6055,16 +7171,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 70,
+        "rushing_offense": 72,
+        "passing_defense": 64,
+        "rushing_defense": 65,
+        "special_teams": 69,
+        "discipline": 68
+      },
+      "overall": 68,
+      "national_rank": 134,
+      "rating_tier": "D",
+      "balance_v1_rank": 134,
+      "balance_v1_stats": {
         "passing_offense": 69,
         "rushing_offense": 71,
         "passing_defense": 63,
         "rushing_defense": 64,
         "special_teams": 68,
         "discipline": 67
-      },
-      "overall": 67,
-      "national_rank": 134,
-      "rating_tier": "D"
+      }
     },
     {
       "id": "NCAA_DII_SWBU",
@@ -6095,8 +7220,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -6113,7 +7238,16 @@
       },
       "overall": 79,
       "national_rank": 80,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 80,
+      "balance_v1_stats": {
+        "passing_offense": 84,
+        "rushing_offense": 86,
+        "passing_defense": 76,
+        "rushing_defense": 77,
+        "special_teams": 76,
+        "discipline": 75
+      }
     },
     {
       "id": "NCAA_DII_SWMS",
@@ -6144,8 +7278,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 1,
@@ -6153,16 +7287,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 59,
+        "rushing_offense": 61,
+        "passing_defense": 62,
+        "rushing_defense": 63,
+        "special_teams": 64,
+        "discipline": 63
+      },
+      "overall": 62,
+      "national_rank": 150,
+      "rating_tier": "E",
+      "balance_v1_rank": 151,
+      "balance_v1_stats": {
         "passing_offense": 55,
         "rushing_offense": 57,
         "passing_defense": 58,
         "rushing_defense": 59,
         "special_teams": 60,
         "discipline": 59
-      },
-      "overall": 58,
-      "national_rank": 151,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_SOSU",
@@ -6193,8 +7336,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -6211,7 +7354,16 @@
       },
       "overall": 86,
       "national_rank": 51,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 51,
+      "balance_v1_stats": {
+        "passing_offense": 86,
+        "rushing_offense": 88,
+        "passing_defense": 88,
+        "rushing_defense": 89,
+        "special_teams": 83,
+        "discipline": 82
+      }
     },
     {
       "id": "NCAA_DII_SRST",
@@ -6242,8 +7394,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 2,
@@ -6251,16 +7403,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 67,
+        "rushing_offense": 69,
+        "passing_defense": 56,
+        "rushing_defense": 57,
+        "special_teams": 65,
+        "discipline": 64
+      },
+      "overall": 63,
+      "national_rank": 146,
+      "rating_tier": "E",
+      "balance_v1_rank": 146,
+      "balance_v1_stats": {
         "passing_offense": 65,
         "rushing_offense": 67,
         "passing_defense": 54,
         "rushing_defense": 55,
         "special_teams": 63,
         "discipline": 62
-      },
-      "overall": 61,
-      "national_rank": 146,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_TAMK",
@@ -6291,8 +7452,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -6309,7 +7470,16 @@
       },
       "overall": 83,
       "national_rank": 59,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 59,
+      "balance_v1_stats": {
+        "passing_offense": 88,
+        "rushing_offense": 90,
+        "passing_defense": 80,
+        "rushing_defense": 81,
+        "special_teams": 80,
+        "discipline": 79
+      }
     },
     {
       "id": "NCAA_DII_TMOR",
@@ -6339,8 +7509,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 3,
@@ -6357,7 +7527,16 @@
       },
       "overall": 67,
       "national_rank": 137,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 137,
+      "balance_v1_stats": {
+        "passing_offense": 63,
+        "rushing_offense": 65,
+        "passing_defense": 70,
+        "rushing_defense": 71,
+        "special_teams": 67,
+        "discipline": 66
+      }
     },
     {
       "id": "NCAA_DII_TIFF",
@@ -6387,8 +7566,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -6405,7 +7584,16 @@
       },
       "overall": 82,
       "national_rank": 64,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 64,
+      "balance_v1_stats": {
+        "passing_offense": 81,
+        "rushing_offense": 83,
+        "passing_defense": 85,
+        "rushing_defense": 86,
+        "special_teams": 79,
+        "discipline": 78
+      }
     },
     {
       "id": "NCAA_DII_TRST",
@@ -6436,8 +7624,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 7,
@@ -6445,16 +7633,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 85,
+        "rushing_offense": 87,
+        "passing_defense": 86,
+        "rushing_defense": 87,
+        "special_teams": 80,
+        "discipline": 79
+      },
+      "overall": 84,
+      "national_rank": 56,
+      "rating_tier": "C",
+      "balance_v1_rank": 56,
+      "balance_v1_stats": {
         "passing_offense": 86,
         "rushing_offense": 88,
         "passing_defense": 87,
         "rushing_defense": 88,
         "special_teams": 81,
         "discipline": 80
-      },
-      "overall": 85,
-      "national_rank": 56,
-      "rating_tier": "B"
+      }
     },
     {
       "id": "NCAA_DII_TUSC",
@@ -6484,8 +7681,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -6493,16 +7690,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 72,
+        "rushing_offense": 74,
+        "passing_defense": 75,
+        "rushing_defense": 76,
+        "special_teams": 71,
+        "discipline": 70
+      },
+      "overall": 73,
+      "national_rank": 106,
+      "rating_tier": "D",
+      "balance_v1_rank": 106,
+      "balance_v1_stats": {
         "passing_offense": 73,
         "rushing_offense": 75,
         "passing_defense": 76,
         "rushing_defense": 77,
         "special_teams": 72,
         "discipline": 71
-      },
-      "overall": 74,
-      "national_rank": 106,
-      "rating_tier": "C"
+      }
     },
     {
       "id": "NCAA_DII_TUSK",
@@ -6532,8 +7738,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -6541,16 +7747,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 69,
+        "rushing_offense": 71,
+        "passing_defense": 73,
+        "rushing_defense": 74,
+        "special_teams": 70,
+        "discipline": 69
+      },
+      "overall": 71,
+      "national_rank": 114,
+      "rating_tier": "D",
+      "balance_v1_rank": 114,
+      "balance_v1_stats": {
         "passing_offense": 70,
         "rushing_offense": 72,
         "passing_defense": 74,
         "rushing_defense": 75,
         "special_teams": 71,
         "discipline": 70
-      },
-      "overall": 72,
-      "national_rank": 114,
-      "rating_tier": "D"
+      }
     },
     {
       "id": "NCAA_DII_UNCP",
@@ -6580,8 +7795,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: approved national ranking and team-specific attributes",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 12,
@@ -6589,16 +7804,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 107,
+        "rushing_offense": 100,
+        "passing_defense": 88,
+        "rushing_defense": 89,
+        "special_teams": 99,
+        "discipline": 99
+      },
+      "overall": 97,
+      "national_rank": 4,
+      "rating_tier": "S",
+      "balance_v1_rank": 28,
+      "balance_v1_stats": {
         "passing_offense": 93,
         "rushing_offense": 95,
         "passing_defense": 92,
         "rushing_defense": 93,
         "special_teams": 87,
         "discipline": 86
-      },
-      "overall": 91,
-      "national_rank": 28,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_UTPB",
@@ -6629,8 +7853,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -6647,7 +7871,16 @@
       },
       "overall": 85,
       "national_rank": 55,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 55,
+      "balance_v1_stats": {
+        "passing_offense": 87,
+        "rushing_offense": 89,
+        "passing_defense": 85,
+        "rushing_defense": 86,
+        "special_teams": 82,
+        "discipline": 81
+      }
     },
     {
       "id": "NCAA_DII_UVAW",
@@ -6677,8 +7910,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 2,
@@ -6686,16 +7919,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 67,
+        "rushing_offense": 69,
+        "passing_defense": 64,
+        "rushing_defense": 65,
+        "special_teams": 66,
+        "discipline": 65
+      },
+      "overall": 66,
+      "national_rank": 138,
+      "rating_tier": "E",
+      "balance_v1_rank": 138,
+      "balance_v1_stats": {
         "passing_offense": 66,
         "rushing_offense": 68,
         "passing_defense": 63,
         "rushing_defense": 64,
         "special_teams": 65,
         "discipline": 64
-      },
-      "overall": 65,
-      "national_rank": 138,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_MARY",
@@ -6726,8 +7968,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 3,
@@ -6744,7 +7986,16 @@
       },
       "overall": 70,
       "national_rank": 123,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 123,
+      "balance_v1_stats": {
+        "passing_offense": 69,
+        "rushing_offense": 71,
+        "passing_defense": 71,
+        "rushing_defense": 72,
+        "special_teams": 69,
+        "discipline": 68
+      }
     },
     {
       "id": "NCAA_DII_UIU",
@@ -6774,8 +8025,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -6792,7 +8043,16 @@
       },
       "overall": 81,
       "national_rank": 72,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 72,
+      "balance_v1_stats": {
+        "passing_offense": 83,
+        "rushing_offense": 85,
+        "passing_defense": 81,
+        "rushing_defense": 82,
+        "special_teams": 78,
+        "discipline": 77
+      }
     },
     {
       "id": "NCAA_DII_VALD",
@@ -6823,8 +8083,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 9,
@@ -6832,16 +8092,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 99,
+        "rushing_offense": 101,
+        "passing_defense": 95,
+        "rushing_defense": 96,
+        "special_teams": 90,
+        "discipline": 89
+      },
+      "overall": 95,
+      "national_rank": 8,
+      "rating_tier": "S",
+      "balance_v1_rank": 7,
+      "balance_v1_stats": {
         "passing_offense": 102,
         "rushing_offense": 104,
         "passing_defense": 98,
         "rushing_defense": 99,
         "special_teams": 93,
         "discipline": 92
-      },
-      "overall": 98,
-      "national_rank": 7,
-      "rating_tier": "S"
+      }
     },
     {
       "id": "NCAA_DII_VSU",
@@ -6872,8 +8141,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 7,
@@ -6890,7 +8159,16 @@
       },
       "overall": 86,
       "national_rank": 49,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 49,
+      "balance_v1_stats": {
+        "passing_offense": 90,
+        "rushing_offense": 92,
+        "passing_defense": 85,
+        "rushing_defense": 86,
+        "special_teams": 82,
+        "discipline": 81
+      }
     },
     {
       "id": "NCAA_DII_VUU",
@@ -6920,8 +8198,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 10,
@@ -6929,16 +8207,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 93,
+        "rushing_offense": 95,
+        "passing_defense": 97,
+        "rushing_defense": 98,
+        "special_teams": 88,
+        "discipline": 87
+      },
+      "overall": 93,
+      "national_rank": 15,
+      "rating_tier": "A",
+      "balance_v1_rank": 14,
+      "balance_v1_stats": {
         "passing_offense": 95,
         "rushing_offense": 97,
         "passing_defense": 99,
         "rushing_defense": 100,
         "special_teams": 90,
         "discipline": 89
-      },
-      "overall": 95,
-      "national_rank": 14,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_WLSH",
@@ -6968,8 +8255,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -6986,7 +8273,16 @@
       },
       "overall": 81,
       "national_rank": 73,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 73,
+      "balance_v1_stats": {
+        "passing_offense": 80,
+        "rushing_offense": 82,
+        "passing_defense": 84,
+        "rushing_defense": 85,
+        "special_teams": 78,
+        "discipline": 77
+      }
     },
     {
       "id": "NCAA_DII_WSBN",
@@ -7016,8 +8312,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -7034,7 +8330,16 @@
       },
       "overall": 88,
       "national_rank": 35,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 35,
+      "balance_v1_stats": {
+        "passing_offense": 89,
+        "rushing_offense": 91,
+        "passing_defense": 89,
+        "rushing_defense": 90,
+        "special_teams": 85,
+        "discipline": 84
+      }
     },
     {
       "id": "NCAA_DII_WSMI",
@@ -7065,8 +8370,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: approved bottom seven and winless season records",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 0,
@@ -7074,16 +8379,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 54,
+        "rushing_offense": 56,
+        "passing_defense": 52,
+        "rushing_defense": 53,
+        "special_teams": 61,
+        "discipline": 60
+      },
+      "overall": 56,
+      "national_rank": 158,
+      "rating_tier": "E",
+      "balance_v1_rank": 160,
+      "balance_v1_stats": {
         "passing_offense": 52,
         "rushing_offense": 54,
         "passing_defense": 50,
         "rushing_defense": 51,
         "special_teams": 59,
         "discipline": 58
-      },
-      "overall": 54,
-      "national_rank": 160,
-      "rating_tier": "E"
+      }
     },
     {
       "id": "NCAA_DII_WSNE",
@@ -7114,8 +8428,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -7123,16 +8437,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 92,
+        "rushing_offense": 94,
+        "passing_defense": 93,
+        "rushing_defense": 94,
+        "special_teams": 87,
+        "discipline": 86
+      },
+      "overall": 91,
+      "national_rank": 24,
+      "rating_tier": "A",
+      "balance_v1_rank": 23,
+      "balance_v1_stats": {
         "passing_offense": 93,
         "rushing_offense": 95,
         "passing_defense": 94,
         "rushing_defense": 95,
         "special_teams": 88,
         "discipline": 87
-      },
-      "overall": 92,
-      "national_rank": 23,
-      "rating_tier": "A"
+      }
     },
     {
       "id": "NCAA_DII_UWA",
@@ -7162,8 +8485,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -7180,7 +8503,16 @@
       },
       "overall": 83,
       "national_rank": 61,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 61,
+      "balance_v1_stats": {
+        "passing_offense": 82,
+        "rushing_offense": 84,
+        "passing_defense": 85,
+        "rushing_defense": 86,
+        "special_teams": 81,
+        "discipline": 80
+      }
     },
     {
       "id": "NCAA_DII_WCHT",
@@ -7210,8 +8542,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -7228,7 +8560,16 @@
       },
       "overall": 80,
       "national_rank": 76,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 76,
+      "balance_v1_stats": {
+        "passing_offense": 79,
+        "rushing_offense": 81,
+        "passing_defense": 83,
+        "rushing_defense": 84,
+        "special_teams": 77,
+        "discipline": 76
+      }
     },
     {
       "id": "NCAA_DII_WLU",
@@ -7258,8 +8599,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 8,
@@ -7276,7 +8617,16 @@
       },
       "overall": 87,
       "national_rank": 42,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 42,
+      "balance_v1_stats": {
+        "passing_offense": 91,
+        "rushing_offense": 93,
+        "passing_defense": 85,
+        "rushing_defense": 86,
+        "special_teams": 84,
+        "discipline": 83
+      }
     },
     {
       "id": "NCAA_DII_WTAM",
@@ -7306,8 +8656,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 4,
@@ -7324,7 +8674,16 @@
       },
       "overall": 75,
       "national_rank": 102,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 102,
+      "balance_v1_stats": {
+        "passing_offense": 78,
+        "rushing_offense": 80,
+        "passing_defense": 73,
+        "rushing_defense": 74,
+        "special_teams": 73,
+        "discipline": 72
+      }
     },
     {
       "id": "NCAA_DII_WVSU",
@@ -7355,8 +8714,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -7364,16 +8723,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 80,
+        "rushing_offense": 82,
+        "passing_defense": 74,
+        "rushing_defense": 75,
+        "special_teams": 73,
+        "discipline": 72
+      },
+      "overall": 76,
+      "national_rank": 93,
+      "rating_tier": "C",
+      "balance_v1_rank": 93,
+      "balance_v1_stats": {
         "passing_offense": 81,
         "rushing_offense": 83,
         "passing_defense": 75,
         "rushing_defense": 76,
         "special_teams": 74,
         "discipline": 73
-      },
-      "overall": 77,
-      "national_rank": 93,
-      "rating_tier": "C"
+      }
     },
     {
       "id": "NCAA_DII_WVWC",
@@ -7404,8 +8772,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -7422,7 +8790,16 @@
       },
       "overall": 75,
       "national_rank": 101,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 101,
+      "balance_v1_stats": {
+        "passing_offense": 75,
+        "rushing_offense": 77,
+        "passing_defense": 76,
+        "rushing_defense": 77,
+        "special_teams": 73,
+        "discipline": 72
+      }
     },
     {
       "id": "NCAA_DII_WCOL",
@@ -7453,8 +8830,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 10,
@@ -7462,16 +8839,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 97,
+        "rushing_offense": 99,
+        "passing_defense": 96,
+        "rushing_defense": 97,
+        "special_teams": 88,
+        "discipline": 87
+      },
+      "overall": 94,
+      "national_rank": 9,
+      "rating_tier": "A",
+      "balance_v1_rank": 8,
+      "balance_v1_stats": {
         "passing_offense": 101,
         "rushing_offense": 103,
         "passing_defense": 100,
         "rushing_defense": 101,
         "special_teams": 92,
         "discipline": 91
-      },
-      "overall": 98,
-      "national_rank": 8,
-      "rating_tier": "S"
+      }
     },
     {
       "id": "NCAA_DII_WNMU",
@@ -7502,8 +8888,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 3,
@@ -7520,7 +8906,16 @@
       },
       "overall": 67,
       "national_rank": 136,
-      "rating_tier": "D"
+      "rating_tier": "D",
+      "balance_v1_rank": 136,
+      "balance_v1_stats": {
+        "passing_offense": 73,
+        "rushing_offense": 75,
+        "passing_defense": 59,
+        "rushing_defense": 60,
+        "special_teams": 68,
+        "discipline": 67
+      }
     },
     {
       "id": "NCAA_DII_WORU",
@@ -7551,8 +8946,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 7,
@@ -7569,7 +8964,16 @@
       },
       "overall": 89,
       "national_rank": 33,
-      "rating_tier": "B"
+      "rating_tier": "B",
+      "balance_v1_rank": 33,
+      "balance_v1_stats": {
+        "passing_offense": 95,
+        "rushing_offense": 97,
+        "passing_defense": 86,
+        "rushing_defense": 87,
+        "special_teams": 85,
+        "discipline": 84
+      }
     },
     {
       "id": "NCAA_DII_WHLG",
@@ -7599,8 +9003,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -7617,7 +9021,16 @@
       },
       "overall": 76,
       "national_rank": 94,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 94,
+      "balance_v1_stats": {
+        "passing_offense": 77,
+        "rushing_offense": 79,
+        "passing_defense": 76,
+        "rushing_defense": 77,
+        "special_teams": 74,
+        "discipline": 73
+      }
     },
     {
       "id": "NCAA_DII_WJC",
@@ -7647,8 +9060,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 7,
@@ -7665,7 +9078,16 @@
       },
       "overall": 83,
       "national_rank": 62,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 62,
+      "balance_v1_stats": {
+        "passing_offense": 84,
+        "rushing_offense": 86,
+        "passing_defense": 83,
+        "rushing_defense": 84,
+        "special_teams": 81,
+        "discipline": 80
+      }
     },
     {
       "id": "NCAA_DII_WINU",
@@ -7695,8 +9117,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 6,
@@ -7713,7 +9135,16 @@
       },
       "overall": 81,
       "national_rank": 69,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 69,
+      "balance_v1_stats": {
+        "passing_offense": 81,
+        "rushing_offense": 83,
+        "passing_defense": 83,
+        "rushing_defense": 84,
+        "special_teams": 78,
+        "discipline": 77
+      }
     },
     {
       "id": "NCAA_DII_WNST",
@@ -7744,8 +9175,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 5,
@@ -7762,7 +9193,16 @@
       },
       "overall": 82,
       "national_rank": 68,
-      "rating_tier": "C"
+      "rating_tier": "C",
+      "balance_v1_rank": 68,
+      "balance_v1_stats": {
+        "passing_offense": 80,
+        "rushing_offense": 82,
+        "passing_defense": 86,
+        "rushing_defense": 87,
+        "special_teams": 79,
+        "discipline": 78
+      }
     },
     {
       "id": "NCAA_DII_WSSU",
@@ -7793,8 +9233,8 @@
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "DII_V1",
-      "rating_basis": "ESPN standings and estimated conference strength",
+      "rating_version": "DII_V2",
+      "rating_basis": "DII Balance V2: ESPN standings, estimated conference strength and relative V1 team performance",
       "default_ruleset": "NCAA",
       "season_record": {
         "wins": 2,
@@ -7802,16 +9242,25 @@
         "ties": 0
       },
       "stats": {
+        "passing_offense": 60,
+        "rushing_offense": 62,
+        "passing_defense": 69,
+        "rushing_defense": 70,
+        "special_teams": 65,
+        "discipline": 64
+      },
+      "overall": 65,
+      "national_rank": 141,
+      "rating_tier": "E",
+      "balance_v1_rank": 141,
+      "balance_v1_stats": {
         "passing_offense": 59,
         "rushing_offense": 61,
         "passing_defense": 68,
         "rushing_defense": 69,
         "special_teams": 64,
         "discipline": 63
-      },
-      "overall": 64,
-      "national_rank": 141,
-      "rating_tier": "E"
+      }
     }
   ]
 }
