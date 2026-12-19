@@ -1,0 +1,67 @@
+name: Check IFA Logos
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check-logos:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Pillow
+        run: pip install pillow
+
+      - name: Create logo sheet
+        run: |
+          python3 <<'PY'
+          from PIL import Image, ImageDraw
+          from pathlib import Path
+          import json
+
+          data = json.loads(
+              Path("teams/north_america/ifa.json").read_text()
+          )
+
+          teams = data["teams"]
+          sheet = Image.new("RGB", (900, 1560), "white")
+          draw = ImageDraw.Draw(sheet)
+
+          for i, team in enumerate(teams):
+              x = (i % 5) * 180
+              y = (i // 5) * 300
+
+              url = team["logo"]
+              path = url.split("/main/", 1)[-1]
+
+              draw.text(
+                  (x + 10, y + 5),
+                  team["code"],
+                  fill="black"
+              )
+
+              try:
+                  img = Image.open(path).convert("RGBA")
+                  img.thumbnail((160, 230))
+
+                  sheet.paste(
+                      img,
+                      (x + (180-img.width)//2, y + 30),
+                      img
+                  )
+              except Exception:
+                  draw.text(
+                      (x + 10, y + 80),
+                      "Missing image",
+                      fill="red"
+                  )
+
+          sheet.save("ifa-logo-sheet.png")
+          PY
+
+      - name: Upload logo sheet
+        uses: actions/upload-artifact@v4
+        with:
+          name: IFA-Logo-Sheet
+          path: ifa-logo-sheet.png
