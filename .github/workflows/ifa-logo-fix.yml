@@ -1,0 +1,95 @@
+name: Fix IFA Team Logos
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix-logos:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Correct IFA logos
+        run: |
+          python3 <<'PY'
+          import json
+          from pathlib import Path
+
+          path = Path("teams/north_america/ifa.json")
+          data = json.loads(path.read_text())
+          teams = data["teams"]
+
+          assert len(teams) == 25
+
+          mapping = {
+              "DAP": "FWD",
+              "FWD": "GER",
+              "GER": "SAS",
+              "SAS": "HUA",
+              "HUA": "TBT",
+              "TBT": "CHR",
+              "CHR": "DPI",
+              "DPI": "GUT",
+              "GUT": "CAS",
+              "CAS": "LVK",
+              "LVK": "DAP"
+          }
+
+          if data.get("logo_fix_version") == "IFA_V2":
+              print("Logos already corrected.")
+              raise SystemExit(0)
+
+          original = {
+              t["code"]: {
+                  "logo": t["logo"],
+                  "logo_source": t.get("logo_source")
+              }
+              for t in teams
+          }
+
+          assert set(mapping) == set(mapping.values())
+          assert set(mapping).issubset(original)
+
+          for team in teams:
+              code = team["code"]
+
+              if code in mapping:
+                  source = original[mapping[code]]
+                  team["logo"] = source["logo"]
+
+                  if source["logo_source"] is not None:
+                      team["logo_source"] = source["logo_source"]
+
+                  print("Corrected:", team["name"])
+
+          data["logo_fix_version"] = "IFA_V2"
+
+          path.write_text(
+              json.dumps(
+                  data,
+                  indent=2,
+                  ensure_ascii=False
+              ) + "\n"
+          )
+
+          print("Successfully corrected 11 logos.")
+          print("All 25 teams preserved.")
+          PY
+
+      - name: Commit corrections
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add teams/north_america/ifa.json
+
+          if git diff --cached --quiet; then
+            echo "No changes needed."
+          else
+            git commit -m "Correct IFA team logo assignments"
+            git push
+          fi
