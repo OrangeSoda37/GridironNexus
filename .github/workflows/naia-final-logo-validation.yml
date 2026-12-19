@@ -1,0 +1,162 @@
+name: NAIA Final Logo Validation
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  validate-logos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download original logo report
+        uses: actions/download-artifact@v4
+        with:
+          name: naia-logo-report
+          path: naia-source
+          run-id: 50544250547
+          github-token: ${{ github.token }}
+
+      - name: Install dependencies
+        run: pip install requests pillow cairosvg
+
+      - name: Validate and prepare NAIA logos
+        run: |
+          python3 <<'PYTHON'
+          OVERRIDE_JSON = '{"schema": 1, "league": "NAIA", "season": 2026, "status": "logo candidates visually identified; validate downloads before registration", "logos": {"Baker Wildcats": "https://www.bakeru.edu/sites/default/files/styles/horizontal_5_3_md/public/2026-07/Bums-landingpage-276x903.jpg?h=8a93eda7&itok=kInAe-rq", "Bethel Wildcats": "https://a.espncdn.com/combiner/i?img=%2Fi%2Fteamlogos%2Fncaa%2F500%2F2064.png", "Briar Cliff Chargers": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/bcuchargers.com/images/2024/4/5/Bolt___Chargers_-_blue-01.png?anchor=topcenter&height=168&mode=crop&quality=80&width=300", "Concordia University-Nebraska Bulldogs": "https://www.mascotdb.com/sites/default/files/logos/40226-2.jpg", "Dakota Wesleyan Tigers": "https://605sports.com/uploads/c963d0d3c369c23bbd560fcd6c9ae635_li10.jpg", "Hastings Broncos": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/2668/files/2025/11/11-6-2025-hastings-college-athletics-logo-jpg.jpg", "Madonna Crusaders": "https://www.madonna.edu/_resources/images/madonnacrusaderslogo.jpg", "Mayville State Comets": "https://mayvillestate.edu/files/5516/5765/9267/Alternate_Comet_Mayville_State_-_07-2022_no_text_white_outline_transparent.png", "Missouri Valley Vikings": "https://static.wixstatic.com/media/7383ad_8b34c5d7df8d4295a1c4500a249bf146~mv2.png/v1/fill/w_1500%2Ch_1500%2Cal_c/Missouri%20Valley%20College.png", "Morningside Mustangs": "https://www.cune.edu/application/files/7816/5513/8421/Morningside_Mustangs_Logo_CMYK_1x1.png", "Mount Marty Lancers": "https://givecampus.s3-accelerate.amazonaws.com/uploads/tiered_campaigns/header_logo/80569/Lancer_Head_no_outline.png", "Mount Mercy Mustangs": "https://static.wixstatic.com/media/b68723_29b7ff2f2430468185a9be6618dd3bd3~mv2.png/v1/fill/w_1500%2Ch_1500%2Cal_c/Mount%20Mercy.png", "Ottawa Braves": "https://cdn.shopify.com/s/files/1/0023/7787/5568/collections/894.jpg?v=1636559005", "Ottawa University Arizona Spirit": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fouaz.sidearmsports.com%2Fimages%2F2020%2F3%2F12%2FLogo.jpg", "Peru State Bobcats": "https://static.hudl.com/users/temp/20653764_9fc3c25120194c6c9d91e3601149b29d.jpg", "Pikeville Bears": "https://static.wixstatic.com/media/b68723_9f69cfe46f11464383ac35f75827d56c~mv2.png/v1/fill/w_1000%2Ch_1000%2Cal_c/Pikeville.png", "Point Skyhawks": "https://pbs.twimg.com/profile_images/623159770158120960/kpJ44dIX.jpg", "Rio Grande RedStorm": "https://cdn.shopify.com/s/files/1/0023/7787/5568/collections/738.jpg?v=1639924327", "Rocky Mountain Battlin\' Bears": "https://ewscripps.brightspotcdn.com/dims4/default/e85bf74/2147483647/strip/true/crop/1080x1080%2B420%2B0/resize/600x600%21/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2F98%2F08%2Ffd583d444c9480cb45bd172f9247%2Frocky-mountain-college-logo.jpg", "Saint Francis (IN) Cougars": "https://saintfranciscampusstore.com/cdn/shop/products/coug.png?v=1762203548", "Saint Mary Spires": "https://next-stmary-edu.cdn.technolutions.net/www/images/Spiro_Wordmark_RGB_reduced.png", "Saint Mary-of-the-Woods Pomeroys": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fsmwcpomeroys.com%2Fimages%2F2025%2F10%2F31%2FUntitled_design_-_2025-10-31T174708.422.png", "Saint Xavier Cougars": "https://www.mascotdb.com/sites/default/files/logos/40361.jpg", "Southeastern Fire": "https://thesunconference.com/images/2025/7/19/seu2.png", "Southwestern Moundbuilders": "https://app.streamlineathletes.com/assets/programs/860/southwestern-college_logo.png", "Texas Steers": "https://fbschedules.com/wp-content/uploads/2023/04/texas-college-steers-logo.png", "Texas Wesleyan Rams": "https://txwes.edu/media/Rams_logo_resized_v2.png", "Union Commonwealth Bulldogs": "https://lirp.cdn-website.com/62fe7d2a/dms3rep/multi/opt/bulldog-2Blogo-1920w-640w.png", "Warner Royals": "https://cache.bsnsports.com/comp/sls/get/43/2564?f=jpg&sid=2564&ts=1691509152", "Webber International Warriors": "https://thesunconference.com/images/2025/7/19/WIULogo.png"}, "fallbacks": {"Madonna Crusaders": ["https://mucrusaders.com/images/header_crusaders.png"], "Southwestern Moundbuilders": ["https://www.buildersports.com/d/LOGOS/SCcolor.jpg"], "Warner Royals": ["https://thesunconference.com/images/2025/7/19/wu.png"], "Mount Marty Lancers": ["https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/mtmarty.sidearmsports.com/images/responsive_2023/svgs/logo_main.svg"], "Peru State Bobcats": ["https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/pscbobcats.com/images/responsive_2022/svgs/main-logo.svg"], "Pikeville Bears": ["https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/pikeville.sidearmsports.com/images/responsive_2021/nav_main.svg"]}}'
+          import io, json, os, hashlib, re
+          from pathlib import Path
+          from collections import defaultdict
+          from concurrent.futures import ThreadPoolExecutor
+          import requests
+          import cairosvg
+          from PIL import Image, ImageDraw, ImageFont, ImageOps
+
+          out = Path('naia-validation')
+          out.mkdir(exist_ok=True)
+          (out/'logos').mkdir(exist_ok=True)
+          report = json.loads(Path('naia-source/naia_logos.json').read_text())
+          assert report['league'] == 'NAIA' and report['season'] == 2026
+          teams = report['teams']
+          assert len(teams) == 96 and len({t['slug'] for t in teams}) == 96
+          assert len({t['name'] for t in teams}) == 96
+          OVERRIDES = json.loads(OVERRIDE_JSON)
+          assert set(OVERRIDES['logos']).issubset({t['name'] for t in teams})
+          headers = {'User-Agent': 'Mozilla/5.0 (compatible; GridironNexus logo validation)'}
+
+
+          def read_image(data):
+              if len(data) > 20_000_000:
+                  raise ValueError('image too large')
+              if b'<svg' in data[:4096].lower():
+                  data = cairosvg.svg2png(bytestring=data, output_width=500, output_height=500)
+              with Image.open(io.BytesIO(data)) as image:
+                  image.load()
+                  if min(image.size) < 40:
+                      raise ValueError('image too small')
+                  image = image.convert('RGBA')
+                  transparent = image.getchannel('A').getextrema()[0] < 255
+                  image.thumbnail((600, 600), Image.Resampling.LANCZOS)
+                  return image, transparent
+
+
+          def validate(team):
+              name, slug = team['name'], team['slug']
+              assert re.fullmatch(r'[a-z0-9_]+', slug), slug
+              candidates = []
+              local = Path('assets/logos/naia')
+              for ext in ('.png', '.webp', '.jpg', '.jpeg', '.svg'):
+                  path = local / (slug + ext)
+                  if path.is_file():
+                      candidates.append((str(path), 'GitHub local', True))
+              for url in [team.get('logo'), OVERRIDES['logos'].get(name), *OVERRIDES.get('fallbacks', {}).get(name, [])]:
+                  if url and url not in [c[0] for c in candidates]:
+                      candidates.append((url, team.get('logo_source') if url == team.get('logo') else 'Second search', False))
+              errors = []
+              good = []
+              for url, source, is_local in candidates:
+                  try:
+                      if is_local:
+                          data = Path(url).read_bytes()
+                      else:
+                          with requests.get(url, headers=headers, timeout=(8, 20), stream=True) as response:
+                              response.raise_for_status()
+                              data = response.raw.read(20_000_001, decode_content=True)
+                      image, transparent = read_image(data)
+                      good.append((is_local, transparent, image, url, source))
+                  except Exception as exc:
+                      errors.append(f'{url}: {str(exc)[:160]}')
+              result = dict(team)
+              result.update({'logo': '', 'logo_source': '', 'status': 'missing', 'errors': errors})
+              if good:
+                  # Manual uploads take precedence, then actual alpha transparency.
+                  is_local, transparent, image, url, source = max(good, key=lambda x: (x[0], x[1]))
+                  path = out / 'logos' / (slug + '.png')
+                  image.save(path)
+                  result.update({'logo': url, 'logo_source': source, 'artifact_path': 'logos/' + slug + '.png', 'transparent': transparent, 'sha256': hashlib.sha256(path.read_bytes()).hexdigest(), 'status': 'visual_review'})
+              return result
+
+          with ThreadPoolExecutor(max_workers=8) as pool:
+              results = list(pool.map(validate, teams))
+
+          hashes = defaultdict(list)
+          for t in results:
+              if t.get('sha256'):
+                  hashes[t['sha256']].append(t)
+          for members in hashes.values():
+              if len(members) > 1:
+                  for t in members:
+                      t['status'] = 'duplicate_review'
+
+          found = [t for t in results if t['logo']]
+          missing = [t for t in results if not t['logo']]
+          duplicates = [t for t in found if t['status'] == 'duplicate_review']
+          transparent = sum(t['transparent'] for t in found)
+          (out/'naia_validated.json').write_text(json.dumps({'schema':1,'league':'NAIA','season':2026,'teams':results}, indent=2, ensure_ascii=False)+'\n')
+          lines = ['# NAIA final logo validation', '', f'- Teams: {len(results)}', f'- Working images: {len(found)}', f'- Missing: {len(missing)}', f'- Transparent: {transparent}', f'- Nontransparent: {len(found)-transparent}', f'- Duplicate review: {len(duplicates)}', '', '## Missing logos', '']
+          for t in missing:
+              lines.append(f"- {t['name']} — upload as `{t['slug']}.png`")
+          lines += ['', '## Duplicate image review', '']
+          for t in duplicates:
+              lines.append(f"- {t['name']}")
+          lines += ['', '## All teams', '']
+          for t in results:
+              lines.append(f"- {t['name']} — {t['status']} — {t.get('logo_source') or 'none'}")
+          summary = '\n'.join(lines)+'\n'
+          (out/'report.md').write_text(summary)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+              f.write(summary)
+          print(summary)
+
+          # Contact sheets: 24 teams per page, with their saved images.
+          font = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 14)
+          import textwrap
+          for start in range(0, len(results), 24):
+              batch = results[start:start+24]
+              sheet = Image.new('RGB', (880, 6*176), '#e7e7e7')
+              draw = ImageDraw.Draw(sheet)
+              for i,t in enumerate(batch):
+                  x,y = (i%4)*220,(i//4)*176
+                  draw.rectangle((x+5,y+5,x+215,y+171),fill='#ffffff',outline='#a0a0a0')
+                  if t['logo']:
+                      with Image.open(out/t['artifact_path']) as im:
+                          im = ImageOps.contain(im.convert('RGBA'),(160,112))
+                          sheet.paste(im,(x+(220-im.width)//2,y+9+(112-im.height)//2),im)
+                  else:
+                      draw.text((x+72,y+55),'MISSING',fill='#a00000',font=font)
+                  label = '\n'.join(textwrap.wrap(t['name'],25))
+                  draw.multiline_text((x+11,y+124),label,fill='#111111',font=font,spacing=2)
+              sheet.save(out/f'contact-sheet-{start//24+1}.png')
+          PYTHON
+
+      - name: Upload validation report and logos
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: naia-validated-logos
+          path: naia-validation/
+          if-no-files-found: error
