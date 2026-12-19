@@ -3920,42 +3920,47 @@
       "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`"
     },
     "fen": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "HFL_FEN_2022",
-        "ELF_FEN_2025"
+        "ELF_FEN_2025",
+        "AFL_AT_FEN_2027"
       ],
-      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`\nFehérvár Enthroners (ELF, 2025) — `!stats ELF_FEN_2025`"
+      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`\nFehérvár Enthroners (ELF, 2025) — `!stats ELF_FEN_2025`\nFehérvár Enthroners (AFL_AT, 2027) — `!stats AFL_AT_FEN_2027`"
     },
     "fehérvár enthroners": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "HFL_FEN_2022",
-        "ELF_FEN_2025"
+        "ELF_FEN_2025",
+        "AFL_AT_FEN_2027"
       ],
-      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`\nFehérvár Enthroners (ELF, 2025) — `!stats ELF_FEN_2025`"
+      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`\nFehérvár Enthroners (ELF, 2025) — `!stats ELF_FEN_2025`\nFehérvár Enthroners (AFL_AT, 2027) — `!stats AFL_AT_FEN_2027`"
     },
     "fehérvár_enthroners": {
-      "count": 1,
-      "keys": [
-        "HFL_FEN_2022"
-      ],
-      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`"
-    },
-    "fehervar enthroners": {
       "count": 2,
       "keys": [
         "HFL_FEN_2022",
-        "ELF_FEN_2025"
+        "AFL_AT_FEN_2027"
       ],
-      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`\nFehérvár Enthroners (ELF, 2025) — `!stats ELF_FEN_2025`"
+      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`\nFehérvár Enthroners (AFL_AT, 2027) — `!stats AFL_AT_FEN_2027`"
+    },
+    "fehervar enthroners": {
+      "count": 3,
+      "keys": [
+        "HFL_FEN_2022",
+        "ELF_FEN_2025",
+        "AFL_AT_FEN_2027"
+      ],
+      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`\nFehérvár Enthroners (ELF, 2025) — `!stats ELF_FEN_2025`\nFehérvár Enthroners (AFL_AT, 2027) — `!stats AFL_AT_FEN_2027`"
     },
     "fehervar_enthroners": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "HFL_FEN_2022"
+        "HFL_FEN_2022",
+        "AFL_AT_FEN_2027"
       ],
-      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`"
+      "choices": "Fehérvár Enthroners (HFL, 2022) — `!stats HFL_FEN_2022`\nFehérvár Enthroners (AFL_AT, 2027) — `!stats AFL_AT_FEN_2027`"
     },
     "enthroners": {
       "count": 2,
@@ -10835,12 +10840,13 @@
       "choices": "Raiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`"
     },
     "raiders tirol": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "ELF_RAI_2025",
-        "EFA_RAI_2026"
+        "EFA_RAI_2026",
+        "AFL_AT_SRT_2026"
       ],
-      "choices": "Raiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`\nRaiders Tirol (EFA, 2026) — `!stats EFA_RAI_2026`"
+      "choices": "Raiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`\nRaiders Tirol (EFA, 2026) — `!stats EFA_RAI_2026`\nSwarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
     },
     "elf_vik": {
       "count": 1,
@@ -10872,12 +10878,13 @@
       "choices": "Vienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`"
     },
     "vienna vikings": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "ELF_VIK_2025",
-        "AFLE_VIK_2026"
+        "AFLE_VIK_2026",
+        "AFL_AT_AVV_2027"
       ],
-      "choices": "Vienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`\nVienna Vikings (AFLE, 2026) — `!stats AFLE_VIK_2026`"
+      "choices": "Vienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`\nVienna Vikings (AFLE, 2026) — `!stats AFLE_VIK_2026`\nAFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
     },
     "vik": {
       "count": 2,
@@ -63433,6 +63440,986 @@
       ],
       "count": 1,
       "choices": "Biberach Beavers (GFL2, 2026) — `!stats GFL2_BIB_2026`"
+    },
+    "afl_at_grg_2027": {
+      "keys": [
+        "AFL_AT_GRG_2027"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`"
+    },
+    "afl_at grg 2027": {
+      "keys": [
+        "AFL_AT_GRG_2027"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`"
+    },
+    "afl austria grg 2027": {
+      "keys": [
+        "AFL_AT_GRG_2027"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`"
+    },
+    "graz giants 2027": {
+      "keys": [
+        "AFL_AT_GRG_2027"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`"
+    },
+    "grg 2027": {
+      "keys": [
+        "AFL_AT_GRG_2027"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`"
+    },
+    "graz_giants_2027": {
+      "keys": [
+        "AFL_AT_GRG_2027"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`"
+    },
+    "afl_at_grg": {
+      "keys": [
+        "AFL_AT_GRG_2027"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`"
+    },
+    "graz giants": {
+      "keys": [
+        "AFL_AT_GRG_2027"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`"
+    },
+    "graz_giants": {
+      "keys": [
+        "AFL_AT_GRG_2027"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`"
+    },
+    "grg": {
+      "keys": [
+        "AFL_AT_GRG_2027"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`"
+    },
+    "afl austria grg": {
+      "keys": [
+        "AFL_AT_GRG_2027"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`"
+    },
+    "afl_at grg": {
+      "keys": [
+        "AFL_AT_GRG_2027"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`"
+    },
+    "afl_at_ddr_2027": {
+      "keys": [
+        "AFL_AT_DDR_2027"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2027) — `!stats AFL_AT_DDR_2027`"
+    },
+    "afl_at ddr 2027": {
+      "keys": [
+        "AFL_AT_DDR_2027"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2027) — `!stats AFL_AT_DDR_2027`"
+    },
+    "afl austria ddr 2027": {
+      "keys": [
+        "AFL_AT_DDR_2027"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2027) — `!stats AFL_AT_DDR_2027`"
+    },
+    "danube dragons 2027": {
+      "keys": [
+        "AFL_AT_DDR_2027"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2027) — `!stats AFL_AT_DDR_2027`"
+    },
+    "ddr 2027": {
+      "keys": [
+        "AFL_AT_DDR_2027"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2027) — `!stats AFL_AT_DDR_2027`"
+    },
+    "danube_dragons_2027": {
+      "keys": [
+        "AFL_AT_DDR_2027"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2027) — `!stats AFL_AT_DDR_2027`"
+    },
+    "afl_at_ddr": {
+      "keys": [
+        "AFL_AT_DDR_2027"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2027) — `!stats AFL_AT_DDR_2027`"
+    },
+    "danube dragons": {
+      "keys": [
+        "AFL_AT_DDR_2027"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2027) — `!stats AFL_AT_DDR_2027`"
+    },
+    "danube_dragons": {
+      "keys": [
+        "AFL_AT_DDR_2027"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2027) — `!stats AFL_AT_DDR_2027`"
+    },
+    "ddr": {
+      "keys": [
+        "AFL_AT_DDR_2027"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2027) — `!stats AFL_AT_DDR_2027`"
+    },
+    "afl austria ddr": {
+      "keys": [
+        "AFL_AT_DDR_2027"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2027) — `!stats AFL_AT_DDR_2027`"
+    },
+    "afl_at ddr": {
+      "keys": [
+        "AFL_AT_DDR_2027"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2027) — `!stats AFL_AT_DDR_2027`"
+    },
+    "afl_at_pbp_2027": {
+      "keys": [
+        "AFL_AT_PBP_2027"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2027) — `!stats AFL_AT_PBP_2027`"
+    },
+    "afl_at pbp 2027": {
+      "keys": [
+        "AFL_AT_PBP_2027"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2027) — `!stats AFL_AT_PBP_2027`"
+    },
+    "afl austria pbp 2027": {
+      "keys": [
+        "AFL_AT_PBP_2027"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2027) — `!stats AFL_AT_PBP_2027`"
+    },
+    "prague black panthers 2027": {
+      "keys": [
+        "AFL_AT_PBP_2027"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2027) — `!stats AFL_AT_PBP_2027`"
+    },
+    "pbp 2027": {
+      "keys": [
+        "AFL_AT_PBP_2027"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2027) — `!stats AFL_AT_PBP_2027`"
+    },
+    "prague_black_panthers_2027": {
+      "keys": [
+        "AFL_AT_PBP_2027"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2027) — `!stats AFL_AT_PBP_2027`"
+    },
+    "afl_at_pbp": {
+      "keys": [
+        "AFL_AT_PBP_2027"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2027) — `!stats AFL_AT_PBP_2027`"
+    },
+    "prague black panthers": {
+      "keys": [
+        "AFL_AT_PBP_2027"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2027) — `!stats AFL_AT_PBP_2027`"
+    },
+    "prague_black_panthers": {
+      "keys": [
+        "AFL_AT_PBP_2027"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2027) — `!stats AFL_AT_PBP_2027`"
+    },
+    "pbp": {
+      "keys": [
+        "AFL_AT_PBP_2027"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2027) — `!stats AFL_AT_PBP_2027`"
+    },
+    "afl austria pbp": {
+      "keys": [
+        "AFL_AT_PBP_2027"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2027) — `!stats AFL_AT_PBP_2027`"
+    },
+    "afl_at pbp": {
+      "keys": [
+        "AFL_AT_PBP_2027"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2027) — `!stats AFL_AT_PBP_2027`"
+    },
+    "afl_at_avv_2027": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "afl_at avv 2027": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "afl austria avv 2027": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "afc vienna vikings (domestic) 2027": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "avv 2027": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "afc_vienna_vikings_(domestic)_2027": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "afl_at_avv": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "afc vienna vikings (domestic)": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "afc_vienna_vikings_(domestic)": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "avv": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "afc vienna vikings": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "vienna vikings domestic": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "vienna vikings afl": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "vienna vikings b": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "vikings afl": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "afl austria avv": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "afl_at avv": {
+      "keys": [
+        "AFL_AT_AVV_2027"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`"
+    },
+    "afl_at_vkn_2027": {
+      "keys": [
+        "AFL_AT_VKN_2027"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2027) — `!stats AFL_AT_VKN_2027`"
+    },
+    "afl_at vkn 2027": {
+      "keys": [
+        "AFL_AT_VKN_2027"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2027) — `!stats AFL_AT_VKN_2027`"
+    },
+    "afl austria vkn 2027": {
+      "keys": [
+        "AFL_AT_VKN_2027"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2027) — `!stats AFL_AT_VKN_2027`"
+    },
+    "vienna knights 2027": {
+      "keys": [
+        "AFL_AT_VKN_2027"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2027) — `!stats AFL_AT_VKN_2027`"
+    },
+    "vkn 2027": {
+      "keys": [
+        "AFL_AT_VKN_2027"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2027) — `!stats AFL_AT_VKN_2027`"
+    },
+    "vienna_knights_2027": {
+      "keys": [
+        "AFL_AT_VKN_2027"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2027) — `!stats AFL_AT_VKN_2027`"
+    },
+    "afl_at_vkn": {
+      "keys": [
+        "AFL_AT_VKN_2027"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2027) — `!stats AFL_AT_VKN_2027`"
+    },
+    "vienna knights": {
+      "keys": [
+        "AFL_AT_VKN_2027"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2027) — `!stats AFL_AT_VKN_2027`"
+    },
+    "vienna_knights": {
+      "keys": [
+        "AFL_AT_VKN_2027"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2027) — `!stats AFL_AT_VKN_2027`"
+    },
+    "vkn": {
+      "keys": [
+        "AFL_AT_VKN_2027"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2027) — `!stats AFL_AT_VKN_2027`"
+    },
+    "speedfit vienna knights": {
+      "keys": [
+        "AFL_AT_VKN_2027"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2027) — `!stats AFL_AT_VKN_2027`"
+    },
+    "asc vienna knights": {
+      "keys": [
+        "AFL_AT_VKN_2027"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2027) — `!stats AFL_AT_VKN_2027`"
+    },
+    "afl austria vkn": {
+      "keys": [
+        "AFL_AT_VKN_2027"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2027) — `!stats AFL_AT_VKN_2027`"
+    },
+    "afl_at vkn": {
+      "keys": [
+        "AFL_AT_VKN_2027"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2027) — `!stats AFL_AT_VKN_2027`"
+    },
+    "afl_at_fen_2027": {
+      "keys": [
+        "AFL_AT_FEN_2027"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (AFL_AT, 2027) — `!stats AFL_AT_FEN_2027`"
+    },
+    "afl_at fen 2027": {
+      "keys": [
+        "AFL_AT_FEN_2027"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (AFL_AT, 2027) — `!stats AFL_AT_FEN_2027`"
+    },
+    "afl austria fen 2027": {
+      "keys": [
+        "AFL_AT_FEN_2027"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (AFL_AT, 2027) — `!stats AFL_AT_FEN_2027`"
+    },
+    "fehérvár enthroners 2027": {
+      "keys": [
+        "AFL_AT_FEN_2027"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (AFL_AT, 2027) — `!stats AFL_AT_FEN_2027`"
+    },
+    "fen 2027": {
+      "keys": [
+        "AFL_AT_FEN_2027"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (AFL_AT, 2027) — `!stats AFL_AT_FEN_2027`"
+    },
+    "fehérvár_enthroners_2027": {
+      "keys": [
+        "AFL_AT_FEN_2027"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (AFL_AT, 2027) — `!stats AFL_AT_FEN_2027`"
+    },
+    "afl_at_fen": {
+      "keys": [
+        "AFL_AT_FEN_2027"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (AFL_AT, 2027) — `!stats AFL_AT_FEN_2027`"
+    },
+    "afl austria fen": {
+      "keys": [
+        "AFL_AT_FEN_2027"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (AFL_AT, 2027) — `!stats AFL_AT_FEN_2027`"
+    },
+    "afl_at fen": {
+      "keys": [
+        "AFL_AT_FEN_2027"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (AFL_AT, 2027) — `!stats AFL_AT_FEN_2027`"
+    },
+    "afl_at_grg_2026": {
+      "keys": [
+        "AFL_AT_GRG_2026"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2026) — `!stats AFL_AT_GRG_2026`"
+    },
+    "afl_at grg 2026": {
+      "keys": [
+        "AFL_AT_GRG_2026"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2026) — `!stats AFL_AT_GRG_2026`"
+    },
+    "afl austria grg 2026": {
+      "keys": [
+        "AFL_AT_GRG_2026"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2026) — `!stats AFL_AT_GRG_2026`"
+    },
+    "graz giants 2026": {
+      "keys": [
+        "AFL_AT_GRG_2026"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2026) — `!stats AFL_AT_GRG_2026`"
+    },
+    "grg 2026": {
+      "keys": [
+        "AFL_AT_GRG_2026"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2026) — `!stats AFL_AT_GRG_2026`"
+    },
+    "graz_giants_2026": {
+      "keys": [
+        "AFL_AT_GRG_2026"
+      ],
+      "count": 1,
+      "choices": "Graz Giants (AFL_AT, 2026) — `!stats AFL_AT_GRG_2026`"
+    },
+    "afl_at_ddr_2026": {
+      "keys": [
+        "AFL_AT_DDR_2026"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2026) — `!stats AFL_AT_DDR_2026`"
+    },
+    "afl_at ddr 2026": {
+      "keys": [
+        "AFL_AT_DDR_2026"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2026) — `!stats AFL_AT_DDR_2026`"
+    },
+    "afl austria ddr 2026": {
+      "keys": [
+        "AFL_AT_DDR_2026"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2026) — `!stats AFL_AT_DDR_2026`"
+    },
+    "danube dragons 2026": {
+      "keys": [
+        "AFL_AT_DDR_2026"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2026) — `!stats AFL_AT_DDR_2026`"
+    },
+    "ddr 2026": {
+      "keys": [
+        "AFL_AT_DDR_2026"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2026) — `!stats AFL_AT_DDR_2026`"
+    },
+    "danube_dragons_2026": {
+      "keys": [
+        "AFL_AT_DDR_2026"
+      ],
+      "count": 1,
+      "choices": "Danube Dragons (AFL_AT, 2026) — `!stats AFL_AT_DDR_2026`"
+    },
+    "afl_at_pbp_2026": {
+      "keys": [
+        "AFL_AT_PBP_2026"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2026) — `!stats AFL_AT_PBP_2026`"
+    },
+    "afl_at pbp 2026": {
+      "keys": [
+        "AFL_AT_PBP_2026"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2026) — `!stats AFL_AT_PBP_2026`"
+    },
+    "afl austria pbp 2026": {
+      "keys": [
+        "AFL_AT_PBP_2026"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2026) — `!stats AFL_AT_PBP_2026`"
+    },
+    "prague black panthers 2026": {
+      "keys": [
+        "AFL_AT_PBP_2026"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2026) — `!stats AFL_AT_PBP_2026`"
+    },
+    "pbp 2026": {
+      "keys": [
+        "AFL_AT_PBP_2026"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2026) — `!stats AFL_AT_PBP_2026`"
+    },
+    "prague_black_panthers_2026": {
+      "keys": [
+        "AFL_AT_PBP_2026"
+      ],
+      "count": 1,
+      "choices": "Prague Black Panthers (AFL_AT, 2026) — `!stats AFL_AT_PBP_2026`"
+    },
+    "afl_at_avv_2026": {
+      "keys": [
+        "AFL_AT_AVV_2026"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_AVV_2026`"
+    },
+    "afl_at avv 2026": {
+      "keys": [
+        "AFL_AT_AVV_2026"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_AVV_2026`"
+    },
+    "afl austria avv 2026": {
+      "keys": [
+        "AFL_AT_AVV_2026"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_AVV_2026`"
+    },
+    "afc vienna vikings (domestic) 2026": {
+      "keys": [
+        "AFL_AT_AVV_2026"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_AVV_2026`"
+    },
+    "avv 2026": {
+      "keys": [
+        "AFL_AT_AVV_2026"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_AVV_2026`"
+    },
+    "afc_vienna_vikings_(domestic)_2026": {
+      "keys": [
+        "AFL_AT_AVV_2026"
+      ],
+      "count": 1,
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_AVV_2026`"
+    },
+    "afl_at_vkn_2026": {
+      "keys": [
+        "AFL_AT_VKN_2026"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2026) — `!stats AFL_AT_VKN_2026`"
+    },
+    "afl_at vkn 2026": {
+      "keys": [
+        "AFL_AT_VKN_2026"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2026) — `!stats AFL_AT_VKN_2026`"
+    },
+    "afl austria vkn 2026": {
+      "keys": [
+        "AFL_AT_VKN_2026"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2026) — `!stats AFL_AT_VKN_2026`"
+    },
+    "vienna knights 2026": {
+      "keys": [
+        "AFL_AT_VKN_2026"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2026) — `!stats AFL_AT_VKN_2026`"
+    },
+    "vkn 2026": {
+      "keys": [
+        "AFL_AT_VKN_2026"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2026) — `!stats AFL_AT_VKN_2026`"
+    },
+    "vienna_knights_2026": {
+      "keys": [
+        "AFL_AT_VKN_2026"
+      ],
+      "count": 1,
+      "choices": "Vienna Knights (AFL_AT, 2026) — `!stats AFL_AT_VKN_2026`"
+    },
+    "afl_at_fen_2026": {
+      "keys": [
+        "AFL_AT_FEN_2026"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (AFL_AT, 2026) — `!stats AFL_AT_FEN_2026`"
+    },
+    "afl_at fen 2026": {
+      "keys": [
+        "AFL_AT_FEN_2026"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (AFL_AT, 2026) — `!stats AFL_AT_FEN_2026`"
+    },
+    "afl austria fen 2026": {
+      "keys": [
+        "AFL_AT_FEN_2026"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (AFL_AT, 2026) — `!stats AFL_AT_FEN_2026`"
+    },
+    "fehérvár enthroners 2026": {
+      "keys": [
+        "AFL_AT_FEN_2026"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (AFL_AT, 2026) — `!stats AFL_AT_FEN_2026`"
+    },
+    "fen 2026": {
+      "keys": [
+        "AFL_AT_FEN_2026"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (AFL_AT, 2026) — `!stats AFL_AT_FEN_2026`"
+    },
+    "fehérvár_enthroners_2026": {
+      "keys": [
+        "AFL_AT_FEN_2026"
+      ],
+      "count": 1,
+      "choices": "Fehérvár Enthroners (AFL_AT, 2026) — `!stats AFL_AT_FEN_2026`"
+    },
+    "afl_at_sdu_2026": {
+      "keys": [
+        "AFL_AT_SDU_2026"
+      ],
+      "count": 1,
+      "choices": "Salzburg Ducks (AFL_AT, 2026) — `!stats AFL_AT_SDU_2026`"
+    },
+    "afl_at sdu 2026": {
+      "keys": [
+        "AFL_AT_SDU_2026"
+      ],
+      "count": 1,
+      "choices": "Salzburg Ducks (AFL_AT, 2026) — `!stats AFL_AT_SDU_2026`"
+    },
+    "afl austria sdu 2026": {
+      "keys": [
+        "AFL_AT_SDU_2026"
+      ],
+      "count": 1,
+      "choices": "Salzburg Ducks (AFL_AT, 2026) — `!stats AFL_AT_SDU_2026`"
+    },
+    "salzburg ducks 2026": {
+      "keys": [
+        "AFL_AT_SDU_2026"
+      ],
+      "count": 1,
+      "choices": "Salzburg Ducks (AFL_AT, 2026) — `!stats AFL_AT_SDU_2026`"
+    },
+    "sdu 2026": {
+      "keys": [
+        "AFL_AT_SDU_2026"
+      ],
+      "count": 1,
+      "choices": "Salzburg Ducks (AFL_AT, 2026) — `!stats AFL_AT_SDU_2026`"
+    },
+    "salzburg_ducks_2026": {
+      "keys": [
+        "AFL_AT_SDU_2026"
+      ],
+      "count": 1,
+      "choices": "Salzburg Ducks (AFL_AT, 2026) — `!stats AFL_AT_SDU_2026`"
+    },
+    "afl_at_sdu": {
+      "keys": [
+        "AFL_AT_SDU_2026"
+      ],
+      "count": 1,
+      "choices": "Salzburg Ducks (AFL_AT, 2026) — `!stats AFL_AT_SDU_2026`"
+    },
+    "salzburg ducks": {
+      "keys": [
+        "AFL_AT_SDU_2026"
+      ],
+      "count": 1,
+      "choices": "Salzburg Ducks (AFL_AT, 2026) — `!stats AFL_AT_SDU_2026`"
+    },
+    "salzburg_ducks": {
+      "keys": [
+        "AFL_AT_SDU_2026"
+      ],
+      "count": 1,
+      "choices": "Salzburg Ducks (AFL_AT, 2026) — `!stats AFL_AT_SDU_2026`"
+    },
+    "sdu": {
+      "keys": [
+        "AFL_AT_SDU_2026"
+      ],
+      "count": 1,
+      "choices": "Salzburg Ducks (AFL_AT, 2026) — `!stats AFL_AT_SDU_2026`"
+    },
+    "afl austria sdu": {
+      "keys": [
+        "AFL_AT_SDU_2026"
+      ],
+      "count": 1,
+      "choices": "Salzburg Ducks (AFL_AT, 2026) — `!stats AFL_AT_SDU_2026`"
+    },
+    "afl_at sdu": {
+      "keys": [
+        "AFL_AT_SDU_2026"
+      ],
+      "count": 1,
+      "choices": "Salzburg Ducks (AFL_AT, 2026) — `!stats AFL_AT_SDU_2026`"
+    },
+    "afl_at_srt_2026": {
+      "keys": [
+        "AFL_AT_SRT_2026"
+      ],
+      "count": 1,
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
+    },
+    "afl_at srt 2026": {
+      "keys": [
+        "AFL_AT_SRT_2026"
+      ],
+      "count": 1,
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
+    },
+    "afl austria srt 2026": {
+      "keys": [
+        "AFL_AT_SRT_2026"
+      ],
+      "count": 1,
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
+    },
+    "swarco raiders tirol (domestic) 2026": {
+      "keys": [
+        "AFL_AT_SRT_2026"
+      ],
+      "count": 1,
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
+    },
+    "srt 2026": {
+      "keys": [
+        "AFL_AT_SRT_2026"
+      ],
+      "count": 1,
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
+    },
+    "swarco_raiders_tirol_(domestic)_2026": {
+      "keys": [
+        "AFL_AT_SRT_2026"
+      ],
+      "count": 1,
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
+    },
+    "afl_at_srt": {
+      "keys": [
+        "AFL_AT_SRT_2026"
+      ],
+      "count": 1,
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
+    },
+    "swarco raiders tirol (domestic)": {
+      "keys": [
+        "AFL_AT_SRT_2026"
+      ],
+      "count": 1,
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
+    },
+    "swarco_raiders_tirol_(domestic)": {
+      "keys": [
+        "AFL_AT_SRT_2026"
+      ],
+      "count": 1,
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
+    },
+    "srt": {
+      "keys": [
+        "AFL_AT_SRT_2026"
+      ],
+      "count": 1,
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
+    },
+    "swarco raiders tirol": {
+      "keys": [
+        "AFL_AT_SRT_2026"
+      ],
+      "count": 1,
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
+    },
+    "raiders tirol domestic": {
+      "keys": [
+        "AFL_AT_SRT_2026"
+      ],
+      "count": 1,
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
+    },
+    "raiders tirol afl": {
+      "keys": [
+        "AFL_AT_SRT_2026"
+      ],
+      "count": 1,
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
+    },
+    "raiders tirol b": {
+      "keys": [
+        "AFL_AT_SRT_2026"
+      ],
+      "count": 1,
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
+    },
+    "afl austria srt": {
+      "keys": [
+        "AFL_AT_SRT_2026"
+      ],
+      "count": 1,
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
+    },
+    "afl_at srt": {
+      "keys": [
+        "AFL_AT_SRT_2026"
+      ],
+      "count": 1,
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
     }
   },
   "teams": {
@@ -72808,6 +73795,132 @@
       "code": "BIB",
       "file": "teams/europe/gfl2.json",
       "position": 26
+    },
+    "AFL_AT_GRG_2027": {
+      "id": "AFL_AT_GRG",
+      "season": 2027,
+      "name": "Graz Giants",
+      "league": "AFL_AT",
+      "code": "GRG",
+      "file": "teams/europe/afl_at.json",
+      "position": 0
+    },
+    "AFL_AT_DDR_2027": {
+      "id": "AFL_AT_DDR",
+      "season": 2027,
+      "name": "Danube Dragons",
+      "league": "AFL_AT",
+      "code": "DDR",
+      "file": "teams/europe/afl_at.json",
+      "position": 1
+    },
+    "AFL_AT_PBP_2027": {
+      "id": "AFL_AT_PBP",
+      "season": 2027,
+      "name": "Prague Black Panthers",
+      "league": "AFL_AT",
+      "code": "PBP",
+      "file": "teams/europe/afl_at.json",
+      "position": 2
+    },
+    "AFL_AT_AVV_2027": {
+      "id": "AFL_AT_AVV",
+      "season": 2027,
+      "name": "AFC Vienna Vikings (Domestic)",
+      "league": "AFL_AT",
+      "code": "AVV",
+      "file": "teams/europe/afl_at.json",
+      "position": 3
+    },
+    "AFL_AT_VKN_2027": {
+      "id": "AFL_AT_VKN",
+      "season": 2027,
+      "name": "Vienna Knights",
+      "league": "AFL_AT",
+      "code": "VKN",
+      "file": "teams/europe/afl_at.json",
+      "position": 4
+    },
+    "AFL_AT_FEN_2027": {
+      "id": "AFL_AT_FEN",
+      "season": 2027,
+      "name": "Fehérvár Enthroners",
+      "league": "AFL_AT",
+      "code": "FEN",
+      "file": "teams/europe/afl_at.json",
+      "position": 5
+    },
+    "AFL_AT_GRG_2026": {
+      "id": "AFL_AT_GRG",
+      "season": 2026,
+      "name": "Graz Giants",
+      "league": "AFL_AT",
+      "code": "GRG",
+      "file": "teams/europe/afl_at.json",
+      "position": 6
+    },
+    "AFL_AT_DDR_2026": {
+      "id": "AFL_AT_DDR",
+      "season": 2026,
+      "name": "Danube Dragons",
+      "league": "AFL_AT",
+      "code": "DDR",
+      "file": "teams/europe/afl_at.json",
+      "position": 7
+    },
+    "AFL_AT_PBP_2026": {
+      "id": "AFL_AT_PBP",
+      "season": 2026,
+      "name": "Prague Black Panthers",
+      "league": "AFL_AT",
+      "code": "PBP",
+      "file": "teams/europe/afl_at.json",
+      "position": 8
+    },
+    "AFL_AT_AVV_2026": {
+      "id": "AFL_AT_AVV",
+      "season": 2026,
+      "name": "AFC Vienna Vikings (Domestic)",
+      "league": "AFL_AT",
+      "code": "AVV",
+      "file": "teams/europe/afl_at.json",
+      "position": 9
+    },
+    "AFL_AT_VKN_2026": {
+      "id": "AFL_AT_VKN",
+      "season": 2026,
+      "name": "Vienna Knights",
+      "league": "AFL_AT",
+      "code": "VKN",
+      "file": "teams/europe/afl_at.json",
+      "position": 10
+    },
+    "AFL_AT_FEN_2026": {
+      "id": "AFL_AT_FEN",
+      "season": 2026,
+      "name": "Fehérvár Enthroners",
+      "league": "AFL_AT",
+      "code": "FEN",
+      "file": "teams/europe/afl_at.json",
+      "position": 11
+    },
+    "AFL_AT_SDU_2026": {
+      "id": "AFL_AT_SDU",
+      "season": 2026,
+      "name": "Salzburg Ducks",
+      "league": "AFL_AT",
+      "code": "SDU",
+      "file": "teams/europe/afl_at.json",
+      "position": 12
+    },
+    "AFL_AT_SRT_2026": {
+      "id": "AFL_AT_SRT",
+      "season": 2026,
+      "name": "Swarco Raiders Tirol (Domestic)",
+      "league": "AFL_AT",
+      "code": "SRT",
+      "file": "teams/europe/afl_at.json",
+      "position": 13
     }
   }
 }

@@ -14,12 +14,20 @@
     "deutschland": "GER",
     "hungary": "HUN",
     "hun": "HUN",
-    "magyarország": "HUN"
+    "magyarország": "HUN",
+    "aut": "AUT",
+    "austria": "AUT",
+    "österreich": "AUT",
+    "oesterreich": "AUT",
+    "cze": "CZE",
+    "czech republic": "CZE",
+    "czechia": "CZE",
+    "česko": "CZE"
   },
   "pages": {
     "ALL": {
       "title": "🌐 Available Countries",
-      "body": "🇺🇸 United States\n🇨🇦 Canada\n🇩🇪 Germany\n🇭🇺 Hungary\n\nUse `!teams [country]` to browse leagues."
+      "body": "🇺🇸 United States\n🇨🇦 Canada\n🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams [country]` to browse leagues."
     },
     "USA": {
       "title": "🇺🇸 United States Football",
@@ -35,7 +43,15 @@
     },
     "HUN": {
       "title": "🇭🇺 Hungarian Football",
-      "body": "**MEN'S FOOTBALL**\n\n**🏈 Outdoor Football**\n`HFL` — Hungarian Football League\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 1**\n\nUse `!leagues HFL` to browse teams."
+      "body": "**MEN'S FOOTBALL**\n\n**🏈 Outdoor Football**\n`AFL_AT` — Austrian Football League (cross-border participation)\n`HFL` — Hungarian Football League\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 2**\n\nUse `!leagues HFL` to browse teams."
+    },
+    "AUT": {
+      "title": "🇦🇹 Austria Football",
+      "body": "**MEN'S FOOTBALL**\n\n**🏈 Outdoor Football**\n`AFL_AT` — Austrian Football League\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 1**"
+    },
+    "CZE": {
+      "title": "🇨🇿 Czech Republic Football",
+      "body": "**MEN'S FOOTBALL**\n\n**🏈 Outdoor Football**\n`AFL_AT` — Austrian Football League (cross-border participation)\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 1**"
     }
   }
 }
