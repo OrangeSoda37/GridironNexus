@@ -1,3 +1,4 @@
+
 name: Register NCAA Division II Teams
 
 on:
@@ -25,6 +26,7 @@ jobs:
 
           YEAR = 2026
           LEAGUE = "NCAA_DII"
+
           CAT = "teams/north_america/ncaa_dii.json"
           IDX = "catalogs/team_index.json"
           BRW = "catalogs/browse.json"
@@ -55,11 +57,8 @@ jobs:
               p = Path(path)
               p.parent.mkdir(parents=True, exist_ok=True)
               p.write_text(
-                  json.dumps(
-                      data,
-                      indent=2,
-                      ensure_ascii=False
-                  ) + "\n"
+                  json.dumps(data, indent=2, ensure_ascii=False)
+                  + "\n"
               )
 
           def norm(value):
@@ -80,7 +79,6 @@ jobs:
               catalog = read(
                   f"teams/north_america/ncaa_{division}.json"
               )
-
               excluded.update(
                   str(t["espn_id"])
                   for t in catalog["teams"]
@@ -97,22 +95,78 @@ jobs:
           ]
 
           conferences = {
-              "CIAA": ["CIAA", "Central Intercollegiate Athletic Association"],
-              "GAC": ["GAC", "Great American Conference"],
-              "GLIAC": ["GLIAC", "Great Lakes Intercollegiate Athletic Conference"],
-              "GLVC": ["GLVC", "Great Lakes Valley Conference"],
-              "GMAC": ["GMAC", "Great Midwest Athletic Conference"],
-              "GSC": ["GSC", "Gulf South Conference"],
-              "LSC": ["LSC", "Lone Star Conference"],
-              "MEC": ["MEC", "Mountain East Conference"],
-              "MIAA": ["MIAA", "Mid-America Intercollegiate Athletics Association"],
-              "NE10": ["NE10", "Northeast 10", "Northeast-10 Conference"],
-              "NSIC": ["NSIC", "Northern Sun Intercollegiate Conference"],
-              "PSAC": ["PSAC", "Pennsylvania State Athletic Conference"],
-              "RMAC": ["RMAC", "Rocky Mountain Athletic Conference"],
-              "SAC": ["SAC", "South Atlantic Conference"],
-              "SIAC": ["SIAC", "Southern Intercollegiate Athletic Conference"],
-              "IND": ["Independent", "Independents"]
+              "CIAA": [
+                  "CIAA",
+                  "Central Intercollegiate Athletic Association"
+              ],
+              "GAC": [
+                  "GAC",
+                  "Great American Conference"
+              ],
+              "GLIAC": [
+                  "GLIAC",
+                  "Great Lakes Intercollegiate Athletic Conference"
+              ],
+              "GLVC": [
+                  "GLVC",
+                  "Great Lakes Valley Conference"
+              ],
+              "GMAC": [
+                  "GMAC",
+                  "Great Midwest Athletic Conference",
+                  "Great Mid-West Athletic Conference"
+              ],
+              "GSC": [
+                  "GSC",
+                  "Gulf South",
+                  "Gulf South Conference"
+              ],
+              "LSC": [
+                  "LSC",
+                  "Lone Star",
+                  "Lone Star Conference"
+              ],
+              "MEC": [
+                  "MEC",
+                  "Mountain East",
+                  "Mountain East Conference"
+              ],
+              "MIAA": [
+                  "MIAA",
+                  "Mid-America Intercollegiate Athletics Association",
+                  "Mid-America Intercollegiate Athletic Association"
+              ],
+              "NE10": [
+                  "NE10",
+                  "Northeast 10",
+                  "Northeast-10 Conference"
+              ],
+              "NSIC": [
+                  "NSIC",
+                  "Northern Sun",
+                  "Northern Sun Intercollegiate Conference"
+              ],
+              "PSAC": [
+                  "PSAC",
+                  "Pennsylvania State Athletic Conference"
+              ],
+              "RMAC": [
+                  "RMAC",
+                  "Rocky Mountain Athletic Conference"
+              ],
+              "SAC": [
+                  "SAC",
+                  "South Atlantic Conference"
+              ],
+              "SIAC": [
+                  "SIAC",
+                  "Southern Intercollegiate Athletic Conference"
+              ],
+              "IND": [
+                  "Division II Independents",
+                  "DII Independents",
+                  "NCAA Division II Independents"
+              ]
           }
 
           conf_lookup = {
@@ -140,6 +194,8 @@ jobs:
               "IND": 0.50
           }
 
+          skipped = defaultdict(int)
+
           def walk(group, inherited=None):
               conference = inherited
 
@@ -157,13 +213,12 @@ jobs:
               ).get("entries", [])
 
               if entries:
-                  if not conference:
-                      conference = norm(
-                          group.get("name", "")
-                      )
-
-                  for entry in entries:
-                      yield conference, entry
+                  if conference in conferences:
+                      for entry in entries:
+                          yield conference, entry
+                  else:
+                      label = group.get("name", "Unknown")
+                      skipped[label] += len(entries)
 
               for child in group.get("children", []):
                   yield from walk(child, conference)
@@ -175,8 +230,10 @@ jobs:
                   labels = {
                       norm(s.get(k, ""))
                       for k in [
-                          "name", "abbreviation",
-                          "displayName", "shortDisplayName"
+                          "name",
+                          "abbreviation",
+                          "displayName",
+                          "shortDisplayName"
                       ]
                   }
 
@@ -185,7 +242,9 @@ jobs:
                           try:
                               return float(s[key])
                           except (
-                              KeyError, ValueError, TypeError
+                              KeyError,
+                              ValueError,
+                              TypeError
                           ):
                               pass
 
@@ -201,7 +260,9 @@ jobs:
 
               for s in stats:
                   if norm(s.get("name", "")) not in [
-                      "OVERALL", "OVERALLRECORD", "TOTAL"
+                      "OVERALL",
+                      "OVERALLRECORD",
+                      "TOTAL"
                   ] and norm(s.get("type", "")) != "TOTAL":
                       continue
 
@@ -223,8 +284,13 @@ jobs:
           standings = fetch(URL)
           imported = {}
           ranked = []
+          used_ids = set()
 
           for conference, entry in walk(standings):
+
+              if conference not in conferences:
+                  continue
+
               t = entry["team"]
               eid = str(t["id"])
 
@@ -241,6 +307,14 @@ jobs:
 
               assert code, f"Missing code: {name}"
 
+              tid = f"NCAA_DII_{code}"
+
+              if tid in used_ids:
+                  code = f"{code}{eid}"
+                  tid = f"NCAA_DII_{code}"
+
+              used_ids.add(tid)
+
               logos = t.get("logos", [])
 
               logo = (
@@ -248,8 +322,6 @@ jobs:
                   "https://a.espncdn.com/i/teamlogos/"
                   f"ncaa/500/{eid}.png"
               )
-
-              tid = f"NCAA_DII_{code}"
 
               stats = entry.get("stats", [])
               rec = record(stats)
@@ -271,7 +343,9 @@ jobs:
               if games > 0:
                   if ppg is None:
                       pf = number(stats, [
-                          "pointsFor", "totalPointsFor", "PF"
+                          "pointsFor",
+                          "totalPointsFor",
+                          "PF"
                       ])
 
                       if pf is not None:
@@ -280,16 +354,17 @@ jobs:
                   if papg is None:
                       pa = number(stats, [
                           "pointsAgainst",
-                          "totalPointsAgainst", "PA"
+                          "totalPointsAgainst",
+                          "PA"
                       ])
 
                       if pa is not None:
                           papg = pa / games
 
               complete = (
-                  games > 0 and
-                  ppg is not None and
-                  papg is not None
+                  games > 0
+                  and ppg is not None
+                  and papg is not None
               )
 
               win_pct = (
@@ -304,9 +379,7 @@ jobs:
                   0.35 * win_pct
                   + 0.25 * clamp(ppg / 50, 0, 1)
                   + 0.25 * clamp((50-papg)/50, 0, 1)
-                  + 0.15 * conf_strength.get(
-                      conference, 0.60
-                  )
+                  + 0.15 * conf_strength[conference]
               )
 
               aliases = list(dict.fromkeys([
@@ -357,7 +430,6 @@ jobs:
               }
 
               imported[eid] = team
-
               ranked.append(
                   (strength, team, ppg, papg)
               )
@@ -366,20 +438,38 @@ jobs:
 
           print("Total DII teams:", total)
 
-          assert 140 <= total <= 190, (
-              f"Unexpected DII count: {total}"
-          )
+          print("Excluded conference groups:")
+
+          for name, count in sorted(skipped.items()):
+              print(f"{name}: {count}")
 
           groups_found = {
               t["conference"]
               for t in imported.values()
           }
 
-          assert len(groups_found) >= 12
+          print("DII conferences found:")
+
+          for conference in sorted(groups_found):
+              count = sum(
+                  t["conference"] == conference
+                  for t in imported.values()
+              )
+              print(f"{conference}: {count}")
+
+          assert 140 <= total <= 190, (
+              f"Unexpected DII count: {total}"
+          )
+
+          assert len(groups_found) >= 12, (
+              f"Too few conferences: {groups_found}"
+          )
 
           assert {
               "MIAA", "GLIAC", "PSAC"
-          }.issubset(groups_found)
+          }.issubset(groups_found), (
+              "Required DII conferences missing"
+          )
 
           assert not (set(imported) & excluded)
 
@@ -396,8 +486,8 @@ jobs:
               try:
                   with urlopen(req, timeout=30) as r:
                       return (
-                          r.status == 200 and
-                          r.headers.get(
+                          r.status == 200
+                          and r.headers.get(
                               "Content-Type", ""
                           ).startswith("image/")
                       )
@@ -418,7 +508,7 @@ jobs:
           ]
 
           assert not missing, (
-              f"Missing or inaccessible ESPN logos: {missing}"
+              f"Missing ESPN logos: {missing}"
           )
 
           print("All ESPN logo URLs verified.")
@@ -441,7 +531,9 @@ jobs:
           def rating(rank):
               position = (rank - 1) / (total - 1)
 
-              for i, (start, end, high, low, tier) in enumerate(bands):
+              for i, band in enumerate(bands):
+                  start, end, high, low, tier = band
+
                   next_start = (
                       bands[i+1][0]
                       if i+1 < len(bands) else 2
@@ -574,6 +666,19 @@ jobs:
                   for k in entry["keys"]
               )
 
+          old_pages = {
+              k for k in browse["pages"]
+              if k == LEAGUE
+              or k.startswith(LEAGUE + "_")
+          }
+
+          for key in old_pages:
+              del browse["pages"][key]
+
+          for alias in list(browse["aliases"]):
+              if browse["aliases"][alias] in old_pages:
+                  del browse["aliases"][alias]
+
           menu = [
               f"**{YEAR} — {total} Playable Teams**",
               "",
@@ -639,7 +744,7 @@ jobs:
               f"Successfully registered {total} DII teams."
           )
 
-          print("Rating range: 53–102")
+          print("Rating range: 53-102")
           print("ESPN logos verified.")
           print("Existing leagues preserved.")
           PY
