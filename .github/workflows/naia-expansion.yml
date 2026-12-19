@@ -1,0 +1,307 @@
+name: NAIA Expansion
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  register-naia:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download successful logo validation artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: naia-validated-logos
+          path: naia-source
+          run-id: 50553294301
+          github-token: ${{ github.token }}
+
+      - name: Install image validator
+        run: python3 -m pip install Pillow
+
+      - name: Register all 96 NAIA teams
+        run: |
+          python3 <<'PYTHON'
+          import json, re, hashlib, shutil, os
+          from pathlib import Path
+          from collections import defaultdict
+          from PIL import Image
+
+          YEAR, LEAGUE, VERSION = 2026, 'NAIA', 'NAIA_V1'
+          CAT = 'teams/north_america/naia.json'
+          IDX, BRW = 'catalogs/team_index.json', 'catalogs/browse.json'
+          COUNTRIES, LEAGUES = 'catalogs/countries.json', 'catalogs/leagues.json'
+          RAW = 'https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          SRC = Path('naia-source')
+          DEST = Path('assets/logos/naia/validated')
+          SOURCE = 'https://www.versussportssimulator.com/NAIA/rankings'
+          # Week 16 (December 13, 2026): school, code, conference, record,
+          # power rank, offense rank, defense rank. Frozen pre-championship snapshot.
+          DATA = '''Andrew Fighting Tigers|AND|IND|0-8|87|87|88
+          Arizona Christian Firestorm|ACU|FRONTIER|0-10|78|76|76
+          Arkansas Baptist Buffaloes|ABC|SAC|2-9|80|80|77
+          Ave Maria Gyrenes|AMU|SUN|6-4|45|52|34
+          Avila Eagles|AVI|KCAC|4-7|84|88|78
+          Baker Wildcats|BAK|HAAC|9-2|26|28|22
+          Benedictine Ravens|BEN|HAAC|12-2|10|13|7
+          Bethany Terrible Swedes|BTH|KCAC|1-10|96|96|96
+          Bethel Wildcats|BETN|MSC|2-8|57|63|49
+          Bethel Threshers|BEKS|KCAC|2-9|94|94|94
+          Bluefield Rams|BLU|AAC|4-7|74|74|75
+          Briar Cliff Chargers|BCU|GPAC|1-10|72|73|73
+          Campbellsville Tigers|CAM|MSC|8-2|9|10|8
+          Carroll Fighting Saints|CAR|FRONTIER|7-3|11|12|9
+          Central Methodist Eagles|CMU|HAAC|3-8|70|75|61
+          Clarke Pride|CLK|HAAC|0-11|90|92|89
+          Concordia University-Nebraska Bulldogs|CUNE|GPAC|5-5|30|25|37
+          Culver–Stockton Wildcats|CSC|HAAC|5-6|73|69|79
+          Cumberland Phoenix|CUMB|MSC|7-4|15|21|11
+          Cumberlands Patriots|CUKY|MSC|6-4|33|32|44
+          Dakota State Trojans|DSU|FRONTIER|7-4|27|24|28
+          Dakota Wesleyan Tigers|DWU|GPAC|4-7|55|56|48
+          Defiance Yellow Jackets|DEF|MSFA|3-8|60|58|66
+          Dickinson State Blue Hawks|DSCK|FRONTIER|5-6|42|49|32
+          Doane Tigers|DOA|GPAC|3-7|67|66|60
+          Dordt Defenders|DOR|GPAC|9-3|6|5|10
+          Eastern Oregon Mountaineers|EOU|FRONTIER|9-3|21|18|26
+          Evangel Valor|EVA|KCAC|8-3|39|38|46
+          Faulkner Eagles|FAU|IND|6-4|52|59|40
+          Florida Memorial Lions|FMU|SUN|5-6|34|34|39
+          Friends Falcons|FRI|KCAC|11-2|25|14|42
+          Georgetown Tigers|GEO|MSC|6-4|14|17|12
+          Graceland Yellowjackets|GRA|HAAC|4-7|71|50|85
+          Grand View Vikings|GVU|HAAC|10-2|17|19|16
+          Hastings Broncos|HAS|GPAC|4-6|46|54|31
+          College of Idaho Coyotes|COI|FRONTIER|11-1|3|2|5
+          Indiana Wesleyan Wildcats|IWU|MSFA|13-1|1|1|2
+          Judson Eagles|JUD|MSFA|0-11|92|89|93
+          Kansas Wesleyan Coyotes|KWU|KCAC|6-5|64|65|62
+          Keiser Seahawks|KEI|SUN|7-3|16|15|18
+          Kentucky Christian Knights|KCU|AAC|4-7|75|68|81
+          Langston Lions|LAN|SAC|2-8|82|81|82
+          Lawrence Technological Blue Devils|LTU|MSFA|5-6|41|46|35
+          Lindsey Wilson Blue Raiders|LWU|MSC|11-3|7|8|6
+          Louisiana Christian Wildcats|LCU|SAC|11-2|13|7|21
+          Madonna Crusaders|MAD|MSFA|4-7|47|35|58
+          Marian Knights|MAR|MSFA|11-2|5|9|4
+          Mayville State Comets|MAY|FRONTIER|7-4|54|57|47
+          McPherson Bulldogs|MCP|KCAC|9-2|29|36|27
+          MidAmerica Nazarene Pioneers|MNU|HAAC|7-4|58|55|59
+          Midland Warriors|MID|GPAC|9-3|19|22|15
+          Missouri Baptist Spartans|MBU|HAAC|2-8|79|84|67
+          Missouri Valley Vikings|MVC|HAAC|5-5|61|67|56
+          Montana State University-Northern Lights|MSUN|FRONTIER|0-11|65|60|72
+          Montana Technological Orediggers|MTU|FRONTIER|13-1|2|3|1
+          Montana Western Bulldogs|UMW|FRONTIER|4-6|40|40|45
+          Morningside Mustangs|MOR|GPAC|11-2|8|4|14
+          Mount Marty Lancers|MMU|GPAC|5-6|37|37|43
+          Mount Mercy Mustangs|MMER|HAAC|1-10|91|90|90
+          Nelson Lions|NEL|SAC|3-8|62|70|57
+          Northwestern Red Raiders|NWC|GPAC|8-4|20|20|23
+          Oklahoma Panhandle State Aggies|OPSU|SAC|6-5|59|53|63
+          Olivet Nazarene Tigers|ONU|MSFA|9-1|12|11|13
+          Ottawa Braves|OTKS|KCAC|9-4|53|48|55
+          Ottawa University Arizona Spirit|OUAZ|SAC|8-2|22|30|17
+          Peru State Bobcats|PSC|HAAC|3-7|68|71|65
+          Pikeville Bears|UPI|AAC|8-3|28|33|24
+          Point Skyhawks|POI|AAC|1-8|76|83|68
+          Reinhardt Eagles|REI|AAC|7-5|31|27|38
+          Rio Grande RedStorm|RIO|AAC|0-11|83|77|83
+          Rocky Mountain Battlin' Bears|RMC|FRONTIER|5-5|32|39|29
+          St. Ambrose Fighting Bees|SAU|HAAC|6-4|63|61|69
+          St. Francis (IL) Fighting Saints|SFIL|MSFA|3-8|66|62|70
+          Saint Francis (IN) Cougars|SFIN|MSFA|6-5|23|29|19
+          Saint Mary Spires|USM|KCAC|0-11|95|95|95
+          Saint Mary-of-the-Woods Pomeroys|SMWC|MSFA|1-9|85|79|86
+          Saint Thomas Bobcats|STU|SUN|12-1|4|6|3
+          Saint Xavier Cougars|SXU|MSFA|5-6|51|51|51
+          Simpson Red Hawks|SIM|FRONTIER|4-6|48|26|71
+          Southeastern Fire|SEU|SUN|7-3|24|23|25
+          Southern Oregon Raiders|SOU|FRONTIER|3-7|44|41|50
+          Southwestern Moundbuilders|SWC|KCAC|10-2|36|42|33
+          Sterling Warriors|STE|KCAC|3-8|88|93|84
+          Tabor Bluejays|TAB|KCAC|5-6|77|82|74
+          Taylor Trojans|TAY|MSFA|8-3|18|16|20
+          Texas Steers|TXC|SAC|0-8|93|91|92
+          Texas Wesleyan Rams|TXW|SAC|6-5|35|31|53
+          Thomas Night Hawks|THO|SUN|1-10|86|86|87
+          Union Commonwealth Bulldogs|UNI|AAC|4-6|69|72|64
+          Valley City State Vikings|VCSU|FRONTIER|2-8|49|47|52
+          Waldorf Warriors|WAL|GPAC|0-10|89|85|91
+          Warner Royals|WAR|SUN|4-7|50|44|54
+          Wayland Baptist Pioneers|WBU|SAC|6-4|43|43|41
+          Webber International Warriors|WIU|SUN|3-8|56|64|36
+          William Penn Statesmen|WPU|HAAC|8-3|38|45|30
+          William Woods Owls|WWU|HAAC|5-6|81|78|80'''
+
+          def load(p): return json.loads(Path(p).read_text())
+          def save(p, data):
+              p = Path(p); p.parent.mkdir(parents=True, exist_ok=True)
+              p.write_text(json.dumps(data, indent=2, ensure_ascii=False)+'\n')
+          def norm(s): return re.sub(r'[^a-z0-9]', '', s.lower())
+          def clamp(x, lo, hi): return max(lo, min(hi, x))
+
+          rows = {}
+          for line in DATA.strip().splitlines():
+              name, code, conf, record, rank, off, defense = line.split('|')
+              assert name not in rows
+              rows[name] = (code, conf, record, int(rank), int(off), int(defense))
+          assert len(rows) == 96
+          assert len({r[0] for r in rows.values()}) == 96
+          for i in (3,4,5): assert sorted(r[i] for r in rows.values()) == list(range(1,97))
+
+          report = load(SRC/'naia_validated.json')
+          assert report['league'] == LEAGUE and report['season'] == YEAR
+          roster = report['teams']
+          assert len(roster) == 96
+          assert set(t['name'] for t in roster) == set(rows), 'Roster/rating names differ: '+str(set(t['name'] for t in roster)^set(rows))
+          assert len({t['slug'] for t in roster}) == 96
+          assert all(t.get('logo') and t.get('artifact_path') and t.get('sha256') and t['status']=='visual_review' for t in roster), 'Incomplete or duplicate logo report'
+
+          # Validate every frozen PNG before changing any catalog.
+          for t in roster:
+              slug = t['slug']; assert re.fullmatch('[a-z0-9_]+', slug)
+              assert t['artifact_path'] == f'logos/{slug}.png'
+              p = SRC/t['artifact_path']
+              assert hashlib.sha256(p.read_bytes()).hexdigest() == t['sha256'], f'Hash mismatch: {slug}'
+              with Image.open(p) as im:
+                  assert im.format == 'PNG' and min(im.size) >= 40
+                  im.verify()
+          assert len({t['sha256'] for t in roster}) == 96
+
+          # Agreed overall scale, with rank cutoffs chosen for a 96-team league.
+          BANDS = [(1,8,94,86,'S'),(9,25,85,78,'A'),(26,43,77,68,'B'),(44,65,67,58,'C'),(66,82,57,48,'D'),(83,96,47,38,'E')]
+          def overall(rank):
+              for first,last,high,low,tier in BANDS:
+                  if first <= rank <= last:
+                      return round(high-(rank-first)*(high-low)/(last-first)),tier
+              raise ValueError(rank)
+
+          # Passing/rushing splits, special teams, and discipline are neutral estimates;
+          # overall offensive and defensive profiles use the source's respective ranks.
+          FIELDS = ['passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline']
+          EXTRA = {
+              'Montana Technological Orediggers':['Montana Tech','Montana Tech Orediggers'],
+              'Montana State University-Northern Lights':['Montana State Northern','Montana State Northern Lights','MSU Northern'],
+              'Concordia University-Nebraska Bulldogs':['Concordia Nebraska','Concordia Bulldogs','Concordia NE'],
+              'Ottawa University Arizona Spirit':['Ottawa Arizona','Ottawa Arizona Spirit','OUAZ Spirit'],
+              'Ottawa Braves':['Ottawa Kansas','Ottawa KS'],
+              'Bethel Wildcats':['Bethel Tennessee','Bethel TN','Bethel Wildcats TN'],
+              'Bethel Threshers':['Bethel Kansas','Bethel KS'],
+              'Texas Steers':['Texas College','Texas College Steers'],
+              'Lawrence Technological Blue Devils':['Lawrence Tech','Lawrence Tech Blue Devils'],
+              'St. Francis (IL) Fighting Saints':['Saint Francis Illinois','St Francis IL'],
+              'Saint Francis (IN) Cougars':['Saint Francis Indiana','St Francis IN'],
+              'Saint Thomas Bobcats':['St Thomas Florida','St Thomas Bobcats'],
+              'Culver–Stockton Wildcats':['Culver-Stockton Wildcats','Culver Stockton'],
+          }
+          CONF = {'AAC':'Appalachian Athletic Conference','FRONTIER':'Frontier Conference','GPAC':'Great Plains Athletic Conference','HAAC':'Heart of America Athletic Conference','KCAC':'Kansas Collegiate Athletic Conference','MSC':'Mid-South Conference','MSFA':'Mid-States Football Association','SAC':'Sooner Athletic Conference','SUN':'The Sun Conference','IND':'Independents'}
+
+          teams = []
+          for t in roster:
+              original = t['name']; code, conf, record, rank, off, defense = rows[original]
+              name = {'Texas Steers':'Texas College Steers','Montana Technological Orediggers':'Montana Tech Orediggers','Montana State University-Northern Lights':'Montana State–Northern Lights','Concordia University-Nebraska Bulldogs':'Concordia Nebraska Bulldogs','Lawrence Technological Blue Devils':'Lawrence Tech Blue Devils','Ottawa University Arizona Spirit':'Ottawa Arizona Spirit'}.get(original, original)
+              tid = f'{LEAGUE}_{code}'
+              target,tier = overall(rank)
+              # Difference between power and unit rankings gives relative unit strengths.
+              oa = clamp(round((rank-off)*0.35), -12, 12)
+              da = clamp(round((rank-defense)*0.35), -12, 12)
+              # Preserve exact six-stat overall after assigning estimated unit offsets.
+              vals = [target+oa,target+oa,target+da,target+da,target-3,target-4]
+              vals = [clamp(v,10,200) for v in vals]
+              delta = target*6-sum(vals)
+              while delta:
+                  for i in range(6):
+                      if delta>0 and vals[i]<200: vals[i]+=1; delta-=1
+                      elif delta<0 and vals[i]>10: vals[i]-=1; delta+=1
+                      if not delta: break
+              assert sum(vals)==target*6
+              aliases = [name,original,t.get('school'),t.get('mascot'),code,tid,f'{name} {YEAR}',f'NAIA {name}',f'NAIA {code}',*EXTRA.get(original,[])]
+              if t.get('school'):
+                  school = re.sub(r'^University of (the )?', '', t['school'], flags=re.I)
+                  aliases.append(re.sub(r' (University|College)$','',school,flags=re.I))
+              aliases = list(dict.fromkeys(str(a).strip() for a in aliases if a and str(a).strip()))
+              slug=t['slug']
+              teams.append({'id':tid,'code':code,'name':name,'aliases':aliases,'league':LEAGUE,'country':'United States','season':YEAR,'conference':conf,'conference_name':CONF[conf],'division':'NAIA','emoji_name':tid.lower(),'emoji_id':None,'playable':True,'status':'active','default_ruleset':'NCAA','rating_status':'estimated','rating_version':VERSION,'rating_basis':'Versus Week 16 power/offense/defense ranks (2026-12-13); estimated passing/rushing splits, special teams and discipline','rating_source':SOURCE,'season_record':record,'logo':RAW+str(DEST/f'{slug}.png'),'logo_source':'GitHub','logo_review_status':'technical_validation_only','stats':dict(zip(FIELDS,vals)),'overall':target,'national_rank':rank,'rating_tier':tier,'source_offense_rank':off,'source_defense_rank':defense})
+          assert len(teams)==96 and min(t['overall'] for t in teams)==38 and max(t['overall'] for t in teams)==94
+          teams.sort(key=lambda t:t['name'].casefold())
+
+          index,browse,countries,leagues = map(load,[IDX,BRW,COUNTRIES,LEAGUES])
+          old_keys={k for k,v in index['teams'].items() if v.get('league')==LEAGUE and str(v.get('season'))==str(YEAR)}
+          other_teams={k:v for k,v in index['teams'].items() if k not in old_keys}
+          for key in old_keys: del index['teams'][key]
+          for alias,e in list(index['lookup'].items()):
+              e['keys']=[k for k in e['keys'] if k not in old_keys]
+              if not e['keys']: del index['lookup'][alias]
+          for pos,t in enumerate(teams):
+              key=f"{t['id']}_{YEAR}"; assert key not in index['teams']
+              index['teams'][key]={'id':t['id'],'season':YEAR,'name':t['name'],'league':LEAGUE,'code':t['code'],'file':CAT,'position':pos}
+              for alias in [key,*t['aliases']]:
+                  a=alias.strip().lower()
+                  for variant in {a,re.sub(r'\s+','_',a)}:
+                      e=index['lookup'].setdefault(variant,{'keys':[]})
+                      if key not in e['keys']: e['keys'].append(key)
+          for e in index['lookup'].values():
+              e['count']=len(e['keys'])
+              e['choices']='\n'.join(f"{index['teams'][k]['name']} ({index['teams'][k]['league']}, {index['teams'][k]['season']}) — `!stats {k}`" for k in e['keys'])
+          assert all(index['teams'][k]==v for k,v in other_teams.items())
+          assert len(index['teams'])==len(other_teams)+96
+
+          old_pages={k for k in browse['pages'] if k==LEAGUE or k.startswith(LEAGUE+'_')}
+          for k in old_pages: del browse['pages'][k]
+          for a,k in list(browse['aliases'].items()):
+              if k in old_pages: del browse['aliases'][a]
+          groups=defaultdict(list)
+          for t in teams: groups[t['conference']].append(t)
+          menu=[f'**{YEAR} — {len(teams)} Playable Teams**','','**Conferences**']
+          for conf,members in sorted(groups.items()):
+              pid=f'{LEAGUE}_{conf}'
+              body='\n'.join(f"`{t['id']}_{YEAR}` — {t['name']}" for t in members)
+              assert len(body)<=4096
+              browse['pages'][pid]={'title':f'NAIA — {CONF[conf]}','body':body}
+              for a in [f'naia {conf.lower()}',pid.lower(),f'naia {CONF[conf].lower()}']:
+                  browse['aliases'][a]=pid
+              menu.append(f'`!leagues NAIA {conf}` — {len(members)} teams')
+          browse['pages'][LEAGUE]={'title':'🇺🇸 NAIA Football','body':'\n'.join(menu)}
+          for a in ['naia','naia football','naia_2026','naia 2026','national association of intercollegiate athletics']:
+              browse['aliases'][a]=LEAGUE
+          # Register in the country and league metadata, preserving all existing entries.
+          usa=next(c for c in countries['countries'] if c['id']=='USA')
+          if LEAGUE not in usa['leagues']: usa['leagues'].append(LEAGUE)
+          meta={'id':LEAGUE,'name':'NAIA Football','aliases':['NAIA','National Association of Intercollegiate Athletics'],'category':'college','gender':'men','type':'outdoor','file':CAT}
+          leagues['leagues']=[l for l in leagues['leagues'] if l['id']!=LEAGUE]+[meta]
+
+          DEST.mkdir(parents=True,exist_ok=True)
+          for t in roster: shutil.copyfile(SRC/t['artifact_path'], DEST/(t['slug']+'.png'))
+          assert len(list(DEST.glob('*.png')))==96
+          save(CAT,{'schema':1,'league':LEAGUE,'season':YEAR,'rating_version':VERSION,'teams':teams})
+          for p,d in [(IDX,index),(BRW,browse),(COUNTRIES,countries),(LEAGUES,leagues)]: save(p,d)
+          for pos,t in enumerate(teams):
+              key=f"{t['id']}_{YEAR}"
+              assert index['teams'][key]['position']==pos and key in index['lookup'][key.lower()]['keys']
+              assert t['logo'].startswith(RAW) and Path(t['logo'][len(RAW):]).is_file()
+          summary=['# NAIA registration complete','',f'Teams: {len(teams)}',f'Conference groups: {len(groups)}','Logo PNGs stored: 96','Rating range: 38–94','All existing team entries preserved.','', 'Ratings snapshot: December 13, 2026 (before championship).','Logo accuracy: visual review still recommended.','','## Top 10 by power rating']
+          for t in sorted(teams,key=lambda t:t['national_rank'])[:10]: summary.append(f"- #{t['national_rank']} {t['name']} — {t['overall']} OVR ({t['season_record']})")
+          print('\n'.join(summary))
+          if os.getenv('GITHUB_STEP_SUMMARY'):
+              with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write('\n'.join(summary)+'\n')
+          PYTHON
+
+      - name: Commit NAIA catalog and stable logos
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add teams/north_america/naia.json catalogs/team_index.json catalogs/browse.json catalogs/countries.json catalogs/leagues.json assets/logos/naia/validated
+          git diff --cached --quiet || git commit -m "Register 96 NAIA football teams and validated logos"
+          git push origin HEAD:main
