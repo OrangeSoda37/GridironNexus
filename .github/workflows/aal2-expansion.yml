@@ -1,0 +1,344 @@
+name: AAL2 2027 Expansion
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Register AAL2 2027
+        run: |
+          python3 <<'PY'
+          import json
+          from pathlib import Path
+          from urllib.parse import quote
+
+          LEAGUE = "AAL2"
+          YEAR = 2027
+          VERSION = "AAL2_V1"
+
+          CAT = "teams/north_america/aal2.json"
+          IDX = "catalogs/team_index.json"
+          BRW = "catalogs/browse.json"
+
+          LOGO = "assets/logos/aal2/"
+          RAW = "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/"
+
+          def load(path):
+              return json.loads(
+                  Path(path).read_text(encoding="utf-8")
+              )
+
+          def save(path, data):
+              Path(path).parent.mkdir(
+                  parents=True, exist_ok=True
+              )
+              Path(path).write_text(
+                  json.dumps(
+                      data, indent=2, ensure_ascii=False
+                  ) + "\n",
+                  encoding="utf-8"
+              )
+
+          fields = [
+              "passing_offense",
+              "rushing_offense",
+              "passing_defense",
+              "rushing_defense",
+              "special_teams",
+              "discipline"
+          ]
+
+          roster = [
+              (
+                  "CAV", "Carolina Aviators",
+                  "images(2)(2).png",
+                  48, [52,46,49,48,45,48],
+                  ["Aviators"]
+              ),
+              (
+                  "CPR", "Carolina Predators",
+                  "1751920400-full.png",
+                  55, [60,52,57,55,52,54],
+                  ["Predators"]
+              ),
+              (
+                  "MS29", "Main Street 29ers",
+                  "Untitled27_20261219005526.png",
+                  42, [46,40,43,42,39,42],
+                  ["Main Street", "29ers"]
+              ),
+              (
+                  "MWE", "Maryland War Eagles",
+                  "images(2)(3).png",
+                  53, [57,51,55,53,50,52],
+                  ["Maryland", "War Eagles"]
+              ),
+              (
+                  "NJE", "New Jersey Eagles",
+                  "Untitled27_20261219005738.png",
+                  58, [63,55,60,58,55,57],
+                  ["New Jersey", "Eagles"]
+              ),
+              (
+                  "SCS", "Steel City Stampede",
+                  "Untitled27_20261219005834.png",
+                  63, [69,60,65,63,60,61],
+                  ["Steel City", "Stampede"]
+              ),
+              (
+                  "VIL", "Virginia Legion",
+                  "Untitled27_20261219005938.png",
+                  46, [50,44,47,46,43,46],
+                  ["Virginia", "Legion"]
+              )
+          ]
+
+          teams = []
+
+          for code, name, filename, ovr, values, aliases in roster:
+
+              path = LOGO + filename
+
+              assert Path(path).is_file(), (
+                  f"Missing logo: {path}"
+              )
+
+              with open(path, "rb") as f:
+                  header = f.read(16)
+
+              assert (
+                  header.startswith(b"\x89PNG\r\n\x1a\n")
+                  or header.startswith(b"\xff\xd8\xff")
+                  or header.startswith(b"GIF87a")
+                  or header.startswith(b"GIF89a")
+                  or (
+                      header.startswith(b"RIFF")
+                      and header[8:12] == b"WEBP"
+                  )
+              ), f"Invalid image: {path}"
+
+              assert sum(values) == ovr * 6
+              assert all(10 <= v <= 200 for v in values)
+
+              tid = f"{LEAGUE}_{code}"
+
+              aliases = list(dict.fromkeys([
+                  name,
+                  code,
+                  tid,
+                  f"AAL2 {name}",
+                  f"AAL2 {code}",
+                  f"{name} {YEAR}",
+                  *aliases
+              ]))
+
+              teams.append({
+                  "id": tid,
+                  "code": code,
+                  "name": name,
+                  "aliases": aliases,
+                  "league": LEAGUE,
+                  "country": "United States",
+                  "season": YEAR,
+                  "logo": RAW + quote(path, safe="/"),
+                  "logo_source": "GitHub",
+                  "emoji_name": tid.lower(),
+                  "emoji_id": None,
+                  "stats": dict(zip(fields, values)),
+                  "overall": ovr,
+                  "playable": True,
+                  "status": "active",
+                  "default_ruleset": "ARENA",
+                  "rating_status": "provisional",
+                  "rating_version": VERSION,
+                  "rating_basis": (
+                      "Estimated 2027 preseason rating; "
+                      "AAL2 developmental league balance"
+                  )
+              })
+
+          teams.sort(key=lambda t: t["name"].lower())
+
+          assert len(teams) == 7
+          assert len({t["id"] for t in teams}) == 7
+          assert len({t["logo"] for t in teams}) == 7
+
+          index = load(IDX)
+          browse = load(BRW)
+
+          old_keys = {
+              k for k, v in index["teams"].items()
+              if v.get("league") == LEAGUE
+              and str(v.get("season")) == str(YEAR)
+          }
+
+          for key in old_keys:
+              del index["teams"][key]
+
+          for alias in list(index["lookup"]):
+
+              entry = index["lookup"][alias]
+
+              entry["keys"] = [
+                  k for k in entry["keys"]
+                  if k not in old_keys
+              ]
+
+              if not entry["keys"]:
+                  del index["lookup"][alias]
+
+          # Preserve previous AAL2 seasons.
+
+          if Path(CAT).exists():
+              previous = load(CAT).get("teams", [])
+              preserved = [
+                  t for t in previous
+                  if str(t.get("season")) != str(YEAR)
+              ]
+          else:
+              preserved = []
+
+          catalog_teams = preserved + teams
+
+          for position, team in enumerate(catalog_teams):
+
+              key = f"{team['id']}_{team['season']}"
+
+              index["teams"][key] = {
+                  "id": team["id"],
+                  "season": team["season"],
+                  "name": team["name"],
+                  "league": LEAGUE,
+                  "code": team["code"],
+                  "file": CAT,
+                  "position": position
+              }
+
+              for alias in set([
+                  key,
+                  team["id"],
+                  *team.get("aliases", [])
+              ]):
+
+                  entry = index["lookup"].setdefault(
+                      alias.strip().lower(),
+                      {"keys": []}
+                  )
+
+                  if key not in entry["keys"]:
+                      entry["keys"].append(key)
+
+          for entry in index["lookup"].values():
+
+              entry["count"] = len(entry["keys"])
+
+              entry["choices"] = "\n".join(
+                  f"{index['teams'][k]['name']} "
+                  f"({index['teams'][k]['league']}, "
+                  f"{index['teams'][k]['season']}) "
+                  f"— `!stats {k}`"
+                  for k in entry["keys"]
+              )
+
+          # League browsing without visible OVR.
+
+          body = "\n".join(
+              f"`{t['id']}_{YEAR}` — {t['name']}"
+              for t in teams
+          )
+
+          browse["pages"]["AAL2"] = {
+              "title": "American Arena League 2",
+              "body": (
+                  "**2027 — 7 Playable Teams**\n\n"
+                  "`!leagues AAL2 all` — All teams\n\n"
+                  + body
+              )
+          }
+
+          browse["pages"]["AAL2_ALL"] = {
+              "title": "American Arena League 2 — 2027",
+              "body": body
+          }
+
+          browse["pages"]["AAL2_2027"] = {
+              "title": "American Arena League 2 — 2027",
+              "body": body
+          }
+
+          for alias in [
+              "aal2",
+              "aal 2",
+              "american arena league 2"
+          ]:
+              browse["aliases"][alias] = "AAL2"
+
+          for alias in [
+              "aal2 all",
+              "aal2_all",
+              "aal 2 all",
+              "american arena league 2 all"
+          ]:
+              browse["aliases"][alias] = "AAL2_ALL"
+
+          for alias in [
+              "aal2 2027",
+              "aal2_2027",
+              "aal 2 2027",
+              "american arena league 2 2027"
+          ]:
+              browse["aliases"][alias] = "AAL2_2027"
+
+          save(CAT, {
+              "schema": 1,
+              "league": LEAGUE,
+              "season": YEAR,
+              "rating_version": VERSION,
+              "teams": catalog_teams
+          })
+
+          save(IDX, index)
+          save(BRW, browse)
+
+          print("\n===== AAL2 2027 REGISTRATION =====")
+
+          for team in sorted(
+              teams,
+              key=lambda t: -t["overall"]
+          ):
+              print(
+                  team["name"],
+                  "| OVR:", team["overall"],
+                  "| Logo: OK",
+                  "| ID:", f"{team['id']}_{YEAR}"
+              )
+
+          print("Teams: 7")
+          print("Logos: 7")
+          print("Rating range: 42-63")
+          print("Ruleset: ARENA")
+          print("Existing leagues preserved.")
+          print("Registration complete.")
+
+          PY
+
+      - name: Commit AAL2 2027
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+
+          git add teams/north_america/aal2.json
+          git add catalogs/team_index.json
+          git add catalogs/browse.json
+
+          git diff --cached --quiet || git commit -m "Register 7 AAL2 2027 teams"
+
+          git push origin HEAD:main
