@@ -4,27 +4,34 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
-  audit-diii:
+  register-diii:
     runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@v4
 
-      - name: Audit NCAA Division III
+      - name: Register NCAA Division III
         run: |
           python3 <<'PY'
           import json
           import re
           import time
           from pathlib import Path
-          from collections import Counter
+          from collections import defaultdict
           from concurrent.futures import ThreadPoolExecutor
           from urllib.request import Request, urlopen
+          from urllib.parse import quote
 
           YEAR = 2026
+          LEAGUE = "NCAA_DIII"
+          VERSION = "DIII_V1"
+
+          CAT = "teams/north_america/ncaa_diii.json"
+          IDX = "catalogs/team_index.json"
+          BRW = "catalogs/browse.json"
 
           BASE = (
               "https://site.api.espn.com"
@@ -39,15 +46,42 @@ jobs:
               f"?season={YEAR}&group=35"
           )
 
+          RAW = (
+              "https://raw.githubusercontent.com/"
+              "OrangeSoda37/GridironNexus/main/"
+          )
+
+          LOGO_DIR = "assets/logos/ncaa_diii/"
+
+          CUSTOM_LOGOS = {
+              "129738": "Calvin_Knights_logo.svg.png",
+              "2248": "Bullets_with_AG_(blue_outline_orange_fill)_-Converted-.jpg",
+              "274": "unnamed(1).png",
+              "131108": "Untitled27_20261218230730.png",
+              "102549": "Schreiner_Mountaineers.webp"
+          }
+
+          def load(path):
+              return json.loads(Path(path).read_text())
+
+          def save(path, data):
+              p = Path(path)
+              p.parent.mkdir(parents=True, exist_ok=True)
+              p.write_text(
+                  json.dumps(
+                      data, indent=2, ensure_ascii=False
+                  ) + "\n"
+              )
+
           def fetch(url):
               for attempt in range(3):
                   try:
-                      request = Request(
+                      req = Request(
                           url,
                           headers={"User-Agent": "Mozilla/5.0"}
                       )
-                      with urlopen(request, timeout=30) as response:
-                          return json.load(response)
+                      with urlopen(req, timeout=30) as r:
+                          return json.load(r)
                   except Exception:
                       if attempt == 2:
                           raise
@@ -57,6 +91,9 @@ jobs:
               return re.sub(
                   r"[^A-Z0-9]", "", str(value).upper()
               )
+
+          def clamp(value, low, high):
+              return max(low, min(high, value))
 
           conferences = {
               "American Rivers Conference": "ARC",
@@ -92,8 +129,73 @@ jobs:
           }
 
           conference_map = {
-              norm(k): v
-              for k, v in conferences.items()
+              norm(k): v for k, v in conferences.items()
+          }
+
+          expected_counts = {
+              "ARC": 8,
+              "ASC": 6,
+              "CC": 8,
+              "CCIW": 9,
+              "CNE": 8,
+              "E8": 8,
+              "HCAC": 7,
+              "IND": 1,
+              "LANDMARK": 7,
+              "LL": 8,
+              "MAC": 10,
+              "MASCAC": 9,
+              "MIAA": 8,
+              "MIAC": 10,
+              "MWC": 11,
+              "NACC": 9,
+              "NCAC": 10,
+              "NESCAC": 10,
+              "NEWMAC": 8,
+              "NJAC": 8,
+              "NWC": 8,
+              "OAC": 9,
+              "ODAC": 8,
+              "PAC": 12,
+              "SAA": 8,
+              "SCAC": 6,
+              "SCIAC": 8,
+              "UMAC": 6,
+              "USAS": 8,
+              "WIAC": 8
+          }
+
+          conference_strength = {
+              "WIAC": 1.00,
+              "CCIW": 0.96,
+              "OAC": 0.94,
+              "ARC": 0.90,
+              "MIAC": 0.88,
+              "ASC": 0.87,
+              "E8": 0.84,
+              "LL": 0.83,
+              "CC": 0.82,
+              "SAA": 0.80,
+              "NWC": 0.78,
+              "PAC": 0.76,
+              "NCAC": 0.74,
+              "ODAC": 0.73,
+              "NJAC": 0.72,
+              "MIAA": 0.71,
+              "MAC": 0.70,
+              "SCIAC": 0.69,
+              "NESCAC": 0.68,
+              "LANDMARK": 0.66,
+              "NEWMAC": 0.64,
+              "NACC": 0.62,
+              "HCAC": 0.60,
+              "MWC": 0.59,
+              "CNE": 0.57,
+              "MASCAC": 0.55,
+              "SCAC": 0.54,
+              "USAS": 0.53,
+              "UMAC": 0.50,
+              "IND": 0.50
           }
 
           excluded_ids = set()
@@ -103,25 +205,11 @@ jobs:
               "ncaa_fcs.json",
               "ncaa_dii.json"
           ]:
-              path = Path("teams/north_america") / filename
+              path = "teams/north_america/" + filename
 
-              assert path.exists(), f"Missing catalog: {path}"
-
-              catalog = json.loads(path.read_text())
-
-              for team in catalog["teams"]:
+              for team in load(path)["teams"]:
                   if team.get("espn_id"):
                       excluded_ids.add(str(team["espn_id"]))
-
-          print("Existing NCAA team IDs:", len(excluded_ids))
-
-          data = fetch(STANDINGS)
-
-          teams = []
-          seen = set()
-          duplicates = []
-          overlaps = []
-          unknown_groups = Counter()
 
           def walk(node):
               name = node.get("name", "")
@@ -137,6 +225,86 @@ jobs:
               for child in node.get("children", []):
                   yield from walk(child)
 
+          def overall_stats(stats):
+              # ESPN returns overall, home, away and
+              # conference statistics in repeated blocks.
+              # Use only the first overall block.
+              block = []
+
+              for stat in stats:
+                  block.append(stat)
+
+                  if norm(stat.get("name", "")) == "OVERALL":
+                      return block
+
+              return stats
+
+          def number(stats, names):
+              wanted = {norm(n) for n in names}
+
+              for stat in stats:
+                  keys = {
+                      norm(stat.get("name", "")),
+                      norm(stat.get("abbreviation", "")),
+                      norm(stat.get("displayName", ""))
+                  }
+
+                  if wanted.intersection(keys):
+                      for value in [
+                          stat.get("value"),
+                          stat.get("displayValue")
+                      ]:
+                          try:
+                              return float(
+                                  str(value).replace(",", "")
+                              )
+                          except (ValueError, TypeError):
+                              continue
+
+              return None
+
+          def get_record(stats):
+              for stat in stats:
+                  if norm(stat.get("name", "")) != "OVERALL":
+                      continue
+
+                  for value in [
+                      stat.get("displayValue", ""),
+                      stat.get("summary", ""),
+                      stat.get("value", "")
+                  ]:
+                      match = re.fullmatch(
+                          r"(\d+)-(\d+)(?:-(\d+))?",
+                          str(value).strip()
+                      )
+
+                      if match:
+                          return (
+                              int(match.group(1)),
+                              int(match.group(2)),
+                              int(match.group(3) or 0)
+                          )
+
+              return None
+
+          def image_valid(header):
+              return (
+                  header.startswith(b"\x89PNG\r\n\x1a\n")
+                  or header.startswith(b"\xff\xd8\xff")
+                  or header.startswith(b"GIF87a")
+                  or header.startswith(b"GIF89a")
+                  or (
+                      header.startswith(b"RIFF")
+                      and header[8:12] == b"WEBP"
+                  )
+              )
+
+          data = fetch(STANDINGS)
+
+          teams = []
+          seen = set()
+          codes = set()
+
           for group, abbreviation, entries in walk(data):
 
               conference = (
@@ -145,52 +313,109 @@ jobs:
               )
 
               if not conference:
-                  unknown_groups[group] += len(entries)
                   continue
 
               for entry in entries:
 
-                  team = entry.get("team", {})
-                  eid = str(team.get("id", ""))
+                  t = entry.get("team", {})
+                  eid = str(t.get("id", ""))
 
-                  if not eid:
+                  if not eid or eid in excluded_ids:
                       continue
 
-                  if eid in excluded_ids:
-                      overlaps.append(team.get("displayName", eid))
-                      continue
-
-                  if eid in seen:
-                      duplicates.append(team.get("displayName", eid))
-                      continue
+                  assert eid not in seen, (
+                      f"Duplicate ESPN ID: {eid}"
+                  )
 
                   seen.add(eid)
 
-                  if not team.get("abbreviation"):
-                      try:
-                          detail = fetch(
-                              f"{BASE}/teams/{eid}"
-                          ).get("team", {})
+                  if not t.get("abbreviation"):
+                      detail = fetch(
+                          f"{BASE}/teams/{eid}"
+                      ).get("team", {})
 
-                          team = {**team, **detail}
+                      t = {**t, **detail}
 
-                      except Exception:
-                          pass
-
-                  name = team.get(
-                      "displayName",
-                      team.get("name", eid)
+                  name = t.get(
+                      "displayName", t.get("name", eid)
                   )
 
                   code = norm(
-                      team.get("abbreviation") or eid
+                      t.get("abbreviation") or eid
                   )
 
-                  logos = team.get("logos", [])
+                  assert code not in codes, (
+                      f"Duplicate team code: {code}"
+                  )
+
+                  codes.add(code)
+
+                  tid = f"{LEAGUE}_{code}"
+
+                  stats = overall_stats(
+                      entry.get("stats", [])
+                  )
+
+                  record = get_record(stats)
+
+                  pf = number(
+                      stats, ["pointsFor", "PF"]
+                  )
+
+                  pa = number(
+                      stats, ["pointsAgainst", "PA"]
+                  )
+
+                  complete = (
+                      record is not None
+                      and sum(record) > 0
+                      and pf is not None
+                      and pa is not None
+                  )
+
+                  if record and sum(record) > 0:
+                      wins, losses, ties = record
+                      games = sum(record)
+
+                      win_pct = (
+                          wins + 0.5 * ties
+                      ) / games
+
+                      record_text = f"{wins}-{losses}"
+
+                      if ties:
+                          record_text += f"-{ties}"
+
+                  else:
+                      wins = losses = ties = 0
+                      games = 0
+                      win_pct = 0.5
+                      record_text = "Unknown"
+
+                  ppg = (
+                      pf / games
+                      if games and pf is not None
+                      else 25.0
+                  )
+
+                  papg = (
+                      pa / games
+                      if games and pa is not None
+                      else 25.0
+                  )
+
+                  strength = (
+                      0.35 * win_pct
+                      + 0.25 * clamp(ppg / 50, 0, 1)
+                      + 0.25 * clamp(
+                          (50 - papg) / 50, 0, 1
+                      )
+                      + 0.15 * conference_strength[conference]
+                  )
 
                   candidates = [
                       logo["href"]
-                      for logo in logos
+                      for logo in t.get("logos", [])
                       if logo.get("href")
                   ]
 
@@ -199,193 +424,420 @@ jobs:
                       f"/ncaa/500/{eid}.png"
                   )
 
+                  aliases = list(dict.fromkeys(
+                      str(x) for x in [
+                          name,
+                          t.get("location"),
+                          t.get("shortDisplayName"),
+                          t.get("name"),
+                          code,
+                          f"DIII {name}",
+                          f"DIII {code}",
+                          f"D3 {name}",
+                          f"{name} {YEAR}",
+                          tid
+                      ] if x
+                  ))
+
                   teams.append({
-                      "name": name,
+                      "id": tid,
                       "code": code,
-                      "espn_id": eid,
+                      "name": name,
+                      "aliases": aliases,
+                      "league": LEAGUE,
+                      "country": "United States",
+                      "season": YEAR,
                       "conference": conference,
-                      "logo_candidates": list(
-                          dict.fromkeys(candidates)
+                      "division": "DIII",
+                      "espn_id": eid,
+                      "emoji_name": tid.lower(),
+                      "emoji_id": None,
+                      "playable": True,
+                      "status": "active",
+                      "default_ruleset": "NCAA",
+                      "rating_status": (
+                          "estimated" if complete
+                          else "provisional"
                       ),
-                      "standings": entry.get("stats", [])
+                      "rating_version": VERSION,
+                      "rating_basis": (
+                          "2026 ESPN standings, scoring "
+                          "performance and estimated "
+                          "conference strength"
+                      ),
+                      "season_record": record_text,
+                      "_strength": strength,
+                      "_ppg": ppg,
+                      "_papg": papg,
+                      "_candidates": list(
+                          dict.fromkeys(candidates)
+                      )
                   })
 
-          teams.sort(key=lambda t: t["name"].lower())
+          assert len(teams) == 244, (
+              f"Expected 244 teams, got {len(teams)}"
+          )
 
-          def check_logo(team):
+          groups = defaultdict(list)
 
-              for url in team["logo_candidates"]:
+          for team in teams:
+              groups[team["conference"]].append(team)
 
+          assert {
+              k: len(v) for k, v in groups.items()
+          } == expected_counts, "Conference count changed"
+
+          assert set(CUSTOM_LOGOS).issubset(seen)
+
+          def assign_logo(team):
+              eid = team["espn_id"]
+
+              if eid in CUSTOM_LOGOS:
+                  path = LOGO_DIR + CUSTOM_LOGOS[eid]
+
+                  assert Path(path).is_file(), (
+                      f"Missing custom logo: {path}"
+                  )
+
+                  with open(path, "rb") as f:
+                      assert image_valid(f.read(16)), (
+                          f"Invalid custom image: {path}"
+                      )
+
+                  team["logo"] = RAW + quote(path, safe="/")
+                  team["logo_source"] = "GitHub"
+                  return team
+
+              for url in team["_candidates"]:
                   try:
-                      request = Request(
+                      req = Request(
                           url,
                           headers={"User-Agent": "Mozilla/5.0"}
                       )
 
-                      with urlopen(
-                          request, timeout=15
-                      ) as response:
-
-                          header = response.read(16)
-
-                          valid = (
-                              header.startswith(b"\x89PNG\r\n\x1a\n")
-                              or header.startswith(b"\xff\xd8\xff")
-                              or header.startswith(b"GIF87a")
-                              or header.startswith(b"GIF89a")
-                              or (
-                                  header.startswith(b"RIFF")
-                                  and header[8:12] == b"WEBP"
-                              )
-                          )
-
-                          if valid:
+                      with urlopen(req, timeout=20) as r:
+                          if image_valid(r.read(16)):
                               team["logo"] = url
-                              team["logo_valid"] = True
+                              team["logo_source"] = "ESPN"
                               return team
 
                   except Exception:
                       continue
 
-              team["logo"] = None
-              team["logo_valid"] = False
-
-              return team
+              raise RuntimeError(
+                  f"Missing logo: {team['name']}"
+              )
 
           with ThreadPoolExecutor(max_workers=8) as pool:
-              teams = list(pool.map(check_logo, teams))
+              teams = list(pool.map(assign_logo, teams))
 
-          groups = Counter(
-              t["conference"] for t in teams
+          # National rankings and ratings
+
+          teams.sort(
+              key=lambda t: (
+                  -t["_strength"],
+                  t["name"]
+              )
           )
 
-          codes = Counter(
-              t["code"] for t in teams
-          )
-
-          missing_logos = [
-              t for t in teams if not t["logo_valid"]
+          bands = [
+              (1, 12, 86, 82, "S"),
+              (13, 45, 81, 75, "A"),
+              (46, 90, 74, 68, "B"),
+              (91, 165, 67, 57, "C"),
+              (166, 210, 56, 47, "D"),
+              (211, 244, 46, 38, "E")
           ]
 
-          duplicate_codes = [
-              code for code, count in codes.items()
-              if count > 1
+          fields = [
+              "passing_offense",
+              "rushing_offense",
+              "passing_defense",
+              "rushing_defense",
+              "special_teams",
+              "discipline"
           ]
 
-          print("\n===== NCAA DIII AUDIT =====")
-          print("Season:", YEAR)
-          print("Total teams:", len(teams))
-          print("Conference groups:", len(groups))
-          print("Valid logos:", len(teams)-len(missing_logos))
-          print("Missing logos:", len(missing_logos))
+          def get_rating(rank):
+              for start, end, high, low, tier in bands:
+                  if start <= rank <= end:
+                      progress = (
+                          (rank-start) / (end-start)
+                      )
 
-          print("\n===== CONFERENCES =====")
+                      return (
+                          round(
+                              high-progress*(high-low)
+                          ),
+                          tier
+                      )
 
-          for group, count in sorted(groups.items()):
-              print(f"{group}: {count} teams")
+              raise ValueError("Invalid rank")
 
-          print("\n===== COMPLETE ROSTER =====")
+          for rank, team in enumerate(teams, 1):
+
+              target, tier = get_rating(rank)
+
+              offense = clamp(
+                  round((team["_ppg"]-25)*0.5),
+                  -12, 12
+              )
+
+              defense = clamp(
+                  round((25-team["_papg"])*0.5),
+                  -12, 12
+              )
+
+              values = [
+                  target + offense,
+                  target + offense,
+                  target + defense,
+                  target + defense,
+                  target - 3,
+                  target - 4
+              ]
+
+              values = [
+                  clamp(v, 10, 200)
+                  for v in values
+              ]
+
+              difference = target*6-sum(values)
+
+              while difference:
+                  for i in range(6):
+
+                      if difference > 0 and values[i] < 200:
+                          values[i] += 1
+                          difference -= 1
+
+                      elif difference < 0 and values[i] > 10:
+                          values[i] -= 1
+                          difference += 1
+
+                      if difference == 0:
+                          break
+
+              assert sum(values) == target*6
+
+              team["stats"] = dict(zip(fields, values))
+              team["overall"] = target
+              team["national_rank"] = rank
+              team["rating_tier"] = tier
+
+              print(
+                  f"#{rank:03d} | "
+                  f"{target} OVR | "
+                  f"{tier} | "
+                  f"{team['season_record']} | "
+                  f"{team['name']}"
+              )
+
+              for key in list(team):
+                  if key.startswith("_"):
+                      del team[key]
+
+          assert min(t["overall"] for t in teams) == 38
+          assert max(t["overall"] for t in teams) == 86
+
+          assert all(t["logo"] for t in teams)
+
+          # Preserve stable alphabetical catalog positions.
+
+          teams.sort(key=lambda t: t["name"].lower())
+
+          groups = defaultdict(list)
 
           for team in teams:
+              groups[team["conference"]].append(team)
 
-              status = (
-                  "LOGO OK"
-                  if team["logo_valid"]
-                  else "MISSING LOGO"
+          index = load(IDX)
+          browse = load(BRW)
+
+          # Remove only previous DIII 2026 entries.
+
+          old_keys = {
+              key
+              for key, value in index["teams"].items()
+              if value.get("league") == LEAGUE
+              and str(value.get("season")) == str(YEAR)
+          }
+
+          for key in old_keys:
+              del index["teams"][key]
+
+          for alias in list(index["lookup"]):
+
+              entry = index["lookup"][alias]
+
+              entry["keys"] = [
+                  key for key in entry["keys"]
+                  if key not in old_keys
+              ]
+
+              if not entry["keys"]:
+                  del index["lookup"][alias]
+
+          for position, team in enumerate(teams):
+
+              key = f"{team['id']}_{YEAR}"
+
+              index["teams"][key] = {
+                  "id": team["id"],
+                  "season": YEAR,
+                  "name": team["name"],
+                  "league": LEAGUE,
+                  "code": team["code"],
+                  "file": CAT,
+                  "position": position
+              }
+
+              for alias in set([
+                  key,
+                  team["id"],
+                  *team["aliases"]
+              ]):
+
+                  entry = index["lookup"].setdefault(
+                      alias.strip().lower(),
+                      {"keys": []}
+                  )
+
+                  if key not in entry["keys"]:
+                      entry["keys"].append(key)
+
+          for entry in index["lookup"].values():
+
+              entry["count"] = len(entry["keys"])
+
+              entry["choices"] = "\n".join(
+                  f"{index['teams'][k]['name']} "
+                  f"({index['teams'][k]['league']}, "
+                  f"{index['teams'][k]['season']}) "
+                  f"— `!stats {k}`"
+                  for k in entry["keys"]
               )
 
-              print(
-                  f"{team['conference']} | "
-                  f"{team['code']} | "
-                  f"{team['name']} | "
-                  f"ESPN {team['espn_id']} | "
-                  f"{status}"
+          # Conference browsing
+
+          old_pages = {
+              k for k in browse["pages"]
+              if k == LEAGUE
+              or k.startswith(LEAGUE + "_")
+          }
+
+          for key in old_pages:
+              del browse["pages"][key]
+
+          for alias in list(browse["aliases"]):
+              if browse["aliases"][alias] in old_pages:
+                  del browse["aliases"][alias]
+
+          menu = [
+              f"**{YEAR} — {len(teams)} Playable Teams**",
+              "",
+              "**Conferences**"
+          ]
+
+          for conference, members in sorted(groups.items()):
+
+              pid = f"{LEAGUE}_{conference}"
+
+              body = "\n".join(
+                  f"`{t['id']}_{YEAR}` — {t['name']}"
+                  for t in members
               )
 
-          print("\n===== MISSING LOGOS =====")
+              assert len(body) <= 4096
 
-          for team in missing_logos:
-              print(
-                  f"{team['name']} | "
-                  f"{team['code']} | "
-                  f"ESPN {team['espn_id']}"
+              browse["pages"][pid] = {
+                  "title": f"NCAA DIII — {conference}",
+                  "body": body
+              }
+
+              for alias in [
+                  f"diii {conference.lower()}",
+                  f"d3 {conference.lower()}",
+                  f"ncaa diii {conference.lower()}",
+                  pid.lower()
+              ]:
+                  browse["aliases"][alias] = pid
+
+              menu.append(
+                  f"`!leagues DIII {conference}`"
+                  f" — {len(members)} teams"
               )
 
-          if not missing_logos:
-              print("None")
+          browse["pages"][LEAGUE] = {
+              "title": "NCAA Division III",
+              "body": "\n".join(menu)
+          }
 
-          print("\n===== DUPLICATE ESPN IDS =====")
-          print(duplicates or "None")
+          for alias in [
+              "diii",
+              "d3",
+              "ncaa_diii",
+              "ncaa diii",
+              "ncaa d3",
+              "diii 2026",
+              "ncaa division iii"
+          ]:
+              browse["aliases"][alias] = LEAGUE
 
-          print("\n===== DUPLICATE TEAM CODES =====")
-          print(duplicate_codes or "None")
+          save(CAT, {
+              "schema": 1,
+              "league": LEAGUE,
+              "season": YEAR,
+              "rating_version": VERSION,
+              "teams": teams
+          })
 
-          print("\n===== EXISTING NCAA OVERLAPS =====")
-          print(overlaps or "None")
+          save(IDX, index)
+          save(BRW, browse)
 
-          print("\n===== UNSELECTED GROUPS =====")
-
-          for group, count in sorted(unknown_groups.items()):
-              print(f"{group}: {count}")
+          print("\n===== DIII REGISTRATION COMPLETE =====")
+          print("Teams: 244")
+          print("Conference groups: 30")
+          print("Rating range: 38-86")
+          print("Custom logos: 5")
+          print("ESPN logos: 239")
+          print("Existing leagues preserved.")
 
           print("\n===== PRIORITY SCHOOLS =====")
 
-          priority = [
-              "North Central",
-              "Mount Union",
-              "Wartburg",
-              "Ithaca",
-              "Wisconsin",
-              "Johns Hopkins",
-              "Mary Hardin",
-              "Cortland"
-          ]
-
-          for team in teams:
-
+          for team in sorted(
+              teams,
+              key=lambda t: t["national_rank"]
+          ):
               if any(
-                  norm(name) in norm(team["name"])
-                  for name in priority
+                  name in team["name"].lower()
+                  for name in [
+                      "wartburg",
+                      "ithaca",
+                      "north central",
+                      "mount union",
+                      "whitewater",
+                      "cortland"
+                  ]
               ):
-
                   print(
-                      f"{team['name']} | "
-                      f"{team['conference']}"
+                      team["name"],
+                      team["season_record"],
+                      "OVR:", team["overall"],
+                      "Rank:", team["national_rank"]
                   )
-
-                  for stat in team["standings"]:
-                      print(
-                          stat.get("name", ""),
-                          stat.get(
-                              "displayValue",
-                              stat.get("value", "")
-                          )
-                      )
-
-          report = {
-              "season": YEAR,
-              "team_count": len(teams),
-              "conference_counts": dict(groups),
-              "missing_logos": missing_logos,
-              "duplicate_codes": duplicate_codes,
-              "duplicate_ids": duplicates,
-              "existing_overlaps": overlaps,
-              "unselected_groups": dict(unknown_groups),
-              "teams": teams
-          }
-
-          Path("diii-audit.json").write_text(
-              json.dumps(report, indent=2)
-          )
-
-          print("\n===== AUDIT COMPLETE =====")
-          print("No existing catalogs were modified.")
 
           PY
 
-      - name: Upload DIII Audit Report
-        uses: actions/upload-artifact@v4
-        with:
-          name: ncaa-diii-audit
-          path: diii-audit.json
-          retention-days: 30
+      - name: Commit NCAA DIII Teams
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+
+          git add teams/north_america/ncaa_diii.json
+          git add catalogs/team_index.json
+          git add catalogs/browse.json
+
+          git diff --cached --quiet || git commit -m "Register 244 NCAA Division III teams"
+
+          git push origin HEAD:main
