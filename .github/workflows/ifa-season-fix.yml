@@ -1,0 +1,191 @@
+name: Fix IFA Season to 2025
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix-season:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Correct IFA season
+        run: |
+          python3 <<'PY'
+          import json
+          import re
+          from pathlib import Path
+
+          CAT = Path("teams/north_america/ifa.json")
+          IDX = Path("catalogs/team_index.json")
+          BRW = Path("catalogs/browse.json")
+
+          def load(path):
+              return json.loads(path.read_text())
+
+          def save(path, data):
+              path.write_text(
+                  json.dumps(data, indent=2, ensure_ascii=False) + "\n"
+              )
+
+          data = load(CAT)
+          index = load(IDX)
+          browse = load(BRW)
+
+          teams = data["teams"]
+
+          assert len(teams) == 25
+          assert all(t["league"] == "IFA" for t in teams)
+
+          mapping = {}
+
+          data["season"] = 2025
+
+          for team in teams:
+              old = team["id"] + "_2026"
+              new = team["id"] + "_2025"
+
+              mapping[old] = new
+
+              team["season"] = 2025
+
+              team["aliases"] = [
+                  a.replace("2026", "2025")
+                  for a in team["aliases"]
+              ]
+
+              if new not in team["aliases"]:
+                  team["aliases"].append(new)
+
+          for old, new in mapping.items():
+              if old in index["teams"]:
+                  assert new not in index["teams"]
+                  entry = index["teams"].pop(old)
+                  entry["season"] = 2025
+                  index["teams"][new] = entry
+
+              assert new in index["teams"]
+
+          lookup = {}
+
+          for alias, entry in index["lookup"].items():
+              for key in entry["keys"]:
+                  new_key = mapping.get(key, key)
+
+                  new_alias = alias
+
+                  if new_key in mapping.values():
+                      new_alias = alias.replace("2026", "2025")
+
+                  target = lookup.setdefault(
+                      new_alias,
+                      {"count": 0, "keys": [], "choices": ""}
+                  )
+
+                  if new_key not in target["keys"]:
+                      target["keys"].append(new_key)
+
+          for team in teams:
+              key = team["id"] + "_2025"
+
+              for alias in team["aliases"]:
+                  alias = alias.strip().lower()
+
+                  entry = lookup.setdefault(
+                      alias,
+                      {"count": 0, "keys": [], "choices": ""}
+                  )
+
+                  if key not in entry["keys"]:
+                      entry["keys"].append(key)
+
+          for entry in lookup.values():
+              entry["count"] = len(entry["keys"])
+
+              entry["choices"] = "\n".join(
+                  "{} ({}, {}) — `!stats {}`".format(
+                      index["teams"][k]["name"],
+                      index["teams"][k]["league"],
+                      index["teams"][k]["season"],
+                      k
+                  )
+                  for k in entry["keys"]
+              )
+
+          index["lookup"] = lookup
+
+          for key, page in browse["pages"].items():
+              for field in ["title", "body"]:
+                  if field not in page:
+                      continue
+
+                  value = page[field]
+
+                  if key.startswith("IFA"):
+                      value = value.replace("2026", "2025")
+
+                  value = re.sub(
+                      r"(IFA_[A-Z0-9]+)_2026",
+                      r"\g<1>_2025",
+                      value
+                  )
+
+                  value = value.replace(
+                      "IFA 2026", "IFA 2025"
+                  )
+
+                  page[field] = value
+
+          aliases = {}
+
+          for alias, page in browse["aliases"].items():
+              if page.startswith("IFA"):
+                  alias = alias.replace("2026", "2025")
+                  page = page.replace("2026", "2025")
+
+              aliases[alias] = page
+
+          browse["aliases"] = aliases
+
+          for key in list(browse["pages"]):
+              if key.startswith("IFA") and "2026" in key:
+                  new = key.replace("2026", "2025")
+                  browse["pages"][new] = browse["pages"].pop(key)
+
+          ifa = [
+              k for k, v in index["teams"].items()
+              if v["league"] == "IFA"
+          ]
+
+          assert len(ifa) == 25
+          assert all(k.endswith("_2025") for k in ifa)
+          assert all(t["season"] == 2025 for t in teams)
+
+          save(CAT, data)
+          save(IDX, index)
+          save(BRW, browse)
+
+          print("Successfully corrected all 25 IFA teams.")
+          print("Season: 2025")
+          print("Ratings and logos preserved.")
+          PY
+
+      - name: Commit season correction
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add teams/north_america/ifa.json
+          git add catalogs/team_index.json
+          git add catalogs/browse.json
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Correct IFA season from 2026 to 2025"
+            git push origin HEAD:main
+          fi
