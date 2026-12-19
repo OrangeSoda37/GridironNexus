@@ -573,12 +573,13 @@
       "choices": "Baltimore Ravens (NFL, 2026) — `!stats NFL_BAL_2026`"
     },
     "bal": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NFL_BAL_2026",
-        "AAFC_BAL_1947"
+        "AAFC_BAL_1947",
+        "IFA_BAL_2026"
       ],
-      "choices": "Baltimore Ravens (NFL, 2026) — `!stats NFL_BAL_2026`\nBaltimore Colts (AAFC, 1947) — `!stats AAFC_BAL_1947`"
+      "choices": "Baltimore Ravens (NFL, 2026) — `!stats NFL_BAL_2026`\nBaltimore Colts (AAFC, 1947) — `!stats AAFC_BAL_1947`\nBaltimore Lightning (IFA, 2026) — `!stats IFA_BAL_2026`"
     },
     "baltimore ravens": {
       "count": 1,
@@ -725,15 +726,16 @@
       "choices": "Cincinnati Bengals (NFL, 2026) — `!stats NFL_CIN_2026`"
     },
     "cin": {
-      "count": 5,
+      "count": 6,
       "keys": [
         "NFL_CIN_2026",
         "AFL_CIN_1968",
         "IAL_CIN_2026",
         "NCAA_FBS_CIN_2026",
-        "COFL_CIN_2026"
+        "COFL_CIN_2026",
+        "IFA_CIN_2026"
       ],
-      "choices": "Cincinnati Bengals (NFL, 2026) — `!stats NFL_CIN_2026`\nCincinnati Bengals (AFL, 1968) — `!stats AFL_CIN_1968`\nCincinnati Slingers (IAL, 2026) — `!stats IAL_CIN_2026`\nCincinnati Bearcats (NCAA_FBS, 2026) — `!stats NCAA_FBS_CIN_2026`\nCincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`"
+      "choices": "Cincinnati Bengals (NFL, 2026) — `!stats NFL_CIN_2026`\nCincinnati Bengals (AFL, 1968) — `!stats AFL_CIN_1968`\nCincinnati Slingers (IAL, 2026) — `!stats IAL_CIN_2026`\nCincinnati Bearcats (NCAA_FBS, 2026) — `!stats NCAA_FBS_CIN_2026`\nCincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`\nCincinnati Dukes (IFA, 2026) — `!stats IFA_CIN_2026`"
     },
     "cincinnati bengals": {
       "count": 2,
@@ -1763,11 +1765,12 @@
       "choices": "Colorado Stampede (UFL, 2027) — `!stats UFL_CST_2027`"
     },
     "stampede": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "UFL_CST_2027"
+        "UFL_CST_2027",
+        "IFA_SAS_2026"
       ],
-      "choices": "Colorado Stampede (UFL, 2027) — `!stats UFL_CST_2027`"
+      "choices": "Colorado Stampede (UFL, 2027) — `!stats UFL_CST_2027`\nSan Angelo Stampede (IFA, 2026) — `!stats IFA_SAS_2026`"
     },
     "ufl_col_2026": {
       "count": 1,
@@ -10200,10 +10203,11 @@
     },
     "sas": {
       "keys": [
-        "IAL_SAS_2026"
+        "IAL_SAS_2026",
+        "IFA_SAS_2026"
       ],
-      "count": 1,
-      "choices": "Saskatoon Krushers (IAL, 2026) — `!stats IAL_SAS_2026`"
+      "count": 2,
+      "choices": "Saskatoon Krushers (IAL, 2026) — `!stats IAL_SAS_2026`\nSan Angelo Stampede (IFA, 2026) — `!stats IFA_SAS_2026`"
     },
     "saskatoon krushers": {
       "keys": [
@@ -10542,10 +10546,11 @@
     },
     "kings": {
       "keys": [
-        "ELF_LEI_2023"
+        "ELF_LEI_2023",
+        "IFA_LVK_2026"
       ],
-      "count": 1,
-      "choices": "Leipzig Kings (ELF, 2023) — `!stats ELF_LEI_2023`"
+      "count": 2,
+      "choices": "Leipzig Kings (ELF, 2023) — `!stats ELF_LEI_2023`\nLas Vegas Kings (IFA, 2026) — `!stats IFA_LVK_2026`"
     },
     "leipzig kings 2023": {
       "keys": [
@@ -11393,10 +11398,11 @@
       "keys": [
         "ELF_NOR_2025",
         "EFA_NOR_2026",
-        "AFLE_NOR_2027"
+        "AFLE_NOR_2027",
+        "IFA_ARS_2026"
       ],
-      "count": 3,
-      "choices": "Nordic Storm (ELF, 2025) — `!stats ELF_NOR_2025`\nNordic Storm (EFA, 2026) — `!stats EFA_NOR_2026`\nNordic Storm (AFLE, 2027) — `!stats AFLE_NOR_2027`"
+      "count": 4,
+      "choices": "Nordic Storm (ELF, 2025) — `!stats ELF_NOR_2025`\nNordic Storm (EFA, 2026) — `!stats EFA_NOR_2026`\nNordic Storm (AFLE, 2027) — `!stats AFLE_NOR_2027`\nArkansas Storm (IFA, 2026) — `!stats IFA_ARS_2026`"
     },
     "elf_fen_2025": {
       "keys": [
@@ -14323,10 +14329,11 @@
       "keys": [
         "NCAA_FBS_JMU_2026",
         "NCAA_FCS_DUQ_2026",
-        "COFL_CIN_2026"
+        "COFL_CIN_2026",
+        "IFA_CIN_2026"
       ],
-      "count": 3,
-      "choices": "James Madison Dukes (NCAA_FBS, 2026) — `!stats NCAA_FBS_JMU_2026`\nDuquesne Dukes (NCAA_FCS, 2026) — `!stats NCAA_FCS_DUQ_2026`\nCincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`"
+      "count": 4,
+      "choices": "James Madison Dukes (NCAA_FBS, 2026) — `!stats NCAA_FBS_JMU_2026`\nDuquesne Dukes (NCAA_FCS, 2026) — `!stats NCAA_FCS_DUQ_2026`\nCincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`\nCincinnati Dukes (IFA, 2026) — `!stats IFA_CIN_2026`"
     },
     "james madison dukes": {
       "keys": [
@@ -16853,10 +16860,11 @@
     "rebels": {
       "keys": [
         "NCAA_FBS_MISS_2026",
-        "NCAA_FBS_UNLV_2026"
+        "NCAA_FBS_UNLV_2026",
+        "IFA_GER_2026"
       ],
-      "count": 2,
-      "choices": "Ole Miss Rebels (NCAA_FBS, 2026) — `!stats NCAA_FBS_MISS_2026`\nUNLV Rebels (NCAA_FBS, 2026) — `!stats NCAA_FBS_UNLV_2026`"
+      "count": 3,
+      "choices": "Ole Miss Rebels (NCAA_FBS, 2026) — `!stats NCAA_FBS_MISS_2026`\nUNLV Rebels (NCAA_FBS, 2026) — `!stats NCAA_FBS_UNLV_2026`\nGeorgia Rebels (IFA, 2026) — `!stats IFA_GER_2026`"
     },
     "ncaa miss": {
       "keys": [
@@ -17035,10 +17043,11 @@
     },
     "beavers": {
       "keys": [
-        "NCAA_FBS_ORST_2026"
+        "NCAA_FBS_ORST_2026",
+        "IFA_ALB_2026"
       ],
-      "count": 1,
-      "choices": "Oregon State Beavers (NCAA_FBS, 2026) — `!stats NCAA_FBS_ORST_2026`"
+      "count": 2,
+      "choices": "Oregon State Beavers (NCAA_FBS, 2026) — `!stats NCAA_FBS_ORST_2026`\nAlabama Beavers (IFA, 2026) — `!stats IFA_ALB_2026`"
     },
     "nittany lions": {
       "keys": [
@@ -17407,10 +17416,11 @@
     },
     "sac": {
       "keys": [
-        "NCAA_FBS_SAC_2026"
+        "NCAA_FBS_SAC_2026",
+        "IFA_SAC_2026"
       ],
-      "count": 1,
-      "choices": "Sacramento State Hornets (NCAA_FBS, 2026) — `!stats NCAA_FBS_SAC_2026`"
+      "count": 2,
+      "choices": "Sacramento State Hornets (NCAA_FBS, 2026) — `!stats NCAA_FBS_SAC_2026`\nSan Antonio Caballeros (IFA, 2026) — `!stats IFA_SAC_2026`"
     },
     "ncaa_fbs_sac": {
       "keys": [
@@ -17437,10 +17447,11 @@
       "keys": [
         "NCAA_FBS_SAC_2026",
         "NCAA_FCS_ALST_2026",
-        "NCAA_FCS_DSU_2026"
+        "NCAA_FCS_DSU_2026",
+        "IFA_TEH_2026"
       ],
-      "count": 3,
-      "choices": "Sacramento State Hornets (NCAA_FBS, 2026) — `!stats NCAA_FBS_SAC_2026`\nAlabama State Hornets (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALST_2026`\nDelaware State Hornets (NCAA_FCS, 2026) — `!stats NCAA_FCS_DSU_2026`"
+      "count": 4,
+      "choices": "Sacramento State Hornets (NCAA_FBS, 2026) — `!stats NCAA_FBS_SAC_2026`\nAlabama State Hornets (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALST_2026`\nDelaware State Hornets (NCAA_FCS, 2026) — `!stats NCAA_FCS_DSU_2026`\nTennessee Hornets (IFA, 2026) — `!stats IFA_TEH_2026`"
     },
     "sacramento state hornets 2026": {
       "keys": [
@@ -24222,10 +24233,11 @@
     },
     "sharks": {
       "keys": [
-        "NCAA_FCS_LIU_2026"
+        "NCAA_FCS_LIU_2026",
+        "IFA_CAS_2026"
       ],
-      "count": 1,
-      "choices": "Long Island University Sharks (NCAA_FCS, 2026) — `!stats NCAA_FCS_LIU_2026`"
+      "count": 2,
+      "choices": "Long Island University Sharks (NCAA_FCS, 2026) — `!stats NCAA_FCS_LIU_2026`\nCancun Sharks (IFA, 2026) — `!stats IFA_CAS_2026`"
     },
     "long island": {
       "keys": [
@@ -24705,10 +24717,11 @@
     },
     "hawks": {
       "keys": [
-        "NCAA_FCS_MONM_2026"
+        "NCAA_FCS_MONM_2026",
+        "IFA_WAH_2026"
       ],
-      "count": 1,
-      "choices": "Monmouth Hawks (NCAA_FCS, 2026) — `!stats NCAA_FCS_MONM_2026`"
+      "count": 2,
+      "choices": "Monmouth Hawks (NCAA_FCS, 2026) — `!stats NCAA_FCS_MONM_2026`\nWashington Hawks (IFA, 2026) — `!stats IFA_WAH_2026`"
     },
     "ncaa_fcs_monm": {
       "keys": [
@@ -27675,10 +27688,11 @@
     },
     "alb": {
       "keys": [
-        "NCAA_FCS_ALB_2026"
+        "NCAA_FCS_ALB_2026",
+        "IFA_ALB_2026"
       ],
-      "count": 1,
-      "choices": "UAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`"
+      "count": 2,
+      "choices": "UAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`\nAlabama Beavers (IFA, 2026) — `!stats IFA_ALB_2026`"
     },
     "fcs alb": {
       "keys": [
@@ -28801,25 +28815,28 @@
       "choices": "San Antonio Toros (COFL, 2026) — `!stats COFL_SAT_2026`"
     },
     "ohio valley ironmen": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "COFL_OVI_2026"
+        "COFL_OVI_2026",
+        "IFA_OVI_2026"
       ],
-      "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`"
+      "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`\nOhio Valley Ironmen (IFA, 2026) — `!stats IFA_OVI_2026`"
     },
     "ovi": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "COFL_OVI_2026"
+        "COFL_OVI_2026",
+        "IFA_OVI_2026"
       ],
-      "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`"
+      "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`\nOhio Valley Ironmen (IFA, 2026) — `!stats IFA_OVI_2026`"
     },
     "ironmen": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "COFL_OVI_2026"
+        "COFL_OVI_2026",
+        "IFA_OVI_2026"
       ],
-      "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`"
+      "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`\nOhio Valley Ironmen (IFA, 2026) — `!stats IFA_OVI_2026`"
     },
     "cofl ohio valley ironmen": {
       "count": 1,
@@ -28836,11 +28853,12 @@
       "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`"
     },
     "ohio valley ironmen 2026": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "COFL_OVI_2026"
+        "COFL_OVI_2026",
+        "IFA_OVI_2026"
       ],
-      "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`"
+      "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`\nOhio Valley Ironmen (IFA, 2026) — `!stats IFA_OVI_2026`"
     },
     "cofl ohio valley ironmen 2026": {
       "count": 1,
@@ -28913,11 +28931,12 @@
       "choices": "Texas Syndicate (COFL, 2026) — `!stats COFL_TXS_2026`"
     },
     "cincinnati dukes": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "COFL_CIN_2026"
+        "COFL_CIN_2026",
+        "IFA_CIN_2026"
       ],
-      "choices": "Cincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`"
+      "choices": "Cincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`\nCincinnati Dukes (IFA, 2026) — `!stats IFA_CIN_2026`"
     },
     "cofl cincinnati dukes": {
       "count": 1,
@@ -28934,11 +28953,12 @@
       "choices": "Cincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`"
     },
     "cincinnati dukes 2026": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "COFL_CIN_2026"
+        "COFL_CIN_2026",
+        "IFA_CIN_2026"
       ],
-      "choices": "Cincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`"
+      "choices": "Cincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`\nCincinnati Dukes (IFA, 2026) — `!stats IFA_CIN_2026`"
     },
     "cofl cincinnati dukes 2026": {
       "count": 1,
@@ -29116,25 +29136,28 @@
       "choices": "Milwaukee Silverbacks (COFL, 2027) — `!stats COFL_MIL_2027`"
     },
     "texas herd": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "COFL_TXH_2026"
+        "COFL_TXH_2026",
+        "IFA_TXH_2026"
       ],
-      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`"
+      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`\nTexas Herd (IFA, 2026) — `!stats IFA_TXH_2026`"
     },
     "txh": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "COFL_TXH_2026"
+        "COFL_TXH_2026",
+        "IFA_TXH_2026"
       ],
-      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`"
+      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`\nTexas Herd (IFA, 2026) — `!stats IFA_TXH_2026`"
     },
     "herd": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "COFL_TXH_2026"
+        "COFL_TXH_2026",
+        "IFA_TXH_2026"
       ],
-      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`"
+      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`\nTexas Herd (IFA, 2026) — `!stats IFA_TXH_2026`"
     },
     "cofl texas herd": {
       "count": 1,
@@ -29151,11 +29174,12 @@
       "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`"
     },
     "texas herd 2026": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "COFL_TXH_2026"
+        "COFL_TXH_2026",
+        "IFA_TXH_2026"
       ],
-      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`"
+      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`\nTexas Herd (IFA, 2026) — `!stats IFA_TXH_2026`"
     },
     "cofl texas herd 2026": {
       "count": 1,
@@ -29380,6 +29404,1063 @@
         "COFL_NOR_2026"
       ],
       "choices": "Norfolk Neptunes (COFL, 2026) — `!stats COFL_NOR_2026`"
+    },
+    "dallas prime": {
+      "count": 1,
+      "keys": [
+        "IFA_DAP_2026"
+      ],
+      "choices": "Dallas Prime (IFA, 2026) — `!stats IFA_DAP_2026`"
+    },
+    "dap": {
+      "count": 1,
+      "keys": [
+        "IFA_DAP_2026"
+      ],
+      "choices": "Dallas Prime (IFA, 2026) — `!stats IFA_DAP_2026`"
+    },
+    "prime": {
+      "count": 1,
+      "keys": [
+        "IFA_DAP_2026"
+      ],
+      "choices": "Dallas Prime (IFA, 2026) — `!stats IFA_DAP_2026`"
+    },
+    "ifa dallas prime": {
+      "count": 1,
+      "keys": [
+        "IFA_DAP_2026"
+      ],
+      "choices": "Dallas Prime (IFA, 2026) — `!stats IFA_DAP_2026`"
+    },
+    "ifa dap": {
+      "count": 1,
+      "keys": [
+        "IFA_DAP_2026"
+      ],
+      "choices": "Dallas Prime (IFA, 2026) — `!stats IFA_DAP_2026`"
+    },
+    "dallas prime 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_DAP_2026"
+      ],
+      "choices": "Dallas Prime (IFA, 2026) — `!stats IFA_DAP_2026`"
+    },
+    "ifa_dap_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_DAP_2026"
+      ],
+      "choices": "Dallas Prime (IFA, 2026) — `!stats IFA_DAP_2026`"
+    },
+    "fort worth drive": {
+      "count": 1,
+      "keys": [
+        "IFA_FWD_2026"
+      ],
+      "choices": "Fort Worth Drive (IFA, 2026) — `!stats IFA_FWD_2026`"
+    },
+    "fwd": {
+      "count": 1,
+      "keys": [
+        "IFA_FWD_2026"
+      ],
+      "choices": "Fort Worth Drive (IFA, 2026) — `!stats IFA_FWD_2026`"
+    },
+    "drive": {
+      "count": 1,
+      "keys": [
+        "IFA_FWD_2026"
+      ],
+      "choices": "Fort Worth Drive (IFA, 2026) — `!stats IFA_FWD_2026`"
+    },
+    "ifa fort worth drive": {
+      "count": 1,
+      "keys": [
+        "IFA_FWD_2026"
+      ],
+      "choices": "Fort Worth Drive (IFA, 2026) — `!stats IFA_FWD_2026`"
+    },
+    "ifa fwd": {
+      "count": 1,
+      "keys": [
+        "IFA_FWD_2026"
+      ],
+      "choices": "Fort Worth Drive (IFA, 2026) — `!stats IFA_FWD_2026`"
+    },
+    "fort worth drive 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_FWD_2026"
+      ],
+      "choices": "Fort Worth Drive (IFA, 2026) — `!stats IFA_FWD_2026`"
+    },
+    "ifa_fwd_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_FWD_2026"
+      ],
+      "choices": "Fort Worth Drive (IFA, 2026) — `!stats IFA_FWD_2026`"
+    },
+    "georgia rebels": {
+      "count": 1,
+      "keys": [
+        "IFA_GER_2026"
+      ],
+      "choices": "Georgia Rebels (IFA, 2026) — `!stats IFA_GER_2026`"
+    },
+    "ger": {
+      "count": 1,
+      "keys": [
+        "IFA_GER_2026"
+      ],
+      "choices": "Georgia Rebels (IFA, 2026) — `!stats IFA_GER_2026`"
+    },
+    "ifa georgia rebels": {
+      "count": 1,
+      "keys": [
+        "IFA_GER_2026"
+      ],
+      "choices": "Georgia Rebels (IFA, 2026) — `!stats IFA_GER_2026`"
+    },
+    "ifa ger": {
+      "count": 1,
+      "keys": [
+        "IFA_GER_2026"
+      ],
+      "choices": "Georgia Rebels (IFA, 2026) — `!stats IFA_GER_2026`"
+    },
+    "georgia rebels 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_GER_2026"
+      ],
+      "choices": "Georgia Rebels (IFA, 2026) — `!stats IFA_GER_2026`"
+    },
+    "ifa_ger_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_GER_2026"
+      ],
+      "choices": "Georgia Rebels (IFA, 2026) — `!stats IFA_GER_2026`"
+    },
+    "san angelo stampede": {
+      "count": 1,
+      "keys": [
+        "IFA_SAS_2026"
+      ],
+      "choices": "San Angelo Stampede (IFA, 2026) — `!stats IFA_SAS_2026`"
+    },
+    "ifa san angelo stampede": {
+      "count": 1,
+      "keys": [
+        "IFA_SAS_2026"
+      ],
+      "choices": "San Angelo Stampede (IFA, 2026) — `!stats IFA_SAS_2026`"
+    },
+    "ifa sas": {
+      "count": 1,
+      "keys": [
+        "IFA_SAS_2026"
+      ],
+      "choices": "San Angelo Stampede (IFA, 2026) — `!stats IFA_SAS_2026`"
+    },
+    "san angelo stampede 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_SAS_2026"
+      ],
+      "choices": "San Angelo Stampede (IFA, 2026) — `!stats IFA_SAS_2026`"
+    },
+    "ifa_sas_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_SAS_2026"
+      ],
+      "choices": "San Angelo Stampede (IFA, 2026) — `!stats IFA_SAS_2026`"
+    },
+    "huntsville astros": {
+      "count": 1,
+      "keys": [
+        "IFA_HUA_2026"
+      ],
+      "choices": "Huntsville Astros (IFA, 2026) — `!stats IFA_HUA_2026`"
+    },
+    "hua": {
+      "count": 1,
+      "keys": [
+        "IFA_HUA_2026"
+      ],
+      "choices": "Huntsville Astros (IFA, 2026) — `!stats IFA_HUA_2026`"
+    },
+    "astros": {
+      "count": 1,
+      "keys": [
+        "IFA_HUA_2026"
+      ],
+      "choices": "Huntsville Astros (IFA, 2026) — `!stats IFA_HUA_2026`"
+    },
+    "ifa huntsville astros": {
+      "count": 1,
+      "keys": [
+        "IFA_HUA_2026"
+      ],
+      "choices": "Huntsville Astros (IFA, 2026) — `!stats IFA_HUA_2026`"
+    },
+    "ifa hua": {
+      "count": 1,
+      "keys": [
+        "IFA_HUA_2026"
+      ],
+      "choices": "Huntsville Astros (IFA, 2026) — `!stats IFA_HUA_2026`"
+    },
+    "huntsville astros 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_HUA_2026"
+      ],
+      "choices": "Huntsville Astros (IFA, 2026) — `!stats IFA_HUA_2026`"
+    },
+    "ifa_hua_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_HUA_2026"
+      ],
+      "choices": "Huntsville Astros (IFA, 2026) — `!stats IFA_HUA_2026`"
+    },
+    "tampa bay tornadoes": {
+      "count": 1,
+      "keys": [
+        "IFA_TBT_2026"
+      ],
+      "choices": "Tampa Bay Tornadoes (IFA, 2026) — `!stats IFA_TBT_2026`"
+    },
+    "tbt": {
+      "count": 1,
+      "keys": [
+        "IFA_TBT_2026"
+      ],
+      "choices": "Tampa Bay Tornadoes (IFA, 2026) — `!stats IFA_TBT_2026`"
+    },
+    "tornadoes": {
+      "count": 1,
+      "keys": [
+        "IFA_TBT_2026"
+      ],
+      "choices": "Tampa Bay Tornadoes (IFA, 2026) — `!stats IFA_TBT_2026`"
+    },
+    "ifa tampa bay tornadoes": {
+      "count": 1,
+      "keys": [
+        "IFA_TBT_2026"
+      ],
+      "choices": "Tampa Bay Tornadoes (IFA, 2026) — `!stats IFA_TBT_2026`"
+    },
+    "ifa tbt": {
+      "count": 1,
+      "keys": [
+        "IFA_TBT_2026"
+      ],
+      "choices": "Tampa Bay Tornadoes (IFA, 2026) — `!stats IFA_TBT_2026`"
+    },
+    "tampa bay tornadoes 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_TBT_2026"
+      ],
+      "choices": "Tampa Bay Tornadoes (IFA, 2026) — `!stats IFA_TBT_2026`"
+    },
+    "ifa_tbt_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_TBT_2026"
+      ],
+      "choices": "Tampa Bay Tornadoes (IFA, 2026) — `!stats IFA_TBT_2026`"
+    },
+    "chihuahua rebelión": {
+      "count": 1,
+      "keys": [
+        "IFA_CHR_2026"
+      ],
+      "choices": "Chihuahua Rebelión (IFA, 2026) — `!stats IFA_CHR_2026`"
+    },
+    "chr": {
+      "count": 1,
+      "keys": [
+        "IFA_CHR_2026"
+      ],
+      "choices": "Chihuahua Rebelión (IFA, 2026) — `!stats IFA_CHR_2026`"
+    },
+    "rebelión": {
+      "count": 1,
+      "keys": [
+        "IFA_CHR_2026"
+      ],
+      "choices": "Chihuahua Rebelión (IFA, 2026) — `!stats IFA_CHR_2026`"
+    },
+    "ifa chihuahua rebelión": {
+      "count": 1,
+      "keys": [
+        "IFA_CHR_2026"
+      ],
+      "choices": "Chihuahua Rebelión (IFA, 2026) — `!stats IFA_CHR_2026`"
+    },
+    "ifa chr": {
+      "count": 1,
+      "keys": [
+        "IFA_CHR_2026"
+      ],
+      "choices": "Chihuahua Rebelión (IFA, 2026) — `!stats IFA_CHR_2026`"
+    },
+    "chihuahua rebelión 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_CHR_2026"
+      ],
+      "choices": "Chihuahua Rebelión (IFA, 2026) — `!stats IFA_CHR_2026`"
+    },
+    "ifa_chr_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_CHR_2026"
+      ],
+      "choices": "Chihuahua Rebelión (IFA, 2026) — `!stats IFA_CHR_2026`"
+    },
+    "dallas pioneros": {
+      "count": 1,
+      "keys": [
+        "IFA_DPI_2026"
+      ],
+      "choices": "Dallas Pioneros (IFA, 2026) — `!stats IFA_DPI_2026`"
+    },
+    "dpi": {
+      "count": 1,
+      "keys": [
+        "IFA_DPI_2026"
+      ],
+      "choices": "Dallas Pioneros (IFA, 2026) — `!stats IFA_DPI_2026`"
+    },
+    "pioneros": {
+      "count": 1,
+      "keys": [
+        "IFA_DPI_2026"
+      ],
+      "choices": "Dallas Pioneros (IFA, 2026) — `!stats IFA_DPI_2026`"
+    },
+    "ifa dallas pioneros": {
+      "count": 1,
+      "keys": [
+        "IFA_DPI_2026"
+      ],
+      "choices": "Dallas Pioneros (IFA, 2026) — `!stats IFA_DPI_2026`"
+    },
+    "ifa dpi": {
+      "count": 1,
+      "keys": [
+        "IFA_DPI_2026"
+      ],
+      "choices": "Dallas Pioneros (IFA, 2026) — `!stats IFA_DPI_2026`"
+    },
+    "dallas pioneros 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_DPI_2026"
+      ],
+      "choices": "Dallas Pioneros (IFA, 2026) — `!stats IFA_DPI_2026`"
+    },
+    "ifa_dpi_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_DPI_2026"
+      ],
+      "choices": "Dallas Pioneros (IFA, 2026) — `!stats IFA_DPI_2026`"
+    },
+    "guadalajara tequileros": {
+      "count": 1,
+      "keys": [
+        "IFA_GUT_2026"
+      ],
+      "choices": "Guadalajara Tequileros (IFA, 2026) — `!stats IFA_GUT_2026`"
+    },
+    "gut": {
+      "count": 1,
+      "keys": [
+        "IFA_GUT_2026"
+      ],
+      "choices": "Guadalajara Tequileros (IFA, 2026) — `!stats IFA_GUT_2026`"
+    },
+    "tequileros": {
+      "count": 1,
+      "keys": [
+        "IFA_GUT_2026"
+      ],
+      "choices": "Guadalajara Tequileros (IFA, 2026) — `!stats IFA_GUT_2026`"
+    },
+    "ifa guadalajara tequileros": {
+      "count": 1,
+      "keys": [
+        "IFA_GUT_2026"
+      ],
+      "choices": "Guadalajara Tequileros (IFA, 2026) — `!stats IFA_GUT_2026`"
+    },
+    "ifa gut": {
+      "count": 1,
+      "keys": [
+        "IFA_GUT_2026"
+      ],
+      "choices": "Guadalajara Tequileros (IFA, 2026) — `!stats IFA_GUT_2026`"
+    },
+    "guadalajara tequileros 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_GUT_2026"
+      ],
+      "choices": "Guadalajara Tequileros (IFA, 2026) — `!stats IFA_GUT_2026`"
+    },
+    "ifa_gut_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_GUT_2026"
+      ],
+      "choices": "Guadalajara Tequileros (IFA, 2026) — `!stats IFA_GUT_2026`"
+    },
+    "cancun sharks": {
+      "count": 1,
+      "keys": [
+        "IFA_CAS_2026"
+      ],
+      "choices": "Cancun Sharks (IFA, 2026) — `!stats IFA_CAS_2026`"
+    },
+    "cas": {
+      "count": 1,
+      "keys": [
+        "IFA_CAS_2026"
+      ],
+      "choices": "Cancun Sharks (IFA, 2026) — `!stats IFA_CAS_2026`"
+    },
+    "ifa cancun sharks": {
+      "count": 1,
+      "keys": [
+        "IFA_CAS_2026"
+      ],
+      "choices": "Cancun Sharks (IFA, 2026) — `!stats IFA_CAS_2026`"
+    },
+    "ifa cas": {
+      "count": 1,
+      "keys": [
+        "IFA_CAS_2026"
+      ],
+      "choices": "Cancun Sharks (IFA, 2026) — `!stats IFA_CAS_2026`"
+    },
+    "cancun sharks 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_CAS_2026"
+      ],
+      "choices": "Cancun Sharks (IFA, 2026) — `!stats IFA_CAS_2026`"
+    },
+    "ifa_cas_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_CAS_2026"
+      ],
+      "choices": "Cancun Sharks (IFA, 2026) — `!stats IFA_CAS_2026`"
+    },
+    "las vegas kings": {
+      "count": 1,
+      "keys": [
+        "IFA_LVK_2026"
+      ],
+      "choices": "Las Vegas Kings (IFA, 2026) — `!stats IFA_LVK_2026`"
+    },
+    "lvk": {
+      "count": 1,
+      "keys": [
+        "IFA_LVK_2026"
+      ],
+      "choices": "Las Vegas Kings (IFA, 2026) — `!stats IFA_LVK_2026`"
+    },
+    "ifa las vegas kings": {
+      "count": 1,
+      "keys": [
+        "IFA_LVK_2026"
+      ],
+      "choices": "Las Vegas Kings (IFA, 2026) — `!stats IFA_LVK_2026`"
+    },
+    "ifa lvk": {
+      "count": 1,
+      "keys": [
+        "IFA_LVK_2026"
+      ],
+      "choices": "Las Vegas Kings (IFA, 2026) — `!stats IFA_LVK_2026`"
+    },
+    "las vegas kings 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_LVK_2026"
+      ],
+      "choices": "Las Vegas Kings (IFA, 2026) — `!stats IFA_LVK_2026`"
+    },
+    "ifa_lvk_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_LVK_2026"
+      ],
+      "choices": "Las Vegas Kings (IFA, 2026) — `!stats IFA_LVK_2026`"
+    },
+    "baltimore lightning": {
+      "count": 1,
+      "keys": [
+        "IFA_BAL_2026"
+      ],
+      "choices": "Baltimore Lightning (IFA, 2026) — `!stats IFA_BAL_2026`"
+    },
+    "lightning": {
+      "count": 1,
+      "keys": [
+        "IFA_BAL_2026"
+      ],
+      "choices": "Baltimore Lightning (IFA, 2026) — `!stats IFA_BAL_2026`"
+    },
+    "ifa baltimore lightning": {
+      "count": 1,
+      "keys": [
+        "IFA_BAL_2026"
+      ],
+      "choices": "Baltimore Lightning (IFA, 2026) — `!stats IFA_BAL_2026`"
+    },
+    "ifa bal": {
+      "count": 1,
+      "keys": [
+        "IFA_BAL_2026"
+      ],
+      "choices": "Baltimore Lightning (IFA, 2026) — `!stats IFA_BAL_2026`"
+    },
+    "baltimore lightning 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_BAL_2026"
+      ],
+      "choices": "Baltimore Lightning (IFA, 2026) — `!stats IFA_BAL_2026`"
+    },
+    "ifa_bal_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_BAL_2026"
+      ],
+      "choices": "Baltimore Lightning (IFA, 2026) — `!stats IFA_BAL_2026`"
+    },
+    "alabama beavers": {
+      "count": 1,
+      "keys": [
+        "IFA_ALB_2026"
+      ],
+      "choices": "Alabama Beavers (IFA, 2026) — `!stats IFA_ALB_2026`"
+    },
+    "ifa alabama beavers": {
+      "count": 1,
+      "keys": [
+        "IFA_ALB_2026"
+      ],
+      "choices": "Alabama Beavers (IFA, 2026) — `!stats IFA_ALB_2026`"
+    },
+    "ifa alb": {
+      "count": 1,
+      "keys": [
+        "IFA_ALB_2026"
+      ],
+      "choices": "Alabama Beavers (IFA, 2026) — `!stats IFA_ALB_2026`"
+    },
+    "alabama beavers 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_ALB_2026"
+      ],
+      "choices": "Alabama Beavers (IFA, 2026) — `!stats IFA_ALB_2026`"
+    },
+    "ifa_alb_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_ALB_2026"
+      ],
+      "choices": "Alabama Beavers (IFA, 2026) — `!stats IFA_ALB_2026`"
+    },
+    "arkansas storm": {
+      "count": 1,
+      "keys": [
+        "IFA_ARS_2026"
+      ],
+      "choices": "Arkansas Storm (IFA, 2026) — `!stats IFA_ARS_2026`"
+    },
+    "ars": {
+      "count": 1,
+      "keys": [
+        "IFA_ARS_2026"
+      ],
+      "choices": "Arkansas Storm (IFA, 2026) — `!stats IFA_ARS_2026`"
+    },
+    "ifa arkansas storm": {
+      "count": 1,
+      "keys": [
+        "IFA_ARS_2026"
+      ],
+      "choices": "Arkansas Storm (IFA, 2026) — `!stats IFA_ARS_2026`"
+    },
+    "ifa ars": {
+      "count": 1,
+      "keys": [
+        "IFA_ARS_2026"
+      ],
+      "choices": "Arkansas Storm (IFA, 2026) — `!stats IFA_ARS_2026`"
+    },
+    "arkansas storm 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_ARS_2026"
+      ],
+      "choices": "Arkansas Storm (IFA, 2026) — `!stats IFA_ARS_2026`"
+    },
+    "ifa_ars_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_ARS_2026"
+      ],
+      "choices": "Arkansas Storm (IFA, 2026) — `!stats IFA_ARS_2026`"
+    },
+    "pnw football": {
+      "count": 1,
+      "keys": [
+        "IFA_PNW_2026"
+      ],
+      "choices": "PNW Football (IFA, 2026) — `!stats IFA_PNW_2026`"
+    },
+    "pnw": {
+      "count": 1,
+      "keys": [
+        "IFA_PNW_2026"
+      ],
+      "choices": "PNW Football (IFA, 2026) — `!stats IFA_PNW_2026`"
+    },
+    "football": {
+      "count": 1,
+      "keys": [
+        "IFA_PNW_2026"
+      ],
+      "choices": "PNW Football (IFA, 2026) — `!stats IFA_PNW_2026`"
+    },
+    "ifa pnw football": {
+      "count": 1,
+      "keys": [
+        "IFA_PNW_2026"
+      ],
+      "choices": "PNW Football (IFA, 2026) — `!stats IFA_PNW_2026`"
+    },
+    "ifa pnw": {
+      "count": 1,
+      "keys": [
+        "IFA_PNW_2026"
+      ],
+      "choices": "PNW Football (IFA, 2026) — `!stats IFA_PNW_2026`"
+    },
+    "pnw football 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_PNW_2026"
+      ],
+      "choices": "PNW Football (IFA, 2026) — `!stats IFA_PNW_2026`"
+    },
+    "ifa_pnw_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_PNW_2026"
+      ],
+      "choices": "PNW Football (IFA, 2026) — `!stats IFA_PNW_2026`"
+    },
+    "erie express": {
+      "count": 1,
+      "keys": [
+        "IFA_ERE_2026"
+      ],
+      "choices": "Erie Express (IFA, 2026) — `!stats IFA_ERE_2026`"
+    },
+    "ere": {
+      "count": 1,
+      "keys": [
+        "IFA_ERE_2026"
+      ],
+      "choices": "Erie Express (IFA, 2026) — `!stats IFA_ERE_2026`"
+    },
+    "express": {
+      "count": 1,
+      "keys": [
+        "IFA_ERE_2026"
+      ],
+      "choices": "Erie Express (IFA, 2026) — `!stats IFA_ERE_2026`"
+    },
+    "ifa erie express": {
+      "count": 1,
+      "keys": [
+        "IFA_ERE_2026"
+      ],
+      "choices": "Erie Express (IFA, 2026) — `!stats IFA_ERE_2026`"
+    },
+    "ifa ere": {
+      "count": 1,
+      "keys": [
+        "IFA_ERE_2026"
+      ],
+      "choices": "Erie Express (IFA, 2026) — `!stats IFA_ERE_2026`"
+    },
+    "erie express 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_ERE_2026"
+      ],
+      "choices": "Erie Express (IFA, 2026) — `!stats IFA_ERE_2026`"
+    },
+    "ifa_ere_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_ERE_2026"
+      ],
+      "choices": "Erie Express (IFA, 2026) — `!stats IFA_ERE_2026`"
+    },
+    "tennessee hornets": {
+      "count": 1,
+      "keys": [
+        "IFA_TEH_2026"
+      ],
+      "choices": "Tennessee Hornets (IFA, 2026) — `!stats IFA_TEH_2026`"
+    },
+    "teh": {
+      "count": 1,
+      "keys": [
+        "IFA_TEH_2026"
+      ],
+      "choices": "Tennessee Hornets (IFA, 2026) — `!stats IFA_TEH_2026`"
+    },
+    "ifa tennessee hornets": {
+      "count": 1,
+      "keys": [
+        "IFA_TEH_2026"
+      ],
+      "choices": "Tennessee Hornets (IFA, 2026) — `!stats IFA_TEH_2026`"
+    },
+    "ifa teh": {
+      "count": 1,
+      "keys": [
+        "IFA_TEH_2026"
+      ],
+      "choices": "Tennessee Hornets (IFA, 2026) — `!stats IFA_TEH_2026`"
+    },
+    "tennessee hornets 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_TEH_2026"
+      ],
+      "choices": "Tennessee Hornets (IFA, 2026) — `!stats IFA_TEH_2026`"
+    },
+    "ifa_teh_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_TEH_2026"
+      ],
+      "choices": "Tennessee Hornets (IFA, 2026) — `!stats IFA_TEH_2026`"
+    },
+    "up 1 athletic showcase": {
+      "count": 1,
+      "keys": [
+        "IFA_UP1_2026"
+      ],
+      "choices": "Up 1 Athletic Showcase (IFA, 2026) — `!stats IFA_UP1_2026`"
+    },
+    "up1": {
+      "count": 1,
+      "keys": [
+        "IFA_UP1_2026"
+      ],
+      "choices": "Up 1 Athletic Showcase (IFA, 2026) — `!stats IFA_UP1_2026`"
+    },
+    "showcase": {
+      "count": 1,
+      "keys": [
+        "IFA_UP1_2026"
+      ],
+      "choices": "Up 1 Athletic Showcase (IFA, 2026) — `!stats IFA_UP1_2026`"
+    },
+    "ifa up 1 athletic showcase": {
+      "count": 1,
+      "keys": [
+        "IFA_UP1_2026"
+      ],
+      "choices": "Up 1 Athletic Showcase (IFA, 2026) — `!stats IFA_UP1_2026`"
+    },
+    "ifa up1": {
+      "count": 1,
+      "keys": [
+        "IFA_UP1_2026"
+      ],
+      "choices": "Up 1 Athletic Showcase (IFA, 2026) — `!stats IFA_UP1_2026`"
+    },
+    "up 1 athletic showcase 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_UP1_2026"
+      ],
+      "choices": "Up 1 Athletic Showcase (IFA, 2026) — `!stats IFA_UP1_2026`"
+    },
+    "ifa_up1_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_UP1_2026"
+      ],
+      "choices": "Up 1 Athletic Showcase (IFA, 2026) — `!stats IFA_UP1_2026`"
+    },
+    "san antonio caballeros": {
+      "count": 1,
+      "keys": [
+        "IFA_SAC_2026"
+      ],
+      "choices": "San Antonio Caballeros (IFA, 2026) — `!stats IFA_SAC_2026`"
+    },
+    "caballeros": {
+      "count": 1,
+      "keys": [
+        "IFA_SAC_2026"
+      ],
+      "choices": "San Antonio Caballeros (IFA, 2026) — `!stats IFA_SAC_2026`"
+    },
+    "ifa san antonio caballeros": {
+      "count": 1,
+      "keys": [
+        "IFA_SAC_2026"
+      ],
+      "choices": "San Antonio Caballeros (IFA, 2026) — `!stats IFA_SAC_2026`"
+    },
+    "ifa sac": {
+      "count": 1,
+      "keys": [
+        "IFA_SAC_2026"
+      ],
+      "choices": "San Antonio Caballeros (IFA, 2026) — `!stats IFA_SAC_2026`"
+    },
+    "san antonio caballeros 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_SAC_2026"
+      ],
+      "choices": "San Antonio Caballeros (IFA, 2026) — `!stats IFA_SAC_2026`"
+    },
+    "ifa_sac_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_SAC_2026"
+      ],
+      "choices": "San Antonio Caballeros (IFA, 2026) — `!stats IFA_SAC_2026`"
+    },
+    "michigan bills": {
+      "count": 1,
+      "keys": [
+        "IFA_MIB_2026"
+      ],
+      "choices": "Michigan Bills (IFA, 2026) — `!stats IFA_MIB_2026`"
+    },
+    "mib": {
+      "count": 1,
+      "keys": [
+        "IFA_MIB_2026"
+      ],
+      "choices": "Michigan Bills (IFA, 2026) — `!stats IFA_MIB_2026`"
+    },
+    "bills": {
+      "count": 1,
+      "keys": [
+        "IFA_MIB_2026"
+      ],
+      "choices": "Michigan Bills (IFA, 2026) — `!stats IFA_MIB_2026`"
+    },
+    "ifa michigan bills": {
+      "count": 1,
+      "keys": [
+        "IFA_MIB_2026"
+      ],
+      "choices": "Michigan Bills (IFA, 2026) — `!stats IFA_MIB_2026`"
+    },
+    "ifa mib": {
+      "count": 1,
+      "keys": [
+        "IFA_MIB_2026"
+      ],
+      "choices": "Michigan Bills (IFA, 2026) — `!stats IFA_MIB_2026`"
+    },
+    "michigan bills 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_MIB_2026"
+      ],
+      "choices": "Michigan Bills (IFA, 2026) — `!stats IFA_MIB_2026`"
+    },
+    "ifa_mib_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_MIB_2026"
+      ],
+      "choices": "Michigan Bills (IFA, 2026) — `!stats IFA_MIB_2026`"
+    },
+    "mississippi brawlers": {
+      "count": 1,
+      "keys": [
+        "IFA_MSB_2026"
+      ],
+      "choices": "Mississippi Brawlers (IFA, 2026) — `!stats IFA_MSB_2026`"
+    },
+    "msb": {
+      "count": 1,
+      "keys": [
+        "IFA_MSB_2026"
+      ],
+      "choices": "Mississippi Brawlers (IFA, 2026) — `!stats IFA_MSB_2026`"
+    },
+    "brawlers": {
+      "count": 1,
+      "keys": [
+        "IFA_MSB_2026"
+      ],
+      "choices": "Mississippi Brawlers (IFA, 2026) — `!stats IFA_MSB_2026`"
+    },
+    "ifa mississippi brawlers": {
+      "count": 1,
+      "keys": [
+        "IFA_MSB_2026"
+      ],
+      "choices": "Mississippi Brawlers (IFA, 2026) — `!stats IFA_MSB_2026`"
+    },
+    "ifa msb": {
+      "count": 1,
+      "keys": [
+        "IFA_MSB_2026"
+      ],
+      "choices": "Mississippi Brawlers (IFA, 2026) — `!stats IFA_MSB_2026`"
+    },
+    "mississippi brawlers 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_MSB_2026"
+      ],
+      "choices": "Mississippi Brawlers (IFA, 2026) — `!stats IFA_MSB_2026`"
+    },
+    "ifa_msb_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_MSB_2026"
+      ],
+      "choices": "Mississippi Brawlers (IFA, 2026) — `!stats IFA_MSB_2026`"
+    },
+    "washington hawks": {
+      "count": 1,
+      "keys": [
+        "IFA_WAH_2026"
+      ],
+      "choices": "Washington Hawks (IFA, 2026) — `!stats IFA_WAH_2026`"
+    },
+    "wah": {
+      "count": 1,
+      "keys": [
+        "IFA_WAH_2026"
+      ],
+      "choices": "Washington Hawks (IFA, 2026) — `!stats IFA_WAH_2026`"
+    },
+    "ifa washington hawks": {
+      "count": 1,
+      "keys": [
+        "IFA_WAH_2026"
+      ],
+      "choices": "Washington Hawks (IFA, 2026) — `!stats IFA_WAH_2026`"
+    },
+    "ifa wah": {
+      "count": 1,
+      "keys": [
+        "IFA_WAH_2026"
+      ],
+      "choices": "Washington Hawks (IFA, 2026) — `!stats IFA_WAH_2026`"
+    },
+    "washington hawks 2026": {
+      "count": 1,
+      "keys": [
+        "IFA_WAH_2026"
+      ],
+      "choices": "Washington Hawks (IFA, 2026) — `!stats IFA_WAH_2026`"
+    },
+    "ifa_wah_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_WAH_2026"
+      ],
+      "choices": "Washington Hawks (IFA, 2026) — `!stats IFA_WAH_2026`"
+    },
+    "ifa texas herd": {
+      "count": 1,
+      "keys": [
+        "IFA_TXH_2026"
+      ],
+      "choices": "Texas Herd (IFA, 2026) — `!stats IFA_TXH_2026`"
+    },
+    "ifa txh": {
+      "count": 1,
+      "keys": [
+        "IFA_TXH_2026"
+      ],
+      "choices": "Texas Herd (IFA, 2026) — `!stats IFA_TXH_2026`"
+    },
+    "ifa_txh_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_TXH_2026"
+      ],
+      "choices": "Texas Herd (IFA, 2026) — `!stats IFA_TXH_2026`"
+    },
+    "ifa ohio valley ironmen": {
+      "count": 1,
+      "keys": [
+        "IFA_OVI_2026"
+      ],
+      "choices": "Ohio Valley Ironmen (IFA, 2026) — `!stats IFA_OVI_2026`"
+    },
+    "ifa ovi": {
+      "count": 1,
+      "keys": [
+        "IFA_OVI_2026"
+      ],
+      "choices": "Ohio Valley Ironmen (IFA, 2026) — `!stats IFA_OVI_2026`"
+    },
+    "ifa_ovi_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_OVI_2026"
+      ],
+      "choices": "Ohio Valley Ironmen (IFA, 2026) — `!stats IFA_OVI_2026`"
+    },
+    "ifa cincinnati dukes": {
+      "count": 1,
+      "keys": [
+        "IFA_CIN_2026"
+      ],
+      "choices": "Cincinnati Dukes (IFA, 2026) — `!stats IFA_CIN_2026`"
+    },
+    "ifa cin": {
+      "count": 1,
+      "keys": [
+        "IFA_CIN_2026"
+      ],
+      "choices": "Cincinnati Dukes (IFA, 2026) — `!stats IFA_CIN_2026`"
+    },
+    "ifa_cin_2026": {
+      "count": 1,
+      "keys": [
+        "IFA_CIN_2026"
+      ],
+      "choices": "Cincinnati Dukes (IFA, 2026) — `!stats IFA_CIN_2026`"
     }
   },
   "teams": {
@@ -34192,6 +35273,231 @@
       "name": "Norfolk Neptunes",
       "league": "COFL",
       "code": "NOR"
+    },
+    "IFA_DAP_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 0,
+      "id": "IFA_DAP",
+      "season": 2026,
+      "name": "Dallas Prime",
+      "league": "IFA",
+      "code": "DAP"
+    },
+    "IFA_FWD_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 1,
+      "id": "IFA_FWD",
+      "season": 2026,
+      "name": "Fort Worth Drive",
+      "league": "IFA",
+      "code": "FWD"
+    },
+    "IFA_GER_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 2,
+      "id": "IFA_GER",
+      "season": 2026,
+      "name": "Georgia Rebels",
+      "league": "IFA",
+      "code": "GER"
+    },
+    "IFA_SAS_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 3,
+      "id": "IFA_SAS",
+      "season": 2026,
+      "name": "San Angelo Stampede",
+      "league": "IFA",
+      "code": "SAS"
+    },
+    "IFA_HUA_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 4,
+      "id": "IFA_HUA",
+      "season": 2026,
+      "name": "Huntsville Astros",
+      "league": "IFA",
+      "code": "HUA"
+    },
+    "IFA_TBT_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 5,
+      "id": "IFA_TBT",
+      "season": 2026,
+      "name": "Tampa Bay Tornadoes",
+      "league": "IFA",
+      "code": "TBT"
+    },
+    "IFA_CHR_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 6,
+      "id": "IFA_CHR",
+      "season": 2026,
+      "name": "Chihuahua Rebelión",
+      "league": "IFA",
+      "code": "CHR"
+    },
+    "IFA_DPI_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 7,
+      "id": "IFA_DPI",
+      "season": 2026,
+      "name": "Dallas Pioneros",
+      "league": "IFA",
+      "code": "DPI"
+    },
+    "IFA_GUT_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 8,
+      "id": "IFA_GUT",
+      "season": 2026,
+      "name": "Guadalajara Tequileros",
+      "league": "IFA",
+      "code": "GUT"
+    },
+    "IFA_CAS_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 9,
+      "id": "IFA_CAS",
+      "season": 2026,
+      "name": "Cancun Sharks",
+      "league": "IFA",
+      "code": "CAS"
+    },
+    "IFA_LVK_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 10,
+      "id": "IFA_LVK",
+      "season": 2026,
+      "name": "Las Vegas Kings",
+      "league": "IFA",
+      "code": "LVK"
+    },
+    "IFA_BAL_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 11,
+      "id": "IFA_BAL",
+      "season": 2026,
+      "name": "Baltimore Lightning",
+      "league": "IFA",
+      "code": "BAL"
+    },
+    "IFA_ALB_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 12,
+      "id": "IFA_ALB",
+      "season": 2026,
+      "name": "Alabama Beavers",
+      "league": "IFA",
+      "code": "ALB"
+    },
+    "IFA_ARS_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 13,
+      "id": "IFA_ARS",
+      "season": 2026,
+      "name": "Arkansas Storm",
+      "league": "IFA",
+      "code": "ARS"
+    },
+    "IFA_PNW_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 14,
+      "id": "IFA_PNW",
+      "season": 2026,
+      "name": "PNW Football",
+      "league": "IFA",
+      "code": "PNW"
+    },
+    "IFA_ERE_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 15,
+      "id": "IFA_ERE",
+      "season": 2026,
+      "name": "Erie Express",
+      "league": "IFA",
+      "code": "ERE"
+    },
+    "IFA_TEH_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 16,
+      "id": "IFA_TEH",
+      "season": 2026,
+      "name": "Tennessee Hornets",
+      "league": "IFA",
+      "code": "TEH"
+    },
+    "IFA_UP1_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 17,
+      "id": "IFA_UP1",
+      "season": 2026,
+      "name": "Up 1 Athletic Showcase",
+      "league": "IFA",
+      "code": "UP1"
+    },
+    "IFA_SAC_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 18,
+      "id": "IFA_SAC",
+      "season": 2026,
+      "name": "San Antonio Caballeros",
+      "league": "IFA",
+      "code": "SAC"
+    },
+    "IFA_MIB_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 19,
+      "id": "IFA_MIB",
+      "season": 2026,
+      "name": "Michigan Bills",
+      "league": "IFA",
+      "code": "MIB"
+    },
+    "IFA_MSB_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 20,
+      "id": "IFA_MSB",
+      "season": 2026,
+      "name": "Mississippi Brawlers",
+      "league": "IFA",
+      "code": "MSB"
+    },
+    "IFA_WAH_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 21,
+      "id": "IFA_WAH",
+      "season": 2026,
+      "name": "Washington Hawks",
+      "league": "IFA",
+      "code": "WAH"
+    },
+    "IFA_TXH_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 22,
+      "id": "IFA_TXH",
+      "season": 2026,
+      "name": "Texas Herd",
+      "league": "IFA",
+      "code": "TXH"
+    },
+    "IFA_OVI_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 23,
+      "id": "IFA_OVI",
+      "season": 2026,
+      "name": "Ohio Valley Ironmen",
+      "league": "IFA",
+      "code": "OVI"
+    },
+    "IFA_CIN_2026": {
+      "file": "teams/north_america/ifa.json",
+      "position": 24,
+      "id": "IFA_CIN",
+      "season": 2026,
+      "name": "Cincinnati Dukes",
+      "league": "IFA",
+      "code": "CIN"
     }
   }
 }
