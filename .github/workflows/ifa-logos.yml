@@ -1,4 +1,4 @@
-name: Move IFA Logos
+name: Move IFA Logos V2
 
 on:
   workflow_dispatch:
@@ -12,20 +12,44 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
-      - name: Move images
+      - name: Move and verify logos
         run: |
           mkdir -p assets/logos/ifa
 
-          mv 1797644834278.png assets/logos/ifa/
-          mv Untitled26_20261218*.png assets/logos/ifa/
+          shopt -s nullglob
 
-          ls -l assets/logos/ifa
+          for file in Untitled26_20261218*.png 1797644834278.png; do
+            if [ -f "$file" ]; then
+              mv "$file" assets/logos/ifa/
+            fi
+          done
 
-      - name: Commit changes
-        run: |
+          count=$(find assets/logos/ifa -maxdepth 1 -name '*.png' | wc -l)
+
+          echo "IFA logos found: $count"
+
+          if [ "$count" -ne 22 ]; then
+            echo "ERROR: Expected 22 logos"
+            exit 1
+          fi
+
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+
           git add -A
-          git commit -m "Move IFA logos to correct folder"
-          git push
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Move 22 IFA logos"
+            git push origin HEAD:main
+          fi
+
+          git fetch origin main
+
+          count=$(git ls-tree -r --name-only origin/main assets/logos/ifa | grep -c '\.png$' || true)
+
+          echo "Confirmed logos on main: $count"
+
+          test "$count" -eq 22
