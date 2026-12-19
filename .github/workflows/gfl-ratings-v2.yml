@@ -1,0 +1,112 @@
+name: GFL Balance V2
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ratings:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update GFL ratings and rankings
+        run: |
+          python3 <<'PY'
+          import json, re, math
+          from pathlib import Path
+          CAT=Path('teams/europe/gfl.json')
+          BRW=Path('catalogs/browse.json')
+          cat=json.loads(CAT.read_text(encoding='utf-8'))
+          browse=json.loads(BRW.read_text(encoding='utf-8'))
+          # W, games, points for/game, points against/game, previous three top-tier win fractions, postseason score
+          # Missing top-tier seasons use a neutral .5, not lower-tier wins.
+          rows={
+          'DRM':(12,12,37.7,12.8,[11/12,10/12,10/12],1),
+          'POT':(11,12,48.6,6.6,[11/12,1,11/12],.5),
+          'SHU':(12,12,42.9,14.8,[6/12,9/12,9/12],.25),
+          'PFW':(8,12,33.6,13.7,[6/12],.25),
+          'RAV':(8,12,35.7,19.8,[8/12,7/12,2/12],.1),
+          'HIL':(9,12,29,22.7,[4/12,7/12],.1),
+          'DUP':(6,12,22.1,24.2,[5/12],.1),
+          'MUC':(6,12,24,28.6,[6/12,5/12,3/12],.1),
+          'REG':(5,12,22.1,29,[],0),
+          'BSL':(4,12,22.5,35.1,[7/12,7/12,10/12],0),
+          'KBH':(3,12,15.3,31.3,[7/12,5/12,1/12],0),
+          'BER':(2,12,15.6,30.2,[8/12,6/12,6/12],0),
+          'SAH':(2,12,16.3,40.3,[4/12,3/12,9/12],0),
+          'ALC':(2,12,12.8,46.2,[3/12,6/12,9/12],0),
+          'STS':(0,12,17.2,40,[3/12,7/12,3/12],0),
+          }
+          historical={
+          ('NYL',2025):(7,12,367/12,276/12,[7/12,10/12,.7],0),
+          ('PAD',2025):(1,12,186/12,542/12,[5/12,3/12],0),
+          ('KWC',2024):(1,12,173/12,365/12,[],0),
+          ('FUV',2018):(12,14,504/14,143/14,[12/14,12/14],.5),
+          }
+          fields=['passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline']
+          def rounded(x): return math.floor(x+.5)
+          def clamp(x,lo,hi): return max(lo,min(hi,x))
+          def calc(row):
+              w,g,pf,pa,h,post=row
+              history=(sum(h)+.5*(3-len(h)))/3
+              scoring=clamp((pf-pa+35)/75,0,1)
+              score=.35*w/g+.25*scoring+.20*history+.10*post+.10*.5
+              ovr=rounded(68+40*score)
+              # Relative offense vs defense using scoring differential around 26.3 PPG.
+              # Passing/rushing splits, special teams and discipline lack verified inputs;
+              # use neutral paired attributes instead of claiming observed splits.
+              split=rounded(clamp((pf+pa-52.6)*.22,-9,9))
+              stats=dict(zip(fields,[ovr+split,ovr+split,ovr-split,ovr-split,ovr,ovr]))
+              return ovr,stats,{'win_fraction':round(w/g,4),'scoring_index':round(scoring,4),'prior_three_season_index':round(history,4),'postseason_index':post,'roster_index':.5,'points_for_per_game':round(pf,2),'points_against_per_game':round(pa,2)}
+          expected={(c,2026) for c in rows}|{(c,2027) for c in rows if c not in {'DUP','SAH','ALC','STS'}}|{('KRE',2027),('BAD',2024)}|set(historical)
+          actual={(t['code'],t['season']) for t in cat['teams']}
+          assert len(cat['teams'])==len(expected)==32 and expected==actual, 'Unexpected GFL roster; refusing to overwrite'
+          original=[(t['id'],t['season'],t.get('logo'),t.get('aliases')) for t in cat['teams']]
+          for t in cat['teams']:
+              c,s=t['code'],t['season']
+              if c=='KRE':
+                  ovr=83; stats=dict(zip(fields,[84,84,82,82,83,83])); factors={'lower_division_record':'10-0','lower_division_margin_per_game':33.1,'postseason':'GFL2 champion','method':'promotion-adjusted estimate; not directly compared to GFL1 records'}
+                  basis='2026 GFL2 unbeaten champion; conservative 2027 promotion projection'
+              elif c=='BAD':
+                  ovr=70; stats=dict.fromkeys(fields,70); factors={'method':'2024 withdrawal/forfeits; insufficient comparable performance data'}
+                  basis='2024 withdrawal and forfeits; conservative prior rating retained; no measured attribute split'
+              else:
+                  row=rows[c] if s>=2026 else historical[(c,s)]
+                  ovr,stats,factors=calc(row)
+                  basis=('2027 preseason projection from 2026 results' if s==2027 else f'{s} season results')+'; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy'
+                  if s<2026: t['season_record']=f'{row[0]}-{row[1]-row[0]}'
+              t.update(stats=stats,overall=ovr,rating_version='GFL_V2',rating_status='estimated',rating_basis=basis,rating_inputs=factors)
+              assert sum(stats.values())==6*ovr and all(10<=v<=200 for v in stats.values())
+          for season in (2026,2027):
+              ordered=sorted((t for t in cat['teams'] if t['season']==season),key=lambda t:(-t['overall'],-t['rating_inputs'].get('win_fraction',0),-t['rating_inputs'].get('scoring_index',0),t['name']))
+              for rank,t in enumerate(ordered,1): t['league_rank']=rank
+              print(season,[(t['name'],t['overall']) for t in ordered])
+              page='GFL_RANKINGS' if season==2027 else 'GFL_RANKINGS_2026'
+              browse['pages'][page]={'title':f'🇩🇪 GFL 1 — {season} Power Rankings','body':'**'+('Preseason projections' if season==2027 else 'Completed season ratings')+' • GFL Balance V2**\n\n'+'\n'.join(f"**{t['league_rank']}.** `{t['id']}_{season}` — {t['name']} | {t['overall']} OVR" for t in ordered)}
+          for alias in ['gfl rankings','gfl ranking','gfl power rankings','gfl_rankings','gfl 2027 rankings','gfl rankings 2027']:
+              browse['aliases'][alias]='GFL_RANKINGS'
+          for alias in ['gfl 2026 rankings','gfl rankings 2026','gfl_rankings_2026']:
+              browse['aliases'][alias]='GFL_RANKINGS_2026'
+          bykey={f"{t['id']}_{t['season']}":t['overall'] for t in cat['teams']}
+          for key in ('GFL_2027','GFL_2026','GFL_HIST','GFL_ALL'):
+              body=browse['pages'][key]['body']
+              browse['pages'][key]['body']=re.sub(r'(`(GFL_[A-Z]+_\d{4})`[^\n]*?\| )\d+ OVR',lambda m:m[1]+str(bykey[m[2]])+' OVR',body)
+              assert len(browse['pages'][key]['body'])<=4096
+          main=browse['pages']['GFL']['body']
+          if '`!leagues GFL rankings`' not in main:
+              browse['pages']['GFL']['body']=main+'\n`!leagues GFL rankings` — 2027 power rankings\n`!leagues GFL rankings 2026` — 2026 power rankings'
+          cat['rating_version']='GFL_V2'
+          cat['rating_status']='provisional_gameplay_estimates_not_official_statistics'
+          cat['rating_method']={'weights':{'recent_win_fraction':35,'scoring_margin':25,'previous_three_seasons':20,'playoff_finish':10,'roster_strength':10},'roster_strength':'neutral 0.5 where verified comparable roster data unavailable','history':'missing GFL1 seasons use neutral 0.5','scale':'68 + 40 * weighted score; promotion and withdrawal exceptions','attribute_method':'team scoring proxy; passing and rushing paired; special teams and discipline neutral','sources':['https://www.americanfootball.report/gfl/team-stats/','https://www.americanfootball.report/gfl/final-results/','https://en.wikipedia.org/wiki/2025_German_Football_League','https://en.wikipedia.org/wiki/2024_German_Football_League','https://en.wikipedia.org/wiki/2023_German_Football_League','https://en.wikipedia.org/wiki/2022_German_Football_League','https://stats.gfl.info/gfl/2018/fu.htm','https://www.americanfootball.report/gfl2/final-results/']}
+          assert original==[(t['id'],t['season'],t.get('logo'),t.get('aliases')) for t in cat['teams']]
+          for p,j in [(CAT,cat),(BRW,browse)]: p.write_text(json.dumps(j,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+          PY
+      - name: Commit ratings only
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add teams/europe/gfl.json catalogs/browse.json
+          git diff --cached --quiet || git commit -m "Apply GFL Balance V2 and power rankings"
+          git push origin HEAD:main
