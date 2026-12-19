@@ -276,7 +276,28 @@
     "ncaa_fcs": "NCAA_FCS",
     "ncaa fcs": "NCAA_FCS",
     "fcs 2026": "NCAA_FCS",
-    "ncaa division i fcs": "NCAA_FCS"
+    "ncaa division i fcs": "NCAA_FCS",
+    "modern cofl": "COFL",
+    "continental football league modern": "COFL",
+    "cofl all": "COFL_ALL",
+    "cofl_all": "COFL_ALL",
+    "cofl active": "COFL_ACTIVE",
+    "cofl_active": "COFL_ACTIVE",
+    "cofl hiatus": "COFL_HIATUS",
+    "cofl_hiatus": "COFL_HIATUS",
+    "cofl affiliated": "COFL_AFFILIATED",
+    "cofl_affiliated": "COFL_AFFILIATED",
+    "cofl folded": "COFL_FOLDED",
+    "cofl_folded": "COFL_FOLDED",
+    "cofl never_played": "COFL_NEVER_PLAYED",
+    "cofl_never_played": "COFL_NEVER_PLAYED",
+    "cofl 2026": "COFL_2026",
+    "cofl_2026": "COFL_2026",
+    "cofl 2027": "COFL_2027",
+    "cofl_2027": "COFL_2027",
+    "cofl never played": "COFL_NEVER_PLAYED",
+    "cofl defunct": "COFL_FOLDED",
+    "cofl former": "COFL_FOLDED"
   },
   "pages": {
     "ALL": {
@@ -738,6 +759,42 @@
     "NCAA_FCS": {
       "title": "NCAA Division I FCS",
       "body": "**2026 — 128 Playable Teams**\n\n**Conferences**\n`!leagues FCS BIGSKY` — 13 teams\n`!leagues FCS CAA` — 13 teams\n`!leagues FCS INDEPENDENT` — 2 teams\n`!leagues FCS IVY` — 8 teams\n`!leagues FCS MEAC` — 6 teams\n`!leagues FCS MVFC` — 9 teams\n`!leagues FCS NEC` — 8 teams\n`!leagues FCS OHIOVALLEYCONFERENCE` — 8 teams\n`!leagues FCS PATRIOT` — 10 teams\n`!leagues FCS PFL` — 11 teams\n`!leagues FCS SOCON` — 10 teams\n`!leagues FCS SOUTHLAND` — 10 teams\n`!leagues FCS SWAC` — 12 teams\n`!leagues FCS UAC` — 8 teams"
+    },
+    "COFL": {
+      "title": "Continental Football League — Modern",
+      "body": "**12 Playable Teams**\n\n`!leagues COFL all`\n`!leagues COFL active`\n`!leagues COFL hiatus`\n`!leagues COFL affiliated`\n`!leagues COFL folded`\n`!leagues COFL never played`\n`!leagues COFL 2026`\n`!leagues COFL 2027`"
+    },
+    "COFL_ALL": {
+      "title": "CoFL — All Teams",
+      "body": "`COFL_SAT_2026` — San Antonio Toros | 103 OVR\n`COFL_OVI_2026` — Ohio Valley Ironmen | 101 OVR\n`COFL_TXS_2026` — Texas Syndicate | 98 OVR\n`COFL_CIN_2026` — Cincinnati Dukes | 94 OVR\n`COFL_TCB_2026` — Tall City Black Gold | 92 OVR\n`COFL_IND_2027` — Indianapolis Capitols | 90 OVR\n`COFL_MIL_2027` — Milwaukee Silverbacks | 87 OVR\n`COFL_TXH_2026` — Texas Herd | 83 OVR\n`COFL_FWB_2026` — Fort Worth Braves | 82 OVR\n`COFL_MIC_2026` — Michigan Arrows | 81 OVR\n`COFL_LVG_2026` — Las Vegas Gamblers | 79 OVR\n`COFL_NOR_2026` — Norfolk Neptunes | 79 OVR"
+    },
+    "COFL_ACTIVE": {
+      "title": "CoFL — Active Teams",
+      "body": "`COFL_SAT_2026` — San Antonio Toros | 103 OVR\n`COFL_TXS_2026` — Texas Syndicate | 98 OVR\n`COFL_CIN_2026` — Cincinnati Dukes | 94 OVR\n`COFL_IND_2027` — Indianapolis Capitols | 90 OVR\n`COFL_MIL_2027` — Milwaukee Silverbacks | 87 OVR"
+    },
+    "COFL_HIATUS": {
+      "title": "CoFL — Teams on Hiatus",
+      "body": "`COFL_TCB_2026` — Tall City Black Gold | 92 OVR"
+    },
+    "COFL_AFFILIATED": {
+      "title": "CoFL — Affiliated Teams",
+      "body": "`COFL_TXH_2026` — Texas Herd | 83 OVR"
+    },
+    "COFL_FOLDED": {
+      "title": "CoFL — Folded Teams",
+      "body": "`COFL_OVI_2026` — Ohio Valley Ironmen | 101 OVR\n`COFL_FWB_2026` — Fort Worth Braves | 82 OVR\n`COFL_MIC_2026` — Michigan Arrows | 81 OVR"
+    },
+    "COFL_NEVER_PLAYED": {
+      "title": "CoFL — Never Played",
+      "body": "`COFL_LVG_2026` — Las Vegas Gamblers | 79 OVR\n`COFL_NOR_2026` — Norfolk Neptunes | 79 OVR"
+    },
+    "COFL_2026": {
+      "title": "CoFL — 2026",
+      "body": "`COFL_SAT_2026` — San Antonio Toros | 103 OVR\n`COFL_OVI_2026` — Ohio Valley Ironmen | 101 OVR\n`COFL_TXS_2026` — Texas Syndicate | 98 OVR\n`COFL_CIN_2026` — Cincinnati Dukes | 94 OVR\n`COFL_TCB_2026` — Tall City Black Gold | 92 OVR\n`COFL_TXH_2026` — Texas Herd | 83 OVR\n`COFL_FWB_2026` — Fort Worth Braves | 82 OVR\n`COFL_MIC_2026` — Michigan Arrows | 81 OVR\n`COFL_LVG_2026` — Las Vegas Gamblers | 79 OVR\n`COFL_NOR_2026` — Norfolk Neptunes | 79 OVR"
+    },
+    "COFL_2027": {
+      "title": "CoFL — 2027",
+      "body": "`COFL_IND_2027` — Indianapolis Capitols | 90 OVR\n`COFL_MIL_2027` — Milwaukee Silverbacks | 87 OVR"
     }
   }
 }

@@ -725,14 +725,15 @@
       "choices": "Cincinnati Bengals (NFL, 2026) — `!stats NFL_CIN_2026`"
     },
     "cin": {
-      "count": 4,
+      "count": 5,
       "keys": [
         "NFL_CIN_2026",
         "AFL_CIN_1968",
         "IAL_CIN_2026",
-        "NCAA_FBS_CIN_2026"
+        "NCAA_FBS_CIN_2026",
+        "COFL_CIN_2026"
       ],
-      "choices": "Cincinnati Bengals (NFL, 2026) — `!stats NFL_CIN_2026`\nCincinnati Bengals (AFL, 1968) — `!stats AFL_CIN_1968`\nCincinnati Slingers (IAL, 2026) — `!stats IAL_CIN_2026`\nCincinnati Bearcats (NCAA_FBS, 2026) — `!stats NCAA_FBS_CIN_2026`"
+      "choices": "Cincinnati Bengals (NFL, 2026) — `!stats NFL_CIN_2026`\nCincinnati Bengals (AFL, 1968) — `!stats AFL_CIN_1968`\nCincinnati Slingers (IAL, 2026) — `!stats IAL_CIN_2026`\nCincinnati Bearcats (NCAA_FBS, 2026) — `!stats NCAA_FBS_CIN_2026`\nCincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`"
     },
     "cincinnati bengals": {
       "count": 2,
@@ -991,11 +992,12 @@
       "choices": "Indianapolis Colts (NFL, 2026) — `!stats NFL_IND_2026`"
     },
     "ind": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_IND_2026"
+        "NFL_IND_2026",
+        "COFL_IND_2027"
       ],
-      "choices": "Indianapolis Colts (NFL, 2026) — `!stats NFL_IND_2026`"
+      "choices": "Indianapolis Colts (NFL, 2026) — `!stats NFL_IND_2026`\nIndianapolis Capitols (COFL, 2027) — `!stats COFL_IND_2027`"
     },
     "indianapolis colts": {
       "count": 1,
@@ -2161,11 +2163,12 @@
       "choices": "Houston Gamblers (UFL, 2026) — `!stats UFL_HOU_2026`"
     },
     "gamblers": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "UFL_HOU_2026"
+        "UFL_HOU_2026",
+        "COFL_LVG_2026"
       ],
-      "choices": "Houston Gamblers (UFL, 2026) — `!stats UFL_HOU_2026`"
+      "choices": "Houston Gamblers (UFL, 2026) — `!stats UFL_HOU_2026`\nLas Vegas Gamblers (COFL, 2026) — `!stats COFL_LVG_2026`"
     },
     "ufl_hrn_2025": {
       "count": 1,
@@ -2925,11 +2928,12 @@
       "choices": "San Antonio Texans (CFL, 1995) — `!stats CFL_SAT_1995`"
     },
     "sat": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "CFL_SAT_1995"
+        "CFL_SAT_1995",
+        "COFL_SAT_2026"
       ],
-      "choices": "San Antonio Texans (CFL, 1995) — `!stats CFL_SAT_1995`"
+      "choices": "San Antonio Texans (CFL, 1995) — `!stats CFL_SAT_1995`\nSan Antonio Toros (COFL, 2026) — `!stats COFL_SAT_2026`"
     },
     "san antonio texans": {
       "count": 1,
@@ -5383,10 +5387,11 @@
     "mil": {
       "keys": [
         "NFL_MIL_1922",
-        "ELF_MIL_2024"
+        "ELF_MIL_2024",
+        "COFL_MIL_2027"
       ],
-      "count": 2,
-      "choices": "Milwaukee Badgers (NFL, 1922) — `!stats NFL_MIL_1922`\nMilano Seamen (ELF, 2024) — `!stats ELF_MIL_2024`"
+      "count": 3,
+      "choices": "Milwaukee Badgers (NFL, 1922) — `!stats NFL_MIL_1922`\nMilano Seamen (ELF, 2024) — `!stats ELF_MIL_2024`\nMilwaukee Silverbacks (COFL, 2027) — `!stats COFL_MIL_2027`"
     },
     "milwaukee_badgers": {
       "keys": [
@@ -11334,10 +11339,11 @@
       "keys": [
         "ELF_NOR_2025",
         "EFA_NOR_2026",
-        "AFLE_NOR_2027"
+        "AFLE_NOR_2027",
+        "COFL_NOR_2026"
       ],
-      "count": 3,
-      "choices": "Nordic Storm (ELF, 2025) — `!stats ELF_NOR_2025`\nNordic Storm (EFA, 2026) — `!stats EFA_NOR_2026`\nNordic Storm (AFLE, 2027) — `!stats AFLE_NOR_2027`"
+      "count": 4,
+      "choices": "Nordic Storm (ELF, 2025) — `!stats ELF_NOR_2025`\nNordic Storm (EFA, 2026) — `!stats EFA_NOR_2026`\nNordic Storm (AFLE, 2027) — `!stats AFLE_NOR_2027`\nNorfolk Neptunes (COFL, 2026) — `!stats COFL_NOR_2026`"
     },
     "nordic storm": {
       "keys": [
@@ -14316,10 +14322,11 @@
     "dukes": {
       "keys": [
         "NCAA_FBS_JMU_2026",
-        "NCAA_FCS_DUQ_2026"
+        "NCAA_FCS_DUQ_2026",
+        "COFL_CIN_2026"
       ],
-      "count": 2,
-      "choices": "James Madison Dukes (NCAA_FBS, 2026) — `!stats NCAA_FBS_JMU_2026`\nDuquesne Dukes (NCAA_FCS, 2026) — `!stats NCAA_FCS_DUQ_2026`"
+      "count": 3,
+      "choices": "James Madison Dukes (NCAA_FBS, 2026) — `!stats NCAA_FBS_JMU_2026`\nDuquesne Dukes (NCAA_FCS, 2026) — `!stats NCAA_FCS_DUQ_2026`\nCincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`"
     },
     "james madison dukes": {
       "keys": [
@@ -20703,11 +20710,12 @@
       "choices": "Hamburg Neptunes (AFLE, 2027) — `!stats AFLE_HAM_2027`"
     },
     "neptunes": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AFLE_HAM_2027"
+        "AFLE_HAM_2027",
+        "COFL_NOR_2026"
       ],
-      "choices": "Hamburg Neptunes (AFLE, 2027) — `!stats AFLE_HAM_2027`"
+      "choices": "Hamburg Neptunes (AFLE, 2027) — `!stats AFLE_HAM_2027`\nNorfolk Neptunes (COFL, 2026) — `!stats COFL_NOR_2026`"
     },
     "afle hamburg neptunes": {
       "count": 1,
@@ -21033,10 +21041,11 @@
     },
     "braves": {
       "keys": [
-        "NCAA_FCS_ALCN_2026"
+        "NCAA_FCS_ALCN_2026",
+        "COFL_FWB_2026"
       ],
-      "count": 1,
-      "choices": "Alcorn State Braves (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALCN_2026`"
+      "count": 2,
+      "choices": "Alcorn State Braves (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALCN_2026`\nFort Worth Braves (COFL, 2026) — `!stats COFL_FWB_2026`"
     },
     "ncaa_fcs_alcn_2026": {
       "keys": [
@@ -28741,6 +28750,636 @@
       ],
       "count": 1,
       "choices": "Youngstown State Penguins (NCAA_FCS, 2026) — `!stats NCAA_FCS_YSU_2026`"
+    },
+    "san antonio toros": {
+      "count": 1,
+      "keys": [
+        "COFL_SAT_2026"
+      ],
+      "choices": "San Antonio Toros (COFL, 2026) — `!stats COFL_SAT_2026`"
+    },
+    "toros": {
+      "count": 1,
+      "keys": [
+        "COFL_SAT_2026"
+      ],
+      "choices": "San Antonio Toros (COFL, 2026) — `!stats COFL_SAT_2026`"
+    },
+    "cofl san antonio toros": {
+      "count": 1,
+      "keys": [
+        "COFL_SAT_2026"
+      ],
+      "choices": "San Antonio Toros (COFL, 2026) — `!stats COFL_SAT_2026`"
+    },
+    "cofl sat": {
+      "count": 1,
+      "keys": [
+        "COFL_SAT_2026"
+      ],
+      "choices": "San Antonio Toros (COFL, 2026) — `!stats COFL_SAT_2026`"
+    },
+    "san antonio toros 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_SAT_2026"
+      ],
+      "choices": "San Antonio Toros (COFL, 2026) — `!stats COFL_SAT_2026`"
+    },
+    "cofl san antonio toros 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_SAT_2026"
+      ],
+      "choices": "San Antonio Toros (COFL, 2026) — `!stats COFL_SAT_2026`"
+    },
+    "cofl_sat_2026": {
+      "count": 1,
+      "keys": [
+        "COFL_SAT_2026"
+      ],
+      "choices": "San Antonio Toros (COFL, 2026) — `!stats COFL_SAT_2026`"
+    },
+    "ohio valley ironmen": {
+      "count": 1,
+      "keys": [
+        "COFL_OVI_2026"
+      ],
+      "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`"
+    },
+    "ovi": {
+      "count": 1,
+      "keys": [
+        "COFL_OVI_2026"
+      ],
+      "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`"
+    },
+    "ironmen": {
+      "count": 1,
+      "keys": [
+        "COFL_OVI_2026"
+      ],
+      "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`"
+    },
+    "cofl ohio valley ironmen": {
+      "count": 1,
+      "keys": [
+        "COFL_OVI_2026"
+      ],
+      "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`"
+    },
+    "cofl ovi": {
+      "count": 1,
+      "keys": [
+        "COFL_OVI_2026"
+      ],
+      "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`"
+    },
+    "ohio valley ironmen 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_OVI_2026"
+      ],
+      "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`"
+    },
+    "cofl ohio valley ironmen 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_OVI_2026"
+      ],
+      "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`"
+    },
+    "cofl_ovi_2026": {
+      "count": 1,
+      "keys": [
+        "COFL_OVI_2026"
+      ],
+      "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`"
+    },
+    "texas syndicate": {
+      "count": 1,
+      "keys": [
+        "COFL_TXS_2026"
+      ],
+      "choices": "Texas Syndicate (COFL, 2026) — `!stats COFL_TXS_2026`"
+    },
+    "txs": {
+      "count": 1,
+      "keys": [
+        "COFL_TXS_2026"
+      ],
+      "choices": "Texas Syndicate (COFL, 2026) — `!stats COFL_TXS_2026`"
+    },
+    "syndicate": {
+      "count": 1,
+      "keys": [
+        "COFL_TXS_2026"
+      ],
+      "choices": "Texas Syndicate (COFL, 2026) — `!stats COFL_TXS_2026`"
+    },
+    "cofl texas syndicate": {
+      "count": 1,
+      "keys": [
+        "COFL_TXS_2026"
+      ],
+      "choices": "Texas Syndicate (COFL, 2026) — `!stats COFL_TXS_2026`"
+    },
+    "cofl txs": {
+      "count": 1,
+      "keys": [
+        "COFL_TXS_2026"
+      ],
+      "choices": "Texas Syndicate (COFL, 2026) — `!stats COFL_TXS_2026`"
+    },
+    "texas syndicate 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_TXS_2026"
+      ],
+      "choices": "Texas Syndicate (COFL, 2026) — `!stats COFL_TXS_2026`"
+    },
+    "cofl texas syndicate 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_TXS_2026"
+      ],
+      "choices": "Texas Syndicate (COFL, 2026) — `!stats COFL_TXS_2026`"
+    },
+    "cofl_txs_2026": {
+      "count": 1,
+      "keys": [
+        "COFL_TXS_2026"
+      ],
+      "choices": "Texas Syndicate (COFL, 2026) — `!stats COFL_TXS_2026`"
+    },
+    "cincinnati dukes": {
+      "count": 1,
+      "keys": [
+        "COFL_CIN_2026"
+      ],
+      "choices": "Cincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`"
+    },
+    "cofl cincinnati dukes": {
+      "count": 1,
+      "keys": [
+        "COFL_CIN_2026"
+      ],
+      "choices": "Cincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`"
+    },
+    "cofl cin": {
+      "count": 1,
+      "keys": [
+        "COFL_CIN_2026"
+      ],
+      "choices": "Cincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`"
+    },
+    "cincinnati dukes 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_CIN_2026"
+      ],
+      "choices": "Cincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`"
+    },
+    "cofl cincinnati dukes 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_CIN_2026"
+      ],
+      "choices": "Cincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`"
+    },
+    "cofl_cin_2026": {
+      "count": 1,
+      "keys": [
+        "COFL_CIN_2026"
+      ],
+      "choices": "Cincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`"
+    },
+    "tall city black gold": {
+      "count": 1,
+      "keys": [
+        "COFL_TCB_2026"
+      ],
+      "choices": "Tall City Black Gold (COFL, 2026) — `!stats COFL_TCB_2026`"
+    },
+    "tcb": {
+      "count": 1,
+      "keys": [
+        "COFL_TCB_2026"
+      ],
+      "choices": "Tall City Black Gold (COFL, 2026) — `!stats COFL_TCB_2026`"
+    },
+    "gold": {
+      "count": 1,
+      "keys": [
+        "COFL_TCB_2026"
+      ],
+      "choices": "Tall City Black Gold (COFL, 2026) — `!stats COFL_TCB_2026`"
+    },
+    "cofl tall city black gold": {
+      "count": 1,
+      "keys": [
+        "COFL_TCB_2026"
+      ],
+      "choices": "Tall City Black Gold (COFL, 2026) — `!stats COFL_TCB_2026`"
+    },
+    "cofl tcb": {
+      "count": 1,
+      "keys": [
+        "COFL_TCB_2026"
+      ],
+      "choices": "Tall City Black Gold (COFL, 2026) — `!stats COFL_TCB_2026`"
+    },
+    "tall city black gold 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_TCB_2026"
+      ],
+      "choices": "Tall City Black Gold (COFL, 2026) — `!stats COFL_TCB_2026`"
+    },
+    "cofl tall city black gold 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_TCB_2026"
+      ],
+      "choices": "Tall City Black Gold (COFL, 2026) — `!stats COFL_TCB_2026`"
+    },
+    "cofl_tcb_2026": {
+      "count": 1,
+      "keys": [
+        "COFL_TCB_2026"
+      ],
+      "choices": "Tall City Black Gold (COFL, 2026) — `!stats COFL_TCB_2026`"
+    },
+    "black gold": {
+      "count": 1,
+      "keys": [
+        "COFL_TCB_2026"
+      ],
+      "choices": "Tall City Black Gold (COFL, 2026) — `!stats COFL_TCB_2026`"
+    },
+    "indianapolis capitols": {
+      "count": 1,
+      "keys": [
+        "COFL_IND_2027"
+      ],
+      "choices": "Indianapolis Capitols (COFL, 2027) — `!stats COFL_IND_2027`"
+    },
+    "capitols": {
+      "count": 1,
+      "keys": [
+        "COFL_IND_2027"
+      ],
+      "choices": "Indianapolis Capitols (COFL, 2027) — `!stats COFL_IND_2027`"
+    },
+    "cofl indianapolis capitols": {
+      "count": 1,
+      "keys": [
+        "COFL_IND_2027"
+      ],
+      "choices": "Indianapolis Capitols (COFL, 2027) — `!stats COFL_IND_2027`"
+    },
+    "cofl ind": {
+      "count": 1,
+      "keys": [
+        "COFL_IND_2027"
+      ],
+      "choices": "Indianapolis Capitols (COFL, 2027) — `!stats COFL_IND_2027`"
+    },
+    "indianapolis capitols 2027": {
+      "count": 1,
+      "keys": [
+        "COFL_IND_2027"
+      ],
+      "choices": "Indianapolis Capitols (COFL, 2027) — `!stats COFL_IND_2027`"
+    },
+    "cofl indianapolis capitols 2027": {
+      "count": 1,
+      "keys": [
+        "COFL_IND_2027"
+      ],
+      "choices": "Indianapolis Capitols (COFL, 2027) — `!stats COFL_IND_2027`"
+    },
+    "cofl_ind_2027": {
+      "count": 1,
+      "keys": [
+        "COFL_IND_2027"
+      ],
+      "choices": "Indianapolis Capitols (COFL, 2027) — `!stats COFL_IND_2027`"
+    },
+    "milwaukee silverbacks": {
+      "count": 1,
+      "keys": [
+        "COFL_MIL_2027"
+      ],
+      "choices": "Milwaukee Silverbacks (COFL, 2027) — `!stats COFL_MIL_2027`"
+    },
+    "silverbacks": {
+      "count": 1,
+      "keys": [
+        "COFL_MIL_2027"
+      ],
+      "choices": "Milwaukee Silverbacks (COFL, 2027) — `!stats COFL_MIL_2027`"
+    },
+    "cofl milwaukee silverbacks": {
+      "count": 1,
+      "keys": [
+        "COFL_MIL_2027"
+      ],
+      "choices": "Milwaukee Silverbacks (COFL, 2027) — `!stats COFL_MIL_2027`"
+    },
+    "cofl mil": {
+      "count": 1,
+      "keys": [
+        "COFL_MIL_2027"
+      ],
+      "choices": "Milwaukee Silverbacks (COFL, 2027) — `!stats COFL_MIL_2027`"
+    },
+    "milwaukee silverbacks 2027": {
+      "count": 1,
+      "keys": [
+        "COFL_MIL_2027"
+      ],
+      "choices": "Milwaukee Silverbacks (COFL, 2027) — `!stats COFL_MIL_2027`"
+    },
+    "cofl milwaukee silverbacks 2027": {
+      "count": 1,
+      "keys": [
+        "COFL_MIL_2027"
+      ],
+      "choices": "Milwaukee Silverbacks (COFL, 2027) — `!stats COFL_MIL_2027`"
+    },
+    "cofl_mil_2027": {
+      "count": 1,
+      "keys": [
+        "COFL_MIL_2027"
+      ],
+      "choices": "Milwaukee Silverbacks (COFL, 2027) — `!stats COFL_MIL_2027`"
+    },
+    "texas herd": {
+      "count": 1,
+      "keys": [
+        "COFL_TXH_2026"
+      ],
+      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`"
+    },
+    "txh": {
+      "count": 1,
+      "keys": [
+        "COFL_TXH_2026"
+      ],
+      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`"
+    },
+    "herd": {
+      "count": 1,
+      "keys": [
+        "COFL_TXH_2026"
+      ],
+      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`"
+    },
+    "cofl texas herd": {
+      "count": 1,
+      "keys": [
+        "COFL_TXH_2026"
+      ],
+      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`"
+    },
+    "cofl txh": {
+      "count": 1,
+      "keys": [
+        "COFL_TXH_2026"
+      ],
+      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`"
+    },
+    "texas herd 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_TXH_2026"
+      ],
+      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`"
+    },
+    "cofl texas herd 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_TXH_2026"
+      ],
+      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`"
+    },
+    "cofl_txh_2026": {
+      "count": 1,
+      "keys": [
+        "COFL_TXH_2026"
+      ],
+      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`"
+    },
+    "fort worth braves": {
+      "count": 1,
+      "keys": [
+        "COFL_FWB_2026"
+      ],
+      "choices": "Fort Worth Braves (COFL, 2026) — `!stats COFL_FWB_2026`"
+    },
+    "fwb": {
+      "count": 1,
+      "keys": [
+        "COFL_FWB_2026"
+      ],
+      "choices": "Fort Worth Braves (COFL, 2026) — `!stats COFL_FWB_2026`"
+    },
+    "cofl fort worth braves": {
+      "count": 1,
+      "keys": [
+        "COFL_FWB_2026"
+      ],
+      "choices": "Fort Worth Braves (COFL, 2026) — `!stats COFL_FWB_2026`"
+    },
+    "cofl fwb": {
+      "count": 1,
+      "keys": [
+        "COFL_FWB_2026"
+      ],
+      "choices": "Fort Worth Braves (COFL, 2026) — `!stats COFL_FWB_2026`"
+    },
+    "fort worth braves 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_FWB_2026"
+      ],
+      "choices": "Fort Worth Braves (COFL, 2026) — `!stats COFL_FWB_2026`"
+    },
+    "cofl fort worth braves 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_FWB_2026"
+      ],
+      "choices": "Fort Worth Braves (COFL, 2026) — `!stats COFL_FWB_2026`"
+    },
+    "cofl_fwb_2026": {
+      "count": 1,
+      "keys": [
+        "COFL_FWB_2026"
+      ],
+      "choices": "Fort Worth Braves (COFL, 2026) — `!stats COFL_FWB_2026`"
+    },
+    "michigan arrows": {
+      "count": 1,
+      "keys": [
+        "COFL_MIC_2026"
+      ],
+      "choices": "Michigan Arrows (COFL, 2026) — `!stats COFL_MIC_2026`"
+    },
+    "mic": {
+      "count": 1,
+      "keys": [
+        "COFL_MIC_2026"
+      ],
+      "choices": "Michigan Arrows (COFL, 2026) — `!stats COFL_MIC_2026`"
+    },
+    "arrows": {
+      "count": 1,
+      "keys": [
+        "COFL_MIC_2026"
+      ],
+      "choices": "Michigan Arrows (COFL, 2026) — `!stats COFL_MIC_2026`"
+    },
+    "cofl michigan arrows": {
+      "count": 1,
+      "keys": [
+        "COFL_MIC_2026"
+      ],
+      "choices": "Michigan Arrows (COFL, 2026) — `!stats COFL_MIC_2026`"
+    },
+    "cofl mic": {
+      "count": 1,
+      "keys": [
+        "COFL_MIC_2026"
+      ],
+      "choices": "Michigan Arrows (COFL, 2026) — `!stats COFL_MIC_2026`"
+    },
+    "michigan arrows 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_MIC_2026"
+      ],
+      "choices": "Michigan Arrows (COFL, 2026) — `!stats COFL_MIC_2026`"
+    },
+    "cofl michigan arrows 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_MIC_2026"
+      ],
+      "choices": "Michigan Arrows (COFL, 2026) — `!stats COFL_MIC_2026`"
+    },
+    "cofl_mic_2026": {
+      "count": 1,
+      "keys": [
+        "COFL_MIC_2026"
+      ],
+      "choices": "Michigan Arrows (COFL, 2026) — `!stats COFL_MIC_2026`"
+    },
+    "las vegas gamblers": {
+      "count": 1,
+      "keys": [
+        "COFL_LVG_2026"
+      ],
+      "choices": "Las Vegas Gamblers (COFL, 2026) — `!stats COFL_LVG_2026`"
+    },
+    "lvg": {
+      "count": 1,
+      "keys": [
+        "COFL_LVG_2026"
+      ],
+      "choices": "Las Vegas Gamblers (COFL, 2026) — `!stats COFL_LVG_2026`"
+    },
+    "cofl las vegas gamblers": {
+      "count": 1,
+      "keys": [
+        "COFL_LVG_2026"
+      ],
+      "choices": "Las Vegas Gamblers (COFL, 2026) — `!stats COFL_LVG_2026`"
+    },
+    "cofl lvg": {
+      "count": 1,
+      "keys": [
+        "COFL_LVG_2026"
+      ],
+      "choices": "Las Vegas Gamblers (COFL, 2026) — `!stats COFL_LVG_2026`"
+    },
+    "las vegas gamblers 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_LVG_2026"
+      ],
+      "choices": "Las Vegas Gamblers (COFL, 2026) — `!stats COFL_LVG_2026`"
+    },
+    "cofl las vegas gamblers 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_LVG_2026"
+      ],
+      "choices": "Las Vegas Gamblers (COFL, 2026) — `!stats COFL_LVG_2026`"
+    },
+    "cofl_lvg_2026": {
+      "count": 1,
+      "keys": [
+        "COFL_LVG_2026"
+      ],
+      "choices": "Las Vegas Gamblers (COFL, 2026) — `!stats COFL_LVG_2026`"
+    },
+    "vegas gamblers": {
+      "count": 1,
+      "keys": [
+        "COFL_LVG_2026"
+      ],
+      "choices": "Las Vegas Gamblers (COFL, 2026) — `!stats COFL_LVG_2026`"
+    },
+    "cofl vegas gamblers": {
+      "count": 1,
+      "keys": [
+        "COFL_LVG_2026"
+      ],
+      "choices": "Las Vegas Gamblers (COFL, 2026) — `!stats COFL_LVG_2026`"
+    },
+    "norfolk neptunes": {
+      "count": 1,
+      "keys": [
+        "COFL_NOR_2026"
+      ],
+      "choices": "Norfolk Neptunes (COFL, 2026) — `!stats COFL_NOR_2026`"
+    },
+    "cofl norfolk neptunes": {
+      "count": 1,
+      "keys": [
+        "COFL_NOR_2026"
+      ],
+      "choices": "Norfolk Neptunes (COFL, 2026) — `!stats COFL_NOR_2026`"
+    },
+    "cofl nor": {
+      "count": 1,
+      "keys": [
+        "COFL_NOR_2026"
+      ],
+      "choices": "Norfolk Neptunes (COFL, 2026) — `!stats COFL_NOR_2026`"
+    },
+    "norfolk neptunes 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_NOR_2026"
+      ],
+      "choices": "Norfolk Neptunes (COFL, 2026) — `!stats COFL_NOR_2026`"
+    },
+    "cofl norfolk neptunes 2026": {
+      "count": 1,
+      "keys": [
+        "COFL_NOR_2026"
+      ],
+      "choices": "Norfolk Neptunes (COFL, 2026) — `!stats COFL_NOR_2026`"
+    },
+    "cofl_nor_2026": {
+      "count": 1,
+      "keys": [
+        "COFL_NOR_2026"
+      ],
+      "choices": "Norfolk Neptunes (COFL, 2026) — `!stats COFL_NOR_2026`"
     }
   },
   "teams": {
@@ -33445,6 +34084,114 @@
       "code": "YSU",
       "file": "teams/north_america/ncaa_fcs.json",
       "position": 127
+    },
+    "COFL_SAT_2026": {
+      "file": "teams/north_america/cofl.json",
+      "position": 0,
+      "id": "COFL_SAT",
+      "season": 2026,
+      "name": "San Antonio Toros",
+      "league": "COFL",
+      "code": "SAT"
+    },
+    "COFL_OVI_2026": {
+      "file": "teams/north_america/cofl.json",
+      "position": 1,
+      "id": "COFL_OVI",
+      "season": 2026,
+      "name": "Ohio Valley Ironmen",
+      "league": "COFL",
+      "code": "OVI"
+    },
+    "COFL_TXS_2026": {
+      "file": "teams/north_america/cofl.json",
+      "position": 2,
+      "id": "COFL_TXS",
+      "season": 2026,
+      "name": "Texas Syndicate",
+      "league": "COFL",
+      "code": "TXS"
+    },
+    "COFL_CIN_2026": {
+      "file": "teams/north_america/cofl.json",
+      "position": 3,
+      "id": "COFL_CIN",
+      "season": 2026,
+      "name": "Cincinnati Dukes",
+      "league": "COFL",
+      "code": "CIN"
+    },
+    "COFL_TCB_2026": {
+      "file": "teams/north_america/cofl.json",
+      "position": 4,
+      "id": "COFL_TCB",
+      "season": 2026,
+      "name": "Tall City Black Gold",
+      "league": "COFL",
+      "code": "TCB"
+    },
+    "COFL_IND_2027": {
+      "file": "teams/north_america/cofl.json",
+      "position": 5,
+      "id": "COFL_IND",
+      "season": 2027,
+      "name": "Indianapolis Capitols",
+      "league": "COFL",
+      "code": "IND"
+    },
+    "COFL_MIL_2027": {
+      "file": "teams/north_america/cofl.json",
+      "position": 6,
+      "id": "COFL_MIL",
+      "season": 2027,
+      "name": "Milwaukee Silverbacks",
+      "league": "COFL",
+      "code": "MIL"
+    },
+    "COFL_TXH_2026": {
+      "file": "teams/north_america/cofl.json",
+      "position": 7,
+      "id": "COFL_TXH",
+      "season": 2026,
+      "name": "Texas Herd",
+      "league": "COFL",
+      "code": "TXH"
+    },
+    "COFL_FWB_2026": {
+      "file": "teams/north_america/cofl.json",
+      "position": 8,
+      "id": "COFL_FWB",
+      "season": 2026,
+      "name": "Fort Worth Braves",
+      "league": "COFL",
+      "code": "FWB"
+    },
+    "COFL_MIC_2026": {
+      "file": "teams/north_america/cofl.json",
+      "position": 9,
+      "id": "COFL_MIC",
+      "season": 2026,
+      "name": "Michigan Arrows",
+      "league": "COFL",
+      "code": "MIC"
+    },
+    "COFL_LVG_2026": {
+      "file": "teams/north_america/cofl.json",
+      "position": 10,
+      "id": "COFL_LVG",
+      "season": 2026,
+      "name": "Las Vegas Gamblers",
+      "league": "COFL",
+      "code": "LVG"
+    },
+    "COFL_NOR_2026": {
+      "file": "teams/north_america/cofl.json",
+      "position": 11,
+      "id": "COFL_NOR",
+      "season": 2026,
+      "name": "Norfolk Neptunes",
+      "league": "COFL",
+      "code": "NOR"
     }
   }
 }
