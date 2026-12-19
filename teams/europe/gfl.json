@@ -3,7 +3,7 @@
   "league": "GFL",
   "season": 2027,
   "rating_status": "provisional_gameplay_estimates_not_official_statistics",
-  "rating_version": "GFL_V1",
+  "rating_version": "GFL_V2",
   "sources": [
     "https://gfl.info/gfl-plant-2027-mit-26-teams/",
     "https://www.americanfootball.report/gfl/final-results/",
@@ -33,21 +33,31 @@
       "emoji_name": "gfl_ber",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 79,
-        "rushing_offense": 77,
-        "passing_defense": 78,
-        "rushing_defense": 76,
-        "special_teams": 76,
-        "discipline": 76
+        "passing_offense": 78,
+        "rushing_offense": 78,
+        "passing_defense": 80,
+        "rushing_defense": 80,
+        "special_teams": 79,
+        "discipline": 79
       },
-      "overall": 77,
+      "overall": 79,
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2027 preseason projection based on 2026 results",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2027 preseason projection from 2026 results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/BRE.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/BRE.png",
+      "rating_inputs": {
+        "win_fraction": 0.1667,
+        "scoring_index": 0.272,
+        "prior_three_season_index": 0.5556,
+        "postseason_index": 0,
+        "roster_index": 0.5,
+        "points_for_per_game": 15.6,
+        "points_against_per_game": 30.2
+      },
+      "league_rank": 12
     },
     {
       "id": "GFL_BSL",
@@ -72,21 +82,31 @@
       "emoji_name": "gfl_bsl",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 83,
-        "rushing_offense": 81,
+        "passing_offense": 84,
+        "rushing_offense": 84,
         "passing_defense": 82,
-        "rushing_defense": 80,
-        "special_teams": 80,
-        "discipline": 80
+        "rushing_defense": 82,
+        "special_teams": 83,
+        "discipline": 83
       },
-      "overall": 81,
+      "overall": 83,
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2027 preseason projection based on 2026 results",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2027 preseason projection from 2026 results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/2025/11/BS-Lions_head-white.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/2025/11/BS-Lions_head-white.png",
+      "rating_inputs": {
+        "win_fraction": 0.3333,
+        "scoring_index": 0.2987,
+        "prior_three_season_index": 0.6667,
+        "postseason_index": 0,
+        "roster_index": 0.5,
+        "points_for_per_game": 22.5,
+        "points_against_per_game": 35.1
+      },
+      "league_rank": 9
     },
     {
       "id": "GFL_DRM",
@@ -109,21 +129,31 @@
       "emoji_name": "gfl_drm",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 105,
-        "rushing_offense": 101,
+        "passing_offense": 103,
+        "rushing_offense": 103,
         "passing_defense": 103,
-        "rushing_defense": 101,
-        "special_teams": 98,
-        "discipline": 98
+        "rushing_defense": 103,
+        "special_teams": 103,
+        "discipline": 103
       },
-      "overall": 101,
+      "overall": 103,
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2027 preseason projection based on 2026 results",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2027 preseason projection from 2026 results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/2024/08/Dresden-Monarchs-328.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/2024/08/Dresden-Monarchs-328.png",
+      "rating_inputs": {
+        "win_fraction": 1.0,
+        "scoring_index": 0.7987,
+        "prior_three_season_index": 0.8611,
+        "postseason_index": 1,
+        "roster_index": 0.5,
+        "points_for_per_game": 37.7,
+        "points_against_per_game": 12.8
+      },
+      "league_rank": 1
     },
     {
       "id": "GFL_HIL",
@@ -146,21 +176,31 @@
       "emoji_name": "gfl_hil",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 94,
-        "rushing_offense": 91,
-        "passing_defense": 91,
-        "rushing_defense": 89,
+        "passing_offense": 90,
+        "rushing_offense": 90,
+        "passing_defense": 90,
+        "rushing_defense": 90,
         "special_teams": 90,
-        "discipline": 91
+        "discipline": 90
       },
-      "overall": 91,
+      "overall": 90,
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2027 preseason projection based on 2026 results",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2027 preseason projection from 2026 results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/HII.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/HII.png",
+      "rating_inputs": {
+        "win_fraction": 0.75,
+        "scoring_index": 0.5507,
+        "prior_three_season_index": 0.4722,
+        "postseason_index": 0.1,
+        "roster_index": 0.5,
+        "points_for_per_game": 29,
+        "points_against_per_game": 22.7
+      },
+      "league_rank": 5
     },
     {
       "id": "GFL_KBH",
@@ -187,21 +227,31 @@
       "emoji_name": "gfl_kbh",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 81,
-        "rushing_offense": 79,
+        "passing_offense": 78,
+        "rushing_offense": 78,
         "passing_defense": 80,
-        "rushing_defense": 78,
-        "special_teams": 78,
-        "discipline": 78
+        "rushing_defense": 80,
+        "special_teams": 79,
+        "discipline": 79
       },
       "overall": 79,
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2027 preseason projection based on 2026 results",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2027 preseason projection from 2026 results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/KBH.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/KBH.png",
+      "rating_inputs": {
+        "win_fraction": 0.25,
+        "scoring_index": 0.2533,
+        "prior_three_season_index": 0.3611,
+        "postseason_index": 0,
+        "roster_index": 0.5,
+        "points_for_per_game": 15.3,
+        "points_against_per_game": 31.3
+      },
+      "league_rank": 11
     },
     {
       "id": "GFL_POT",
@@ -224,21 +274,31 @@
       "emoji_name": "gfl_pot",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 107,
-        "rushing_offense": 104,
-        "passing_defense": 102,
-        "rushing_defense": 100,
-        "special_teams": 96,
-        "discipline": 97
+        "passing_offense": 103,
+        "rushing_offense": 103,
+        "passing_defense": 101,
+        "rushing_defense": 101,
+        "special_teams": 102,
+        "discipline": 102
       },
-      "overall": 101,
+      "overall": 102,
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2027 preseason projection based on 2026 results",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2027 preseason projection from 2026 results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/PRO.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/PRO.png",
+      "rating_inputs": {
+        "win_fraction": 0.9167,
+        "scoring_index": 1,
+        "prior_three_season_index": 0.9444,
+        "postseason_index": 0.5,
+        "roster_index": 0.5,
+        "points_for_per_game": 48.6,
+        "points_against_per_game": 6.6
+      },
+      "league_rank": 2
     },
     {
       "id": "GFL_RAV",
@@ -265,21 +325,31 @@
       "emoji_name": "gfl_rav",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 97,
-        "passing_defense": 94,
-        "rushing_defense": 93,
+        "passing_offense": 91,
+        "rushing_offense": 91,
+        "passing_defense": 89,
+        "rushing_defense": 89,
         "special_teams": 90,
-        "discipline": 91
+        "discipline": 90
       },
-      "overall": 93,
+      "overall": 90,
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2027 preseason projection based on 2026 results",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2027 preseason projection from 2026 results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/RVR.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/RVR.png",
+      "rating_inputs": {
+        "win_fraction": 0.6667,
+        "scoring_index": 0.6787,
+        "prior_three_season_index": 0.4722,
+        "postseason_index": 0.1,
+        "roster_index": 0.5,
+        "points_for_per_game": 35.7,
+        "points_against_per_game": 19.8
+      },
+      "league_rank": 6
     },
     {
       "id": "GFL_MUC",
@@ -306,21 +376,31 @@
       "emoji_name": "gfl_muc",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 88,
-        "rushing_offense": 86,
-        "passing_defense": 87,
+        "passing_offense": 85,
+        "rushing_offense": 85,
+        "passing_defense": 85,
         "rushing_defense": 85,
         "special_teams": 85,
         "discipline": 85
       },
-      "overall": 86,
+      "overall": 85,
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2027 preseason projection based on 2026 results",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2027 preseason projection from 2026 results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/MUC.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/MUC.png",
+      "rating_inputs": {
+        "win_fraction": 0.5,
+        "scoring_index": 0.4053,
+        "prior_three_season_index": 0.3889,
+        "postseason_index": 0.1,
+        "roster_index": 0.5,
+        "points_for_per_game": 24,
+        "points_against_per_game": 28.6
+      },
+      "league_rank": 7
     },
     {
       "id": "GFL_PFW",
@@ -345,21 +425,31 @@
       "emoji_name": "gfl_pfw",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 98,
-        "rushing_offense": 97,
-        "passing_defense": 95,
-        "rushing_defense": 94,
-        "special_teams": 93,
-        "discipline": 93
+        "passing_offense": 91,
+        "rushing_offense": 91,
+        "passing_defense": 93,
+        "rushing_defense": 93,
+        "special_teams": 92,
+        "discipline": 92
       },
-      "overall": 95,
+      "overall": 92,
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2027 preseason projection based on 2026 results",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2027 preseason projection from 2026 results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/2024/12/Pforzheim-Wilddogs-328.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/2024/12/Pforzheim-Wilddogs-328.png",
+      "rating_inputs": {
+        "win_fraction": 0.6667,
+        "scoring_index": 0.732,
+        "prior_three_season_index": 0.5,
+        "postseason_index": 0.25,
+        "roster_index": 0.5,
+        "points_for_per_game": 33.6,
+        "points_against_per_game": 13.7
+      },
+      "league_rank": 4
     },
     {
       "id": "GFL_REG",
@@ -384,21 +474,31 @@
       "emoji_name": "gfl_reg",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 85,
-        "rushing_offense": 83,
+        "passing_offense": 84,
+        "rushing_offense": 84,
         "passing_defense": 84,
-        "rushing_defense": 82,
-        "special_teams": 82,
-        "discipline": 82
+        "rushing_defense": 84,
+        "special_teams": 84,
+        "discipline": 84
       },
-      "overall": 83,
+      "overall": 84,
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2027 preseason projection based on 2026 results",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2027 preseason projection from 2026 results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/2025/08/Regensburg-Phoenix-328.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/2025/08/Regensburg-Phoenix-328.png",
+      "rating_inputs": {
+        "win_fraction": 0.4167,
+        "scoring_index": 0.3747,
+        "prior_three_season_index": 0.5,
+        "postseason_index": 0,
+        "roster_index": 0.5,
+        "points_for_per_game": 22.1,
+        "points_against_per_game": 29
+      },
+      "league_rank": 8
     },
     {
       "id": "GFL_SHU",
@@ -425,21 +525,31 @@
       "emoji_name": "gfl_shu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 99,
-        "rushing_offense": 101,
-        "passing_defense": 103,
-        "rushing_defense": 100,
-        "special_teams": 95,
-        "discipline": 96
+        "passing_offense": 100,
+        "rushing_offense": 100,
+        "passing_defense": 98,
+        "rushing_defense": 98,
+        "special_teams": 99,
+        "discipline": 99
       },
       "overall": 99,
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2027 preseason projection based on 2026 results",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2027 preseason projection from 2026 results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/2024/08/Schwaebisch-Hall-Unicorns-328.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/2024/08/Schwaebisch-Hall-Unicorns-328.png",
+      "rating_inputs": {
+        "win_fraction": 1.0,
+        "scoring_index": 0.8413,
+        "prior_three_season_index": 0.6667,
+        "postseason_index": 0.25,
+        "roster_index": 0.5,
+        "points_for_per_game": 42.9,
+        "points_against_per_game": 14.8
+      },
+      "league_rank": 3
     },
     {
       "id": "GFL_KRE",
@@ -462,21 +572,28 @@
       "emoji_name": "gfl_kre",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 85,
-        "rushing_offense": 83,
-        "passing_defense": 84,
+        "passing_offense": 84,
+        "rushing_offense": 84,
+        "passing_defense": 82,
         "rushing_defense": 82,
-        "special_teams": 82,
-        "discipline": 82
+        "special_teams": 83,
+        "discipline": 83
       },
       "overall": 83,
       "playable": true,
       "status": "active",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2027 promoted GFL2 team; provisional rating",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2026 GFL2 unbeaten champion; conservative 2027 promotion projection",
       "default_ruleset": "AMERICAN",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/2025/04/Krefeld-Ravens-328.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/2025/04/Krefeld-Ravens-328.png",
+      "rating_inputs": {
+        "lower_division_record": "10-0",
+        "lower_division_margin_per_game": 33.1,
+        "postseason": "GFL2 champion",
+        "method": "promotion-adjusted estimate; not directly compared to GFL1 records"
+      },
+      "league_rank": 10
     },
     {
       "id": "GFL_BER",
@@ -499,23 +616,33 @@
       "emoji_name": "gfl_ber",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 79,
-        "rushing_offense": 77,
-        "passing_defense": 78,
-        "rushing_defense": 76,
-        "special_teams": 76,
-        "discipline": 76
+        "passing_offense": 78,
+        "rushing_offense": 78,
+        "passing_defense": 80,
+        "rushing_defense": 80,
+        "special_teams": 79,
+        "discipline": 79
       },
-      "overall": 77,
+      "overall": 79,
       "playable": true,
       "status": "historical",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2026 GFL regular season 2-10; margin -14.7 per game; estimated gameplay attributes",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2026 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "historical_season",
       "season_record": "2-10",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/BRE.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/BRE.png",
+      "rating_inputs": {
+        "win_fraction": 0.1667,
+        "scoring_index": 0.272,
+        "prior_three_season_index": 0.5556,
+        "postseason_index": 0,
+        "roster_index": 0.5,
+        "points_for_per_game": 15.6,
+        "points_against_per_game": 30.2
+      },
+      "league_rank": 12
     },
     {
       "id": "GFL_BSL",
@@ -540,23 +667,33 @@
       "emoji_name": "gfl_bsl",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 83,
-        "rushing_offense": 81,
+        "passing_offense": 84,
+        "rushing_offense": 84,
         "passing_defense": 82,
-        "rushing_defense": 80,
-        "special_teams": 80,
-        "discipline": 80
+        "rushing_defense": 82,
+        "special_teams": 83,
+        "discipline": 83
       },
-      "overall": 81,
+      "overall": 83,
       "playable": true,
       "status": "historical",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2026 GFL regular season 4-8; margin -12.6 per game; estimated gameplay attributes",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2026 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "historical_season",
       "season_record": "4-8",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/2025/11/BS-Lions_head-white.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/2025/11/BS-Lions_head-white.png",
+      "rating_inputs": {
+        "win_fraction": 0.3333,
+        "scoring_index": 0.2987,
+        "prior_three_season_index": 0.6667,
+        "postseason_index": 0,
+        "roster_index": 0.5,
+        "points_for_per_game": 22.5,
+        "points_against_per_game": 35.1
+      },
+      "league_rank": 10
     },
     {
       "id": "GFL_DRM",
@@ -579,23 +716,33 @@
       "emoji_name": "gfl_drm",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 105,
-        "rushing_offense": 101,
+        "passing_offense": 103,
+        "rushing_offense": 103,
         "passing_defense": 103,
-        "rushing_defense": 101,
-        "special_teams": 98,
-        "discipline": 98
+        "rushing_defense": 103,
+        "special_teams": 103,
+        "discipline": 103
       },
-      "overall": 101,
+      "overall": 103,
       "playable": true,
       "status": "historical",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2026 GFL regular season 12-0; margin 24.9 per game; estimated gameplay attributes",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2026 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "historical_season",
       "season_record": "12-0",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/2024/08/Dresden-Monarchs-328.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/2024/08/Dresden-Monarchs-328.png",
+      "rating_inputs": {
+        "win_fraction": 1.0,
+        "scoring_index": 0.7987,
+        "prior_three_season_index": 0.8611,
+        "postseason_index": 1,
+        "roster_index": 0.5,
+        "points_for_per_game": 37.7,
+        "points_against_per_game": 12.8
+      },
+      "league_rank": 1
     },
     {
       "id": "GFL_HIL",
@@ -618,23 +765,33 @@
       "emoji_name": "gfl_hil",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 94,
-        "rushing_offense": 91,
-        "passing_defense": 91,
-        "rushing_defense": 89,
+        "passing_offense": 90,
+        "rushing_offense": 90,
+        "passing_defense": 90,
+        "rushing_defense": 90,
         "special_teams": 90,
-        "discipline": 91
+        "discipline": 90
       },
-      "overall": 91,
+      "overall": 90,
       "playable": true,
       "status": "historical",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2026 GFL regular season 9-3; margin 6.3 per game; estimated gameplay attributes",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2026 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "historical_season",
       "season_record": "9-3",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/HII.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/HII.png",
+      "rating_inputs": {
+        "win_fraction": 0.75,
+        "scoring_index": 0.5507,
+        "prior_three_season_index": 0.4722,
+        "postseason_index": 0.1,
+        "roster_index": 0.5,
+        "points_for_per_game": 29,
+        "points_against_per_game": 22.7
+      },
+      "league_rank": 5
     },
     {
       "id": "GFL_KBH",
@@ -661,23 +818,33 @@
       "emoji_name": "gfl_kbh",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 81,
-        "rushing_offense": 79,
+        "passing_offense": 78,
+        "rushing_offense": 78,
         "passing_defense": 80,
-        "rushing_defense": 78,
-        "special_teams": 78,
-        "discipline": 78
+        "rushing_defense": 80,
+        "special_teams": 79,
+        "discipline": 79
       },
       "overall": 79,
       "playable": true,
       "status": "historical",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2026 GFL regular season 3-9; margin -16.0 per game; estimated gameplay attributes",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2026 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "historical_season",
       "season_record": "3-9",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/KBH.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/KBH.png",
+      "rating_inputs": {
+        "win_fraction": 0.25,
+        "scoring_index": 0.2533,
+        "prior_three_season_index": 0.3611,
+        "postseason_index": 0,
+        "roster_index": 0.5,
+        "points_for_per_game": 15.3,
+        "points_against_per_game": 31.3
+      },
+      "league_rank": 11
     },
     {
       "id": "GFL_POT",
@@ -700,23 +867,33 @@
       "emoji_name": "gfl_pot",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 107,
-        "rushing_offense": 104,
-        "passing_defense": 102,
-        "rushing_defense": 100,
-        "special_teams": 96,
-        "discipline": 97
+        "passing_offense": 103,
+        "rushing_offense": 103,
+        "passing_defense": 101,
+        "rushing_defense": 101,
+        "special_teams": 102,
+        "discipline": 102
       },
-      "overall": 101,
+      "overall": 102,
       "playable": true,
       "status": "historical",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2026 GFL regular season 11-1; margin 42.0 per game; estimated gameplay attributes",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2026 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "historical_season",
       "season_record": "11-1",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/PRO.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/PRO.png",
+      "rating_inputs": {
+        "win_fraction": 0.9167,
+        "scoring_index": 1,
+        "prior_three_season_index": 0.9444,
+        "postseason_index": 0.5,
+        "roster_index": 0.5,
+        "points_for_per_game": 48.6,
+        "points_against_per_game": 6.6
+      },
+      "league_rank": 2
     },
     {
       "id": "GFL_RAV",
@@ -743,23 +920,33 @@
       "emoji_name": "gfl_rav",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 93,
-        "rushing_offense": 97,
-        "passing_defense": 94,
-        "rushing_defense": 93,
+        "passing_offense": 91,
+        "rushing_offense": 91,
+        "passing_defense": 89,
+        "rushing_defense": 89,
         "special_teams": 90,
-        "discipline": 91
+        "discipline": 90
       },
-      "overall": 93,
+      "overall": 90,
       "playable": true,
       "status": "historical",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2026 GFL regular season 8-4; margin 15.8 per game; estimated gameplay attributes",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2026 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "historical_season",
       "season_record": "8-4",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/RVR.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/RVR.png",
+      "rating_inputs": {
+        "win_fraction": 0.6667,
+        "scoring_index": 0.6787,
+        "prior_three_season_index": 0.4722,
+        "postseason_index": 0.1,
+        "roster_index": 0.5,
+        "points_for_per_game": 35.7,
+        "points_against_per_game": 19.8
+      },
+      "league_rank": 6
     },
     {
       "id": "GFL_MUC",
@@ -786,23 +973,33 @@
       "emoji_name": "gfl_muc",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 88,
-        "rushing_offense": 86,
-        "passing_defense": 87,
+        "passing_offense": 85,
+        "rushing_offense": 85,
+        "passing_defense": 85,
         "rushing_defense": 85,
         "special_teams": 85,
         "discipline": 85
       },
-      "overall": 86,
+      "overall": 85,
       "playable": true,
       "status": "historical",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2026 GFL regular season 6-6; margin -4.6 per game; estimated gameplay attributes",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2026 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "historical_season",
       "season_record": "6-6",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/MUC.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/MUC.png",
+      "rating_inputs": {
+        "win_fraction": 0.5,
+        "scoring_index": 0.4053,
+        "prior_three_season_index": 0.3889,
+        "postseason_index": 0.1,
+        "roster_index": 0.5,
+        "points_for_per_game": 24,
+        "points_against_per_game": 28.6
+      },
+      "league_rank": 8
     },
     {
       "id": "GFL_PFW",
@@ -827,23 +1024,33 @@
       "emoji_name": "gfl_pfw",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 98,
-        "rushing_offense": 97,
-        "passing_defense": 95,
-        "rushing_defense": 94,
-        "special_teams": 93,
-        "discipline": 93
+        "passing_offense": 91,
+        "rushing_offense": 91,
+        "passing_defense": 93,
+        "rushing_defense": 93,
+        "special_teams": 92,
+        "discipline": 92
       },
-      "overall": 95,
+      "overall": 92,
       "playable": true,
       "status": "historical",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2026 GFL regular season 8-4; margin 19.9 per game; estimated gameplay attributes",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2026 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "historical_season",
       "season_record": "8-4",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/2024/12/Pforzheim-Wilddogs-328.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/2024/12/Pforzheim-Wilddogs-328.png",
+      "rating_inputs": {
+        "win_fraction": 0.6667,
+        "scoring_index": 0.732,
+        "prior_three_season_index": 0.5,
+        "postseason_index": 0.25,
+        "roster_index": 0.5,
+        "points_for_per_game": 33.6,
+        "points_against_per_game": 13.7
+      },
+      "league_rank": 4
     },
     {
       "id": "GFL_REG",
@@ -868,23 +1075,33 @@
       "emoji_name": "gfl_reg",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 85,
-        "rushing_offense": 83,
+        "passing_offense": 84,
+        "rushing_offense": 84,
         "passing_defense": 84,
-        "rushing_defense": 82,
-        "special_teams": 82,
-        "discipline": 82
+        "rushing_defense": 84,
+        "special_teams": 84,
+        "discipline": 84
       },
-      "overall": 83,
+      "overall": 84,
       "playable": true,
       "status": "historical",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2026 GFL regular season 5-7; margin -6.9 per game; estimated gameplay attributes",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2026 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "historical_season",
       "season_record": "5-7",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/2025/08/Regensburg-Phoenix-328.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/2025/08/Regensburg-Phoenix-328.png",
+      "rating_inputs": {
+        "win_fraction": 0.4167,
+        "scoring_index": 0.3747,
+        "prior_three_season_index": 0.5,
+        "postseason_index": 0,
+        "roster_index": 0.5,
+        "points_for_per_game": 22.1,
+        "points_against_per_game": 29
+      },
+      "league_rank": 9
     },
     {
       "id": "GFL_SHU",
@@ -911,23 +1128,33 @@
       "emoji_name": "gfl_shu",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 99,
-        "rushing_offense": 101,
-        "passing_defense": 103,
-        "rushing_defense": 100,
-        "special_teams": 95,
-        "discipline": 96
+        "passing_offense": 100,
+        "rushing_offense": 100,
+        "passing_defense": 98,
+        "rushing_defense": 98,
+        "special_teams": 99,
+        "discipline": 99
       },
       "overall": 99,
       "playable": true,
       "status": "historical",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2026 GFL regular season 12-0; margin 28.2 per game; estimated gameplay attributes",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2026 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "historical_season",
       "season_record": "12-0",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/2024/08/Schwaebisch-Hall-Unicorns-328.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/2024/08/Schwaebisch-Hall-Unicorns-328.png",
+      "rating_inputs": {
+        "win_fraction": 1.0,
+        "scoring_index": 0.8413,
+        "prior_three_season_index": 0.6667,
+        "postseason_index": 0.25,
+        "roster_index": 0.5,
+        "points_for_per_game": 42.9,
+        "points_against_per_game": 14.8
+      },
+      "league_rank": 3
     },
     {
       "id": "GFL_DUP",
@@ -954,23 +1181,33 @@
       "emoji_name": "gfl_dup",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 89,
-        "rushing_offense": 87,
-        "passing_defense": 88,
-        "rushing_defense": 86,
+        "passing_offense": 85,
+        "rushing_offense": 85,
+        "passing_defense": 87,
+        "rushing_defense": 87,
         "special_teams": 86,
         "discipline": 86
       },
-      "overall": 87,
+      "overall": 86,
       "playable": true,
       "status": "former",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2026 GFL regular season 6-6; margin -2.1 per game; estimated gameplay attributes",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2026 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "withdrew",
       "season_record": "6-6",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/2024/12/Duesseldorf-Panthers-328.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/2024/12/Duesseldorf-Panthers-328.png",
+      "rating_inputs": {
+        "win_fraction": 0.5,
+        "scoring_index": 0.4387,
+        "prior_three_season_index": 0.4722,
+        "postseason_index": 0.1,
+        "roster_index": 0.5,
+        "points_for_per_game": 22.1,
+        "points_against_per_game": 24.2
+      },
+      "league_rank": 7
     },
     {
       "id": "GFL_SAH",
@@ -993,23 +1230,33 @@
       "emoji_name": "gfl_sah",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 76,
-        "rushing_offense": 74,
-        "passing_defense": 75,
-        "rushing_defense": 73,
-        "special_teams": 73,
-        "discipline": 73
+        "passing_offense": 78,
+        "rushing_offense": 78,
+        "passing_defense": 76,
+        "rushing_defense": 76,
+        "special_teams": 77,
+        "discipline": 77
       },
-      "overall": 74,
+      "overall": 77,
       "playable": true,
       "status": "former",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2026 GFL regular season 2-10; margin -24.0 per game; estimated gameplay attributes",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2026 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "withdrew",
       "season_record": "2-10",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/SAH.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/SAH.png",
+      "rating_inputs": {
+        "win_fraction": 0.1667,
+        "scoring_index": 0.1467,
+        "prior_three_season_index": 0.4444,
+        "postseason_index": 0,
+        "roster_index": 0.5,
+        "points_for_per_game": 16.3,
+        "points_against_per_game": 40.3
+      },
+      "league_rank": 13
     },
     {
       "id": "GFL_ALC",
@@ -1036,23 +1283,33 @@
       "emoji_name": "gfl_alc",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 74,
-        "rushing_offense": 72,
-        "passing_defense": 73,
-        "rushing_defense": 71,
-        "special_teams": 71,
-        "discipline": 71
+        "passing_offense": 78,
+        "rushing_offense": 78,
+        "passing_defense": 76,
+        "rushing_defense": 76,
+        "special_teams": 77,
+        "discipline": 77
       },
-      "overall": 72,
+      "overall": 77,
       "playable": true,
       "status": "former",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2026 GFL regular season 2-10; margin -33.5 per game; estimated gameplay attributes",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2026 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "relegated",
       "season_record": "2-10",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/ALC.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/ALC.png",
+      "rating_inputs": {
+        "win_fraction": 0.1667,
+        "scoring_index": 0.0213,
+        "prior_three_season_index": 0.5,
+        "postseason_index": 0,
+        "roster_index": 0.5,
+        "points_for_per_game": 12.8,
+        "points_against_per_game": 46.2
+      },
+      "league_rank": 14
     },
     {
       "id": "GFL_STS",
@@ -1075,23 +1332,33 @@
       "emoji_name": "gfl_sts",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 73,
-        "rushing_offense": 71,
-        "passing_defense": 72,
-        "rushing_defense": 70,
-        "special_teams": 70,
-        "discipline": 70
+        "passing_offense": 76,
+        "rushing_offense": 76,
+        "passing_defense": 74,
+        "rushing_defense": 74,
+        "special_teams": 75,
+        "discipline": 75
       },
-      "overall": 71,
+      "overall": 75,
       "playable": true,
       "status": "former",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2026 GFL regular season 0-12; margin -22.8 per game; estimated gameplay attributes",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2026 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "relegated",
       "season_record": "0-12",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/2024/08/Straubing-Spiders-328.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/2024/08/Straubing-Spiders-328.png",
+      "rating_inputs": {
+        "win_fraction": 0.0,
+        "scoring_index": 0.1627,
+        "prior_three_season_index": 0.3611,
+        "postseason_index": 0,
+        "roster_index": 0.5,
+        "points_for_per_game": 17.2,
+        "points_against_per_game": 40
+      },
+      "league_rank": 15
     },
     {
       "id": "GFL_NYL",
@@ -1118,22 +1385,32 @@
       "emoji_name": "gfl_nyl",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 88,
-        "rushing_offense": 91,
-        "passing_defense": 90,
-        "rushing_defense": 87,
-        "special_teams": 86,
-        "discipline": 86
+        "passing_offense": 89,
+        "rushing_offense": 89,
+        "passing_defense": 89,
+        "rushing_defense": 89,
+        "special_teams": 89,
+        "discipline": 89
       },
-      "overall": 88,
+      "overall": 89,
       "playable": true,
       "status": "historical",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "Former sponsored name of Braunschweig Lions; 2025 representative season",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2025 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "historical_season",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/NYL.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/NYL.png",
+      "season_record": "7-5",
+      "rating_inputs": {
+        "win_fraction": 0.5833,
+        "scoring_index": 0.5678,
+        "prior_three_season_index": 0.7056,
+        "postseason_index": 0,
+        "roster_index": 0.5,
+        "points_for_per_game": 30.58,
+        "points_against_per_game": 23.0
+      }
     },
     {
       "id": "GFL_PAD",
@@ -1156,22 +1433,32 @@
       "emoji_name": "gfl_pad",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 74,
-        "rushing_offense": 72,
+        "passing_offense": 77,
+        "rushing_offense": 77,
         "passing_defense": 73,
-        "rushing_defense": 71,
-        "special_teams": 71,
-        "discipline": 71
+        "rushing_defense": 73,
+        "special_teams": 75,
+        "discipline": 75
       },
-      "overall": 72,
+      "overall": 75,
       "playable": true,
       "status": "historical",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2025 GFL participant; 1-11",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2025 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "historical_season",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/PBD.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/PBD.png",
+      "season_record": "1-11",
+      "rating_inputs": {
+        "win_fraction": 0.0833,
+        "scoring_index": 0.0711,
+        "prior_three_season_index": 0.3889,
+        "postseason_index": 0,
+        "roster_index": 0.5,
+        "points_for_per_game": 15.5,
+        "points_against_per_game": 45.17
+      }
     },
     {
       "id": "GFL_KWC",
@@ -1194,22 +1481,32 @@
       "emoji_name": "gfl_kwc",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 74,
-        "rushing_offense": 72,
-        "passing_defense": 73,
-        "rushing_defense": 71,
-        "special_teams": 71,
-        "discipline": 71
+        "passing_offense": 76,
+        "rushing_offense": 76,
+        "passing_defense": 80,
+        "rushing_defense": 80,
+        "special_teams": 78,
+        "discipline": 78
       },
-      "overall": 72,
+      "overall": 78,
       "playable": true,
       "status": "historical",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2024 GFL participant; 1-11",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2024 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "historical_season",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/KWI.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/KWI.png",
+      "season_record": "1-11",
+      "rating_inputs": {
+        "win_fraction": 0.0833,
+        "scoring_index": 0.2533,
+        "prior_three_season_index": 0.5,
+        "postseason_index": 0,
+        "roster_index": 0.5,
+        "points_for_per_game": 14.42,
+        "points_against_per_game": 30.42
+      }
     },
     {
       "id": "GFL_BAD",
@@ -1232,22 +1529,25 @@
       "emoji_name": "gfl_bad",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 72,
+        "passing_offense": 70,
         "rushing_offense": 70,
-        "passing_defense": 71,
-        "rushing_defense": 69,
-        "special_teams": 69,
-        "discipline": 69
+        "passing_defense": 70,
+        "rushing_defense": 70,
+        "special_teams": 70,
+        "discipline": 70
       },
       "overall": 70,
       "playable": true,
       "status": "historical",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2024 GFL participant; withdrew during season",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2024 withdrawal and forfeits; conservative prior rating retained; no measured attribute split",
       "default_ruleset": "AMERICAN",
       "historical_category": "historical_season",
-      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/BAD.png"
+      "logo_source_url": "https://gfl.info/wp-content/uploads/Grafiken/BAD.png",
+      "rating_inputs": {
+        "method": "2024 withdrawal/forfeits; insufficient comparable performance data"
+      }
     },
     {
       "id": "GFL_FUV",
@@ -1270,22 +1570,55 @@
       "emoji_name": "gfl_fuv",
       "emoji_id": null,
       "stats": {
-        "passing_offense": 101,
-        "rushing_offense": 99,
-        "passing_defense": 100,
-        "rushing_defense": 98,
+        "passing_offense": 97,
+        "rushing_offense": 97,
+        "passing_defense": 99,
+        "rushing_defense": 99,
         "special_teams": 98,
         "discipline": 98
       },
-      "overall": 99,
+      "overall": 98,
       "playable": true,
       "status": "historical",
       "rating_status": "estimated",
-      "rating_version": "GFL_V1",
-      "rating_basis": "2018 German Bowl runner-up",
+      "rating_version": "GFL_V2",
+      "rating_basis": "2018 season results; weighted win fraction, scoring margin, prior seasons and playoffs; neutral roster input; offense/defense scoring proxy",
       "default_ruleset": "AMERICAN",
       "historical_category": "historical_season",
-      "logo_source_url": "https://www.footballvereine.de/wp-content/uploads/2024/07/1633177517-1633177499-Instagram-Logos-Entwurfe.png"
+      "logo_source_url": "https://www.footballvereine.de/wp-content/uploads/2024/07/1633177517-1633177499-Instagram-Logos-Entwurfe.png",
+      "season_record": "12-2",
+      "rating_inputs": {
+        "win_fraction": 0.8571,
+        "scoring_index": 0.8105,
+        "prior_three_season_index": 0.7381,
+        "postseason_index": 0.5,
+        "roster_index": 0.5,
+        "points_for_per_game": 36.0,
+        "points_against_per_game": 10.21
+      }
     }
-  ]
+  ],
+  "rating_method": {
+    "weights": {
+      "recent_win_fraction": 35,
+      "scoring_margin": 25,
+      "previous_three_seasons": 20,
+      "playoff_finish": 10,
+      "roster_strength": 10
+    },
+    "roster_strength": "neutral 0.5 where verified comparable roster data unavailable",
+    "history": "missing GFL1 seasons use neutral 0.5",
+    "scale": "68 + 40 * weighted score; promotion and withdrawal exceptions",
+    "attribute_method": "team scoring proxy; passing and rushing paired; special teams and discipline neutral",
+    "sources": [
+      "https://www.americanfootball.report/gfl/team-stats/",
+      "https://www.americanfootball.report/gfl/final-results/",
+      "https://en.wikipedia.org/wiki/2025_German_Football_League",
+      "https://en.wikipedia.org/wiki/2024_German_Football_League",
+      "https://en.wikipedia.org/wiki/2023_German_Football_League",
+      "https://en.wikipedia.org/wiki/2022_German_Football_League",
+      "https://stats.gfl.info/gfl/2018/fu.htm",
+      "https://www.americanfootball.report/gfl2/final-results/"
+    ]
+  }
 }

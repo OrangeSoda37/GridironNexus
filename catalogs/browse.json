@@ -538,7 +538,16 @@
     "gfl former": "GFL_HIST",
     "gfl historical teams": "GFL_HIST",
     "gfl all": "GFL_ALL",
-    "gfl_all": "GFL_ALL"
+    "gfl_all": "GFL_ALL",
+    "gfl rankings": "GFL_RANKINGS",
+    "gfl ranking": "GFL_RANKINGS",
+    "gfl power rankings": "GFL_RANKINGS",
+    "gfl_rankings": "GFL_RANKINGS",
+    "gfl 2027 rankings": "GFL_RANKINGS",
+    "gfl rankings 2027": "GFL_RANKINGS",
+    "gfl 2026 rankings": "GFL_RANKINGS_2026",
+    "gfl rankings 2026": "GFL_RANKINGS_2026",
+    "gfl_rankings_2026": "GFL_RANKINGS_2026"
   },
   "pages": {
     "ALL": {
@@ -1275,23 +1284,31 @@
     },
     "GFL": {
       "title": "🇩🇪 German Football League 1",
-      "body": "**12 planned 2027 teams • 15 teams from 2026 • 5 older entries**\n\n`!leagues GFL 2027` — Planned current lineup\n`!leagues GFL 2026` — Completed season\n`!leagues GFL historical` — Former clubs and names\n`!leagues GFL all` — All 32 playable season entries"
+      "body": "**12 planned 2027 teams • 15 teams from 2026 • 5 older entries**\n\n`!leagues GFL 2027` — Planned current lineup\n`!leagues GFL 2026` — Completed season\n`!leagues GFL historical` — Former clubs and names\n`!leagues GFL all` — All 32 playable season entries\n`!leagues GFL rankings` — 2027 power rankings\n`!leagues GFL rankings 2026` — 2026 power rankings"
     },
     "GFL_2027": {
       "title": "🇩🇪 GFL 1 — 2027",
-      "body": "**NORTH**\n`GFL_BER_2027` — 🇩🇪 Berlin Rebels | 77 OVR\n`GFL_BSL_2027` — 🇩🇪 Braunschweig Lions | 81 OVR\n`GFL_DRM_2027` — 🇩🇪 Dresden Monarchs | 101 OVR\n`GFL_HIL_2027` — 🇩🇪 Hildesheim Invaders | 91 OVR\n`GFL_KBH_2027` — 🇩🇪 Kiel Baltic Hurricanes | 79 OVR\n`GFL_POT_2027` — 🇩🇪 Potsdam Royals | 101 OVR\n\n**SOUTH**\n`GFL_RAV_2027` — 🇩🇪 Ravensburg Razorbacks | 93 OVR\n`GFL_MUC_2027` — 🇩🇪 Munich Cowboys | 86 OVR\n`GFL_PFW_2027` — 🇩🇪 Pforzheim Wilddogs | 95 OVR\n`GFL_REG_2027` — 🇩🇪 Regensburg Phoenix | 83 OVR\n`GFL_SHU_2027` — 🇩🇪 Schwäbisch Hall Unicorns | 99 OVR\n`GFL_KRE_2027` — 🇩🇪 Krefeld Ravens | 83 OVR\n\n**Total Teams: 12**\nAnnounced lineup; preseason estimates."
+      "body": "**NORTH**\n`GFL_BER_2027` — 🇩🇪 Berlin Rebels | 79 OVR\n`GFL_BSL_2027` — 🇩🇪 Braunschweig Lions | 83 OVR\n`GFL_DRM_2027` — 🇩🇪 Dresden Monarchs | 103 OVR\n`GFL_HIL_2027` — 🇩🇪 Hildesheim Invaders | 90 OVR\n`GFL_KBH_2027` — 🇩🇪 Kiel Baltic Hurricanes | 79 OVR\n`GFL_POT_2027` — 🇩🇪 Potsdam Royals | 102 OVR\n\n**SOUTH**\n`GFL_RAV_2027` — 🇩🇪 Ravensburg Razorbacks | 90 OVR\n`GFL_MUC_2027` — 🇩🇪 Munich Cowboys | 85 OVR\n`GFL_PFW_2027` — 🇩🇪 Pforzheim Wilddogs | 92 OVR\n`GFL_REG_2027` — 🇩🇪 Regensburg Phoenix | 84 OVR\n`GFL_SHU_2027` — 🇩🇪 Schwäbisch Hall Unicorns | 99 OVR\n`GFL_KRE_2027` — 🇩🇪 Krefeld Ravens | 83 OVR\n\n**Total Teams: 12**\nAnnounced lineup; preseason estimates."
     },
     "GFL_2026": {
       "title": "🇩🇪 GFL 1 — 2026",
-      "body": "**NORTH**\n`GFL_BER_2026` — 🇩🇪 Berlin Rebels | 77 OVR\n`GFL_BSL_2026` — 🇩🇪 Braunschweig Lions | 81 OVR\n`GFL_DRM_2026` — 🇩🇪 Dresden Monarchs 🏆 | 101 OVR\n`GFL_HIL_2026` — 🇩🇪 Hildesheim Invaders | 91 OVR\n`GFL_KBH_2026` — 🇩🇪 Kiel Baltic Hurricanes | 79 OVR\n`GFL_POT_2026` — 🇩🇪 Potsdam Royals | 101 OVR\n`GFL_DUP_2026` — 🇩🇪 Düsseldorf Panther | 87 OVR\n\n**SOUTH**\n`GFL_RAV_2026` — 🇩🇪 Ravensburg Razorbacks | 93 OVR\n`GFL_MUC_2026` — 🇩🇪 Munich Cowboys | 86 OVR\n`GFL_PFW_2026` — 🇩🇪 Pforzheim Wilddogs | 95 OVR\n`GFL_REG_2026` — 🇩🇪 Regensburg Phoenix | 83 OVR\n`GFL_SHU_2026` — 🇩🇪 Schwäbisch Hall Unicorns | 99 OVR\n`GFL_SAH_2026` — 🇩🇪 Saarland Hurricanes | 74 OVR\n`GFL_ALC_2026` — 🇩🇪 Allgäu Comets | 72 OVR\n`GFL_STS_2026` — 🇩🇪 Straubing Spiders | 71 OVR\n\n**Total Teams: 15**"
+      "body": "**NORTH**\n`GFL_BER_2026` — 🇩🇪 Berlin Rebels | 79 OVR\n`GFL_BSL_2026` — 🇩🇪 Braunschweig Lions | 83 OVR\n`GFL_DRM_2026` — 🇩🇪 Dresden Monarchs 🏆 | 103 OVR\n`GFL_HIL_2026` — 🇩🇪 Hildesheim Invaders | 90 OVR\n`GFL_KBH_2026` — 🇩🇪 Kiel Baltic Hurricanes | 79 OVR\n`GFL_POT_2026` — 🇩🇪 Potsdam Royals | 102 OVR\n`GFL_DUP_2026` — 🇩🇪 Düsseldorf Panther | 86 OVR\n\n**SOUTH**\n`GFL_RAV_2026` — 🇩🇪 Ravensburg Razorbacks | 90 OVR\n`GFL_MUC_2026` — 🇩🇪 Munich Cowboys | 85 OVR\n`GFL_PFW_2026` — 🇩🇪 Pforzheim Wilddogs | 92 OVR\n`GFL_REG_2026` — 🇩🇪 Regensburg Phoenix | 84 OVR\n`GFL_SHU_2026` — 🇩🇪 Schwäbisch Hall Unicorns | 99 OVR\n`GFL_SAH_2026` — 🇩🇪 Saarland Hurricanes | 77 OVR\n`GFL_ALC_2026` — 🇩🇪 Allgäu Comets | 77 OVR\n`GFL_STS_2026` — 🇩🇪 Straubing Spiders | 75 OVR\n\n**Total Teams: 15**"
     },
     "GFL_HIST": {
       "title": "🇩🇪 GFL 1 — Historical Teams",
-      "body": "**FORMER GFL 1 PARTICIPANTS & HISTORICAL NAME**\n`GFL_DUP_2026` — 🇩🇪 Düsseldorf Panther | 87 OVR\n`GFL_SAH_2026` — 🇩🇪 Saarland Hurricanes | 74 OVR\n`GFL_ALC_2026` — 🇩🇪 Allgäu Comets | 72 OVR\n`GFL_STS_2026` — 🇩🇪 Straubing Spiders | 71 OVR\n`GFL_NYL_2025` — 🇩🇪 New Yorker Lions | 88 OVR\n`GFL_PAD_2025` — 🇩🇪 Paderborn Dolphins | 72 OVR\n`GFL_KWC_2024` — 🇩🇪 Kirchdorf Wildcats | 72 OVR\n`GFL_BAD_2024` — 🇩🇪 Berlin Adler | 70 OVR\n`GFL_FUV_2018` — 🇩🇪 Frankfurt Universe | 99 OVR\n\nNew Yorker Lions is a historical name of Braunschweig Lions.\nUse `!leagues GFL 2026` for the complete 2026 season."
+      "body": "**FORMER GFL 1 PARTICIPANTS & HISTORICAL NAME**\n`GFL_DUP_2026` — 🇩🇪 Düsseldorf Panther | 86 OVR\n`GFL_SAH_2026` — 🇩🇪 Saarland Hurricanes | 77 OVR\n`GFL_ALC_2026` — 🇩🇪 Allgäu Comets | 77 OVR\n`GFL_STS_2026` — 🇩🇪 Straubing Spiders | 75 OVR\n`GFL_NYL_2025` — 🇩🇪 New Yorker Lions | 89 OVR\n`GFL_PAD_2025` — 🇩🇪 Paderborn Dolphins | 75 OVR\n`GFL_KWC_2024` — 🇩🇪 Kirchdorf Wildcats | 78 OVR\n`GFL_BAD_2024` — 🇩🇪 Berlin Adler | 70 OVR\n`GFL_FUV_2018` — 🇩🇪 Frankfurt Universe | 98 OVR\n\nNew Yorker Lions is a historical name of Braunschweig Lions.\nUse `!leagues GFL 2026` for the complete 2026 season."
     },
     "GFL_ALL": {
       "title": "🇩🇪 GFL 1 — All Teams",
-      "body": "**2027**\n`GFL_BER_2027` — 🇩🇪 Berlin Rebels | 77 OVR\n`GFL_BSL_2027` — 🇩🇪 Braunschweig Lions | 81 OVR\n`GFL_DRM_2027` — 🇩🇪 Dresden Monarchs | 101 OVR\n`GFL_HIL_2027` — 🇩🇪 Hildesheim Invaders | 91 OVR\n`GFL_KBH_2027` — 🇩🇪 Kiel Baltic Hurricanes | 79 OVR\n`GFL_POT_2027` — 🇩🇪 Potsdam Royals | 101 OVR\n`GFL_RAV_2027` — 🇩🇪 Ravensburg Razorbacks | 93 OVR\n`GFL_MUC_2027` — 🇩🇪 Munich Cowboys | 86 OVR\n`GFL_PFW_2027` — 🇩🇪 Pforzheim Wilddogs | 95 OVR\n`GFL_REG_2027` — 🇩🇪 Regensburg Phoenix | 83 OVR\n`GFL_SHU_2027` — 🇩🇪 Schwäbisch Hall Unicorns | 99 OVR\n`GFL_KRE_2027` — 🇩🇪 Krefeld Ravens | 83 OVR\n\n**2026**\n`GFL_BER_2026` — 🇩🇪 Berlin Rebels | 77 OVR\n`GFL_BSL_2026` — 🇩🇪 Braunschweig Lions | 81 OVR\n`GFL_DRM_2026` — 🇩🇪 Dresden Monarchs 🏆 | 101 OVR\n`GFL_HIL_2026` — 🇩🇪 Hildesheim Invaders | 91 OVR\n`GFL_KBH_2026` — 🇩🇪 Kiel Baltic Hurricanes | 79 OVR\n`GFL_POT_2026` — 🇩🇪 Potsdam Royals | 101 OVR\n`GFL_RAV_2026` — 🇩🇪 Ravensburg Razorbacks | 93 OVR\n`GFL_MUC_2026` — 🇩🇪 Munich Cowboys | 86 OVR\n`GFL_PFW_2026` — 🇩🇪 Pforzheim Wilddogs | 95 OVR\n`GFL_REG_2026` — 🇩🇪 Regensburg Phoenix | 83 OVR\n`GFL_SHU_2026` — 🇩🇪 Schwäbisch Hall Unicorns | 99 OVR\n`GFL_DUP_2026` — 🇩🇪 Düsseldorf Panther | 87 OVR\n`GFL_SAH_2026` — 🇩🇪 Saarland Hurricanes | 74 OVR\n`GFL_ALC_2026` — 🇩🇪 Allgäu Comets | 72 OVR\n`GFL_STS_2026` — 🇩🇪 Straubing Spiders | 71 OVR\n\n**OLDER ENTRIES**\n`GFL_NYL_2025` — 🇩🇪 New Yorker Lions | 88 OVR\n`GFL_PAD_2025` — 🇩🇪 Paderborn Dolphins | 72 OVR\n`GFL_KWC_2024` — 🇩🇪 Kirchdorf Wildcats | 72 OVR\n`GFL_BAD_2024` — 🇩🇪 Berlin Adler | 70 OVR\n`GFL_FUV_2018` — 🇩🇪 Frankfurt Universe | 99 OVR\n\n**Total: 32 season entries**"
+      "body": "**2027**\n`GFL_BER_2027` — 🇩🇪 Berlin Rebels | 79 OVR\n`GFL_BSL_2027` — 🇩🇪 Braunschweig Lions | 83 OVR\n`GFL_DRM_2027` — 🇩🇪 Dresden Monarchs | 103 OVR\n`GFL_HIL_2027` — 🇩🇪 Hildesheim Invaders | 90 OVR\n`GFL_KBH_2027` — 🇩🇪 Kiel Baltic Hurricanes | 79 OVR\n`GFL_POT_2027` — 🇩🇪 Potsdam Royals | 102 OVR\n`GFL_RAV_2027` — 🇩🇪 Ravensburg Razorbacks | 90 OVR\n`GFL_MUC_2027` — 🇩🇪 Munich Cowboys | 85 OVR\n`GFL_PFW_2027` — 🇩🇪 Pforzheim Wilddogs | 92 OVR\n`GFL_REG_2027` — 🇩🇪 Regensburg Phoenix | 84 OVR\n`GFL_SHU_2027` — 🇩🇪 Schwäbisch Hall Unicorns | 99 OVR\n`GFL_KRE_2027` — 🇩🇪 Krefeld Ravens | 83 OVR\n\n**2026**\n`GFL_BER_2026` — 🇩🇪 Berlin Rebels | 79 OVR\n`GFL_BSL_2026` — 🇩🇪 Braunschweig Lions | 83 OVR\n`GFL_DRM_2026` — 🇩🇪 Dresden Monarchs 🏆 | 103 OVR\n`GFL_HIL_2026` — 🇩🇪 Hildesheim Invaders | 90 OVR\n`GFL_KBH_2026` — 🇩🇪 Kiel Baltic Hurricanes | 79 OVR\n`GFL_POT_2026` — 🇩🇪 Potsdam Royals | 102 OVR\n`GFL_RAV_2026` — 🇩🇪 Ravensburg Razorbacks | 90 OVR\n`GFL_MUC_2026` — 🇩🇪 Munich Cowboys | 85 OVR\n`GFL_PFW_2026` — 🇩🇪 Pforzheim Wilddogs | 92 OVR\n`GFL_REG_2026` — 🇩🇪 Regensburg Phoenix | 84 OVR\n`GFL_SHU_2026` — 🇩🇪 Schwäbisch Hall Unicorns | 99 OVR\n`GFL_DUP_2026` — 🇩🇪 Düsseldorf Panther | 86 OVR\n`GFL_SAH_2026` — 🇩🇪 Saarland Hurricanes | 77 OVR\n`GFL_ALC_2026` — 🇩🇪 Allgäu Comets | 77 OVR\n`GFL_STS_2026` — 🇩🇪 Straubing Spiders | 75 OVR\n\n**OLDER ENTRIES**\n`GFL_NYL_2025` — 🇩🇪 New Yorker Lions | 89 OVR\n`GFL_PAD_2025` — 🇩🇪 Paderborn Dolphins | 75 OVR\n`GFL_KWC_2024` — 🇩🇪 Kirchdorf Wildcats | 78 OVR\n`GFL_BAD_2024` — 🇩🇪 Berlin Adler | 70 OVR\n`GFL_FUV_2018` — 🇩🇪 Frankfurt Universe | 98 OVR\n\n**Total: 32 season entries**"
+    },
+    "GFL_RANKINGS_2026": {
+      "title": "🇩🇪 GFL 1 — 2026 Power Rankings",
+      "body": "**Completed season ratings • GFL Balance V2**\n\n**1.** `GFL_DRM_2026` — Dresden Monarchs | 103 OVR\n**2.** `GFL_POT_2026` — Potsdam Royals | 102 OVR\n**3.** `GFL_SHU_2026` — Schwäbisch Hall Unicorns | 99 OVR\n**4.** `GFL_PFW_2026` — Pforzheim Wilddogs | 92 OVR\n**5.** `GFL_HIL_2026` — Hildesheim Invaders | 90 OVR\n**6.** `GFL_RAV_2026` — Ravensburg Razorbacks | 90 OVR\n**7.** `GFL_DUP_2026` — Düsseldorf Panther | 86 OVR\n**8.** `GFL_MUC_2026` — Munich Cowboys | 85 OVR\n**9.** `GFL_REG_2026` — Regensburg Phoenix | 84 OVR\n**10.** `GFL_BSL_2026` — Braunschweig Lions | 83 OVR\n**11.** `GFL_KBH_2026` — Kiel Baltic Hurricanes | 79 OVR\n**12.** `GFL_BER_2026` — Berlin Rebels | 79 OVR\n**13.** `GFL_SAH_2026` — Saarland Hurricanes | 77 OVR\n**14.** `GFL_ALC_2026` — Allgäu Comets | 77 OVR\n**15.** `GFL_STS_2026` — Straubing Spiders | 75 OVR"
+    },
+    "GFL_RANKINGS": {
+      "title": "🇩🇪 GFL 1 — 2027 Power Rankings",
+      "body": "**Preseason projections • GFL Balance V2**\n\n**1.** `GFL_DRM_2027` — Dresden Monarchs | 103 OVR\n**2.** `GFL_POT_2027` — Potsdam Royals | 102 OVR\n**3.** `GFL_SHU_2027` — Schwäbisch Hall Unicorns | 99 OVR\n**4.** `GFL_PFW_2027` — Pforzheim Wilddogs | 92 OVR\n**5.** `GFL_HIL_2027` — Hildesheim Invaders | 90 OVR\n**6.** `GFL_RAV_2027` — Ravensburg Razorbacks | 90 OVR\n**7.** `GFL_MUC_2027` — Munich Cowboys | 85 OVR\n**8.** `GFL_REG_2027` — Regensburg Phoenix | 84 OVR\n**9.** `GFL_BSL_2027` — Braunschweig Lions | 83 OVR\n**10.** `GFL_KRE_2027` — Krefeld Ravens | 83 OVR\n**11.** `GFL_KBH_2027` — Kiel Baltic Hurricanes | 79 OVR\n**12.** `GFL_BER_2027` — Berlin Rebels | 79 OVR"
     }
   }
 }
