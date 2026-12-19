@@ -301,7 +301,82 @@
     "ifa all": "IFA_ALL",
     "ifa 2025": "IFA_ALL",
     "ifa historical": "IFA_HISTORICAL",
-    "ifa never played": "IFA_NEVER_PLAYED"
+    "ifa never played": "IFA_NEVER_PLAYED",
+    "dii cc": "NCAA_DII_CC",
+    "d2 cc": "NCAA_DII_CC",
+    "ncaa dii cc": "NCAA_DII_CC",
+    "ncaa_dii_cc": "NCAA_DII_CC",
+    "dii ciaa": "NCAA_DII_CIAA",
+    "d2 ciaa": "NCAA_DII_CIAA",
+    "ncaa dii ciaa": "NCAA_DII_CIAA",
+    "ncaa_dii_ciaa": "NCAA_DII_CIAA",
+    "dii gac": "NCAA_DII_GAC",
+    "d2 gac": "NCAA_DII_GAC",
+    "ncaa dii gac": "NCAA_DII_GAC",
+    "ncaa_dii_gac": "NCAA_DII_GAC",
+    "dii gliac": "NCAA_DII_GLIAC",
+    "d2 gliac": "NCAA_DII_GLIAC",
+    "ncaa dii gliac": "NCAA_DII_GLIAC",
+    "ncaa_dii_gliac": "NCAA_DII_GLIAC",
+    "dii glvc": "NCAA_DII_GLVC",
+    "d2 glvc": "NCAA_DII_GLVC",
+    "ncaa dii glvc": "NCAA_DII_GLVC",
+    "ncaa_dii_glvc": "NCAA_DII_GLVC",
+    "dii gmac": "NCAA_DII_GMAC",
+    "d2 gmac": "NCAA_DII_GMAC",
+    "ncaa dii gmac": "NCAA_DII_GMAC",
+    "ncaa_dii_gmac": "NCAA_DII_GMAC",
+    "dii gsc": "NCAA_DII_GSC",
+    "d2 gsc": "NCAA_DII_GSC",
+    "ncaa dii gsc": "NCAA_DII_GSC",
+    "ncaa_dii_gsc": "NCAA_DII_GSC",
+    "dii ind": "NCAA_DII_IND",
+    "d2 ind": "NCAA_DII_IND",
+    "ncaa dii ind": "NCAA_DII_IND",
+    "ncaa_dii_ind": "NCAA_DII_IND",
+    "dii lsc": "NCAA_DII_LSC",
+    "d2 lsc": "NCAA_DII_LSC",
+    "ncaa dii lsc": "NCAA_DII_LSC",
+    "ncaa_dii_lsc": "NCAA_DII_LSC",
+    "dii mec": "NCAA_DII_MEC",
+    "d2 mec": "NCAA_DII_MEC",
+    "ncaa dii mec": "NCAA_DII_MEC",
+    "ncaa_dii_mec": "NCAA_DII_MEC",
+    "dii miaa": "NCAA_DII_MIAA",
+    "d2 miaa": "NCAA_DII_MIAA",
+    "ncaa dii miaa": "NCAA_DII_MIAA",
+    "ncaa_dii_miaa": "NCAA_DII_MIAA",
+    "dii ne10": "NCAA_DII_NE10",
+    "d2 ne10": "NCAA_DII_NE10",
+    "ncaa dii ne10": "NCAA_DII_NE10",
+    "ncaa_dii_ne10": "NCAA_DII_NE10",
+    "dii nsic": "NCAA_DII_NSIC",
+    "d2 nsic": "NCAA_DII_NSIC",
+    "ncaa dii nsic": "NCAA_DII_NSIC",
+    "ncaa_dii_nsic": "NCAA_DII_NSIC",
+    "dii psac": "NCAA_DII_PSAC",
+    "d2 psac": "NCAA_DII_PSAC",
+    "ncaa dii psac": "NCAA_DII_PSAC",
+    "ncaa_dii_psac": "NCAA_DII_PSAC",
+    "dii rmac": "NCAA_DII_RMAC",
+    "d2 rmac": "NCAA_DII_RMAC",
+    "ncaa dii rmac": "NCAA_DII_RMAC",
+    "ncaa_dii_rmac": "NCAA_DII_RMAC",
+    "dii sac": "NCAA_DII_SAC",
+    "d2 sac": "NCAA_DII_SAC",
+    "ncaa dii sac": "NCAA_DII_SAC",
+    "ncaa_dii_sac": "NCAA_DII_SAC",
+    "dii siac": "NCAA_DII_SIAC",
+    "d2 siac": "NCAA_DII_SIAC",
+    "ncaa dii siac": "NCAA_DII_SIAC",
+    "ncaa_dii_siac": "NCAA_DII_SIAC",
+    "dii": "NCAA_DII",
+    "d2": "NCAA_DII",
+    "ncaa_dii": "NCAA_DII",
+    "ncaa dii": "NCAA_DII",
+    "ncaa d2": "NCAA_DII",
+    "dii 2026": "NCAA_DII",
+    "ncaa division ii": "NCAA_DII"
   },
   "pages": {
     "ALL": {
@@ -815,6 +890,78 @@
     "IFA_NEVER_PLAYED": {
       "title": "IFA — Never Played",
       "body": "`IFA_TXH_2025` — Texas Herd\n`IFA_SAC_2025` — San Antonio Caballeros\n`IFA_MIB_2025` — Michigan Bills\n`IFA_MSB_2025` — Mississippi Brawlers\n`IFA_WAH_2025` — Washington Hawks"
+    },
+    "NCAA_DII_CC": {
+      "title": "NCAA DII — CC",
+      "body": "`NCAA_DII_BART_2026` — Barton Bulldogs\n`NCAA_DII_CWAN_2026` — Chowan Hawks\n`NCAA_DII_ERSK_2026` — Erskine Flying Fleet\n`NCAA_DII_FC_2026` — Ferrum Panthers\n`NCAA_DII_NGU_2026` — North Greenville Trailblazers\n`NCAA_DII_SHOU_2026` — Shorter Hawks\n`NCAA_DII_UNCP_2026` — UNC Pembroke Braves"
+    },
+    "NCAA_DII_CIAA": {
+      "title": "NCAA DII — CIAA",
+      "body": "`NCAA_DII_BLUS_2026` — Bluefield State Big Blue\n`NCAA_DII_BOWE_2026` — Bowie State Bulldogs\n`NCAA_DII_ECSU_2026` — Elizabeth City State Vikings\n`NCAA_DII_FAYU_2026` — Fayetteville State Broncos\n`NCAA_DII_JCSU_2026` — Johnson C. Smith Golden Bulls\n`NCAA_DII_LNPA_2026` — Lincoln (PA) Lions\n`NCAA_DII_LIV_2026` — Livingstone Blue Bears\n`NCAA_DII_SHAW_2026` — Shaw Bears\n`NCAA_DII_VSU_2026` — Virginia State Trojans\n`NCAA_DII_VUU_2026` — Virginia Union Panthers\n`NCAA_DII_WSSU_2026` — Winston-Salem State Rams"
+    },
+    "NCAA_DII_GAC": {
+      "title": "NCAA DII — GAC",
+      "body": "`NCAA_DII_UAM_2026` — Arkansas Monticello Boll Weevils\n`NCAA_DII_ARTE_2026` — Arkansas Tech Wonder Boys\n`NCAA_DII_ECNU_2026` — East Central Tigers\n`NCAA_DII_HARD_2026` — Harding Bisons\n`NCAA_DII_HSTU_2026` — Henderson State Reddies\n`NCAA_DII_NWOK_2026` — Northwestern (OK) Rangers\n`NCAA_DII_OKBU_2026` — Oklahoma Baptist Bison\n`NCAA_DII_OBU_2026` — Ouachita Baptist Tigers\n`NCAA_DII_SEOK_2026` — Southeastern Oklahoma State Savage Storm\n`NCAA_DII_SAR_2026` — Southern Arkansas Muleriders\n`NCAA_DII_SNU_2026` — Southern Nazarene Crimson Storm\n`NCAA_DII_SOSU_2026` — Southwestern Oklahoma State Bulldogs"
+    },
+    "NCAA_DII_GLIAC": {
+      "title": "NCAA DII — GLIAC",
+      "body": "`NCAA_DII_DVPT_2026` — Davenport Panthers\n`NCAA_DII_FRST_2026` — Ferris State Bulldogs\n`NCAA_DII_GVSU_2026` — Grand Valley State Lakers\n`NCAA_DII_MTU_2026` — Michigan Tech Huskies\n`NCAA_DII_NMI_2026` — Northern Michigan Wildcats\n`NCAA_DII_RSVT_2026` — Roosevelt Lakers\n`NCAA_DII_SVSU_2026` — Saginaw Valley State Cardinals\n`NCAA_DII_WSMI_2026` — Wayne State (MI) Warriors"
+    },
+    "NCAA_DII_GLVC": {
+      "title": "NCAA DII — GLVC",
+      "body": "`NCAA_DII_INDY_2026` — Indianapolis Greyhounds\n`NCAA_DII_LNMO_2026` — Lincoln (MO) Blue Tigers\n`NCAA_DII_MCK_2026` — McKendree Bearcats\n`NCAA_DII_MST_2026` — Missouri S&T Miners\n`NCAA_DII_QUI_2026` — Quincy Hawks\n`NCAA_DII_SWBU_2026` — Southwest Baptist Bearcats\n`NCAA_DII_TRST_2026` — Truman State Bulldogs\n`NCAA_DII_UIU_2026` — Upper Iowa Peacocks\n`NCAA_DII_WJC_2026` — William Jewell Cardinals"
+    },
+    "NCAA_DII_GMAC": {
+      "title": "NCAA DII — GMAC",
+      "body": "`NCAA_DII_ASH_2026` — Ashland Eagles\n`NCAA_DII_UF_2026` — Findlay Oilers\n`NCAA_DII_HLDL_2026` — Hillsdale Chargers\n`NCAA_DII_KWC_2026` — Kentucky Wesleyan Panthers\n`NCAA_DII_LKER_2026` — Lake Erie Storm\n`NCAA_DII_NWD_2026` — Northwood Timberwolves\n`NCAA_DII_OHDU_2026` — Ohio Dominican Panthers\n`NCAA_DII_TMOR_2026` — Thomas More Saints\n`NCAA_DII_TIFF_2026` — Tiffin Dragons\n`NCAA_DII_WLSH_2026` — Walsh Cavaliers"
+    },
+    "NCAA_DII_GSC": {
+      "title": "NCAA DII — GSC",
+      "body": "`NCAA_DII_DLST_2026` — Delta State Statesmen\n`NCAA_DII_VALD_2026` — Valdosta State Blazers\n`NCAA_DII_UWA_2026` — West Alabama Tigers"
+    },
+    "NCAA_DII_IND": {
+      "title": "NCAA DII — IND",
+      "body": "`NCAA_DII_NESU_2026` — Northeastern State RiverHawks"
+    },
+    "NCAA_DII_LSC": {
+      "title": "NCAA DII — LSC",
+      "body": "`NCAA_DII_AGSU_2026` — Angelo State Rams\n`NCAA_DII_CWAU_2026` — Central Washington Wildcats\n`NCAA_DII_ENMU_2026` — Eastern New Mexico Greyhounds\n`NCAA_DII_MWSU_2026` — Midwestern State Mustangs\n`NCAA_DII_SRST_2026` — Sul Ross State Lobos\n`NCAA_DII_TAMK_2026` — Texas A&M-Kingsville Javelinas\n`NCAA_DII_UTPB_2026` — UT Permian Basin Falcons\n`NCAA_DII_WTAM_2026` — West Texas A&M Buffaloes\n`NCAA_DII_WNMU_2026` — Western New Mexico Mustangs\n`NCAA_DII_WORU_2026` — Western Oregon Wolves"
+    },
+    "NCAA_DII_MEC": {
+      "title": "NCAA DII — MEC",
+      "body": "`NCAA_DII_UCWV_2026` — Charleston (WV) Golden Eagles\n`NCAA_DII_CONC_2026` — Concord Mountain Lions\n`NCAA_DII_FMSU_2026` — Fairmont State Falcons\n`NCAA_DII_FSTU_2026` — Frostburg State Bobcats\n`NCAA_DII_GVLS_2026` — Glenville State Pioneers\n`NCAA_DII_WLU_2026` — West Liberty Hilltoppers\n`NCAA_DII_WVSU_2026` — West Virginia State Yellow Jackets\n`NCAA_DII_WVWC_2026` — West Virginia Wesleyan Bobcats\n`NCAA_DII_WHLG_2026` — Wheeling Cardinals"
+    },
+    "NCAA_DII_MIAA": {
+      "title": "NCAA DII — MIAA",
+      "body": "`NCAA_DII_UCM_2026` — Central Missouri Mules\n`NCAA_DII_UCO_2026` — Central Oklahoma Bronchos\n`NCAA_DII_EMSU_2026` — Emporia State Hornets\n`NCAA_DII_FHSU_2026` — Fort Hays Tigers\n`NCAA_DII_MSSU_2026` — Missouri Southern State Lions\n`NCAA_DII_MOWE_2026` — Missouri Western Griffons\n`NCAA_DII_NEBK_2026` — Nebraska Kearney Lopers\n`NCAA_DII_MWMO_2026` — Northwest Missouri State Bearcats\n`NCAA_DII_PTSU_2026` — Pittsburg State Gorillas\n`NCAA_DII_WSBN_2026` — Washburn Ichabods"
+    },
+    "NCAA_DII_NE10": {
+      "title": "NCAA DII — NE10",
+      "body": "`NCAA_DII_AIC_2026` — American International Yellow Jackets\n`NCAA_DII_ASP_2026` — Assumption Greyhounds\n`NCAA_DII_BENT_2026` — Bentley Falcons\n`NCAA_DII_FP_2026` — Franklin Pierce Ravens\n`NCAA_DII_PACE_2026` — Pace Setters\n`NCAA_DII_POST_2026` — Post Eagles\n`NCAA_DII_SANS_2026` — Saint Anselm Hawks\n`NCAA_DII_SCTS_2026` — Southern Connecticut State Owls"
+    },
+    "NCAA_DII_NSIC": {
+      "title": "NCAA DII — NSIC",
+      "body": "`NCAA_DII_AUSD_2026` — Augustana (SD) Vikings\n`NCAA_DII_BST_2026` — Bemidji State Beavers\n`NCAA_DII_CSP_2026` — Concordia St. Paul Golden Bears\n`NCAA_DII_UJ_2026` — Jamestown Jimmies\n`NCAA_DII_UMD_2026` — Minnesota Duluth Bulldogs\n`NCAA_DII_MSUM_2026` — Minnesota St Moorhead Dragons\n`NCAA_DII_MNST_2026` — Minnesota State Mavericks\n`NCAA_DII_MINS_2026` — Minot State Beavers\n`NCAA_DII_NSU_2026` — Northern State Wolves\n`NCAA_DII_SFU_2026` — Sioux Falls Cougars\n`NCAA_DII_SWMS_2026` — Southwest Minnesota State Mustangs\n`NCAA_DII_MARY_2026` — University of Mary Marauders\n`NCAA_DII_WSNE_2026` — Wayne State (NE) Wildcats\n`NCAA_DII_WNST_2026` — Winona State Warriors"
+    },
+    "NCAA_DII_PSAC": {
+      "title": "NCAA DII — PSAC",
+      "body": "`NCAA_DII_BBU_2026` — Bloomsburg Huskies\n`NCAA_DII_CAPA_2026` — California (PA) Vulcans\n`NCAA_DII_CLRN_2026` — Clarion Golden Eagles\n`NCAA_DII_ESU_2026` — East Stroudsburg Warriors\n`NCAA_DII_EDBR_2026` — Edinboro Fighting Scots\n`NCAA_DII_GANN_2026` — Gannon Golden Knights\n`NCAA_DII_IUP_2026` — IU Pennsylvania Crimson Hawks\n`NCAA_DII_KUTZ_2026` — Kutztown Golden Bears\n`NCAA_DII_LACK_2026` — Lackawanna Falcons\n`NCAA_DII_LHU_2026` — Lock Haven Bald Eagles\n`NCAA_DII_MILL_2026` — Millersville Marauders\n`NCAA_DII_SEHI_2026` — Seton Hill Griffins\n`NCAA_DII_SHEP_2026` — Shepherd Rams\n`NCAA_DII_SHIP_2026` — Shippensburg Raiders\n`NCAA_DII_SRU_2026` — Slippery Rock The Rock\n`NCAA_DII_WCHT_2026` — West Chester Golden Rams"
+    },
+    "NCAA_DII_RMAC": {
+      "title": "NCAA DII — RMAC",
+      "body": "`NCAA_DII_ADSU_2026` — Adams State Grizzlies\n`NCAA_DII_BHSU_2026` — Black Hills State Yellow Jackets\n`NCAA_DII_CSUP_2026` — CSU Pueblo ThunderWolves\n`NCAA_DII_CHAD_2026` — Chadron State Eagles\n`NCAA_DII_COMU_2026` — Colorado Mesa Mavericks\n`NCAA_DII_CMIN_2026` — Colorado School of Mines Orediggers\n`NCAA_DII_FLWC_2026` — Fort Lewis Skyhawks\n`NCAA_DII_NMHU_2026` — New Mexico Highlands Cowboys\n`NCAA_DII_SDMT_2026` — South Dakota Mines Hardrockers\n`NCAA_DII_WCOL_2026` — Western Colorado Mountaineers"
+    },
+    "NCAA_DII_SAC": {
+      "title": "NCAA DII — SAC",
+      "body": "`NCAA_DII_ANSC_2026` — Anderson (SC) Trojans\n`NCAA_DII_CN_2026` — Carson Newman Eagles\n`NCAA_DII_CAT_2026` — Catawba Indians\n`NCAA_DII_EHC_2026` — Emory & Henry Wasps\n`NCAA_DII_LENR_2026` — Lenoir Rhyne Bears\n`NCAA_DII_MHU_2026` — Mars Hill Lions\n`NCAA_DII_NBRY_2026` — Newberry Wolves\n`NCAA_DII_TUSC_2026` — Tusculum Pioneers\n`NCAA_DII_UVAW_2026` — UVA Wise Cavaliers\n`NCAA_DII_WINU_2026` — Wingate Bulldogs"
+    },
+    "NCAA_DII_SIAC": {
+      "title": "NCAA DII — SIAC",
+      "body": "`NCAA_DII_ABSU_2026` — Albany State Golden Rams\n`NCAA_DII_ALNU_2026` — Allen Yellow Jackets\n`NCAA_DII_BEN_2026` — Benedict Tigers\n`NCAA_DII_CNSU_2026` — Central State Marauders\n`NCAA_DII_CKGA_2026` — Clark Atlanta Panthers\n`NCAA_DII_EDW_2026` — Edward Waters Tigers\n`NCAA_DII_FVSU_2026` — Fort Valley State Wildcats\n`NCAA_DII_KYSU_2026` — Kentucky State Thorobreds\n`NCAA_DII_LANE_2026` — Lane College Dragons\n`NCAA_DII_MILE_2026` — Miles Golden Bears\n`NCAA_DII_MRHO_2026` — Morehouse Maroon Tigers\n`NCAA_DII_SAV_2026` — Savannah State Tigers\n`NCAA_DII_TUSK_2026` — Tuskegee Golden Tigers"
+    },
+    "NCAA_DII": {
+      "title": "NCAA Division II",
+      "body": "**2026 — 161 Playable Teams**\n\n**Conferences**\n`!leagues DII CC` — 7 teams\n`!leagues DII CIAA` — 11 teams\n`!leagues DII GAC` — 12 teams\n`!leagues DII GLIAC` — 8 teams\n`!leagues DII GLVC` — 9 teams\n`!leagues DII GMAC` — 10 teams\n`!leagues DII GSC` — 3 teams\n`!leagues DII IND` — 1 teams\n`!leagues DII LSC` — 10 teams\n`!leagues DII MEC` — 9 teams\n`!leagues DII MIAA` — 10 teams\n`!leagues DII NE10` — 8 teams\n`!leagues DII NSIC` — 14 teams\n`!leagues DII PSAC` — 16 teams\n`!leagues DII RMAC` — 10 teams\n`!leagues DII SAC` — 10 teams\n`!leagues DII SIAC` — 13 teams"
     }
   }
 }
