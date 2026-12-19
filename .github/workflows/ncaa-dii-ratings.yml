@@ -1,0 +1,348 @@
+name: NCAA DII Balance V2
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-ratings:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Apply NCAA DII Balance V2
+        run: |
+          python3 <<'PY'
+          import json
+          from pathlib import Path
+          from collections import Counter
+
+          CAT = Path("teams/north_america/ncaa_dii.json")
+          VERSION = "DII_V2"
+
+          catalog = json.loads(CAT.read_text())
+          teams = catalog["teams"]
+
+          assert len(teams) == 161, "Expected 161 DII teams"
+
+          fields = [
+              "passing_offense",
+              "rushing_offense",
+              "passing_defense",
+              "rushing_defense",
+              "special_teams",
+              "discipline"
+          ]
+
+          top = [
+              ("Ferris State Bulldogs", 102),
+              ("Harding Bisons", 101),
+              ("Slippery Rock The Rock", 98),
+              ("UNC Pembroke Braves", 97)
+          ]
+
+          bottom = [
+              ("Eastern New Mexico Greyhounds", 59),
+              ("Northwestern (OK) Rangers", 58),
+              ("Jamestown Jimmies", 57),
+              ("Wayne State (MI) Warriors", 56),
+              ("Kentucky Wesleyan Panthers", 55),
+              ("Post Eagles", 54),
+              ("Lackawanna Falcons", 53)
+          ]
+
+          custom_stats = {
+              "Ferris State Bulldogs": [
+                  105, 108, 106, 108, 93, 92
+              ],
+              "Harding Bisons": [
+                  79, 133, 100, 105, 93, 96
+              ],
+              "Slippery Rock The Rock": [
+                  100, 101, 97, 98, 95, 97
+              ],
+              "UNC Pembroke Braves": [
+                  107, 100, 88, 89, 99, 99
+              ]
+          }
+
+          by_name = {t["name"]: t for t in teams}
+
+          assert len(by_name) == 161
+
+          locked = dict(top + bottom)
+
+          for name in locked:
+              assert name in by_name, f"Missing team: {name}"
+
+          protected = [
+              {
+                  k: v for k, v in t.items()
+                  if k not in [
+                      "stats",
+                      "overall",
+                      "national_rank",
+                      "rating_tier",
+                      "rating_status",
+                      "rating_version",
+                      "rating_basis",
+                      "balance_v1_rank",
+                      "balance_v1_stats"
+                  ]
+              }
+              for t in teams
+          ]
+
+          for t in teams:
+              t.setdefault(
+                  "balance_v1_rank",
+                  t["national_rank"]
+              )
+
+              t.setdefault(
+                  "balance_v1_stats",
+                  dict(t["stats"])
+              )
+
+          middle = sorted(
+              [
+                  t for t in teams
+                  if t["name"] not in locked
+              ],
+              key=lambda t: (
+                  t["balance_v1_rank"],
+                  t["name"]
+              )
+          )
+
+          assert len(middle) == 150
+
+          ranked = (
+              [by_name[name] for name, _ in top]
+              + middle
+              + [by_name[name] for name, _ in bottom]
+          )
+
+          assert len(ranked) == 161
+          assert len({t["id"] for t in ranked}) == 161
+
+          def interpolate(rank, start, end, high, low):
+              progress = (rank-start)/(end-start)
+              return round(high-progress*(high-low))
+
+          def get_rating(rank, name):
+
+              if name in locked:
+                  return locked[name], (
+                      "S" if rank <= 4 else "E"
+                  )
+
+              if rank <= 8:
+                  return [97, 96, 96, 95][rank-5], "S"
+
+              if rank <= 30:
+                  return interpolate(
+                      rank, 9, 30, 94, 90
+                  ), "A"
+
+              if rank <= 55:
+                  return interpolate(
+                      rank, 31, 55, 89, 85
+                  ), "B"
+
+              if rank <= 105:
+                  return interpolate(
+                      rank, 56, 105, 84, 74
+                  ), "C"
+
+              if rank <= 137:
+                  return interpolate(
+                      rank, 106, 137, 73, 67
+                  ), "D"
+
+              return interpolate(
+                  rank, 138, 154, 66, 60
+              ), "E"
+
+          def rebalance(team, target):
+
+              original = team["balance_v1_stats"]
+
+              values = [
+                  int(original[field])
+                  for field in fields
+              ]
+
+              average = sum(values)/6
+
+              values = [
+                  max(
+                      10,
+                      min(
+                          200,
+                          round(target+value-average)
+                      )
+                  )
+                  for value in values
+              ]
+
+              difference = target*6-sum(values)
+
+              while difference != 0:
+                  changed = False
+
+                  for i in range(6):
+
+                      if difference > 0 and values[i] < 200:
+                          values[i] += 1
+                          difference -= 1
+                          changed = True
+
+                      elif difference < 0 and values[i] > 10:
+                          values[i] -= 1
+                          difference += 1
+                          changed = True
+
+                      if difference == 0:
+                          break
+
+                  assert changed, "Unable to balance stats"
+
+              return values
+
+          for rank, team in enumerate(ranked, 1):
+
+              name = team["name"]
+
+              target, tier = get_rating(rank, name)
+
+              if name in custom_stats:
+                  values = custom_stats[name]
+              else:
+                  values = rebalance(team, target)
+
+              assert len(values) == 6
+              assert all(10 <= x <= 200 for x in values)
+              assert sum(values) == target*6, (
+                  f"Incorrect OVR: {name}"
+              )
+
+              team["stats"] = dict(zip(fields, values))
+              team["overall"] = target
+              team["national_rank"] = rank
+              team["rating_tier"] = tier
+              team["rating_version"] = VERSION
+              team["rating_status"] = "estimated"
+
+              if name in custom_stats:
+                  team["rating_basis"] = (
+                      "DII Balance V2: approved national "
+                      "ranking and team-specific attributes"
+                  )
+
+              elif name in locked:
+                  team["rating_basis"] = (
+                      "DII Balance V2: approved bottom "
+                      "seven and winless season records"
+                  )
+
+              else:
+                  team["rating_basis"] = (
+                      "DII Balance V2: ESPN standings, "
+                      "estimated conference strength and "
+                      "relative V1 team performance"
+                  )
+
+              print(
+                  f"#{rank:03d} | "
+                  f"{target:03d} OVR | "
+                  f"{tier} | {name}"
+              )
+
+          assert max(t["overall"] for t in teams) == 102
+          assert min(t["overall"] for t in teams) == 53
+
+          assert all(
+              ranked[i]["overall"] >= ranked[i+1]["overall"]
+              for i in range(len(ranked)-1)
+          ), "Ratings are not in descending order"
+
+          assert [
+              t["name"] for t in ranked[:4]
+          ] == [name for name, _ in top]
+
+          assert [
+              t["name"] for t in ranked[-7:]
+          ] == [name for name, _ in bottom]
+
+          assert max(
+              t["stats"]["rushing_offense"]
+              for t in teams
+          ) == 133
+
+          for t in teams:
+              assert t["logo"], f"Missing logo: {t['name']}"
+
+          after = [
+              {
+                  k: v for k, v in t.items()
+                  if k not in [
+                      "stats",
+                      "overall",
+                      "national_rank",
+                      "rating_tier",
+                      "rating_status",
+                      "rating_version",
+                      "rating_basis",
+                      "balance_v1_rank",
+                      "balance_v1_stats"
+                  ]
+              }
+              for t in teams
+          ]
+
+          assert protected == after, (
+              "Protected team information changed"
+          )
+
+          catalog["rating_version"] = VERSION
+
+          CAT.write_text(
+              json.dumps(
+                  catalog,
+                  indent=2,
+                  ensure_ascii=False
+              ) + "\n"
+          )
+
+          print("\nDII BALANCE V2 COMPLETE")
+          print("Total teams:", len(teams))
+          print("OVR range: 53-102")
+          print("Tier distribution:")
+
+          counts = Counter(
+              t["rating_tier"] for t in teams
+          )
+
+          for tier in ["S", "A", "B", "C", "D", "E"]:
+              print(f"{tier}: {counts[tier]} teams")
+
+          print("All logos preserved.")
+          print("All team IDs preserved.")
+          print("All catalog positions preserved.")
+          print("All six attributes validated.")
+          PY
+
+      - name: Commit NCAA DII Balance V2
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+
+          git add teams/north_america/ncaa_dii.json
+
+          git diff --cached --quiet || git commit -m "Apply NCAA DII Balance V2"
+
+          git push origin HEAD:main
