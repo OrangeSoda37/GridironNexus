@@ -1,0 +1,658 @@
+name: Register NCAA Division II Teams
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Import and rate NCAA DII
+        run: |
+          python3 <<'PY'
+          import json
+          import re
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          from collections import defaultdict
+          from concurrent.futures import ThreadPoolExecutor
+
+          YEAR = 2026
+          LEAGUE = "NCAA_DII"
+          CAT = "teams/north_america/ncaa_dii.json"
+          IDX = "catalogs/team_index.json"
+          BRW = "catalogs/browse.json"
+
+          BASE = (
+              "https://site.api.espn.com/apis/site/v2/"
+              "sports/football/college-football"
+          )
+
+          URL = (
+              "https://site.api.espn.com/apis/v2/"
+              "sports/football/college-football/standings"
+              f"?season={YEAR}&group=35"
+          )
+
+          def fetch(url):
+              req = Request(
+                  url,
+                  headers={"User-Agent": "Mozilla/5.0"}
+              )
+              with urlopen(req, timeout=60) as r:
+                  return json.load(r)
+
+          def read(path):
+              return json.loads(Path(path).read_text())
+
+          def save(path, data):
+              p = Path(path)
+              p.parent.mkdir(parents=True, exist_ok=True)
+              p.write_text(
+                  json.dumps(
+                      data,
+                      indent=2,
+                      ensure_ascii=False
+                  ) + "\n"
+              )
+
+          def norm(value):
+              return re.sub(
+                  r"[^A-Z0-9]", "",
+                  str(value).upper()
+              )
+
+          def clamp(x, low, high):
+              return max(low, min(high, x))
+
+          index = read(IDX)
+          browse = read(BRW)
+
+          excluded = set()
+
+          for division in ["fbs", "fcs"]:
+              catalog = read(
+                  f"teams/north_america/ncaa_{division}.json"
+              )
+
+              excluded.update(
+                  str(t["espn_id"])
+                  for t in catalog["teams"]
+                  if t.get("espn_id")
+              )
+
+          fields = [
+              "passing_offense",
+              "rushing_offense",
+              "passing_defense",
+              "rushing_defense",
+              "special_teams",
+              "discipline"
+          ]
+
+          conferences = {
+              "CIAA": ["CIAA", "Central Intercollegiate Athletic Association"],
+              "GAC": ["GAC", "Great American Conference"],
+              "GLIAC": ["GLIAC", "Great Lakes Intercollegiate Athletic Conference"],
+              "GLVC": ["GLVC", "Great Lakes Valley Conference"],
+              "GMAC": ["GMAC", "Great Midwest Athletic Conference"],
+              "GSC": ["GSC", "Gulf South Conference"],
+              "LSC": ["LSC", "Lone Star Conference"],
+              "MEC": ["MEC", "Mountain East Conference"],
+              "MIAA": ["MIAA", "Mid-America Intercollegiate Athletics Association"],
+              "NE10": ["NE10", "Northeast 10", "Northeast-10 Conference"],
+              "NSIC": ["NSIC", "Northern Sun Intercollegiate Conference"],
+              "PSAC": ["PSAC", "Pennsylvania State Athletic Conference"],
+              "RMAC": ["RMAC", "Rocky Mountain Athletic Conference"],
+              "SAC": ["SAC", "South Atlantic Conference"],
+              "SIAC": ["SIAC", "Southern Intercollegiate Athletic Conference"],
+              "IND": ["Independent", "Independents"]
+          }
+
+          conf_lookup = {
+              norm(alias): code
+              for code, aliases in conferences.items()
+              for alias in aliases
+          }
+
+          conf_strength = {
+              "MIAA": 1.00,
+              "GLIAC": 0.98,
+              "GSC": 0.96,
+              "GAC": 0.92,
+              "NSIC": 0.90,
+              "LSC": 0.88,
+              "RMAC": 0.84,
+              "PSAC": 0.82,
+              "SAC": 0.76,
+              "GMAC": 0.72,
+              "GLVC": 0.70,
+              "MEC": 0.65,
+              "CIAA": 0.60,
+              "SIAC": 0.58,
+              "NE10": 0.50,
+              "IND": 0.50
+          }
+
+          def walk(group, inherited=None):
+              conference = inherited
+
+              for field in [
+                  "abbreviation", "name", "shortName"
+              ]:
+                  label = norm(group.get(field, ""))
+
+                  if label in conf_lookup:
+                      conference = conf_lookup[label]
+                      break
+
+              entries = group.get(
+                  "standings", {}
+              ).get("entries", [])
+
+              if entries:
+                  if not conference:
+                      conference = norm(
+                          group.get("name", "")
+                      )
+
+                  for entry in entries:
+                      yield conference, entry
+
+              for child in group.get("children", []):
+                  yield from walk(child, conference)
+
+          def number(stats, names):
+              wanted = {norm(n) for n in names}
+
+              for s in stats:
+                  labels = {
+                      norm(s.get(k, ""))
+                      for k in [
+                          "name", "abbreviation",
+                          "displayName", "shortDisplayName"
+                      ]
+                  }
+
+                  if wanted & labels:
+                      for key in ["value", "displayValue"]:
+                          try:
+                              return float(s[key])
+                          except (
+                              KeyError, ValueError, TypeError
+                          ):
+                              pass
+
+              return None
+
+          def record(stats):
+              w = number(stats, ["wins", "W"])
+              l = number(stats, ["losses", "loss", "L"])
+              t = number(stats, ["ties", "T"]) or 0
+
+              if w is not None and l is not None:
+                  return w, l, t
+
+              for s in stats:
+                  if norm(s.get("name", "")) not in [
+                      "OVERALL", "OVERALLRECORD", "TOTAL"
+                  ] and norm(s.get("type", "")) != "TOTAL":
+                      continue
+
+                  for field in ["summary", "displayValue"]:
+                      match = re.fullmatch(
+                          r"(\d+)-(\d+)(?:-(\d+))?",
+                          str(s.get(field, "")).strip()
+                      )
+
+                      if match:
+                          return (
+                              int(match[1]),
+                              int(match[2]),
+                              int(match[3] or 0)
+                          )
+
+              return None
+
+          standings = fetch(URL)
+          imported = {}
+          ranked = []
+
+          for conference, entry in walk(standings):
+              t = entry["team"]
+              eid = str(t["id"])
+
+              if eid in excluded or eid in imported:
+                  continue
+
+              if not t.get("abbreviation"):
+                  t = fetch(
+                      f"{BASE}/teams/{eid}"
+                  )["team"]
+
+              name = t["displayName"]
+              code = norm(t["abbreviation"])
+
+              assert code, f"Missing code: {name}"
+
+              logos = t.get("logos", [])
+
+              logo = (
+                  logos[0]["href"] if logos else
+                  "https://a.espncdn.com/i/teamlogos/"
+                  f"ncaa/500/{eid}.png"
+              )
+
+              tid = f"NCAA_DII_{code}"
+
+              stats = entry.get("stats", [])
+              rec = record(stats)
+
+              w, l, ties = rec or (0, 0, 0)
+              games = w + l + ties
+
+              ppg = number(stats, [
+                  "avgPointsFor",
+                  "pointsForPerGame",
+                  "pointsPerGame"
+              ])
+
+              papg = number(stats, [
+                  "avgPointsAgainst",
+                  "pointsAgainstPerGame"
+              ])
+
+              if games > 0:
+                  if ppg is None:
+                      pf = number(stats, [
+                          "pointsFor", "totalPointsFor", "PF"
+                      ])
+
+                      if pf is not None:
+                          ppg = pf / games
+
+                  if papg is None:
+                      pa = number(stats, [
+                          "pointsAgainst",
+                          "totalPointsAgainst", "PA"
+                      ])
+
+                      if pa is not None:
+                          papg = pa / games
+
+              complete = (
+                  games > 0 and
+                  ppg is not None and
+                  papg is not None
+              )
+
+              win_pct = (
+                  (w + ties * 0.5) / games
+                  if games else 0.5
+              )
+
+              ppg = ppg if ppg is not None else 27
+              papg = papg if papg is not None else 27
+
+              strength = (
+                  0.35 * win_pct
+                  + 0.25 * clamp(ppg / 50, 0, 1)
+                  + 0.25 * clamp((50-papg)/50, 0, 1)
+                  + 0.15 * conf_strength.get(
+                      conference, 0.60
+                  )
+              )
+
+              aliases = list(dict.fromkeys([
+                  name,
+                  t.get("location") or name,
+                  t.get("shortDisplayName") or name,
+                  t.get("name") or name,
+                  code,
+                  f"DII {name}",
+                  f"DII {code}",
+                  f"D2 {name}",
+                  f"{name} {YEAR}",
+                  tid
+              ]))
+
+              team = {
+                  "id": tid,
+                  "code": code,
+                  "name": name,
+                  "aliases": aliases,
+                  "league": LEAGUE,
+                  "country": "United States",
+                  "season": YEAR,
+                  "conference": conference,
+                  "division": "DII",
+                  "logo": logo,
+                  "logo_source": "ESPN",
+                  "espn_id": eid,
+                  "emoji_name": tid.lower(),
+                  "emoji_id": None,
+                  "playable": True,
+                  "status": "active",
+                  "rating_status": (
+                      "estimated" if complete
+                      else "provisional"
+                  ),
+                  "rating_version": "DII_V1",
+                  "rating_basis": (
+                      "ESPN standings and estimated "
+                      "conference strength"
+                  ),
+                  "default_ruleset": "NCAA",
+                  "season_record": {
+                      "wins": int(w),
+                      "losses": int(l),
+                      "ties": int(ties)
+                  } if rec else None
+              }
+
+              imported[eid] = team
+
+              ranked.append(
+                  (strength, team, ppg, papg)
+              )
+
+          total = len(imported)
+
+          print("Total DII teams:", total)
+
+          assert 140 <= total <= 190, (
+              f"Unexpected DII count: {total}"
+          )
+
+          groups_found = {
+              t["conference"]
+              for t in imported.values()
+          }
+
+          assert len(groups_found) >= 12
+
+          assert {
+              "MIAA", "GLIAC", "PSAC"
+          }.issubset(groups_found)
+
+          assert not (set(imported) & excluded)
+
+          assert len({
+              t["id"] for t in imported.values()
+          }) == total, "Duplicate team IDs"
+
+          def check_logo(team):
+              req = Request(
+                  team["logo"],
+                  headers={"User-Agent": "Mozilla/5.0"}
+              )
+
+              try:
+                  with urlopen(req, timeout=30) as r:
+                      return (
+                          r.status == 200 and
+                          r.headers.get(
+                              "Content-Type", ""
+                          ).startswith("image/")
+                      )
+              except Exception:
+                  return False
+
+          with ThreadPoolExecutor(max_workers=8) as pool:
+              checks = list(
+                  pool.map(check_logo, imported.values())
+              )
+
+          missing = [
+              t["name"]
+              for t, valid in zip(
+                  imported.values(), checks
+              )
+              if not valid
+          ]
+
+          assert not missing, (
+              f"Missing or inaccessible ESPN logos: {missing}"
+          )
+
+          print("All ESPN logo URLs verified.")
+
+          ranked.sort(
+              key=lambda row: (
+                  -row[0], row[1]["name"]
+              )
+          )
+
+          bands = [
+              (0, 5/127, 102, 98, "S"),
+              (6/127, 23/127, 97, 90, "A"),
+              (24/127, 43/127, 89, 85, "B"),
+              (44/127, 83/127, 84, 74, "C"),
+              (84/127, 107/127, 73, 67, "D"),
+              (108/127, 1, 66, 53, "E")
+          ]
+
+          def rating(rank):
+              position = (rank - 1) / (total - 1)
+
+              for i, (start, end, high, low, tier) in enumerate(bands):
+                  next_start = (
+                      bands[i+1][0]
+                      if i+1 < len(bands) else 2
+                  )
+
+                  if position < next_start:
+                      progress = clamp(
+                          (position-start)/(end-start),
+                          0, 1
+                      )
+
+                      return (
+                          round(high-progress*(high-low)),
+                          tier
+                      )
+
+              raise ValueError("Invalid rank")
+
+          for rank, row in enumerate(ranked, 1):
+              strength, team, ppg, papg = row
+
+              target, tier = rating(rank)
+
+              offense = clamp(
+                  round((ppg-27)*0.50), -12, 12
+              )
+
+              defense = clamp(
+                  round((27-papg)*0.50), -12, 12
+              )
+
+              values = [
+                  target + offense,
+                  target + offense + 2,
+                  target + defense,
+                  target + defense + 1,
+                  target - 3,
+                  target - 4
+              ]
+
+              diff = target*6 - sum(values)
+
+              for i in range(abs(diff)):
+                  values[i % 6] += (
+                      1 if diff > 0 else -1
+                  )
+
+              assert all(
+                  10 <= x <= 200 for x in values
+              )
+
+              assert sum(values) == target*6
+
+              team["stats"] = dict(zip(fields, values))
+              team["overall"] = target
+              team["national_rank"] = rank
+              team["rating_tier"] = tier
+
+              print(
+                  f"#{rank} {team['name']} OVR {target}"
+              )
+
+          teams = sorted(
+              imported.values(),
+              key=lambda t: t["name"]
+          )
+
+          assert min(t["overall"] for t in teams) == 53
+          assert max(t["overall"] for t in teams) == 102
+
+          groups = defaultdict(list)
+
+          for t in teams:
+              groups[t["conference"]].append(t)
+
+          old_keys = {
+              k for k, v in index["teams"].items()
+              if v["league"] == LEAGUE
+              and v["season"] == YEAR
+          }
+
+          for key in old_keys:
+              del index["teams"][key]
+
+          for alias in list(index["lookup"]):
+              entry = index["lookup"][alias]
+
+              entry["keys"] = [
+                  k for k in entry["keys"]
+                  if k not in old_keys
+              ]
+
+              if not entry["keys"]:
+                  del index["lookup"][alias]
+
+          for pos, team in enumerate(teams):
+              key = f"{team['id']}_{YEAR}"
+
+              index["teams"][key] = {
+                  "id": team["id"],
+                  "season": YEAR,
+                  "name": team["name"],
+                  "league": LEAGUE,
+                  "code": team["code"],
+                  "file": CAT,
+                  "position": pos
+              }
+
+              for alias in set([
+                  key,
+                  team["id"],
+                  *team["aliases"]
+              ]):
+                  entry = index["lookup"].setdefault(
+                      alias.strip().lower(),
+                      {"keys": []}
+                  )
+
+                  if key not in entry["keys"]:
+                      entry["keys"].append(key)
+
+          for entry in index["lookup"].values():
+              entry["count"] = len(entry["keys"])
+
+              entry["choices"] = "\n".join(
+                  f"{index['teams'][k]['name']} "
+                  f"({index['teams'][k]['league']}, "
+                  f"{index['teams'][k]['season']}) "
+                  f"— `!stats {k}`"
+                  for k in entry["keys"]
+              )
+
+          menu = [
+              f"**{YEAR} — {total} Playable Teams**",
+              "",
+              "**Conferences**"
+          ]
+
+          for conference, members in sorted(groups.items()):
+              pid = f"NCAA_DII_{conference}"
+
+              body = "\n".join(
+                  f"`{t['id']}_{YEAR}` — {t['name']}"
+                  for t in members
+              )
+
+              assert len(body) <= 4096
+
+              browse["pages"][pid] = {
+                  "title": f"NCAA DII — {conference}",
+                  "body": body
+              }
+
+              for alias in [
+                  f"dii {conference.lower()}",
+                  f"d2 {conference.lower()}",
+                  f"ncaa dii {conference.lower()}",
+                  pid.lower()
+              ]:
+                  browse["aliases"][alias] = pid
+
+              menu.append(
+                  f"`!leagues DII {conference}`"
+                  f" — {len(members)} teams"
+              )
+
+          browse["pages"][LEAGUE] = {
+              "title": "NCAA Division II",
+              "body": "\n".join(menu)
+          }
+
+          for alias in [
+              "dii",
+              "d2",
+              "ncaa_dii",
+              "ncaa dii",
+              "ncaa d2",
+              "dii 2026",
+              "ncaa division ii"
+          ]:
+              browse["aliases"][alias] = LEAGUE
+
+          save(CAT, {
+              "schema": 1,
+              "league": LEAGUE,
+              "season": YEAR,
+              "rating_version": "DII_V1",
+              "teams": teams
+          })
+
+          save(IDX, index)
+          save(BRW, browse)
+
+          print(
+              f"Successfully registered {total} DII teams."
+          )
+
+          print("Rating range: 53–102")
+          print("ESPN logos verified.")
+          print("Existing leagues preserved.")
+          PY
+
+      - name: Commit NCAA DII expansion
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+
+          git add teams/north_america/ncaa_dii.json
+          git add catalogs/team_index.json
+          git add catalogs/browse.json
+
+          git diff --cached --quiet || git commit -m "Register NCAA Division II teams"
+
+          git push origin HEAD:main
