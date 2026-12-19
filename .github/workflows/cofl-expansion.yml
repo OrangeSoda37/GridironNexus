@@ -1,0 +1,330 @@
+name: Register CoFL Teams
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Register CoFL
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          BASE = "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/"
+          CAT = "teams/north_america/cofl.json"
+          IDX = "catalogs/team_index.json"
+          BRW = "catalogs/browse.json"
+          LOGOS = "assets/logos/cofl/"
+
+          def read(path):
+              return json.loads(Path(path).read_text())
+
+          def save(path, data):
+              p = Path(path)
+              p.parent.mkdir(parents=True, exist_ok=True)
+              p.write_text(
+                  json.dumps(data, indent=2, ensure_ascii=False) + "\n"
+              )
+
+          index = read(IDX)
+          browse = read(BRW)
+
+          fields = [
+              "passing_offense",
+              "rushing_offense",
+              "passing_defense",
+              "rushing_defense",
+              "special_teams",
+              "discipline"
+          ]
+
+          rows = [
+              ("SAT", "San Antonio Toros", 2026, "active", 103,
+               [108, 105, 104, 106, 96, 99]),
+
+              ("OVI", "Ohio Valley Ironmen", 2026, "folded", 101,
+               [103, 105, 102, 106, 94, 96]),
+
+              ("TXS", "Texas Syndicate", 2026, "active", 98,
+               [103, 100, 99, 98, 93, 95]),
+
+              ("CIN", "Cincinnati Dukes", 2026, "active", 94,
+               [98, 94, 95, 96, 90, 91]),
+
+              ("TCB", "Tall City Black Gold", 2026, "hiatus", 92,
+               [93, 97, 91, 95, 87, 89]),
+
+              ("IND", "Indianapolis Capitols", 2027, "active", 90,
+               [93, 91, 90, 92, 86, 88]),
+
+              ("MIL", "Milwaukee Silverbacks", 2027, "active", 87,
+               [87, 92, 86, 90, 83, 84]),
+
+              ("TXH", "Texas Herd", 2026, "affiliated", 83,
+               [84, 87, 82, 85, 79, 81]),
+
+              ("FWB", "Fort Worth Braves", 2026, "folded", 82,
+               [83, 85, 81, 84, 78, 81]),
+
+              ("MIC", "Michigan Arrows", 2026, "folded", 81,
+               [83, 82, 80, 83, 78, 80]),
+
+              ("LVG", "Las Vegas Gamblers", 2026, "never_played", 79,
+               [82, 78, 79, 80, 76, 79]),
+
+              ("NOR", "Norfolk Neptunes", 2026, "never_played", 79,
+               [80, 81, 78, 81, 76, 78])
+          ]
+
+          teams = []
+
+          for code, name, year, status, target, values in rows:
+              tid = f"COFL_{code}"
+              filename = f"cofl_{code.lower()}.png"
+
+              assert Path(LOGOS + filename).is_file(), (
+                  f"Missing logo: {filename}"
+              )
+
+              assert all(10 <= v <= 200 for v in values)
+              assert sum(values) == target * 6, name
+
+              aliases = [
+                  name,
+                  code,
+                  name.split()[-1],
+                  f"COFL {name}",
+                  f"COFL {code}",
+                  f"{name} {year}",
+                  f"COFL {name} {year}",
+                  f"{tid}_{year}"
+              ]
+
+              if code == "LVG":
+                  aliases += [
+                      "Vegas Gamblers",
+                      "COFL Vegas Gamblers"
+                  ]
+
+              if code == "TCB":
+                  aliases.append("Black Gold")
+
+              team = {
+                  "id": tid,
+                  "code": code,
+                  "name": name,
+                  "aliases": aliases,
+                  "league": "COFL",
+                  "country": "United States",
+                  "season": year,
+                  "conference": "",
+                  "division": "",
+                  "logo": BASE + LOGOS + filename,
+                  "logo_source": "user_supplied_image",
+                  "emoji_name": tid.lower(),
+                  "emoji_id": None,
+                  "stats": dict(zip(fields, values)),
+                  "overall": target,
+                  "playable": True,
+                  "status": status,
+                  "rating_status": "estimated",
+                  "rating_version": "COFL_V1",
+                  "rating_basis": "CoFL Balance V1: approved gameplay estimates",
+                  "default_ruleset": "AMERICAN"
+              }
+
+              if status == "folded":
+                  team["historical_category"] = "defunct"
+
+              if status == "never_played":
+                  team["historical_category"] = "never_played"
+                  team["rating_status"] = "hypothetical"
+
+              if code == "TCB":
+                  team["planned_return"] = 2028
+
+              if code == "MIL":
+                  team["expansion"] = True
+                  team["rating_status"] = "provisional"
+
+              if code == "IND":
+                  team["returning"] = True
+                  team["rating_status"] = "provisional"
+
+              teams.append(team)
+              print("Prepared:", name, target, status)
+
+          assert len(teams) == 12
+
+          for rank, team in enumerate(
+              sorted(teams, key=lambda t: -t["overall"]), 1
+          ):
+              team["league_rank"] = rank
+
+          catalog = {
+              "schema": 1,
+              "league": "COFL",
+              "season": 2026,
+              "rating_version": "COFL_V1",
+              "teams": teams
+          }
+
+          for key in list(index["teams"]):
+              if index["teams"][key].get("file") == CAT:
+                  del index["teams"][key]
+
+          for alias in list(index["lookup"]):
+              entry = index["lookup"][alias]
+
+              keys = [
+                  k for k in entry["keys"]
+                  if k in index["teams"]
+              ]
+
+              if not keys:
+                  del index["lookup"][alias]
+              else:
+                  entry["keys"] = keys
+
+          for pos, team in enumerate(teams):
+              key = f'{team["id"]}_{team["season"]}'
+
+              assert key not in index["teams"], (
+                  f"Team ID conflict: {key}"
+              )
+
+              index["teams"][key] = {
+                  "file": CAT,
+                  "position": pos,
+                  "id": team["id"],
+                  "season": team["season"],
+                  "name": team["name"],
+                  "league": "COFL",
+                  "code": team["code"]
+              }
+
+              for alias in team["aliases"] + [key]:
+                  alias = alias.strip().lower()
+
+                  entry = index["lookup"].setdefault(
+                      alias,
+                      {"count": 0, "keys": [], "choices": ""}
+                  )
+
+                  if key not in entry["keys"]:
+                      entry["keys"].append(key)
+
+          for entry in index["lookup"].values():
+              entry["count"] = len(entry["keys"])
+
+              entry["choices"] = "\n".join(
+                  '{} ({}, {}) — `!stats {}`'.format(
+                      index["teams"][k]["name"],
+                      index["teams"][k]["league"],
+                      index["teams"][k]["season"],
+                      k
+                  )
+                  for k in entry["keys"]
+              )
+
+          def page(key, title, selected):
+              body = "\n".join(
+                  '`{}_{}` — {} | {} OVR'.format(
+                      t["id"],
+                      t["season"],
+                      t["name"],
+                      t["overall"]
+                  )
+                  for t in selected
+              )
+
+              browse["pages"][key] = {
+                  "title": title,
+                  "body": body or "No teams."
+              }
+
+          browse["pages"]["COFL"] = {
+              "title": "Continental Football League — Modern",
+              "body": (
+                  "**12 Playable Teams**\n\n"
+                  "`!leagues COFL all`\n"
+                  "`!leagues COFL active`\n"
+                  "`!leagues COFL hiatus`\n"
+                  "`!leagues COFL affiliated`\n"
+                  "`!leagues COFL folded`\n"
+                  "`!leagues COFL never played`\n"
+                  "`!leagues COFL 2026`\n"
+                  "`!leagues COFL 2027`"
+              )
+          }
+
+          page("COFL_ALL", "CoFL — All Teams", teams)
+
+          categories = {
+              "active": "Active Teams",
+              "hiatus": "Teams on Hiatus",
+              "affiliated": "Affiliated Teams",
+              "folded": "Folded Teams",
+              "never_played": "Never Played"
+          }
+
+          for status, title in categories.items():
+              page(
+                  f"COFL_{status.upper()}",
+                  f"CoFL — {title}",
+                  [t for t in teams if t["status"] == status]
+              )
+
+          for year in [2026, 2027]:
+              page(
+                  f"COFL_{year}",
+                  f"CoFL — {year}",
+                  [t for t in teams if t["season"] == year]
+              )
+
+          browse["aliases"]["cofl"] = "COFL"
+          browse["aliases"]["modern cofl"] = "COFL"
+          browse["aliases"]["continental football league modern"] = "COFL"
+
+          for suffix in [
+              "all",
+              "active",
+              "hiatus",
+              "affiliated",
+              "folded",
+              "never_played",
+              "2026",
+              "2027"
+          ]:
+              key = f"COFL_{suffix.upper()}"
+              browse["aliases"][f"cofl {suffix}"] = key
+              browse["aliases"][f"cofl_{suffix}"] = key
+
+          browse["aliases"]["cofl never played"] = "COFL_NEVER_PLAYED"
+          browse["aliases"]["cofl defunct"] = "COFL_FOLDED"
+          browse["aliases"]["cofl former"] = "COFL_FOLDED"
+
+          save(CAT, catalog)
+          save(IDX, index)
+          save(BRW, browse)
+
+          print("Successfully registered all 12 CoFL teams.")
+          PY
+
+      - name: Commit CoFL expansion
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/north_america/cofl.json
+          git add catalogs/team_index.json
+          git add catalogs/browse.json
+          git diff --cached --quiet || git commit -m "Register modern CoFL teams and ratings"
+          git push
