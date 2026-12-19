@@ -1,0 +1,31 @@
+name: Move IFA Logos
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  move-logos:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Move images
+        run: |
+          mkdir -p assets/logos/ifa
+
+          mv 1797644834278.png assets/logos/ifa/
+          mv Untitled26_20261218*.png assets/logos/ifa/
+
+          ls -l assets/logos/ifa
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Move IFA logos to correct folder"
+          git push
