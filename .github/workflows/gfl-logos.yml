@@ -1,0 +1,152 @@
+name: GFL 1 Logos
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gfl-logo-update
+  cancel-in-progress: false
+
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install image validator
+        run: python -m pip install Pillow
+      - name: Download and register GFL logos
+        run: |
+          python3 <<'PY'
+          import copy
+          import io
+          import json
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          from PIL import Image, ImageChops
+
+          CAT = Path("teams/europe/gfl.json")
+          DIR = Path("assets/logos/gfl")
+          RAW = "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/"
+          G = "https://gfl.info/wp-content/uploads/"
+          SOURCES = {
+              "BER": [G + "Grafiken/BRE.png"],
+              "BSL": [G + "2025/11/BS-Lions_head-white.png"],
+              "DRM": [G + "2024/08/Dresden-Monarchs-328.png", G + "Grafiken/DDM.png"],
+              "HIL": [G + "Grafiken/HII.png"],
+              "KBH": [G + "Grafiken/KBH.png"],
+              "POT": [G + "Grafiken/PRO.png"],
+              "RAV": [G + "Grafiken/RVR.png"],
+              "KRE": [G + "2025/04/Krefeld-Ravens-328.png"],
+              "MUC": [G + "Grafiken/MUC.png"],
+              "PFW": [G + "2024/12/Pforzheim-Wilddogs-328.png", "https://images.ndr.de/image/eb4e5bbc-a225-499d-baa7-d96ef65d5a1e/AAABnn3G-SU/AAABnSStZVI/1x1-small/wappen6114.webp?width=128"],
+              "REG": [G + "2025/08/Regensburg-Phoenix-328.png"],
+              "SHU": [G + "2024/08/Schwaebisch-Hall-Unicorns-328.png", G + "Grafiken/SHU.png"],
+              "DUP": [G + "2024/12/Duesseldorf-Panthers-328.png"],
+              "SAH": [G + "Grafiken/SAH.png"],
+              "ALC": [G + "Grafiken/ALC.png"],
+              "STS": [G + "2024/08/Straubing-Spiders-328.png", G + "Grafiken/SRS.png"],
+              "NYL": [G + "Grafiken/NYL.png"],
+              "PAD": [G + "Grafiken/PBD.png"],
+              "KWC": [G + "Grafiken/KWI.png"],
+              "BAD": [G + "Grafiken/BAD.png"],
+              "FUV": ["https://www.footballvereine.de/wp-content/uploads/2024/07/1633177517-1633177499-Instagram-Logos-Entwurfe.png", "https://www.sponsoo.de/uploads/profile-images/logo/frankfurt-universe-f44f88.png"],
+          }
+
+          def decode(data):
+              with Image.open(io.BytesIO(data)) as image:
+                  image.load()
+                  im = image.convert("RGBA")
+              if min(im.size) < 40 or im.getchannel("A").getbbox() is None:
+                  raise ValueError("empty or undersized image")
+              if all(lo == hi for lo, hi in im.getextrema()):
+                  raise ValueError("solid image")
+              im.thumbnail((512, 512), Image.Resampling.LANCZOS)
+              return im
+
+          def download(url):
+              req = Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; GridironNexus logo catalog)", "Accept": "image/*"})
+              with urlopen(req, timeout=20) as response:
+                  data = response.read(12_000_001)
+              if len(data) > 12_000_000:
+                  raise ValueError("image exceeds size limit")
+              return decode(data)
+
+          catalog = json.loads(CAT.read_text(encoding="utf-8"))
+          before = copy.deepcopy(catalog)
+          assert catalog["league"] == "GFL"
+          DIR.mkdir(parents=True, exist_ok=True)
+          found = {}
+          missing = []
+          for code in sorted({t["code"] for t in catalog["teams"]}):
+              dest = DIR / (code.lower() + ".png")
+              if dest.exists():
+                  try:
+                      decode(dest.read_bytes())
+                      previous = next((t.get("logo_source_url") for t in catalog["teams"] if t["code"] == code and t.get("logo_source_url")), None)
+                      found[code] = (dest, previous)
+                      print("EXISTING", code)
+                      continue
+                  except Exception as exc:
+                      print("Invalid existing image", code, exc)
+              for url in SOURCES.get(code, []):
+                  try:
+                      image = download(url)
+                      image.save(dest, format="PNG", optimize=True)
+                      found[code] = (dest, url)
+                      print("OK", code, url)
+                      break
+                  except Exception as exc:
+                      print("FAILED", code, url, str(exc))
+              if code not in found:
+                  missing.append(code)
+
+          for team in catalog["teams"]:
+              code = team["code"]
+              if code not in found:
+                  continue
+              dest, source = found[code]
+              team["logo"] = RAW + dest.as_posix()
+              if source:
+                  team["logo_source"] = "official_gfl" if source.startswith(G) else "representative_club_logo_archive"
+                  team["logo_source_url"] = source
+              else:
+                  team["logo_source"] = "existing_repository_image"
+
+          # Verify no non-logo field has changed (including all ratings and ordering).
+          def without_logos(data):
+              d = copy.deepcopy(data)
+              for t in d["teams"]:
+                  for field in ("logo", "logo_source", "logo_source_url"):
+                      t.pop(field, None)
+              return d
+          assert without_logos(before) == without_logos(catalog)
+          CAT.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          registered = sum(bool(t.get("logo")) for t in catalog["teams"])
+          summary = f"Downloaded or reused {len(found)} club logos; {registered}/{len(catalog['teams'])} season entries have URLs. Missing codes: {', '.join(missing) or 'none'}. Ratings unchanged."
+          print(summary)
+          import os
+          if os.getenv("GITHUB_STEP_SUMMARY"):
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+                  f.write(summary + "\n")
+          if not found:
+              raise SystemExit("No logos retrieved; nothing to commit.")
+          PY
+      - name: Commit logo-only changes
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add teams/europe/gfl.json assets/logos/gfl/
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Add GFL 1 team logos without changing ratings"
+            git push origin HEAD:main
+          fi
