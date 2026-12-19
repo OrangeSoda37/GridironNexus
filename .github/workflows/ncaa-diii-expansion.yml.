@@ -1,0 +1,391 @@
+name: NCAA DIII Expansion
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit-diii:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Audit NCAA Division III
+        run: |
+          python3 <<'PY'
+          import json
+          import re
+          import time
+          from pathlib import Path
+          from collections import Counter
+          from concurrent.futures import ThreadPoolExecutor
+          from urllib.request import Request, urlopen
+
+          YEAR = 2026
+
+          BASE = (
+              "https://site.api.espn.com"
+              "/apis/site/v2/sports/football"
+              "/college-football"
+          )
+
+          STANDINGS = (
+              "https://site.api.espn.com"
+              "/apis/v2/sports/football"
+              "/college-football/standings"
+              f"?season={YEAR}&group=35"
+          )
+
+          def fetch(url):
+              for attempt in range(3):
+                  try:
+                      request = Request(
+                          url,
+                          headers={"User-Agent": "Mozilla/5.0"}
+                      )
+                      with urlopen(request, timeout=30) as response:
+                          return json.load(response)
+                  except Exception:
+                      if attempt == 2:
+                          raise
+                      time.sleep(2)
+
+          def norm(value):
+              return re.sub(
+                  r"[^A-Z0-9]", "", str(value).upper()
+              )
+
+          conferences = {
+              "American Rivers Conference": "ARC",
+              "American Southwest": "ASC",
+              "CCIW": "CCIW",
+              "Centennial": "CC",
+              "Conference of New England": "CNE",
+              "Empire 8": "E8",
+              "Heartland": "HCAC",
+              "Landmark Conference": "LANDMARK",
+              "Liberty League": "LL",
+              "Massachusetts State Collegiate Athletic Conference": "MASCAC",
+              "Michigan": "MIAA",
+              "Middle Atlantic Conference": "MAC",
+              "Midwest": "MWC",
+              "Minnesota": "MIAC",
+              "NESCAC": "NESCAC",
+              "New England Women's and Men's Athletic Conference": "NEWMAC",
+              "New Jersey": "NJAC",
+              "North Coast": "NCAC",
+              "Northern Athletics Collegiate Conference": "NACC",
+              "Northwest": "NWC",
+              "Ohio": "OAC",
+              "Old Dominion": "ODAC",
+              "Presidents'": "PAC",
+              "So. Cal.": "SCIAC",
+              "Southern Athletic Association": "SAA",
+              "Southern Collegiate Athletic Conference": "SCAC",
+              "USA South": "USAS",
+              "Upper Midwest": "UMAC",
+              "Wisconsin": "WIAC",
+              "Independent DIII": "IND"
+          }
+
+          conference_map = {
+              norm(k): v
+              for k, v in conferences.items()
+          }
+
+          excluded_ids = set()
+
+          for filename in [
+              "ncaa_fbs.json",
+              "ncaa_fcs.json",
+              "ncaa_dii.json"
+          ]:
+              path = Path("teams/north_america") / filename
+
+              assert path.exists(), f"Missing catalog: {path}"
+
+              catalog = json.loads(path.read_text())
+
+              for team in catalog["teams"]:
+                  if team.get("espn_id"):
+                      excluded_ids.add(str(team["espn_id"]))
+
+          print("Existing NCAA team IDs:", len(excluded_ids))
+
+          data = fetch(STANDINGS)
+
+          teams = []
+          seen = set()
+          duplicates = []
+          overlaps = []
+          unknown_groups = Counter()
+
+          def walk(node):
+              name = node.get("name", "")
+              abbreviation = node.get("abbreviation", "")
+
+              entries = node.get(
+                  "standings", {}
+              ).get("entries", [])
+
+              if entries:
+                  yield name, abbreviation, entries
+
+              for child in node.get("children", []):
+                  yield from walk(child)
+
+          for group, abbreviation, entries in walk(data):
+
+              conference = (
+                  conference_map.get(norm(group))
+                  or conference_map.get(norm(abbreviation))
+              )
+
+              if not conference:
+                  unknown_groups[group] += len(entries)
+                  continue
+
+              for entry in entries:
+
+                  team = entry.get("team", {})
+                  eid = str(team.get("id", ""))
+
+                  if not eid:
+                      continue
+
+                  if eid in excluded_ids:
+                      overlaps.append(team.get("displayName", eid))
+                      continue
+
+                  if eid in seen:
+                      duplicates.append(team.get("displayName", eid))
+                      continue
+
+                  seen.add(eid)
+
+                  if not team.get("abbreviation"):
+                      try:
+                          detail = fetch(
+                              f"{BASE}/teams/{eid}"
+                          ).get("team", {})
+
+                          team = {**team, **detail}
+
+                      except Exception:
+                          pass
+
+                  name = team.get(
+                      "displayName",
+                      team.get("name", eid)
+                  )
+
+                  code = norm(
+                      team.get("abbreviation") or eid
+                  )
+
+                  logos = team.get("logos", [])
+
+                  candidates = [
+                      logo["href"]
+                      for logo in logos
+                      if logo.get("href")
+                  ]
+
+                  candidates.append(
+                      "https://a.espncdn.com/i/teamlogos"
+                      f"/ncaa/500/{eid}.png"
+                  )
+
+                  teams.append({
+                      "name": name,
+                      "code": code,
+                      "espn_id": eid,
+                      "conference": conference,
+                      "logo_candidates": list(
+                          dict.fromkeys(candidates)
+                      ),
+                      "standings": entry.get("stats", [])
+                  })
+
+          teams.sort(key=lambda t: t["name"].lower())
+
+          def check_logo(team):
+
+              for url in team["logo_candidates"]:
+
+                  try:
+                      request = Request(
+                          url,
+                          headers={"User-Agent": "Mozilla/5.0"}
+                      )
+
+                      with urlopen(
+                          request, timeout=15
+                      ) as response:
+
+                          header = response.read(16)
+
+                          valid = (
+                              header.startswith(b"\x89PNG\r\n\x1a\n")
+                              or header.startswith(b"\xff\xd8\xff")
+                              or header.startswith(b"GIF87a")
+                              or header.startswith(b"GIF89a")
+                              or (
+                                  header.startswith(b"RIFF")
+                                  and header[8:12] == b"WEBP"
+                              )
+                          )
+
+                          if valid:
+                              team["logo"] = url
+                              team["logo_valid"] = True
+                              return team
+
+                  except Exception:
+                      continue
+
+              team["logo"] = None
+              team["logo_valid"] = False
+
+              return team
+
+          with ThreadPoolExecutor(max_workers=8) as pool:
+              teams = list(pool.map(check_logo, teams))
+
+          groups = Counter(
+              t["conference"] for t in teams
+          )
+
+          codes = Counter(
+              t["code"] for t in teams
+          )
+
+          missing_logos = [
+              t for t in teams if not t["logo_valid"]
+          ]
+
+          duplicate_codes = [
+              code for code, count in codes.items()
+              if count > 1
+          ]
+
+          print("\n===== NCAA DIII AUDIT =====")
+          print("Season:", YEAR)
+          print("Total teams:", len(teams))
+          print("Conference groups:", len(groups))
+          print("Valid logos:", len(teams)-len(missing_logos))
+          print("Missing logos:", len(missing_logos))
+
+          print("\n===== CONFERENCES =====")
+
+          for group, count in sorted(groups.items()):
+              print(f"{group}: {count} teams")
+
+          print("\n===== COMPLETE ROSTER =====")
+
+          for team in teams:
+
+              status = (
+                  "LOGO OK"
+                  if team["logo_valid"]
+                  else "MISSING LOGO"
+              )
+
+              print(
+                  f"{team['conference']} | "
+                  f"{team['code']} | "
+                  f"{team['name']} | "
+                  f"ESPN {team['espn_id']} | "
+                  f"{status}"
+              )
+
+          print("\n===== MISSING LOGOS =====")
+
+          for team in missing_logos:
+              print(
+                  f"{team['name']} | "
+                  f"{team['code']} | "
+                  f"ESPN {team['espn_id']}"
+              )
+
+          if not missing_logos:
+              print("None")
+
+          print("\n===== DUPLICATE ESPN IDS =====")
+          print(duplicates or "None")
+
+          print("\n===== DUPLICATE TEAM CODES =====")
+          print(duplicate_codes or "None")
+
+          print("\n===== EXISTING NCAA OVERLAPS =====")
+          print(overlaps or "None")
+
+          print("\n===== UNSELECTED GROUPS =====")
+
+          for group, count in sorted(unknown_groups.items()):
+              print(f"{group}: {count}")
+
+          print("\n===== PRIORITY SCHOOLS =====")
+
+          priority = [
+              "North Central",
+              "Mount Union",
+              "Wartburg",
+              "Ithaca",
+              "Wisconsin",
+              "Johns Hopkins",
+              "Mary Hardin",
+              "Cortland"
+          ]
+
+          for team in teams:
+
+              if any(
+                  norm(name) in norm(team["name"])
+                  for name in priority
+              ):
+
+                  print(
+                      f"{team['name']} | "
+                      f"{team['conference']}"
+                  )
+
+                  for stat in team["standings"]:
+                      print(
+                          stat.get("name", ""),
+                          stat.get(
+                              "displayValue",
+                              stat.get("value", "")
+                          )
+                      )
+
+          report = {
+              "season": YEAR,
+              "team_count": len(teams),
+              "conference_counts": dict(groups),
+              "missing_logos": missing_logos,
+              "duplicate_codes": duplicate_codes,
+              "duplicate_ids": duplicates,
+              "existing_overlaps": overlaps,
+              "unselected_groups": dict(unknown_groups),
+              "teams": teams
+          }
+
+          Path("diii-audit.json").write_text(
+              json.dumps(report, indent=2)
+          )
+
+          print("\n===== AUDIT COMPLETE =====")
+          print("No existing catalogs were modified.")
+
+          PY
+
+      - name: Upload DIII Audit Report
+        uses: actions/upload-artifact@v4
+        with:
+          name: ncaa-diii-audit
+          path: diii-audit.json
+          retention-days: 30
