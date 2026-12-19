@@ -4,10 +4,22 @@
     {
       "id": "USA",
       "name": "United States",
-      "aliases": ["US", "America", "United_States"],
+      "aliases": [
+        "US",
+        "America",
+        "United_States"
+      ],
       "continent": "NA",
       "emoji": "🇺🇸",
-      "leagues": ["NFL", "NCAA_FBS", "UFL", "USFL", "IFL", "AAL", "AAL2"]
+      "leagues": [
+        "NFL",
+        "NCAA_FBS",
+        "UFL",
+        "USFL",
+        "IFL",
+        "AAL",
+        "AAL2"
+      ]
     },
     {
       "id": "CAN",
@@ -15,23 +27,34 @@
       "aliases": [],
       "continent": "NA",
       "emoji": "🇨🇦",
-      "leagues": ["CFL"]
+      "leagues": [
+        "CFL"
+      ]
     },
     {
       "id": "GER",
       "name": "Germany",
-      "aliases": ["Deutschland"],
+      "aliases": [
+        "Deutschland"
+      ],
       "continent": "EU",
       "emoji": "🇩🇪",
-      "leagues": ["GFL"]
+      "leagues": [
+        "GFL",
+        "GFL2"
+      ]
     },
     {
       "id": "HUN",
       "name": "Hungary",
-      "aliases": ["Magyarország"],
+      "aliases": [
+        "Magyarország"
+      ],
       "continent": "EU",
       "emoji": "🇭🇺",
-      "leagues": ["HFL"]
+      "leagues": [
+        "HFL"
+      ]
     }
   ]
 }

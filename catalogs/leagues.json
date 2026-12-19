@@ -21,7 +21,10 @@
     {
       "id": "NCAA_FBS",
       "name": "NCAA Division I FBS",
-      "aliases": ["NCAA", "FBS"],
+      "aliases": [
+        "NCAA",
+        "FBS"
+      ],
       "category": "college",
       "gender": "men",
       "type": "outdoor",
@@ -122,6 +125,18 @@
       "gender": "men",
       "type": "arena",
       "file": "teams/arena/aal2.json"
+    },
+    {
+      "id": "GFL2",
+      "name": "German Football League 2",
+      "aliases": [
+        "GFL 2",
+        "GFL_2"
+      ],
+      "category": "national",
+      "gender": "men",
+      "type": "outdoor",
+      "file": "teams/europe/gfl2.json"
     }
   ]
 }
