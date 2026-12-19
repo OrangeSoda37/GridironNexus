@@ -7,20 +7,24 @@ permissions:
   contents: write
 
 jobs:
-  update-ratings:
+  rebalance:
     runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@v4
 
-      - name: Update IAL ratings
+      - name: Rebalance European IAL Teams
         run: |
-          python - <<'PY'
+          python3 <<'PY'
           import json
           from pathlib import Path
+          from copy import deepcopy
 
-          path = Path("teams/international/ial.json")
-          data = json.loads(path.read_text())
+          PATH = Path("teams/international/ial.json")
+
+          data = json.loads(
+              PATH.read_text(encoding="utf-8")
+          )
 
           fields = [
               "passing_offense",
@@ -31,78 +35,111 @@ jobs:
               "discipline"
           ]
 
-          ratings = {
-              "IAL_UG8": [96, 78, 90, 82, 80, 84],
-              "IAL_CIN": [99, 76, 86, 79, 83, 87],
-              "IAL_AZJ": [89, 74, 80, 78, 72, 75],
-              "IAL_PAB": [81, 66, 73, 69, 67, 70],
-              "IAL_LVR": [79, 62, 69, 65, 66, 67],
+          # Fixed V2 values prevent repeated reductions
+          # if the workflow is run more than once.
 
-              "IAL_EUR": [62, 46, 55, 49, 48, 52],
-              "IAL_GLA": [57, 48, 59, 53, 45, 50],
-              "IAL_STU": [56, 44, 50, 47, 44, 47],
-              "IAL_DUS": [53, 42, 48, 46, 42, 45],
-              "IAL_ENG": [48, 37, 43, 40, 37, 41],
-
-              "IAL_SAS": [60, 50, 58, 52, 54, 56],
-              "IAL_HAL": [60, 50, 58, 52, 54, 56],
-              "IAL_ZUR": [50, 40, 48, 42, 44, 46]
+          updates = {
+              "IAL_EUR": [59,43,52,46,45,49],
+              "IAL_GLA": [54,45,56,50,42,47],
+              "IAL_STU": [53,41,47,44,41,44],
+              "IAL_DUS": [50,39,45,43,39,42],
+              "IAL_ZUR": [47,37,45,39,41,43],
+              "IAL_ENG": [45,34,40,37,34,38]
           }
 
+          original = deepcopy(data)
           updated = set()
 
+          assert len(data["teams"]) == 13
+
+          print("===== IAL BALANCE V2 =====")
+
           for team in data["teams"]:
+
               tid = team["id"]
 
-              if team["season"] != 2026:
+              if tid not in updates:
                   continue
 
-              if tid not in ratings:
-                  continue
+              old_stats = deepcopy(team["stats"])
 
-              values = ratings[tid]
+              old_ovr = round(
+                  sum(old_stats[f] for f in fields) / 6
+              )
 
-              assert len(values) == 6
-              assert all(10 <= v <= 200 for v in values)
-              assert tid not in updated
+              new_stats = dict(
+                  zip(fields, updates[tid])
+              )
 
-              team["stats"] = dict(zip(fields, values))
+              new_ovr = round(
+                  sum(new_stats.values()) / 6
+              )
 
-              if team["franchise_status"] == "never_played":
-                  team["rating_status"] = "hypothetical"
-                  team["rating_basis"] = (
-                      "IAL Balance V2 hypothetical baseline"
-                  )
-              else:
-                  team["rating_status"] = "estimated"
-                  team["rating_basis"] = (
-                      "IAL Balance V2 league strength "
-                      "and relative team performance estimates"
-                  )
+              assert all(
+                  10 <= v <= 200
+                  for v in new_stats.values()
+              )
+
+              team["stats"] = new_stats
+
+              if "overall" in team:
+                  team["overall"] = new_ovr
+
+              team["rating_version"] = "IAL_V2"
 
               updated.add(tid)
 
               print(
                   team["name"],
-                  "OVR:",
-                  round(sum(values) / 6, 1)
+                  "|", old_ovr,
+                  "->", new_ovr
               )
 
-          assert updated == set(ratings), (
-              f"Missing teams: {set(ratings) - updated}"
+          assert updated == set(updates)
+
+          # Verify that American and Canadian
+          # teams remain completely unchanged.
+
+          for before, after in zip(
+              original["teams"], data["teams"]
+          ):
+              if before["id"] not in updates:
+                  assert before == after
+
+              for key in before:
+                  if key not in [
+                      "stats",
+                      "overall",
+                      "rating_version"
+                  ]:
+                      assert before[key] == after[key]
+
+          PATH.write_text(
+              json.dumps(
+                  data,
+                  indent=2,
+                  ensure_ascii=False
+              ) + "\n",
+              encoding="utf-8"
           )
 
-          path.write_text(
-              json.dumps(data, ensure_ascii=False, indent=2) + "\n"
-          )
+          print("\n===== UPDATE COMPLETE =====")
+          print("European teams updated: 6")
+          print("North American teams preserved: 7")
+          print("Total IAL teams: 13")
+          print("Logos preserved.")
+          print("Team IDs preserved.")
+          print("Other leagues unchanged.")
 
-          print("Successfully updated all 13 IAL teams.")
           PY
 
-      - name: Commit ratings
+      - name: Commit IAL Balance V2
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
+
           git add teams/international/ial.json
-          git diff --cached --quiet || git commit -m "IAL Balance V2"
-          git push
+
+          git diff --cached --quiet || git commit -m "IAL Balance V2 - European team rebalance"
+
+          git push origin HEAD:main
