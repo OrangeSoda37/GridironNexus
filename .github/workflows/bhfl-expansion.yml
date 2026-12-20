@@ -1,0 +1,121 @@
+name: BHFL Historical Expansion
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install image validator
+        run: python3 -m pip install Pillow
+      - name: Register six historical Bosnian clubs
+        run: |
+          python3 <<'PYTHON'
+          import json, unicodedata
+          from pathlib import Path
+          from PIL import Image
+
+          RAW='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          WIKI='https://it.wikipedia.org/wiki/'
+          DEV=WIKI+'Razvojna_Liga_Ameri%C4%8Dkog_Fudbala_Bosne_i_Hercegovine_2018'
+          ARENA=WIKI+'Arena_Turnir_u_Ameri%C4%8Dkom_Fudbalu_2013'
+          AFL=WIKI+'Arena_Football_League_2013_(Bosnia-Croazia)'
+          MOSTAR='https://www.growthofagame.com/2017/07/the-mostar-eagles-a-lesson-in-bridging-relationships-through-american-football/'
+          # code, name, city, snapshot year, grouping, overall, offense-defense tilt, ruleset, note, sources
+          ROWS=[
+              ('SPA','Sarajevo Spartans','Sarajevo',2021,'BHFL',72,3,'AMERICAN','BHFL champions 2019, 2020 and 2021; historical composite rating.',[WIKI+'Sarajevo_Spartans',DEV,ARENA,AFL]),
+              ('SAL','Tuzla Saltminers','Tuzla',2021,'BHFL',57,1,'AMERICAN','2018 developmental league champions; BHFL finalists 2019 and 2021.',[WIKI+'Tuzla_Saltminers',DEV]),
+              ('REB','Banja Luka Rebels','Banja Luka',2021,'BHFL',54,0,'AMERICAN','BHFL finalist in 2020; historical composite rating.',[WIKI+'Banja_Luka_Rebels']),
+              ('LAV','Lavovi Bijeljina','Bijeljina',2018,'BHFL',45,0,'AMERICAN','2018 developmental league: 1 win, 1 loss; not asserted to have played in 2019–2021 BHFL.',[DEV]),
+              ('BDG','Brčko District Giants','Brčko',2013,'BIH_OTHER',38,-2,'ARENA','2013 arena tournament and Bosnia-Croatia Arena Football League; no outdoor league membership asserted.',[ARENA,AFL]),
+              ('MEG','Mostar Eagles','Mostar',2017,'BIH_OTHER',25,0,'AMERICAN','Club documented in 2017; no confirmed games. Entire rating is hypothetical.',[MOSTAR]),
+          ]
+          LEAGUES={
+              'BHFL':('Bosnian Football League & Developmental League','teams/europe/bhfl.json','outdoor'),
+              'BIH_OTHER':('Other Bosnian Historical Clubs','teams/europe/bih_other.json','mixed'),
+          }
+          ATTR=['passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline']
+          def read(p): return json.loads(Path(p).read_text())
+          def write(p,d):
+              p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          def unique(a): return list(dict.fromkeys(a))
+          def norms(s):
+              s=s.strip().lower();plain=''.join(c for c in unicodedata.normalize('NFKD',s) if not unicodedata.combining(c))
+              return unique([v for x in [s,plain] for v in [x,x.replace(' ','_'),x.replace('_',' ')]])
+          def key(t): return f"{t['id']}_{t['season']}"
+          def page(d,k,title,body,aliases):
+              d['pages'][k]={'title':title,'body':body}
+              for a in aliases:
+                  for n in norms(a):
+                      assert n not in d['aliases'] or d['aliases'][n]==k,(n,d['aliases'].get(n))
+                      d['aliases'][n]=k
+          assert len(ROWS)==6 and len({r[0] for r in ROWS})==6
+          groups={k:[] for k in LEAGUES}
+          for rank,(code,name,city,year,league,ovr,tilt,rules,note,sources) in enumerate(ROWS,1):
+              logo=f'assets/logos/bhfl/{code.lower()}.png'
+              with Image.open(logo) as im:
+                  assert im.format=='PNG' and min(im.size)>=32,logo
+                  im.verify()
+              ident=f'{league}_{code}'; alias=unique([name,code,ident,f'{ident}_{year}',f'{name} {year}',f'{league} {name}',f'{league} {code}']+{'LAV':['Bijeljina Lavovi','Bijeljina Lions','Lavovi'],'BDG':['Brcko District Giants','Brcko Giants'],'SPA':['Sarajevo Spartans','Sarajevo'],'SAL':['Tuzla Salt Miners'],'REB':['Banja Luka'],'MEG':['Mostar']}.get(code,[]))
+              vals=[ovr+tilt,ovr+tilt,ovr-tilt,ovr-tilt,ovr,ovr]
+              assert all(10<=v<=200 for v in vals) and sum(vals)==6*ovr
+              groups[league].append(dict(id=ident,code=code,name=name,aliases=alias,league=league,country='Bosnia & Herzegovina',city=city,season=year,conference='',division=('Developmental League' if code=='LAV' else 'BHFL' if league=='BHFL' else 'Arena historical' if code=='BDG' else 'Unplayed historical club'),logo=RAW+logo,logo_source='User-provided image; GitHub PNG',emoji_name=f'bhfl_{code.lower()}',emoji_id=None,playable=True,status='historical',default_ruleset=rules,rating_status='hypothetical' if code=='MEG' else 'estimated',rating_version='BIH_HIST_V1',rating_basis='Historical composite simulation estimate; passing and rushing not independently measured; special teams and discipline neutral. No invented season records.',rating_source=sources[0],historical_sources=sources,season_note=note,stats=dict(zip(ATTR,vals)),overall=ovr,country_rank=rank))
+          idx=read('catalogs/team_index.json');browse=read('catalogs/browse.json');leagues=read('catalogs/leagues.json');countries=read('catalogs/countries.json');cb=read('catalogs/country_browse.json')
+          old={k:v for k,v in idx['teams'].items() if v.get('league') not in LEAGUES}
+          idx['teams']=dict(old)
+          for a,v in list(idx['lookup'].items()):
+              keep=[k for k in v['keys'] if not k.startswith(('BHFL_','BIH_OTHER_'))]
+              if keep==v['keys']: continue
+              if not keep: del idx['lookup'][a]
+              else:
+                  v['keys']=keep;v['count']=len(keep);v['choices']='\n'.join(f"{idx['teams'][k]['name']} ({idx['teams'][k]['league']}, {idx['teams'][k]['season']}) — `!stats {k}`" for k in keep)
+          def listing(ts): return '\n'.join(f"🇧🇦 `{key(t)}` — {t['name']} ({t['overall']} OVR)" for t in sorted(ts,key=lambda x:-x['overall']))
+          for league,teams in groups.items():
+              title,file,kind=LEAGUES[league];teams.sort(key=lambda t:t['name'])
+              for pos,t in enumerate(teams):
+                  k=key(t);idx['teams'][k]={a:t[a] for a in ['id','season','name','league','code']}|{'file':file,'position':pos}
+                  for a in unique([x for s in t['aliases'] for x in norms(s)]):
+                      v=idx['lookup'].setdefault(a,{'count':0,'keys':[],'choices':''})
+                      if k not in v['keys']:
+                          v['keys'].append(k);v['count']=len(v['keys']);v['choices']=(v['choices']+'\n' if v['choices'] else '')+f"{t['name']} ({league}, {t['season']}) — `!stats {k}`"
+              aliases=['bhfl','bosnian football league','bosnian american football league'] if league=='BHFL' else ['bih other','bih_other','other bosnian teams','other bosnian historical clubs']
+              note='Three BHFL clubs and one 2018 developmental club.' if league=='BHFL' else 'Brčko: arena only. Mostar: hypothetical, no confirmed games.'
+              page(browse,league,'🇧🇦 '+title,'**Historical snapshots — '+str(len(teams))+' playable clubs**\n\n'+listing(teams)+'\n\n'+note,aliases)
+              write(file,{'schema':1,'league':league,'season':max(t['season'] for t in teams),'historical_composite':True,'rating_version':'BIH_HIST_V1','teams':teams})
+              leagues['leagues']=[x for x in leagues['leagues'] if x['id']!=league]+[{'id':league,'name':title,'aliases':aliases,'category':'national','gender':'men','type':kind,'file':file}]
+          assert all(idx['teams'][k]==v for k,v in old.items())
+          for ts in groups.values():
+              for t in ts: assert idx['lookup'][key(t).lower()]['keys']==[key(t)]
+          aliases=['bosnia','bosnia and herzegovina','bosnia & herzegovina','bosnia & hercegovina','bih','ba','bosna i hercegovina']
+          country=next((c for c in countries['countries'] if c['id']=='BIH'),None)
+          if country is None:
+              country={'id':'BIH','name':'Bosnia & Herzegovina','aliases':aliases,'continent':'EU','emoji':'🇧🇦','leagues':[]};countries['countries'].append(country)
+          country['leagues']=unique(country['leagues']+list(LEAGUES))
+          page(cb,'BIH','🇧🇦 Bosnia & Herzegovina Football','**Historical clubs**\n\n`BHFL` — Bosnian Football League & Developmental League (4)\n`BIH_OTHER` — Other Bosnian Historical Clubs (2)\n\nUse `!leagues BHFL` or `!leagues BIH_OTHER`.',aliases)
+          page(browse,'BIH_ALL','🇧🇦 All Bosnian Historical Clubs',listing([t for ts in groups.values() for t in ts]),['bih all','bosnia all'])
+          for d,p in [(browse,'EU'),(cb,'ALL')]:
+              body=d['pages'][p]['body']
+              if 'Bosnia & Herzegovina' not in body: d['pages'][p]['body']=body+'\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`'
+          for file,d in [('catalogs/team_index.json',idx),('catalogs/browse.json',browse),('catalogs/leagues.json',leagues),('catalogs/countries.json',countries),('catalogs/country_browse.json',cb)]: write(file,d)
+          print('Registered six historical clubs; existing teams preserved.')
+          PYTHON
+      - name: Commit validated catalogs
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- teams/europe/bhfl.json teams/europe/bih_other.json catalogs/team_index.json catalogs/browse.json catalogs/leagues.json catalogs/countries.json catalogs/country_browse.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Register six historical Bosnian football clubs"
+            git push origin HEAD:main
+          fi
