@@ -1,0 +1,310 @@
+name: International Expansion
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  register-international:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Install image tools
+        run: python3 -m pip install requests Pillow cairosvg
+
+      - name: Register 69 international representative teams
+        run: |
+          python3 <<'PYTHON'
+          import json, re, io, os, time, math, hashlib
+          from pathlib import Path
+          from collections import defaultdict
+          from concurrent.futures import ThreadPoolExecutor
+          import requests
+          from PIL import Image
+          import cairosvg
+
+          YEAR, LEAGUE, VERSION = 2026, 'INT', 'INT_V1'
+          DB = 'catalogs/gridironnexus_international_batches_1_4.json'
+          CAT = 'teams/international/int.json'
+          IDX = 'catalogs/team_index.json'
+          BRW = 'catalogs/browse.json'
+          LEAGUES = 'catalogs/leagues.json'
+          DEST = Path('assets/logos/international')
+          RAW = 'https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          # Frozen V1 overall estimates approved in the preceding rating discussion.
+          # Code | OVR | geographic browsing group | ISO2 flag code
+          TABLE = '''USA|130|NA|us
+          CAN|112|NA|ca
+          JPN|110|AS|jp
+          DEU|101|EU|de
+          AUT|100|EU|at
+          MEX|93|NA|mx
+          FIN|88|EU|fi
+          FRA|87|EU|fr
+          SWE|85|EU|se
+          ITA|84|EU|it
+          GBR|81|EU|gb
+          BRA|78|SA|br
+          PAN|78|NA|pa
+          AUS|77|OC|au
+          HUN|75|EU|hu
+          DNK|74|EU|dk
+          SRB|74|EU|rs
+          DOM|73|NA|do
+          CRI|71|NA|cr
+          HND|71|NA|hn
+          CZE|71|EU|cz
+          GTM|70|NA|gt
+          POL|69|EU|pl
+          RUS|69|EU|ru
+          KOR|68|AS|kr
+          TUR|68|EU|tr
+          BEL|67|EU|be
+          UKR|67|EU|ua
+          SLV|66|NA|sv
+          NLD|66|EU|nl
+          CHE|66|EU|ch
+          NOR|64|EU|no
+          ESP|63|EU|es
+          ARG|62|SA|ar
+          ASM|62|OC|as
+          IRL|61|EU|ie
+          ISR|61|AS|il
+          URY|61|SA|uy
+          PHL|61|AS|ph
+          VEN|61|SA|ve
+          COL|59|SA|co
+          TUN|58|AF|tn
+          GUM|55|OC|gu
+          NZL|54|OC|nz
+          CHL|53|SA|cl
+          MAR|53|AF|ma
+          SVK|53|EU|sk
+          EST|53|EU|ee
+          CAT|53|EU|special
+          SVN|52|EU|si
+          DZA|52|AF|dz
+          ECU|52|SA|ec
+          MNP|52|OC|mp
+          KWT|51|AS|kw
+          PER|51|SA|pe
+          BLR|51|EU|by
+          KAZ|51|AS|kz
+          PUR|51|NA|pr
+          TAH|50|OC|pf
+          BIH|49|EU|ba
+          JOR|49|AS|jo
+          IND|49|AS|in
+          KEN|49|AF|ke
+          NCL|49|OC|nc
+          UGA|49|AF|ug
+          URS|48|EU|special
+          EGY|47|AF|eg
+          GEO|47|EU|ge
+          ROU|46|EU|ro'''
+          RATINGS = {k: (int(o),g,f) for k,o,g,f in (line.split('|') for line in TABLE.splitlines())}
+          assert len(RATINGS)==69
+          REGIONS={'NA':'North America','SA':'South America','EU':'Europe','AS':'Asia','AF':'Africa','OC':'Oceania'}
+          TERRITORIES={'ASM','GUM','MNP','NCL','PUR','TAH'}
+          SPECIAL_FLAGS={
+              'URS':'https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_the_Soviet_Union.svg',
+              'CAT':'https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Catalonia.svg',
+          }
+          EXTRA={
+              'USA':['USA','US','Team USA','United States of America'],
+              'GBR':['UK','United Kingdom','GB','Team GB'],
+              'DEU':['GER','Deutschland'], 'CHE':['SUI'], 'NLD':['NED','Holland'],
+              'DNK':['DEN'], 'ZAF':[], 'GRC':[], 'CZE':['Czech Republic'],
+              'KOR':['South Korea','Republic of Korea'], 'TUR':['Turkey','Turkiye'],
+              'PHL':['Philippines','Team Pilipinas'], 'CRI':['CRC'], 'PRT':[],
+              'URS':['USSR','Soviet Union','Soviet national team'],
+              'CAT':['Catalunya','Catalonia selection'], 'MNP':['CNMI','North Mariana Islands'],
+              'TAH':['French Polynesia','Tahiti'], 'GUM':['Guam selection'],
+              'RUS':['Russian Federation'], 'KAZ':['Kazakhstan'], 'BLR':['Belarus','Byelorussia'],
+              'ASM':['American Samoa'], 'NCL':['New Caledonia'],
+          }
+          FIELDS=['passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline']
+
+          def load(path): return json.loads(Path(path).read_text(encoding='utf-8'))
+          def save(path,data):
+              p=Path(path); p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_text(json.dumps(data,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+          def clamp(x,lo,hi): return max(lo,min(hi,x))
+          def emoji(iso):
+              return ''.join(chr(0x1F1E6+ord(x)-97) for x in iso) if len(iso)==2 else '🏳️'
+          def tier(o):
+              return next(label for lo,label in [(125,'S+'),(110,'S'),(95,'A'),(80,'B'),(65,'C'),(50,'D'),(10,'E')] if o>=lo)
+          def flag_sources(code,iso):
+              if code in SPECIAL_FLAGS:
+                  return [SPECIAL_FLAGS[code]]
+              return [f'https://flagcdn.com/w320/{iso}.png',f'https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/{iso}.svg']
+          def flag_png(code,iso):
+              path=DEST/f'{code.lower()}.png'
+              if path.exists():
+                  with Image.open(path) as im:
+                      assert im.format=='PNG' and min(im.size)>=40
+                      im.verify()
+                  return str(path)
+              errors=[]
+              for url in flag_sources(code,iso):
+                  for attempt in range(3):
+                      try:
+                          response=requests.get(url,headers={'User-Agent':'GridironNexus/1.0 (representative football flag catalog)'},timeout=(8,25))
+                          response.raise_for_status(); data=response.content
+                          if len(data)>8_000_000: raise ValueError('file too large')
+                          if b'<svg' in data[:4096].lower():
+                              data=cairosvg.svg2png(bytestring=data,output_width=480)
+                          with Image.open(io.BytesIO(data)) as image:
+                              image.load(); assert min(image.size)>=40
+                              image=image.convert('RGBA'); image.thumbnail((600,600))
+                              image.save(path,format='PNG')
+                          return str(path)
+                      except Exception as exc:
+                          errors.append(f'{url}: {exc}'); time.sleep(1+attempt)
+              raise RuntimeError(f'Flag failed for {code}: {errors}')
+
+          db=load(DB)
+          assert set(db['teams'])==set(RATINGS), 'Unexpected team list; no catalog updated.'
+          assert len(db['matches'])==744, 'Unexpected source data version.'
+          valid=[m for m in db['matches'] if m['status'] in ('played','exhibition') and isinstance(m.get('score_a'),(int,float)) and isinstance(m.get('score_b'),(int,float))]
+          assert len(valid)==655, f'Unexpected scored match count: {len(valid)}'
+          counts={code:defaultdict(int) for code in RATINGS}
+          weighted={code:[0.,0.,0.] for code in RATINGS}
+          latest={code:None for code in RATINGS}
+          # Matches against known clubs/colleges are weighted 0.5; unknown opponents 0.25.
+          # These are the same benchmarked opponents used in the preliminary calculation.
+          known_clubs={'Vienna Vikings','Stuttgart Scorpions','Braunschweig Lions','Guelfi Firenze','Belgrade Blue Dragons','North Central College Cardinals','John Carroll Blue Streaks','Adrian Bulldogs','NCAA DIII All Stars','All Ivy League','The Spring League selection','Washburn Ichabods','Western New Mexico Mustangs','Arkansas Monticello Boll Weevils','Moscow Bears','Philippine Punishers','France U19','Central College','Claremont-Mudd-Scripps Stags','Augustana Vikings'}
+          for m in valid:
+              a,b=m['team_a'],m['team_b']; year=int(str(m['date'])[:4]) if str(m['date'])[:4].isdigit() else 2000
+              national=a in RATINGS and b in RATINGS and m['status']=='played'
+              base=1 if national else .5 if a in known_clubs or b in known_clubs else .25
+              w=base*max(.18,.5**(max(0,YEAR-year)/12))
+              if re.search(r'U19|U21|junior|university selection|alumni',a+' '+b,re.I): w*=.45
+              for k,pf,pa in [(a,m['score_a'],m['score_b']),(b,m['score_b'],m['score_a'])]:
+                  if k not in RATINGS: continue
+                  c=counts[k]; c['national' if national else 'exhibition']+=1
+                  c['wins' if pf>pa else 'losses' if pf<pa else 'ties']+=1
+                  c['points_for']+=pf; c['points_against']+=pa
+                  weighted[k][0]+=pf*w; weighted[k][1]+=pa*w; weighted[k][2]+=w
+                  date=str(m['date']); latest[k]=max(latest[k] or '',date)
+
+          def attributes(code,ovr):
+              if code=='USA': return dict(zip(FIELDS,[135,133,131,133,124,124]))
+              pf,pa,w=weighted[code]
+              if w==0: return dict.fromkeys(FIELDS,ovr)
+              # Only aggregate scoring is known. Split rushing/passing equally rather than inventing a tendency.
+              oa=clamp(round((pf/w-24)*.32),-8,8)
+              da=clamp(round((24-pa/w)*.32),-8,8)
+              v=[ovr+oa,ovr+oa,ovr+da,ovr+da,ovr-3,ovr-4]
+              v=[clamp(x,10,200) for x in v]; delta=6*ovr-sum(v)
+              while delta:
+                  for i in range(6):
+                      if delta>0 and v[i]<200: v[i]+=1; delta-=1
+                      elif delta<0 and v[i]>10: v[i]-=1; delta+=1
+                      if not delta: break
+              return dict(zip(FIELDS,v))
+
+          DEST.mkdir(parents=True,exist_ok=True)
+          with ThreadPoolExecutor(max_workers=6) as pool:
+              paths=dict(zip(RATINGS,pool.map(lambda k:flag_png(k,RATINGS[k][2]),RATINGS)))
+          assert len(paths)==69
+          for p in paths.values(): assert Path(p).is_file()
+
+          teams=[]
+          for code,(ovr,region,iso) in RATINGS.items():
+              original=db['teams'][code]; name=original['name']; tid=f'INT_{code}'
+              season=1991 if code=='URS' else YEAR
+              kind='historical' if code=='URS' else 'regional' if code=='CAT' else 'territorial' if code in TERRITORIES else 'national'
+              c=counts[code]; national=c['national']; total=national+c['exhibition']
+              confidence='established' if national>=12 else 'limited' if national>=3 else 'provisional'
+              if kind=='historical' or code in {'CAT','GUM','MNP'} or national==0: confidence='provisional'
+              # Status is a catalog classification, not a claim about current federation activity.
+              status='historical' if code=='URS' else 'provisional' if confidence=='provisional' else 'active'
+              flag=emoji(iso) if iso!='special' else '🏳️'
+              aliases=list(dict.fromkeys([name,code,tid,f'{tid}_{season}',f'{name} {season}',f'Team {name}',f'INT {name}',f'INT {code}',f'{name} National Team',*EXTRA.get(code,[])]))
+              if code=='CAT': aliases.remove('Catalonia National Team')
+              stats=attributes(code,ovr); assert sum(stats.values())==6*ovr and all(10<=v<=200 for v in stats.values())
+              teams.append({'id':tid,'code':code,'name':name,'aliases':aliases,'league':LEAGUE,'country':name,'season':season,'continent':region,'conference':REGIONS[region],'division':'International','team_type':kind,'flag':flag,'emoji_name':tid.lower(),'emoji_id':None,'playable':True,'status':status,'activity_status':'historical' if code=='URS' else 'not_verified','default_ruleset':'NCAA','rating_version':VERSION,'rating_status':'provisional' if confidence=='provisional' else 'estimated','rating_confidence':confidence,'rating_basis':'INT V1 approved benchmarked overall; 655 usable scored matches across dataset, including weighted club/college exhibitions; unit splits estimated','rating_source':DB,'source_url':db.get('sources',{}).get(code),'rating_tier':tier(ovr),'overall':ovr,'stats':stats,'record_scope':'usable scored matches in research database, including exhibitions; not official career record','source_record':{'wins':c['wins'],'losses':c['losses'],'ties':c['ties'],'points_for':c['points_for'],'points_against':c['points_against'],'national_games':national,'exhibition_games':c['exhibition'],'total_games':total},'last_documented_scored_game':latest[code],'logo':RAW+paths[code],'logo_source':'GitHub','flag_source_candidates':flag_sources(code,iso)})
+          # Equal overall scores share a rank; alphabetical ordering is not a tie-breaker for rank.
+          for t in teams: t['international_rank']=1+sum(x['overall']>t['overall'] for x in teams)
+          teams.sort(key=lambda t:t['name'].casefold())
+          assert len(teams)==69 and len({t['id'] for t in teams})==69
+
+          index,browse,leagues=map(load,[IDX,BRW,LEAGUES])
+          old={k for k,v in index['teams'].items() if v.get('league')==LEAGUE}
+          other={k:v for k,v in index['teams'].items() if k not in old}
+          for k in old: del index['teams'][k]
+          for a,e in list(index['lookup'].items()):
+              e['keys']=[k for k in e['keys'] if k not in old]
+              if not e['keys']: del index['lookup'][a]
+          for pos,t in enumerate(teams):
+              k=f"{t['id']}_{t['season']}"; assert k not in index['teams']
+              index['teams'][k]={'id':t['id'],'season':t['season'],'name':t['name'],'league':LEAGUE,'code':t['code'],'file':CAT,'position':pos}
+              for alias in [k,*t['aliases']]:
+                  a=alias.strip().lower()
+                  for variant in {a,re.sub(r'\s+','_',a)}:
+                      e=index['lookup'].setdefault(variant,{'keys':[]})
+                      if k not in e['keys']: e['keys'].append(k)
+          for e in index['lookup'].values():
+              e['count']=len(e['keys']); e['choices']='\n'.join(f"{index['teams'][k]['name']} ({index['teams'][k]['league']}, {index['teams'][k]['season']}) — `!stats {k}`" for k in e['keys'])
+          assert len(index['teams'])==len(other)+69 and all(index['teams'][k]==v for k,v in other.items())
+
+          old_pages={k for k in browse['pages'] if k=='INT' or k.startswith('INT_')}
+          for k in old_pages: del browse['pages'][k]
+          for a,k in list(browse['aliases'].items()):
+              if k in old_pages: del browse['aliases'][a]
+          def register_page(pid,title,body,aliases):
+              assert len(body)<=4096
+              browse['pages'][pid]={'title':title,'body':body}
+              for a in aliases:
+                  a=a.lower(); old=browse['aliases'].get(a)
+                  if old and old!=pid: raise RuntimeError(f'Existing browse alias conflict: {a} -> {old}')
+                  browse['aliases'][a]=pid
+
+          def members_text(members):
+              return '\n'.join(f"{t['flag']} `{t['id']}_{t['season']}` — {t['name']} ({t['overall']} OVR){' · provisional' if t['rating_status']=='provisional' else ''}" for t in sorted(members,key=lambda x:(-x['overall'],x['name'])))
+          menu=['**69 playable representative teams**','2026 rating snapshot • USSR (1991 historical selection)','','**Regions**']
+          for region,title in REGIONS.items():
+              members=[t for t in teams if t['continent']==region and t['team_type'] not in ('historical','regional')]
+              pid=f'INT_{region}'
+              register_page(pid,f'International — {title}',members_text(members),[f'int {title}',f'int {region}',pid,f'international {title}'])
+              menu.append(f'`!leagues INT {title}` — {len(members)} teams')
+          menu+=['','**Special categories (may overlap regional lists)**']
+          for suffix,title,condition in [('HISTORICAL','Historical',lambda t:t['team_type']=='historical'),('REGIONAL','Regional',lambda t:t['team_type']=='regional'),('TERRITORIAL','Territorial',lambda t:t['team_type']=='territorial'),('PROVISIONAL','Provisional',lambda t:t['rating_status']=='provisional')]:
+              members=[t for t in teams if condition(t)]
+              pid='INT_'+suffix
+              register_page(pid,'International — '+title,members_text(members),[f'int {title}',f'international {title}',pid])
+              menu.append(f'`!leagues INT {title}` — {len(members)} teams')
+          register_page('INT','🌐 International Football','\n'.join(menu),['int','international','international football','national teams','int 2026'])
+          if 'ALL' in browse['pages']:
+              line='🌐 `!leagues INT` — International representative teams'
+              if line not in browse['pages']['ALL']['body']: browse['pages']['ALL']['body']+='\n\n'+line
+          meta={'id':LEAGUE,'name':'International Football','aliases':['INT','International','National Teams'],'category':'international','gender':'men','type':'outdoor','file':CAT}
+          leagues['leagues']=[l for l in leagues['leagues'] if l['id']!=LEAGUE]+[meta]
+          save(CAT,{'schema':1,'league':LEAGUE,'season':YEAR,'rating_version':VERSION,'rating_scope':'2026 snapshot except USSR 1991; estimates not official statistics','teams':teams})
+          for path,obj in [(IDX,index),(BRW,browse),(LEAGUES,leagues)]: save(path,obj)
+          for pos,t in enumerate(teams):
+              k=f"{t['id']}_{t['season']}"; assert index['teams'][k]['position']==pos and k in index['lookup'][k.lower()]['keys']; assert Path(t['logo'][len(RAW):]).is_file()
+          summary=['# International expansion complete','','Teams registered: 69','Flag PNGs: 69','Scored match records used: 655','OVR range: 46–130','All prior team index entries preserved.','Ratings and unit attributes are simulator estimates. Provisional entries are playable.','','## Top teams']
+          summary += [f"- {t['name']} — {t['overall']} OVR" for t in sorted(teams,key=lambda x:-x['overall'])[:10]]
+          print('\n'.join(summary))
+          if os.getenv('GITHUB_STEP_SUMMARY'):
+              with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write('\n'.join(summary)+'\n')
+          PYTHON
+
+      - name: Commit international catalog and flags
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add teams/international/int.json catalogs/team_index.json catalogs/browse.json catalogs/leagues.json assets/logos/international
+          git diff --cached --quiet || git commit -m "Register 69 international representative football teams"
+          git push origin HEAD:main
