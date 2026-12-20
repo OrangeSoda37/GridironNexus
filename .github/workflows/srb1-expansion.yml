@@ -1,0 +1,113 @@
+name: Prva Liga (SRB1) Expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build and validate Prva Liga catalog
+        run: |
+          python3 <<'PYTHON'
+          import json, re, unicodedata, os
+          from pathlib import Path
+          from urllib.parse import quote
+
+          ROOT = Path('.')
+          LEAGUE = 'SRB1'
+          TEAMFILE = 'teams/europe/srb1.json'
+          BASE = 'https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          SOURCE = 'https://sr.wikipedia.org/wiki/' + quote('Прва_лига_Србије_у_америчком_фудбалу')
+          VERSION = 'SRB1_HIST_V1'
+          DATA = 'BAN|Banat Bulls|Zrenjanin|2021|2021|2|83|1|2021 runner-up; regular season 5-1, 201 points for, 122 against.\nBLD|Belgrade Blue Dragons|Belgrade|2007|2025|17|88|2|Two historical finals; 2025 runner-up, defeated Vukovi 63-26 in semifinal; lost final 12-27.\nELE|Belgrade Electricians|Belgrade|2006|2006|1|46|0|2006 participant; no verified individual tackle results; provisional rating.\nVUK|Belgrade Vukovi|Belgrade|2004|2025|20|103|2|Ten historical titles including 2024; 2025 decline is not treated as entire club history.\nBGB|Bor Golden Bears|Bor|2018|2018|1|49|-2|2018 regular season 1-6, 64 points for and 259 against; beat Klek 28-21 in relegation playoff.\nBUC|Bucharest Rebels|Bucharest|2023|2023|1|84|4|2023 group B 3-0, 168 points for and 66 against; beat Wild Dogs 62-6, lost semifinal to Wild Boars 28-55.\nCAW|Čačak Angel Warriors|Čačak|2007|2015|5|78|2|2010 runner-up; 2011 central group 3-4, 201 for and 164 against, reached semifinal.\nCMD|Čačak Med Dogs|Čačak|2011|2011|1|45|0|Listed 2011 participant; no verified individual record; provisional rating.\nIND|Inđija Indians|Inđija|2007|2019|11|77|-1|2018 regular season 5-2, 237 for and 77 against; 2019 0-7; composite rather than last-season rating.\nJBH|Jagodina Black Hornets|Jagodina|2018|2022|4|68|1|2018 regular season 4-3, 228 for and 193 against; 2022 1-5. 2020 touch competition excluded.\nJCU|Jagodina Ćurani|Jagodina|2006|2007|2|48|0|Early historical participant; no verified individual tackle results; provisional rating.\nJSC|Jagodina Strawberry Celts|Jagodina|2006|2011|3|61|3|2011 south group 4-2, 215 for and 177 against; lost playoff qualifier to Klek 6-49.\nKIM|Kikinda Mammoths|Kikinda|2011|2025|6|60|-1|2011 north group 4-2; 2023 group B 2-2; 2025 lost all six listed regular games and semifinal.\nKLK|Klek Knights|Klek|2006|2013|7|72|0|2006 unequipped league winner; 2011 north group 6-0, 209 for and 98 against; lost quarterfinal 7-20 to Panthers.\nKWB|Kragujevac Wild Boars|Kragujevac|2004|2025|20|106|1|Eleven historical titles; unbeaten 2017, 2018 and 2019 regular seasons; 2025 champion 27-12.\nKRC|Kraljevo Royal Crowns|Kraljevo|2006|2013|6|73|3|2011 south group 6-0, 311 for and 51 against; 2013 top group 2-5, 80 for and 207 against.\nKUH|Kula Hunters|Kula|2006|2006|1|45|0|2006 participant; no verified individual tackle results; provisional rating.\nMLF|Mladenovac Forestlanders|Mladenovac|2006|2014|4|58|-1|2011 south group 4-2, 142 for and 123 against; 2014 0-7, 78 for and 220 against.\nNIM|Niš Imperatori|Niš|2007|2016|8|65|1|2014 4-3 semifinalist, 141 for and 220 against; 2016 0-7, 20 for and 291 against.\nNIS|Niš Studs|Niš|2004|2006|2|47|0|Early unequipped competition participant; no verified individual tackle results; provisional rating.\nNKG|Novi Kneževac Grofovi|Novi Kneževac|2011|2011|1|60|1|2011 north group 3-3, 138 for and 114 against.\nNSD|Novi Sad Dukes|Novi Sad|2006|2017|12|94|1|2015 champions; four runner-up finishes; 2017 5-2, 234 for and 82 against.\nNWD|Novi Sad Wild Dogs|Novi Sad|2019|2023|4|64|-2|2019 4-3; 2022 2-4 and semifinalist; 2023 1-5, 17 for and 182 against.\nOST|Obrenovac Sky Thunders|Obrenovac|2006|2009|3|52|0|Historical participation only; no verified individual record in sampled sources; provisional rating.\nPAN|Pančevo Panthers|Pančevo|2004|2017|13|74|0|2011 central group 5-2 and semifinalist; 2016 3-4; 2017 1-6.\nPOO|Požarevac Outlaws|Požarevac|2006|2011|4|45|-1|2011 south group 0-6, 64 for and 214 against; includes awarded results as published.\nPOP|Požarevac Pastuvi|Požarevac|2021|2024|4|41|-3|2022 0-6, 54 for and 217 against; 2023 0-3; 2024 0-8 as listed (possible awarded scores).\nSAS|Šabac Sharks|Šabac|2006|2007|2|48|0|Early historical participant; no verified individual tackle results; provisional rating.\nSIR|Sirmium Legionaries|Sremska Mitrovica|2004|2018|12|65|-1|2016 2-5; 2017 2-5; 2018 1-6; long historical participation.\nSMB|Smederevo Bedemi|Smederevo|2006|2007|2|48|0|Early historical participant; no verified individual tackle results; provisional rating.\nSOC|Sombor Celtis|Sombor|2006|2017|5|49|-2|2011 central group 1-6, 70 for and 297 against; 2017 0-7, 33 for and 247 against.\nVRH|Vrbas Hunters|Vrbas|2006|2011|6|47|-2|2011 central group 0-7, 16 for and 238 against.\nVRL|Vršac Lavovi|Vršac|2007|2009|3|52|0|Historical participation only; no verified individual record in sampled sources; provisional rating.\nZEG|Zemun Gorštaci|Zemun|2011|2011|1|48|-1|2011 south group 2-4, 62 for and 169 against.'
+          # Extra team names used by historical sources and the uploaded helmets.
+          EXTRA = {'ELE':['Belgrade Električari','Beograd Elektricari','Beograd Electricians'], 'CMD':['Čačak Mad Dogs','Cacak Mad Dogs'], 'NIS':['Niš Steeds','Nis Stidsi','Niš Stidsi'], 'KIM':['Kikinda Mamutsi'], 'SIR':['Sremska Mitrovica Sirmium Legionaries','Sremska Mitrovica Legionaries'], 'VUK':['Beograd Vukovi','Belgrade Wolves'], 'BLD':['Beograd Blue Dragons','Zemun Blue Dragons'], 'KWB':['Kragujevac Divlji Veprovi'], 'POP':['Pozarevac Stallions'], 'POO':['Autlosi Požarevac'], 'SOC':['Sombor Celtisi','Sombor Celts'], 'ZEG':['Zemun Highlanders']}
+          EVIDENCE = {'BAN':[2021], 'BLD':[2017,2022,2025], 'VUK':[2013,2016,2019,2022,2024,2025], 'BGB':[2018], 'BUC':[2023], 'CAW':[2011], 'IND':[2018,2019], 'JBH':[2018,2022], 'JSC':[2011], 'KIM':[2011,2023,2025], 'KLK':[2006,2011], 'KWB':[2017,2018,2019,2025], 'KRC':[2011,2013], 'MLF':[2011,2014], 'NIM':[2014,2016], 'NKG':[2011], 'NSD':[2015,2017], 'NWD':[2019,2022,2023], 'PAN':[2011,2016,2017], 'POO':[2011], 'POP':[2022,2023,2024], 'SIR':[2016,2017,2018], 'SOC':[2011,2017], 'VRH':[2011], 'ZEG':[2011]}
+          PLACEHOLDERS = {'CMD','JCU','KUH','NIS'}
+          def season_url(y):
+              return 'https://sr.wikipedia.org/wiki/' + quote(('Суперлига' if y<2015 else 'Прва_лига')+'_Србије_у_америчком_фудбалу_'+str(y)+'.')
+          def read(p): return json.loads(Path(p).read_text(encoding='utf-8'))
+          def dump(p,d):
+              path=Path(p); path.parent.mkdir(parents=True,exist_ok=True)
+              path.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def plain(s):
+              return ''.join(c for c in unicodedata.normalize('NFKD',s.replace('đ','dj').replace('Đ','Dj')) if not unicodedata.combining(c))
+          def norm(s): return ' '.join(s.strip().lower().split())
+          def variants(s):
+              return {norm(v) for a in (s,plain(s)) for v in (a,a.replace(' ','_')) if v.strip()}
+
+          teams=[]
+          for line in DATA.splitlines():
+              code,name,city,first,last,n,overall,delta,note=line.split('|')
+              first,last,n,overall,delta=map(int,(first,last,n,overall,delta))
+              ident=f'{LEAGUE}_{code}'; key=f'{ident}_{last}'
+              logo_path=f'assets/logos/srb1/{code.lower()}.png'
+              logo=Path(logo_path)
+              if not logo.is_file() or logo.read_bytes()[:8]!=b'\x89PNG\r\n\x1a\n': raise SystemExit('Missing or invalid PNG: '+logo_path)
+              aliases=list(dict.fromkeys([name,code,ident,key,f'{name} {last}',f'{LEAGUE} {name}',f'{LEAGUE} {code}',*EXTRA.get(code,[])]))
+              stats=dict(passing_offense=overall+delta,rushing_offense=overall+delta,passing_defense=overall-delta,rushing_defense=overall-delta,special_teams=overall,discipline=overall)
+              assert all(10<=v<=200 for v in stats.values()) and sum(stats.values())==overall*6
+              refs=[SOURCE]+[season_url(y) for y in EVIDENCE.get(code,[])]
+              logo_status='placeholder' if code in PLACEHOLDERS else 'provisional' if code=='ELE' else 'provided'
+              teams.append(dict(id=ident,code=code,name=name,aliases=aliases,league=LEAGUE,country='Romania' if code=='BUC' else 'Serbia',city=city,season=last,conference='',division='Prva Liga',logo=BASE+logo_path,logo_source='User-provided image',logo_status=logo_status,emoji_name=f'srb1_{code.lower()}',emoji_id=None,playable=True,status='historical',default_ruleset='NCAA',rating_status='estimated',rating_version=VERSION,rating_basis='Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.',rating_source=SOURCE,historical_sources=refs,first_d1_season=first,last_d1_season=last,d1_appearances_reported=n,season_note=note,stats=stats,overall=overall))
+          assert len(teams)==34 and len({t['id'] for t in teams})==34
+          for rank,t in enumerate(sorted(teams,key=lambda t:(-t['overall'],t['name'])),1): t['league_rank']=rank
+
+          leagues=read('catalogs/leagues.json'); countries=read('catalogs/countries.json'); index=read('catalogs/team_index.json')
+          league=dict(id=LEAGUE,name='Prva Liga',aliases=['SRB1','Prva Liga','Prva Liga Srbije','Serbian D1','Serbian First League','Superliga Srbije'],category='national',gender='men',type='outdoor',file=TEAMFILE,status='historical')
+          leagues['leagues']=[v for v in leagues['leagues'] if v['id']!=LEAGUE]+[league]
+          country=next((v for v in countries['countries'] if v['id']=='SRB'),None)
+          if country is None:
+              country=dict(id='SRB',name='Serbia',aliases=['Srbija','Србија','RS','SRB'],continent='EU',emoji='🇷🇸',leagues=[])
+              countries['countries'].append(country)
+          if LEAGUE not in country['leagues']: country['leagues'].append(LEAGUE)
+
+          # Preserve other catalog entries and merge ambiguous aliases, including future D2/D3 duplicates.
+          oldkeys={k for k,t in index['teams'].items() if t.get('league')==LEAGUE}
+          for k in oldkeys: del index['teams'][k]
+          changed=set()
+          for alias,v in list(index['lookup'].items()):
+              keys=[k for k in v['keys'] if k not in oldkeys]
+              if keys!=v['keys']:
+                  if keys: index['lookup'][alias]['keys']=keys; changed.add(alias)
+                  else: del index['lookup'][alias]
+          for pos,t in enumerate(teams):
+              key=f"{t['id']}_{t['season']}"
+              assert key not in index['teams'],key
+              index['teams'][key]={k:t[k] for k in ('id','season','name','league','code')}
+              index['teams'][key].update(file=TEAMFILE,position=pos)
+              for alias in set().union(*(variants(a) for a in t['aliases'])):
+                  v=index['lookup'].setdefault(alias,{'keys':[]})
+                  if key not in v['keys']: v['keys'].append(key)
+                  changed.add(alias)
+          for alias in changed:
+              v=index['lookup'][alias]; keys=list(dict.fromkeys(v['keys']))
+              assert all(k in index['teams'] for k in keys),alias
+              v['keys']=keys; v['count']=len(keys)
+              v['choices']='\n'.join(f"{index['teams'][k]['name']} ({index['teams'][k]['league']}, {index['teams'][k]['season']}) — `!stats {k}`" for k in keys)
+          for t in teams:
+              key=f"{t['id']}_{t['season']}"; v=index['teams'][key]
+              assert teams[v['position']]['id']==t['id'] and key in index['lookup'][norm(key)]['keys']
+
+          catalog=dict(schema=1,league=LEAGUE,season=2025,historical_composite=True,rating_version=VERSION,rating_status='estimated',rating_method='Manually calibrated composite from sampled published standings and finals; no exhaustive match-by-match model. Individual last D1 year used as search key, not the season of the rating. No 2020 touch results used. Early unequipped clubs included as hypothetical tackle teams.',sources=[SOURCE],teams=teams)
+          dump(TEAMFILE,catalog); dump('catalogs/leagues.json',leagues); dump('catalogs/countries.json',countries); dump('catalogs/team_index.json',index)
+          summary='## Prva Liga: 34 historical teams\n\n| Team | Season key | Overall |\n|---|---:|---:|\n'+'\n'.join(f"| {t['name']} | {t['season']} | {t['overall']} |" for t in sorted(teams,key=lambda t:t['league_rank']))+'\n'
+          print(summary)
+          if os.environ.get('GITHUB_STEP_SUMMARY'): Path(os.environ['GITHUB_STEP_SUMMARY']).open('a',encoding='utf-8').write(summary)
+          PYTHON
+      - name: Commit catalog and index updates
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- teams/europe/srb1.json catalogs/leagues.json catalogs/countries.json catalogs/team_index.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add 34 historical Prva Liga teams and simulation ratings"
+            git push origin HEAD:main
+          fi
