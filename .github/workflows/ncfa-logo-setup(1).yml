@@ -1,0 +1,114 @@
+name: NCFA Logo Setup
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install dependencies
+        run: python3 -m pip install requests Pillow
+      - name: Download and validate all 14 official NCFA logos
+        run: |
+          python3 <<'PYTHON'
+          import hashlib, io, json, os, time
+          from pathlib import Path
+          import requests
+          from PIL import Image, ImageOps
+
+          SOURCES = {
+              "osu": "https://admin.collclubsports.com/Uploads/Image/4ea494d8-0b22-4e14-ab06-098ef475b1d9/9c10ac7d-6e2b-4def-bfd4-8339fe384f16/OSU%20Club%20Football%20LOGO.jpg",
+              "tol": "https://admin.collclubsports.com/Uploads/Image/4ea494d8-0b22-4e14-ab06-098ef475b1d9/376b8617-c3d9-4dd3-bcbe-33f3d8bcabfc/Team%20Logos%20%283%29.png",
+              "wsu": "https://admin.collclubsports.com/Uploads/Image/4ea494d8-0b22-4e14-ab06-098ef475b1d9/c99fcc3f-6124-40e5-84a0-7fb3b7693a58/0B258F1C-002B-4385-9E05-F8748344DA1D.png",
+              "pit": "https://admin.collclubsports.com/Uploads/Image/4ea494d8-0b22-4e14-ab06-098ef475b1d9/f11b5c7b-91e2-47d5-b843-4d94cd9fa69b/Primary_full-color_PCS_logo-pdf%20%281%29.png",
+              "msu": "https://admin.collclubsports.com/Uploads/Image/4ea494d8-0b22-4e14-ab06-098ef475b1d9/4d3e65f3-abff-4203-8036-dda428cd327e/michstate.JPG",
+              "oak": "https://admin.collclubsports.com/Uploads/Image/4ea494d8-0b22-4e14-ab06-098ef475b1d9/168a8f1c-9838-4703-b5ed-7c03802922a9/Oakland-University.jpg",
+              "luc": "https://admin.collclubsports.com/Uploads/Image/4ea494d8-0b22-4e14-ab06-098ef475b1d9/c49b0f8a-7124-402b-9eaf-617f5aa4c2e6/80011267_2740797662625909_1084454408739094528_n.jpg",
+              "uwm": "https://admin.collclubsports.com/Uploads/Image/4ea494d8-0b22-4e14-ab06-098ef475b1d9/f2f3f792-3952-43a2-984b-4988541a2be2/UWM%20Club%20Football%20Logo.jpeg",
+              "shu": "https://admin.collclubsports.com/Uploads/Image/4ea494d8-0b22-4e14-ab06-098ef475b1d9/97e87227-4920-4b88-9f35-0a6669067e23/Club%20Football%20Logo.jpg",
+              "clk": "https://admin.collclubsports.com/Uploads/Image/4ea494d8-0b22-4e14-ab06-098ef475b1d9/802c9022-9b3f-4cd8-ad9b-e07b74a2487f/Football_logo.jpg",
+              "uvm": "https://admin.collclubsports.com/Uploads/Image/4ea494d8-0b22-4e14-ab06-098ef475b1d9/5580c3ef-464f-457b-bc56-88095221aaa5/Untitled%20%2828%29.png",
+              "csu": "https://admin.collclubsports.com/Uploads/Image/4ea494d8-0b22-4e14-ab06-098ef475b1d9/8773aa84-4163-43b2-9625-8b7838b25bef/Coppin%20State.jpg",
+              "col": "https://admin.collclubsports.com/Uploads/Image/4ea494d8-0b22-4e14-ab06-098ef475b1d9/c0d40092-60da-4c7b-b6c1-42fc74612267/ColStateCougars.jpg",
+              "gmu": "https://admin.collclubsports.com/Uploads/Image/4ea494d8-0b22-4e14-ab06-098ef475b1d9/ebdf804e-832d-4af2-854b-2162a7283a8f/GMU%20LOGO.png"
+          }
+          assert len(SOURCES) == 14
+          report = Path('ncfa-logo-report')
+          report.mkdir(exist_ok=True)
+          staging = report / 'logos'
+          staging.mkdir(exist_ok=True)
+          results = []
+          seen = {}
+          for code, url in SOURCES.items():
+              row = {'code': code, 'url': url}
+              for attempt in range(3):
+                  try:
+                      with requests.get(url, timeout=(10,30), stream=True, headers={'User-Agent':'GridironNexus logo audit/1.0'}) as response:
+                          response.raise_for_status()
+                          raw = bytearray()
+                          for chunk in response.iter_content(65536):
+                              raw.extend(chunk)
+                              if len(raw) > 15_000_000:
+                                  raise ValueError('Image exceeds 15 MB')
+                      with Image.open(io.BytesIO(raw)) as img:
+                          img.verify()
+                      with Image.open(io.BytesIO(raw)) as img:
+                          img = ImageOps.exif_transpose(img).convert('RGBA')
+                          if min(img.size) < 32:
+                              raise ValueError('Image too small')
+                          img.thumbnail((1024,1024), Image.Resampling.LANCZOS)
+                          if img.getchannel('A').getextrema()[1] == 0:
+                              raise ValueError('Blank transparent image')
+                          digest = hashlib.sha256(str(img.size).encode()+img.tobytes()).hexdigest()
+                          if digest in seen:
+                              raise ValueError('Duplicate of '+seen[digest])
+                          img.save(staging / (code+'.png'),format='PNG', optimize=True)
+                          seen[digest] = code
+                          row.update(status='ok', size=list(img.size), transparent=img.getchannel('A').getextrema()[0]<255, sha256=digest)
+                          row.pop('error', None)
+                          break
+                  except Exception as e:
+                      row.update(status='failed', error=str(e))
+                      if attempt < 2: time.sleep(2*(attempt+1))
+              results.append(row)
+              print(code, row['status'], row.get('error',''), flush=True)
+          (report/'manifest.json').write_text(json.dumps(results,indent=2)+'\n')
+          count = sum(r['status']=='ok' for r in results)
+          summary = f'## NCFA logo download\n\nValidated: {count}/14\n\n' + '\n'.join(f"- {r['code']}: {r['status']} {r.get('error','')}" for r in results) + '\n'
+          print(summary)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write(summary)
+          if count != 14:
+              raise SystemExit('Not all logos validated; no repository logos replaced.')
+          dest = Path('assets/logos/ncfa')
+          dest.mkdir(parents=True, exist_ok=True)
+          for code in SOURCES:
+              (dest/(code+'.png')).write_bytes((staging/(code+'.png')).read_bytes())
+          PYTHON
+      - name: Upload validation report and PNGs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ncfa-logo-report
+          path: ncfa-logo-report/
+          if-no-files-found: warn
+      - name: Commit validated NCFA logos
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- assets/logos/ncfa
+          if ! git diff --cached --quiet; then
+            git commit -m "Install 14 official NCFA club football logos"
+            git push origin HEAD:main
+          fi
