@@ -1,0 +1,124 @@
+name: X1 Expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 -m pip install Pillow
+      - name: Register 12 X1 teams and ratings
+        run: |
+          python3 <<'PYTHON'
+          import json, unicodedata
+          from pathlib import Path
+          from PIL import Image
+          YEAR=2026
+          LEAGUE='X1'
+          FILE='teams/asia/x1.json'
+          RAW='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          SOURCE='https://xleague-nfa.jp/x1x2x3/x2x3_result/'
+          # Code, name, division, official W/L/T, played games (no forfeits), PF, PA, OVR
+          # Actual scores, not capped standings point differentials. Championship excluded from totals.
+          ROWS=[
+            ('NGC','tanQest Nagoya Cyclones','WEST',4,2,0,6,110,79,105),
+            ('TDR','Tainai DEERS','CENTRAL',6,1,0,7,236,71,104),
+            ('HFS','Hakata Next Fukuoka SUNS','WEST',4,2,0,5,167,59,102),
+            ('DEN','Dentsu Caterpillars','EAST',5,2,0,7,143,92,96),
+            ('ABE','As One Black Eagles','WEST',4,2,0,5,52,95,89),
+            ('CTC','Club TRIAX Chofu','CENTRAL',3,4,0,7,161,147,88),
+            ('POP','PentaOcean Pirates','CENTRAL',3,4,0,7,99,121,85),
+            ('SCB','Shinagawa CC Bullseyes','EAST',3,3,1,7,102,147,84),
+            ('MPE','Metropolitan Police Eagles','EAST',2,4,1,7,132,143,82),
+            ('IBT','Ichikawa Blue Thunders','EAST',3,4,0,7,108,172,80),
+            ('SBL','Saitama Bulls','CENTRAL',2,5,0,7,61,149,72),
+            ('TJS','TRIAXIS J-STARS','WEST',0,6,0,6,36,132,65),
+          ]
+          ALIASES={'NGC':['Nagoya Cyclones','Cyclones'],'TDR':['DEERS','Tainai'],'HFS':['Fukuoka SUNS','Hakata SUNS'],'DEN':['Dentsu','Caterpillars'],'ABE':['Black Eagles','As One'],'CTC':['TRIAX Chofu','Club TRIAX'],'POP':['Pirates','PentaOcean'],'SCB':['Shinagawa Bullseyes','Bullseyes'],'MPE':['Police Eagles','Keishicho Eagles'],'IBT':['Blue Thunders','Ichikawa'],'SBL':['Bulls','SAITAMA BULLS Football Club'],'TJS':['J-STARS','J Stars','TRIAXIS']}
+          NOTES={'NGC':'2026 X1 champion; defeated Tainai 32-30 after four tiebreak rounds on Dec 19.','TDR':'2026 X1 runner-up; East/Central regular-season leader.','HFS':'Suspended from championship participation; one forfeit excluded from scoring totals.','ABE':'One forfeit win excluded from scoring totals.','SBL':'Lost X1-X2 relegation game 0-7 on Dec 19; retained as a 2026 season snapshot.'}
+          ATTR=['passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline']
+          def read(p): return json.loads(Path(p).read_text())
+          def write(p,d):
+              p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          def unique(x): return list(dict.fromkeys(x))
+          def norms(s):
+              s=s.strip().lower(); plain=''.join(c for c in unicodedata.normalize('NFKD',s) if not unicodedata.combining(c))
+              return unique([v for x in (s,plain) for v in (x,x.replace(' ','_'),x.replace('_',' '))])
+          assert len(ROWS)==12 and len({r[0] for r in ROWS})==12
+          teams=[]
+          for rank,(code,name,div,w,l,t,n,pf,pa,ovr) in enumerate(ROWS,1):
+              logo=f'assets/logos/x1/{code.lower()}.png'
+              with Image.open(logo) as im:
+                  assert im.format=='PNG' and min(im.size)>=32,logo
+                  im.verify()
+              # Estimate offense vs defense from scoring pace; no independent passing/rushing or discipline data.
+              tilt=max(-7,min(7,round((pf/n+pa/n-40)/4)))
+              vals=[ovr+tilt,ovr+tilt,ovr-tilt,ovr-tilt,ovr,ovr]
+              assert sum(vals)==6*ovr and all(10<=v<=200 for v in vals)
+              ident=f'{LEAGUE}_{code}';key=f'{ident}_{YEAR}'
+              aliases=unique([name,code,ident,key,f'{name} {YEAR}',f'X1 {name}',f'X1 {code}']+ALIASES[code])
+              team=dict(id=ident,code=code,name=name,aliases=aliases,league=LEAGUE,country='Japan',season=YEAR,conference=div,division=div,logo=RAW+logo,logo_source='User-provided logo; GitHub PNG',emoji_name=f'x1_{code.lower()}',emoji_id=None,playable=True,status='active',default_ruleset='NCAA',rating_status='estimated',rating_version='X1_V1',rating_basis='2026 regular-season results and championship; provisional 65-105 global OVR, scoring-based offense/defense estimates; passing/rushing split and special teams/discipline not independently measured',rating_source=SOURCE,season_record={'wins':w,'losses':l,'ties':t},played_games=n,points_for=pf,points_against=pa,points_per_game=round(pf/n,2),points_allowed_per_game=round(pa/n,2),stats=dict(zip(ATTR,vals)),overall=ovr,league_rank=rank)
+              if code in NOTES: team['season_note']=NOTES[code]
+              teams.append(team)
+          teams.sort(key=lambda t:t['name'])
+          idx=read('catalogs/team_index.json');browse=read('catalogs/browse.json');leagues=read('catalogs/leagues.json');countries=read('catalogs/countries.json');rules=read('catalogs/rulesets.json');cb=read('catalogs/country_browse.json')
+          old={k:v for k,v in idx['teams'].items() if v.get('league')!=LEAGUE}
+          idx['teams']=dict(old)
+          for k,v in list(idx['lookup'].items()):
+              keep=[x for x in v['keys'] if not x.startswith(LEAGUE+'_')]
+              if keep==v['keys']: continue
+              if not keep: del idx['lookup'][k]
+              else:
+                  v['keys']=keep;v['count']=len(keep);v['choices']='\n'.join(f"{idx['teams'][x]['name']} ({idx['teams'][x]['league']}, {idx['teams'][x]['season']}) — `!stats {x}`" for x in keep)
+          for pos,t in enumerate(teams):
+              key=f"{t['id']}_{YEAR}"
+              idx['teams'][key]={k:t[k] for k in ['id','season','name','league','code']}|{'file':FILE,'position':pos}
+              for a in unique([x for s in t['aliases'] for x in norms(s)]):
+                  v=idx['lookup'].setdefault(a,{'count':0,'keys':[],'choices':''})
+                  if key not in v['keys']:
+                      v['keys'].append(key);v['count']=len(v['keys']);v['choices']=(v['choices']+'\n' if v['choices'] else '')+f"{t['name']} ({LEAGUE}, {YEAR}) — `!stats {key}`"
+          assert all(idx['teams'][k]==v for k,v in old.items())
+          for t in teams:
+              key=f"{t['id']}_{YEAR}";assert idx['lookup'][key.lower()]['keys']==[key]
+          pa=browse['pages'];al=browse['aliases']
+          def page(key,title,body,aliases):
+              pa[key]={'title':title,'body':body}
+              for a in aliases:
+                  for n in norms(a):
+                      assert n not in al or al[n]==key,(n,al.get(n))
+                      al[n]=key
+          def listing(ts): return '\n'.join(f"🇯🇵 `{t['id']}_{YEAR}` — {t['name']} ({t['overall']} OVR)" for t in sorted(ts,key=lambda x:-x['overall']))
+          page('X1','🇯🇵 X1 League','**2026 — 12 Playable Teams**\n\n'+listing(teams)+'\n\n`!leagues X1 East` • `!leagues X1 Central` • `!leagues X1 West`',['x1','x league 1','x-league 1','x1 all'])
+          for div in ('EAST','CENTRAL','WEST'):
+              page('X1_'+div,'🇯🇵 X1 — '+div.title(),listing([t for t in teams if t['division']==div]),['x1 '+div.lower()])
+          leagues['leagues']=[x for x in leagues['leagues'] if x['id']!=LEAGUE]+[{'id':LEAGUE,'name':'X1 League','aliases':['X1','X League 1'],'category':'national','gender':'men','type':'outdoor','file':FILE}]
+          jpn=next(c for c in countries['countries'] if c['id']=='JPN' or c['name']=='Japan');jpn['leagues']=unique(jpn['leagues']+[LEAGUE])
+          rules.setdefault('league_defaults',{})[LEAGUE]='NCAA'
+          # Keep the country browser in sync, without replacing any other country.
+          jp=cb['pages'].setdefault('JPN',{'title':'🇯🇵 Japan Football','body':'**MEN’S FOOTBALL**\n\n**Outdoor Football**\n`XPREMIER` — X Premier'})
+          if '`XPREMIER`' not in jp['body']: jp['body']+='\n`XPREMIER` — X Premier'
+          if '`X1`' not in jp['body']: jp['body']+='\n`X1` — X1 League'
+          import re
+          jp['body']=re.sub(r'\*\*Total Registered Leagues: \d+\*\*',f"**Total Registered Leagues: {len(jpn['leagues'])}**",jp['body'])
+          for a in ('japan','jp','jpn'): cb['aliases'].setdefault(a,'JPN')
+          write(FILE,{'schema':1,'league':LEAGUE,'season':YEAR,'rating_version':'X1_V1','teams':teams})
+          for p,d in [('team_index',idx),('browse',browse),('leagues',leagues),('countries',countries),('rulesets',rules),('country_browse',cb)]: write(f'catalogs/{p}.json',d)
+          print('Registered 12 X1 teams; logos verified; NCAA default ruleset.')
+          for t in sorted(teams,key=lambda x:-x['overall']): print(t['id'],t['overall'],t['stats'])
+          PYTHON
+      - name: Commit X1 catalog and lookup updates
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- teams/asia/x1.json catalogs/team_index.json catalogs/browse.json catalogs/leagues.json catalogs/countries.json catalogs/rulesets.json catalogs/country_browse.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Register 12 X1 football teams"
+            git push origin HEAD:main
+          fi
