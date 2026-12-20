@@ -1,0 +1,111 @@
+name: X Premier Logo Setup
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install dependencies
+        run: python3 -m pip install requests Pillow
+      - name: Download and validate all 11 X Premier team logos
+        run: |
+          python3 <<'PYTHON'
+          import hashlib, io, json, os, time
+          from pathlib import Path
+          import requests
+          from PIL import Image, ImageOps
+
+          SOURCES = {
+              "pan": "https://media.xleague.digital/team/01KMAJQVB4NAJS1F1Z9T0PSV0X/common/%E3%82%A4%E3%83%B3%E3%83%91%E3%83%AB%E3%82%B9%E3%83%AD%E3%82%B4-e69229cf5b8dfd07.jpg",
+              "obi": "https://media.xleague.digital/team/01KMM056GZT3FJKZD0PJVHCANW/common/logo-b16dc1c86ecef399.png",
+              "fuj": "https://media.xleague.digital/team/01KMAJS2Y66JRD5HT2ZHJREBD2/common/fujitsu_logo%20%281%29-7340ef5c14cd811d.png",
+              "tgc": "https://media.xleague.digital/team/01KMDEBM1VJRPEXVQ9DXK2GKCH/common/creators-cf8e7483757a9dfb.jpg",
+              "sek": "https://media.xleague.digital/team/01KMAK8XV9VD5BGBSBHD79W54B/common/sekisui_challengers_1_1_color_v-8427c0f3e2be637a.png",
+              "nsr": "https://media.xleague.digital/team/01KMAJT3B3VWZ1KTY4ESXNGQ1S/common/%28NAVY%29nojima_Sagamihara_Rise_logo-d0fa08ac6f20a97b.png",
+              "ekf": "https://media.xleague.digital/team/01KMAK9STDZ4H1WYNT3J1AQY40/common/erekomu%20shen%20hufainizulogo%20%282%29-ced13e17a134e1fb.png",
+              "ibm": "https://media.xleague.digital/team/01KMAJTZNRSEDTTNFHFQZFRX1F/common/IBM_logo%20%282%29%20%281%29-8727c9fa0d79b783.png",
+              "min": "https://media.xleague.digital/team/01KMBSZPM2R9C7ZSQK4AFBTFQ3/common/M_3-5f5a9a2af993abac.png",
+              "aml": "https://media.xleague.digital/team/01KMCWSQJEGEXK7HYKM70Z41GW/common/lions_face-499857caf4797719.png",
+              "obs": "https://media.xleague.digital/team/01KMGDPQ5C07ZRCRP9MY0RJ5WM/common/hel-silverstar2024%20%282%29-a00d84e5137adc90.png"
+          }
+          assert len(SOURCES) == 11
+          report = Path('xpremier-logo-report')
+          report.mkdir(exist_ok=True)
+          staging = report / 'logos'
+          staging.mkdir(exist_ok=True)
+          results = []
+          seen = {}
+          for code, url in SOURCES.items():
+              row = {'code': code, 'url': url}
+              for attempt in range(3):
+                  try:
+                      with requests.get(url, timeout=(10,30), stream=True, headers={'User-Agent':'GridironNexus logo audit/1.0'}) as response:
+                          response.raise_for_status()
+                          raw = bytearray()
+                          for chunk in response.iter_content(65536):
+                              raw.extend(chunk)
+                              if len(raw) > 15_000_000:
+                                  raise ValueError('Image exceeds 15 MB')
+                      with Image.open(io.BytesIO(raw)) as img:
+                          img.verify()
+                      with Image.open(io.BytesIO(raw)) as img:
+                          img = ImageOps.exif_transpose(img).convert('RGBA')
+                          if min(img.size) < 32:
+                              raise ValueError('Image too small')
+                          img.thumbnail((1024,1024), Image.Resampling.LANCZOS)
+                          if img.getchannel('A').getextrema()[1] == 0:
+                              raise ValueError('Blank transparent image')
+                          digest = hashlib.sha256(str(img.size).encode()+img.tobytes()).hexdigest()
+                          if digest in seen:
+                              raise ValueError('Duplicate of '+seen[digest])
+                          img.save(staging / (code+'.png'),format='PNG', optimize=True)
+                          seen[digest] = code
+                          row.update(status='ok', size=list(img.size), transparent=img.getchannel('A').getextrema()[0]<255, sha256=digest)
+                          row.pop('error', None)
+                          break
+                  except Exception as e:
+                      row.update(status='failed', error=str(e))
+                      if attempt < 2: time.sleep(2*(attempt+1))
+              results.append(row)
+              print(code, row['status'], row.get('error',''), flush=True)
+          (report/'manifest.json').write_text(json.dumps(results,indent=2)+'\n')
+          count = sum(r['status']=='ok' for r in results)
+          summary = f'## X Premier logo download\n\nValidated: {count}/11\n\n' + '\n'.join(f"- {r['code']}: {r['status']} {r.get('error','')}" for r in results) + '\n'
+          print(summary)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write(summary)
+          if count != 11:
+              raise SystemExit('Not all logos validated; no repository logos replaced.')
+          dest = Path('assets/logos/xpremier')
+          dest.mkdir(parents=True, exist_ok=True)
+          for code in SOURCES:
+              (dest/(code+'.png')).write_bytes((staging/(code+'.png')).read_bytes())
+          PYTHON
+      - name: Upload validation report and PNGs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xpremier-logo-report
+          path: xpremier-logo-report/
+          if-no-files-found: warn
+      - name: Commit validated X Premier logos
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- assets/logos/xpremier
+          if ! git diff --cached --quiet; then
+            git commit -m "Install 11 X Premier football logos"
+            git push origin HEAD:main
+          fi
