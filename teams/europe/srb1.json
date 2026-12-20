@@ -3,9 +3,9 @@
   "league": "SRB1",
   "season": 2025,
   "historical_composite": true,
-  "rating_version": "SRB1_HIST_V1",
+  "rating_version": "SRB1_HIST_V2",
   "rating_status": "estimated",
-  "rating_method": "Manually calibrated composite from sampled published standings and finals; no exhaustive match-by-match model. Individual last D1 year used as search key, not the season of the rating. No 2020 touch results used. Early unequipped clubs included as hypothetical tackle teams.",
+  "rating_method": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model. Historical seasons and source records unchanged.",
   "sources": [
     "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83"
   ],
@@ -38,8 +38,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -50,15 +50,15 @@
       "d1_appearances_reported": 2,
       "season_note": "2021 runner-up; regular season 5-1, 201 points for, 122 against.",
       "stats": {
-        "passing_offense": 84,
-        "rushing_offense": 84,
-        "passing_defense": 82,
-        "rushing_defense": 82,
-        "special_teams": 83,
-        "discipline": 83
+        "passing_offense": 71,
+        "rushing_offense": 71,
+        "passing_defense": 69,
+        "rushing_defense": 69,
+        "special_teams": 70,
+        "discipline": 70
       },
-      "overall": 83,
-      "league_rank": 6
+      "overall": 70,
+      "league_rank": 5
     },
     {
       "id": "SRB1_BLD",
@@ -90,8 +90,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -104,14 +104,14 @@
       "d1_appearances_reported": 17,
       "season_note": "Two historical finals; 2025 runner-up, defeated Vukovi 63-26 in semifinal; lost final 12-27.",
       "stats": {
-        "passing_offense": 90,
-        "rushing_offense": 90,
-        "passing_defense": 86,
-        "rushing_defense": 86,
-        "special_teams": 88,
-        "discipline": 88
+        "passing_offense": 73,
+        "rushing_offense": 73,
+        "passing_defense": 69,
+        "rushing_defense": 69,
+        "special_teams": 71,
+        "discipline": 71
       },
-      "overall": 88,
+      "overall": 71,
       "league_rank": 4
     },
     {
@@ -145,8 +145,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83"
@@ -156,15 +156,15 @@
       "d1_appearances_reported": 1,
       "season_note": "2006 participant; no verified individual tackle results; provisional rating.",
       "stats": {
-        "passing_offense": 46,
-        "rushing_offense": 46,
-        "passing_defense": 46,
-        "rushing_defense": 46,
-        "special_teams": 46,
-        "discipline": 46
+        "passing_offense": 39,
+        "rushing_offense": 39,
+        "passing_defense": 39,
+        "rushing_defense": 39,
+        "special_teams": 39,
+        "discipline": 39
       },
-      "overall": 46,
-      "league_rank": 30
+      "overall": 39,
+      "league_rank": 28
     },
     {
       "id": "SRB1_VUK",
@@ -196,8 +196,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -213,14 +213,14 @@
       "d1_appearances_reported": 20,
       "season_note": "Ten historical titles including 2024; 2025 decline is not treated as entire club history.",
       "stats": {
-        "passing_offense": 105,
-        "rushing_offense": 105,
-        "passing_defense": 101,
-        "rushing_defense": 101,
-        "special_teams": 103,
-        "discipline": 103
+        "passing_offense": 86,
+        "rushing_offense": 86,
+        "passing_defense": 82,
+        "rushing_defense": 82,
+        "special_teams": 84,
+        "discipline": 84
       },
-      "overall": 103,
+      "overall": 84,
       "league_rank": 2
     },
     {
@@ -251,8 +251,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -263,14 +263,14 @@
       "d1_appearances_reported": 1,
       "season_note": "2018 regular season 1-6, 64 points for and 259 against; beat Klek 28-21 in relegation playoff.",
       "stats": {
-        "passing_offense": 47,
-        "rushing_offense": 47,
-        "passing_defense": 51,
-        "rushing_defense": 51,
-        "special_teams": 49,
-        "discipline": 49
+        "passing_offense": 39,
+        "rushing_offense": 39,
+        "passing_defense": 43,
+        "rushing_defense": 43,
+        "special_teams": 41,
+        "discipline": 41
       },
-      "overall": 49,
+      "overall": 41,
       "league_rank": 22
     },
     {
@@ -301,8 +301,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -313,15 +313,15 @@
       "d1_appearances_reported": 1,
       "season_note": "2023 group B 3-0, 168 points for and 66 against; beat Wild Dogs 62-6, lost semifinal to Wild Boars 28-55.",
       "stats": {
-        "passing_offense": 88,
-        "rushing_offense": 88,
-        "passing_defense": 80,
-        "rushing_defense": 80,
-        "special_teams": 84,
-        "discipline": 84
+        "passing_offense": 72,
+        "rushing_offense": 72,
+        "passing_defense": 64,
+        "rushing_defense": 64,
+        "special_teams": 68,
+        "discipline": 68
       },
-      "overall": 84,
-      "league_rank": 5
+      "overall": 68,
+      "league_rank": 6
     },
     {
       "id": "SRB1_CAW",
@@ -351,8 +351,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -363,14 +363,14 @@
       "d1_appearances_reported": 5,
       "season_note": "2010 runner-up; 2011 central group 3-4, 201 for and 164 against, reached semifinal.",
       "stats": {
-        "passing_offense": 80,
-        "rushing_offense": 80,
-        "passing_defense": 76,
-        "rushing_defense": 76,
-        "special_teams": 78,
-        "discipline": 78
+        "passing_offense": 69,
+        "rushing_offense": 69,
+        "passing_defense": 65,
+        "rushing_defense": 65,
+        "special_teams": 67,
+        "discipline": 67
       },
-      "overall": 78,
+      "overall": 67,
       "league_rank": 7
     },
     {
@@ -403,8 +403,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83"
@@ -414,15 +414,15 @@
       "d1_appearances_reported": 1,
       "season_note": "Listed 2011 participant; no verified individual record; provisional rating.",
       "stats": {
-        "passing_offense": 45,
-        "rushing_offense": 45,
-        "passing_defense": 45,
-        "rushing_defense": 45,
-        "special_teams": 45,
-        "discipline": 45
+        "passing_offense": 38,
+        "rushing_offense": 38,
+        "passing_defense": 38,
+        "rushing_defense": 38,
+        "special_teams": 38,
+        "discipline": 38
       },
-      "overall": 45,
-      "league_rank": 33
+      "overall": 38,
+      "league_rank": 31
     },
     {
       "id": "SRB1_IND",
@@ -452,8 +452,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -465,14 +465,14 @@
       "d1_appearances_reported": 11,
       "season_note": "2018 regular season 5-2, 237 for and 77 against; 2019 0-7; composite rather than last-season rating.",
       "stats": {
-        "passing_offense": 76,
-        "rushing_offense": 76,
-        "passing_defense": 78,
-        "rushing_defense": 78,
-        "special_teams": 77,
-        "discipline": 77
+        "passing_offense": 64,
+        "rushing_offense": 64,
+        "passing_defense": 66,
+        "rushing_defense": 66,
+        "special_teams": 65,
+        "discipline": 65
       },
-      "overall": 77,
+      "overall": 65,
       "league_rank": 8
     },
     {
@@ -503,8 +503,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -516,14 +516,14 @@
       "d1_appearances_reported": 4,
       "season_note": "2018 regular season 4-3, 228 for and 193 against; 2022 1-5. 2020 touch competition excluded.",
       "stats": {
-        "passing_offense": 69,
-        "rushing_offense": 69,
-        "passing_defense": 67,
-        "rushing_defense": 67,
-        "special_teams": 68,
-        "discipline": 68
+        "passing_offense": 58,
+        "rushing_offense": 58,
+        "passing_defense": 56,
+        "rushing_defense": 56,
+        "special_teams": 57,
+        "discipline": 57
       },
-      "overall": 68,
+      "overall": 57,
       "league_rank": 12
     },
     {
@@ -554,8 +554,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83"
@@ -565,14 +565,14 @@
       "d1_appearances_reported": 2,
       "season_note": "Early historical participant; no verified individual tackle results; provisional rating.",
       "stats": {
-        "passing_offense": 48,
-        "rushing_offense": 48,
-        "passing_defense": 48,
-        "rushing_defense": 48,
-        "special_teams": 48,
-        "discipline": 48
+        "passing_offense": 40,
+        "rushing_offense": 40,
+        "passing_defense": 40,
+        "rushing_defense": 40,
+        "special_teams": 40,
+        "discipline": 40
       },
-      "overall": 48,
+      "overall": 40,
       "league_rank": 24
     },
     {
@@ -603,8 +603,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -615,14 +615,14 @@
       "d1_appearances_reported": 3,
       "season_note": "2011 south group 4-2, 215 for and 177 against; lost playoff qualifier to Klek 6-49.",
       "stats": {
-        "passing_offense": 64,
-        "rushing_offense": 64,
-        "passing_defense": 58,
-        "rushing_defense": 58,
-        "special_teams": 61,
-        "discipline": 61
+        "passing_offense": 54,
+        "rushing_offense": 54,
+        "passing_defense": 48,
+        "rushing_defense": 48,
+        "special_teams": 51,
+        "discipline": 51
       },
-      "overall": 61,
+      "overall": 51,
       "league_rank": 16
     },
     {
@@ -654,8 +654,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -668,14 +668,14 @@
       "d1_appearances_reported": 6,
       "season_note": "2011 north group 4-2; 2023 group B 2-2; 2025 lost all six listed regular games and semifinal.",
       "stats": {
-        "passing_offense": 59,
-        "rushing_offense": 59,
-        "passing_defense": 61,
-        "rushing_defense": 61,
-        "special_teams": 60,
-        "discipline": 60
+        "passing_offense": 49,
+        "rushing_offense": 49,
+        "passing_defense": 51,
+        "rushing_defense": 51,
+        "special_teams": 50,
+        "discipline": 50
       },
-      "overall": 60,
+      "overall": 50,
       "league_rank": 17
     },
     {
@@ -706,8 +706,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -719,14 +719,14 @@
       "d1_appearances_reported": 7,
       "season_note": "2006 unequipped league winner; 2011 north group 6-0, 209 for and 98 against; lost quarterfinal 7-20 to Panthers.",
       "stats": {
-        "passing_offense": 72,
-        "rushing_offense": 72,
-        "passing_defense": 72,
-        "rushing_defense": 72,
-        "special_teams": 72,
-        "discipline": 72
+        "passing_offense": 60,
+        "rushing_offense": 60,
+        "passing_defense": 60,
+        "rushing_defense": 60,
+        "special_teams": 60,
+        "discipline": 60
       },
-      "overall": 72,
+      "overall": 60,
       "league_rank": 11
     },
     {
@@ -758,8 +758,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -773,14 +773,14 @@
       "d1_appearances_reported": 20,
       "season_note": "Eleven historical titles; unbeaten 2017, 2018 and 2019 regular seasons; 2025 champion 27-12.",
       "stats": {
-        "passing_offense": 107,
-        "rushing_offense": 107,
-        "passing_defense": 105,
-        "rushing_defense": 105,
-        "special_teams": 106,
-        "discipline": 106
+        "passing_offense": 87,
+        "rushing_offense": 87,
+        "passing_defense": 85,
+        "rushing_defense": 85,
+        "special_teams": 86,
+        "discipline": 86
       },
-      "overall": 106,
+      "overall": 86,
       "league_rank": 1
     },
     {
@@ -811,8 +811,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -824,14 +824,14 @@
       "d1_appearances_reported": 6,
       "season_note": "2011 south group 6-0, 311 for and 51 against; 2013 top group 2-5, 80 for and 207 against.",
       "stats": {
-        "passing_offense": 76,
-        "rushing_offense": 76,
-        "passing_defense": 70,
-        "rushing_defense": 70,
-        "special_teams": 73,
-        "discipline": 73
+        "passing_offense": 66,
+        "rushing_offense": 66,
+        "passing_defense": 60,
+        "rushing_defense": 60,
+        "special_teams": 63,
+        "discipline": 63
       },
-      "overall": 73,
+      "overall": 63,
       "league_rank": 10
     },
     {
@@ -862,8 +862,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83"
@@ -873,15 +873,15 @@
       "d1_appearances_reported": 1,
       "season_note": "2006 participant; no verified individual tackle results; provisional rating.",
       "stats": {
-        "passing_offense": 45,
-        "rushing_offense": 45,
-        "passing_defense": 45,
-        "rushing_defense": 45,
-        "special_teams": 45,
-        "discipline": 45
+        "passing_offense": 38,
+        "rushing_offense": 38,
+        "passing_defense": 38,
+        "rushing_defense": 38,
+        "special_teams": 38,
+        "discipline": 38
       },
-      "overall": 45,
-      "league_rank": 31
+      "overall": 38,
+      "league_rank": 32
     },
     {
       "id": "SRB1_MLF",
@@ -911,8 +911,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -924,14 +924,14 @@
       "d1_appearances_reported": 4,
       "season_note": "2011 south group 4-2, 142 for and 123 against; 2014 0-7, 78 for and 220 against.",
       "stats": {
-        "passing_offense": 57,
-        "rushing_offense": 57,
-        "passing_defense": 59,
-        "rushing_defense": 59,
-        "special_teams": 58,
-        "discipline": 58
+        "passing_offense": 48,
+        "rushing_offense": 48,
+        "passing_defense": 50,
+        "rushing_defense": 50,
+        "special_teams": 49,
+        "discipline": 49
       },
-      "overall": 58,
+      "overall": 49,
       "league_rank": 19
     },
     {
@@ -962,8 +962,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -975,14 +975,14 @@
       "d1_appearances_reported": 8,
       "season_note": "2014 4-3 semifinalist, 141 for and 220 against; 2016 0-7, 20 for and 291 against.",
       "stats": {
-        "passing_offense": 66,
-        "rushing_offense": 66,
-        "passing_defense": 64,
-        "rushing_defense": 64,
-        "special_teams": 65,
-        "discipline": 65
+        "passing_offense": 56,
+        "rushing_offense": 56,
+        "passing_defense": 54,
+        "rushing_defense": 54,
+        "special_teams": 55,
+        "discipline": 55
       },
-      "overall": 65,
+      "overall": 55,
       "league_rank": 13
     },
     {
@@ -1016,8 +1016,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83"
@@ -1027,15 +1027,15 @@
       "d1_appearances_reported": 2,
       "season_note": "Early unequipped competition participant; no verified individual tackle results; provisional rating.",
       "stats": {
-        "passing_offense": 47,
-        "rushing_offense": 47,
-        "passing_defense": 47,
-        "rushing_defense": 47,
-        "special_teams": 47,
-        "discipline": 47
+        "passing_offense": 39,
+        "rushing_offense": 39,
+        "passing_defense": 39,
+        "rushing_defense": 39,
+        "special_teams": 39,
+        "discipline": 39
       },
-      "overall": 47,
-      "league_rank": 28
+      "overall": 39,
+      "league_rank": 29
     },
     {
       "id": "SRB1_NKG",
@@ -1065,8 +1065,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -1077,14 +1077,14 @@
       "d1_appearances_reported": 1,
       "season_note": "2011 north group 3-3, 138 for and 114 against.",
       "stats": {
-        "passing_offense": 61,
-        "rushing_offense": 61,
-        "passing_defense": 59,
-        "rushing_defense": 59,
-        "special_teams": 60,
-        "discipline": 60
+        "passing_offense": 51,
+        "rushing_offense": 51,
+        "passing_defense": 49,
+        "rushing_defense": 49,
+        "special_teams": 50,
+        "discipline": 50
       },
-      "overall": 60,
+      "overall": 50,
       "league_rank": 18
     },
     {
@@ -1115,8 +1115,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -1128,14 +1128,14 @@
       "d1_appearances_reported": 12,
       "season_note": "2015 champions; four runner-up finishes; 2017 5-2, 234 for and 82 against.",
       "stats": {
-        "passing_offense": 95,
-        "rushing_offense": 95,
-        "passing_defense": 93,
-        "rushing_defense": 93,
-        "special_teams": 94,
-        "discipline": 94
+        "passing_offense": 78,
+        "rushing_offense": 78,
+        "passing_defense": 76,
+        "rushing_defense": 76,
+        "special_teams": 77,
+        "discipline": 77
       },
-      "overall": 94,
+      "overall": 77,
       "league_rank": 3
     },
     {
@@ -1166,8 +1166,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -1180,14 +1180,14 @@
       "d1_appearances_reported": 4,
       "season_note": "2019 4-3; 2022 2-4 and semifinalist; 2023 1-5, 17 for and 182 against.",
       "stats": {
-        "passing_offense": 62,
-        "rushing_offense": 62,
-        "passing_defense": 66,
-        "rushing_defense": 66,
-        "special_teams": 64,
-        "discipline": 64
+        "passing_offense": 52,
+        "rushing_offense": 52,
+        "passing_defense": 56,
+        "rushing_defense": 56,
+        "special_teams": 54,
+        "discipline": 54
       },
-      "overall": 64,
+      "overall": 54,
       "league_rank": 15
     },
     {
@@ -1218,8 +1218,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83"
@@ -1229,14 +1229,14 @@
       "d1_appearances_reported": 3,
       "season_note": "Historical participation only; no verified individual record in sampled sources; provisional rating.",
       "stats": {
-        "passing_offense": 52,
-        "rushing_offense": 52,
-        "passing_defense": 52,
-        "rushing_defense": 52,
-        "special_teams": 52,
-        "discipline": 52
+        "passing_offense": 44,
+        "rushing_offense": 44,
+        "passing_defense": 44,
+        "rushing_defense": 44,
+        "special_teams": 44,
+        "discipline": 44
       },
-      "overall": 52,
+      "overall": 44,
       "league_rank": 20
     },
     {
@@ -1267,8 +1267,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -1281,14 +1281,14 @@
       "d1_appearances_reported": 13,
       "season_note": "2011 central group 5-2 and semifinalist; 2016 3-4; 2017 1-6.",
       "stats": {
-        "passing_offense": 74,
-        "rushing_offense": 74,
-        "passing_defense": 74,
-        "rushing_defense": 74,
-        "special_teams": 74,
-        "discipline": 74
+        "passing_offense": 64,
+        "rushing_offense": 64,
+        "passing_defense": 64,
+        "rushing_defense": 64,
+        "special_teams": 64,
+        "discipline": 64
       },
-      "overall": 74,
+      "overall": 64,
       "league_rank": 9
     },
     {
@@ -1320,8 +1320,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -1332,15 +1332,15 @@
       "d1_appearances_reported": 4,
       "season_note": "2011 south group 0-6, 64 for and 214 against; includes awarded results as published.",
       "stats": {
-        "passing_offense": 44,
-        "rushing_offense": 44,
-        "passing_defense": 46,
-        "rushing_defense": 46,
-        "special_teams": 45,
-        "discipline": 45
+        "passing_offense": 37,
+        "rushing_offense": 37,
+        "passing_defense": 39,
+        "rushing_defense": 39,
+        "special_teams": 38,
+        "discipline": 38
       },
-      "overall": 45,
-      "league_rank": 32
+      "overall": 38,
+      "league_rank": 33
     },
     {
       "id": "SRB1_POP",
@@ -1371,8 +1371,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -1385,14 +1385,14 @@
       "d1_appearances_reported": 4,
       "season_note": "2022 0-6, 54 for and 217 against; 2023 0-3; 2024 0-8 as listed (possible awarded scores).",
       "stats": {
-        "passing_offense": 38,
-        "rushing_offense": 38,
-        "passing_defense": 44,
-        "rushing_defense": 44,
-        "special_teams": 41,
-        "discipline": 41
+        "passing_offense": 31,
+        "rushing_offense": 31,
+        "passing_defense": 37,
+        "rushing_defense": 37,
+        "special_teams": 34,
+        "discipline": 34
       },
-      "overall": 41,
+      "overall": 34,
       "league_rank": 34
     },
     {
@@ -1423,8 +1423,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83"
@@ -1434,15 +1434,15 @@
       "d1_appearances_reported": 2,
       "season_note": "Early historical participant; no verified individual tackle results; provisional rating.",
       "stats": {
-        "passing_offense": 48,
-        "rushing_offense": 48,
-        "passing_defense": 48,
-        "rushing_defense": 48,
-        "special_teams": 48,
-        "discipline": 48
+        "passing_offense": 40,
+        "rushing_offense": 40,
+        "passing_defense": 40,
+        "rushing_defense": 40,
+        "special_teams": 40,
+        "discipline": 40
       },
-      "overall": 48,
-      "league_rank": 27
+      "overall": 40,
+      "league_rank": 25
     },
     {
       "id": "SRB1_SIR",
@@ -1474,8 +1474,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -1488,14 +1488,14 @@
       "d1_appearances_reported": 12,
       "season_note": "2016 2-5; 2017 2-5; 2018 1-6; long historical participation.",
       "stats": {
-        "passing_offense": 64,
-        "rushing_offense": 64,
-        "passing_defense": 66,
-        "rushing_defense": 66,
-        "special_teams": 65,
-        "discipline": 65
+        "passing_offense": 54,
+        "rushing_offense": 54,
+        "passing_defense": 56,
+        "rushing_defense": 56,
+        "special_teams": 55,
+        "discipline": 55
       },
-      "overall": 65,
+      "overall": 55,
       "league_rank": 14
     },
     {
@@ -1526,8 +1526,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83"
@@ -1537,15 +1537,15 @@
       "d1_appearances_reported": 2,
       "season_note": "Early historical participant; no verified individual tackle results; provisional rating.",
       "stats": {
-        "passing_offense": 48,
-        "rushing_offense": 48,
-        "passing_defense": 48,
-        "rushing_defense": 48,
-        "special_teams": 48,
-        "discipline": 48
+        "passing_offense": 40,
+        "rushing_offense": 40,
+        "passing_defense": 40,
+        "rushing_defense": 40,
+        "special_teams": 40,
+        "discipline": 40
       },
-      "overall": 48,
-      "league_rank": 25
+      "overall": 40,
+      "league_rank": 26
     },
     {
       "id": "SRB1_SOC",
@@ -1577,8 +1577,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -1590,14 +1590,14 @@
       "d1_appearances_reported": 5,
       "season_note": "2011 central group 1-6, 70 for and 297 against; 2017 0-7, 33 for and 247 against.",
       "stats": {
-        "passing_offense": 47,
-        "rushing_offense": 47,
-        "passing_defense": 51,
-        "rushing_defense": 51,
-        "special_teams": 49,
-        "discipline": 49
+        "passing_offense": 39,
+        "rushing_offense": 39,
+        "passing_defense": 43,
+        "rushing_defense": 43,
+        "special_teams": 41,
+        "discipline": 41
       },
-      "overall": 49,
+      "overall": 41,
       "league_rank": 23
     },
     {
@@ -1628,8 +1628,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -1640,15 +1640,15 @@
       "d1_appearances_reported": 6,
       "season_note": "2011 central group 0-7, 16 for and 238 against.",
       "stats": {
-        "passing_offense": 45,
-        "rushing_offense": 45,
-        "passing_defense": 49,
-        "rushing_defense": 49,
-        "special_teams": 47,
-        "discipline": 47
+        "passing_offense": 37,
+        "rushing_offense": 37,
+        "passing_defense": 41,
+        "rushing_defense": 41,
+        "special_teams": 39,
+        "discipline": 39
       },
-      "overall": 47,
-      "league_rank": 29
+      "overall": 39,
+      "league_rank": 30
     },
     {
       "id": "SRB1_VRL",
@@ -1678,8 +1678,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83"
@@ -1689,14 +1689,14 @@
       "d1_appearances_reported": 3,
       "season_note": "Historical participation only; no verified individual record in sampled sources; provisional rating.",
       "stats": {
-        "passing_offense": 52,
-        "rushing_offense": 52,
-        "passing_defense": 52,
-        "rushing_defense": 52,
-        "special_teams": 52,
-        "discipline": 52
+        "passing_offense": 44,
+        "rushing_offense": 44,
+        "passing_defense": 44,
+        "rushing_defense": 44,
+        "special_teams": 44,
+        "discipline": 44
       },
-      "overall": 52,
+      "overall": 44,
       "league_rank": 21
     },
     {
@@ -1728,8 +1728,8 @@
       "status": "historical",
       "default_ruleset": "NCAA",
       "rating_status": "estimated",
-      "rating_version": "SRB1_HIST_V1",
-      "rating_basis": "Historical composite simulation estimate using sampled league results and championship history; not a season-specific statistical model. Sparse records use conservative provisional estimates. Offense and defense splits are proxies; special teams and discipline are neutral.",
+      "rating_version": "SRB1_HIST_V2",
+      "rating_basis": "Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; special teams and discipline neutral. Not measured player statistics or a full match-by-match model.",
       "rating_source": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
       "historical_sources": [
         "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%B2%D0%B0_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5_%D1%83_%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%BE%D0%BC_%D1%84%D1%83%D0%B4%D0%B1%D0%B0%D0%BB%D1%83",
@@ -1740,15 +1740,15 @@
       "d1_appearances_reported": 1,
       "season_note": "2011 south group 2-4, 62 for and 169 against.",
       "stats": {
-        "passing_offense": 47,
-        "rushing_offense": 47,
-        "passing_defense": 49,
-        "rushing_defense": 49,
-        "special_teams": 48,
-        "discipline": 48
+        "passing_offense": 39,
+        "rushing_offense": 39,
+        "passing_defense": 41,
+        "rushing_defense": 41,
+        "special_teams": 40,
+        "discipline": 40
       },
-      "overall": 48,
-      "league_rank": 26
+      "overall": 40,
+      "league_rank": 27
     }
   ]
 }
