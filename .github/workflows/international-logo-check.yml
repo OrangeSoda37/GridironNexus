@@ -1,0 +1,191 @@
+name: International Logo Check
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4 pillow cairosvg
+      - name: Discover federation logo candidates
+        run: |
+          python3 <<'PY'
+          import io, re, os, json, hashlib, unicodedata, textwrap
+          from pathlib import Path
+          from collections import defaultdict
+          from urllib.parse import urljoin, urlparse, unquote
+          import requests, cairosvg
+          from bs4 import BeautifulSoup
+          from PIL import Image, ImageOps, ImageDraw, ImageFont
+          
+          directory = 'https://www.americanfootball.sport/member-federations/'
+          catalog = json.loads(Path('teams/international/int.json').read_text())
+          teams = catalog['teams']
+          assert len(teams) == 69 and len({t['code'] for t in teams}) == 69
+          out = Path('international-logo-report')
+          (out/'logos').mkdir(parents=True, exist_ok=True)
+          session = requests.Session()
+          session.headers['User-Agent'] = 'Mozilla/5.0 (GridironNexus federation logo audit)'
+          def norm(s):
+              s = unicodedata.normalize('NFKD', str(s)).encode('ascii','ignore').decode().lower()
+              return ' '.join(re.findall(r'[a-z0-9]+',s))
+          # Country-specific names and distinctive federation abbreviations.
+          hints = {
+              'USA':['usa football','united states'], 'CAN':['football canada'],
+              'ARG':['football americano argentina','argentina'], 'BRA':['cbfa','brasileira','brasil'],
+              'CHL':['fdnfa','chilena','chile'], 'COL':['colombiana','colombia'],
+              'CRI':['costa rica','costarricense'], 'SLV':['salvadorian','salvadorena','el salvador','saaif'],
+              'GTM':['guatemala','guatemalteca'], 'HND':['honduras','hondurena'],
+              'MEX':['mexicana','mexico','fmfa'], 'PAN':['panama','panamena'],
+              'URY':['uruguaya','uruguay','lufa'], 'VEN':['venezolana','venezuela'],
+              'DOM':['dominicana','dominican republic'], 'PUR':['puerto rico','prfff','puertorriquena'],
+              'PER':['peru','peruana'], 'ECU':['ecuador','ecuatoriana'],
+              'AUT':['afbo','osterreich','austrian','austria'], 'BEL':['belgian','belgium','bafa belgium'],
+              'BIH':['bosnia','bosne'], 'BLR':['belarus','belarusian'],
+              'CZE':['caaf','czech','ceska','czechia'], 'DNK':['daff','danish','denmark'],
+              'FIN':['sajl','finland','finnish','suomen'], 'FRA':['fffa','francaise','france'],
+              'DEU':['afvd','deutschland','german','germany'], 'GBR':['british american football','great britain'],
+              'HUN':['mafsz','hungarian','hungary','magyar'], 'IRL':['american football ireland','irish'],
+              'ISR':['american football in israel','israel'], 'ITA':['fidaf','italiana','italy'],
+              'NLD':['afbn','nederland','netherlands','dutch'], 'NOR':['norway','norwegian','norges'],
+              'POL':['poland','polish','polska','pzfa'], 'RUS':['russia','russian'],
+              'ROU':['romania','romanian'], 'SRB':['serbia','serbian','saaf'],
+              'SVK':['slovakia','slovak','saff slovakia'], 'SVN':['slovenia','slovenian'],
+              'ESP':['feaf','espanola','spain','spanish'], 'SWE':['swe3','sweden','swedish','svenska'],
+              'CHE':['safv','switzerland','swiss','schweizerische'], 'TUR':['turkiye','turkey','turkish'],
+              'UKR':['ukraine','ukrainian'], 'GEO':['georgia','georgian'], 'EST':['estonia','estonian'],
+              'IND':['american football federation of india','india','affi'], 'JPN':['jafa','japan'],
+              'JOR':['jordan','jordanian'], 'KOR':['kafa','korea','korean'], 'KWT':['kuwait'],
+              'PHL':['philippines','philippine'], 'KAZ':['kazakhstan','kazakh'],
+              'EGY':['egypt','egyptian','efafeg'], 'KEN':['kenya','kenyan'], 'UGA':['uganda','ugandan'],
+              'TUN':['tunisia','tunisian','tunisienne'], 'DZA':['algeria','algerian','algerienne'],
+              'MAR':['morocco','moroccan','maroc','marocaine'],
+              'AUS':['gridiron australia','australia','australian'], 'NZL':['new zealand','nzaf'],
+              'ASM':['american samoa','samoa american'], 'GUM':['guam'], 'MNP':['northern mariana'],
+              'NCL':['new caledonia','nouvelle caledonie'], 'TAH':['tahiti','polynesie']
+          }
+          # Do not use current Spanish/Russian federation logos for regional/historical selections.
+          excluded = {'CAT','URS'}
+          def has(s, term):
+              return ' '+norm(term)+' ' in ' '+s+' '
+          def get(url):
+              r = session.get(url,timeout=(12,35))
+              r.raise_for_status()
+              if len(r.content)>20_000_000: raise ValueError('response too large')
+              return r
+          response = get(directory)
+          soup = BeautifulSoup(response.content,'html.parser')
+          (out/'directory.html').write_bytes(response.content)
+          for x in soup.select('script,style,noscript'): x.decompose()
+          # Isolate each federation's content using its title and membership label.
+          # Never search the whole page for a country and then take its first image.
+          cards=[]
+          for tag in soup.find_all(['h1','h2','h3','h4','h5','h6','strong','b','p','div','span']):
+              title = tag.get_text(' ',strip=True)
+              if not title or len(title)>180 or tag.find(['img','h1','h2','h3','h4','h5','h6']): continue
+              if not any(has(norm(title),h) for code,terms in hints.items() for h in terms): continue
+              node=tag
+              for depth in range(7):
+                  if node is None or node.name in ('body','html','main'): break
+                  body=norm(node.get_text(' ',strip=True))
+                  pics=node.find_all('img')
+                  if (has(body,'membership') and has(body,'president') and body.count('membership')==1 and 1<=len(pics)<=8 and len(body)<2500):
+                      cards.append((title,node)); break
+                  node=node.parent
+          def image_urls(img):
+              vals=[]
+              for attr in ('data-src','data-lazy-src','src','data-original','data-srcset','srcset'):
+                  value=img.get(attr,'')
+                  if not value: continue
+                  if 'srcset' in attr: vals.extend(part.strip().split()[0] for part in value.split(',') if part.strip())
+                  else: vals.append(value)
+              return list(dict.fromkeys(urljoin(response.url,v) for v in vals if not v.startswith('data:')))
+          def decode(url):
+              raw=get(url).content
+              if b'<svg' in raw[:4096].lower(): raw=cairosvg.svg2png(bytestring=raw,output_width=500,output_height=500)
+              with Image.open(io.BytesIO(raw)) as img:
+                  img.load()
+                  if min(img.size)<35: raise ValueError('small image')
+                  image=img.convert('RGBA'); image.thumbnail((600,600))
+                  return image
+          results=[]
+          for t in teams:
+              code=t['code']; result={'code':code,'name':t['name'],'season':t['season'],'existing_logo':t['logo'],'status':'flag_fallback','candidates':[]}
+              if code in excluded:
+                  result['reason']='Historical or regional selection; use separate source'
+                  results.append(result); continue
+              matches=[]
+              for title,node in cards:
+                  matched=[h for h in hints.get(code,[t['name']]) if has(norm(title),h)]
+                  if matched: matches.append((max(len(h) for h in matched),title,node))
+              # Prefer longest distinctive federation name matches. Preserve multiple image choices for review.
+              matches.sort(key=lambda x:-x[0]); seen=set(); saved=0
+              for strength,title,node in matches[:4]:
+                  for img in node.find_all('img'):
+                      for url in image_urls(img):
+                          if url in seen: continue
+                          seen.add(url)
+                          label=norm(' '.join([str(img.get('alt','')),str(img.get('class','')),unquote(urlparse(url).path)]))
+                          if any(has(label,s) for s in ('flag','flags','placeholder','avatar','president','ifaf logo','ifaf member','default logo')): continue
+                          try:
+                              im=decode(url)
+                              # Extremely wide images are often banners; still keep normal federation wordmarks.
+                              if max(im.size)/min(im.size)>5: continue
+                              path=out/'logos'/f'{code.lower()}_{saved+1}.png'
+                              im.save(path); saved+=1
+                              result['candidates'].append({'path':str(path.relative_to(out)),'url':url,'federation_title':title,'alpha':im.getchannel('A').getextrema()[0]<255,'sha256':hashlib.sha256(path.read_bytes()).hexdigest()})
+                              break
+                          except Exception as e:
+                              print(f'{code}: rejected {url}: {str(e)[:120]}')
+                      if saved>=4: break
+                  if saved>=4: break
+              if saved: result['status']='visual_review'
+              else: result['reason']='No unambiguous downloadable federation image found'
+              results.append(result)
+          hashes=defaultdict(set)
+          for t in results:
+              for c in t['candidates']: hashes[c['sha256']].add(t['code'])
+          for t in results:
+              for c in t['candidates']:
+                  c['shared_with']=sorted(hashes[c['sha256']]-{t['code']})
+              if t['candidates'] and all(c['shared_with'] for c in t['candidates']): t['status']='duplicate_review'
+          assert len(results)==69
+          found=sum(bool(t['candidates']) for t in results)
+          (out/'manifest.json').write_text(json.dumps({'schema':1,'directory':directory,'teams':results},indent=2,ensure_ascii=False)+'\n')
+          lines=['# International federation logo audit','',f'- Teams: {len(results)}',f'- Teams with image candidates: {found}',f'- Flag fallbacks: {len(results)-found}',f'- Duplicate-only candidates: {sum(t["status"]=="duplicate_review" for t in results)}','','## No candidates / special cases']
+          lines += [f'- {t["code"]} — {t["name"]}: {t.get("reason", "")}' for t in results if not t['candidates']]
+          lines += ['','## Candidates (visual review required)']
+          lines += [f'- {t["code"]} — {t["name"]}: {t["status"]}; '+', '.join(f'[{i+1}]({c["url"]})' for i,c in enumerate(t['candidates'])) for t in results if t['candidates']]
+          summary='\n'.join(lines)+'\n'
+          (out/'report.md').write_text(summary)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write(summary)
+          print(summary)
+          # Contact sheets display up to four candidates per team, not just the first one.
+          font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',14)
+          for start in range(0,len(results),12):
+              batch=results[start:start+12]
+              sheet=Image.new('RGB',(880,len(batch)*116),'#eeeeee'); draw=ImageDraw.Draw(sheet)
+              for i,t in enumerate(batch):
+                  y=i*116
+                  draw.multiline_text((8,y+8),'\n'.join(textwrap.wrap(t['code']+' '+t['name'],22)),font=font,fill='black')
+                  if not t['candidates']: draw.text((240,y+44),'FLAG FALLBACK',font=font,fill='#8b0000')
+                  for j,c in enumerate(t['candidates']):
+                      x=190+j*170; draw.rectangle((x,y+4,x+164,y+110),fill='white',outline='#aaaaaa')
+                      with Image.open(out/c['path']) as im:
+                          im=ImageOps.contain(im.convert('RGBA'),(150,83)); sheet.paste(im,(x+(164-im.width)//2,y+7),im)
+                      draw.text((x+5,y+91),str(j+1)+(' SHARED' if c['shared_with'] else ''),font=font,fill='black')
+              sheet.save(out/f'contact-sheet-{start//12+1}.png')
+          PY
+      - name: Upload audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: international-logo-report
+          path: international-logo-report/
+          if-no-files-found: error
