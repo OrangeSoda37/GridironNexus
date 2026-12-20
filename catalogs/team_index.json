@@ -1516,11 +1516,12 @@
       "choices": "Pittsburgh Steelers (NFL, 2026) — `!stats NFL_PIT_2026`"
     },
     "pit": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_PIT_2026"
+        "NFL_PIT_2026",
+        "NCFA_PIT_2026"
       ],
-      "choices": "Pittsburgh Steelers (NFL, 2026) — `!stats NFL_PIT_2026`"
+      "choices": "Pittsburgh Steelers (NFL, 2026) — `!stats NFL_PIT_2026`\nPittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
     },
     "pittsburgh steelers": {
       "count": 1,
@@ -1796,13 +1797,14 @@
       "choices": "Columbus Aviators (UFL, 2026) — `!stats UFL_COL_2026`"
     },
     "col": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "UFL_COL_2026",
         "AAL_COL_2027",
-        "INT_COL_2026"
+        "INT_COL_2026",
+        "NCFA_COL_2026"
       ],
-      "choices": "Columbus Aviators (UFL, 2026) — `!stats UFL_COL_2026`\nColumbus Lions (AAL, 2027) — `!stats AAL_COL_2027`\nColombia (INT, 2026) — `!stats INT_COL_2026`"
+      "choices": "Columbus Aviators (UFL, 2026) — `!stats UFL_COL_2026`\nColumbus Lions (AAL, 2027) — `!stats AAL_COL_2027`\nColombia (INT, 2026) — `!stats INT_COL_2026`\nColumbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
     },
     "columbus aviators": {
       "count": 1,
@@ -5485,12 +5487,13 @@
       "choices": "Toledo Maroons (NFL, 1922) — `!stats NFL_TOL_1922`"
     },
     "tol": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NFL_TOL_1922",
-        "NCAA_FBS_TOL_2026"
+        "NCAA_FBS_TOL_2026",
+        "NCFA_TOL_2026"
       ],
-      "choices": "Toledo Maroons (NFL, 1922) — `!stats NFL_TOL_1922`\nToledo Rockets (NCAA_FBS, 2026) — `!stats NCAA_FBS_TOL_2026`"
+      "choices": "Toledo Maroons (NFL, 1922) — `!stats NFL_TOL_1922`\nToledo Rockets (NCAA_FBS, 2026) — `!stats NCAA_FBS_TOL_2026`\nToledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
     },
     "toledo_maroons": {
       "count": 1,
@@ -8306,12 +8309,13 @@
       "choices": "Oakland Raiders (NFL, 2019) — `!stats NFL_OAK_2019`"
     },
     "oak": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NFL_OAK_2019",
-        "AFL_OAK_1960"
+        "AFL_OAK_1960",
+        "NCFA_OAK_2026"
       ],
-      "choices": "Oakland Raiders (NFL, 2019) — `!stats NFL_OAK_2019`\nOakland Raiders (AFL, 1960) — `!stats AFL_OAK_1960`"
+      "choices": "Oakland Raiders (NFL, 2019) — `!stats NFL_OAK_2019`\nOakland Raiders (AFL, 1960) — `!stats AFL_OAK_1960`\nOakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
     },
     "nfl oakland raiders 2019": {
       "count": 1,
@@ -13196,11 +13200,12 @@
       "choices": "Colorado State Rams (NCAA_FBS, 2026) — `!stats NCAA_FBS_CSU_2026`"
     },
     "csu": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_CSU_2026"
+        "NCAA_FBS_CSU_2026",
+        "NCFA_CSU_2026"
       ],
-      "choices": "Colorado State Rams (NCAA_FBS, 2026) — `!stats NCAA_FBS_CSU_2026`"
+      "choices": "Colorado State Rams (NCAA_FBS, 2026) — `!stats NCAA_FBS_CSU_2026`\nCoppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
     },
     "colorado state": {
       "count": 1,
@@ -15571,25 +15576,28 @@
       "choices": "Michigan State Spartans (NCAA_FBS, 2026) — `!stats NCAA_FBS_MSU_2026`\nSan José State Spartans (NCAA_FBS, 2026) — `!stats NCAA_FBS_SJSU_2026`\nNorfolk State Spartans (NCAA_FCS, 2026) — `!stats NCAA_FCS_NORF_2026`\nAurora Spartans (NCAA_DIII, 2026) — `!stats NCAA_DIII_AUR_2026`\nCase Western Reserve Spartans (NCAA_DIII, 2026) — `!stats NCAA_DIII_CWRU_2026`\nDubuque Spartans (NCAA_DIII, 2026) — `!stats NCAA_DIII_DBQ_2026`\nManchester Spartans (NCAA_DIII, 2026) — `!stats NCAA_DIII_MNCH_2026`\nVermont State Castleton Spartans (NCAA_DIII, 2026) — `!stats NCAA_DIII_VTSC_2026`\nMissouri Baptist Spartans (NAIA, 2026) — `!stats NAIA_MBU_2026`"
     },
     "michigan state spartans": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_MSU_2026"
+        "NCAA_FBS_MSU_2026",
+        "NCFA_MSU_2026"
       ],
-      "choices": "Michigan State Spartans (NCAA_FBS, 2026) — `!stats NCAA_FBS_MSU_2026`"
+      "choices": "Michigan State Spartans (NCAA_FBS, 2026) — `!stats NCAA_FBS_MSU_2026`\nMichigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
     },
     "msu": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_MSU_2026"
+        "NCAA_FBS_MSU_2026",
+        "NCFA_MSU_2026"
       ],
-      "choices": "Michigan State Spartans (NCAA_FBS, 2026) — `!stats NCAA_FBS_MSU_2026`"
+      "choices": "Michigan State Spartans (NCAA_FBS, 2026) — `!stats NCAA_FBS_MSU_2026`\nMichigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
     },
     "michigan state": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_MSU_2026"
+        "NCAA_FBS_MSU_2026",
+        "NCFA_MSU_2026"
       ],
-      "choices": "Michigan State Spartans (NCAA_FBS, 2026) — `!stats NCAA_FBS_MSU_2026`"
+      "choices": "Michigan State Spartans (NCAA_FBS, 2026) — `!stats NCAA_FBS_MSU_2026`\nMichigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
     },
     "michigan st": {
       "count": 1,
@@ -16876,25 +16884,28 @@
       "choices": "Ohio State Buckeyes (NCAA_FBS, 2026) — `!stats NCAA_FBS_OSU_2026`"
     },
     "ohio state": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_OSU_2026"
+        "NCAA_FBS_OSU_2026",
+        "NCFA_OSU_2026"
       ],
-      "choices": "Ohio State Buckeyes (NCAA_FBS, 2026) — `!stats NCAA_FBS_OSU_2026`"
+      "choices": "Ohio State Buckeyes (NCAA_FBS, 2026) — `!stats NCAA_FBS_OSU_2026`\nOhio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
     },
     "ohio state buckeyes": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_OSU_2026"
+        "NCAA_FBS_OSU_2026",
+        "NCFA_OSU_2026"
       ],
-      "choices": "Ohio State Buckeyes (NCAA_FBS, 2026) — `!stats NCAA_FBS_OSU_2026`"
+      "choices": "Ohio State Buckeyes (NCAA_FBS, 2026) — `!stats NCAA_FBS_OSU_2026`\nOhio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
     },
     "osu": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_OSU_2026"
+        "NCAA_FBS_OSU_2026",
+        "NCFA_OSU_2026"
       ],
-      "choices": "Ohio State Buckeyes (NCAA_FBS, 2026) — `!stats NCAA_FBS_OSU_2026`"
+      "choices": "Ohio State Buckeyes (NCAA_FBS, 2026) — `!stats NCAA_FBS_OSU_2026`\nOhio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
     },
     "ncaa_fbs_ou": {
       "count": 1,
@@ -17365,11 +17376,12 @@
       "choices": "Penn State Nittany Lions (NCAA_FBS, 2026) — `!stats NCAA_FBS_PSU_2026`"
     },
     "pittsburgh panthers": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_PITT_2026"
+        "NCAA_FBS_PITT_2026",
+        "NCFA_PIT_2026"
       ],
-      "choices": "Pittsburgh Panthers (NCAA_FBS, 2026) — `!stats NCAA_FBS_PITT_2026`"
+      "choices": "Pittsburgh Panthers (NCAA_FBS, 2026) — `!stats NCAA_FBS_PITT_2026`\nPittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
     },
     "ncaa_fbs_pitt": {
       "count": 1,
@@ -17379,11 +17391,12 @@
       "choices": "Pittsburgh Panthers (NCAA_FBS, 2026) — `!stats NCAA_FBS_PITT_2026`"
     },
     "pittsburgh": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_PITT_2026"
+        "NCAA_FBS_PITT_2026",
+        "NCFA_PIT_2026"
       ],
-      "choices": "Pittsburgh Panthers (NCAA_FBS, 2026) — `!stats NCAA_FBS_PITT_2026`"
+      "choices": "Pittsburgh Panthers (NCAA_FBS, 2026) — `!stats NCAA_FBS_PITT_2026`\nPittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
     },
     "pitt": {
       "count": 1,
@@ -18727,11 +18740,12 @@
       "choices": "Toledo Rockets (NCAA_FBS, 2026) — `!stats NCAA_FBS_TOL_2026`"
     },
     "toledo rockets": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_TOL_2026"
+        "NCAA_FBS_TOL_2026",
+        "NCFA_TOL_2026"
       ],
-      "choices": "Toledo Rockets (NCAA_FBS, 2026) — `!stats NCAA_FBS_TOL_2026`"
+      "choices": "Toledo Rockets (NCAA_FBS, 2026) — `!stats NCAA_FBS_TOL_2026`\nToledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
     },
     "ncaa tol": {
       "count": 1,
@@ -18755,11 +18769,12 @@
       "choices": "Toledo Rockets (NCAA_FBS, 2026) — `!stats NCAA_FBS_TOL_2026`"
     },
     "toledo": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_TOL_2026"
+        "NCAA_FBS_TOL_2026",
+        "NCFA_TOL_2026"
       ],
-      "choices": "Toledo Rockets (NCAA_FBS, 2026) — `!stats NCAA_FBS_TOL_2026`"
+      "choices": "Toledo Rockets (NCAA_FBS, 2026) — `!stats NCAA_FBS_TOL_2026`\nToledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
     },
     "ncaa_fbs_tol_2026": {
       "count": 1,
@@ -19903,11 +19918,12 @@
       "choices": "Washington State Cougars (NCAA_FBS, 2026) — `!stats NCAA_FBS_WSU_2026`"
     },
     "wsu": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_WSU_2026"
+        "NCAA_FBS_WSU_2026",
+        "NCFA_WSU_2026"
       ],
-      "choices": "Washington State Cougars (NCAA_FBS, 2026) — `!stats NCAA_FBS_WSU_2026`"
+      "choices": "Washington State Cougars (NCAA_FBS, 2026) — `!stats NCAA_FBS_WSU_2026`\nWright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
     },
     "washington state cougars": {
       "count": 1,
@@ -26700,26 +26716,29 @@
       "choices": "Sacred Heart Pioneers (NCAA_FCS, 2026) — `!stats NCAA_FCS_SHU_2026`\nGlenville State Pioneers (NCAA_DII, 2026) — `!stats NCAA_DII_GVLS_2026`\nTusculum Pioneers (NCAA_DII, 2026) — `!stats NCAA_DII_TUSC_2026`\nAlfred State Pioneers (NCAA_DIII, 2026) — `!stats NCAA_DIII_AFST_2026`\nCarroll (WI) Pioneers (NCAA_DIII, 2026) — `!stats NCAA_DIII_CRU_2026`\nGrinnell Pioneers (NCAA_DIII, 2026) — `!stats NCAA_DIII_GRNL_2026`\nMarietta Pioneers (NCAA_DIII, 2026) — `!stats NCAA_DIII_MRTT_2026`\nUtica Pioneers (NCAA_DIII, 2026) — `!stats NCAA_DIII_UTIC_2026`\nWilliam Paterson Pioneers (NCAA_DIII, 2026) — `!stats NCAA_DIII_WPU_2026`\nWisconsin Platteville Pioneers (NCAA_DIII, 2026) — `!stats NCAA_DIII_UWP_2026`\nMidAmerica Nazarene Pioneers (NAIA, 2026) — `!stats NAIA_MNU_2026`\nWayland Baptist Pioneers (NAIA, 2026) — `!stats NAIA_WBU_2026`"
     },
     "sacred heart pioneers": {
-      "count": 1,
-      "keys": [
-        "NCAA_FCS_SHU_2026"
-      ],
-      "choices": "Sacred Heart Pioneers (NCAA_FCS, 2026) — `!stats NCAA_FCS_SHU_2026`"
-    },
-    "sacred heart": {
-      "count": 1,
-      "keys": [
-        "NCAA_FCS_SHU_2026"
-      ],
-      "choices": "Sacred Heart Pioneers (NCAA_FCS, 2026) — `!stats NCAA_FCS_SHU_2026`"
-    },
-    "shu": {
       "count": 2,
       "keys": [
         "NCAA_FCS_SHU_2026",
-        "GFL_SHU_2027"
+        "NCFA_SHU_2026"
       ],
-      "choices": "Sacred Heart Pioneers (NCAA_FCS, 2026) — `!stats NCAA_FCS_SHU_2026`\nSchwäbisch Hall Unicorns (GFL, 2027) — `!stats GFL_SHU_2027`"
+      "choices": "Sacred Heart Pioneers (NCAA_FCS, 2026) — `!stats NCAA_FCS_SHU_2026`\nSacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "sacred heart": {
+      "count": 2,
+      "keys": [
+        "NCAA_FCS_SHU_2026",
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (NCAA_FCS, 2026) — `!stats NCAA_FCS_SHU_2026`\nSacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "shu": {
+      "count": 3,
+      "keys": [
+        "NCAA_FCS_SHU_2026",
+        "GFL_SHU_2027",
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (NCAA_FCS, 2026) — `!stats NCAA_FCS_SHU_2026`\nSchwäbisch Hall Unicorns (GFL, 2027) — `!stats GFL_SHU_2027`\nSacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
     },
     "ncaa_fcs_shu_2026": {
       "count": 1,
@@ -70126,10 +70145,11 @@
     },
     "clk": {
       "keys": [
-        "NAIA_CLK_2026"
+        "NAIA_CLK_2026",
+        "NCFA_CLK_2026"
       ],
-      "count": 1,
-      "choices": "Clarke Pride (NAIA, 2026) — `!stats NAIA_CLK_2026`"
+      "count": 2,
+      "choices": "Clarke Pride (NAIA, 2026) — `!stats NAIA_CLK_2026`\nClarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
     },
     "naia_clk": {
       "keys": [
@@ -84608,6 +84628,2176 @@
       ],
       "count": 1,
       "choices": "Venezuela (INT, 2026) — `!stats INT_VEN_2026`"
+    },
+    "clarkson golden knights (club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "clarkson_golden_knights_(club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "clarkson golden knights": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "clarkson_golden_knights": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "clarkson": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "ncfa_clk": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "ncfa clk": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "ncfa_clk_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "ncfa clk 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "clarkson club": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "clarkson_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "clarkson club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "clarkson_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "clarkson golden knights club": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "clarkson_golden_knights_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "clarkson golden knights (club) 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "clarkson_golden_knights_(club)_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "ncfa clarkson": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "ncfa_clarkson": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "ncfa clarkson golden knights": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "ncfa_clarkson_golden_knights": {
+      "count": 1,
+      "keys": [
+        "NCFA_CLK_2026"
+      ],
+      "choices": "Clarkson Golden Knights (Club) (NCFA, 2026) — `!stats NCFA_CLK_2026`"
+    },
+    "columbus state cougars (club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "columbus_state_cougars_(club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "columbus state cougars": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "columbus_state_cougars": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "columbus state": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "columbus_state": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "ncfa_col": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "ncfa col": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "ncfa_col_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "ncfa col 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "columbus state club": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "columbus_state_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "columbus state club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "columbus_state_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "columbus state cougars club": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "columbus_state_cougars_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "columbus state cougars (club) 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "columbus_state_cougars_(club)_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "ncfa columbus state": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "ncfa_columbus_state": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "ncfa columbus state cougars": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "ncfa_columbus_state_cougars": {
+      "count": 1,
+      "keys": [
+        "NCFA_COL_2026"
+      ],
+      "choices": "Columbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`"
+    },
+    "coppin state bald eagles (club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "coppin_state_bald_eagles_(club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "coppin state bald eagles": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "coppin_state_bald_eagles": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "coppin state": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "coppin_state": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "ncfa_csu": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "ncfa csu": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "ncfa_csu_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "ncfa csu 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "coppin state club": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "coppin_state_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "coppin state club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "coppin_state_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "coppin state bald eagles club": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "coppin_state_bald_eagles_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "coppin state bald eagles (club) 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "coppin_state_bald_eagles_(club)_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "ncfa coppin state": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "ncfa_coppin_state": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "ncfa coppin state bald eagles": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "ncfa_coppin_state_bald_eagles": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "coppin state eagles club": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "coppin_state_eagles_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_CSU_2026"
+      ],
+      "choices": "Coppin State Bald Eagles (Club) (NCFA, 2026) — `!stats NCFA_CSU_2026`"
+    },
+    "george mason patriots (club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "george_mason_patriots_(club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "george mason patriots": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "george_mason_patriots": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "george mason": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "george_mason": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "gmu": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "ncfa_gmu": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "ncfa gmu": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "ncfa_gmu_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "ncfa gmu 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "george mason club": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "george_mason_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "george mason club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "george_mason_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "george mason patriots club": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "george_mason_patriots_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "george mason patriots (club) 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "george_mason_patriots_(club)_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "ncfa george mason": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "ncfa_george_mason": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "ncfa george mason patriots": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "ncfa_george_mason_patriots": {
+      "count": 1,
+      "keys": [
+        "NCFA_GMU_2026"
+      ],
+      "choices": "George Mason Patriots (Club) (NCFA, 2026) — `!stats NCFA_GMU_2026`"
+    },
+    "loyola chicago ramblers (club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "loyola_chicago_ramblers_(club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "loyola chicago ramblers": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "loyola_chicago_ramblers": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "loyola chicago": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "loyola_chicago": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "luc": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "ncfa_luc": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "ncfa luc": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "ncfa_luc_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "ncfa luc 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "loyola chicago club": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "loyola_chicago_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "loyola chicago club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "loyola_chicago_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "loyola chicago ramblers club": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "loyola_chicago_ramblers_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "loyola chicago ramblers (club) 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "loyola_chicago_ramblers_(club)_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "ncfa loyola chicago": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "ncfa_loyola_chicago": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "ncfa loyola chicago ramblers": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "ncfa_loyola_chicago_ramblers": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "loyola university chicago club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "loyola_university_chicago_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_LUC_2026"
+      ],
+      "choices": "Loyola Chicago Ramblers (Club) (NCFA, 2026) — `!stats NCFA_LUC_2026`"
+    },
+    "michigan state spartans (club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "michigan_state_spartans_(club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "michigan_state_spartans": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "michigan_state": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "ncfa_msu": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "ncfa msu": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "ncfa_msu_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "ncfa msu 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "michigan state club": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "michigan_state_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "michigan state club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "michigan_state_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "michigan state spartans club": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "michigan_state_spartans_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "michigan state spartans (club) 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "michigan_state_spartans_(club)_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "ncfa michigan state": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "ncfa_michigan_state": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "ncfa michigan state spartans": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "ncfa_michigan_state_spartans": {
+      "count": 1,
+      "keys": [
+        "NCFA_MSU_2026"
+      ],
+      "choices": "Michigan State Spartans (Club) (NCFA, 2026) — `!stats NCFA_MSU_2026`"
+    },
+    "milwaukee panthers (club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "milwaukee_panthers_(club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "milwaukee panthers": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "milwaukee_panthers": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "milwaukee": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "uwm": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "ncfa_uwm": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "ncfa uwm": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "ncfa_uwm_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "ncfa uwm 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "milwaukee club": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "milwaukee_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "milwaukee club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "milwaukee_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "milwaukee panthers club": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "milwaukee_panthers_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "milwaukee panthers (club) 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "milwaukee_panthers_(club)_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "ncfa milwaukee": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "ncfa_milwaukee": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "ncfa milwaukee panthers": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "ncfa_milwaukee_panthers": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "uw milwaukee club": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "uw_milwaukee_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "wisconsin milwaukee club": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "wisconsin_milwaukee_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_UWM_2026"
+      ],
+      "choices": "Milwaukee Panthers (Club) (NCFA, 2026) — `!stats NCFA_UWM_2026`"
+    },
+    "oakland golden grizzlies (club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "oakland_golden_grizzlies_(club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "oakland golden grizzlies": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "oakland_golden_grizzlies": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "oakland": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "ncfa_oak": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "ncfa oak": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "ncfa_oak_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "ncfa oak 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "oakland club": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "oakland_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "oakland club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "oakland_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "oakland golden grizzlies club": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "oakland_golden_grizzlies_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "oakland golden grizzlies (club) 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "oakland_golden_grizzlies_(club)_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "ncfa oakland": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "ncfa_oakland": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "ncfa oakland golden grizzlies": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "ncfa_oakland_golden_grizzlies": {
+      "count": 1,
+      "keys": [
+        "NCFA_OAK_2026"
+      ],
+      "choices": "Oakland Golden Grizzlies (Club) (NCFA, 2026) — `!stats NCFA_OAK_2026`"
+    },
+    "ohio state buckeyes (club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ohio_state_buckeyes_(club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ohio_state_buckeyes": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ohio_state": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ncfa_osu": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ncfa osu": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ncfa_osu_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ncfa osu 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ohio state club": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ohio_state_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ohio state club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ohio_state_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ohio state buckeyes club": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ohio_state_buckeyes_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ohio state buckeyes (club) 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ohio_state_buckeyes_(club)_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ncfa ohio state": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ncfa_ohio_state": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ncfa ohio state buckeyes": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "ncfa_ohio_state_buckeyes": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "the ohio state university club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "the_ohio_state_university_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_OSU_2026"
+      ],
+      "choices": "Ohio State Buckeyes (Club) (NCFA, 2026) — `!stats NCFA_OSU_2026`"
+    },
+    "pittsburgh panthers (club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "pittsburgh_panthers_(club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "pittsburgh_panthers": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "ncfa_pit": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "ncfa pit": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "ncfa_pit_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "ncfa pit 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "pittsburgh club": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "pittsburgh_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "pittsburgh club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "pittsburgh_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "pittsburgh panthers club": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "pittsburgh_panthers_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "pittsburgh panthers (club) 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "pittsburgh_panthers_(club)_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "ncfa pittsburgh": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "ncfa_pittsburgh": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "ncfa pittsburgh panthers": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "ncfa_pittsburgh_panthers": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "pitt club": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "pitt_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "pitt club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "pitt_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_PIT_2026"
+      ],
+      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`"
+    },
+    "sacred heart pioneers (club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "sacred_heart_pioneers_(club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "sacred_heart_pioneers": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "sacred_heart": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "ncfa_shu": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "ncfa shu": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "ncfa_shu_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "ncfa shu 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "sacred heart club": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "sacred_heart_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "sacred heart club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "sacred_heart_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "sacred heart pioneers club": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "sacred_heart_pioneers_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "sacred heart pioneers (club) 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "sacred_heart_pioneers_(club)_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "ncfa sacred heart": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "ncfa_sacred_heart": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "ncfa sacred heart pioneers": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "ncfa_sacred_heart_pioneers": {
+      "count": 1,
+      "keys": [
+        "NCFA_SHU_2026"
+      ],
+      "choices": "Sacred Heart Pioneers (Club) (NCFA, 2026) — `!stats NCFA_SHU_2026`"
+    },
+    "toledo rockets (club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "toledo_rockets_(club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "toledo_rockets": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "ncfa_tol": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "ncfa tol": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "ncfa_tol_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "ncfa tol 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "toledo club": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "toledo_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "toledo club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "toledo_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "toledo rockets club": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "toledo_rockets_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "toledo rockets (club) 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "toledo_rockets_(club)_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "ncfa toledo": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "ncfa_toledo": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "ncfa toledo rockets": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "ncfa_toledo_rockets": {
+      "count": 1,
+      "keys": [
+        "NCFA_TOL_2026"
+      ],
+      "choices": "Toledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`"
+    },
+    "vermont catamounts (club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "vermont_catamounts_(club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "vermont catamounts": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "vermont_catamounts": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "vermont": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "uvm": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "ncfa_uvm": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "ncfa uvm": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "ncfa_uvm_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "ncfa uvm 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "vermont club": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "vermont_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "vermont club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "vermont_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "vermont catamounts club": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "vermont_catamounts_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "vermont catamounts (club) 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "vermont_catamounts_(club)_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "ncfa vermont": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "ncfa_vermont": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "ncfa vermont catamounts": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "ncfa_vermont_catamounts": {
+      "count": 1,
+      "keys": [
+        "NCFA_UVM_2026"
+      ],
+      "choices": "Vermont Catamounts (Club) (NCFA, 2026) — `!stats NCFA_UVM_2026`"
+    },
+    "wright state raiders (club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "wright_state_raiders_(club)": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "wright state raiders": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "wright_state_raiders": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "wright state": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "wright_state": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "ncfa_wsu": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "ncfa wsu": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "ncfa_wsu_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "ncfa wsu 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "wright state club": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "wright_state_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "wright state club football": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "wright_state_club_football": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "wright state raiders club": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "wright_state_raiders_club": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "wright state raiders (club) 2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "wright_state_raiders_(club)_2026": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "ncfa wright state": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "ncfa_wright_state": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "ncfa wright state raiders": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "ncfa_wright_state_raiders": {
+      "count": 1,
+      "keys": [
+        "NCFA_WSU_2026"
+      ],
+      "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
     }
   },
   "teams": {
@@ -96098,6 +98288,132 @@
       "code": "VEN",
       "file": "teams/international/int.json",
       "position": 68
+    },
+    "NCFA_CLK_2026": {
+      "id": "NCFA_CLK",
+      "season": 2026,
+      "name": "Clarkson Golden Knights (Club)",
+      "league": "NCFA",
+      "code": "CLK",
+      "file": "teams/north_america/ncfa.json",
+      "position": 0
+    },
+    "NCFA_COL_2026": {
+      "id": "NCFA_COL",
+      "season": 2026,
+      "name": "Columbus State Cougars (Club)",
+      "league": "NCFA",
+      "code": "COL",
+      "file": "teams/north_america/ncfa.json",
+      "position": 1
+    },
+    "NCFA_CSU_2026": {
+      "id": "NCFA_CSU",
+      "season": 2026,
+      "name": "Coppin State Bald Eagles (Club)",
+      "league": "NCFA",
+      "code": "CSU",
+      "file": "teams/north_america/ncfa.json",
+      "position": 2
+    },
+    "NCFA_GMU_2026": {
+      "id": "NCFA_GMU",
+      "season": 2026,
+      "name": "George Mason Patriots (Club)",
+      "league": "NCFA",
+      "code": "GMU",
+      "file": "teams/north_america/ncfa.json",
+      "position": 3
+    },
+    "NCFA_LUC_2026": {
+      "id": "NCFA_LUC",
+      "season": 2026,
+      "name": "Loyola Chicago Ramblers (Club)",
+      "league": "NCFA",
+      "code": "LUC",
+      "file": "teams/north_america/ncfa.json",
+      "position": 4
+    },
+    "NCFA_MSU_2026": {
+      "id": "NCFA_MSU",
+      "season": 2026,
+      "name": "Michigan State Spartans (Club)",
+      "league": "NCFA",
+      "code": "MSU",
+      "file": "teams/north_america/ncfa.json",
+      "position": 5
+    },
+    "NCFA_UWM_2026": {
+      "id": "NCFA_UWM",
+      "season": 2026,
+      "name": "Milwaukee Panthers (Club)",
+      "league": "NCFA",
+      "code": "UWM",
+      "file": "teams/north_america/ncfa.json",
+      "position": 6
+    },
+    "NCFA_OAK_2026": {
+      "id": "NCFA_OAK",
+      "season": 2026,
+      "name": "Oakland Golden Grizzlies (Club)",
+      "league": "NCFA",
+      "code": "OAK",
+      "file": "teams/north_america/ncfa.json",
+      "position": 7
+    },
+    "NCFA_OSU_2026": {
+      "id": "NCFA_OSU",
+      "season": 2026,
+      "name": "Ohio State Buckeyes (Club)",
+      "league": "NCFA",
+      "code": "OSU",
+      "file": "teams/north_america/ncfa.json",
+      "position": 8
+    },
+    "NCFA_PIT_2026": {
+      "id": "NCFA_PIT",
+      "season": 2026,
+      "name": "Pittsburgh Panthers (Club)",
+      "league": "NCFA",
+      "code": "PIT",
+      "file": "teams/north_america/ncfa.json",
+      "position": 9
+    },
+    "NCFA_SHU_2026": {
+      "id": "NCFA_SHU",
+      "season": 2026,
+      "name": "Sacred Heart Pioneers (Club)",
+      "league": "NCFA",
+      "code": "SHU",
+      "file": "teams/north_america/ncfa.json",
+      "position": 10
+    },
+    "NCFA_TOL_2026": {
+      "id": "NCFA_TOL",
+      "season": 2026,
+      "name": "Toledo Rockets (Club)",
+      "league": "NCFA",
+      "code": "TOL",
+      "file": "teams/north_america/ncfa.json",
+      "position": 11
+    },
+    "NCFA_UVM_2026": {
+      "id": "NCFA_UVM",
+      "season": 2026,
+      "name": "Vermont Catamounts (Club)",
+      "league": "NCFA",
+      "code": "UVM",
+      "file": "teams/north_america/ncfa.json",
+      "position": 12
+    },
+    "NCFA_WSU_2026": {
+      "id": "NCFA_WSU",
+      "season": 2026,
+      "name": "Wright State Raiders (Club)",
+      "league": "NCFA",
+      "code": "WSU",
+      "file": "teams/north_america/ncfa.json",
+      "position": 13
     }
   }
 }
