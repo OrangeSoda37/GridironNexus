@@ -1,0 +1,470 @@
+name: TX6 Team Registration
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install validation dependency
+        run: python3 -m pip install Pillow
+      - name: Register all 283 TX6 teams
+        run: |
+          python3 <<'PYTHON'
+          ROWS = [
+              [1, 'Borden County', 'Gail', 'Coyotes', 'UIL 1A DI', '12-1', 95.08, 73.7, 'Borden County'],
+              [2, 'Menard', 'Menard', 'Yellowjackets', 'UIL 1A DI', '13-1', 93.84, 65.5, 'Menard'],
+              [3, 'Whiteface', 'Whiteface', 'Antelopes', 'UIL 1A DI', '10-2', 90.53, 68.7, 'Whiteface'],
+              [4, 'Union Hill', 'Gilmer', 'Bulldogs', 'UIL 1A DI', '13-1', 89.87, 68.3, 'Union Hill'],
+              [5, 'Covenant Classical', 'Fort Worth', 'Cavaliers', 'TAPPS DI', '12-0', 89.57, 70.3, 'Covenant Classical'],
+              [6, 'Jayton', 'Jayton', 'Jaybirds', 'UIL 1A DI', '13-2', 88.82, 68.8, 'Jayton'],
+              [7, 'Gordon', 'Gordon', 'Longhorns', 'UIL 1A DI', '14-0', 87.43, 62.6, 'Gordon'],
+              [8, 'Aquilla', 'Aquilla', 'Cougars', 'UIL 1A DI', '12-1', 86.61, 62.4, 'Aquilla'],
+              [9, 'Water Valley', 'Water Valley', 'Wildcats', 'UIL 1A DI', '9-2', 84.74, 74.2, 'Water Valley'],
+              [10, 'Hermleigh', 'Hermleigh', 'Cardinals', 'UIL 1A DI', '11-2', 84.38, 61.5, 'Hermleigh'],
+              [11, 'Nazarene Christian Academy', 'Crowley', 'Lions', 'TAPPS DII', '10-2', 84.2, 64.5, 'Nazarene Christian Academy'],
+              [12, 'Emery/Weiner', 'Houston', 'Jaguars', 'TAPPS DI', '11-1', 83.58, 71.5, 'Emery/Weiner'],
+              [13, 'Rankin', 'Rankin', 'Red Devils', 'UIL 1A DI', '9-3', 81.22, 71.8, 'Rankin'],
+              [14, 'Texas Wind', 'Waco', 'Skyhawks', 'TAIAO DI', '9-2', 81.11, 65.5, 'Texas Wind'],
+              [15, 'Vanguard College Prep', 'Waco', 'Vikings', 'TAPPS DI', '9-3', 80.76, 67.9, 'Vanguard College Prep'],
+              [16, 'Newcastle', 'Newcastle', 'Bobcats', 'UIL 1A DI', '9-3', 80.47, 68.4, 'Newcastle'],
+              [17, 'Grace Academy', 'Georgetown', 'Griffins', 'TAIAO DII', '13-0', 79.25, 44.7, 'Grace Academy'],
+              [18, 'Klondike', 'Lamesa', 'Cougars', 'UIL 1A DI', '7-4', 79.05, 68.3, 'Klondike'],
+              [19, 'Oglesby', 'Oglesby', 'Tigers', 'UIL 1A DI', '10-2', 78.89, 62.1, 'Oglesby'],
+              [20, 'Medina', 'Medina', 'Bobcats', 'UIL 1A DI', '10-1', 78.47, 55.3, 'Medina'],
+              [21, 'First Baptist Christian', 'Pasadena', 'Warriors', 'TAPPS DI', '7-4', 78.44, 75.1, 'First Baptist Christian'],
+              [22, 'Motley County', 'Matador', 'Matadors', 'UIL 1A DII', '14-1', 78.28, 57.5, 'Motley County'],
+              [23, 'Coram Deo Academy', 'Plano', 'Lions', 'TAPPS DI', '7-3', 78.19, 67.9, 'Coram Deo Academy'],
+              [24, 'Strawn', 'Strawn', 'Greyhounds', 'UIL 1A DII', '12-3', 78.01, 61.9, 'Strawn'],
+              [25, 'Bracken Christian', 'Bulverde', 'Warriors', 'TAPPS DII', '10-2', 77.02, 57.4, 'Bracken Christian'],
+              [26, 'Valor Prep', 'Waco', 'Knights', 'TAPPS DII', '9-3', 76.68, 64.02, 'Valor Preparatory…'],
+              [27, 'Grady', 'Lenorah', 'Wildcats', 'UIL 1A DI', '9-2', 75.99, 54.91, 'Grady'],
+              [28, 'Fort Bend Homeschool', 'Sugar Land', 'Chargers', 'TAIAO DI', '10-2', 75.95, 60.18, 'Fort Bend Charg…'],
+              [29, 'Sands', 'Ackerly', 'Mustangs', 'UIL 1A DI', '7-3', 75.51, 67.7, 'Sands'],
+              [30, 'Nazareth', 'Nazareth', 'Swifts', 'UIL 1A DI', '8-4', 75.5, 68.87, 'Nazareth'],
+              [31, 'Austin Royals', 'Austin', None, 'TAIAO DI', '8-4', 75.18, 68.4, 'Austin Royals H…'],
+              [32, 'Richland Springs', 'Richland Springs', 'Coyotes', 'UIL 1A DII', '12-2', 74.92, 59.48, 'Richland Springs'],
+              [33, 'Alpha Omega', 'Huntsville', 'Lions', 'TAPPS DII', '9-3', 74.83, 66.29, 'Alpha Omega Ac…'],
+              [34, 'Westbrook', 'Westbrook', 'Wildcats', 'UIL 1A DI', '4-6', 74.66, 72.99, 'Westbrook'],
+              [35, 'Victory Christian', 'Decatur', 'Patriots', 'TAPPS DIII', '10-2', 74.62, 61.81, 'Victory Christian…'],
+              [36, 'Paducah', 'Paducah', 'Dragons', 'UIL 1A DII', '8-2', 74.24, 58.22, 'Paducah'],
+              [37, 'Lucas Christian', 'Lucas', 'Warriors', 'TAPPS DI', '7-5', 74.04, 69.46, 'Lucas Christian…'],
+              [38, 'Heritage Christian', 'Fredericksburg', 'Eagles', 'TAPPS DIII', '9-2', 73.88, 60.84, 'Heritage Christian'],
+              [39, 'Abbott', 'Abbott', 'Panthers', 'UIL 1A DI', '8-3', 73.67, 58.43, 'Abbott'],
+              [40, 'Faustina Academy', 'Irving', 'Falcons', 'TCAF', '11-0', 73.11, 46.2, 'Faustina Academy'],
+              [41, 'Boys Ranch', 'Boys Ranch', 'Roughriders', 'UIL 1A DI', '9-1', 73.1, 57.57, 'Boys Ranch'],
+              [42, 'Azle Christian', 'Azle', 'Crusaders', 'TAPPS DIII', '6-3', 72.94, 63.09, 'Azle Christian'],
+              [43, 'Milford', 'Milford', 'Bulldogs', 'UIL 1A DI', '9-3', 72.67, 64.52, 'Milford'],
+              [44, 'Chester', 'Chester', 'Yellowjackets', 'UIL 1A DI', '8-3', 72.56, 59.86, 'Chester'],
+              [45, 'Covenant Christian', 'Conroe', 'Cougars', 'TAPPS DI', '7-4', 72.2, 61.41, 'Covenant Christi…'],
+              [46, 'Zephyr', 'Zephyr', 'Bulldogs', 'UIL 1A DII', '9-3', 72.0, 61.41, 'Zephyr'],
+              [47, 'Coolidge', 'Coolidge', 'Yellowjackets', 'UIL 1A DI', '7-3', 71.06, 66.29, 'Coolidge'],
+              [48, 'Knox City', 'Knox City', 'Greyhounds', 'UIL 1A DII', '10-2', 70.93, 49.25, 'Knox City'],
+              [49, 'Fort Worth THESA', 'Fort Worth', 'Riders', 'TAIAO DI', '9-5', 70.4, 65.05, 'Fort Worth THESA'],
+              [50, 'Grandfalls-Royalty', 'Grandfalls', 'Cowboys', 'UIL 1A DII', '9-3', 69.18, 56.8, 'Grandfalls-Royalty'],
+              [51, 'Cherokee', 'Cherokee', 'Indians', 'UIL 1A DII', '9-2', 68.7, 50.33, 'Cherokee'],
+              [52, 'Northside', 'Vernon', 'Indians', 'UIL 1A DI', '8-2', 68.7, 54.85, 'Northside'],
+              [53, 'Valley', 'Turkey', 'Patriots', 'UIL 1A DII', '9-4', 68.64, 61.02, 'Valley'],
+              [54, 'Robert Lee', 'Robert Lee', 'Steers', 'UIL 1A DI', '8-3', 68.56, 60.05, 'Robert Lee'],
+              [55, 'Claude', 'Claude', 'Mustangs', 'UIL 1A DI', '5-6', 68.18, 63.06, 'Claude'],
+              [56, 'Mount Calm', 'Mount Calm', 'Panthers', 'UIL 1A DII', '12-2', 67.8, 51.67, 'Mount Calm'],
+              [57, 'Blackwell', 'Blackwell', 'Hornets', 'UIL 1A DII', '10-3', 67.4, 52.84, 'Blackwell'],
+              [58, 'Aspermont', 'Aspermont', 'Hornets', 'UIL 1A DI', '6-4', 66.04, 64.0, 'Aspermont'],
+              [59, 'Abilene Christian', 'Abilene', 'Panthers', 'TAPPS DI', '6-5', 65.92, 65.37, 'Abilene Christian'],
+              [60, 'Faith Academy', 'Marble Falls', 'Flames', 'TAPPS DI', '7-4', 65.74, 59.69, 'Faith Academy'],
+              [61, 'Founders Classical Academy', 'Leander', 'Archers', 'TAIAO DI', '5-6', 65.49, 69.63, 'Founders Classi…'],
+              [62, 'Veribest', 'Veribest', 'Falcons', 'UIL 1A DI', '5-4', 64.66, 61.38, 'Veribest'],
+              [63, 'Balmorhea', 'Balmorhea', 'Bears', 'UIL 1A DII', '7-2', 64.66, 48.95, 'Balmorhea'],
+              [64, 'Tyler HEAT', 'Tyler', None, 'TAIAO DI', '9-3', 64.28, 50.9, 'Tyler HEAT'],
+              [65, 'Rocksprings', 'Rocksprings', 'Angoras', 'UIL 1A DII', '7-5', 64.24, 57.38, 'Rocksprings'],
+              [66, 'Gustine', 'Gustine', 'Tigers', 'UIL 1A DII', '7-3', 64.19, 54.45, 'Gustine'],
+              [67, 'Hill Country Christian', 'San Marcos', 'Rams', 'TAPPS DIII', '8-3', 64.14, 50.51, 'Hill Country Chri…'],
+              [68, 'Bluff Dale', 'Bluff Dale', 'Bobcats', 'UIL 1A DI', '7-5', 63.78, 65.11, 'Bluff Dale'],
+              [69, 'Sterling City', 'Sterling City', 'Eagles', 'UIL 1A DI', '3-6', 63.57, 72.84, 'Sterling City'],
+              [70, 'Jonesboro', 'Jonesboro', 'Eagles', 'UIL 1A DI', '4-7', 63.48, 66.23, 'Jonesboro'],
+              [71, 'Faith Academy', 'Bellville', 'Knights', 'TAPPS DIII', '8-4', 63.4, 56.82, 'Faith Academy'],
+              [72, 'Kingdom Preparatory', 'Lubbock', 'Warriors', 'TAPPS DIII', '7-4', 62.82, 53.05, 'Kingdom Prep A…'],
+              [73, 'Greenville Christian', 'Greenville', 'Eagles', 'TAPPS DIII', '8-3', 62.76, 50.92, 'Greenville Christi…'],
+              [74, 'Happy', 'Happy', 'Cowboys', 'UIL 1A DI', '7-4', 62.71, 59.51, 'Happy'],
+              [75, 'Garden City', 'Garden City', 'Bearkats', 'UIL 1A DI', '4-6', 62.58, 67.66, 'Garden City'],
+              [76, 'San Antonio Homeschool', 'San Antonio', 'Patriots', 'TAIAO DI', '7-4', 62.32, 56.51, 'San Antonio Pat…'],
+              [77, 'Harvest Christian', 'Bartonville', 'Saints', 'TCAF', '7-4', 62.14, 55.08, 'Harvest Christia…'],
+              [78, 'Williamson County Home School', 'Austin', 'Falcons', 'TAIAO DI', '5-5', 62.09, 61.74, 'Williamson Cou…'],
+              [79, 'San Marcos Academy', 'San Marcos', 'Bears', 'TAPPS DII', '8-4', 62.09, 55.8, 'San Marcos Aca…'],
+              [80, 'Trinity', 'Midland', 'Chargers', 'TAPPS DI', '5-5', 62.09, 61.92, 'Trinity'],
+              [81, 'Wylie Preparatory', 'Wylie', 'Patriots', 'TAPPS DII', '7-4', 61.8, 55.03, 'Wylie Prep Acad…'],
+              [82, 'Founders Christian', 'Spring', 'Falcons', 'TAPPS DIII', '6-3', 61.79, 55.53, 'Founders Christi…'],
+              [83, 'Christ the King', 'Lubbock', 'Golden Lions', 'TAPPS DIII', '9-3', 61.35, 45.19, 'Christ the King …'],
+              [84, 'Stephenville Faith', 'Stephenville', 'Knights', 'TAIAO DIII', '8-5', 61.22, 57.35, 'Stephenville FAI…'],
+              [85, 'May', 'May', 'Tigers', 'UIL 1A DI', '3-8', 61.05, 65.6, 'May'],
+              [86, 'White Deer', 'White Deer', 'Bucks', 'UIL 1A DI', '8-2', 60.95, 48.89, 'White Deer'],
+              [87, 'Roby', 'Roby', 'Lions', 'UIL 1A DI', '5-5', 60.78, 61.25, 'Roby'],
+              [88, 'Heritage Christian', 'Rockwall', 'Eagles', 'TAPPS DI', '4-6', 60.76, 64.0, 'Heritage Christian'],
+              [89, 'Harvest Christian', 'Keller', 'Saints', 'TAPPS DII', '5-7', 60.35, 62.91, 'Harvest Christia…'],
+              [90, 'Logos Prep', 'Sugar Land', 'Lions', 'TAPPS DI', '6-4', 60.25, 60.41, 'Logos Prep Aca…'],
+              [91, 'Lone Star North', 'Gainesville', 'Tornadoes', 'TAPPS DII', '9-2', 60.25, 46.59, 'Lone Star North'],
+              [92, 'Lubbock Titans', 'Lubbock', 'Titans', 'TAIAO DI', '6-5', 59.9, 59.04, 'Lubbock Titans'],
+              [93, 'Lone Star Southeast', 'Giddings', 'Mustangs', 'TAPPS DII', '3-4', 59.8, 58.64, 'Giddings Lonest…'],
+              [94, 'Baytown Christian', 'Baytown', 'Bulldogs', 'TAPPS DII', '7-2', 59.66, 47.18, 'Baytown Christian'],
+              [95, 'Lometa', 'Lometa', 'Hornets', 'UIL 1A DI', '3-7', 59.43, 67.82, 'Lometa'],
+              [96, 'Brazos Valley Christian (BVCHEA)', 'Bryan', 'Mustangs', 'TAIAO DI', '2-7', 59.01, 69.14, 'BVCHEA Homes…'],
+              [97, 'Brazosport Christian', 'Lake Jackson', 'Eagles', 'TAPPS DII', '3-5', 58.83, 64.39, 'Brazosport Chri…'],
+              [98, 'Whitharral', 'Whitharral', 'Panthers', 'UIL 1A DI', '3-7', 58.6, 71.43, 'Whitharral'],
+              [99, 'Highlands', 'Irving', 'Blazers', 'TAPPS DII', '7-4', 58.59, 51.78, 'Highlands'],
+              [100, 'McLean', 'McLean', 'Tigers', 'UIL 1A DII', '6-5', 58.57, 54.95, 'McLean'],
+              [101, 'Runge', 'Runge', 'Yellowjackets', 'UIL 1A DII', '9-3', 58.38, 45.33, 'Runge'],
+              [102, 'The Christian School at Castle Hills', 'San Antonio', 'Eagles', 'TAPPS DI', '5-5', 58.37, 60.21, 'The Christian Sc…'],
+              [103, 'Fannindel', 'Ladonia', 'Falcons', 'UIL 1A DII', '9-3', 57.87, 47.13, 'Fannindel'],
+              [104, 'Bryson', 'Bryson', 'Cowboys', 'UIL 1A DI', '4-6', 57.84, 64.74, 'Bryson'],
+              [105, 'Irion County', 'Mertzon', 'Hornets', 'UIL 1A DI', '4-5', 57.65, 58.96, 'Irion County'],
+              [106, 'Harrold', 'Harrold', 'Hornets', 'UIL 1A DII', '8-4', 57.26, 50.48, 'Harrold'],
+              [107, 'Wellman-Union', 'Wellman', 'Wildcats', 'UIL 1A DII', '8-4', 57.23, 48.74, 'Wellman-Union'],
+              [108, 'East Texas Homeschool', 'Longview', 'Chargers', 'TAIAO DI', '4-5', 57.11, 51.59, 'East Texas Hom…'],
+              [109, 'Iredell', 'Iredell', 'Dragons', 'UIL 1A DII', '7-4', 57.06, 46.08, 'Iredell'],
+              [110, 'Three Way', 'Stephenville', 'Braves', 'UIL 1A DII', '9-2', 56.3, 38.33, 'Three Way'],
+              [111, 'Hart', 'Hart', 'Longhorns', 'UIL 1A DII', '9-2', 56.18, 41.5, 'Hart'],
+              [112, 'Highland', 'Roscoe', 'Hornets', 'UIL 1A DI', '7-4', 56.03, 50.2, 'Highland'],
+              [113, 'Allen Academy', 'Bryan', 'Rams', 'TAPPS DIII', '7-5', 55.8, 53.61, 'Allen Academy'],
+              [114, 'Second Baptist UM', 'Houston', 'Eagles', 'TAPPS DIII', '5-4', 55.43, 50.91, 'Second Baptist …'],
+              [115, "Leverett's Chapel", "Leverett's Chapel", 'Lions', 'UIL 1A DI', '7-3', 54.14, 47.8, "Leverett's Chapel"],
+              [116, 'Buena Vista', 'Imperial', 'Longhorns', 'UIL 1A DI', '4-6', 54.11, 62.56, 'Buena Vista'],
+              [117, 'Booker', 'Booker', 'Kiowas', 'UIL 1A DI', '5-5', 53.92, 52.95, 'Booker'],
+              [118, 'Cornerstone Christian', 'McKinney', 'Warriors', 'TAPPS DI', '6-5', 53.75, 52.02, 'Cornerstone Chr…'],
+              [119, 'Gorman', 'Gorman', 'Panthers', 'UIL 1A DI', '6-4', 53.25, 47.3, 'Gorman'],
+              [120, 'Trinidad', 'Trinidad', 'Trojans', 'UIL 1A DII', '6-4', 53.25, 48.56, 'Trinidad'],
+              [121, 'Penelope', 'Penelope', 'Wolverines', 'UIL 1A DI', '4-6', 53.08, 54.48, 'Penelope'],
+              [122, 'Knippa', 'Knippa', 'Rockcrushers', 'UIL 1A DI', '6-5', 53.05, 50.88, 'Knippa'],
+              [123, 'Rochelle', 'Rochelle', 'Hornets', 'UIL 1A DII', '5-5', 52.95, 54.88, 'Rochelle'],
+              [124, 'Apple Springs', 'Apple Springs', 'Eagles', 'UIL 1A DII', '7-3', 52.56, 45.86, 'Apple Springs'],
+              [125, 'Perrin-Whitt', 'Perrin', 'Pirates', 'UIL 1A DI', '4-5', 52.39, 55.58, 'Perrin-Whitt'],
+              [126, 'Kress', 'Kress', 'Kangaroos', 'UIL 1A DI', '3-8', 52.06, 63.71, 'Kress'],
+              [127, "O'Donnell", "O'Donnell", 'Eagles', 'UIL 1A DI', '3-7', 52.03, 62.73, "O'Donnell"],
+              [128, 'Meadow', 'Meadow', 'Broncos', 'UIL 1A DII', '7-5', 51.9, 45.05, 'Meadow'],
+              [129, 'DaVinci Academy', 'San Antonio', 'Lions', 'TCAL DI', '9-3', 51.79, 44.48, 'DaVinci Academy'],
+              [130, 'Anton', 'Anton', 'Bulldogs', 'UIL 1A DII', '7-2', 51.78, 42.92, 'Anton'],
+              [131, 'Sidney', 'Sidney', 'Eagles', 'UIL 1A DII', '3-6', 51.12, 53.72, 'Sidney'],
+              [132, 'Oakwood', 'Oakwood', 'Panthers', 'UIL 1A DII', '3-8', 50.9, 62.09, 'Oakwood'],
+              [133, 'Victoria Home School Gators', 'Victoria', 'Gators', 'TAIAO DII', '10-3', 50.53, 44.2, 'Victoria Gators …'],
+              [134, 'Woodson', 'Woodson', 'Cowboys', 'UIL 1A DII', '7-4', 50.09, 47.24, 'Woodson'],
+              [135, 'El Paso Leadership Academy', 'El Paso', 'Leaders', 'TAIAO DI', '5-4', 49.76, 51.36, 'El Paso Leaders…'],
+              [136, 'Saint Jo', 'Saint Jo', 'Panthers', 'UIL 1A DI', '6-4', 49.73, 41.51, 'Saint Jo'],
+              [137, 'Silverton', 'Silverton', 'Owls', 'UIL 1A DI', '4-6', 49.61, 51.85, 'Silverton'],
+              [138, 'Ira', 'Ira', 'Bulldogs', 'UIL 1A DI', '1-9', 49.58, 70.63, 'Ira'],
+              [139, 'Johnson County (JCSA)', 'Cleburne', 'Lions', 'TAIAO DII', '10-2', 49.49, 36.07, 'Johnson County…'],
+              [140, 'Petersburg', 'Petersburg', 'Buffaloes', 'UIL 1A DI', '3-7', 49.41, 52.03, 'Petersburg'],
+              [141, 'Campbell', 'Campbell', 'Indians', 'UIL 1A DI', '6-5', 49.33, 52.26, 'Campbell'],
+              [142, 'Rotan', 'Rotan', 'Yellowhammers', 'UIL 1A DI', '3-7', 49.29, 57.74, 'Rotan'],
+              [143, 'Grace Christian Academy', 'Perrin', 'Colts', 'TCAF', '7-3', 49.24, 44.97, 'Grace Christian …'],
+              [144, 'Springlake-Earth', 'Earth', 'Wolverines', 'UIL 1A DI', '2-8', 49.18, 65.03, 'Springlake-Earth'],
+              [145, 'Crowell', 'Crowell', 'Wildcats', 'UIL 1A DII', '5-5', 49.17, 50.94, 'Crowell'],
+              [146, 'Brookesmith', 'Brookesmith', 'Mustangs', 'UIL 1A DII', '7-3', 49.17, 47.5, 'Brookesmith'],
+              [147, 'Annapolis Christian', 'Corpus Christi', 'Warriors', 'TAPPS DIII', '5-3', 49.05, 41.89, 'Annapolis Christi…'],
+              [148, 'Gold-Burg', 'Bowie', 'Bears', 'UIL 1A DII', '3-7', 48.75, 55.18, 'Gold-Burg'],
+              [149, 'Jubilee Brownsville', 'Brownsville', 'Titans', 'TAIAO DI', '4-2', 48.28, 46.95, 'Jubilee Brownsvi…'],
+              [150, 'Legacy Christian Academy', 'Beaumont', 'Warriors', 'TAPPS DII', '2-7', 48.24, 56.83, 'Legacy Christian…'],
+              [151, 'Weatherford Christian', 'Weatherford', 'Lions', 'TAPPS DII', '4-5', 48.03, 53.22, 'Weatherford Ch…'],
+              [152, 'Prestonwood North', 'Prosper', 'Lions', 'Independent', '2-6', 47.99, 55.9, 'Prestonwood Ch…'],
+              [153, 'Morgan', 'Morgan', 'Eagles', 'UIL 1A DII', '6-3', 47.87, 38.3, 'Morgan'],
+              [154, 'Lazbuddie', 'Lazbuddie', 'Longhorns', 'UIL 1A DII', '5-4', 47.49, 50.6, 'Lazbuddie'],
+              [155, 'Baird', 'Baird', 'Bears', 'UIL 1A DI', '3-6', 47.14, 52.97, 'Baird'],
+              [156, 'Nueces Canyon', 'Barksdale', 'Panthers', 'UIL 1A DI', '4-5', 46.29, 52.27, 'Nueces Canyon'],
+              [157, 'Town East', 'San Antonio', 'Eagles', 'TAIAO DIII', '8-5', 46.1, 39.49, 'Town East Chris…'],
+              [158, 'Austin Classical', 'Austin', 'Mustangs', 'TAPPS DIII', '7-4', 46.01, 41.92, 'Austin Classical'],
+              [159, 'Grace Classical', 'Granbury', 'Gryphons', 'TAIAO DIII', '4-7', 45.99, 47.15, 'Grace Classical …'],
+              [160, 'Guthrie', 'Guthrie', 'Jaguars', 'UIL 1A DII', '2-8', 45.83, 59.17, 'Guthrie'],
+              [161, 'Burkeville', 'Burkeville', 'Mustangs', 'UIL 1A DI', '3-6', 45.34, 54.33, 'Burkeville'],
+              [162, 'Covington', 'Covington', 'Owls', 'UIL 1A DI', '3-7', 45.18, 56.05, 'Covington'],
+              [163, 'Evant', 'Evant', 'Elks', 'UIL 1A DI', '5-5', 45.08, 45.94, 'Evant'],
+              [164, 'Blanket', 'Blanket', 'Tigers', 'UIL 1A DII', '3-6', 45.08, 54.35, 'Blanket'],
+              [165, 'Fort Hancock', 'Fort Hancock', 'Mustangs', 'UIL 1A DI', '4-5', 44.99, 49.58, 'Fort Hancock'],
+              [166, 'Grayson Christian', 'Sherman', 'Falcons', 'TAIAO DIII', '6-4', 44.91, 38.79, 'Grayson Christian'],
+              [167, 'Ovilla Christian', 'Red Oak', 'Eagles', 'TAPPS DII', '4-7', 44.88, 56.1, 'Ovilla Christian'],
+              [168, 'Lakehill Prep', 'Dallas', 'Warriors', 'Independent', '2-2', 44.8, 42.03, 'Lakehill Prep'],
+              [169, 'Marfa', 'Marfa', 'Shorthorns', 'UIL 1A DII', '6-5', 44.64, 42.69, 'Marfa'],
+              [170, 'Benjamin', 'Benjamin', 'Mustangs', 'UIL 1A DII', '6-5', 44.55, 50.98, 'Benjamin'],
+              [171, 'Lefors', 'Lefors', 'Pirates', 'UIL 1A DII', '5-5', 44.52, 53.39, 'Lefors'],
+              [172, 'Texas School for the Deaf', 'Austin', 'Rangers', 'TAPPS DI', '5-4', 44.29, 50.19, 'Texas School for…'],
+              [173, "King's Academy", 'Tyler', 'Knights', 'TAIAO DII', '6-6', 44.07, 44.55, "King's Academy"],
+              [174, 'Rising Star', 'Rising Star', 'Wildcats', 'UIL 1A DII', '4-6', 44.0, 43.43, 'Rising Star'],
+              [175, 'Somerset Academy Brooks', 'San Antonio', 'Bengals', 'Independent', '3-2', 43.87, 38.24, 'Somerset Acade…'],
+              [176, 'Round Rock Christian', 'Round Rock', 'Crusaders', 'TAPPS DI', '6-4', 43.84, 44.52, 'Round Rock Chri…'],
+              [177, 'Divine Savior Academy', 'Missouri City', 'Rays', 'TAPPS DIII', '3-7', 43.81, 55.61, 'Divine Savior Ac…'],
+              [178, 'Leakey', 'Leakey', 'Eagles', 'UIL 1A DI', '3-6', 43.64, 49.63, 'Leakey'],
+              [179, 'Christian Heritage', 'Longview', 'Sentinels', 'TAPPS DIII', '5-4', 43.33, 46.17, 'Christian Heritage'],
+              [180, 'St. Joseph Catholic', 'Bryan', 'Eagles', 'TAPPS DII', '1-8', 43.25, 54.6, 'St. Joseph Cath…'],
+              [181, 'Chillicothe', 'Chillicothe', 'Eagles', 'UIL 1A DII', '3-7', 43.1, 55.38, 'Chillicothe'],
+              [182, 'Summit Christian', 'Cedar Park', 'Eagles', 'TAPPS DIII', '4-5', 42.58, 40.58, 'Summit Christia…'],
+              [183, 'Second Baptist UM', 'Cypress', 'Eagles', 'TAPPS DIII', '4-6', 42.57, 59.87, 'Second Baptist …'],
+              [184, 'Sanderson', 'Sanderson', 'Eagles', 'UIL 1A DII', '4-5', 42.38, 46.79, 'Sanderson'],
+              [185, 'Bronte', 'Bronte', 'Longhorns', 'UIL 1A DI', '4-6', 42.14, 54.63, 'Bronte'],
+              [186, 'Texas Leadership Charter', 'Midland', 'Eagles', 'TAIAO DI', '5-4', 42.1, 44.09, 'Midland Texas L…'],
+              [187, 'Santa Anna', 'Santa Anna', 'Mountaineers', 'UIL 1A DI', '3-7', 41.79, 49.6, 'Santa Anna'],
+              [188, 'Panther Creek', 'Valera', 'Panthers', 'UIL 1A DII', '5-6', 41.26, 46.46, 'Panther Creek'],
+              [189, 'Westlake Academy', 'Westlake', 'Blacksmiths', 'TCAF', '2-7', 41.03, 63.84, 'Westlake Academy'],
+              [190, 'West Texas Tornadoes', 'Slaton', 'Tornadoes', 'TAIAO DIII', '5-6', 40.98, 50.34, 'West Texas Torn…'],
+              [191, 'Brazos Valley', 'Bryan', 'Lions', 'TAIAO DII', '6-6', 40.71, 45.24, 'Brazos Valley'],
+              [192, 'Wildorado', 'Wildorado', 'Mustangs', 'UIL 1A DI', '3-6', 40.5, 52.88, 'Wildorado'],
+              [193, 'McDade', 'McDade', 'Bulldogs', 'Independent', '6-3', 40.44, 35.67, 'McDade'],
+              [194, 'Benavides', 'Benavides', 'Eagles', 'UIL 1A DII', '5-4', 40.12, 37.24, 'Benavides'],
+              [195, 'Jubilee', 'San Antonio', 'Lions', 'TAIAO DIII', '8-3', 40.08, 31.26, 'Jubilee'],
+              [196, 'New Braunfels Spartans', 'New Braunfels', 'Spartans', 'TAIAO DII', '3-7', 40.08, 52.58, 'New Braunfels S…'],
+              [197, 'Garland Christian', 'Garland', 'Swordsmen', 'TAPPS DII', '0-9', 39.98, 58.08, 'Garland Christia…'],
+              [198, 'New Braunfels Thunder', 'New Braunfels', 'Thunder', 'TAIAO DIII', '5-5', 39.95, 36.84, 'New Braunfels T…'],
+              [199, 'Groom', 'Groom', 'Tigers', 'UIL 1A DII', '3-6', 39.86, 50.53, 'Groom'],
+              [200, 'Prairie Lea', 'Prairie Lea', 'Indians', 'UIL 1A DI', '4-6', 39.37, 49.01, 'Prairie Lea'],
+              [201, 'Temple Christian', 'Fort Worth', 'Eagles', 'TAPPS DI', '3-8', 39.25, 49.12, 'Temple Christian'],
+              [202, 'Rule', 'Rule', 'Bobcats', 'UIL 1A DII', '4-5', 39.19, 40.06, 'Rule'],
+              [203, 'Arlington Heights', 'Corpus Christi', 'Lions', 'TAIAO DIII', '5-5', 39.01, 36.53, 'Arlington Heigh…'],
+              [204, 'NorthStar', 'Bulverde', 'Naturals', 'TCAL DI', '5-3', 38.98, 33.79, 'NorthStar'],
+              [205, 'Hill Country Knights', 'Bertram', 'Knights', 'TAIAO DIII', '6-4', 38.95, 34.88, 'Hill Country Kni…'],
+              [206, 'Wise County Homeschool Athletics', 'Bridgeport', 'Warriors', 'TAIAO DIII', '2-4', 38.78, 46.85, 'Wise County Ho…'],
+              [207, 'Cranfills Gap', 'Cranfills Gap', 'Lions', 'UIL 1A DII', '4-6', 38.16, 46.95, 'Cranfills Gap'],
+              [208, 'Kopperl', 'Kopperl', 'Eagles', 'UIL 1A DII', '4-6', 37.92, 42.21, 'Kopperl'],
+              [209, 'Valor North Austin', 'Austin', 'Lions', 'TAIAO DI', '5-6', 37.83, 48.98, 'Valor North Austin'],
+              [210, 'Greenville Homeschool Athletics', 'Greenville', 'Archers', 'TAIAO DII', '2-9', 37.74, 51.1, 'Greenville Home…'],
+              [211, 'NYOS Charter', 'Austin', 'Jaguars', 'TAIAO DII', '4-5', 37.73, 38.69, 'NYOS Charter'],
+              [212, 'Providence Academy', 'Rockwall', 'Lions', 'TAPPS DIII', '1-2', 37.37, 44.8, 'Providence Aca…'],
+              [213, 'Mullin', 'Mullin', 'Bulldogs', 'UIL 1A DII', '4-5', 37.16, 41.53, 'Mullin'],
+              [214, 'Loraine', 'Loraine', 'Bulldogs', 'UIL 1A DII', '3-7', 36.97, 43.84, 'Loraine'],
+              [215, 'Eden', 'Eden', 'Bulldogs', 'UIL 1A DI', '1-5', 36.97, 46.18, 'Eden'],
+              [216, 'Da Vinci', 'El Paso', 'Dragons', 'TCAL DI', '0-6', 36.93, 63.62, 'Da Vinci'],
+              [217, 'Blum', 'Blum', 'Bobcats', 'UIL 1A DI', '2-8', 36.83, 53.71, 'Blum'],
+              [218, 'Calvert', 'Calvert', 'Trojans', 'UIL 1A DII', '1-10', 36.54, 54.56, 'Calvert'],
+              [219, 'Loop', 'Loop', 'Longhorns', 'UIL 1A DII', '2-7', 36.33, 42.46, 'Loop'],
+              [220, 'San Juan Diego Catholic', 'Austin', 'Saints', 'Independent', '2-2', 35.9, 35.36, 'San Juan Diego …'],
+              [221, 'Trinity School of Texas', 'Longview', 'Titans', 'TAPPS DIII', '2-6', 35.78, 44.62, 'Trinity School of …'],
+              [222, 'Lutheran', 'San Antonio', 'Mustangs', 'TAPPS DI', '1-7', 35.3, 48.23, 'Lutheran'],
+              [223, 'Southland', 'Southland', 'Eagles', 'UIL 1A DII', '3-7', 35.2, 45.23, 'Southland'],
+              [224, "Methodist Children's Home", 'Waco', 'Bulldogs', 'TCAF', '2-7', 35.17, 51.63, 'Methodist Child…'],
+              [225, 'Concordia', 'Round Rock', 'Cardinals', 'TAPPS DII', '2-8', 35.02, 52.54, 'Concordia'],
+              [226, 'Holy Cross Catholic', 'Amarillo', 'Mustangs', 'Independent', '3-4', 34.17, 30.73, 'Holy Cross Cath…'],
+              [227, 'Miami', 'Miami', 'Warriors', 'UIL 1A DII', '1-7', 34.16, 61.02, 'Miami'],
+              [228, 'Lingleville', 'Lingleville', 'Cardinals', 'UIL 1A DI', '3-7', 33.72, 42.1, 'Lingleville'],
+              [229, 'St. Augustine', 'Laredo', 'Knights', 'TAPPS DI', '2-6', 33.62, 48.83, 'St. Augustine'],
+              [230, 'CenTex Homeschool', 'Temple', 'Chargers', 'TCAL DI', '2-9', 33.51, 47.6, 'CenTex HomeSc…'],
+              [231, 'San Jacinto Christian', 'Amarillo', 'Patriots', 'TAPPS DIII', '3-7', 33.22, 41.37, 'San Jacinto Chri…'],
+              [232, 'Dallas Academy', 'Dallas', 'Bulldogs', 'TCAF', '3-7', 33.11, 43.24, 'Dallas Academy'],
+              [233, 'Follett', 'Follett', 'Panthers', 'UIL 1A DII', '3-6', 33.03, 52.6, 'Follett'],
+              [234, 'Dawson', 'Welch', 'Dragons', 'UIL 1A DII', '3-5', 32.86, 39.94, 'Dawson'],
+              [235, 'Lueders-Avoca', 'Avoca', 'Raiders', 'UIL 1A DII', '4-5', 32.75, 32.12, 'Lueders-Avoca'],
+              [236, 'Waco Christian', 'Waco', 'Warriors', 'TCAL DII', '4-7', 32.64, 38.65, 'Waco Christian'],
+              [237, 'Avalon', 'Avalon', 'Eagles', 'UIL 1A DI', '0-9', 32.41, 58.46, 'Avalon'],
+              [238, 'Spur', 'Spur', 'Bulldogs', 'UIL 1A DI', '1-9', 32.35, 62.15, 'Spur'],
+              [239, "O'Connell", 'Galveston', 'Buccaneers', 'Independent', '1-4', 32.29, 45.2, "O'Connell"],
+              [240, "St. Mary's", 'Taylor', 'Rams', 'TAIAO DIII', '5-5', 31.87, 31.47, "St. Mary's"],
+              [241, 'Founders Classical', 'Conroe', 'Voyagers', 'TAIAO DII', '1-4', 31.15, 53.79, 'Founders Classi…'],
+              [242, 'Calvary Academy', 'Denton', 'Lions', 'TAPPS DII', '2-6', 31.15, 47.89, 'Calvary Academy'],
+              [243, 'Buckholts', 'Buckholts', 'Badgers', 'UIL 1A DII', '3-7', 30.7, 49.09, 'Buckholts'],
+              [244, 'Valor South Austin', 'Austin', 'Falcons', 'TAIAO DII', '2-8', 30.52, 44.4, 'Valor South Austin'],
+              [245, 'Paint Rock', 'Paint Rock', 'Indians', 'UIL 1A DI', '1-9', 30.37, 52.26, 'Paint Rock'],
+              [246, 'Coastal Christian', 'Corpus Christi', 'Badgers', 'TAIAO DII', '4-6', 29.97, 33.07, 'Coastal Christia…'],
+              [247, 'Panhandle Christian (PCHEA)', 'Amarillo', 'Warriors', 'TAIAO DII', '3-7', 29.5, 40.32, 'Panhandle Chris…'],
+              [248, 'Trent', 'Trent', 'Gorillas', 'UIL 1A DII', '2-8', 29.32, 44.78, 'Trent'],
+              [249, 'Newman International', 'Cedar Hill', 'Warriors', 'TAIAO DII', '2-9', 29.27, 48.46, 'Newman Intern…'],
+              [250, 'Forestburg', 'Forestburg', 'Longhorns', 'UIL 1A DII', '2-7', 29.14, 42.46, 'Forestburg'],
+              [251, 'Throckmorton', 'Throckmorton', 'Greyhounds', 'UIL 1A DII', '3-7', 29.12, 40.15, 'Throckmorton'],
+              [252, 'Our Lady of the Hills', 'Kerrville', 'Hawks', 'TAPPS DIII', '0-7', 29.06, 54.33, 'Our Lady of the …'],
+              [253, 'Dell City', 'Dell City', 'Cougars', 'UIL 1A DII', '3-5', 28.52, 43.87, 'Dell City'],
+              [254, 'Holy Cross', 'Midland', 'Crusaders', 'TAPPS DIII', '0-8', 27.86, 54.74, 'Holy Cross'],
+              [255, 'Immanuel Christian', 'El Paso', 'Warriors', 'Independent', '1-4', 27.47, 40.0, 'Immanuel Christi…'],
+              [256, 'Bruni', 'Bruni', 'Badgers', 'UIL 1A DI', '0-10', 27.2, 51.85, 'Bruni'],
+              [257, 'Poetry Christian', 'Poetry', 'Pioneers', 'TCAL DII', '1-8', 26.63, 44.38, 'Poetry Commun…'],
+              [258, 'Ignite Community', 'Mesquite', 'Guardians', 'TAIAO DIII', '0-6', 26.59, 51.62, 'Ignite Communi…'],
+              [259, 'Texas Empowerment Academy', 'Austin', 'Panthers', 'TAIAO DIII', '1-7', 26.3, 35.47, 'Texas Empower…'],
+              [260, 'Jubilee Lake View', 'San Antonio', 'Rams', 'TAIAO DIII', '1-8', 26.13, 37.81, 'Jubilee Lake Vie…'],
+              [261, 'Bynum', 'Bynum', 'Bulldogs', 'UIL 1A DII', '1-9', 25.8, 42.75, 'Bynum'],
+              [262, 'Ranger', 'Ranger', 'Bulldogs', 'UIL 1A DI', '1-9', 25.74, 46.49, 'Ranger'],
+              [263, 'Lohn', 'Lohn', 'Eagles', 'UIL 1A DII', '2-8', 25.62, 45.88, 'Lohn'],
+              [264, 'Gholson', 'Waco', 'Wildcats', 'UIL 1A DI', '1-8', 22.65, 44.83, 'Gholson'],
+              [265, 'Lorenzo', 'Lorenzo', 'Hornets', 'UIL 1A DII', '2-9', 22.37, 41.79, 'Lorenzo'],
+              [266, 'High Island', 'High Island', 'Cardinals', 'TCAL DII', '0-9', 20.84, 46.32, 'High Island'],
+              [267, 'Big Springs Charter School', 'Leakey', 'Hawks', 'TAIAO DII', '1-9', 20.58, 40.48, 'Big Springs Char…'],
+              [268, 'Valor Kyle', 'Kyle', 'Kingfishers', 'TAIAO DIII', '0-7', 18.97, 33.85, 'Valor Kyle'],
+              [269, 'Plainview Classical', 'Plainview', 'Eagles', 'TAIAO DII', '1-10', 18.46, 47.96, 'Plainview Classi…'],
+              [270, 'Fruitvale', 'Fruitvale', 'Bobcats', 'UIL 1A DI', '1-8', 18.01, 38.86, 'Fruitvale'],
+              [271, 'Victoria Home School Cobras', 'Victoria', 'Cobras', 'TAIAO DIII', '1-10', 17.84, 36.58, 'Victoria Cobra H…'],
+              [272, 'Community Christian', 'Mineral Wells', 'Warriors', 'TAIAO DIII', '0-4', 17.46, 34.4, 'Community Chri…'],
+              [273, 'Olfen', 'Rowena', 'Mustangs', 'UIL 1A DII', '1-9', 17.22, 37.24, 'Olfen'],
+              [274, 'Valor Leander', 'Leander', 'Griffins', 'TAIAO DIII', '1-8', 16.98, 36.59, 'Valor Leander'],
+              [275, 'Paint Creek', 'Haskell', 'Pirates', 'UIL 1A DII', '1-9', 16.58, 36.0, 'Paint Creek'],
+              [276, 'Amherst', 'Amherst', 'Bulldogs', 'UIL 1A DII', '0-7', 15.27, 51.88, 'Amherst'],
+              [277, 'Westhoff', 'Westhoff', 'Warriors', 'UIL 1A DII', '0-5', 15.05, 37.07, 'Westhoff Acade…'],
+              [278, 'Sierra Blanca', 'Sierra Blanca', 'Vaqueros', 'UIL 1A DII', '2-6', 13.81, 42.06, 'Sierra Blanca'],
+              [279, "St. Paul's Prep", 'Arlington', 'Lions', 'TCAF', '0-7', 13.67, 43.55, "St. Paul's Prep"],
+              [280, 'Compass Rose', 'San Antonio', 'Polar Bears', 'TAIAO DII', '0-4', 12.95, 32.87, 'Compass Rose L…'],
+              [281, 'Walnut Springs', 'Walnut Springs', 'Hornets', 'UIL 1A DII', '0-10', 8.91, 42.09, 'Walnut Springs'],
+              [282, 'Savoy', 'Savoy', 'Cardinals', 'UIL 1A DI', '0-9', 8.33, 45.3, 'Savoy'],
+              [283, 'Moran', 'Moran', 'Bulldogs', 'UIL 1A DII', '0-9', 8.24, 39.68, 'Moran'],
+          ]
+          import json, re, hashlib, string
+          from pathlib import Path
+          from collections import Counter
+          from PIL import Image
+
+          YEAR=2026
+          FILE='teams/north_america/tx6.json'
+          RAW='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          SOURCE='https://www.maxpreps.com/tx/football/rankings/1/?teamsize=8'
+          ATTR=['passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline']
+          # MaxPreps rank, proposed OVR; order approved for the first 15.
+          TOP=[(7,55),(1,48),(2,48),(6,47),(4,46),(3,45),(5,44),(8,43),(9,42),(10,42),(11,41),(12,41),(24,41),(13,40),(14,40)]
+          OVERRIDES=dict(TOP)
+          TOP_ORDER={rank:i for i,(rank,_) in enumerate(TOP)}
+          RESERVED={7:'GOR',1:'BCO',2:'MEN',6:'JAY',4:'UNH',3:'WHF',5:'CVC',8:'AQU',9:'WAV',10:'HER',11:'NCA',12:'EMW',24:'STR',13:'RAN',14:'TXW'}
+
+          def read(p): return json.loads(Path(p).read_text())
+          def write(p,d):
+              p=Path(p); p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          def unique(a): return list(dict.fromkeys(a))
+          def norms(a):
+              a=' '.join(a.lower().strip().split());return unique([a,a.replace(' ','_'),a.replace('_',' ')])
+          def letters(a): return re.sub('[^A-Z]','',a.upper())
+          def code_for(school,city,used):
+              s=letters(school); c=letters(city); words=re.findall('[A-Za-z]+',school)
+              initials=''.join(w[0].upper() for w in words)
+              candidates=[s[:3], (initials+s)[:3], (s[:2]+c)[:3], (c[:2]+s)[:3]]
+              candidates += [s[:2]+k for k in string.ascii_uppercase]+[c[:2]+k for k in string.ascii_uppercase]
+              for candidate in candidates:
+                  if len(candidate)==3 and candidate not in used: return candidate
+              for a in string.ascii_uppercase:
+                  for b in string.ascii_uppercase:
+                      for c in string.ascii_uppercase:
+                          if a+b+c not in used: return a+b+c
+              raise ValueError('No unused code')
+
+          def estimate(rank,rating,sos,w,l):
+              if rank in OVERRIDES: return OVERRIDES[rank]
+              # Power rating is primary. Win rate and SOS make modest, bounded adjustments.
+              # The approved top 15 are reserved; remaining teams cannot exceed 39.
+              base=10+29*max(0,min(1,(rating-8.24)/(81.11-8.24)))
+              adjustment=0.8*(2*w/(w+l)-1)+0.5*max(-1,min(1,(sos-55)/25))
+              return max(10,min(39,round(base+adjustment)))
+
+          assert len(ROWS)==283 and sorted(r[0] for r in ROWS)==list(range(1,284))
+          manifest=read('catalogs/tx6-logo-manifest.json')
+          assert len(manifest)==283 and sorted(x['rank'] for x in manifest)==list(range(1,284))
+          logos={x['rank']:x for x in manifest}
+          # Validate actual committed image files, not just URLs.
+          for rank,school,city,*_ in ROWS:
+              m=logos[rank]; assert m['status']=='pass' and m['school']==school and m['city']==city,(rank,school,city,m)
+              p=Path(m['path']); assert re.fullmatch(r'assets/logos/tx6/\d{3}-[a-z0-9-]+\.(png|jpg|webp|gif)',str(p)) and p.name.startswith(f'{rank:03d}-'),p
+              raw=p.read_bytes(); assert hashlib.sha256(raw).hexdigest()==m['bytes_sha256'],p
+              with Image.open(p) as im:
+                  assert im.format in ('PNG','JPEG','WEBP','GIF') and min(im.size)>=20,p
+                  im.verify()
+          assert len({m['path'] for m in manifest})==283
+          codes=dict(RESERVED); used=set(codes.values())
+          for rank,school,city,*_ in sorted(ROWS,key=lambda x:(x[1].lower(),x[2].lower(),x[0])):
+              if rank not in codes:
+                  codes[rank]=code_for(school,city,used);used.add(codes[rank])
+          assert len(set(codes.values()))==283
+          school_counts=Counter(x[1].casefold() for x in ROWS)
+          # Use city-qualified display names where school names repeat.
+          teams=[]
+          for rank,school,city,mascot,classification,record,rating,sos,original in ROWS:
+              w,l=map(int,record.split('-')); ovr=estimate(rank,rating,sos,w,l)
+              code=codes[rank]; ident='TX6_'+code; key=f'{ident}_{YEAR}'
+              base=school if not mascot or school.casefold().endswith(mascot.casefold()) else school+' '+mascot
+              name=f'{base} ({city})' if school_counts[school.casefold()]>1 else base
+              # No splits in the source: equal stat priors avoid inventing measured unit strengths.
+              vals=[60,68,46,48,54,54] if rank==7 else [ovr]*6
+              assert sum(vals)==6*ovr and all(10<=v<=200 for v in vals)
+              aliases=unique([name,base,school,ident,key,f'TX6 {school}',f'TX6 {name}',f'TX6 {code}',f'TX6 {code} {YEAR}',f'{school} {city}',f'{city} {school}',f'TX6 {school} {city}',f'{name} {YEAR}'])
+              group=classification.split()[0] if classification!='Independent' else 'Independent'
+              m=logos[rank]
+              t=dict(id=ident,code=code,name=name,aliases=aliases,league='TX6',country='United States',state='Texas',city=city,school=school,mascot=mascot,season=YEAR,conference=group,conference_name=group,division=classification,classification_status='provisional',team_type='high_school',emoji_name=f'tx6_{code.lower()}',emoji_id=None,playable=True,status='active',default_ruleset='SIXMAN',rating_status='estimated',rating_version='TX6_V1',rating_basis=('User-approved historical-dominance exception and offensive profile' if rank==7 else 'User-approved top-15 overall; neutral unit priors' if rank in OVERRIDES else 'MaxPreps power rating with small record and schedule adjustments; neutral unit priors'),rating_source=SOURCE,source_snapshot='2026-12-17',maxpreps_rank=rank,maxpreps_display_name=original,maxpreps_rating=rating,strength_of_schedule=sos,season_record={'wins':w,'losses':l,'ties':0},logo=RAW+m['path'],logo_source=m.get('url') or 'User-supplied logo',stats=dict(zip(ATTR,vals)),overall=ovr,rating_tier='Historic' if ovr>50 else 'Elite' if ovr>=40 else 'Contender' if ovr>=33 else 'Strong' if ovr>=27 else 'Average' if ovr>=20 else 'Below average' if ovr>=15 else 'Developing')
+              teams.append(t)
+          ordered=sorted(teams,key=lambda t:(-t['overall'],TOP_ORDER.get(t['maxpreps_rank'],999),-t['maxpreps_rating'],t['maxpreps_rank']))
+          for i,t in enumerate(ordered,1): t['national_rank']=i;t['tx6_rank']=i
+          assert [(t['maxpreps_rank'],t['overall']) for t in ordered[:15]]==TOP
+          # Catalog in display name order; index positions must match actual ordering.
+          teams.sort(key=lambda t:(t['name'].casefold(),t['city']))
+          idx=read('catalogs/team_index.json'); browse=read('catalogs/browse.json'); leagues=read('catalogs/leagues.json'); countries=read('catalogs/countries.json'); rules=read('catalogs/rulesets.json')
+          assert rules['league_defaults']['TX6']=='SIXMAN'
+          old={k:v for k,v in idx['teams'].items() if v.get('league')!='TX6'}
+          idx['teams']=dict(old)
+          def choices(keys): return '\n'.join(f"{idx['teams'][k]['name']} ({idx['teams'][k]['league']}, {idx['teams'][k]['season']}) — `!stats {k}`" for k in keys)
+          for k,v in list(idx['lookup'].items()):
+              keep=[x for x in v['keys'] if not x.startswith('TX6_')]
+              if keep==v['keys']: continue
+              if not keep: del idx['lookup'][k]
+              else: v.update(keys=keep,count=len(keep),choices=choices(keep))
+          # Do not introduce ambiguous bare 3-letter codes into established leagues. Full TX6 IDs always work.
+          for pos,t in enumerate(teams):
+              key=f"{t['id']}_{YEAR}"
+              idx['teams'][key]={k:t[k] for k in ('id','season','name','league','code')}|{'file':FILE,'position':pos}
+              for alias in unique([n for a in t['aliases'] for n in norms(a)]):
+                  v=idx['lookup'].setdefault(alias,{'count':0,'keys':[],'choices':''})
+                  if key not in v['keys']:
+                      v['keys'].append(key);v['count']=len(v['keys']);v['choices']=choices(v['keys'])
+          assert all(idx['teams'][k]==v for k,v in old.items())
+          for t in teams:
+              key=f"{t['id']}_{YEAR}"; assert idx['lookup'][key.lower()]['keys']==[key]
+          # Paginated browse groups; avoid Discord's 4096-character description limit.
+          pa=browse['pages'];al=browse['aliases']
+          for k in list(pa):
+              if k=='TX6' or k.startswith('TX6_'): del pa[k]
+          for k in list(al):
+              if al[k]=='TX6' or al[k].startswith('TX6_'): del al[k]
+          def page(key,title,body,aliases):
+              assert len(body)<=3900,(key,len(body))
+              pa[key]={'title':title,'body':body}
+              for a in aliases:
+                  for n in norms(a):
+                      assert n not in al or al[n]==key,(n,al.get(n),key)
+                      al[n]=key
+          def listing(ts): return '\n'.join(f"#{t['tx6_rank']} `{t['id']}_{YEAR}` — {t['name']} ({t['overall']} OVR)" for t in ts)
+          def group_pages(key,label,ts,command,aliases):
+              n=(len(ts)+24)//25
+              links='\n'.join(f'`!leagues {command} {i+1}` — {25*i+1}–{min(25*i+25,len(ts))}' for i in range(n))
+              if n==1: page(key,label,listing(ts),aliases+[command+' 1']);return
+              page(key,label,f'**{len(ts)} teams**\n'+links,aliases)
+              for i in range(n):
+                  page(f'{key}_{i+1}',f'{label} — {i+1}/{n}',listing(ts[i*25:(i+1)*25]),[f'{command} {i+1}'])
+          groups=sorted(set(t['conference'] for t in teams)); divs=sorted(set(t['division'] for t in teams))
+          body='**2026 — 283 teams • Six-man • No mercy rule**\n\n`!leagues TX6 Top25` — GridironNexus rankings\n`!leagues TX6 All` — all teams, paginated\n\n**Associations (provisional)**\n'+'\n'.join(f"`!leagues TX6 {g}` — {sum(t['conference']==g for t in teams)} teams" for g in groups)+'\n\nUse a full team code in `!stats` or the simulation lobby.'
+          page('TX6','🇺🇸 Texas High School Six-Man Football',body,['tx6','texas six-man','texas high school six-man football'])
+          page('TX6_TOP25','TX6 — Top 25',listing(ordered[:25]),['tx6 top25','tx6 top 25'])
+          group_pages('TX6_ALL','TX6 — All teams',ordered,'TX6 All',['tx6 all'])
+          for g in groups:
+              k='TX6_'+g.upper(); subset=[t for t in ordered if t['conference']==g]
+              group_pages(k,'TX6 — '+g,subset,'TX6 '+g,['tx6 '+g])
+          for div in divs:
+              if div in groups: continue
+              k='TX6_'+re.sub('[^A-Z0-9]+','_',div.upper()); subset=[t for t in ordered if t['division']==div]
+              group_pages(k,'TX6 — '+div,subset,'TX6 '+div,['tx6 '+div])
+              # Add direct division links to association's menu (not to a 25-team listing).
+              g=subset[0]['conference']; gkey='TX6_'+g.upper()
+              pa[gkey]['body']+='\n`!leagues TX6 '+div+'` — '+str(len(subset))+' teams'
+              assert len(pa[gkey]['body'])<=3900
+          leagues['leagues']=[x for x in leagues['leagues'] if x['id']!='TX6']+[{'id':'TX6','name':'Texas High School Six-Man Football','aliases':['TX6','Texas Six-Man','Texas High School Six-Man Football'],'category':'high_school','gender':'men','type':'outdoor','file':FILE}]
+          usa=next(c for c in countries['countries'] if c['id']=='USA');usa['leagues']=unique(usa['leagues']+['TX6'])
+          write(FILE,{'schema':1,'league':'TX6','season':YEAR,'rating_version':'TX6_V1','source_snapshot':'2026-12-17','classification_status':'provisional','rating_note':'Simulation estimates, not measured unit statistics. The top 15 and Gordon split are user-approved; other ratings use the saved MaxPreps ranking snapshot. Association assignments and school identities are provisional; combined MaxPreps small-sided filter is not independent confirmation of every program format.','teams':teams})
+          for p,d in [('catalogs/team_index.json',idx),('catalogs/browse.json',browse),('catalogs/leagues.json',leagues),('catalogs/countries.json',countries)]:write(p,d)
+          print('Registered 283 TX6 teams; all committed logo hashes verified; original teams preserved.')
+          for t in ordered[:15]:print(t['tx6_rank'],t['id'],t['name'],t['overall'],t['stats'])
+          print('Rating range:',min(t['overall'] for t in teams),max(t['overall'] for t in teams))
+          print('Provisional classifications:',dict(Counter(t['division'] for t in teams)))
+          print('Browse pages:',sum(k.startswith('TX6') for k in pa))
+          PYTHON
+      - name: Commit TX6 catalog and lookup updates
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- teams/north_america/tx6.json catalogs/team_index.json catalogs/browse.json catalogs/leagues.json catalogs/countries.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Register 283 Texas six-man football teams'
+            git push origin HEAD:main
+          fi
