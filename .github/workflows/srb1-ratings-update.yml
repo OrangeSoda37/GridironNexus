@@ -1,0 +1,91 @@
+name: Prva Liga (SRB1) Ratings Update
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  ratings:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Rebalance all 34 Prva Liga teams
+        run: |
+          python3 <<'PYTHON'
+          import json, os, copy
+          from pathlib import Path
+          path = Path('teams/europe/srb1.json')
+          data = json.loads(path.read_text(encoding='utf-8'))
+          assert data['league'] == 'SRB1'
+          # Approved top ten; remaining teams conservatively rescaled from V1.
+          ratings = {
+              'KWB':86, 'VUK':84, 'NSD':77, 'BLD':71, 'BAN':70,
+              'BUC':68, 'CAW':67, 'IND':65, 'PAN':64, 'KRC':63,
+              'KLK':60, 'JBH':57, 'NIM':55, 'SIR':55, 'NWD':54,
+              'JSC':51, 'KIM':50, 'NKG':50, 'MLF':49, 'OST':44,
+              'VRL':44, 'BGB':41, 'SOC':41, 'JCU':40, 'SAS':40,
+              'SMB':40, 'ZEG':40, 'NIS':39, 'VRH':39, 'ELE':39,
+              'CMD':38, 'KUH':38, 'POO':38, 'POP':34,
+          }
+          fields = ('passing_offense','rushing_offense','passing_defense',
+                    'rushing_defense','special_teams','discipline')
+          teams = data['teams']
+          assert len(teams) == len(ratings) == 34
+          assert {t['code'] for t in teams} == set(ratings)
+          assert all(t['id'] == 'SRB1_' + t['code'] for t in teams)
+          before = copy.deepcopy(teams)
+          ranked = sorted(teams, key=lambda t: (-ratings[t['code']], t['code']))
+          ranks = {t['code']: i+1 for i,t in enumerate(ranked)}
+          version = 'SRB1_HIST_V2'
+          basis = ('Historical composite simulation estimate calibrated to existing AFLE, EFA and HFL ratings. '
+                   'Top ten approved by project owner; remaining teams rescaled from provisional V1 ratings. '
+                   'Offense/defense differences retained from V1 as proxies; passing and rushing not independently measured; '
+                   'special teams and discipline neutral. Not measured player statistics or a full match-by-match model.')
+          for t in teams:
+              old = t['overall']
+              new = ratings[t['code']]
+              assert set(t['stats']) == set(fields)
+              assert sum(t['stats'].values()) == 6*old
+              # Retain the existing offense/defense profile and recenter all six stats.
+              t['stats'] = {k: new + t['stats'][k] - old for k in fields}
+              assert all(10 <= v <= 200 for v in t['stats'].values())
+              assert sum(t['stats'].values()) == 6*new
+              t['overall'] = new
+              t['league_rank'] = ranks[t['code']]
+              t['rating_version'] = version
+              t['rating_status'] = 'estimated'
+              t['rating_basis'] = basis
+          allowed = {'stats','overall','league_rank','rating_version','rating_status','rating_basis'}
+          for old,new in zip(before,teams):
+              assert {k:v for k,v in old.items() if k not in allowed} == {k:v for k,v in new.items() if k not in allowed}
+          data['rating_version'] = version
+          data['rating_status'] = 'estimated'
+          data['rating_method'] = basis + ' Historical seasons and source records unchanged.'
+          path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          previous = {t['code']: t['overall'] for t in before}
+          summary = ['## Prva Liga ratings V2', '', '| Rank | Team | Previous | New |', '|---:|---|---:|---:|']
+          for t in ranked:
+              summary.append(f"| {t['league_rank']} | {t['name']} | {previous[t['code']]} | {t['overall']} |")
+          summary.extend(['',f"Average overall: {sum(ratings.values())/34:.1f}", '', 'All 34 teams validated. IDs, seasons, order, logos and aliases unchanged.'])
+          report = '\n'.join(summary)+'\n'
+          print(report)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as f:
+              f.write(report)
+          PYTHON
+      - name: Commit ratings only
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- teams/europe/srb1.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Rebalance Prva Liga historical ratings V2"
+            git push origin HEAD:main
+          fi
