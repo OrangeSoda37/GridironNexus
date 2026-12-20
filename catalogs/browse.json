@@ -913,7 +913,57 @@
     "ncfa mid-atlantic": "NCFA_MA",
     "ncfa_mid-atlantic": "NCFA_MA",
     "ncfa mid atlantic": "NCFA_MA",
-    "ncfa_mid_atlantic": "NCFA_MA"
+    "ncfa_mid_atlantic": "NCFA_MA",
+    "usports": "USPORTS",
+    "u sports": "USPORTS",
+    "u_sports": "USPORTS",
+    "u sports football": "USPORTS",
+    "u_sports_football": "USPORTS",
+    "usports football": "USPORTS",
+    "usports_football": "USPORTS",
+    "cis football": "USPORTS",
+    "cis_football": "USPORTS",
+    "cis": "USPORTS",
+    "usports all": "USPORTS_ALL",
+    "usports_all": "USPORTS_ALL",
+    "u sports all": "USPORTS_ALL",
+    "u_sports_all": "USPORTS_ALL",
+    "usports cw": "USPORTS_CW",
+    "usports_cw": "USPORTS_CW",
+    "u sports cw": "USPORTS_CW",
+    "u_sports_cw": "USPORTS_CW",
+    "usports canada west": "USPORTS_CW",
+    "usports_canada_west": "USPORTS_CW",
+    "u sports canada west": "USPORTS_CW",
+    "u_sports_canada_west": "USPORTS_CW",
+    "usports oua": "USPORTS_OUA",
+    "usports_oua": "USPORTS_OUA",
+    "u sports oua": "USPORTS_OUA",
+    "u_sports_oua": "USPORTS_OUA",
+    "usports ontario university athletics": "USPORTS_OUA",
+    "usports_ontario_university_athletics": "USPORTS_OUA",
+    "u sports ontario university athletics": "USPORTS_OUA",
+    "u_sports_ontario_university_athletics": "USPORTS_OUA",
+    "usports rseq": "USPORTS_RSEQ",
+    "usports_rseq": "USPORTS_RSEQ",
+    "u sports rseq": "USPORTS_RSEQ",
+    "u_sports_rseq": "USPORTS_RSEQ",
+    "usports réseau du sport étudiant du québec": "USPORTS_RSEQ",
+    "usports_réseau_du_sport_étudiant_du_québec": "USPORTS_RSEQ",
+    "usports reseau du sport etudiant du quebec": "USPORTS_RSEQ",
+    "usports_reseau_du_sport_etudiant_du_quebec": "USPORTS_RSEQ",
+    "u sports réseau du sport étudiant du québec": "USPORTS_RSEQ",
+    "u_sports_réseau_du_sport_étudiant_du_québec": "USPORTS_RSEQ",
+    "u sports reseau du sport etudiant du quebec": "USPORTS_RSEQ",
+    "u_sports_reseau_du_sport_etudiant_du_quebec": "USPORTS_RSEQ",
+    "usports aus": "USPORTS_AUS",
+    "usports_aus": "USPORTS_AUS",
+    "u sports aus": "USPORTS_AUS",
+    "u_sports_aus": "USPORTS_AUS",
+    "usports atlantic university sport": "USPORTS_AUS",
+    "usports_atlantic_university_sport": "USPORTS_AUS",
+    "u sports atlantic university sport": "USPORTS_AUS",
+    "u_sports_atlantic_university_sport": "USPORTS_AUS"
   },
   "pages": {
     "ALL": {
@@ -1939,6 +1989,30 @@
     "NCFA_MA": {
       "title": "NCFA — Mid-Atlantic",
       "body": "🇺🇸 `NCFA_CSU_2026` — Coppin State Bald Eagles (Club) (70 OVR)\n🇺🇸 `NCFA_SHU_2026` — Sacred Heart Pioneers (Club) (54 OVR)\n🇺🇸 `NCFA_CLK_2026` — Clarkson Golden Knights (Club) (49 OVR)\n🇺🇸 `NCFA_COL_2026` — Columbus State Cougars (Club) (47 OVR)\n🇺🇸 `NCFA_GMU_2026` — George Mason Patriots (Club) (44 OVR)\n🇺🇸 `NCFA_UVM_2026` — Vermont Catamounts (Club) (30 OVR)"
+    },
+    "USPORTS": {
+      "title": "🇨🇦 U SPORTS Football",
+      "body": "**2026 — 27 Playable Teams**\n\n**Conferences**\n`!leagues USPORTS CW` — Canada West (6 teams)\n`!leagues USPORTS OUA` — Ontario University Athletics (11 teams)\n`!leagues USPORTS RSEQ` — Réseau du sport étudiant du Québec (6 teams)\n`!leagues USPORTS AUS` — Atlantic University Sport (4 teams)\n\n`!leagues USPORTS All` — all 27 teams"
+    },
+    "USPORTS_ALL": {
+      "title": "🇨🇦 U SPORTS — All Teams",
+      "body": "🇨🇦 `USPORTS_MTL_2026` — Montréal Carabins (100 OVR)\n🇨🇦 `USPORTS_WES_2026` — Western Mustangs (98 OVR)\n🇨🇦 `USPORTS_LAV_2026` — Laval Rouge et Or (97 OVR)\n🇨🇦 `USPORTS_UBC_2026` — UBC Thunderbirds (92 OVR)\n🇨🇦 `USPORTS_QUE_2026` — Queen's Gaels (91 OVR)\n🇨🇦 `USPORTS_REG_2026` — Regina Rams (87 OVR)\n🇨🇦 `USPORTS_WIN_2026` — Windsor Lancers (86 OVR)\n🇨🇦 `USPORTS_SAS_2026` — Saskatchewan Huskies (85 OVR)\n🇨🇦 `USPORTS_SMU_2026` — Saint Mary's Huskies (83 OVR)\n🇨🇦 `USPORTS_MCG_2026` — McGill Redbirds (82 OVR)\n🇨🇦 `USPORTS_OTT_2026` — Ottawa Gee-Gees (80 OVR)\n🇨🇦 `USPORTS_MCM_2026` — McMaster Marauders (79 OVR)\n🇨🇦 `USPORTS_LAU_2026` — Laurier Golden Hawks (78 OVR)\n🇨🇦 `USPORTS_GUE_2026` — Guelph Gryphons (77 OVR)\n🇨🇦 `USPORTS_MAN_2026` — Manitoba Bisons (76 OVR)\n🇨🇦 `USPORTS_SFX_2026` — St. Francis Xavier X-Men (73 OVR)\n🇨🇦 `USPORTS_CON_2026` — Concordia Stingers (71 OVR)\n🇨🇦 `USPORTS_CAL_2026` — Calgary Dinos (70 OVR)\n🇨🇦 `USPORTS_WAT_2026` — Waterloo Warriors (65 OVR)\n🇨🇦 `USPORTS_YOR_2026` — York Lions (62 OVR)\n🇨🇦 `USPORTS_ACA_2026` — Acadia Axemen (60 OVR)\n🇨🇦 `USPORTS_SHE_2026` — Sherbrooke Vert et Or (58 OVR)\n🇨🇦 `USPORTS_BIS_2026` — Bishop's Gaiters (57 OVR)\n🇨🇦 `USPORTS_ALB_2026` — Alberta Golden Bears (56 OVR)\n🇨🇦 `USPORTS_CAR_2026` — Carleton Ravens (55 OVR)\n🇨🇦 `USPORTS_MTA_2026` — Mount Allison Mounties (54 OVR)\n🇨🇦 `USPORTS_TOR_2026` — Toronto Varsity Blues (50 OVR)"
+    },
+    "USPORTS_CW": {
+      "title": "🇨🇦 U SPORTS — Canada West",
+      "body": "🇨🇦 `USPORTS_UBC_2026` — UBC Thunderbirds (92 OVR)\n🇨🇦 `USPORTS_REG_2026` — Regina Rams (87 OVR)\n🇨🇦 `USPORTS_SAS_2026` — Saskatchewan Huskies (85 OVR)\n🇨🇦 `USPORTS_MAN_2026` — Manitoba Bisons (76 OVR)\n🇨🇦 `USPORTS_CAL_2026` — Calgary Dinos (70 OVR)\n🇨🇦 `USPORTS_ALB_2026` — Alberta Golden Bears (56 OVR)"
+    },
+    "USPORTS_OUA": {
+      "title": "🇨🇦 U SPORTS — Ontario University Athletics",
+      "body": "🇨🇦 `USPORTS_WES_2026` — Western Mustangs (98 OVR)\n🇨🇦 `USPORTS_QUE_2026` — Queen's Gaels (91 OVR)\n🇨🇦 `USPORTS_WIN_2026` — Windsor Lancers (86 OVR)\n🇨🇦 `USPORTS_OTT_2026` — Ottawa Gee-Gees (80 OVR)\n🇨🇦 `USPORTS_MCM_2026` — McMaster Marauders (79 OVR)\n🇨🇦 `USPORTS_LAU_2026` — Laurier Golden Hawks (78 OVR)\n🇨🇦 `USPORTS_GUE_2026` — Guelph Gryphons (77 OVR)\n🇨🇦 `USPORTS_WAT_2026` — Waterloo Warriors (65 OVR)\n🇨🇦 `USPORTS_YOR_2026` — York Lions (62 OVR)\n🇨🇦 `USPORTS_CAR_2026` — Carleton Ravens (55 OVR)\n🇨🇦 `USPORTS_TOR_2026` — Toronto Varsity Blues (50 OVR)"
+    },
+    "USPORTS_RSEQ": {
+      "title": "🇨🇦 U SPORTS — Réseau du sport étudiant du Québec",
+      "body": "🇨🇦 `USPORTS_MTL_2026` — Montréal Carabins (100 OVR)\n🇨🇦 `USPORTS_LAV_2026` — Laval Rouge et Or (97 OVR)\n🇨🇦 `USPORTS_MCG_2026` — McGill Redbirds (82 OVR)\n🇨🇦 `USPORTS_CON_2026` — Concordia Stingers (71 OVR)\n🇨🇦 `USPORTS_SHE_2026` — Sherbrooke Vert et Or (58 OVR)\n🇨🇦 `USPORTS_BIS_2026` — Bishop's Gaiters (57 OVR)"
+    },
+    "USPORTS_AUS": {
+      "title": "🇨🇦 U SPORTS — Atlantic University Sport",
+      "body": "🇨🇦 `USPORTS_SMU_2026` — Saint Mary's Huskies (83 OVR)\n🇨🇦 `USPORTS_SFX_2026` — St. Francis Xavier X-Men (73 OVR)\n🇨🇦 `USPORTS_ACA_2026` — Acadia Axemen (60 OVR)\n🇨🇦 `USPORTS_MTA_2026` — Mount Allison Mounties (54 OVR)"
     }
   }
 }

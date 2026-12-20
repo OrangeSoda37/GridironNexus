@@ -239,12 +239,13 @@
       "choices": "Montreal Alouettes (CFL, 2026) — `!stats CFL_MTL_2026`\nMontreal Alouettes (CFL, 1977) — `!stats CFL_MTL_1977`"
     },
     "mtl": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "CFL_MTL_2026",
-        "CFL_MTL_1977"
+        "CFL_MTL_1977",
+        "USPORTS_MTL_2026"
       ],
-      "choices": "Montreal Alouettes (CFL, 2026) — `!stats CFL_MTL_2026`\nMontreal Alouettes (CFL, 1977) — `!stats CFL_MTL_1977`"
+      "choices": "Montreal Alouettes (CFL, 2026) — `!stats CFL_MTL_2026`\nMontreal Alouettes (CFL, 1977) — `!stats CFL_MTL_1977`\nMontréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
     },
     "montreal alouettes": {
       "count": 2,
@@ -298,11 +299,12 @@
       "choices": "Ottawa Redblacks (CFL, 2026) — `!stats CFL_OTT_2026`"
     },
     "ott": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "CFL_OTT_2026"
+        "CFL_OTT_2026",
+        "USPORTS_OTT_2026"
       ],
-      "choices": "Ottawa Redblacks (CFL, 2026) — `!stats CFL_OTT_2026`"
+      "choices": "Ottawa Redblacks (CFL, 2026) — `!stats CFL_OTT_2026`\nOttawa Gee-Gees (USPORTS, 2026) — `!stats USPORTS_OTT_2026`"
     },
     "ottawa redblacks": {
       "count": 1,
@@ -396,11 +398,12 @@
       "choices": "Toronto Argonauts (CFL, 2026) — `!stats CFL_TOR_2026`"
     },
     "tor": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "CFL_TOR_2026"
+        "CFL_TOR_2026",
+        "USPORTS_TOR_2026"
       ],
-      "choices": "Toronto Argonauts (CFL, 2026) — `!stats CFL_TOR_2026`"
+      "choices": "Toronto Argonauts (CFL, 2026) — `!stats CFL_TOR_2026`\nToronto Varsity Blues (USPORTS, 2026) — `!stats USPORTS_TOR_2026`"
     },
     "toronto argonauts": {
       "count": 1,
@@ -653,13 +656,14 @@
       "choices": "Carolina Panthers (NFL, 2026) — `!stats NFL_CAR_2026`"
     },
     "car": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "NFL_CAR_2026",
         "NCAA_DIII_CAR_2026",
-        "NAIA_CAR_2026"
+        "NAIA_CAR_2026",
+        "USPORTS_CAR_2026"
       ],
-      "choices": "Carolina Panthers (NFL, 2026) — `!stats NFL_CAR_2026`\nCarleton Knights (NCAA_DIII, 2026) — `!stats NCAA_DIII_CAR_2026`\nCarroll Fighting Saints (NAIA, 2026) — `!stats NAIA_CAR_2026`"
+      "choices": "Carolina Panthers (NFL, 2026) — `!stats NFL_CAR_2026`\nCarleton Knights (NCAA_DIII, 2026) — `!stats NCAA_DIII_CAR_2026`\nCarroll Fighting Saints (NAIA, 2026) — `!stats NAIA_CAR_2026`\nCarleton Ravens (USPORTS, 2026) — `!stats USPORTS_CAR_2026`"
     },
     "carolina panthers": {
       "count": 1,
@@ -10244,12 +10248,13 @@
       "choices": "Zürich Ibexx (IAL, 2026) — `!stats IAL_ZUR_2026`"
     },
     "sas": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IAL_SAS_2026",
-        "IFA_SAS_2025"
+        "IFA_SAS_2025",
+        "USPORTS_SAS_2026"
       ],
-      "choices": "Saskatoon Krushers (IAL, 2026) — `!stats IAL_SAS_2026`\nSan Angelo Stampede (IFA, 2025) — `!stats IFA_SAS_2025`"
+      "choices": "Saskatoon Krushers (IAL, 2026) — `!stats IAL_SAS_2026`\nSan Angelo Stampede (IFA, 2025) — `!stats IFA_SAS_2025`\nSaskatchewan Huskies (USPORTS, 2026) — `!stats USPORTS_SAS_2026`"
     },
     "saskatoon krushers": {
       "count": 1,
@@ -12728,12 +12733,13 @@
       "choices": "California Golden Bears (NCAA_FBS, 2026) — `!stats NCAA_FBS_CAL_2026`"
     },
     "cal": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NCAA_FBS_CAL_2026",
-        "AFL_AT_D1_CAL_2027"
+        "AFL_AT_D1_CAL_2027",
+        "USPORTS_CAL_2026"
       ],
-      "choices": "California Golden Bears (NCAA_FBS, 2026) — `!stats NCAA_FBS_CAL_2026`\nCarinthian Lions (AFL_AT_D1, 2027) — `!stats AFL_AT_D1_CAL_2027`"
+      "choices": "California Golden Bears (NCAA_FBS, 2026) — `!stats NCAA_FBS_CAL_2026`\nCarinthian Lions (AFL_AT_D1, 2027) — `!stats AFL_AT_D1_CAL_2027`\nCalgary Dinos (USPORTS, 2026) — `!stats USPORTS_CAL_2026`"
     },
     "ncaa_fbs_cal_2026": {
       "count": 1,
@@ -17667,11 +17673,12 @@
       "choices": "SMU Mustangs (NCAA_FBS, 2026) — `!stats NCAA_FBS_SMU_2026`"
     },
     "smu": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_SMU_2026"
+        "NCAA_FBS_SMU_2026",
+        "USPORTS_SMU_2026"
       ],
-      "choices": "SMU Mustangs (NCAA_FBS, 2026) — `!stats NCAA_FBS_SMU_2026`"
+      "choices": "SMU Mustangs (NCAA_FBS, 2026) — `!stats NCAA_FBS_SMU_2026`\nSaint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
     },
     "ncaa sac": {
       "count": 1,
@@ -20707,11 +20714,12 @@
       "choices": "Florence Guelfi (AFLE, 2027) — `!stats AFLE_GUE_2027`"
     },
     "gue": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AFLE_GUE_2027"
+        "AFLE_GUE_2027",
+        "USPORTS_GUE_2026"
       ],
-      "choices": "Florence Guelfi (AFLE, 2027) — `!stats AFLE_GUE_2027`"
+      "choices": "Florence Guelfi (AFLE, 2027) — `!stats AFLE_GUE_2027`\nGuelph Gryphons (USPORTS, 2026) — `!stats USPORTS_GUE_2026`"
     },
     "guelfi": {
       "count": 1,
@@ -28063,12 +28071,13 @@
       "choices": "UAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`"
     },
     "alb": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NCAA_FCS_ALB_2026",
-        "IFA_ALB_2025"
+        "IFA_ALB_2025",
+        "USPORTS_ALB_2026"
       ],
-      "choices": "UAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`\nAlabama Beavers (IFA, 2025) — `!stats IFA_ALB_2025`"
+      "choices": "UAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`\nAlabama Beavers (IFA, 2025) — `!stats IFA_ALB_2025`\nAlberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`"
     },
     "fcs alb": {
       "count": 1,
@@ -28757,11 +28766,12 @@
       "choices": "West Georgia Wolves (NCAA_FCS, 2026) — `!stats NCAA_FCS_WES_2026`"
     },
     "wes": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FCS_WES_2026"
+        "NCAA_FCS_WES_2026",
+        "USPORTS_WES_2026"
       ],
-      "choices": "West Georgia Wolves (NCAA_FCS, 2026) — `!stats NCAA_FCS_WES_2026`"
+      "choices": "West Georgia Wolves (NCAA_FCS, 2026) — `!stats NCAA_FCS_WES_2026`\nWestern Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
     },
     "fcs wcu": {
       "count": 1,
@@ -44282,10 +44292,11 @@
     },
     "carleton": {
       "keys": [
-        "NCAA_DIII_CAR_2026"
+        "NCAA_DIII_CAR_2026",
+        "USPORTS_CAR_2026"
       ],
-      "count": 1,
-      "choices": "Carleton Knights (NCAA_DIII, 2026) — `!stats NCAA_DIII_CAR_2026`"
+      "count": 2,
+      "choices": "Carleton Knights (NCAA_DIII, 2026) — `!stats NCAA_DIII_CAR_2026`\nCarleton Ravens (USPORTS, 2026) — `!stats USPORTS_CAR_2026`"
     },
     "ncaa_diii_car": {
       "keys": [
@@ -50649,10 +50660,11 @@
     },
     "mcm": {
       "keys": [
-        "NCAA_DIII_MCM_2026"
+        "NCAA_DIII_MCM_2026",
+        "USPORTS_MCM_2026"
       ],
-      "count": 1,
-      "choices": "McMurry War Hawks (NCAA_DIII, 2026) — `!stats NCAA_DIII_MCM_2026`"
+      "count": 2,
+      "choices": "McMurry War Hawks (NCAA_DIII, 2026) — `!stats NCAA_DIII_MCM_2026`\nMcMaster Marauders (USPORTS, 2026) — `!stats USPORTS_MCM_2026`"
     },
     "merchant marine mariners 2026": {
       "keys": [
@@ -57638,10 +57650,11 @@
     },
     "uwo": {
       "keys": [
-        "NCAA_DIII_UWO_2026"
+        "NCAA_DIII_UWO_2026",
+        "USPORTS_WES_2026"
       ],
-      "count": 1,
-      "choices": "Wisconsin Oshkosh Titans (NCAA_DIII, 2026) — `!stats NCAA_DIII_UWO_2026`"
+      "count": 2,
+      "choices": "Wisconsin Oshkosh Titans (NCAA_DIII, 2026) — `!stats NCAA_DIII_UWO_2026`\nWestern Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
     },
     "diii uwo": {
       "keys": [
@@ -60236,11 +60249,12 @@
       "choices": "Regensburg Phoenix (GFL, 2027) — `!stats GFL_REG_2027`"
     },
     "reg": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "GFL_REG_2027"
+        "GFL_REG_2027",
+        "USPORTS_REG_2026"
       ],
-      "choices": "Regensburg Phoenix (GFL, 2027) — `!stats GFL_REG_2027`"
+      "choices": "Regensburg Phoenix (GFL, 2027) — `!stats GFL_REG_2027`\nRegina Rams (USPORTS, 2026) — `!stats USPORTS_REG_2026`"
     },
     "regensburg phoenix": {
       "count": 1,
@@ -75055,10 +75069,11 @@
     },
     "ottawa": {
       "keys": [
-        "NAIA_OTKS_2026"
+        "NAIA_OTKS_2026",
+        "USPORTS_OTT_2026"
       ],
-      "count": 1,
-      "choices": "Ottawa Braves (NAIA, 2026) — `!stats NAIA_OTKS_2026`"
+      "count": 2,
+      "choices": "Ottawa Braves (NAIA, 2026) — `!stats NAIA_OTKS_2026`\nOttawa Gee-Gees (USPORTS, 2026) — `!stats USPORTS_OTT_2026`"
     },
     "naia_psc_2026": {
       "keys": [
@@ -86798,6 +86813,3002 @@
         "NCFA_WSU_2026"
       ],
       "choices": "Wright State Raiders (Club) (NCFA, 2026) — `!stats NCFA_WSU_2026`"
+    },
+    "acadia axemen": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ACA_2026"
+      ],
+      "choices": "Acadia Axemen (USPORTS, 2026) — `!stats USPORTS_ACA_2026`"
+    },
+    "acadia_axemen": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ACA_2026"
+      ],
+      "choices": "Acadia Axemen (USPORTS, 2026) — `!stats USPORTS_ACA_2026`"
+    },
+    "acadia": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ACA_2026"
+      ],
+      "choices": "Acadia Axemen (USPORTS, 2026) — `!stats USPORTS_ACA_2026`"
+    },
+    "aca": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ACA_2026"
+      ],
+      "choices": "Acadia Axemen (USPORTS, 2026) — `!stats USPORTS_ACA_2026`"
+    },
+    "usports_aca": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ACA_2026"
+      ],
+      "choices": "Acadia Axemen (USPORTS, 2026) — `!stats USPORTS_ACA_2026`"
+    },
+    "usports aca": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ACA_2026"
+      ],
+      "choices": "Acadia Axemen (USPORTS, 2026) — `!stats USPORTS_ACA_2026`"
+    },
+    "usports_aca_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ACA_2026"
+      ],
+      "choices": "Acadia Axemen (USPORTS, 2026) — `!stats USPORTS_ACA_2026`"
+    },
+    "usports aca 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ACA_2026"
+      ],
+      "choices": "Acadia Axemen (USPORTS, 2026) — `!stats USPORTS_ACA_2026`"
+    },
+    "acadia axemen 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ACA_2026"
+      ],
+      "choices": "Acadia Axemen (USPORTS, 2026) — `!stats USPORTS_ACA_2026`"
+    },
+    "acadia_axemen_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ACA_2026"
+      ],
+      "choices": "Acadia Axemen (USPORTS, 2026) — `!stats USPORTS_ACA_2026`"
+    },
+    "u sports acadia": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ACA_2026"
+      ],
+      "choices": "Acadia Axemen (USPORTS, 2026) — `!stats USPORTS_ACA_2026`"
+    },
+    "u_sports_acadia": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ACA_2026"
+      ],
+      "choices": "Acadia Axemen (USPORTS, 2026) — `!stats USPORTS_ACA_2026`"
+    },
+    "usports acadia": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ACA_2026"
+      ],
+      "choices": "Acadia Axemen (USPORTS, 2026) — `!stats USPORTS_ACA_2026`"
+    },
+    "usports_acadia": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ACA_2026"
+      ],
+      "choices": "Acadia Axemen (USPORTS, 2026) — `!stats USPORTS_ACA_2026`"
+    },
+    "alberta golden bears": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ALB_2026"
+      ],
+      "choices": "Alberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`"
+    },
+    "alberta_golden_bears": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ALB_2026"
+      ],
+      "choices": "Alberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`"
+    },
+    "alberta": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ALB_2026"
+      ],
+      "choices": "Alberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`"
+    },
+    "usports_alb": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ALB_2026"
+      ],
+      "choices": "Alberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`"
+    },
+    "usports alb": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ALB_2026"
+      ],
+      "choices": "Alberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`"
+    },
+    "usports_alb_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ALB_2026"
+      ],
+      "choices": "Alberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`"
+    },
+    "usports alb 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ALB_2026"
+      ],
+      "choices": "Alberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`"
+    },
+    "alberta golden bears 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ALB_2026"
+      ],
+      "choices": "Alberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`"
+    },
+    "alberta_golden_bears_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ALB_2026"
+      ],
+      "choices": "Alberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`"
+    },
+    "u sports alberta": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ALB_2026"
+      ],
+      "choices": "Alberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`"
+    },
+    "u_sports_alberta": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ALB_2026"
+      ],
+      "choices": "Alberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`"
+    },
+    "usports alberta": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ALB_2026"
+      ],
+      "choices": "Alberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`"
+    },
+    "usports_alberta": {
+      "count": 1,
+      "keys": [
+        "USPORTS_ALB_2026"
+      ],
+      "choices": "Alberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`"
+    },
+    "bishop's gaiters": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "bishop's_gaiters": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "bishop's": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "bis": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "usports_bis": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "usports bis": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "usports_bis_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "usports bis 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "bishop's gaiters 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "bishop's_gaiters_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "u sports bishop's": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "u_sports_bishop's": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "usports bishop's": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "usports_bishop's": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "bishops gaiters": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "bishops_gaiters": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "bishops university": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "bishops_university": {
+      "count": 1,
+      "keys": [
+        "USPORTS_BIS_2026"
+      ],
+      "choices": "Bishop's Gaiters (USPORTS, 2026) — `!stats USPORTS_BIS_2026`"
+    },
+    "calgary dinos": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAL_2026"
+      ],
+      "choices": "Calgary Dinos (USPORTS, 2026) — `!stats USPORTS_CAL_2026`"
+    },
+    "calgary_dinos": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAL_2026"
+      ],
+      "choices": "Calgary Dinos (USPORTS, 2026) — `!stats USPORTS_CAL_2026`"
+    },
+    "calgary": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAL_2026"
+      ],
+      "choices": "Calgary Dinos (USPORTS, 2026) — `!stats USPORTS_CAL_2026`"
+    },
+    "usports_cal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAL_2026"
+      ],
+      "choices": "Calgary Dinos (USPORTS, 2026) — `!stats USPORTS_CAL_2026`"
+    },
+    "usports cal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAL_2026"
+      ],
+      "choices": "Calgary Dinos (USPORTS, 2026) — `!stats USPORTS_CAL_2026`"
+    },
+    "usports_cal_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAL_2026"
+      ],
+      "choices": "Calgary Dinos (USPORTS, 2026) — `!stats USPORTS_CAL_2026`"
+    },
+    "usports cal 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAL_2026"
+      ],
+      "choices": "Calgary Dinos (USPORTS, 2026) — `!stats USPORTS_CAL_2026`"
+    },
+    "calgary dinos 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAL_2026"
+      ],
+      "choices": "Calgary Dinos (USPORTS, 2026) — `!stats USPORTS_CAL_2026`"
+    },
+    "calgary_dinos_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAL_2026"
+      ],
+      "choices": "Calgary Dinos (USPORTS, 2026) — `!stats USPORTS_CAL_2026`"
+    },
+    "u sports calgary": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAL_2026"
+      ],
+      "choices": "Calgary Dinos (USPORTS, 2026) — `!stats USPORTS_CAL_2026`"
+    },
+    "u_sports_calgary": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAL_2026"
+      ],
+      "choices": "Calgary Dinos (USPORTS, 2026) — `!stats USPORTS_CAL_2026`"
+    },
+    "usports calgary": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAL_2026"
+      ],
+      "choices": "Calgary Dinos (USPORTS, 2026) — `!stats USPORTS_CAL_2026`"
+    },
+    "usports_calgary": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAL_2026"
+      ],
+      "choices": "Calgary Dinos (USPORTS, 2026) — `!stats USPORTS_CAL_2026`"
+    },
+    "carleton ravens": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAR_2026"
+      ],
+      "choices": "Carleton Ravens (USPORTS, 2026) — `!stats USPORTS_CAR_2026`"
+    },
+    "carleton_ravens": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAR_2026"
+      ],
+      "choices": "Carleton Ravens (USPORTS, 2026) — `!stats USPORTS_CAR_2026`"
+    },
+    "usports_car": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAR_2026"
+      ],
+      "choices": "Carleton Ravens (USPORTS, 2026) — `!stats USPORTS_CAR_2026`"
+    },
+    "usports car": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAR_2026"
+      ],
+      "choices": "Carleton Ravens (USPORTS, 2026) — `!stats USPORTS_CAR_2026`"
+    },
+    "usports_car_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAR_2026"
+      ],
+      "choices": "Carleton Ravens (USPORTS, 2026) — `!stats USPORTS_CAR_2026`"
+    },
+    "usports car 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAR_2026"
+      ],
+      "choices": "Carleton Ravens (USPORTS, 2026) — `!stats USPORTS_CAR_2026`"
+    },
+    "carleton ravens 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAR_2026"
+      ],
+      "choices": "Carleton Ravens (USPORTS, 2026) — `!stats USPORTS_CAR_2026`"
+    },
+    "carleton_ravens_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAR_2026"
+      ],
+      "choices": "Carleton Ravens (USPORTS, 2026) — `!stats USPORTS_CAR_2026`"
+    },
+    "u sports carleton": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAR_2026"
+      ],
+      "choices": "Carleton Ravens (USPORTS, 2026) — `!stats USPORTS_CAR_2026`"
+    },
+    "u_sports_carleton": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAR_2026"
+      ],
+      "choices": "Carleton Ravens (USPORTS, 2026) — `!stats USPORTS_CAR_2026`"
+    },
+    "usports carleton": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAR_2026"
+      ],
+      "choices": "Carleton Ravens (USPORTS, 2026) — `!stats USPORTS_CAR_2026`"
+    },
+    "usports_carleton": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CAR_2026"
+      ],
+      "choices": "Carleton Ravens (USPORTS, 2026) — `!stats USPORTS_CAR_2026`"
+    },
+    "concordia stingers": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CON_2026"
+      ],
+      "choices": "Concordia Stingers (USPORTS, 2026) — `!stats USPORTS_CON_2026`"
+    },
+    "concordia_stingers": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CON_2026"
+      ],
+      "choices": "Concordia Stingers (USPORTS, 2026) — `!stats USPORTS_CON_2026`"
+    },
+    "concordia": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CON_2026"
+      ],
+      "choices": "Concordia Stingers (USPORTS, 2026) — `!stats USPORTS_CON_2026`"
+    },
+    "con": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CON_2026"
+      ],
+      "choices": "Concordia Stingers (USPORTS, 2026) — `!stats USPORTS_CON_2026`"
+    },
+    "usports_con": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CON_2026"
+      ],
+      "choices": "Concordia Stingers (USPORTS, 2026) — `!stats USPORTS_CON_2026`"
+    },
+    "usports con": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CON_2026"
+      ],
+      "choices": "Concordia Stingers (USPORTS, 2026) — `!stats USPORTS_CON_2026`"
+    },
+    "usports_con_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CON_2026"
+      ],
+      "choices": "Concordia Stingers (USPORTS, 2026) — `!stats USPORTS_CON_2026`"
+    },
+    "usports con 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CON_2026"
+      ],
+      "choices": "Concordia Stingers (USPORTS, 2026) — `!stats USPORTS_CON_2026`"
+    },
+    "concordia stingers 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CON_2026"
+      ],
+      "choices": "Concordia Stingers (USPORTS, 2026) — `!stats USPORTS_CON_2026`"
+    },
+    "concordia_stingers_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CON_2026"
+      ],
+      "choices": "Concordia Stingers (USPORTS, 2026) — `!stats USPORTS_CON_2026`"
+    },
+    "u sports concordia": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CON_2026"
+      ],
+      "choices": "Concordia Stingers (USPORTS, 2026) — `!stats USPORTS_CON_2026`"
+    },
+    "u_sports_concordia": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CON_2026"
+      ],
+      "choices": "Concordia Stingers (USPORTS, 2026) — `!stats USPORTS_CON_2026`"
+    },
+    "usports concordia": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CON_2026"
+      ],
+      "choices": "Concordia Stingers (USPORTS, 2026) — `!stats USPORTS_CON_2026`"
+    },
+    "usports_concordia": {
+      "count": 1,
+      "keys": [
+        "USPORTS_CON_2026"
+      ],
+      "choices": "Concordia Stingers (USPORTS, 2026) — `!stats USPORTS_CON_2026`"
+    },
+    "guelph gryphons": {
+      "count": 1,
+      "keys": [
+        "USPORTS_GUE_2026"
+      ],
+      "choices": "Guelph Gryphons (USPORTS, 2026) — `!stats USPORTS_GUE_2026`"
+    },
+    "guelph_gryphons": {
+      "count": 1,
+      "keys": [
+        "USPORTS_GUE_2026"
+      ],
+      "choices": "Guelph Gryphons (USPORTS, 2026) — `!stats USPORTS_GUE_2026`"
+    },
+    "guelph": {
+      "count": 1,
+      "keys": [
+        "USPORTS_GUE_2026"
+      ],
+      "choices": "Guelph Gryphons (USPORTS, 2026) — `!stats USPORTS_GUE_2026`"
+    },
+    "usports_gue": {
+      "count": 1,
+      "keys": [
+        "USPORTS_GUE_2026"
+      ],
+      "choices": "Guelph Gryphons (USPORTS, 2026) — `!stats USPORTS_GUE_2026`"
+    },
+    "usports gue": {
+      "count": 1,
+      "keys": [
+        "USPORTS_GUE_2026"
+      ],
+      "choices": "Guelph Gryphons (USPORTS, 2026) — `!stats USPORTS_GUE_2026`"
+    },
+    "usports_gue_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_GUE_2026"
+      ],
+      "choices": "Guelph Gryphons (USPORTS, 2026) — `!stats USPORTS_GUE_2026`"
+    },
+    "usports gue 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_GUE_2026"
+      ],
+      "choices": "Guelph Gryphons (USPORTS, 2026) — `!stats USPORTS_GUE_2026`"
+    },
+    "guelph gryphons 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_GUE_2026"
+      ],
+      "choices": "Guelph Gryphons (USPORTS, 2026) — `!stats USPORTS_GUE_2026`"
+    },
+    "guelph_gryphons_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_GUE_2026"
+      ],
+      "choices": "Guelph Gryphons (USPORTS, 2026) — `!stats USPORTS_GUE_2026`"
+    },
+    "u sports guelph": {
+      "count": 1,
+      "keys": [
+        "USPORTS_GUE_2026"
+      ],
+      "choices": "Guelph Gryphons (USPORTS, 2026) — `!stats USPORTS_GUE_2026`"
+    },
+    "u_sports_guelph": {
+      "count": 1,
+      "keys": [
+        "USPORTS_GUE_2026"
+      ],
+      "choices": "Guelph Gryphons (USPORTS, 2026) — `!stats USPORTS_GUE_2026`"
+    },
+    "usports guelph": {
+      "count": 1,
+      "keys": [
+        "USPORTS_GUE_2026"
+      ],
+      "choices": "Guelph Gryphons (USPORTS, 2026) — `!stats USPORTS_GUE_2026`"
+    },
+    "usports_guelph": {
+      "count": 1,
+      "keys": [
+        "USPORTS_GUE_2026"
+      ],
+      "choices": "Guelph Gryphons (USPORTS, 2026) — `!stats USPORTS_GUE_2026`"
+    },
+    "laurier golden hawks": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "laurier_golden_hawks": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "laurier": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "lau": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "usports_lau": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "usports lau": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "usports_lau_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "usports lau 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "laurier golden hawks 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "laurier_golden_hawks_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "u sports laurier": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "u_sports_laurier": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "usports laurier": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "usports_laurier": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "wilfrid laurier": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "wilfrid_laurier": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "wilfrid laurier golden hawks": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "wilfrid_laurier_golden_hawks": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAU_2026"
+      ],
+      "choices": "Laurier Golden Hawks (USPORTS, 2026) — `!stats USPORTS_LAU_2026`"
+    },
+    "laval rouge et or": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "laval_rouge_et_or": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "laval": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "lav": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "usports_lav": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "usports lav": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "usports_lav_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "usports lav 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "laval rouge et or 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "laval_rouge_et_or_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "u sports laval": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "u_sports_laval": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "usports laval": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "usports_laval": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "université laval": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "université_laval": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "universite laval": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "universite_laval": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "laval university": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "laval_university": {
+      "count": 1,
+      "keys": [
+        "USPORTS_LAV_2026"
+      ],
+      "choices": "Laval Rouge et Or (USPORTS, 2026) — `!stats USPORTS_LAV_2026`"
+    },
+    "manitoba bisons": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MAN_2026"
+      ],
+      "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`"
+    },
+    "manitoba_bisons": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MAN_2026"
+      ],
+      "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`"
+    },
+    "manitoba": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MAN_2026"
+      ],
+      "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`"
+    },
+    "man": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MAN_2026"
+      ],
+      "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`"
+    },
+    "usports_man": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MAN_2026"
+      ],
+      "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`"
+    },
+    "usports man": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MAN_2026"
+      ],
+      "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`"
+    },
+    "usports_man_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MAN_2026"
+      ],
+      "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`"
+    },
+    "usports man 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MAN_2026"
+      ],
+      "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`"
+    },
+    "manitoba bisons 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MAN_2026"
+      ],
+      "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`"
+    },
+    "manitoba_bisons_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MAN_2026"
+      ],
+      "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`"
+    },
+    "u sports manitoba": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MAN_2026"
+      ],
+      "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`"
+    },
+    "u_sports_manitoba": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MAN_2026"
+      ],
+      "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`"
+    },
+    "usports manitoba": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MAN_2026"
+      ],
+      "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`"
+    },
+    "usports_manitoba": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MAN_2026"
+      ],
+      "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`"
+    },
+    "mcgill redbirds": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCG_2026"
+      ],
+      "choices": "McGill Redbirds (USPORTS, 2026) — `!stats USPORTS_MCG_2026`"
+    },
+    "mcgill_redbirds": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCG_2026"
+      ],
+      "choices": "McGill Redbirds (USPORTS, 2026) — `!stats USPORTS_MCG_2026`"
+    },
+    "mcgill": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCG_2026"
+      ],
+      "choices": "McGill Redbirds (USPORTS, 2026) — `!stats USPORTS_MCG_2026`"
+    },
+    "mcg": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCG_2026"
+      ],
+      "choices": "McGill Redbirds (USPORTS, 2026) — `!stats USPORTS_MCG_2026`"
+    },
+    "usports_mcg": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCG_2026"
+      ],
+      "choices": "McGill Redbirds (USPORTS, 2026) — `!stats USPORTS_MCG_2026`"
+    },
+    "usports mcg": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCG_2026"
+      ],
+      "choices": "McGill Redbirds (USPORTS, 2026) — `!stats USPORTS_MCG_2026`"
+    },
+    "usports_mcg_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCG_2026"
+      ],
+      "choices": "McGill Redbirds (USPORTS, 2026) — `!stats USPORTS_MCG_2026`"
+    },
+    "usports mcg 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCG_2026"
+      ],
+      "choices": "McGill Redbirds (USPORTS, 2026) — `!stats USPORTS_MCG_2026`"
+    },
+    "mcgill redbirds 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCG_2026"
+      ],
+      "choices": "McGill Redbirds (USPORTS, 2026) — `!stats USPORTS_MCG_2026`"
+    },
+    "mcgill_redbirds_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCG_2026"
+      ],
+      "choices": "McGill Redbirds (USPORTS, 2026) — `!stats USPORTS_MCG_2026`"
+    },
+    "u sports mcgill": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCG_2026"
+      ],
+      "choices": "McGill Redbirds (USPORTS, 2026) — `!stats USPORTS_MCG_2026`"
+    },
+    "u_sports_mcgill": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCG_2026"
+      ],
+      "choices": "McGill Redbirds (USPORTS, 2026) — `!stats USPORTS_MCG_2026`"
+    },
+    "usports mcgill": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCG_2026"
+      ],
+      "choices": "McGill Redbirds (USPORTS, 2026) — `!stats USPORTS_MCG_2026`"
+    },
+    "usports_mcgill": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCG_2026"
+      ],
+      "choices": "McGill Redbirds (USPORTS, 2026) — `!stats USPORTS_MCG_2026`"
+    },
+    "mcmaster marauders": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCM_2026"
+      ],
+      "choices": "McMaster Marauders (USPORTS, 2026) — `!stats USPORTS_MCM_2026`"
+    },
+    "mcmaster_marauders": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCM_2026"
+      ],
+      "choices": "McMaster Marauders (USPORTS, 2026) — `!stats USPORTS_MCM_2026`"
+    },
+    "mcmaster": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCM_2026"
+      ],
+      "choices": "McMaster Marauders (USPORTS, 2026) — `!stats USPORTS_MCM_2026`"
+    },
+    "usports_mcm": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCM_2026"
+      ],
+      "choices": "McMaster Marauders (USPORTS, 2026) — `!stats USPORTS_MCM_2026`"
+    },
+    "usports mcm": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCM_2026"
+      ],
+      "choices": "McMaster Marauders (USPORTS, 2026) — `!stats USPORTS_MCM_2026`"
+    },
+    "usports_mcm_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCM_2026"
+      ],
+      "choices": "McMaster Marauders (USPORTS, 2026) — `!stats USPORTS_MCM_2026`"
+    },
+    "usports mcm 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCM_2026"
+      ],
+      "choices": "McMaster Marauders (USPORTS, 2026) — `!stats USPORTS_MCM_2026`"
+    },
+    "mcmaster marauders 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCM_2026"
+      ],
+      "choices": "McMaster Marauders (USPORTS, 2026) — `!stats USPORTS_MCM_2026`"
+    },
+    "mcmaster_marauders_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCM_2026"
+      ],
+      "choices": "McMaster Marauders (USPORTS, 2026) — `!stats USPORTS_MCM_2026`"
+    },
+    "u sports mcmaster": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCM_2026"
+      ],
+      "choices": "McMaster Marauders (USPORTS, 2026) — `!stats USPORTS_MCM_2026`"
+    },
+    "u_sports_mcmaster": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCM_2026"
+      ],
+      "choices": "McMaster Marauders (USPORTS, 2026) — `!stats USPORTS_MCM_2026`"
+    },
+    "usports mcmaster": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCM_2026"
+      ],
+      "choices": "McMaster Marauders (USPORTS, 2026) — `!stats USPORTS_MCM_2026`"
+    },
+    "usports_mcmaster": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MCM_2026"
+      ],
+      "choices": "McMaster Marauders (USPORTS, 2026) — `!stats USPORTS_MCM_2026`"
+    },
+    "montréal carabins": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "montréal_carabins": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "montreal carabins": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "montreal_carabins": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "montréal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "montreal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "usports_mtl": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "usports mtl": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "usports_mtl_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "usports mtl 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "montréal carabins 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "montréal_carabins_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "montreal carabins 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "montreal_carabins_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "u sports montréal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "u_sports_montréal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "u sports montreal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "u_sports_montreal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "usports montréal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "usports_montréal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "usports montreal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "usports_montreal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "université de montréal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "université_de_montréal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "universite de montreal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "universite_de_montreal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "university of montreal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "university_of_montreal": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTL_2026"
+      ],
+      "choices": "Montréal Carabins (USPORTS, 2026) — `!stats USPORTS_MTL_2026`"
+    },
+    "mount allison mounties": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTA_2026"
+      ],
+      "choices": "Mount Allison Mounties (USPORTS, 2026) — `!stats USPORTS_MTA_2026`"
+    },
+    "mount_allison_mounties": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTA_2026"
+      ],
+      "choices": "Mount Allison Mounties (USPORTS, 2026) — `!stats USPORTS_MTA_2026`"
+    },
+    "mount allison": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTA_2026"
+      ],
+      "choices": "Mount Allison Mounties (USPORTS, 2026) — `!stats USPORTS_MTA_2026`"
+    },
+    "mount_allison": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTA_2026"
+      ],
+      "choices": "Mount Allison Mounties (USPORTS, 2026) — `!stats USPORTS_MTA_2026`"
+    },
+    "mta": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTA_2026"
+      ],
+      "choices": "Mount Allison Mounties (USPORTS, 2026) — `!stats USPORTS_MTA_2026`"
+    },
+    "usports_mta": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTA_2026"
+      ],
+      "choices": "Mount Allison Mounties (USPORTS, 2026) — `!stats USPORTS_MTA_2026`"
+    },
+    "usports mta": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTA_2026"
+      ],
+      "choices": "Mount Allison Mounties (USPORTS, 2026) — `!stats USPORTS_MTA_2026`"
+    },
+    "usports_mta_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTA_2026"
+      ],
+      "choices": "Mount Allison Mounties (USPORTS, 2026) — `!stats USPORTS_MTA_2026`"
+    },
+    "usports mta 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTA_2026"
+      ],
+      "choices": "Mount Allison Mounties (USPORTS, 2026) — `!stats USPORTS_MTA_2026`"
+    },
+    "mount allison mounties 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTA_2026"
+      ],
+      "choices": "Mount Allison Mounties (USPORTS, 2026) — `!stats USPORTS_MTA_2026`"
+    },
+    "mount_allison_mounties_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTA_2026"
+      ],
+      "choices": "Mount Allison Mounties (USPORTS, 2026) — `!stats USPORTS_MTA_2026`"
+    },
+    "u sports mount allison": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTA_2026"
+      ],
+      "choices": "Mount Allison Mounties (USPORTS, 2026) — `!stats USPORTS_MTA_2026`"
+    },
+    "u_sports_mount_allison": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTA_2026"
+      ],
+      "choices": "Mount Allison Mounties (USPORTS, 2026) — `!stats USPORTS_MTA_2026`"
+    },
+    "usports mount allison": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTA_2026"
+      ],
+      "choices": "Mount Allison Mounties (USPORTS, 2026) — `!stats USPORTS_MTA_2026`"
+    },
+    "usports_mount_allison": {
+      "count": 1,
+      "keys": [
+        "USPORTS_MTA_2026"
+      ],
+      "choices": "Mount Allison Mounties (USPORTS, 2026) — `!stats USPORTS_MTA_2026`"
+    },
+    "ottawa gee-gees": {
+      "count": 1,
+      "keys": [
+        "USPORTS_OTT_2026"
+      ],
+      "choices": "Ottawa Gee-Gees (USPORTS, 2026) — `!stats USPORTS_OTT_2026`"
+    },
+    "ottawa_gee-gees": {
+      "count": 1,
+      "keys": [
+        "USPORTS_OTT_2026"
+      ],
+      "choices": "Ottawa Gee-Gees (USPORTS, 2026) — `!stats USPORTS_OTT_2026`"
+    },
+    "usports_ott": {
+      "count": 1,
+      "keys": [
+        "USPORTS_OTT_2026"
+      ],
+      "choices": "Ottawa Gee-Gees (USPORTS, 2026) — `!stats USPORTS_OTT_2026`"
+    },
+    "usports ott": {
+      "count": 1,
+      "keys": [
+        "USPORTS_OTT_2026"
+      ],
+      "choices": "Ottawa Gee-Gees (USPORTS, 2026) — `!stats USPORTS_OTT_2026`"
+    },
+    "usports_ott_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_OTT_2026"
+      ],
+      "choices": "Ottawa Gee-Gees (USPORTS, 2026) — `!stats USPORTS_OTT_2026`"
+    },
+    "usports ott 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_OTT_2026"
+      ],
+      "choices": "Ottawa Gee-Gees (USPORTS, 2026) — `!stats USPORTS_OTT_2026`"
+    },
+    "ottawa gee-gees 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_OTT_2026"
+      ],
+      "choices": "Ottawa Gee-Gees (USPORTS, 2026) — `!stats USPORTS_OTT_2026`"
+    },
+    "ottawa_gee-gees_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_OTT_2026"
+      ],
+      "choices": "Ottawa Gee-Gees (USPORTS, 2026) — `!stats USPORTS_OTT_2026`"
+    },
+    "u sports ottawa": {
+      "count": 1,
+      "keys": [
+        "USPORTS_OTT_2026"
+      ],
+      "choices": "Ottawa Gee-Gees (USPORTS, 2026) — `!stats USPORTS_OTT_2026`"
+    },
+    "u_sports_ottawa": {
+      "count": 1,
+      "keys": [
+        "USPORTS_OTT_2026"
+      ],
+      "choices": "Ottawa Gee-Gees (USPORTS, 2026) — `!stats USPORTS_OTT_2026`"
+    },
+    "usports ottawa": {
+      "count": 1,
+      "keys": [
+        "USPORTS_OTT_2026"
+      ],
+      "choices": "Ottawa Gee-Gees (USPORTS, 2026) — `!stats USPORTS_OTT_2026`"
+    },
+    "usports_ottawa": {
+      "count": 1,
+      "keys": [
+        "USPORTS_OTT_2026"
+      ],
+      "choices": "Ottawa Gee-Gees (USPORTS, 2026) — `!stats USPORTS_OTT_2026`"
+    },
+    "queen's gaels": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "queen's_gaels": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "queen's": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "que": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "usports_que": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "usports que": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "usports_que_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "usports que 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "queen's gaels 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "queen's_gaels_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "u sports queen's": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "u_sports_queen's": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "usports queen's": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "usports_queen's": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "queens gaels": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "queens_gaels": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "queens university": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "queens_university": {
+      "count": 1,
+      "keys": [
+        "USPORTS_QUE_2026"
+      ],
+      "choices": "Queen's Gaels (USPORTS, 2026) — `!stats USPORTS_QUE_2026`"
+    },
+    "regina rams": {
+      "count": 1,
+      "keys": [
+        "USPORTS_REG_2026"
+      ],
+      "choices": "Regina Rams (USPORTS, 2026) — `!stats USPORTS_REG_2026`"
+    },
+    "regina_rams": {
+      "count": 1,
+      "keys": [
+        "USPORTS_REG_2026"
+      ],
+      "choices": "Regina Rams (USPORTS, 2026) — `!stats USPORTS_REG_2026`"
+    },
+    "regina": {
+      "count": 1,
+      "keys": [
+        "USPORTS_REG_2026"
+      ],
+      "choices": "Regina Rams (USPORTS, 2026) — `!stats USPORTS_REG_2026`"
+    },
+    "usports_reg": {
+      "count": 1,
+      "keys": [
+        "USPORTS_REG_2026"
+      ],
+      "choices": "Regina Rams (USPORTS, 2026) — `!stats USPORTS_REG_2026`"
+    },
+    "usports reg": {
+      "count": 1,
+      "keys": [
+        "USPORTS_REG_2026"
+      ],
+      "choices": "Regina Rams (USPORTS, 2026) — `!stats USPORTS_REG_2026`"
+    },
+    "usports_reg_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_REG_2026"
+      ],
+      "choices": "Regina Rams (USPORTS, 2026) — `!stats USPORTS_REG_2026`"
+    },
+    "usports reg 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_REG_2026"
+      ],
+      "choices": "Regina Rams (USPORTS, 2026) — `!stats USPORTS_REG_2026`"
+    },
+    "regina rams 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_REG_2026"
+      ],
+      "choices": "Regina Rams (USPORTS, 2026) — `!stats USPORTS_REG_2026`"
+    },
+    "regina_rams_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_REG_2026"
+      ],
+      "choices": "Regina Rams (USPORTS, 2026) — `!stats USPORTS_REG_2026`"
+    },
+    "u sports regina": {
+      "count": 1,
+      "keys": [
+        "USPORTS_REG_2026"
+      ],
+      "choices": "Regina Rams (USPORTS, 2026) — `!stats USPORTS_REG_2026`"
+    },
+    "u_sports_regina": {
+      "count": 1,
+      "keys": [
+        "USPORTS_REG_2026"
+      ],
+      "choices": "Regina Rams (USPORTS, 2026) — `!stats USPORTS_REG_2026`"
+    },
+    "usports regina": {
+      "count": 1,
+      "keys": [
+        "USPORTS_REG_2026"
+      ],
+      "choices": "Regina Rams (USPORTS, 2026) — `!stats USPORTS_REG_2026`"
+    },
+    "usports_regina": {
+      "count": 1,
+      "keys": [
+        "USPORTS_REG_2026"
+      ],
+      "choices": "Regina Rams (USPORTS, 2026) — `!stats USPORTS_REG_2026`"
+    },
+    "saint mary's huskies": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "saint_mary's_huskies": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "saint mary's": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "saint_mary's": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "usports_smu": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "usports smu": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "usports_smu_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "usports smu 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "saint mary's huskies 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "saint_mary's_huskies_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "u sports saint mary's": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "u_sports_saint_mary's": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "usports saint mary's": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "usports_saint_mary's": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "st marys huskies": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "st_marys_huskies": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "saint marys huskies": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "saint_marys_huskies": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "saint marys university": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "saint_marys_university": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SMU_2026"
+      ],
+      "choices": "Saint Mary's Huskies (USPORTS, 2026) — `!stats USPORTS_SMU_2026`"
+    },
+    "saskatchewan huskies": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SAS_2026"
+      ],
+      "choices": "Saskatchewan Huskies (USPORTS, 2026) — `!stats USPORTS_SAS_2026`"
+    },
+    "saskatchewan_huskies": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SAS_2026"
+      ],
+      "choices": "Saskatchewan Huskies (USPORTS, 2026) — `!stats USPORTS_SAS_2026`"
+    },
+    "saskatchewan": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SAS_2026"
+      ],
+      "choices": "Saskatchewan Huskies (USPORTS, 2026) — `!stats USPORTS_SAS_2026`"
+    },
+    "usports_sas": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SAS_2026"
+      ],
+      "choices": "Saskatchewan Huskies (USPORTS, 2026) — `!stats USPORTS_SAS_2026`"
+    },
+    "usports sas": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SAS_2026"
+      ],
+      "choices": "Saskatchewan Huskies (USPORTS, 2026) — `!stats USPORTS_SAS_2026`"
+    },
+    "usports_sas_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SAS_2026"
+      ],
+      "choices": "Saskatchewan Huskies (USPORTS, 2026) — `!stats USPORTS_SAS_2026`"
+    },
+    "usports sas 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SAS_2026"
+      ],
+      "choices": "Saskatchewan Huskies (USPORTS, 2026) — `!stats USPORTS_SAS_2026`"
+    },
+    "saskatchewan huskies 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SAS_2026"
+      ],
+      "choices": "Saskatchewan Huskies (USPORTS, 2026) — `!stats USPORTS_SAS_2026`"
+    },
+    "saskatchewan_huskies_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SAS_2026"
+      ],
+      "choices": "Saskatchewan Huskies (USPORTS, 2026) — `!stats USPORTS_SAS_2026`"
+    },
+    "u sports saskatchewan": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SAS_2026"
+      ],
+      "choices": "Saskatchewan Huskies (USPORTS, 2026) — `!stats USPORTS_SAS_2026`"
+    },
+    "u_sports_saskatchewan": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SAS_2026"
+      ],
+      "choices": "Saskatchewan Huskies (USPORTS, 2026) — `!stats USPORTS_SAS_2026`"
+    },
+    "usports saskatchewan": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SAS_2026"
+      ],
+      "choices": "Saskatchewan Huskies (USPORTS, 2026) — `!stats USPORTS_SAS_2026`"
+    },
+    "usports_saskatchewan": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SAS_2026"
+      ],
+      "choices": "Saskatchewan Huskies (USPORTS, 2026) — `!stats USPORTS_SAS_2026`"
+    },
+    "usask huskies": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SAS_2026"
+      ],
+      "choices": "Saskatchewan Huskies (USPORTS, 2026) — `!stats USPORTS_SAS_2026`"
+    },
+    "usask_huskies": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SAS_2026"
+      ],
+      "choices": "Saskatchewan Huskies (USPORTS, 2026) — `!stats USPORTS_SAS_2026`"
+    },
+    "sherbrooke vert et or": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SHE_2026"
+      ],
+      "choices": "Sherbrooke Vert et Or (USPORTS, 2026) — `!stats USPORTS_SHE_2026`"
+    },
+    "sherbrooke_vert_et_or": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SHE_2026"
+      ],
+      "choices": "Sherbrooke Vert et Or (USPORTS, 2026) — `!stats USPORTS_SHE_2026`"
+    },
+    "sherbrooke": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SHE_2026"
+      ],
+      "choices": "Sherbrooke Vert et Or (USPORTS, 2026) — `!stats USPORTS_SHE_2026`"
+    },
+    "she": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SHE_2026"
+      ],
+      "choices": "Sherbrooke Vert et Or (USPORTS, 2026) — `!stats USPORTS_SHE_2026`"
+    },
+    "usports_she": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SHE_2026"
+      ],
+      "choices": "Sherbrooke Vert et Or (USPORTS, 2026) — `!stats USPORTS_SHE_2026`"
+    },
+    "usports she": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SHE_2026"
+      ],
+      "choices": "Sherbrooke Vert et Or (USPORTS, 2026) — `!stats USPORTS_SHE_2026`"
+    },
+    "usports_she_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SHE_2026"
+      ],
+      "choices": "Sherbrooke Vert et Or (USPORTS, 2026) — `!stats USPORTS_SHE_2026`"
+    },
+    "usports she 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SHE_2026"
+      ],
+      "choices": "Sherbrooke Vert et Or (USPORTS, 2026) — `!stats USPORTS_SHE_2026`"
+    },
+    "sherbrooke vert et or 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SHE_2026"
+      ],
+      "choices": "Sherbrooke Vert et Or (USPORTS, 2026) — `!stats USPORTS_SHE_2026`"
+    },
+    "sherbrooke_vert_et_or_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SHE_2026"
+      ],
+      "choices": "Sherbrooke Vert et Or (USPORTS, 2026) — `!stats USPORTS_SHE_2026`"
+    },
+    "u sports sherbrooke": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SHE_2026"
+      ],
+      "choices": "Sherbrooke Vert et Or (USPORTS, 2026) — `!stats USPORTS_SHE_2026`"
+    },
+    "u_sports_sherbrooke": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SHE_2026"
+      ],
+      "choices": "Sherbrooke Vert et Or (USPORTS, 2026) — `!stats USPORTS_SHE_2026`"
+    },
+    "usports sherbrooke": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SHE_2026"
+      ],
+      "choices": "Sherbrooke Vert et Or (USPORTS, 2026) — `!stats USPORTS_SHE_2026`"
+    },
+    "usports_sherbrooke": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SHE_2026"
+      ],
+      "choices": "Sherbrooke Vert et Or (USPORTS, 2026) — `!stats USPORTS_SHE_2026`"
+    },
+    "sherbrooke vert & or": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SHE_2026"
+      ],
+      "choices": "Sherbrooke Vert et Or (USPORTS, 2026) — `!stats USPORTS_SHE_2026`"
+    },
+    "sherbrooke_vert_&_or": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SHE_2026"
+      ],
+      "choices": "Sherbrooke Vert et Or (USPORTS, 2026) — `!stats USPORTS_SHE_2026`"
+    },
+    "st. francis xavier x-men": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "st._francis_xavier_x-men": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "st. francis xavier": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "st._francis_xavier": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "sfx": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "usports_sfx": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "usports sfx": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "usports_sfx_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "usports sfx 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "st. francis xavier x-men 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "st._francis_xavier_x-men_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "u sports st. francis xavier": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "u_sports_st._francis_xavier": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "usports st. francis xavier": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "usports_st._francis_xavier": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "st fx": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "st_fx": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "stfx": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "st fx x-men": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "st_fx_x-men": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "stfx x-men": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "stfx_x-men": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "st. fx x-men": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "st._fx_x-men": {
+      "count": 1,
+      "keys": [
+        "USPORTS_SFX_2026"
+      ],
+      "choices": "St. Francis Xavier X-Men (USPORTS, 2026) — `!stats USPORTS_SFX_2026`"
+    },
+    "toronto varsity blues": {
+      "count": 1,
+      "keys": [
+        "USPORTS_TOR_2026"
+      ],
+      "choices": "Toronto Varsity Blues (USPORTS, 2026) — `!stats USPORTS_TOR_2026`"
+    },
+    "toronto_varsity_blues": {
+      "count": 1,
+      "keys": [
+        "USPORTS_TOR_2026"
+      ],
+      "choices": "Toronto Varsity Blues (USPORTS, 2026) — `!stats USPORTS_TOR_2026`"
+    },
+    "toronto": {
+      "count": 1,
+      "keys": [
+        "USPORTS_TOR_2026"
+      ],
+      "choices": "Toronto Varsity Blues (USPORTS, 2026) — `!stats USPORTS_TOR_2026`"
+    },
+    "usports_tor": {
+      "count": 1,
+      "keys": [
+        "USPORTS_TOR_2026"
+      ],
+      "choices": "Toronto Varsity Blues (USPORTS, 2026) — `!stats USPORTS_TOR_2026`"
+    },
+    "usports tor": {
+      "count": 1,
+      "keys": [
+        "USPORTS_TOR_2026"
+      ],
+      "choices": "Toronto Varsity Blues (USPORTS, 2026) — `!stats USPORTS_TOR_2026`"
+    },
+    "usports_tor_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_TOR_2026"
+      ],
+      "choices": "Toronto Varsity Blues (USPORTS, 2026) — `!stats USPORTS_TOR_2026`"
+    },
+    "usports tor 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_TOR_2026"
+      ],
+      "choices": "Toronto Varsity Blues (USPORTS, 2026) — `!stats USPORTS_TOR_2026`"
+    },
+    "toronto varsity blues 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_TOR_2026"
+      ],
+      "choices": "Toronto Varsity Blues (USPORTS, 2026) — `!stats USPORTS_TOR_2026`"
+    },
+    "toronto_varsity_blues_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_TOR_2026"
+      ],
+      "choices": "Toronto Varsity Blues (USPORTS, 2026) — `!stats USPORTS_TOR_2026`"
+    },
+    "u sports toronto": {
+      "count": 1,
+      "keys": [
+        "USPORTS_TOR_2026"
+      ],
+      "choices": "Toronto Varsity Blues (USPORTS, 2026) — `!stats USPORTS_TOR_2026`"
+    },
+    "u_sports_toronto": {
+      "count": 1,
+      "keys": [
+        "USPORTS_TOR_2026"
+      ],
+      "choices": "Toronto Varsity Blues (USPORTS, 2026) — `!stats USPORTS_TOR_2026`"
+    },
+    "usports toronto": {
+      "count": 1,
+      "keys": [
+        "USPORTS_TOR_2026"
+      ],
+      "choices": "Toronto Varsity Blues (USPORTS, 2026) — `!stats USPORTS_TOR_2026`"
+    },
+    "usports_toronto": {
+      "count": 1,
+      "keys": [
+        "USPORTS_TOR_2026"
+      ],
+      "choices": "Toronto Varsity Blues (USPORTS, 2026) — `!stats USPORTS_TOR_2026`"
+    },
+    "university of toronto": {
+      "count": 1,
+      "keys": [
+        "USPORTS_TOR_2026"
+      ],
+      "choices": "Toronto Varsity Blues (USPORTS, 2026) — `!stats USPORTS_TOR_2026`"
+    },
+    "university_of_toronto": {
+      "count": 1,
+      "keys": [
+        "USPORTS_TOR_2026"
+      ],
+      "choices": "Toronto Varsity Blues (USPORTS, 2026) — `!stats USPORTS_TOR_2026`"
+    },
+    "ubc thunderbirds": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "ubc_thunderbirds": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "ubc": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "usports_ubc": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "usports ubc": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "usports_ubc_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "usports ubc 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "ubc thunderbirds 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "ubc_thunderbirds_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "u sports ubc": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "u_sports_ubc": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "british columbia thunderbirds": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "british_columbia_thunderbirds": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "university of british columbia": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "university_of_british_columbia": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "british columbia": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "british_columbia": {
+      "count": 1,
+      "keys": [
+        "USPORTS_UBC_2026"
+      ],
+      "choices": "UBC Thunderbirds (USPORTS, 2026) — `!stats USPORTS_UBC_2026`"
+    },
+    "waterloo warriors": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WAT_2026"
+      ],
+      "choices": "Waterloo Warriors (USPORTS, 2026) — `!stats USPORTS_WAT_2026`"
+    },
+    "waterloo_warriors": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WAT_2026"
+      ],
+      "choices": "Waterloo Warriors (USPORTS, 2026) — `!stats USPORTS_WAT_2026`"
+    },
+    "waterloo": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WAT_2026"
+      ],
+      "choices": "Waterloo Warriors (USPORTS, 2026) — `!stats USPORTS_WAT_2026`"
+    },
+    "wat": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WAT_2026"
+      ],
+      "choices": "Waterloo Warriors (USPORTS, 2026) — `!stats USPORTS_WAT_2026`"
+    },
+    "usports_wat": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WAT_2026"
+      ],
+      "choices": "Waterloo Warriors (USPORTS, 2026) — `!stats USPORTS_WAT_2026`"
+    },
+    "usports wat": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WAT_2026"
+      ],
+      "choices": "Waterloo Warriors (USPORTS, 2026) — `!stats USPORTS_WAT_2026`"
+    },
+    "usports_wat_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WAT_2026"
+      ],
+      "choices": "Waterloo Warriors (USPORTS, 2026) — `!stats USPORTS_WAT_2026`"
+    },
+    "usports wat 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WAT_2026"
+      ],
+      "choices": "Waterloo Warriors (USPORTS, 2026) — `!stats USPORTS_WAT_2026`"
+    },
+    "waterloo warriors 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WAT_2026"
+      ],
+      "choices": "Waterloo Warriors (USPORTS, 2026) — `!stats USPORTS_WAT_2026`"
+    },
+    "waterloo_warriors_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WAT_2026"
+      ],
+      "choices": "Waterloo Warriors (USPORTS, 2026) — `!stats USPORTS_WAT_2026`"
+    },
+    "u sports waterloo": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WAT_2026"
+      ],
+      "choices": "Waterloo Warriors (USPORTS, 2026) — `!stats USPORTS_WAT_2026`"
+    },
+    "u_sports_waterloo": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WAT_2026"
+      ],
+      "choices": "Waterloo Warriors (USPORTS, 2026) — `!stats USPORTS_WAT_2026`"
+    },
+    "usports waterloo": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WAT_2026"
+      ],
+      "choices": "Waterloo Warriors (USPORTS, 2026) — `!stats USPORTS_WAT_2026`"
+    },
+    "usports_waterloo": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WAT_2026"
+      ],
+      "choices": "Waterloo Warriors (USPORTS, 2026) — `!stats USPORTS_WAT_2026`"
+    },
+    "western mustangs": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "western_mustangs": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "western": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "usports_wes": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "usports wes": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "usports_wes_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "usports wes 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "western mustangs 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "western_mustangs_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "u sports western": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "u_sports_western": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "usports western": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "usports_western": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "western university": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "western_university": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "western ontario": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "western_ontario": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WES_2026"
+      ],
+      "choices": "Western Mustangs (USPORTS, 2026) — `!stats USPORTS_WES_2026`"
+    },
+    "windsor lancers": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WIN_2026"
+      ],
+      "choices": "Windsor Lancers (USPORTS, 2026) — `!stats USPORTS_WIN_2026`"
+    },
+    "windsor_lancers": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WIN_2026"
+      ],
+      "choices": "Windsor Lancers (USPORTS, 2026) — `!stats USPORTS_WIN_2026`"
+    },
+    "windsor": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WIN_2026"
+      ],
+      "choices": "Windsor Lancers (USPORTS, 2026) — `!stats USPORTS_WIN_2026`"
+    },
+    "win": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WIN_2026"
+      ],
+      "choices": "Windsor Lancers (USPORTS, 2026) — `!stats USPORTS_WIN_2026`"
+    },
+    "usports_win": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WIN_2026"
+      ],
+      "choices": "Windsor Lancers (USPORTS, 2026) — `!stats USPORTS_WIN_2026`"
+    },
+    "usports win": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WIN_2026"
+      ],
+      "choices": "Windsor Lancers (USPORTS, 2026) — `!stats USPORTS_WIN_2026`"
+    },
+    "usports_win_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WIN_2026"
+      ],
+      "choices": "Windsor Lancers (USPORTS, 2026) — `!stats USPORTS_WIN_2026`"
+    },
+    "usports win 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WIN_2026"
+      ],
+      "choices": "Windsor Lancers (USPORTS, 2026) — `!stats USPORTS_WIN_2026`"
+    },
+    "windsor lancers 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WIN_2026"
+      ],
+      "choices": "Windsor Lancers (USPORTS, 2026) — `!stats USPORTS_WIN_2026`"
+    },
+    "windsor_lancers_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WIN_2026"
+      ],
+      "choices": "Windsor Lancers (USPORTS, 2026) — `!stats USPORTS_WIN_2026`"
+    },
+    "u sports windsor": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WIN_2026"
+      ],
+      "choices": "Windsor Lancers (USPORTS, 2026) — `!stats USPORTS_WIN_2026`"
+    },
+    "u_sports_windsor": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WIN_2026"
+      ],
+      "choices": "Windsor Lancers (USPORTS, 2026) — `!stats USPORTS_WIN_2026`"
+    },
+    "usports windsor": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WIN_2026"
+      ],
+      "choices": "Windsor Lancers (USPORTS, 2026) — `!stats USPORTS_WIN_2026`"
+    },
+    "usports_windsor": {
+      "count": 1,
+      "keys": [
+        "USPORTS_WIN_2026"
+      ],
+      "choices": "Windsor Lancers (USPORTS, 2026) — `!stats USPORTS_WIN_2026`"
+    },
+    "york lions": {
+      "count": 1,
+      "keys": [
+        "USPORTS_YOR_2026"
+      ],
+      "choices": "York Lions (USPORTS, 2026) — `!stats USPORTS_YOR_2026`"
+    },
+    "york_lions": {
+      "count": 1,
+      "keys": [
+        "USPORTS_YOR_2026"
+      ],
+      "choices": "York Lions (USPORTS, 2026) — `!stats USPORTS_YOR_2026`"
+    },
+    "york": {
+      "count": 1,
+      "keys": [
+        "USPORTS_YOR_2026"
+      ],
+      "choices": "York Lions (USPORTS, 2026) — `!stats USPORTS_YOR_2026`"
+    },
+    "yor": {
+      "count": 1,
+      "keys": [
+        "USPORTS_YOR_2026"
+      ],
+      "choices": "York Lions (USPORTS, 2026) — `!stats USPORTS_YOR_2026`"
+    },
+    "usports_yor": {
+      "count": 1,
+      "keys": [
+        "USPORTS_YOR_2026"
+      ],
+      "choices": "York Lions (USPORTS, 2026) — `!stats USPORTS_YOR_2026`"
+    },
+    "usports yor": {
+      "count": 1,
+      "keys": [
+        "USPORTS_YOR_2026"
+      ],
+      "choices": "York Lions (USPORTS, 2026) — `!stats USPORTS_YOR_2026`"
+    },
+    "usports_yor_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_YOR_2026"
+      ],
+      "choices": "York Lions (USPORTS, 2026) — `!stats USPORTS_YOR_2026`"
+    },
+    "usports yor 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_YOR_2026"
+      ],
+      "choices": "York Lions (USPORTS, 2026) — `!stats USPORTS_YOR_2026`"
+    },
+    "york lions 2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_YOR_2026"
+      ],
+      "choices": "York Lions (USPORTS, 2026) — `!stats USPORTS_YOR_2026`"
+    },
+    "york_lions_2026": {
+      "count": 1,
+      "keys": [
+        "USPORTS_YOR_2026"
+      ],
+      "choices": "York Lions (USPORTS, 2026) — `!stats USPORTS_YOR_2026`"
+    },
+    "u sports york": {
+      "count": 1,
+      "keys": [
+        "USPORTS_YOR_2026"
+      ],
+      "choices": "York Lions (USPORTS, 2026) — `!stats USPORTS_YOR_2026`"
+    },
+    "u_sports_york": {
+      "count": 1,
+      "keys": [
+        "USPORTS_YOR_2026"
+      ],
+      "choices": "York Lions (USPORTS, 2026) — `!stats USPORTS_YOR_2026`"
+    },
+    "usports york": {
+      "count": 1,
+      "keys": [
+        "USPORTS_YOR_2026"
+      ],
+      "choices": "York Lions (USPORTS, 2026) — `!stats USPORTS_YOR_2026`"
+    },
+    "usports_york": {
+      "count": 1,
+      "keys": [
+        "USPORTS_YOR_2026"
+      ],
+      "choices": "York Lions (USPORTS, 2026) — `!stats USPORTS_YOR_2026`"
     }
   },
   "teams": {
@@ -98414,6 +101425,249 @@
       "code": "WSU",
       "file": "teams/north_america/ncfa.json",
       "position": 13
+    },
+    "USPORTS_ACA_2026": {
+      "id": "USPORTS_ACA",
+      "season": 2026,
+      "name": "Acadia Axemen",
+      "league": "USPORTS",
+      "code": "ACA",
+      "file": "teams/north_america/usports.json",
+      "position": 0
+    },
+    "USPORTS_ALB_2026": {
+      "id": "USPORTS_ALB",
+      "season": 2026,
+      "name": "Alberta Golden Bears",
+      "league": "USPORTS",
+      "code": "ALB",
+      "file": "teams/north_america/usports.json",
+      "position": 1
+    },
+    "USPORTS_BIS_2026": {
+      "id": "USPORTS_BIS",
+      "season": 2026,
+      "name": "Bishop's Gaiters",
+      "league": "USPORTS",
+      "code": "BIS",
+      "file": "teams/north_america/usports.json",
+      "position": 2
+    },
+    "USPORTS_CAL_2026": {
+      "id": "USPORTS_CAL",
+      "season": 2026,
+      "name": "Calgary Dinos",
+      "league": "USPORTS",
+      "code": "CAL",
+      "file": "teams/north_america/usports.json",
+      "position": 3
+    },
+    "USPORTS_CAR_2026": {
+      "id": "USPORTS_CAR",
+      "season": 2026,
+      "name": "Carleton Ravens",
+      "league": "USPORTS",
+      "code": "CAR",
+      "file": "teams/north_america/usports.json",
+      "position": 4
+    },
+    "USPORTS_CON_2026": {
+      "id": "USPORTS_CON",
+      "season": 2026,
+      "name": "Concordia Stingers",
+      "league": "USPORTS",
+      "code": "CON",
+      "file": "teams/north_america/usports.json",
+      "position": 5
+    },
+    "USPORTS_GUE_2026": {
+      "id": "USPORTS_GUE",
+      "season": 2026,
+      "name": "Guelph Gryphons",
+      "league": "USPORTS",
+      "code": "GUE",
+      "file": "teams/north_america/usports.json",
+      "position": 6
+    },
+    "USPORTS_LAU_2026": {
+      "id": "USPORTS_LAU",
+      "season": 2026,
+      "name": "Laurier Golden Hawks",
+      "league": "USPORTS",
+      "code": "LAU",
+      "file": "teams/north_america/usports.json",
+      "position": 7
+    },
+    "USPORTS_LAV_2026": {
+      "id": "USPORTS_LAV",
+      "season": 2026,
+      "name": "Laval Rouge et Or",
+      "league": "USPORTS",
+      "code": "LAV",
+      "file": "teams/north_america/usports.json",
+      "position": 8
+    },
+    "USPORTS_MAN_2026": {
+      "id": "USPORTS_MAN",
+      "season": 2026,
+      "name": "Manitoba Bisons",
+      "league": "USPORTS",
+      "code": "MAN",
+      "file": "teams/north_america/usports.json",
+      "position": 9
+    },
+    "USPORTS_MCG_2026": {
+      "id": "USPORTS_MCG",
+      "season": 2026,
+      "name": "McGill Redbirds",
+      "league": "USPORTS",
+      "code": "MCG",
+      "file": "teams/north_america/usports.json",
+      "position": 10
+    },
+    "USPORTS_MCM_2026": {
+      "id": "USPORTS_MCM",
+      "season": 2026,
+      "name": "McMaster Marauders",
+      "league": "USPORTS",
+      "code": "MCM",
+      "file": "teams/north_america/usports.json",
+      "position": 11
+    },
+    "USPORTS_MTL_2026": {
+      "id": "USPORTS_MTL",
+      "season": 2026,
+      "name": "Montréal Carabins",
+      "league": "USPORTS",
+      "code": "MTL",
+      "file": "teams/north_america/usports.json",
+      "position": 12
+    },
+    "USPORTS_MTA_2026": {
+      "id": "USPORTS_MTA",
+      "season": 2026,
+      "name": "Mount Allison Mounties",
+      "league": "USPORTS",
+      "code": "MTA",
+      "file": "teams/north_america/usports.json",
+      "position": 13
+    },
+    "USPORTS_OTT_2026": {
+      "id": "USPORTS_OTT",
+      "season": 2026,
+      "name": "Ottawa Gee-Gees",
+      "league": "USPORTS",
+      "code": "OTT",
+      "file": "teams/north_america/usports.json",
+      "position": 14
+    },
+    "USPORTS_QUE_2026": {
+      "id": "USPORTS_QUE",
+      "season": 2026,
+      "name": "Queen's Gaels",
+      "league": "USPORTS",
+      "code": "QUE",
+      "file": "teams/north_america/usports.json",
+      "position": 15
+    },
+    "USPORTS_REG_2026": {
+      "id": "USPORTS_REG",
+      "season": 2026,
+      "name": "Regina Rams",
+      "league": "USPORTS",
+      "code": "REG",
+      "file": "teams/north_america/usports.json",
+      "position": 16
+    },
+    "USPORTS_SMU_2026": {
+      "id": "USPORTS_SMU",
+      "season": 2026,
+      "name": "Saint Mary's Huskies",
+      "league": "USPORTS",
+      "code": "SMU",
+      "file": "teams/north_america/usports.json",
+      "position": 17
+    },
+    "USPORTS_SAS_2026": {
+      "id": "USPORTS_SAS",
+      "season": 2026,
+      "name": "Saskatchewan Huskies",
+      "league": "USPORTS",
+      "code": "SAS",
+      "file": "teams/north_america/usports.json",
+      "position": 18
+    },
+    "USPORTS_SHE_2026": {
+      "id": "USPORTS_SHE",
+      "season": 2026,
+      "name": "Sherbrooke Vert et Or",
+      "league": "USPORTS",
+      "code": "SHE",
+      "file": "teams/north_america/usports.json",
+      "position": 19
+    },
+    "USPORTS_SFX_2026": {
+      "id": "USPORTS_SFX",
+      "season": 2026,
+      "name": "St. Francis Xavier X-Men",
+      "league": "USPORTS",
+      "code": "SFX",
+      "file": "teams/north_america/usports.json",
+      "position": 20
+    },
+    "USPORTS_TOR_2026": {
+      "id": "USPORTS_TOR",
+      "season": 2026,
+      "name": "Toronto Varsity Blues",
+      "league": "USPORTS",
+      "code": "TOR",
+      "file": "teams/north_america/usports.json",
+      "position": 21
+    },
+    "USPORTS_UBC_2026": {
+      "id": "USPORTS_UBC",
+      "season": 2026,
+      "name": "UBC Thunderbirds",
+      "league": "USPORTS",
+      "code": "UBC",
+      "file": "teams/north_america/usports.json",
+      "position": 22
+    },
+    "USPORTS_WAT_2026": {
+      "id": "USPORTS_WAT",
+      "season": 2026,
+      "name": "Waterloo Warriors",
+      "league": "USPORTS",
+      "code": "WAT",
+      "file": "teams/north_america/usports.json",
+      "position": 23
+    },
+    "USPORTS_WES_2026": {
+      "id": "USPORTS_WES",
+      "season": 2026,
+      "name": "Western Mustangs",
+      "league": "USPORTS",
+      "code": "WES",
+      "file": "teams/north_america/usports.json",
+      "position": 24
+    },
+    "USPORTS_WIN_2026": {
+      "id": "USPORTS_WIN",
+      "season": 2026,
+      "name": "Windsor Lancers",
+      "league": "USPORTS",
+      "code": "WIN",
+      "file": "teams/north_america/usports.json",
+      "position": 25
+    },
+    "USPORTS_YOR_2026": {
+      "id": "USPORTS_YOR",
+      "season": 2026,
+      "name": "York Lions",
+      "league": "USPORTS",
+      "code": "YOR",
+      "file": "teams/north_america/usports.json",
+      "position": 26
     }
   }
 }
