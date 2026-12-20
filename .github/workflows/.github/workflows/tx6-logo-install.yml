@@ -1,0 +1,173 @@
+name: TX6 Logo Installation
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install dependencies
+        run: python3 -m pip install requests Pillow
+      - name: Validate all 283 logos and stage files
+        run: |
+          python3 <<'PYTHON'
+          import hashlib, io, json, re, time, zipfile, shutil
+          from pathlib import Path
+          from urllib.parse import urljoin, urlparse
+          from urllib.robotparser import RobotFileParser
+          from collections import Counter
+          import requests
+          from PIL import Image
+
+          AGENT = 'GridironNexusLogoAudit/1.0'
+          ALLOWED = {'www.txhslogoproject.com', 'txhslogoproject.com', 'sixmanfootball.com', 'www.sixmanfootball.com'}
+          SESSION = requests.Session()
+          SESSION.headers['User-Agent'] = AGENT
+          ROBOTS = {}
+          FORMATS = {'PNG':'png','JPEG':'jpg','WEBP':'webp','GIF':'gif'}
+
+          def allowed_url(url):
+              p = urlparse(url)
+              return p.scheme == 'https' and p.hostname in ALLOWED and not p.username and not p.password
+
+
+          def fetch(url, limit=12_000_000, check_robots=True):
+              for _ in range(5):
+                  if not allowed_url(url):
+                      raise ValueError('Unapproved URL host or scheme')
+                  p = urlparse(url)
+                  origin = f'{p.scheme}://{p.netloc}'
+                  if check_robots:
+                      if origin not in ROBOTS:
+                          rp = RobotFileParser()
+                          rp.set_url(origin + '/robots.txt')
+                          try:
+                              with SESSION.get(rp.url, timeout=(10,20), allow_redirects=False) as r:
+                                  if r.status_code == 404:
+                                      rp.parse([])
+                                  elif r.status_code == 200:
+                                      rp.parse(r.text.splitlines())
+                                  else:
+                                      raise ValueError(f'robots.txt HTTP {r.status_code}; manual review needed')
+                              ROBOTS[origin] = rp
+                          except Exception as e:
+                              ROBOTS[origin] = str(e)
+                      rp = ROBOTS[origin]
+                      if isinstance(rp, str) or not rp.can_fetch(AGENT, url):
+                          raise ValueError('robots.txt disallows request or is unavailable')
+                      time.sleep(max(1.0, rp.crawl_delay(AGENT) or rp.crawl_delay('*') or 0))
+                  with SESSION.get(url, stream=True, timeout=(10,25), allow_redirects=False) as r:
+                      if r.is_redirect:
+                          url = urljoin(url, r.headers['Location'])
+                          continue
+                      r.raise_for_status()
+                      raw = bytearray()
+                      for chunk in r.iter_content(65536):
+                          raw.extend(chunk)
+                          if len(raw) > limit:
+                              raise ValueError('Response too large')
+                      return bytes(raw), url
+              raise ValueError('Too many redirects')
+
+          def validate(raw):
+              with Image.open(io.BytesIO(raw)) as im:
+                  fmt=im.format; size=im.size; im.verify()
+              if fmt not in {'PNG','JPEG','WEBP','GIF'} or min(size)<20 or max(size)>10000:
+                  raise ValueError(f'Unsupported format or size: {fmt} {size}')
+              with Image.open(io.BytesIO(raw)) as im:
+                  rgba=im.convert('RGBA')
+                  if rgba.getchannel('A').getextrema()[1]==0:
+                      raise ValueError('Blank transparent image')
+                  if all(a==b for a,b in rgba.getextrema()):
+                      raise ValueError('Single-color image')
+                  digest=hashlib.sha256(str(size).encode()+rgba.tobytes()).hexdigest()
+              return fmt,size,digest
+
+
+          def main():
+              bundle = Path('tx6-logo-install-bundle.zip')
+              report = Path('tx6-install-report')
+              report.mkdir(exist_ok=True)
+              staging = report / 'staging'
+              staging.mkdir(exist_ok=True)
+              results = []
+              with zipfile.ZipFile(bundle) as z:
+                  entries = json.loads(z.read('manifest.json'))
+                  assert sorted(x['rank'] for x in entries) == list(range(1,284))
+                  assert len({x['path'] for x in entries}) == 283
+                  assert Counter(x['source'] for x in entries) == {'audited_url':255,'user_supplied':28}
+                  for x in entries:
+                      r = dict(x)
+                      try:
+                          path = x['path']
+                          assert re.fullmatch(r'assets/logos/tx6/\d{3}-[a-z0-9-]+\.(png|jpg|webp|gif)', path)
+                          assert path.split('/')[-1].startswith(f"{x['rank']:03d}-")
+                          if x['source'] == 'user_supplied':
+                              raw = z.read(x['member'])
+                              assert hashlib.sha256(raw).hexdigest() == x['bytes_sha256'], 'Manual image bytes changed'
+                          else:
+                              raw, actual = fetch(x['url'])
+                              r['final_url'] = actual
+                          fmt,size,digest = validate(raw)
+                          assert fmt == x['format'] and size == (x['width'],x['height']), 'Image format or dimensions changed'
+                          assert digest == x['pixel_sha256'], 'Image pixels changed since audit'
+                          assert path.endswith('.'+FORMATS[fmt])
+                          target = staging / Path(path).name
+                          target.write_bytes(raw)
+                          r.update(status='pass',bytes_sha256=hashlib.sha256(raw).hexdigest())
+                      except Exception as e:
+                          r.update(status='failed',error=str(e))
+                      results.append(r)
+                      print(f"{x['rank']:03d} {x['school']}: {r['status']} {r.get('error','')}",flush=True)
+              (report/'results.json').write_text(json.dumps(results,indent=2,ensure_ascii=False)+'\n')
+              failed = [r for r in results if r['status']!='pass']
+              (report/'summary.txt').write_text(f'Passed: {283-len(failed)}/283\nFailed: {len(failed)}\n'+'\n'.join(f"{r['rank']} {r['school']}: {r['error']}" for r in failed))
+              print((report/'summary.txt').read_text())
+              if failed:
+                  raise SystemExit('No files installed: resolve failed images first')
+              dest = Path('assets/logos/tx6')
+              dest.mkdir(parents=True,exist_ok=True)
+              # All checks passed before touching the repository tree.
+              for x in results:
+                  target=Path(x['path'])
+                  shutil.copyfile(staging/target.name,target)
+              Path('catalogs').mkdir(exist_ok=True)
+              Path('catalogs/tx6-logo-manifest.json').write_text(json.dumps(results,ensure_ascii=False,indent=2)+'\n')
+              assert all(Path(x['path']).is_file() for x in results)
+              print('All 283 logo files staged; no team catalog or existing rules changed.')
+
+          if __name__ == '__main__':
+              main()
+          PYTHON
+      - name: Upload installation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tx6-logo-install-report
+          path: |
+            tx6-install-report/results.json
+            tx6-install-report/summary.txt
+          if-no-files-found: warn
+      - name: Commit validated logos only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/logos/tx6/ catalogs/tx6-logo-manifest.json
+          if git diff --cached --quiet; then
+            echo 'All logo files already installed.'
+          else
+            git commit -m 'Install 283 Texas six-man football logos'
+            git push origin HEAD:main
+          fi
