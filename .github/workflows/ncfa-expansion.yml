@@ -1,0 +1,128 @@
+name: NCFA Expansion
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install image validation dependency
+        run: python3 -m pip install Pillow
+      - name: Register all 14 NCFA teams
+        run: |
+          python3 <<'PYTHON'
+          import json
+          from pathlib import Path
+          from PIL import Image
+
+          YEAR=2026
+          FILE='teams/north_america/ncfa.json'
+          RAW='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          SOURCE='https://ncfafootball.org/league/standings/'
+          # code, school, nickname, division, W, L, PF, PA, approved overall
+          ROWS=[
+          ('OSU','Ohio State','Buckeyes','GLE',10,0,518,97,75),
+          ('CSU','Coppin State','Bald Eagles','MAS',8,3,234,203,70),
+          ('MSU','Michigan State','Spartans','GLW',6,2,182,99,67),
+          ('OAK','Oakland','Golden Grizzlies','GLW',5,3,188,190,61),
+          ('LUC','Loyola Chicago','Ramblers','GLW',4,2,100,87,59),
+          ('TOL','Toledo','Rockets','GLE',5,4,304,196,57),
+          ('SHU','Sacred Heart','Pioneers','MAN',2,1,64,15,54),
+          ('CLK','Clarkson','Golden Knights','MAN',2,2,91,20,49),
+          ('COL','Columbus State','Cougars','MAS',3,4,145,164,47),
+          ('GMU','George Mason','Patriots','MAS',2,3,78,108,44),
+          ('WSU','Wright State','Raiders','GLE',2,5,53,271,40),
+          ('PIT','Pittsburgh','Panthers','GLE',1,6,24,233,34),
+          ('UVM','Vermont','Catamounts','MAN',0,3,6,130,30),
+          ('UWM','Milwaukee','Panthers','GLW',0,5,0,10,25),
+          ]
+          DIV={'GLE':('Great Lakes','East'),'GLW':('Great Lakes','West'),'MAN':('Mid-Atlantic','North'),'MAS':('Mid-Atlantic','South')}
+          ATTR=['passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline']
+          def read(p): return json.loads(Path(p).read_text())
+          def write(p,d):
+              p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          def unique(x): return list(dict.fromkeys(x))
+          def norms(s):
+              s=s.strip().lower();return unique([s,s.replace(' ','_'),s.replace('_',' ')])
+          assert len(ROWS)==14 and len({r[0] for r in ROWS})==14
+          teams=[]
+          for rank,(code,school,mascot,div,w,l,pf,pa,ovr) in enumerate(ROWS,1):
+              logo=f'assets/logos/ncfa/{code.lower()}.png'
+              with Image.open(logo) as im:
+                  assert im.format=='PNG' and min(im.size)>=32,logo
+                  im.verify()
+              # Adjust offense versus defense using scoring balance, without interpreting
+              # the unusually low Milwaukee points allowed as evidence of strong defense.
+              n=w+l; tilt=max(-6,min(6,round((pf/n+pa/n-42)/5)))
+              if code=='UWM': tilt=0
+              if n<=4: tilt=round(tilt/2)
+              vals=[ovr+tilt,ovr+tilt,ovr-tilt,ovr-tilt,ovr,ovr]
+              assert all(10<=v<=200 for v in vals) and sum(vals)==6*ovr
+              full=f'{school} {mascot} (Club)'; ident=f'NCFA_{code}';key=f'{ident}_{YEAR}'
+              aliases=unique([full,f'{school} {mascot}',school,code,ident,key,f'{school} Club',f'{school} Club Football',f'{school} {mascot} Club',f'{school} {mascot} (Club) {YEAR}',f'NCFA {school}',f'NCFA {school} {mascot}',f'NCFA {code}',f'NCFA {code} {YEAR}']+({'OSU':['Ohio State Club Football','The Ohio State University Club Football'],'UWM':['UW Milwaukee Club','Wisconsin Milwaukee Club'],'PIT':['Pitt Club','PITT Club Football'],'CSU':['Coppin State Eagles Club'],'LUC':['Loyola University Chicago Club Football']}.get(code,[])))
+              conf,sub=DIV[div]
+              teams.append(dict(id=ident,code=code,name=full,aliases=aliases,league='NCFA',country='United States',season=YEAR,conference=div,conference_name=conf,division=sub,team_type='college_club',emoji_name=f'ncfa_{code.lower()}',emoji_id=None,playable=True,status='active',default_ruleset='NCAA',rating_status='estimated',rating_version='NCFA_V1',rating_basis='Approved relative club-football overall estimate, 2026 NCFA standings and postseason; offense/defense balance estimated from scoring totals; passing/rushing, special teams and discipline not independently measured',rating_source=SOURCE,season_record={'wins':w,'losses':l,'ties':0},points_for=pf,points_against=pa,points_per_game=round(pf/n,2),points_allowed_per_game=round(pa/n,2),logo=RAW+logo,logo_source='Official NCFA team directory; GitHub-hosted PNG',stats=dict(zip(ATTR,vals)),overall=ovr,national_rank=rank,rating_tier='A' if ovr>=65 else 'B' if ovr>=55 else 'C' if ovr>=45 else 'D' if ovr>=35 else 'E'))
+              if code=='UWM': teams[-1]['rating_note']='Published 0 PF / 10 PA over 5 losses is not treated as strong defense; game/forfeit detail not established.'
+              if code=='OSU': teams[-1]['season_note']='2026 NCFA national champion'
+              if code=='CSU': teams[-1]['season_note']='2026 NCFA national runner-up'
+          teams.sort(key=lambda t:t['name'])
+          idx=read('catalogs/team_index.json'); browse=read('catalogs/browse.json'); leagues=read('catalogs/leagues.json'); countries=read('catalogs/countries.json')
+          # Remove only our own previous entries for safe reruns; preserve all other entries.
+          old_non_ncfa={k:v for k,v in idx['teams'].items() if v.get('league')!='NCFA'}
+          idx['teams']=dict(old_non_ncfa)
+          for k,v in list(idx['lookup'].items()):
+              keep=[x for x in v['keys'] if not x.startswith('NCFA_')]
+              if keep==v['keys']: continue
+              if not keep: del idx['lookup'][k]
+              else: v['keys']=keep;v['count']=len(keep);v['choices']='\n'.join(f"{idx['teams'][x]['name']} ({idx['teams'][x]['league']}, {idx['teams'][x]['season']}) — `!stats {x}`" for x in keep)
+          for pos,t in enumerate(teams):
+              key=f"{t['id']}_{YEAR}"
+              idx['teams'][key]={k:t[k] for k in ['id','season','name','league','code']}|{'file':FILE,'position':pos}
+              for a in unique([x for s in t['aliases']+[key,t['id']] for x in norms(s)]):
+                  v=idx['lookup'].setdefault(a,{'count':0,'keys':[],'choices':''})
+                  if key not in v['keys']:
+                      v['keys'].append(key);v['count']=len(v['keys']);v['choices']=(v['choices']+'\n' if v['choices'] else '')+f"{t['name']} (NCFA, {YEAR}) — `!stats {key}`"
+          assert all(idx['teams'][k]==v for k,v in old_non_ncfa.items())
+          for t in teams:
+              key=f"{t['id']}_{YEAR}";assert idx['lookup'][key.lower()]['keys']==[key]
+          assert 'NCAA_FBS_OSU_2026' in idx['lookup']['osu']['keys'] and 'NCFA_OSU_2026' in idx['lookup']['osu']['keys']
+          # Browse by conference and division; all 14 also available on a single page.
+          pa=browse['pages'];al=browse['aliases']
+          def page(key,title,body,aliases):
+              pa[key]={'title':title,'body':body}
+              for a in aliases:
+                  for n in norms(a): al[n]=key
+          def listing(ts): return '\n'.join(f"🇺🇸 `{t['id']}_{YEAR}` — {t['name']} ({t['overall']} OVR)" for t in sorted(ts,key=lambda x:-x['overall']))
+          page('NCFA','🇺🇸 National Club Football Association','**2026 — 14 Playable Club Teams**\n\n`!leagues NCFA All` — all 14\n`!leagues NCFA Great Lakes` — 8 teams\n`!leagues NCFA Mid-Atlantic` — 6 teams\n\n**Divisions**\n'+ '\n'.join(f'`!leagues NCFA {d}` — {c} {s}' for d,(c,s) in DIV.items()),['ncfa','national club football association','club football'])
+          page('NCFA_ALL','NCFA — All Teams',listing(teams),['ncfa all'])
+          for div,(conf,sub) in DIV.items():
+              page('NCFA_'+div,f'NCFA — {conf} {sub}',listing([t for t in teams if t['conference']==div]),[f'ncfa {div}',f'ncfa {conf} {sub}',f'ncfa {conf.replace("-"," ")} {sub}'])
+          for key,conf in [('GL','Great Lakes'),('MA','Mid-Atlantic')]:
+              page('NCFA_'+key,f'NCFA — {conf}',listing([t for t in teams if t['conference_name']==conf]),[f'ncfa {key}',f'ncfa {conf}',f'ncfa {conf.replace("-"," ")}'])
+          leagues['leagues']=[x for x in leagues['leagues'] if x['id']!='NCFA']+[{'id':'NCFA','name':'National Club Football Association','aliases':['NCFA','Club Football','National Club Football Association'],'category':'college','gender':'men','type':'outdoor','file':FILE}]
+          usa=next(c for c in countries['countries'] if c['id']=='USA');usa['leagues']=unique(usa['leagues']+['NCFA'])
+          write(FILE,{'schema':1,'league':'NCFA','season':YEAR,'rating_version':'NCFA_V1','teams':teams})
+          write('catalogs/team_index.json',idx);write('catalogs/browse.json',browse);write('catalogs/leagues.json',leagues);write('catalogs/countries.json',countries)
+          print('Registered 14 NCFA club teams; varsity aliases preserved; verified all 14 PNGs.')
+          for t in sorted(teams,key=lambda x:-x['overall']): print(t['id'],t['overall'],t['stats'])
+          PYTHON
+      - name: Commit NCFA catalog and lookup updates
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- teams/north_america/ncfa.json catalogs/team_index.json catalogs/browse.json catalogs/leagues.json catalogs/countries.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Register 14 NCFA club football teams"
+            git push origin HEAD:main
+          fi
