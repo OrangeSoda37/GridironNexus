@@ -1,0 +1,127 @@
+name: U SPORTS Logo Setup
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install dependencies
+        run: python3 -m pip install requests Pillow
+      - name: Download and validate all 27 U SPORTS team logos
+        run: |
+          python3 <<'PYTHON'
+          import hashlib, io, json, os, time
+          from pathlib import Path
+          import requests
+          from PIL import Image, ImageOps
+
+          SOURCES = {
+              "alb": "https://www.albatrossports.com/img/football/usports/alberta.png",
+              "cal": "https://www.albatrossports.com/img/football/usports/calgary.png",
+              "man": "https://www.albatrossports.com/img/football/usports/manitoba.png",
+              "reg": "https://www.albatrossports.com/img/football/usports/regina.png",
+              "sas": "https://www.albatrossports.com/img/football/usports/saskatchewan.png",
+              "ubc": "https://www.albatrossports.com/img/football/usports/ubc.png",
+              "car": "https://www.albatrossports.com/img/football/usports/carleton.png",
+              "gue": "https://www.albatrossports.com/img/football/usports/guelph.png",
+              "lau": "https://www.albatrossports.com/img/football/usports/laurier.png",
+              "mcm": "https://www.albatrossports.com/img/football/usports/mcmaster.png",
+              "ott": "https://www.albatrossports.com/img/football/usports/ottawa.png",
+              "que": "https://www.albatrossports.com/img/football/usports/queens.png",
+              "tor": "https://www.albatrossports.com/img/football/usports/toronto.png",
+              "wat": "https://www.albatrossports.com/img/football/usports/waterloo.png",
+              "wes": "https://www.albatrossports.com/img/football/usports/westernontario.png",
+              "win": "https://www.albatrossports.com/img/football/usports/windsor.png",
+              "yor": "https://www.albatrossports.com/img/football/usports/york.png",
+              "bis": "https://www.albatrossports.com/img/football/usports/gaiters.png",
+              "con": "https://www.albatrossports.com/img/football/usports/concordia.png",
+              "lav": "https://www.albatrossports.com/img/football/usports/laval.png",
+              "mcg": "https://www.albatrossports.com/img/football/usports/mcgill.png",
+              "mtl": "https://www.albatrossports.com/img/football/usports/montreal.png",
+              "she": "https://www.albatrossports.com/img/football/usports/sherbrooke.png",
+              "aca": "https://r2.thesportsdb.com/images/media/team/badge/1rz4391770893126.png/tiny",
+              "mta": "https://www.albatrossports.com/img/football/usports/mountallison.png",
+              "smu": "https://www.albatrossports.com/img/football/usports/smu.png",
+              "sfx": "https://www.albatrossports.com/img/football/usports/stfx.png"
+          }
+          assert len(SOURCES) == 27
+          report = Path('usports-logo-report')
+          report.mkdir(exist_ok=True)
+          staging = report / 'logos'
+          staging.mkdir(exist_ok=True)
+          results = []
+          seen = {}
+          for code, url in SOURCES.items():
+              row = {'code': code, 'url': url}
+              for attempt in range(3):
+                  try:
+                      with requests.get(url, timeout=(10,30), stream=True, headers={'User-Agent':'GridironNexus logo audit/1.0'}) as response:
+                          response.raise_for_status()
+                          raw = bytearray()
+                          for chunk in response.iter_content(65536):
+                              raw.extend(chunk)
+                              if len(raw) > 15_000_000:
+                                  raise ValueError('Image exceeds 15 MB')
+                      with Image.open(io.BytesIO(raw)) as img:
+                          img.verify()
+                      with Image.open(io.BytesIO(raw)) as img:
+                          img = ImageOps.exif_transpose(img).convert('RGBA')
+                          if min(img.size) < 32:
+                              raise ValueError('Image too small')
+                          img.thumbnail((1024,1024), Image.Resampling.LANCZOS)
+                          if img.getchannel('A').getextrema()[1] == 0:
+                              raise ValueError('Blank transparent image')
+                          digest = hashlib.sha256(str(img.size).encode()+img.tobytes()).hexdigest()
+                          if digest in seen:
+                              raise ValueError('Duplicate of '+seen[digest])
+                          img.save(staging / (code+'.png'),format='PNG', optimize=True)
+                          seen[digest] = code
+                          row.update(status='ok', size=list(img.size), transparent=img.getchannel('A').getextrema()[0]<255, sha256=digest)
+                          row.pop('error', None)
+                          break
+                  except Exception as e:
+                      row.update(status='failed', error=str(e))
+                      if attempt < 2: time.sleep(2*(attempt+1))
+              results.append(row)
+              print(code, row['status'], row.get('error',''), flush=True)
+          (report/'manifest.json').write_text(json.dumps(results,indent=2)+'\n')
+          count = sum(r['status']=='ok' for r in results)
+          summary = f'## U SPORTS logo download\n\nValidated: {count}/27\n\n' + '\n'.join(f"- {r['code']}: {r['status']} {r.get('error','')}" for r in results) + '\n'
+          print(summary)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write(summary)
+          if count != 27:
+              raise SystemExit('Not all logos validated; no repository logos replaced.')
+          dest = Path('assets/logos/usports')
+          dest.mkdir(parents=True, exist_ok=True)
+          for code in SOURCES:
+              (dest/(code+'.png')).write_bytes((staging/(code+'.png')).read_bytes())
+          PYTHON
+      - name: Upload validation report and PNGs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: usports-logo-report
+          path: usports-logo-report/
+          if-no-files-found: warn
+      - name: Commit validated U SPORTS logos
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- assets/logos/usports
+          if ! git diff --cached --quiet; then
+            git commit -m "Install 27 U SPORTS football logos"
+            git push origin HEAD:main
+          fi
