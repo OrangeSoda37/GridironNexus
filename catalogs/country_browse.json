@@ -25,12 +25,23 @@
     "česko": "CZE",
     "japan": "JPN",
     "jp": "JPN",
-    "jpn": "JPN"
+    "jpn": "JPN",
+    "bosnia": "BIH",
+    "bosnia and herzegovina": "BIH",
+    "bosnia_and_herzegovina": "BIH",
+    "bosnia & herzegovina": "BIH",
+    "bosnia_&_herzegovina": "BIH",
+    "bosnia & hercegovina": "BIH",
+    "bosnia_&_hercegovina": "BIH",
+    "bih": "BIH",
+    "ba": "BIH",
+    "bosna i hercegovina": "BIH",
+    "bosna_i_hercegovina": "BIH"
   },
   "pages": {
     "ALL": {
       "title": "🌐 Available Countries",
-      "body": "🇺🇸 United States\n🇨🇦 Canada\n🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams [country]` to browse leagues."
+      "body": "🇺🇸 United States\n🇨🇦 Canada\n🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams [country]` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`"
     },
     "USA": {
       "title": "🇺🇸 United States Football",
@@ -59,6 +70,10 @@
     "JPN": {
       "title": "🇯🇵 Japan Football",
       "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n`XPREMIER` — X Premier\n`X1` — X1 League"
+    },
+    "BIH": {
+      "title": "🇧🇦 Bosnia & Herzegovina Football",
+      "body": "**Historical clubs**\n\n`BHFL` — Bosnian Football League & Developmental League (4)\n`BIH_OTHER` — Other Bosnian Historical Clubs (2)\n\nUse `!leagues BHFL` or `!leagues BIH_OTHER`."
     }
   }
 }

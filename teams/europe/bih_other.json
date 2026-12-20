@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "league": "BIH_OTHER",
+  "season": 2017,
+  "historical_composite": true,
+  "rating_version": "BIH_HIST_V1",
+  "teams": [
+    {
+      "id": "BIH_OTHER_BDG",
+      "code": "BDG",
+      "name": "Brčko District Giants",
+      "aliases": [
+        "Brčko District Giants",
+        "BDG",
+        "BIH_OTHER_BDG",
+        "BIH_OTHER_BDG_2013",
+        "Brčko District Giants 2013",
+        "BIH_OTHER Brčko District Giants",
+        "BIH_OTHER BDG",
+        "Brcko District Giants",
+        "Brcko Giants"
+      ],
+      "league": "BIH_OTHER",
+      "country": "Bosnia & Herzegovina",
+      "city": "Brčko",
+      "season": 2013,
+      "conference": "",
+      "division": "Arena historical",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/bhfl/bdg.png",
+      "logo_source": "User-provided image; GitHub PNG",
+      "emoji_name": "bhfl_bdg",
+      "emoji_id": null,
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA",
+      "rating_status": "estimated",
+      "rating_version": "BIH_HIST_V1",
+      "rating_basis": "Historical composite simulation estimate; passing and rushing not independently measured; special teams and discipline neutral. No invented season records.",
+      "rating_source": "https://it.wikipedia.org/wiki/Arena_Turnir_u_Ameri%C4%8Dkom_Fudbalu_2013",
+      "historical_sources": [
+        "https://it.wikipedia.org/wiki/Arena_Turnir_u_Ameri%C4%8Dkom_Fudbalu_2013",
+        "https://it.wikipedia.org/wiki/Arena_Football_League_2013_(Bosnia-Croazia)"
+      ],
+      "season_note": "2013 arena tournament and Bosnia-Croatia Arena Football League; no outdoor league membership asserted.",
+      "stats": {
+        "passing_offense": 36,
+        "rushing_offense": 36,
+        "passing_defense": 40,
+        "rushing_defense": 40,
+        "special_teams": 38,
+        "discipline": 38
+      },
+      "overall": 38,
+      "country_rank": 5
+    },
+    {
+      "id": "BIH_OTHER_MEG",
+      "code": "MEG",
+      "name": "Mostar Eagles",
+      "aliases": [
+        "Mostar Eagles",
+        "MEG",
+        "BIH_OTHER_MEG",
+        "BIH_OTHER_MEG_2017",
+        "Mostar Eagles 2017",
+        "BIH_OTHER Mostar Eagles",
+        "BIH_OTHER MEG",
+        "Mostar"
+      ],
+      "league": "BIH_OTHER",
+      "country": "Bosnia & Herzegovina",
+      "city": "Mostar",
+      "season": 2017,
+      "conference": "",
+      "division": "Unplayed historical club",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/bhfl/meg.png",
+      "logo_source": "User-provided image; GitHub PNG",
+      "emoji_name": "bhfl_meg",
+      "emoji_id": null,
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "hypothetical",
+      "rating_version": "BIH_HIST_V1",
+      "rating_basis": "Historical composite simulation estimate; passing and rushing not independently measured; special teams and discipline neutral. No invented season records.",
+      "rating_source": "https://www.growthofagame.com/2017/07/the-mostar-eagles-a-lesson-in-bridging-relationships-through-american-football/",
+      "historical_sources": [
+        "https://www.growthofagame.com/2017/07/the-mostar-eagles-a-lesson-in-bridging-relationships-through-american-football/"
+      ],
+      "season_note": "Club documented in 2017; no confirmed games. Entire rating is hypothetical.",
+      "stats": {
+        "passing_offense": 25,
+        "rushing_offense": 25,
+        "passing_defense": 25,
+        "rushing_defense": 25,
+        "special_teams": 25,
+        "discipline": 25
+      },
+      "overall": 25,
+      "country_rank": 6
+    }
+  ]
+}

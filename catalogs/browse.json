@@ -1114,7 +1114,22 @@
     "x1 central": "X1_CENTRAL",
     "x1_central": "X1_CENTRAL",
     "x1 west": "X1_WEST",
-    "x1_west": "X1_WEST"
+    "x1_west": "X1_WEST",
+    "bhfl": "BHFL",
+    "bosnian football league": "BHFL",
+    "bosnian_football_league": "BHFL",
+    "bosnian american football league": "BHFL",
+    "bosnian_american_football_league": "BHFL",
+    "bih other": "BIH_OTHER",
+    "bih_other": "BIH_OTHER",
+    "other bosnian teams": "BIH_OTHER",
+    "other_bosnian_teams": "BIH_OTHER",
+    "other bosnian historical clubs": "BIH_OTHER",
+    "other_bosnian_historical_clubs": "BIH_OTHER",
+    "bih all": "BIH_ALL",
+    "bih_all": "BIH_ALL",
+    "bosnia all": "BIH_ALL",
+    "bosnia_all": "BIH_ALL"
   },
   "pages": {
     "ALL": {
@@ -1131,7 +1146,7 @@
     },
     "EU": {
       "title": "🌍 European Football",
-      "body": "🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams Hungary` to browse leagues."
+      "body": "🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams Hungary` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`"
     },
     "AS": {
       "title": "🌏 Asian Football",
@@ -2384,6 +2399,18 @@
     "X1_WEST": {
       "title": "🇯🇵 X1 — West",
       "body": "🇯🇵 `X1_NGC_2026` — tanQest Nagoya Cyclones (105 OVR)\n🇯🇵 `X1_HFS_2026` — Hakata Next Fukuoka SUNS (102 OVR)\n🇯🇵 `X1_ABE_2026` — As One Black Eagles (89 OVR)\n🇯🇵 `X1_TJS_2026` — TRIAXIS J-STARS (65 OVR)"
+    },
+    "BHFL": {
+      "title": "🇧🇦 Bosnian Football League & Developmental League",
+      "body": "**Historical snapshots — 4 playable clubs**\n\n🇧🇦 `BHFL_SPA_2021` — Sarajevo Spartans (72 OVR)\n🇧🇦 `BHFL_SAL_2021` — Tuzla Saltminers (57 OVR)\n🇧🇦 `BHFL_REB_2021` — Banja Luka Rebels (54 OVR)\n🇧🇦 `BHFL_LAV_2018` — Lavovi Bijeljina (45 OVR)\n\nThree BHFL clubs and one 2018 developmental club."
+    },
+    "BIH_OTHER": {
+      "title": "🇧🇦 Other Bosnian Historical Clubs",
+      "body": "**Historical snapshots — 2 playable clubs**\n\n🇧🇦 `BIH_OTHER_BDG_2013` — Brčko District Giants (38 OVR)\n🇧🇦 `BIH_OTHER_MEG_2017` — Mostar Eagles (25 OVR)\n\nBrčko: arena only. Mostar: hypothetical, no confirmed games."
+    },
+    "BIH_ALL": {
+      "title": "🇧🇦 All Bosnian Historical Clubs",
+      "body": "🇧🇦 `BHFL_SPA_2021` — Sarajevo Spartans (72 OVR)\n🇧🇦 `BHFL_SAL_2021` — Tuzla Saltminers (57 OVR)\n🇧🇦 `BHFL_REB_2021` — Banja Luka Rebels (54 OVR)\n🇧🇦 `BHFL_LAV_2018` — Lavovi Bijeljina (45 OVR)\n🇧🇦 `BIH_OTHER_BDG_2013` — Brčko District Giants (38 OVR)\n🇧🇦 `BIH_OTHER_MEG_2017` — Mostar Eagles (25 OVR)"
     }
   }
 }
