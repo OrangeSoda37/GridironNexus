@@ -1,0 +1,136 @@
+name: U SPORTS Expansion
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install image validation dependency
+        run: python3 -m pip install Pillow
+      - name: Register all 27 U SPORTS teams
+        run: |
+          python3 <<'PYTHON'
+          import json, unicodedata
+          from pathlib import Path
+          from PIL import Image
+          YEAR=2026
+          FILE='teams/north_america/usports.json'
+          RAW='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          SOURCE='https://en.wikipedia.org/wiki/2026_U_Sports_football_season'
+          # code, school, nickname, conference, regular season wins, losses, PF, PA, estimated OVR
+          ROWS=[
+          ('MTL','Montréal','Carabins','RSEQ',6,2,253,196,100),
+          ('WES','Western','Mustangs','OUA',6,2,370,202,98),
+          ('LAV','Laval','Rouge et Or','RSEQ',8,0,322,99,97),
+          ('UBC','UBC','Thunderbirds','CW',6,2,244,161,92),
+          ('QUE',"Queen's",'Gaels','OUA',7,1,303,184,91),
+          ('REG','Regina','Rams','CW',4,4,212,146,87),
+          ('WIN','Windsor','Lancers','OUA',6,2,312,177,86),
+          ('SAS','Saskatchewan','Huskies','CW',6,2,287,229,85),
+          ('SMU',"Saint Mary's",'Huskies','AUS',8,0,229,98,83),
+          ('MCG','McGill','Redbirds','RSEQ',5,3,243,175,82),
+          ('OTT','Ottawa','Gee-Gees','OUA',4,4,224,209,80),
+          ('MCM','McMaster','Marauders','OUA',6,2,182,131,79),
+          ('LAU','Laurier','Golden Hawks','OUA',4,4,294,214,78),
+          ('GUE','Guelph','Gryphons','OUA',4,4,287,187,77),
+          ('MAN','Manitoba','Bisons','CW',4,4,178,191,76),
+          ('SFX','St. Francis Xavier','X-Men','AUS',5,3,239,152,73),
+          ('CON','Concordia','Stingers','RSEQ',3,5,134,196,71),
+          ('CAL','Calgary','Dinos','CW',3,5,204,230,70),
+          ('WAT','Waterloo','Warriors','OUA',3,5,199,280,65),
+          ('YOR','York','Lions','OUA',3,5,138,272,62),
+          ('ACA','Acadia','Axemen','AUS',2,6,137,200,60),
+          ('SHE','Sherbrooke','Vert et Or','RSEQ',1,7,143,282,58),
+          ('BIS',"Bishop's",'Gaiters','RSEQ',1,7,105,252,57),
+          ('ALB','Alberta','Golden Bears','CW',1,7,130,298,56),
+          ('CAR','Carleton','Ravens','OUA',1,7,170,349,55),
+          ('MTA','Mount Allison','Mounties','AUS',1,7,111,266,54),
+          ('TOR','Toronto','Varsity Blues','OUA',0,8,50,324,50),
+          ]
+          CONF={'CW':'Canada West','OUA':'Ontario University Athletics','RSEQ':'Réseau du sport étudiant du Québec','AUS':'Atlantic University Sport'}
+          ATTR=['passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline']
+          EXTRA={'MTL':['Montreal Carabins','Université de Montréal','University of Montreal'],'WES':['Western University','Western Ontario','UWO'],'LAV':['Université Laval','Laval University'],'UBC':['British Columbia Thunderbirds','University of British Columbia','British Columbia'],'QUE':['Queens Gaels','Queens University'], 'SMU':['St Marys Huskies','Saint Marys Huskies','Saint Marys University'],'SFX':['St FX','StFX','St FX X-Men','StFX X-Men','St. FX X-Men'],'BIS':['Bishops Gaiters','Bishops University'],'LAU':['Wilfrid Laurier','Wilfrid Laurier Golden Hawks'],'SHE':['Sherbrooke Vert & Or'],'MAN':['Manitoba Bisons'],'SAS':['USask Huskies'],'TOR':['University of Toronto']}
+          NOTES={'MTL':'2026 Vanier Cup champion; RSEQ champion','WES':'2026 Vanier Cup runner-up; Yates Cup champion','UBC':'2026 Hardy Cup champion; national semifinalist','SMU':'2026 Loney Bowl champion; national semifinalist','LAV':'8-0 regular season; RSEQ runner-up','REG':'Hardy Cup runner-up','QUE':'Yates Cup runner-up'}
+          def read(p): return json.loads(Path(p).read_text())
+          def write(p,d):
+              p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          def unique(x): return list(dict.fromkeys(x))
+          def norms(s):
+              s=s.strip().lower();plain=''.join(c for c in unicodedata.normalize('NFKD',s) if not unicodedata.combining(c));return unique([v for x in [s,plain] for v in [x,x.replace(' ','_'),x.replace('_',' ')]])
+          assert len(ROWS)==27 and len({r[0] for r in ROWS})==27
+          teams=[]
+          for rank,(code,school,mascot,conf,w,l,pf,pa,ovr) in enumerate(ROWS,1):
+              logo=f'assets/logos/usports/{code.lower()}.png'
+              with Image.open(logo) as im:
+                  assert im.format=='PNG' and min(im.size)>=32,logo
+                  im.verify()
+              n=w+l; assert n==8
+              # Higher-scoring games suggest relative offensive strength; lower-scoring games suggest defense.
+              # Preserve chosen overall; no independent passing/rushing or kicking/penalty data inferred.
+              tilt=max(-7,min(7,round(((pf+pa)/n-52)/5)))
+              vals=[ovr+tilt,ovr+tilt,ovr-tilt,ovr-tilt,ovr,ovr]
+              assert all(10<=v<=200 for v in vals) and sum(vals)==6*ovr
+              full=f'{school} {mascot}';ident=f'USPORTS_{code}';key=f'{ident}_{YEAR}'
+              aliases=unique([full,school,code,ident,key,f'{full} {YEAR}',f'U SPORTS {school}',f'USPORTS {school}',f'USPORTS {code}',f'USPORTS {code} {YEAR}']+EXTRA.get(code,[]))
+              teams.append(dict(id=ident,code=code,name=full,aliases=aliases,league='USPORTS',country='Canada',season=YEAR,conference=conf,conference_name=CONF[conf],division='U SPORTS',emoji_name=f'usports_{code.lower()}',emoji_id=None,playable=True,status='active',default_ruleset='CANADIAN',rating_status='estimated',rating_version='USPORTS_V1',rating_basis='2026 regular-season standings and postseason results; cross-league OVR estimated on 50-100 scale; offense/defense tilt from scoring environment; passing/rushing splits and special teams/discipline not independently measured',rating_source=SOURCE,season_record={'wins':w,'losses':l,'ties':0},points_for=pf,points_against=pa,points_per_game=round(pf/n,2),points_allowed_per_game=round(pa/n,2),logo=RAW+logo,logo_source='TheSportsDB; GitHub PNG' if code=='ACA' else 'Albatross Sports; GitHub PNG',stats=dict(zip(ATTR,vals)),overall=ovr,national_rank=rank,rating_tier='A' if ovr>=91 else 'B' if ovr>=81 else 'C' if ovr>=71 else 'D' if ovr>=61 else 'E'))
+              if code in NOTES: teams[-1]['season_note']=NOTES[code]
+          teams.sort(key=lambda t:t['name'])
+          idx=read('catalogs/team_index.json');browse=read('catalogs/browse.json');leagues=read('catalogs/leagues.json');countries=read('catalogs/countries.json')
+          old={k:v for k,v in idx['teams'].items() if v.get('league')!='USPORTS'}
+          idx['teams']=dict(old)
+          for k,v in list(idx['lookup'].items()):
+              keep=[x for x in v['keys'] if not x.startswith('USPORTS_')]
+              if keep==v['keys']: continue
+              if not keep: del idx['lookup'][k]
+              else:
+                  v['keys']=keep;v['count']=len(keep);v['choices']='\n'.join(f"{idx['teams'][x]['name']} ({idx['teams'][x]['league']}, {idx['teams'][x]['season']}) — `!stats {x}`" for x in keep)
+          for pos,t in enumerate(teams):
+              key=f"{t['id']}_{YEAR}"
+              idx['teams'][key]={k:t[k] for k in ['id','season','name','league','code']}|{'file':FILE,'position':pos}
+              for a in unique([x for s in t['aliases'] for x in norms(s)]):
+                  v=idx['lookup'].setdefault(a,{'count':0,'keys':[],'choices':''})
+                  if key not in v['keys']:
+                      v['keys'].append(key);v['count']=len(v['keys']);v['choices']=(v['choices']+'\n' if v['choices'] else '')+f"{t['name']} (USPORTS, {YEAR}) — `!stats {key}`"
+          assert all(idx['teams'][k]==v for k,v in old.items())
+          for t in teams:
+              key=f"{t['id']}_{YEAR}";assert idx['lookup'][key.lower()]['keys']==[key]
+          pa=browse['pages'];al=browse['aliases']
+          def page(key,title,body,aliases):
+              pa[key]={'title':title,'body':body}
+              for a in aliases:
+                  for n in norms(a): al[n]=key
+          def listing(ts): return '\n'.join(f"🇨🇦 `{t['id']}_{YEAR}` — {t['name']} ({t['overall']} OVR)" for t in sorted(ts,key=lambda x:-x['overall']))
+          page('USPORTS','🇨🇦 U SPORTS Football','**2026 — 27 Playable Teams**\n\n**Conferences**\n'+'\n'.join(f'`!leagues USPORTS {c}` — {name} ({sum(t["conference"]==c for t in teams)} teams)' for c,name in CONF.items())+'\n\n`!leagues USPORTS All` — all 27 teams',['usports','u sports','u sports football','usports football','cis football','cis'])
+          page('USPORTS_ALL','🇨🇦 U SPORTS — All Teams',listing(teams),['usports all','u sports all'])
+          for c,name in CONF.items():
+              ts=[t for t in teams if t['conference']==c];assert len(ts)=={'CW':6,'OUA':11,'RSEQ':6,'AUS':4}[c]
+              page('USPORTS_'+c,f'🇨🇦 U SPORTS — {name}',listing(ts),[f'usports {c}',f'u sports {c}',f'usports {name}',f'u sports {name}'])
+          assert len(pa['USPORTS_ALL']['body'])<4096
+          leagues['leagues']=[x for x in leagues['leagues'] if x['id']!='USPORTS']+[{'id':'USPORTS','name':'U SPORTS Football','aliases':['U SPORTS','USPORTS','CIS Football'],'category':'college','gender':'men','type':'outdoor','file':FILE}]
+          can=next(c for c in countries['countries'] if c['id']=='CAN');can['leagues']=unique(can['leagues']+['USPORTS'])
+          write(FILE,{'schema':1,'league':'USPORTS','season':YEAR,'rating_version':'USPORTS_V1','teams':teams})
+          write('catalogs/team_index.json',idx);write('catalogs/browse.json',browse);write('catalogs/leagues.json',leagues);write('catalogs/countries.json',countries)
+          print('Registered 27 U SPORTS teams; verified 27 PNGs; Canadian default ruleset.')
+          for t in sorted(teams,key=lambda x:-x['overall']): print(t['id'],t['overall'],t['stats'])
+          PYTHON
+      - name: Commit U SPORTS catalog and lookup updates
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- teams/north_america/usports.json catalogs/team_index.json catalogs/browse.json catalogs/leagues.json catalogs/countries.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Register 27 U SPORTS football teams"
+            git push origin HEAD:main
+          fi
