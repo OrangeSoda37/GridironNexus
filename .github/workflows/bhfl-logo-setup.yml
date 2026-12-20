@@ -1,0 +1,105 @@
+name: BHFL Logo Setup
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install dependencies
+        run: python3 -m pip install Pillow
+      - name: Validate bundled Bosnian logos
+        run: |
+          python3 <<'PYTHON'
+          import hashlib, io, json, os, zipfile
+          from pathlib import Path
+          from PIL import Image, ImageOps
+
+          EXPECTED = {
+              'spa': 'Sarajevo Spartans',
+              'sal': 'Tuzla Saltminers',
+              'reb': 'Banja Luka Rebels',
+              'lav': 'Lavovi Bijeljina',
+              'bdg': 'Brčko District Giants',
+              'meg': 'Mostar Eagles',
+          }
+          ARCHIVE = Path('bhfl-logo-bundle.zip')
+          if not ARCHIVE.is_file():
+              raise SystemExit('Missing bhfl-logo-bundle.zip in repository root. Upload the zip first.')
+
+          report = Path('bhfl-logo-report')
+          report.mkdir(exist_ok=True)
+          staging = report / 'logos'
+          staging.mkdir(exist_ok=True)
+          results = []
+          seen = {}
+
+          with zipfile.ZipFile(ARCHIVE) as z:
+              names = {Path(n).name.lower(): n for n in z.namelist() if not n.endswith('/')}
+              missing = [f'{code}.png' for code in EXPECTED if f'{code}.png' not in names]
+              if missing:
+                  raise SystemExit('Archive is missing expected files: ' + ', '.join(missing))
+              for code, team in EXPECTED.items():
+                  member = names[f'{code}.png']
+                  row = {'code': code, 'team': team, 'member': member}
+                  raw = z.read(member)
+                  with Image.open(io.BytesIO(raw)) as img:
+                      img.verify()
+                  with Image.open(io.BytesIO(raw)) as img:
+                      img = ImageOps.exif_transpose(img).convert('RGBA')
+                      if min(img.size) < 32:
+                          raise ValueError(f'{code}.png is too small')
+                      if img.getbbox() is None:
+                          raise ValueError(f'{code}.png is blank')
+                      img.thumbnail((1024, 1024), Image.Resampling.LANCZOS)
+                      digest = hashlib.sha256(str(img.size).encode() + img.tobytes()).hexdigest()
+                      if digest in seen:
+                          raise ValueError(f'Duplicate image content: {code} matches {seen[digest]}')
+                      seen[digest] = code
+                      out = staging / f'{code}.png'
+                      img.save(out, format='PNG', optimize=True)
+                      row.update(status='ok', size=list(img.size), transparent=(img.getchannel('A').getextrema()[0] < 255), sha256=digest)
+                  results.append(row)
+                  print(code, 'ok', team, flush=True)
+
+          (report / 'manifest.json').write_text(json.dumps(results, ensure_ascii=False, indent=2) + '\n')
+          count = len(results)
+          summary = '## BHFL logo validation\n\nValidated: {}/6\n\n'.format(count) + '\n'.join(f"- {r['code']}: {r['team']} ({r['size'][0]}x{r['size'][1]})" for r in results) + '\n'
+          print(summary)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
+              f.write(summary)
+          if count != 6:
+              raise SystemExit('Not all logos validated; no repository logos replaced.')
+          dest = Path('assets/logos/bhfl')
+          dest.mkdir(parents=True, exist_ok=True)
+          for code in EXPECTED:
+              (dest / f'{code}.png').write_bytes((staging / f'{code}.png').read_bytes())
+          PYTHON
+      - name: Upload validation report and PNGs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bhfl-logo-report
+          path: bhfl-logo-report/
+          if-no-files-found: warn
+      - name: Commit validated BHFL logos
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- assets/logos/bhfl
+          if ! git diff --cached --quiet; then
+            git commit -m "Install 6 Bosnia and Herzegovina football logos"
+            git push origin HEAD:main
+          fi
