@@ -1,0 +1,50 @@
+name: X1 Logo Setup
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install Pillow
+        run: python3 -m pip install Pillow
+      - name: Validate and install 12 X1 logos
+        run: |
+          python3 <<'PYTHON'
+          import hashlib, io, zipfile
+          from pathlib import Path
+          from PIL import Image
+          EXPECTED = {'den': '326354bbad0d072e9c695879d8f6fc64e4a5894456ad09ffae4d8a21312312e8', 'mpe': '615c024f0234f6c9597884f1b18809739c18e931ce9745f0170d6cf5706fcd1e', 'scb': 'f6eec36ed556c0976872d1b97cbc4cccab56a9dc354123c39c2fa44a0a711059', 'ibt': '56529201a0a4abaaf19819f7e584f9b3f876a731dbeb0f600c24902fe10262e5', 'tdr': '330a2ce4b4af81e03890cf2b806efae71a4df10e62e187e78169a1065bf03a89', 'pop': '897972b1dc11d978b20032c3dd7b160c789cdcb5bf871497dae6873a0999a0db', 'ctc': '89dac33bc13474ba6b8d7219230d9894dbcb95da3bf9e6334ef3b655a6dfba4e', 'sbl': '5d832bab64a76c4055aa91d8a9ffeef0df361e141b4bf66f584612a23212510b', 'hfs': '40736e902a7a80684a489ff049a4f501f1166fc5f320abf7623483848ef4b92b', 'ngc': '4984ba8700daab01725c19cda74b8be38af66e7b9da8ec6fc529fbf1405622ed', 'tjs': '95cedf95cb45d4f2fb6e3564209896cd85665ffc5bdffeeaf8b7b42d22f1df20', 'abe': '68d9173b9869a5bc8be5f87fb295e71e49d42dcc93cdea7b9fe932cab70fc5c8'}
+          with zipfile.ZipFile('x1-logo-bundle.zip') as bundle:
+              assert sorted(bundle.namelist()) == sorted(code + '.png' for code in EXPECTED), 'Unexpected or missing files'
+              validated = {}
+              for code, digest in EXPECTED.items():
+                  data = bundle.read(code + '.png')
+                  assert hashlib.sha256(data).hexdigest() == digest, code + ': checksum mismatch'
+                  with Image.open(io.BytesIO(data)) as im:
+                      assert im.format == 'PNG' and min(im.size) >= 32, code
+                      im.verify()
+                  validated[code] = data
+              dest = Path('assets/logos/x1')
+              dest.mkdir(parents=True, exist_ok=True)
+              for code, data in validated.items():
+                  (dest / (code + '.png')).write_bytes(data)
+                  print(code + ': PASS')
+              print('All 12 X1 logos validated and installed.')
+          PYTHON
+      - name: Commit logos
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- assets/logos/x1/
+          if ! git diff --cached --quiet; then
+            git commit -m "Install 12 X1 football logos"
+            git push origin HEAD:main
+          fi
