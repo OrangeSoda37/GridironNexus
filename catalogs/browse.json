@@ -835,12 +835,53 @@
     "naia football": "NAIA",
     "naia_2026": "NAIA",
     "naia 2026": "NAIA",
-    "national association of intercollegiate athletics": "NAIA"
+    "national association of intercollegiate athletics": "NAIA",
+    "int north america": "INT_NA",
+    "int na": "INT_NA",
+    "int_na": "INT_NA",
+    "international north america": "INT_NA",
+    "int south america": "INT_SA",
+    "int sa": "INT_SA",
+    "int_sa": "INT_SA",
+    "international south america": "INT_SA",
+    "int europe": "INT_EU",
+    "int eu": "INT_EU",
+    "int_eu": "INT_EU",
+    "international europe": "INT_EU",
+    "int asia": "INT_AS",
+    "int as": "INT_AS",
+    "int_as": "INT_AS",
+    "international asia": "INT_AS",
+    "int africa": "INT_AF",
+    "int af": "INT_AF",
+    "int_af": "INT_AF",
+    "international africa": "INT_AF",
+    "int oceania": "INT_OC",
+    "int oc": "INT_OC",
+    "int_oc": "INT_OC",
+    "international oceania": "INT_OC",
+    "int historical": "INT_HISTORICAL",
+    "international historical": "INT_HISTORICAL",
+    "int_historical": "INT_HISTORICAL",
+    "int regional": "INT_REGIONAL",
+    "international regional": "INT_REGIONAL",
+    "int_regional": "INT_REGIONAL",
+    "int territorial": "INT_TERRITORIAL",
+    "international territorial": "INT_TERRITORIAL",
+    "int_territorial": "INT_TERRITORIAL",
+    "int provisional": "INT_PROVISIONAL",
+    "international provisional": "INT_PROVISIONAL",
+    "int_provisional": "INT_PROVISIONAL",
+    "int": "INT",
+    "international": "INT",
+    "international football": "INT",
+    "national teams": "INT",
+    "int 2026": "INT"
   },
   "pages": {
     "ALL": {
       "title": "🌐 Worldwide Football",
-      "body": "🌎 North America\n🌎 South America\n🌍 Europe\n🌏 Asia\n🌍 Africa\n🌏 Oceania\n\nUse `!leagues Europe` to browse a continent."
+      "body": "🌎 North America\n🌎 South America\n🌍 Europe\n🌏 Asia\n🌍 Africa\n🌏 Oceania\n\nUse `!leagues Europe` to browse a continent.\n\n🌐 `!leagues INT` — International representative teams"
     },
     "NA": {
       "title": "🌎 North American Football",
@@ -1785,6 +1826,50 @@
     "NAIA": {
       "title": "🇺🇸 NAIA Football",
       "body": "**2026 — 96 Playable Teams**\n\n**Conferences**\n`!leagues NAIA AAC` — 7 teams\n`!leagues NAIA FRONTIER` — 14 teams\n`!leagues NAIA GPAC` — 11 teams\n`!leagues NAIA HAAC` — 15 teams\n`!leagues NAIA IND` — 2 teams\n`!leagues NAIA KCAC` — 12 teams\n`!leagues NAIA MSC` — 6 teams\n`!leagues NAIA MSFA` — 12 teams\n`!leagues NAIA SAC` — 9 teams\n`!leagues NAIA SUN` — 8 teams"
+    },
+    "INT_NA": {
+      "title": "International — North America",
+      "body": "🇺🇸 `INT_USA_2026` — United States (130 OVR)\n🇨🇦 `INT_CAN_2026` — Canada (112 OVR)\n🇲🇽 `INT_MEX_2026` — Mexico (93 OVR)\n🇵🇦 `INT_PAN_2026` — Panama (78 OVR)\n🇩🇴 `INT_DOM_2026` — Dominican Republic (73 OVR)\n🇨🇷 `INT_CRI_2026` — Costa Rica (71 OVR)\n🇭🇳 `INT_HND_2026` — Honduras (71 OVR)\n🇬🇹 `INT_GTM_2026` — Guatemala (70 OVR)\n🇸🇻 `INT_SLV_2026` — El Salvador (66 OVR)\n🇵🇷 `INT_PUR_2026` — Puerto Rico (51 OVR) · provisional"
+    },
+    "INT_SA": {
+      "title": "International — South America",
+      "body": "🇧🇷 `INT_BRA_2026` — Brazil (78 OVR)\n🇦🇷 `INT_ARG_2026` — Argentina (62 OVR)\n🇺🇾 `INT_URY_2026` — Uruguay (61 OVR)\n🇻🇪 `INT_VEN_2026` — Venezuela (61 OVR) · provisional\n🇨🇴 `INT_COL_2026` — Colombia (59 OVR)\n🇨🇱 `INT_CHL_2026` — Chile (53 OVR)\n🇪🇨 `INT_ECU_2026` — Ecuador (52 OVR) · provisional\n🇵🇪 `INT_PER_2026` — Peru (51 OVR) · provisional"
+    },
+    "INT_EU": {
+      "title": "International — Europe",
+      "body": "🇩🇪 `INT_DEU_2026` — Germany (101 OVR)\n🇦🇹 `INT_AUT_2026` — Austria (100 OVR)\n🇫🇮 `INT_FIN_2026` — Finland (88 OVR)\n🇫🇷 `INT_FRA_2026` — France (87 OVR)\n🇸🇪 `INT_SWE_2026` — Sweden (85 OVR)\n🇮🇹 `INT_ITA_2026` — Italy (84 OVR)\n🇬🇧 `INT_GBR_2026` — Great Britain (81 OVR)\n🇭🇺 `INT_HUN_2026` — Hungary (75 OVR)\n🇩🇰 `INT_DNK_2026` — Denmark (74 OVR)\n🇷🇸 `INT_SRB_2026` — Serbia (74 OVR)\n🇨🇿 `INT_CZE_2026` — Czechia (71 OVR)\n🇵🇱 `INT_POL_2026` — Poland (69 OVR)\n🇷🇺 `INT_RUS_2026` — Russia (69 OVR)\n🇹🇷 `INT_TUR_2026` — Türkiye (68 OVR)\n🇧🇪 `INT_BEL_2026` — Belgium (67 OVR)\n🇺🇦 `INT_UKR_2026` — Ukraine (67 OVR)\n🇳🇱 `INT_NLD_2026` — Netherlands (66 OVR)\n🇨🇭 `INT_CHE_2026` — Switzerland (66 OVR)\n🇳🇴 `INT_NOR_2026` — Norway (64 OVR)\n🇪🇸 `INT_ESP_2026` — Spain (63 OVR)\n🇮🇪 `INT_IRL_2026` — Ireland (61 OVR)\n🇪🇪 `INT_EST_2026` — Estonia (53 OVR) · provisional\n🇸🇰 `INT_SVK_2026` — Slovakia (53 OVR)\n🇸🇮 `INT_SVN_2026` — Slovenia (52 OVR)\n🇧🇾 `INT_BLR_2026` — Belarus (51 OVR) · provisional\n🇧🇦 `INT_BIH_2026` — Bosnia and Herzegovina (49 OVR) · provisional\n🇬🇪 `INT_GEO_2026` — Georgia (47 OVR) · provisional\n🇷🇴 `INT_ROU_2026` — Romania (46 OVR) · provisional"
+    },
+    "INT_AS": {
+      "title": "International — Asia",
+      "body": "🇯🇵 `INT_JPN_2026` — Japan (110 OVR)\n🇰🇷 `INT_KOR_2026` — South Korea (68 OVR)\n🇮🇱 `INT_ISR_2026` — Israel (61 OVR)\n🇵🇭 `INT_PHL_2026` — Philippines (61 OVR) · provisional\n🇰🇿 `INT_KAZ_2026` — Kazakhstan (51 OVR) · provisional\n🇰🇼 `INT_KWT_2026` — Kuwait (51 OVR) · provisional\n🇮🇳 `INT_IND_2026` — India (49 OVR) · provisional\n🇯🇴 `INT_JOR_2026` — Jordan (49 OVR) · provisional"
+    },
+    "INT_AF": {
+      "title": "International — Africa",
+      "body": "🇹🇳 `INT_TUN_2026` — Tunisia (58 OVR) · provisional\n🇲🇦 `INT_MAR_2026` — Morocco (53 OVR) · provisional\n🇩🇿 `INT_DZA_2026` — Algeria (52 OVR) · provisional\n🇰🇪 `INT_KEN_2026` — Kenya (49 OVR) · provisional\n🇺🇬 `INT_UGA_2026` — Uganda (49 OVR) · provisional\n🇪🇬 `INT_EGY_2026` — Egypt (47 OVR) · provisional"
+    },
+    "INT_OC": {
+      "title": "International — Oceania",
+      "body": "🇦🇺 `INT_AUS_2026` — Australia (77 OVR)\n🇦🇸 `INT_ASM_2026` — American Samoa (62 OVR)\n🇬🇺 `INT_GUM_2026` — Guam (55 OVR) · provisional\n🇳🇿 `INT_NZL_2026` — New Zealand (54 OVR)\n🇲🇵 `INT_MNP_2026` — Northern Mariana Islands (52 OVR) · provisional\n🇵🇫 `INT_TAH_2026` — Tahiti (50 OVR)\n🇳🇨 `INT_NCL_2026` — New Caledonia (49 OVR) · provisional"
+    },
+    "INT_HISTORICAL": {
+      "title": "International — Historical",
+      "body": "🏳️ `INT_URS_1991` — Soviet Union (48 OVR) · provisional"
+    },
+    "INT_REGIONAL": {
+      "title": "International — Regional",
+      "body": "🏳️ `INT_CAT_2026` — Catalonia (53 OVR) · provisional"
+    },
+    "INT_TERRITORIAL": {
+      "title": "International — Territorial",
+      "body": "🇦🇸 `INT_ASM_2026` — American Samoa (62 OVR)\n🇬🇺 `INT_GUM_2026` — Guam (55 OVR) · provisional\n🇲🇵 `INT_MNP_2026` — Northern Mariana Islands (52 OVR) · provisional\n🇵🇷 `INT_PUR_2026` — Puerto Rico (51 OVR) · provisional\n🇵🇫 `INT_TAH_2026` — Tahiti (50 OVR)\n🇳🇨 `INT_NCL_2026` — New Caledonia (49 OVR) · provisional"
+    },
+    "INT_PROVISIONAL": {
+      "title": "International — Provisional",
+      "body": "🇵🇭 `INT_PHL_2026` — Philippines (61 OVR) · provisional\n🇻🇪 `INT_VEN_2026` — Venezuela (61 OVR) · provisional\n🇹🇳 `INT_TUN_2026` — Tunisia (58 OVR) · provisional\n🇬🇺 `INT_GUM_2026` — Guam (55 OVR) · provisional\n🏳️ `INT_CAT_2026` — Catalonia (53 OVR) · provisional\n🇪🇪 `INT_EST_2026` — Estonia (53 OVR) · provisional\n🇲🇦 `INT_MAR_2026` — Morocco (53 OVR) · provisional\n🇩🇿 `INT_DZA_2026` — Algeria (52 OVR) · provisional\n🇪🇨 `INT_ECU_2026` — Ecuador (52 OVR) · provisional\n🇲🇵 `INT_MNP_2026` — Northern Mariana Islands (52 OVR) · provisional\n🇧🇾 `INT_BLR_2026` — Belarus (51 OVR) · provisional\n🇰🇿 `INT_KAZ_2026` — Kazakhstan (51 OVR) · provisional\n🇰🇼 `INT_KWT_2026` — Kuwait (51 OVR) · provisional\n🇵🇪 `INT_PER_2026` — Peru (51 OVR) · provisional\n🇵🇷 `INT_PUR_2026` — Puerto Rico (51 OVR) · provisional\n🇧🇦 `INT_BIH_2026` — Bosnia and Herzegovina (49 OVR) · provisional\n🇮🇳 `INT_IND_2026` — India (49 OVR) · provisional\n🇯🇴 `INT_JOR_2026` — Jordan (49 OVR) · provisional\n🇰🇪 `INT_KEN_2026` — Kenya (49 OVR) · provisional\n🇳🇨 `INT_NCL_2026` — New Caledonia (49 OVR) · provisional\n🇺🇬 `INT_UGA_2026` — Uganda (49 OVR) · provisional\n🏳️ `INT_URS_1991` — Soviet Union (48 OVR) · provisional\n🇪🇬 `INT_EGY_2026` — Egypt (47 OVR) · provisional\n🇬🇪 `INT_GEO_2026` — Georgia (47 OVR) · provisional\n🇷🇴 `INT_ROU_2026` — Romania (46 OVR) · provisional"
+    },
+    "INT": {
+      "title": "🌐 International Football",
+      "body": "**69 playable representative teams**\n2026 rating snapshot • USSR (1991 historical selection)\n\n**Regions**\n`!leagues INT North America` — 10 teams\n`!leagues INT South America` — 8 teams\n`!leagues INT Europe` — 28 teams\n`!leagues INT Asia` — 8 teams\n`!leagues INT Africa` — 6 teams\n`!leagues INT Oceania` — 7 teams\n\n**Special categories (may overlap regional lists)**\n`!leagues INT Historical` — 1 teams\n`!leagues INT Regional` — 1 teams\n`!leagues INT Territorial` — 6 teams\n`!leagues INT Provisional` — 25 teams"
     }
   }
 }
