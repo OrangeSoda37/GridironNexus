@@ -1,0 +1,160 @@
+name: Treća Liga (SRB3) Expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install teams and update browse catalogs
+        run: |
+          python3 <<'PYTHON'
+          import json, unicodedata, os
+          from pathlib import Path
+          from urllib.parse import quote
+
+          L='SRB3'
+          CAT='teams/europe/srb3.json'
+          BASE='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          SOURCE='https://sr.wikipedia.org/wiki/'+quote('Трећа_лига_Србије_у_америчком_фудбалу')
+          VERSION='SRB3_HIST_V1'
+          # Code, last documented D3 season, approved overall, offense tilt
+          ROWS=[('SOF',2016,65,-1),('VRL',2018,53,1),('KLK',2017,51,1),
+                ('JBH',2015,50,1),('NWD',2016,48,-1),('SOC',2015,47,-1),
+                ('PAN',2018,46,0),('KRC',2017,45,0),('ZEP',2018,44,0),
+                ('BGB',2016,42,0),('BEV',2017,40,0),('NIM',2017,38,0),
+                ('SAS',2018,37,0),('OBH',2018,35,-1),('SMB',2018,33,-1)]
+          NEW={'SOF':('Sofia Bears','Sofia','Bulgaria'), 'BEV':('Bečej Vidre','Bečej','Serbia')}
+          NOTES={'SOF':'2016 champion; Bulgarian guest club; overall includes broader historical strength.',
+                 'VRL':'2018 champion; defeated Panthers 35–12 in final.',
+                 'KLK':'2017 champion.', 'JBH':'2015 group winner and promoted.',
+                 'NWD':'2016 finalist.', 'SOC':'2015 group winner and promoted.',
+                 'PAN':'2018 finalist.', 'KRC':'2017 finalist.',
+                 'BEV':'2017 semifinalist.', 'NIM':'2017 playoff participant.'}
+          EXTRA={'SOF':['Bears Sofia','Sofia Bearsi'], 'BEV':['Vidre Bečej','Becej Otters','Vidre Becej']}
+          ATTR=['passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline']
+
+          def read(p): return json.loads(Path(p).read_text(encoding='utf-8'))
+          def write(p,d):
+              path=Path(p); path.parent.mkdir(parents=True,exist_ok=True)
+              path.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def norm(s): return ' '.join(s.strip().lower().split())
+          def variants(s):
+              plain=''.join(c for c in unicodedata.normalize('NFKD',s.replace('đ','dj').replace('Đ','Dj')) if not unicodedata.combining(c))
+              return {norm(v) for a in (s,plain) for v in (a,a.replace(' ','_'),a.replace('_',' ')) if v.strip()}
+          def key(t): return f"{t['id']}_{t['season']}"
+          def unique(xs): return list(dict.fromkeys(xs))
+          def page(d,k,title,body,aliases):
+              assert len(body)<=4096,(k,len(body))
+              for a in aliases:
+                  for v in variants(a):
+                      assert v not in d['aliases'] or d['aliases'][v]==k,(v,d['aliases'].get(v))
+                      d['aliases'][v]=k
+              d['pages'][k]={'title':title,'body':body}
+
+          # Use the actual installed logos and names, never overwrite the older catalogs.
+          old={t['code']:t for league in ('srb1','srb2') for t in read(f'teams/europe/{league}.json')['teams']}
+          index=read('catalogs/team_index.json')
+          leagues=read('catalogs/leagues.json'); countries=read('catalogs/countries.json')
+          browse=read('catalogs/browse.json'); cb=read('catalogs/country_browse.json')
+          assert len(ROWS)==15 and len({r[0] for r in ROWS})==15
+          teams=[]
+          for rank,(code,year,ovr,tilt) in enumerate(ROWS,1):
+              prev=old.get(code)
+              if code in NEW:
+                  name,city,country=NEW[code]
+                  logo=BASE+f'assets/logos/srb3/{code.lower()}.png'
+                  inherited=[]
+              else:
+                  assert prev is not None,code
+                  name,city,country=(prev[k] for k in ('name','city','country'))
+                  logo=prev['logo']
+                  inherited=[a for a in prev.get('aliases',[]) if not any(c.isdigit() for c in a) and not any(x in a.lower() for x in ('prva liga','druga liga','treća liga','treca liga','serbian d'))]
+              assert logo.startswith(BASE),logo
+              lp=Path(logo[len(BASE):]); assert lp.is_file() and lp.read_bytes()[:8]==b'\x89PNG\r\n\x1a\n',lp
+              ident=f'{L}_{code}'; k=f'{ident}_{year}'
+              vals=[ovr+tilt,ovr+tilt,ovr-tilt,ovr-tilt,ovr,ovr]
+              if code=='SOF': vals=[64,64,67,67,64,64]
+              assert sum(vals)==ovr*6 and all(10<=v<=200 for v in vals)
+              refs=[SOURCE, 'https://www.saaf.rs/treca-liga-2018/' if year==2018 else SOURCE+'_'+str(year)+'.']
+              if code=='VRL': refs.append('https://www.saaf.rs/2018/07/09/vrsacki-lavovi-prvaci-trece-lige-srbije/')
+              aliases=unique([name,code,ident,k,f'{name} {year}',f'{L} {name}',f'{L} {code}',f'Treća Liga {name}',f'Treca Liga {name}']+inherited+EXTRA.get(code,[]))
+              teams.append(dict(id=ident,code=code,name=name,aliases=aliases,league=L,country=country,city=city,season=year,conference='',division='Treća Liga',logo=logo,logo_source='User-provided image' if code in NEW else 'Reused installed historical club image',logo_status='provided' if code in NEW else prev.get('logo_status','provided'),emoji_name=f'srb3_{code.lower()}',emoji_id=None,playable=True,status='historical',default_ruleset='NCAA',rating_status='estimated',rating_version=VERSION,rating_basis='Approved historical composite estimate; unit splits are simulation proxies, not measured player statistics.',rating_source=SOURCE,historical_sources=refs,season_note=NOTES.get(code,'Historical D3 participant; approved composite estimate.'),stats=dict(zip(ATTR,vals)),overall=ovr,league_rank=rank))
+          assert sum(t['code'] in NEW for t in teams)==2
+          teams.sort(key=lambda t:t['name'])
+
+          # Idempotent replacement of SRB3 entries only; retain all other lookup matches.
+          keep={k:v for k,v in index['teams'].items() if v.get('league')!=L}
+          removed=set(index['teams'])-set(keep)
+          index['teams']=dict(keep)
+          changed=set()
+          for alias,v in list(index['lookup'].items()):
+              ks=[k for k in v['keys'] if k not in removed]
+              if ks!=v['keys']:
+                  if ks: v['keys']=ks; changed.add(alias)
+                  else: del index['lookup'][alias]
+          for pos,t in enumerate(teams):
+              k=key(t); assert k not in index['teams'],k
+              index['teams'][k]={a:t[a] for a in ('id','season','name','league','code')}|{'file':CAT,'position':pos}
+              for alias in set().union(*(variants(a) for a in t['aliases'])):
+                  v=index['lookup'].setdefault(alias,{'keys':[]})
+                  if k not in v['keys']: v['keys'].append(k)
+                  changed.add(alias)
+          for alias in changed:
+              v=index['lookup'][alias]; ks=unique(v['keys']); assert all(k in index['teams'] for k in ks),alias
+              v['keys']=ks; v['count']=len(ks)
+              v['choices']='\n'.join(f"{index['teams'][k]['name']} ({index['teams'][k]['league']}, {index['teams'][k]['season']}) — `!stats {k}`" for k in ks)
+          assert all(index['teams'][k]==v for k,v in keep.items())
+          for t in teams:
+              k=key(t); assert index['lookup'][norm(k)]['keys']==[k]
+              assert teams[index['teams'][k]['position']]['id']==t['id']
+              if t['code'] not in NEW: assert any(x in keep for x in index['lookup'][norm(t['name'])]['keys'])
+
+          league=dict(id=L,name='Treća Liga',aliases=['SRB3','Treća Liga','Treca Liga','Treća Liga Srbije','Serbian D3','Serbian Third League','Трећа лига'],category='national',gender='men',type='outdoor',file=CAT,status='historical')
+          leagues['leagues']=[x for x in leagues['leagues'] if x['id']!=L]+[league]
+          serbia=next(c for c in countries['countries'] if c['id']=='SRB')
+          assert {'SRB1','SRB2'}<=set(serbia['leagues'])
+          serbia['leagues']=unique(serbia['leagues']+[L])
+          # Rebuild all three league browse pages from the installed team records.
+          by_id={x['id']:x for x in leagues['leagues']}; country_lines=[]
+          for lid,n in [('SRB1',34),('SRB2',24),('SRB3',15)]:
+              item=by_id[lid]; roster=teams if lid==L else read(item['file'])['teams']
+              assert len(roster)==n
+              lines=[]
+              for t in sorted(roster,key=lambda x:(-x['overall'],x['name'])):
+                  k=key(t); e=index['teams'][k]
+                  assert e['file']==item['file'] and roster[e['position']]['id']==t['id'],k
+                  lines.append(f"`{k}` — {t['name']} ({t['overall']} OVR)")
+              page(browse,lid,'🇷🇸 '+item['name'],f'**Historical teams — {n}**\n\n'+'\n'.join(lines),[lid,item['name'],*item.get('aliases',[])])
+              country_lines.append(f"`{lid}` — {item['name']} ({n} teams)")
+          page(cb,'SRB','🇷🇸 Serbia Football',"**MEN'S FOOTBALL — Historical leagues**\n\n"+'\n'.join(country_lines)+'\n\nUse `!leagues Prva Liga`, `!leagues Druga Liga` or `!leagues Treca Liga`.', ['Serbia','SRB',*serbia.get('aliases',[])])
+          for d,k in [(browse,'EU'),(cb,'ALL')]:
+              body=d['pages'][k]['body']
+              if '🇷🇸 Serbia' not in body: body+='\n🇷🇸 Serbia — `!teams Serbia`'
+              assert len(body)<=4096
+              d['pages'][k]['body']=body
+          assert browse['aliases']['treca liga']==L and browse['aliases']['treća liga']==L
+          assert cb['aliases']['serbia']=='SRB'
+          assert sum(t['overall'] for t in teams)==674
+          catalog=dict(schema=1,league=L,season=2018,historical_composite=True,rating_version=VERSION,rating_status='estimated',rating_method='Approved historical composite ratings; season keys identify last documented D3 appearance rather than exact rating year.',sources=[SOURCE,'https://www.saaf.rs/treca-liga-2018/'],teams=teams)
+          for p,d in [(CAT,catalog),('catalogs/team_index.json',index),('catalogs/leagues.json',leagues),('catalogs/countries.json',countries),('catalogs/browse.json',browse),('catalogs/country_browse.json',cb)]: write(p,d)
+          summary='## Treća Liga — 15 teams installed\n\n| Team | Lookup key | OVR |\n|---|---|---:|\n'+'\n'.join(f"| {t['name']} | `{key(t)}` | {t['overall']} |" for t in sorted(teams,key=lambda t:t['league_rank']))+'\n\nAll three Serbian browsing pages validated.\n'
+          print(summary)
+          if os.environ.get('GITHUB_STEP_SUMMARY'): Path(os.environ['GITHUB_STEP_SUMMARY']).open('a',encoding='utf-8').write(summary)
+          PYTHON
+      - name: Commit validated catalogs
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- teams/europe/srb3.json catalogs/team_index.json catalogs/leagues.json catalogs/countries.json catalogs/browse.json catalogs/country_browse.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add 15 historical Treca Liga teams and repair browsing"
+            git push origin HEAD:main
+          fi
