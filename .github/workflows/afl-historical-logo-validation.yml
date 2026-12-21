@@ -1,1 +1,34 @@
-Historical AFL logos 1986–2019
+name: Historical AFL Logo Validation
+
+on:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Pillow
+        run: pip install Pillow
+
+      - name: Validate historical AFL logos
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+
+          folder = Path("assets/logos/afl_historical")
+          logos = sorted(folder.glob("*.png"))
+
+          assert len(logos) == 96, f"Expected 96 logos, found {len(logos)}"
+
+          for logo in logos:
+              with Image.open(logo) as image:
+                  assert image.format == "PNG"
+                  image.verify()
+              print(f"PASS: {logo.name}")
+
+          print("SUCCESS: All 96 PNG logos passed validation!")
+          PY
