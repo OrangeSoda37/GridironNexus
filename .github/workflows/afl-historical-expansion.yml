@@ -1,0 +1,175 @@
+name: Original AFL Historical Expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install Pillow
+        run: python3 -m pip install Pillow
+      - name: Build and validate historical AFL catalogs
+        run: |
+          python3 <<'PYTHON'
+          import json, re, unicodedata, hashlib, os
+          from pathlib import Path
+          from collections import Counter
+          from PIL import Image
+
+          L='AFL_US'
+          CAT='teams/historical/afl_us_historical.json'
+          BASE='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          VERSION='AFL_US_HIST_V1'
+          ATTR=['passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline']
+          ROWS='ALV|Alabama Vipers|alabama_vipers|2010:93\nALE|Albany Empire|albany_empire|2018:108 111\nALB|Albany Firebirds|albany_firebirds_classic|1990:86 109 101 98 119 110 121 100 115 122 111\nANA|Anaheim Piranhas|anaheim_piranhas|1996:109 79\nARI|Arizona Rattlers|arizona_rattlers_classic|1992:90 106 118 105 117 124 116 114 121 109 119 116 117 100 103 87 98;2010:105 121 122 125 123 116 117\nACB|Atlantic City Blackjacks|atlantic_city_blackjacks|2019:90\nAUS|Austin Wranglers|austin_wranglers|2004:101 89 110 87\nBAL|Baltimore Brigade|baltimore_brigade|2017:87 105 103\nBSB|Bossier-Shreveport Battle Wings|bossier_shreveport_battle_wings|2010:80\nBUF|Buffalo Destroyers|buffalo_destroyers|1999:73 89 94 94 85\nCAR|Carolina Cobras|carolina_cobras|2000:81 100 99 65 91\nCHA|Charlotte Rage|charlotte_rage|1992:92 97 93 92 91\nCHI|Chicago Bruisers|chicago_bruisers|1987:85 118 94\nCHR|Chicago Rush|chicago_rush_classic|2001:102 113 104 115 110 114 119 116;2010:102 111 102 102\nCIN|Cincinnati Rockers|cincinnati_rockers|1992:111 79\nCLE|Cleveland Gladiators|cleveland_gladiators|2008:110;2010:96 104 98 86 121 100 98 99\nCLT|Cleveland Thunderbolts|cleveland_thunderbolts|1992:92 78 80\nCOL|Colorado Crush|colorado_crush|2003:76 115 118 113 101 95\nCBD|Columbus Destroyers|columbus_destroyers_classic|2004:91 78 102 111 83;2019:78\nCBT|Columbus Thunderbolts|columbus_thunderbolts|1991:65\nCON|Connecticut Coyotes|connecticut_coyotes|1995:72 76\nDAL|Dallas Desperados|dallas_desperados|2002:102 108 91 104 121 123 115\nDTX|Dallas Texans|dallas_texans|1990:107 92 102 88\nDVI|Dallas Vigilantes|dallas_vigilantes_blue|2010:84 105\nDEN|Denver Dynamite|denver_dynamite|1987:111;1989:104 101 105\nDET|Detroit Drive|detroit_drive|1988:120 115 118 122 124 122\nDFU|Detroit Fury|detroit_fury|2001:99 74 101 87\nFLA|Florida Bobcats|florida_bobcats|1996:99 85 84 81 80 94\nFWC|Fort Worth Cavalry|fort_worth_cavalry|1994:101\nGEO|Georgia Force|georgia_force_historical|2002:93 103 97 116 108 122 110;2011:107 98\nGRR|Grand Rapids Rampage|grand_rapids_rampage_classic|1998:79 108 94 120 104 106 70 83 85 82 104\nHOU|Houston ThunderBears|houston_thunderbears|1998:103 88 85 83\nIND|Indiana Firebirds|indiana_firebirds|2001:114 102 93 104\nIOW|Iowa Barnstormers|iowa_barnstormers|1995:109 121 120 88 117 112;2010:95 88 94 92 89\nJAX|Jacksonville Sharks|jacksonville_sharks|2010:108 122 105 108 97 110 103\nKCB|Kansas City Brigade|kansas_city_brigade|2006:83 110 81\nKCC|Kansas City Command|kansas_city_command|2011:92 83\nLAK|Los Angeles KISS|la_kiss|2014:81 82 100\nLVG|Las Vegas Gladiators|las_vegas_gladiators|2003:98 102 102 87 77\nLVO|Las Vegas Outlaws|las_vegas_outlaws|2015:85\nLVS|Las Vegas Sting|las_vegas_sting|1994:89 101\nLAA|Los Angeles Avengers|los_angeles_avengers|2000:80 87 106 115 109 110 89 106 86\nLAC|Los Angeles Cobras|los_angeles_cobras|1988:99\nMDC|Maryland Commandos|maryland_commandos|1989:70\nMAS|Massachusetts Marauders|massachusetts_marauders|1994:113\nMEM|Memphis Pharaohs|memphis_pharaohs|1995:98 65\nMIA|Miami Hooters|miami_hooters|1993:94 89 68\nMIL|Milwaukee Mustangs|milwaukee_mustangs_classic|1994:65 88 115 104 100 96 103 82;2011:97 90\nMIR|Milwaukee Iron|milwaukee_iron|2010:108\nMFP|Minnesota Fighting Pike|minnesota_fighting_pike|1996:80\nNAS|Nashville Kats|nashville_kats_classic|1997:113 109 106 114 118;2005:95 103 98\nNES|New England Steamrollers|new_england_steamrollers|1988:79\nNEW|New England Sea Wolves|new_england_sea_wolves|1999:89 103\nNJG|New Jersey Gladiators|new_jersey_gladiators|2001:77 111\nNJR|New Jersey Red Dogs|new_jersey_red_dogs|1997:109 106 94 88\nNON|New Orleans Night|new_orleans_night|1991:89 65\nNOV|New Orleans VooDoo|new_orleans_voodoo_emblem|2004:113 105;2007:88 104;2011:85 98 86 84 79\nNYC|New York CityHawks|new_york_cityhawks|1997:76 80\nNYD|New York Dragons|new_york_dragons|2001:106 83 104 105 110 108 85 104\nNYK|New York Knights|new_york_knights|1988:75\nOKC|Oklahoma City Yard Dawgz|oklahoma_city_yard_dawgz|2010:92\nOKW|Oklahoma Wranglers|oklahoma_wranglers|2000:105 89\nORL|Orlando Predators|orlando_predators_classic|1991:90 123 121 124 112 110 119 118 110 122 105 109 119 112 112 115 104 105;2010:100 106 87 95 106 109 113\nPHI|Philadelphia Soul|philadelphia_soul_historical|2004:87 93 107 108 124;2011:93 121 113 102 119 118 116 103 105\nPIT|Pittsburgh Gladiators|pittsburgh_gladiators|1987:110 101 108 96\nPIP|Pittsburgh Power|pittsburgh_power|2011:97 89 83 117\nPFD|Portland Forest Dragons|portland_forest_dragons|1997:72 86 100\nPST|Portland Steel|portland_steel|2016:81\nPTH|Portland Thunder|portland_thunder|2014:90 87\nSAC|Sacramento Attack|sacramento_attack|1992:93\nSAF|San Antonio Force|san_antonio_force|1992:76\nSAT|San Antonio Talons|san_antonio_talons|2012:111 99 82\nSJS|San Jose SaberCats|san_jose_sabercats|1995:112 99 103 103 94 124 117 127 121 120 112 114 126 118;2011:95 109 112 116 126\nSPO|Spokane Shock|spokane_shock|2010:117 102 102 118 107 94\nSTL|St. Louis Stampede|st_louis_stampede|1995:109 106\nTAM|Tampa Bay Storm|tampa_bay_storm_emblem|1991:123 119 124 105 125 125 107 124 118 107 114 100 124 107 110 96 105 103;2010:109 91 94 96 97 92 78 111\nTXT|Texas Terror|texas_terror|1996:68 97\nTOR|Toronto Phantoms|toronto_phantoms|2001:108 89\nTUL|Tulsa Talons|tulsa_talons|2010:104 98\nUTA|Utah Blaze|utah_blaze|2006:98 103 97;2010:75 99 111 94\nWAS|Washington Commandos|washington_commandos|1987:95;1990:86\nWAV|Washington Valor|washington_valor|2017:84 94 101\nMIV|Miami Vise|miami_vise|1987:94\nRKM|Rockford Metros|rockford_metros|1986:85\nCHP|Chicago Politicians|chicago_politicians|1986:77\n'
+          YEARS=[y for y in range(1987,2020) if y!=2009]
+          COUNTS=dict(zip(YEARS,[4,6,5,6,8,12,10,11,13,15,14,14,15,17,19,16,16,19,17,18,19,17,15,18,17,14,14,12,8,5,4,6]))
+          CHAMP=dict(zip(YEARS,'DEN DET DET DET TAM DET TAM ARI TAM TAM ARI ORL ALB ORL GRR SJS TAM SJS COL CHR SJS PHI SPO JAX ARI ARI ARI SJS PHI PHI WAV ALE'.split()))
+          EXHIB={'MIV','RKM','CHP'}
+
+          def read(p): return json.loads(Path(p).read_text(encoding='utf-8'))
+          def write(p,d):
+              p=Path(p); p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def unique(xs): return list(dict.fromkeys(xs))
+          def norm(s): return ' '.join(s.strip().lower().split())
+          def variants(s):
+              plain=''.join(c for c in unicodedata.normalize('NFKD',s) if not unicodedata.combining(c))
+              return {norm(v) for a in (s,plain) for v in (a,a.replace(' ','_'),a.replace('_',' ')) if v.strip()}
+          def key(t): return f"{t['id']}_{t['season']}"
+          def page(d,k,title,body,aliases):
+              assert len(body)<=4096,(k,len(body))
+              for a in aliases:
+                  for v in variants(a):
+                      assert v not in d['aliases'] or d['aliases'][v]==k,(v,d['aliases'].get(v),k)
+                      d['aliases'][v]=k
+              d['pages'][k]={'title':title,'body':body}
+
+          def logo_path(code,year,logo):
+              # Reuse identity variants rather than claiming an exact year-by-year uniform logo history.
+              if code=='ALB' and year>=1998: return 'assets/logos/af1/alb.png'
+              if code=='ORL':
+                  if year>=2014: return 'assets/logos/af1/orl.png'
+                  if year>=2005: logo='orlando_predators_claw_wordmark'
+                  elif year>=1998: logo='orlando_predators_wordmark'
+              if code=='ARI' and year>=2014: logo='arizona_rattlers_wordmark'
+              if code=='CHR' and year==2013: logo='chicago_rush_2013'
+              if code=='CBD' and year==2019: logo='columbus_destroyers_2019'
+              if code=='DVI' and year==2011: logo='dallas_vigilantes_red'
+              if code=='GRR' and year>=2005: logo='grand_rapids_rampage_later'
+              if code=='MIL' and year>=2011: logo='milwaukee_mustangs_later'
+              if code=='NAS' and year>=2005: logo='nashville_kats_later'
+              if code=='NOV' and year>=2011: logo='new_orleans_voodoo_wordmark'
+              if code=='TAM' and year>=2010: logo='tampa_bay_storm_wordmark'
+              return 'assets/logos/afl_historical/'+logo+'.png'
+
+          def attributes(code,year,ovr):
+              # Zero-sum, deterministic estimated style offsets, not measured unit statistics.
+              h=hashlib.sha256(f'{code}:{year}'.encode()).digest()
+              po=3+h[0]%5; pd=1+h[1]%5; st=(h[2]%7)-3; di=(h[3]%7)-3
+              vals=[ovr+po,ovr-po,ovr+pd,ovr-pd,ovr+st,ovr-st]
+              # Discipline variation offset against special teams preserves approved overall.
+              vals[4]+=di; vals[5]-=di
+              if code=='ALE' and year==2019: vals=[117,105,115,107,111,111]
+              assert sum(vals)==6*ovr and all(10<=v<=200 for v in vals),(code,year,vals)
+              return dict(zip(ATTR,vals))
+
+          teams=[]; verified=set()
+          for row in ROWS.strip().splitlines():
+              code,name,logo,series=row.split('|')
+              for block in series.split(';'):
+                  start,ratings=block.split(':')
+                  for year,ovr in enumerate(map(int,ratings.split()),int(start)):
+                      ex=code in EXHIB
+                      assert 65<=ovr<=128
+                      path=logo_path(code,year,logo)
+                      if path not in verified:
+                          assert Path(path).is_file(),f'Missing logo: {path}'
+                          with Image.open(path) as im:
+                              assert im.format=='PNG',path
+                              im.verify()
+                          verified.add(path)
+                      ident=f'{L}_{code}'; k=f'{ident}_{year}'
+                      aliases=unique([name,k,f'{name} {year}',f'{year} {name}',f'{code} {year}',f'AFL {name} {year}',f'{L} {name} {year}',f'AFL {code} {year}'])
+                      if code=='MIV': aliases+=['Miami Vice 1987','Miami Vice']
+                      note='Exhibition only; limited data, low-confidence estimate.' if ex else ('ArenaBowl champion.' if CHAMP.get(year)==code else 'Historical season simulation estimate.')
+                      teams.append(dict(id=ident,code=code,name=name,aliases=aliases,league=L,country='Canada' if code=='TOR' else 'United States',season=year,logo=BASE+path,logo_source='User-provided or reused franchise logo; era mapping approximate',emoji_name=f'aflus_{code.lower()}',emoji_id=None,playable=True,status='historical',afl_category='exhibition' if ex else 'regular',afl_played=True,default_ruleset='ARENA',rating_status='estimated',rating_confidence='low' if ex else 'provisional',rating_version=VERSION,rating_basis='Approved overall estimates; deterministic unit offsets are simulation estimates, not measured statistics.',season_note=note,stats=attributes(code,year,ovr),overall=ovr))
+          assert len(teams)==407 and len({key(t) for t in teams})==407
+          assert Counter(t['season'] for t in teams if t['afl_category']=='regular')==COUNTS
+          assert len([t for t in teams if t['afl_category']=='exhibition'])==3
+          for year in YEARS:
+              ts=[t for t in teams if t['season']==year and t['afl_category']=='regular']
+              assert sum(t['code']==CHAMP[year] for t in ts)==1
+              for rank,t in enumerate(sorted(ts,key=lambda t:(-t['overall'],t['name'])),1): t['league_rank']=rank
+          teams.sort(key=lambda t:(t['season'],t['name'].casefold()))
+          index=read('catalogs/team_index.json'); leagues=read('catalogs/leagues.json'); countries=read('catalogs/countries.json')
+          browse=read('catalogs/browse.json'); cb=read('catalogs/country_browse.json')
+          old_afl=browse['aliases'].get('afl')
+          # Preserve all other leagues and clean old copies of this one on rerun.
+          keep={k:v for k,v in index['teams'].items() if v.get('league')!=L}
+          removed=set(index['teams'])-set(keep); index['teams']=dict(keep); changed=set()
+          for alias,v in list(index['lookup'].items()):
+              ks=[k for k in v['keys'] if k not in removed]
+              if ks!=v['keys']:
+                  if ks: v['keys']=ks; changed.add(alias)
+                  else: del index['lookup'][alias]
+          for pos,t in enumerate(teams):
+              k=key(t); assert k not in index['teams'],k
+              index['teams'][k]={a:t[a] for a in ('id','season','name','league','code','logo')}|{'file':CAT,'position':pos}
+              for alias in sorted(set().union(*(variants(a) for a in t['aliases']))):
+                  v=index['lookup'].setdefault(alias,{'keys':[]})
+                  if k not in v['keys']: v['keys'].append(k)
+                  changed.add(alias)
+          for alias in sorted(changed):
+              v=index['lookup'][alias]; ks=unique(v['keys']); assert all(k in index['teams'] for k in ks),alias
+              v['keys']=ks; v['count']=len(ks)
+              v['choices']='\n'.join(f"{index['teams'][k]['name']} ({index['teams'][k]['league']}, {index['teams'][k]['season']}) — `!stats {k}`" for k in ks)
+          assert all(index['teams'][k]==v for k,v in keep.items())
+          for t in teams:
+              k=key(t); assert index['lookup'][norm(k)]['keys']==[k],k
+              assert key(teams[index['teams'][k]['position']])==k
+          league=dict(id=L,name='Arena Football League (1987–2019)',aliases=['AFL_US','Original AFL','Arena Football League historical','Original Arena Football League'],category='arena',gender='men',type='arena',file=CAT,status='historical')
+          leagues['leagues']=[x for x in leagues['leagues'] if x['id']!=L]+[league]
+          for cid in ('USA','CAN'):
+              c=next(c for c in countries['countries'] if c['id']==cid)
+              c['leagues']=unique(c['leagues']+[L])
+              body=cb['pages'][cid]['body']
+              line='`AFL_US` — Original Arena Football League (1987–2019)' if cid=='USA' else '`AFL_US` — Original Arena Football League (Toronto Phantoms, 2001–2002)'
+              if '`AFL_US` —' not in body:
+                  marker='**🏟️ Arena Football**'
+                  if marker in body: body=body.replace(marker,marker+'\n'+line,1)
+                  else: body+='\n\n'+marker+'\n'+line
+              body=re.sub(r'(\*\*Total Registered Leagues: )\d+(\*\*)',lambda m:m[1]+str(len(c['leagues']))+m[2],body)
+              assert len(body)<=4096; cb['pages'][cid]['body']=body
+          # No bare AFL alias: the Austrian AFL and the 2024 revival stay untouched.
+          menu='**Original AFL — 404 regular-season entries + 3 exhibition teams**\n\n'+ '\n'.join(f'`!leagues AFL {y}` — {COUNTS[y]} teams' for y in reversed(YEARS))+'\n\n`!leagues AFL exhibitions` — 1986–1987 exhibition teams\n2009: no season played.'
+          page(browse,L,'Original Arena Football League',menu,league['aliases'])
+          def listing(ts):
+              return '\n'.join(f"`{key(t)}` — {t['name']} ({t['overall']} OVR)"+(' [champion]' if t['season_note']=='ArenaBowl champion.' else '') for t in sorted(ts,key=lambda t:(-t['overall'],t['name'])))
+          for year in YEARS:
+              ts=[t for t in teams if t['season']==year and t['afl_category']=='regular']
+              page(browse,f'{L}_{year}',f'AFL {year} — {len(ts)} teams',listing(ts),[f'AFL {year}',f'AFL_US_{year}',f'AFL historical {year}',f'Original AFL {year}'])
+          page(browse,L+'_EXHIBITIONS','AFL 1986–1987 — Exhibition teams',listing([t for t in teams if t['afl_category']=='exhibition']),['AFL exhibitions','AFL_US exhibitions','AFL 1986','AFL exhibition'])
+          assert browse['aliases'].get('afl')==old_afl
+          catalog=dict(schema=1,league=L,season='1986–2019',rating_version=VERSION,rating_status='estimated',rating_method='Approved overall estimates, season-specific teams, synthetic unit offsets; no 2009 season.',sources=['https://www.statscrew.com/football/standings/l-arena','https://en.wikipedia.org/wiki/List_of_Arena_Football_League_teams'],teams=teams)
+          for p,d in [(CAT,catalog),('catalogs/team_index.json',index),('catalogs/leagues.json',leagues),('catalogs/countries.json',countries),('catalogs/browse.json',browse),('catalogs/country_browse.json',cb)]: write(p,d)
+          summary='## Original AFL — 407 team-season entries installed\n\n'+ '\n'.join(f'- {y}: {COUNTS[y]} teams' for y in YEARS)+'\n- 3 exhibition teams\n\nAll lookup keys, season totals and referenced PNGs validated. Existing leagues preserved.\n'
+          print(summary)
+          if os.environ.get('GITHUB_STEP_SUMMARY'): Path(os.environ['GITHUB_STEP_SUMMARY']).open('a',encoding='utf-8').write(summary)
+          PYTHON
+      - name: Commit validated historical AFL catalogs
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- teams/historical/afl_us_historical.json catalogs/team_index.json catalogs/leagues.json catalogs/countries.json catalogs/browse.json catalogs/country_browse.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add 407 original AFL team-season entries"
+            git push origin HEAD:main
+          fi
