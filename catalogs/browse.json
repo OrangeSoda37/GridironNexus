@@ -1164,7 +1164,36 @@
     "serbian third league": "SRB3",
     "serbian_third_league": "SRB3",
     "трећа лига": "SRB3",
-    "трећа_лига": "SRB3"
+    "трећа_лига": "SRB3",
+    "af1": "AF1",
+    "arena football one": "AF1",
+    "arena_football_one": "AF1",
+    "arena football 1": "AF1",
+    "arena_football_1": "AF1",
+    "af1 all": "AF1_ALL",
+    "af1_all": "AF1_ALL",
+    "arena football one all": "AF1_ALL",
+    "arena_football_one_all": "AF1_ALL",
+    "af1 2027": "AF1_ACTIVE",
+    "af1_2027": "AF1_ACTIVE",
+    "af1 active": "AF1_ACTIVE",
+    "af1_active": "AF1_ACTIVE",
+    "af1 current": "AF1_ACTIVE",
+    "af1_current": "AF1_ACTIVE",
+    "af1 historical": "AF1_HISTORICAL",
+    "af1_historical": "AF1_HISTORICAL",
+    "af1 former": "AF1_HISTORICAL",
+    "af1_former": "AF1_HISTORICAL",
+    "af1 defunct": "AF1_HISTORICAL",
+    "af1_defunct": "AF1_HISTORICAL",
+    "af1 inactive": "AF1_HISTORICAL",
+    "af1_inactive": "AF1_HISTORICAL",
+    "af1 never played": "AF1_NEVER_PLAYED",
+    "af1_never_played": "AF1_NEVER_PLAYED",
+    "af1 hypothetical": "AF1_NEVER_PLAYED",
+    "af1_hypothetical": "AF1_NEVER_PLAYED",
+    "af1 unplayed": "AF1_NEVER_PLAYED",
+    "af1_unplayed": "AF1_NEVER_PLAYED"
   },
   "pages": {
     "ALL": {
@@ -1173,7 +1202,7 @@
     },
     "NA": {
       "title": "🌎 North American Football",
-      "body": "🇺🇸 United States\n🇨🇦 Canada\n\nUse `!teams United States` to browse leagues."
+      "body": "🇺🇸 United States\n🇨🇦 Canada\n\nUse `!teams United States` to browse leagues.\n🇲🇽 Mexico — `!teams Mexico`"
     },
     "SA": {
       "title": "🌎 South American Football",
@@ -2458,6 +2487,26 @@
     "SRB3": {
       "title": "🇷🇸 Treća Liga",
       "body": "**Historical teams — 15**\n\n`SRB3_SOF_2016` — Sofia Bears (65 OVR)\n`SRB3_VRL_2018` — Vršac Lavovi (53 OVR)\n`SRB3_KLK_2017` — Klek Knights (51 OVR)\n`SRB3_JBH_2015` — Jagodina Black Hornets (50 OVR)\n`SRB3_NWD_2016` — Novi Sad Wild Dogs (48 OVR)\n`SRB3_SOC_2015` — Sombor Celtis (47 OVR)\n`SRB3_PAN_2018` — Pančevo Panthers (46 OVR)\n`SRB3_KRC_2017` — Kraljevo Royal Crowns (45 OVR)\n`SRB3_ZEP_2018` — Zemun Pirates (44 OVR)\n`SRB3_BGB_2016` — Bor Golden Bears (42 OVR)\n`SRB3_BEV_2017` — Bečej Vidre (40 OVR)\n`SRB3_NIM_2017` — Niš Imperatori (38 OVR)\n`SRB3_SAS_2018` — Šabac Sharks (37 OVR)\n`SRB3_OBH_2018` — Obrenovac Hawks (35 OVR)\n`SRB3_SMB_2018` — Smederevo Bedemi (33 OVR)"
+    },
+    "AF1": {
+      "title": "Arena Football One",
+      "body": "**23 playable identities — 2025–2027**\n\n`!leagues AF1 2027` — 8 current/provisional\n`!leagues AF1 historical` — 8 former identities\n`!leagues AF1 never played` — 7 hypothetical entries\n`!leagues AF1 all` — Full list"
+    },
+    "AF1_ALL": {
+      "title": "AF1 — All 23 identities",
+      "body": "`AF1_NAS_2027` — Nashville Kats (111 OVR)\n`AF1_ALB_2027` — Albany Firebirds (109 OVR)\n`AF1_MIN_2027` — Minnesota Monsters (97 OVR)\n`AF1_MIA_2027` — Michigan Arsenal (95 OVR)\n`AF1_SKS_2025` — Southwest Kansas Storm (95 OVR)\n`AF1_SAL_2025` — Salina Liberty (93 OVR)\n`AF1_KEN_2026` — Kentucky Barrels (92 OVR)\n`AF1_BIL_2025` — Billings Outlaws (91 OVR)\n`AF1_ORL_2025` — Orlando Predators (91 OVR)\n`AF1_WAS_2027` — Washington Wolfpack (88 OVR)\n`AF1_WIC_2025` — Wichita Regulators (87 OVR)\n`AF1_BEA_2027` — Beaumont Renegades (86 OVR)\n`AF1_CIN_2027` — Cincinnati Stacks (85 OVR)\n`AF1_ATX_2027` — ATX Bulls (80 OVR)\n`AF1_ARI_2025` — Arizona Bandits (80 OVR)\n`AF1_ORE_2026` — Oregon Lightning (79 OVR)\n`AF1_SDS_2027` — San Diego Stealth (78 OVR)\n`AF1_STO_2027` — Stockton Crusaders (78 OVR)\n`AF1_CCT_2025` — Corpus Christi Tritons (77 OVR)\n`AF1_MON_2026` — Monterrey Kings (76 OVR)\n`AF1_OCS_2026` — Oceanside Stealth (76 OVR)\n`AF1_WBS_2025` — Wilkes-Barre/Scranton Mavericks (76 OVR)\n`AF1_OCB_2026` — Oceanside Bombers (75 OVR)"
+    },
+    "AF1_ACTIVE": {
+      "title": "AF1 — 2027 current/provisional roster",
+      "body": "`AF1_NAS_2027` — Nashville Kats (111 OVR)\n`AF1_ALB_2027` — Albany Firebirds (109 OVR)\n`AF1_MIN_2027` — Minnesota Monsters (97 OVR)\n`AF1_MIA_2027` — Michigan Arsenal (95 OVR)\n`AF1_WAS_2027` — Washington Wolfpack (88 OVR)\n`AF1_BEA_2027` — Beaumont Renegades (86 OVR)\n`AF1_CIN_2027` — Cincinnati Stacks (85 OVR)\n`AF1_SDS_2027` — San Diego Stealth (78 OVR)\n\nCincinnati Stacks: provisional; 2027 roster subject to change."
+    },
+    "AF1_HISTORICAL": {
+      "title": "AF1 — Former and inactive identities",
+      "body": "`AF1_SKS_2025` — Southwest Kansas Storm (95 OVR)\n`AF1_SAL_2025` — Salina Liberty (93 OVR)\n`AF1_KEN_2026` — Kentucky Barrels (92 OVR)\n`AF1_BIL_2025` — Billings Outlaws (91 OVR)\n`AF1_ORE_2026` — Oregon Lightning (79 OVR)\n`AF1_CCT_2025` — Corpus Christi Tritons (77 OVR)\n`AF1_OCS_2026` — Oceanside Stealth (76 OVR)\n`AF1_OCB_2026` — Oceanside Bombers (75 OVR)"
+    },
+    "AF1_NEVER_PLAYED": {
+      "title": "AF1 — Announced, never played",
+      "body": "`AF1_ORL_2025` — Orlando Predators (91 OVR)\n`AF1_WIC_2025` — Wichita Regulators (87 OVR)\n`AF1_ATX_2027` — ATX Bulls (80 OVR)\n`AF1_ARI_2025` — Arizona Bandits (80 OVR)\n`AF1_STO_2027` — Stockton Crusaders (78 OVR)\n`AF1_MON_2026` — Monterrey Kings (76 OVR)\n`AF1_WBS_2025` — Wilkes-Barre/Scranton Mavericks (76 OVR)\n\nSeason keys represent planned entries, not played seasons."
     }
   }
 }

@@ -41,16 +41,20 @@
     "srb": "SRB",
     "srbija": "SRB",
     "србија": "SRB",
-    "rs": "SRB"
+    "rs": "SRB",
+    "mexico": "MEX",
+    "méxico": "MEX",
+    "mx": "MEX",
+    "mex": "MEX"
   },
   "pages": {
     "ALL": {
       "title": "🌐 Available Countries",
-      "body": "🇺🇸 United States\n🇨🇦 Canada\n🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams [country]` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`"
+      "body": "🇺🇸 United States\n🇨🇦 Canada\n🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams [country]` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`\n🇲🇽 Mexico — `!teams Mexico`"
     },
     "USA": {
       "title": "🇺🇸 United States Football",
-      "body": "**MEN'S FOOTBALL**\n\n**🏈 Outdoor Football**\n`NFL` — National Football League\n`NCAA_FBS` — NCAA Division I FBS\n`UFL` — United Football League\n`USFL` — United States Football League\n\n**🏟️ Arena Football**\n`AAL` — American Arena League\n`AAL2` — American Arena League 2\n\n**🏟️ Indoor Football**\n`IFL` — Indoor Football League\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 7**\n\nUse `!leagues NFL` to browse teams."
+      "body": "**MEN'S FOOTBALL**\n\n**🏈 Outdoor Football**\n`NFL` — National Football League\n`NCAA_FBS` — NCAA Division I FBS\n`UFL` — United Football League\n`USFL` — United States Football League\n\n**🏟️ Arena Football**\n`AF1` — Arena Football One (23 playable identities)\n`AAL` — American Arena League\n`AAL2` — American Arena League 2\n\n**🏟️ Indoor Football**\n`IFL` — Indoor Football League\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 11**\n\nUse `!leagues NFL` to browse teams."
     },
     "CAN": {
       "title": "🇨🇦 Canadian Football",
@@ -83,6 +87,10 @@
     "SRB": {
       "title": "🇷🇸 Serbia Football",
       "body": "**MEN'S FOOTBALL — Historical leagues**\n\n`SRB1` — Prva Liga (34 teams)\n`SRB2` — Druga Liga (24 teams)\n`SRB3` — Treća Liga (15 teams)\n\nUse `!leagues Prva Liga`, `!leagues Druga Liga` or `!leagues Treca Liga`."
+    },
+    "MEX": {
+      "title": "🇲🇽 Mexico Football",
+      "body": "**Historical announced club**\n\n`AF1` — Arena Football One: Monterrey Kings (announced; never played). Use `!stats AF1_MON_2026`."
     }
   }
 }

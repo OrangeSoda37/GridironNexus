@@ -507,12 +507,13 @@
       "choices": "Arizona Cardinals (NFL, 2026) — `!stats NFL_ARI_2026`\nChicago Cardinals (NFL, 1920) — `!stats NFL_ARI_1920`"
     },
     "ari": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NFL_ARI_2026",
-        "NFL_ARI_1920"
+        "NFL_ARI_1920",
+        "AF1_ARI_2025"
       ],
-      "choices": "Arizona Cardinals (NFL, 2026) — `!stats NFL_ARI_2026`\nChicago Cardinals (NFL, 1920) — `!stats NFL_ARI_1920`"
+      "choices": "Arizona Cardinals (NFL, 2026) — `!stats NFL_ARI_2026`\nChicago Cardinals (NFL, 1920) — `!stats NFL_ARI_1920`\nArizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`"
     },
     "arizona cardinals": {
       "count": 1,
@@ -735,16 +736,17 @@
       "choices": "Cincinnati Bengals (NFL, 2026) — `!stats NFL_CIN_2026`"
     },
     "cin": {
-      "count": 6,
+      "count": 7,
       "keys": [
         "NFL_CIN_2026",
         "AFL_CIN_1968",
         "IAL_CIN_2026",
         "NCAA_FBS_CIN_2026",
         "COFL_CIN_2026",
-        "IFA_CIN_2025"
+        "IFA_CIN_2025",
+        "AF1_CIN_2027"
       ],
-      "choices": "Cincinnati Bengals (NFL, 2026) — `!stats NFL_CIN_2026`\nCincinnati Bengals (AFL, 1968) — `!stats AFL_CIN_1968`\nCincinnati Slingers (IAL, 2026) — `!stats IAL_CIN_2026`\nCincinnati Bearcats (NCAA_FBS, 2026) — `!stats NCAA_FBS_CIN_2026`\nCincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`\nCincinnati Dukes (IFA, 2025) — `!stats IFA_CIN_2025`"
+      "choices": "Cincinnati Bengals (NFL, 2026) — `!stats NFL_CIN_2026`\nCincinnati Bengals (AFL, 1968) — `!stats AFL_CIN_1968`\nCincinnati Slingers (IAL, 2026) — `!stats IAL_CIN_2026`\nCincinnati Bearcats (NCAA_FBS, 2026) — `!stats NCAA_FBS_CIN_2026`\nCincinnati Dukes (COFL, 2026) — `!stats COFL_CIN_2026`\nCincinnati Dukes (IFA, 2025) — `!stats IFA_CIN_2025`\nCincinnati Stacks (AF1, 2027) — `!stats AF1_CIN_2027`"
     },
     "cincinnati bengals": {
       "count": 2,
@@ -1252,14 +1254,15 @@
       "choices": "Miami Dolphins (NFL, 2026) — `!stats NFL_MIA_2026`"
     },
     "mia": {
-      "count": 4,
+      "count": 5,
       "keys": [
         "NFL_MIA_2026",
         "AAFC_MIA_1946",
         "AFL_MIA_1966",
-        "NCAA_FBS_MIA_2026"
+        "NCAA_FBS_MIA_2026",
+        "AF1_MIA_2027"
       ],
-      "choices": "Miami Dolphins (NFL, 2026) — `!stats NFL_MIA_2026`\nMiami Seahawks (AAFC, 1946) — `!stats AAFC_MIA_1946`\nMiami Dolphins (AFL, 1966) — `!stats AFL_MIA_1966`\nMiami Hurricanes (NCAA_FBS, 2026) — `!stats NCAA_FBS_MIA_2026`"
+      "choices": "Miami Dolphins (NFL, 2026) — `!stats NFL_MIA_2026`\nMiami Seahawks (AAFC, 1946) — `!stats AAFC_MIA_1946`\nMiami Dolphins (AFL, 1966) — `!stats AFL_MIA_1966`\nMiami Hurricanes (NCAA_FBS, 2026) — `!stats NCAA_FBS_MIA_2026`\nMichigan Arsenal (AF1, 2027) — `!stats AF1_MIA_2027`"
     },
     "miami dolphins": {
       "count": 2,
@@ -1292,12 +1295,13 @@
       "choices": "Minnesota Vikings (NFL, 2026) — `!stats NFL_MIN_2026`"
     },
     "min": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NFL_MIN_2026",
-        "XPREMIER_MIN_2026"
+        "XPREMIER_MIN_2026",
+        "AF1_MIN_2027"
       ],
-      "choices": "Minnesota Vikings (NFL, 2026) — `!stats NFL_MIN_2026`\nFujifilm Ebina Minerva AFC (XPREMIER, 2026) — `!stats XPREMIER_MIN_2026`"
+      "choices": "Minnesota Vikings (NFL, 2026) — `!stats NFL_MIN_2026`\nFujifilm Ebina Minerva AFC (XPREMIER, 2026) — `!stats XPREMIER_MIN_2026`\nMinnesota Monsters (AF1, 2027) — `!stats AF1_MIN_2027`"
     },
     "minnesota vikings": {
       "count": 1,
@@ -1718,11 +1722,12 @@
       "choices": "Washington Commanders (NFL, 2026) — `!stats NFL_WAS_2026`"
     },
     "was": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_WAS_2026"
+        "NFL_WAS_2026",
+        "AF1_WAS_2027"
       ],
-      "choices": "Washington Commanders (NFL, 2026) — `!stats NFL_WAS_2026`"
+      "choices": "Washington Commanders (NFL, 2026) — `!stats NFL_WAS_2026`\nWashington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`"
     },
     "washington commanders": {
       "count": 1,
@@ -1970,11 +1975,12 @@
       "choices": "Orlando Storm (UFL, 2026) — `!stats UFL_ORL_2026`"
     },
     "orl": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "UFL_ORL_2026"
+        "UFL_ORL_2026",
+        "AF1_ORL_2025"
       ],
-      "choices": "Orlando Storm (UFL, 2026) — `!stats UFL_ORL_2026`"
+      "choices": "Orlando Storm (UFL, 2026) — `!stats UFL_ORL_2026`\nOrlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`"
     },
     "orlando storm": {
       "count": 1,
@@ -5199,11 +5205,12 @@
       "choices": "Minneapolis Marines (NFL, 1921) — `!stats NFL_MMA_1921`"
     },
     "cct": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_CCT_1921"
+        "NFL_CCT_1921",
+        "AF1_CCT_2025"
       ],
-      "choices": "Cincinnati Celts (NFL, 1921) — `!stats NFL_CCT_1921`"
+      "choices": "Cincinnati Celts (NFL, 1921) — `!stats NFL_CCT_1921`\nCorpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
     },
     "nfl_cct_1921": {
       "count": 1,
@@ -5655,12 +5662,13 @@
       "choices": "Kenosha Maroons (NFL, 1924) — `!stats NFL_KEN_1924`"
     },
     "ken": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NFL_KEN_1924",
-        "INT_KEN_2026"
+        "INT_KEN_2026",
+        "AF1_KEN_2026"
       ],
-      "choices": "Kenosha Maroons (NFL, 1924) — `!stats NFL_KEN_1924`\nKenya (INT, 2026) — `!stats INT_KEN_2026`"
+      "choices": "Kenosha Maroons (NFL, 1924) — `!stats NFL_KEN_1924`\nKenya (INT, 2026) — `!stats INT_KEN_2026`\nKentucky Barrels (AF1, 2026) — `!stats AF1_KEN_2026`"
     },
     "nfl_ken_1924": {
       "count": 1,
@@ -17238,11 +17246,12 @@
       "choices": "Oregon Ducks (NCAA_FBS, 2026) — `!stats NCAA_FBS_ORE_2026`"
     },
     "ore": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_ORE_2026"
+        "NCAA_FBS_ORE_2026",
+        "AF1_ORE_2026"
       ],
-      "choices": "Oregon Ducks (NCAA_FBS, 2026) — `!stats NCAA_FBS_ORE_2026`"
+      "choices": "Oregon Ducks (NCAA_FBS, 2026) — `!stats NCAA_FBS_ORE_2026`\nOregon Lightning (AF1, 2026) — `!stats AF1_ORE_2026`"
     },
     "oregon ducks": {
       "count": 1,
@@ -27601,11 +27610,12 @@
       "choices": "Stonehill Skyhawks (NCAA_FCS, 2026) — `!stats NCAA_FCS_STO_2026`"
     },
     "sto": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FCS_STO_2026"
+        "NCAA_FCS_STO_2026",
+        "AF1_STO_2027"
       ],
-      "choices": "Stonehill Skyhawks (NCAA_FCS, 2026) — `!stats NCAA_FCS_STO_2026`"
+      "choices": "Stonehill Skyhawks (NCAA_FCS, 2026) — `!stats NCAA_FCS_STO_2026`\nStockton Crusaders (AF1, 2027) — `!stats AF1_STO_2027`"
     },
     "stonehill skyhawks 2026": {
       "count": 1,
@@ -28091,13 +28101,14 @@
       "choices": "UAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`"
     },
     "alb": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "NCAA_FCS_ALB_2026",
         "IFA_ALB_2025",
-        "USPORTS_ALB_2026"
+        "USPORTS_ALB_2026",
+        "AF1_ALB_2027"
       ],
-      "choices": "UAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`\nAlabama Beavers (IFA, 2025) — `!stats IFA_ALB_2025`\nAlberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`"
+      "choices": "UAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`\nAlabama Beavers (IFA, 2025) — `!stats IFA_ALB_2025`\nAlberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`\nAlbany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`"
     },
     "fcs alb": {
       "count": 1,
@@ -53889,10 +53900,11 @@
     "sal": {
       "keys": [
         "NCAA_DIII_SAL_2026",
-        "BHFL_SAL_2021"
+        "BHFL_SAL_2021",
+        "AF1_SAL_2025"
       ],
-      "count": 2,
-      "choices": "Salisbury Sea Gulls (NCAA_DIII, 2026) — `!stats NCAA_DIII_SAL_2026`\nTuzla Saltminers (BHFL, 2021) — `!stats BHFL_SAL_2021`"
+      "count": 3,
+      "choices": "Salisbury Sea Gulls (NCAA_DIII, 2026) — `!stats NCAA_DIII_SAL_2026`\nTuzla Saltminers (BHFL, 2021) — `!stats BHFL_SAL_2021`\nSalina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`"
     },
     "diii sal": {
       "keys": [
@@ -58577,10 +58589,11 @@
     },
     "mon": {
       "keys": [
-        "AAL_MON_2027"
+        "AAL_MON_2027",
+        "AF1_MON_2026"
       ],
-      "count": 1,
-      "choices": "Montgomery Catfish (AAL, 2027) — `!stats AAL_MON_2027`"
+      "count": 2,
+      "choices": "Montgomery Catfish (AAL, 2027) — `!stats AAL_MON_2027`\nMonterrey Kings (AF1, 2026) — `!stats AF1_MON_2026`"
     },
     "montgomery catfish 2027": {
       "keys": [
@@ -136318,6 +136331,1756 @@
       ],
       "count": 1,
       "choices": "Šabac Sharks (SRB3, 2018) — `!stats SRB3_SAS_2018`"
+    },
+    "af1 alb": {
+      "keys": [
+        "AF1_ALB_2027"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`"
+    },
+    "af1 alb 2027": {
+      "keys": [
+        "AF1_ALB_2027"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`"
+    },
+    "af1 albany firebirds": {
+      "keys": [
+        "AF1_ALB_2027"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`"
+    },
+    "af1_alb": {
+      "keys": [
+        "AF1_ALB_2027"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`"
+    },
+    "af1_alb_2027": {
+      "keys": [
+        "AF1_ALB_2027"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`"
+    },
+    "af1_albany_firebirds": {
+      "keys": [
+        "AF1_ALB_2027"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`"
+    },
+    "albany firebirds": {
+      "keys": [
+        "AF1_ALB_2027"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`"
+    },
+    "albany firebirds 2027": {
+      "keys": [
+        "AF1_ALB_2027"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`"
+    },
+    "albany_firebirds": {
+      "keys": [
+        "AF1_ALB_2027"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`"
+    },
+    "albany_firebirds_2027": {
+      "keys": [
+        "AF1_ALB_2027"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`"
+    },
+    "af1 ari": {
+      "keys": [
+        "AF1_ARI_2025"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`"
+    },
+    "af1 ari 2025": {
+      "keys": [
+        "AF1_ARI_2025"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`"
+    },
+    "af1 arizona bandits": {
+      "keys": [
+        "AF1_ARI_2025"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`"
+    },
+    "af1_ari": {
+      "keys": [
+        "AF1_ARI_2025"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`"
+    },
+    "af1_ari_2025": {
+      "keys": [
+        "AF1_ARI_2025"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`"
+    },
+    "af1_arizona_bandits": {
+      "keys": [
+        "AF1_ARI_2025"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`"
+    },
+    "arizona bandits": {
+      "keys": [
+        "AF1_ARI_2025"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`"
+    },
+    "arizona bandits 2025": {
+      "keys": [
+        "AF1_ARI_2025"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`"
+    },
+    "arizona_bandits": {
+      "keys": [
+        "AF1_ARI_2025"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`"
+    },
+    "arizona_bandits_2025": {
+      "keys": [
+        "AF1_ARI_2025"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`"
+    },
+    "af1 atx": {
+      "keys": [
+        "AF1_ATX_2027"
+      ],
+      "count": 1,
+      "choices": "ATX Bulls (AF1, 2027) — `!stats AF1_ATX_2027`"
+    },
+    "af1 atx 2027": {
+      "keys": [
+        "AF1_ATX_2027"
+      ],
+      "count": 1,
+      "choices": "ATX Bulls (AF1, 2027) — `!stats AF1_ATX_2027`"
+    },
+    "af1 atx bulls": {
+      "keys": [
+        "AF1_ATX_2027"
+      ],
+      "count": 1,
+      "choices": "ATX Bulls (AF1, 2027) — `!stats AF1_ATX_2027`"
+    },
+    "af1_atx": {
+      "keys": [
+        "AF1_ATX_2027"
+      ],
+      "count": 1,
+      "choices": "ATX Bulls (AF1, 2027) — `!stats AF1_ATX_2027`"
+    },
+    "af1_atx_2027": {
+      "keys": [
+        "AF1_ATX_2027"
+      ],
+      "count": 1,
+      "choices": "ATX Bulls (AF1, 2027) — `!stats AF1_ATX_2027`"
+    },
+    "af1_atx_bulls": {
+      "keys": [
+        "AF1_ATX_2027"
+      ],
+      "count": 1,
+      "choices": "ATX Bulls (AF1, 2027) — `!stats AF1_ATX_2027`"
+    },
+    "atx": {
+      "keys": [
+        "AF1_ATX_2027"
+      ],
+      "count": 1,
+      "choices": "ATX Bulls (AF1, 2027) — `!stats AF1_ATX_2027`"
+    },
+    "atx bulls": {
+      "keys": [
+        "AF1_ATX_2027"
+      ],
+      "count": 1,
+      "choices": "ATX Bulls (AF1, 2027) — `!stats AF1_ATX_2027`"
+    },
+    "atx bulls 2027": {
+      "keys": [
+        "AF1_ATX_2027"
+      ],
+      "count": 1,
+      "choices": "ATX Bulls (AF1, 2027) — `!stats AF1_ATX_2027`"
+    },
+    "atx_bulls": {
+      "keys": [
+        "AF1_ATX_2027"
+      ],
+      "count": 1,
+      "choices": "ATX Bulls (AF1, 2027) — `!stats AF1_ATX_2027`"
+    },
+    "atx_bulls_2027": {
+      "keys": [
+        "AF1_ATX_2027"
+      ],
+      "count": 1,
+      "choices": "ATX Bulls (AF1, 2027) — `!stats AF1_ATX_2027`"
+    },
+    "austin bulls": {
+      "keys": [
+        "AF1_ATX_2027"
+      ],
+      "count": 1,
+      "choices": "ATX Bulls (AF1, 2027) — `!stats AF1_ATX_2027`"
+    },
+    "austin_bulls": {
+      "keys": [
+        "AF1_ATX_2027"
+      ],
+      "count": 1,
+      "choices": "ATX Bulls (AF1, 2027) — `!stats AF1_ATX_2027`"
+    },
+    "af1 bea": {
+      "keys": [
+        "AF1_BEA_2027"
+      ],
+      "count": 1,
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
+    },
+    "af1 bea 2027": {
+      "keys": [
+        "AF1_BEA_2027"
+      ],
+      "count": 1,
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
+    },
+    "af1 beaumont renegades": {
+      "keys": [
+        "AF1_BEA_2027"
+      ],
+      "count": 1,
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
+    },
+    "af1_bea": {
+      "keys": [
+        "AF1_BEA_2027"
+      ],
+      "count": 1,
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
+    },
+    "af1_bea_2027": {
+      "keys": [
+        "AF1_BEA_2027"
+      ],
+      "count": 1,
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
+    },
+    "af1_beaumont_renegades": {
+      "keys": [
+        "AF1_BEA_2027"
+      ],
+      "count": 1,
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
+    },
+    "bea": {
+      "keys": [
+        "AF1_BEA_2027"
+      ],
+      "count": 1,
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
+    },
+    "beaumont renegades": {
+      "keys": [
+        "AF1_BEA_2027"
+      ],
+      "count": 1,
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
+    },
+    "beaumont renegades 2027": {
+      "keys": [
+        "AF1_BEA_2027"
+      ],
+      "count": 1,
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
+    },
+    "beaumont_renegades": {
+      "keys": [
+        "AF1_BEA_2027"
+      ],
+      "count": 1,
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
+    },
+    "beaumont_renegades_2027": {
+      "keys": [
+        "AF1_BEA_2027"
+      ],
+      "count": 1,
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
+    },
+    "af1 bil": {
+      "keys": [
+        "AF1_BIL_2025"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`"
+    },
+    "af1 bil 2025": {
+      "keys": [
+        "AF1_BIL_2025"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`"
+    },
+    "af1 billings outlaws": {
+      "keys": [
+        "AF1_BIL_2025"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`"
+    },
+    "af1_bil": {
+      "keys": [
+        "AF1_BIL_2025"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`"
+    },
+    "af1_bil_2025": {
+      "keys": [
+        "AF1_BIL_2025"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`"
+    },
+    "af1_billings_outlaws": {
+      "keys": [
+        "AF1_BIL_2025"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`"
+    },
+    "bil": {
+      "keys": [
+        "AF1_BIL_2025"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`"
+    },
+    "billings outlaws": {
+      "keys": [
+        "AF1_BIL_2025"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`"
+    },
+    "billings outlaws 2025": {
+      "keys": [
+        "AF1_BIL_2025"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`"
+    },
+    "billings_outlaws": {
+      "keys": [
+        "AF1_BIL_2025"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`"
+    },
+    "billings_outlaws_2025": {
+      "keys": [
+        "AF1_BIL_2025"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`"
+    },
+    "af1 cin": {
+      "keys": [
+        "AF1_CIN_2027"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Stacks (AF1, 2027) — `!stats AF1_CIN_2027`"
+    },
+    "af1 cin 2027": {
+      "keys": [
+        "AF1_CIN_2027"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Stacks (AF1, 2027) — `!stats AF1_CIN_2027`"
+    },
+    "af1 cincinnati stacks": {
+      "keys": [
+        "AF1_CIN_2027"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Stacks (AF1, 2027) — `!stats AF1_CIN_2027`"
+    },
+    "af1_cin": {
+      "keys": [
+        "AF1_CIN_2027"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Stacks (AF1, 2027) — `!stats AF1_CIN_2027`"
+    },
+    "af1_cin_2027": {
+      "keys": [
+        "AF1_CIN_2027"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Stacks (AF1, 2027) — `!stats AF1_CIN_2027`"
+    },
+    "af1_cincinnati_stacks": {
+      "keys": [
+        "AF1_CIN_2027"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Stacks (AF1, 2027) — `!stats AF1_CIN_2027`"
+    },
+    "cincinnati stacks": {
+      "keys": [
+        "AF1_CIN_2027"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Stacks (AF1, 2027) — `!stats AF1_CIN_2027`"
+    },
+    "cincinnati stacks 2027": {
+      "keys": [
+        "AF1_CIN_2027"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Stacks (AF1, 2027) — `!stats AF1_CIN_2027`"
+    },
+    "cincinnati_stacks": {
+      "keys": [
+        "AF1_CIN_2027"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Stacks (AF1, 2027) — `!stats AF1_CIN_2027`"
+    },
+    "cincinnati_stacks_2027": {
+      "keys": [
+        "AF1_CIN_2027"
+      ],
+      "count": 1,
+      "choices": "Cincinnati Stacks (AF1, 2027) — `!stats AF1_CIN_2027`"
+    },
+    "af1 cct": {
+      "keys": [
+        "AF1_CCT_2025"
+      ],
+      "count": 1,
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
+    },
+    "af1 cct 2025": {
+      "keys": [
+        "AF1_CCT_2025"
+      ],
+      "count": 1,
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
+    },
+    "af1 corpus christi tritons": {
+      "keys": [
+        "AF1_CCT_2025"
+      ],
+      "count": 1,
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
+    },
+    "af1_cct": {
+      "keys": [
+        "AF1_CCT_2025"
+      ],
+      "count": 1,
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
+    },
+    "af1_cct_2025": {
+      "keys": [
+        "AF1_CCT_2025"
+      ],
+      "count": 1,
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
+    },
+    "af1_corpus_christi_tritons": {
+      "keys": [
+        "AF1_CCT_2025"
+      ],
+      "count": 1,
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
+    },
+    "corpus christi tritons": {
+      "keys": [
+        "AF1_CCT_2025"
+      ],
+      "count": 1,
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
+    },
+    "corpus christi tritons 2025": {
+      "keys": [
+        "AF1_CCT_2025"
+      ],
+      "count": 1,
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
+    },
+    "corpus_christi_tritons": {
+      "keys": [
+        "AF1_CCT_2025"
+      ],
+      "count": 1,
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
+    },
+    "corpus_christi_tritons_2025": {
+      "keys": [
+        "AF1_CCT_2025"
+      ],
+      "count": 1,
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
+    },
+    "af1 ken": {
+      "keys": [
+        "AF1_KEN_2026"
+      ],
+      "count": 1,
+      "choices": "Kentucky Barrels (AF1, 2026) — `!stats AF1_KEN_2026`"
+    },
+    "af1 ken 2026": {
+      "keys": [
+        "AF1_KEN_2026"
+      ],
+      "count": 1,
+      "choices": "Kentucky Barrels (AF1, 2026) — `!stats AF1_KEN_2026`"
+    },
+    "af1 kentucky barrels": {
+      "keys": [
+        "AF1_KEN_2026"
+      ],
+      "count": 1,
+      "choices": "Kentucky Barrels (AF1, 2026) — `!stats AF1_KEN_2026`"
+    },
+    "af1_ken": {
+      "keys": [
+        "AF1_KEN_2026"
+      ],
+      "count": 1,
+      "choices": "Kentucky Barrels (AF1, 2026) — `!stats AF1_KEN_2026`"
+    },
+    "af1_ken_2026": {
+      "keys": [
+        "AF1_KEN_2026"
+      ],
+      "count": 1,
+      "choices": "Kentucky Barrels (AF1, 2026) — `!stats AF1_KEN_2026`"
+    },
+    "af1_kentucky_barrels": {
+      "keys": [
+        "AF1_KEN_2026"
+      ],
+      "count": 1,
+      "choices": "Kentucky Barrels (AF1, 2026) — `!stats AF1_KEN_2026`"
+    },
+    "kentucky barrels": {
+      "keys": [
+        "AF1_KEN_2026"
+      ],
+      "count": 1,
+      "choices": "Kentucky Barrels (AF1, 2026) — `!stats AF1_KEN_2026`"
+    },
+    "kentucky barrels 2026": {
+      "keys": [
+        "AF1_KEN_2026"
+      ],
+      "count": 1,
+      "choices": "Kentucky Barrels (AF1, 2026) — `!stats AF1_KEN_2026`"
+    },
+    "kentucky_barrels": {
+      "keys": [
+        "AF1_KEN_2026"
+      ],
+      "count": 1,
+      "choices": "Kentucky Barrels (AF1, 2026) — `!stats AF1_KEN_2026`"
+    },
+    "kentucky_barrels_2026": {
+      "keys": [
+        "AF1_KEN_2026"
+      ],
+      "count": 1,
+      "choices": "Kentucky Barrels (AF1, 2026) — `!stats AF1_KEN_2026`"
+    },
+    "af1 mia": {
+      "keys": [
+        "AF1_MIA_2027"
+      ],
+      "count": 1,
+      "choices": "Michigan Arsenal (AF1, 2027) — `!stats AF1_MIA_2027`"
+    },
+    "af1 mia 2027": {
+      "keys": [
+        "AF1_MIA_2027"
+      ],
+      "count": 1,
+      "choices": "Michigan Arsenal (AF1, 2027) — `!stats AF1_MIA_2027`"
+    },
+    "af1 michigan arsenal": {
+      "keys": [
+        "AF1_MIA_2027"
+      ],
+      "count": 1,
+      "choices": "Michigan Arsenal (AF1, 2027) — `!stats AF1_MIA_2027`"
+    },
+    "af1_mia": {
+      "keys": [
+        "AF1_MIA_2027"
+      ],
+      "count": 1,
+      "choices": "Michigan Arsenal (AF1, 2027) — `!stats AF1_MIA_2027`"
+    },
+    "af1_mia_2027": {
+      "keys": [
+        "AF1_MIA_2027"
+      ],
+      "count": 1,
+      "choices": "Michigan Arsenal (AF1, 2027) — `!stats AF1_MIA_2027`"
+    },
+    "af1_michigan_arsenal": {
+      "keys": [
+        "AF1_MIA_2027"
+      ],
+      "count": 1,
+      "choices": "Michigan Arsenal (AF1, 2027) — `!stats AF1_MIA_2027`"
+    },
+    "michigan arsenal": {
+      "keys": [
+        "AF1_MIA_2027"
+      ],
+      "count": 1,
+      "choices": "Michigan Arsenal (AF1, 2027) — `!stats AF1_MIA_2027`"
+    },
+    "michigan arsenal 2027": {
+      "keys": [
+        "AF1_MIA_2027"
+      ],
+      "count": 1,
+      "choices": "Michigan Arsenal (AF1, 2027) — `!stats AF1_MIA_2027`"
+    },
+    "michigan_arsenal": {
+      "keys": [
+        "AF1_MIA_2027"
+      ],
+      "count": 1,
+      "choices": "Michigan Arsenal (AF1, 2027) — `!stats AF1_MIA_2027`"
+    },
+    "michigan_arsenal_2027": {
+      "keys": [
+        "AF1_MIA_2027"
+      ],
+      "count": 1,
+      "choices": "Michigan Arsenal (AF1, 2027) — `!stats AF1_MIA_2027`"
+    },
+    "af1 min": {
+      "keys": [
+        "AF1_MIN_2027"
+      ],
+      "count": 1,
+      "choices": "Minnesota Monsters (AF1, 2027) — `!stats AF1_MIN_2027`"
+    },
+    "af1 min 2027": {
+      "keys": [
+        "AF1_MIN_2027"
+      ],
+      "count": 1,
+      "choices": "Minnesota Monsters (AF1, 2027) — `!stats AF1_MIN_2027`"
+    },
+    "af1 minnesota monsters": {
+      "keys": [
+        "AF1_MIN_2027"
+      ],
+      "count": 1,
+      "choices": "Minnesota Monsters (AF1, 2027) — `!stats AF1_MIN_2027`"
+    },
+    "af1_min": {
+      "keys": [
+        "AF1_MIN_2027"
+      ],
+      "count": 1,
+      "choices": "Minnesota Monsters (AF1, 2027) — `!stats AF1_MIN_2027`"
+    },
+    "af1_min_2027": {
+      "keys": [
+        "AF1_MIN_2027"
+      ],
+      "count": 1,
+      "choices": "Minnesota Monsters (AF1, 2027) — `!stats AF1_MIN_2027`"
+    },
+    "af1_minnesota_monsters": {
+      "keys": [
+        "AF1_MIN_2027"
+      ],
+      "count": 1,
+      "choices": "Minnesota Monsters (AF1, 2027) — `!stats AF1_MIN_2027`"
+    },
+    "minnesota monsters": {
+      "keys": [
+        "AF1_MIN_2027"
+      ],
+      "count": 1,
+      "choices": "Minnesota Monsters (AF1, 2027) — `!stats AF1_MIN_2027`"
+    },
+    "minnesota monsters 2027": {
+      "keys": [
+        "AF1_MIN_2027"
+      ],
+      "count": 1,
+      "choices": "Minnesota Monsters (AF1, 2027) — `!stats AF1_MIN_2027`"
+    },
+    "minnesota_monsters": {
+      "keys": [
+        "AF1_MIN_2027"
+      ],
+      "count": 1,
+      "choices": "Minnesota Monsters (AF1, 2027) — `!stats AF1_MIN_2027`"
+    },
+    "minnesota_monsters_2027": {
+      "keys": [
+        "AF1_MIN_2027"
+      ],
+      "count": 1,
+      "choices": "Minnesota Monsters (AF1, 2027) — `!stats AF1_MIN_2027`"
+    },
+    "af1 mon": {
+      "keys": [
+        "AF1_MON_2026"
+      ],
+      "count": 1,
+      "choices": "Monterrey Kings (AF1, 2026) — `!stats AF1_MON_2026`"
+    },
+    "af1 mon 2026": {
+      "keys": [
+        "AF1_MON_2026"
+      ],
+      "count": 1,
+      "choices": "Monterrey Kings (AF1, 2026) — `!stats AF1_MON_2026`"
+    },
+    "af1 monterrey kings": {
+      "keys": [
+        "AF1_MON_2026"
+      ],
+      "count": 1,
+      "choices": "Monterrey Kings (AF1, 2026) — `!stats AF1_MON_2026`"
+    },
+    "af1_mon": {
+      "keys": [
+        "AF1_MON_2026"
+      ],
+      "count": 1,
+      "choices": "Monterrey Kings (AF1, 2026) — `!stats AF1_MON_2026`"
+    },
+    "af1_mon_2026": {
+      "keys": [
+        "AF1_MON_2026"
+      ],
+      "count": 1,
+      "choices": "Monterrey Kings (AF1, 2026) — `!stats AF1_MON_2026`"
+    },
+    "af1_monterrey_kings": {
+      "keys": [
+        "AF1_MON_2026"
+      ],
+      "count": 1,
+      "choices": "Monterrey Kings (AF1, 2026) — `!stats AF1_MON_2026`"
+    },
+    "monterrey kings": {
+      "keys": [
+        "AF1_MON_2026"
+      ],
+      "count": 1,
+      "choices": "Monterrey Kings (AF1, 2026) — `!stats AF1_MON_2026`"
+    },
+    "monterrey kings 2026": {
+      "keys": [
+        "AF1_MON_2026"
+      ],
+      "count": 1,
+      "choices": "Monterrey Kings (AF1, 2026) — `!stats AF1_MON_2026`"
+    },
+    "monterrey kings mexico": {
+      "keys": [
+        "AF1_MON_2026"
+      ],
+      "count": 1,
+      "choices": "Monterrey Kings (AF1, 2026) — `!stats AF1_MON_2026`"
+    },
+    "monterrey_kings": {
+      "keys": [
+        "AF1_MON_2026"
+      ],
+      "count": 1,
+      "choices": "Monterrey Kings (AF1, 2026) — `!stats AF1_MON_2026`"
+    },
+    "monterrey_kings_2026": {
+      "keys": [
+        "AF1_MON_2026"
+      ],
+      "count": 1,
+      "choices": "Monterrey Kings (AF1, 2026) — `!stats AF1_MON_2026`"
+    },
+    "monterrey_kings_mexico": {
+      "keys": [
+        "AF1_MON_2026"
+      ],
+      "count": 1,
+      "choices": "Monterrey Kings (AF1, 2026) — `!stats AF1_MON_2026`"
+    },
+    "af1 nas": {
+      "keys": [
+        "AF1_NAS_2027"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`"
+    },
+    "af1 nas 2027": {
+      "keys": [
+        "AF1_NAS_2027"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`"
+    },
+    "af1 nashville kats": {
+      "keys": [
+        "AF1_NAS_2027"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`"
+    },
+    "af1_nas": {
+      "keys": [
+        "AF1_NAS_2027"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`"
+    },
+    "af1_nas_2027": {
+      "keys": [
+        "AF1_NAS_2027"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`"
+    },
+    "af1_nashville_kats": {
+      "keys": [
+        "AF1_NAS_2027"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`"
+    },
+    "nas": {
+      "keys": [
+        "AF1_NAS_2027"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`"
+    },
+    "nashville kats": {
+      "keys": [
+        "AF1_NAS_2027"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`"
+    },
+    "nashville kats 2027": {
+      "keys": [
+        "AF1_NAS_2027"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`"
+    },
+    "nashville_kats": {
+      "keys": [
+        "AF1_NAS_2027"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`"
+    },
+    "nashville_kats_2027": {
+      "keys": [
+        "AF1_NAS_2027"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`"
+    },
+    "af1 ocb": {
+      "keys": [
+        "AF1_OCB_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Bombers (AF1, 2026) — `!stats AF1_OCB_2026`"
+    },
+    "af1 ocb 2026": {
+      "keys": [
+        "AF1_OCB_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Bombers (AF1, 2026) — `!stats AF1_OCB_2026`"
+    },
+    "af1 oceanside bombers": {
+      "keys": [
+        "AF1_OCB_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Bombers (AF1, 2026) — `!stats AF1_OCB_2026`"
+    },
+    "af1_ocb": {
+      "keys": [
+        "AF1_OCB_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Bombers (AF1, 2026) — `!stats AF1_OCB_2026`"
+    },
+    "af1_ocb_2026": {
+      "keys": [
+        "AF1_OCB_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Bombers (AF1, 2026) — `!stats AF1_OCB_2026`"
+    },
+    "af1_oceanside_bombers": {
+      "keys": [
+        "AF1_OCB_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Bombers (AF1, 2026) — `!stats AF1_OCB_2026`"
+    },
+    "ocb": {
+      "keys": [
+        "AF1_OCB_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Bombers (AF1, 2026) — `!stats AF1_OCB_2026`"
+    },
+    "oceanside bombers": {
+      "keys": [
+        "AF1_OCB_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Bombers (AF1, 2026) — `!stats AF1_OCB_2026`"
+    },
+    "oceanside bombers 2026": {
+      "keys": [
+        "AF1_OCB_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Bombers (AF1, 2026) — `!stats AF1_OCB_2026`"
+    },
+    "oceanside_bombers": {
+      "keys": [
+        "AF1_OCB_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Bombers (AF1, 2026) — `!stats AF1_OCB_2026`"
+    },
+    "oceanside_bombers_2026": {
+      "keys": [
+        "AF1_OCB_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Bombers (AF1, 2026) — `!stats AF1_OCB_2026`"
+    },
+    "af1 oceanside stealth": {
+      "keys": [
+        "AF1_OCS_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Stealth (AF1, 2026) — `!stats AF1_OCS_2026`"
+    },
+    "af1 ocs": {
+      "keys": [
+        "AF1_OCS_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Stealth (AF1, 2026) — `!stats AF1_OCS_2026`"
+    },
+    "af1 ocs 2026": {
+      "keys": [
+        "AF1_OCS_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Stealth (AF1, 2026) — `!stats AF1_OCS_2026`"
+    },
+    "af1_oceanside_stealth": {
+      "keys": [
+        "AF1_OCS_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Stealth (AF1, 2026) — `!stats AF1_OCS_2026`"
+    },
+    "af1_ocs": {
+      "keys": [
+        "AF1_OCS_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Stealth (AF1, 2026) — `!stats AF1_OCS_2026`"
+    },
+    "af1_ocs_2026": {
+      "keys": [
+        "AF1_OCS_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Stealth (AF1, 2026) — `!stats AF1_OCS_2026`"
+    },
+    "oceanside stealth": {
+      "keys": [
+        "AF1_OCS_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Stealth (AF1, 2026) — `!stats AF1_OCS_2026`"
+    },
+    "oceanside stealth 2026": {
+      "keys": [
+        "AF1_OCS_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Stealth (AF1, 2026) — `!stats AF1_OCS_2026`"
+    },
+    "oceanside_stealth": {
+      "keys": [
+        "AF1_OCS_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Stealth (AF1, 2026) — `!stats AF1_OCS_2026`"
+    },
+    "oceanside_stealth_2026": {
+      "keys": [
+        "AF1_OCS_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Stealth (AF1, 2026) — `!stats AF1_OCS_2026`"
+    },
+    "ocs": {
+      "keys": [
+        "AF1_OCS_2026"
+      ],
+      "count": 1,
+      "choices": "Oceanside Stealth (AF1, 2026) — `!stats AF1_OCS_2026`"
+    },
+    "af1 ore": {
+      "keys": [
+        "AF1_ORE_2026"
+      ],
+      "count": 1,
+      "choices": "Oregon Lightning (AF1, 2026) — `!stats AF1_ORE_2026`"
+    },
+    "af1 ore 2026": {
+      "keys": [
+        "AF1_ORE_2026"
+      ],
+      "count": 1,
+      "choices": "Oregon Lightning (AF1, 2026) — `!stats AF1_ORE_2026`"
+    },
+    "af1 oregon lightning": {
+      "keys": [
+        "AF1_ORE_2026"
+      ],
+      "count": 1,
+      "choices": "Oregon Lightning (AF1, 2026) — `!stats AF1_ORE_2026`"
+    },
+    "af1_ore": {
+      "keys": [
+        "AF1_ORE_2026"
+      ],
+      "count": 1,
+      "choices": "Oregon Lightning (AF1, 2026) — `!stats AF1_ORE_2026`"
+    },
+    "af1_ore_2026": {
+      "keys": [
+        "AF1_ORE_2026"
+      ],
+      "count": 1,
+      "choices": "Oregon Lightning (AF1, 2026) — `!stats AF1_ORE_2026`"
+    },
+    "af1_oregon_lightning": {
+      "keys": [
+        "AF1_ORE_2026"
+      ],
+      "count": 1,
+      "choices": "Oregon Lightning (AF1, 2026) — `!stats AF1_ORE_2026`"
+    },
+    "oregon lightning": {
+      "keys": [
+        "AF1_ORE_2026"
+      ],
+      "count": 1,
+      "choices": "Oregon Lightning (AF1, 2026) — `!stats AF1_ORE_2026`"
+    },
+    "oregon lightning 2026": {
+      "keys": [
+        "AF1_ORE_2026"
+      ],
+      "count": 1,
+      "choices": "Oregon Lightning (AF1, 2026) — `!stats AF1_ORE_2026`"
+    },
+    "oregon_lightning": {
+      "keys": [
+        "AF1_ORE_2026"
+      ],
+      "count": 1,
+      "choices": "Oregon Lightning (AF1, 2026) — `!stats AF1_ORE_2026`"
+    },
+    "oregon_lightning_2026": {
+      "keys": [
+        "AF1_ORE_2026"
+      ],
+      "count": 1,
+      "choices": "Oregon Lightning (AF1, 2026) — `!stats AF1_ORE_2026`"
+    },
+    "af1 orl": {
+      "keys": [
+        "AF1_ORL_2025"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`"
+    },
+    "af1 orl 2025": {
+      "keys": [
+        "AF1_ORL_2025"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`"
+    },
+    "af1 orlando predators": {
+      "keys": [
+        "AF1_ORL_2025"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`"
+    },
+    "af1_orl": {
+      "keys": [
+        "AF1_ORL_2025"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`"
+    },
+    "af1_orl_2025": {
+      "keys": [
+        "AF1_ORL_2025"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`"
+    },
+    "af1_orlando_predators": {
+      "keys": [
+        "AF1_ORL_2025"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`"
+    },
+    "orlando predators": {
+      "keys": [
+        "AF1_ORL_2025"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`"
+    },
+    "orlando predators 2025": {
+      "keys": [
+        "AF1_ORL_2025"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`"
+    },
+    "orlando_predators": {
+      "keys": [
+        "AF1_ORL_2025"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`"
+    },
+    "orlando_predators_2025": {
+      "keys": [
+        "AF1_ORL_2025"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`"
+    },
+    "af1 sal": {
+      "keys": [
+        "AF1_SAL_2025"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`"
+    },
+    "af1 sal 2025": {
+      "keys": [
+        "AF1_SAL_2025"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`"
+    },
+    "af1 salina liberty": {
+      "keys": [
+        "AF1_SAL_2025"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`"
+    },
+    "af1_sal": {
+      "keys": [
+        "AF1_SAL_2025"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`"
+    },
+    "af1_sal_2025": {
+      "keys": [
+        "AF1_SAL_2025"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`"
+    },
+    "af1_salina_liberty": {
+      "keys": [
+        "AF1_SAL_2025"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`"
+    },
+    "salina liberty": {
+      "keys": [
+        "AF1_SAL_2025"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`"
+    },
+    "salina liberty 2025": {
+      "keys": [
+        "AF1_SAL_2025"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`"
+    },
+    "salina_liberty": {
+      "keys": [
+        "AF1_SAL_2025"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`"
+    },
+    "salina_liberty_2025": {
+      "keys": [
+        "AF1_SAL_2025"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`"
+    },
+    "af1 san diego stealth": {
+      "keys": [
+        "AF1_SDS_2027"
+      ],
+      "count": 1,
+      "choices": "San Diego Stealth (AF1, 2027) — `!stats AF1_SDS_2027`"
+    },
+    "af1 sds": {
+      "keys": [
+        "AF1_SDS_2027"
+      ],
+      "count": 1,
+      "choices": "San Diego Stealth (AF1, 2027) — `!stats AF1_SDS_2027`"
+    },
+    "af1 sds 2027": {
+      "keys": [
+        "AF1_SDS_2027"
+      ],
+      "count": 1,
+      "choices": "San Diego Stealth (AF1, 2027) — `!stats AF1_SDS_2027`"
+    },
+    "af1_san_diego_stealth": {
+      "keys": [
+        "AF1_SDS_2027"
+      ],
+      "count": 1,
+      "choices": "San Diego Stealth (AF1, 2027) — `!stats AF1_SDS_2027`"
+    },
+    "af1_sds": {
+      "keys": [
+        "AF1_SDS_2027"
+      ],
+      "count": 1,
+      "choices": "San Diego Stealth (AF1, 2027) — `!stats AF1_SDS_2027`"
+    },
+    "af1_sds_2027": {
+      "keys": [
+        "AF1_SDS_2027"
+      ],
+      "count": 1,
+      "choices": "San Diego Stealth (AF1, 2027) — `!stats AF1_SDS_2027`"
+    },
+    "san diego stealth": {
+      "keys": [
+        "AF1_SDS_2027"
+      ],
+      "count": 1,
+      "choices": "San Diego Stealth (AF1, 2027) — `!stats AF1_SDS_2027`"
+    },
+    "san diego stealth 2027": {
+      "keys": [
+        "AF1_SDS_2027"
+      ],
+      "count": 1,
+      "choices": "San Diego Stealth (AF1, 2027) — `!stats AF1_SDS_2027`"
+    },
+    "san_diego_stealth": {
+      "keys": [
+        "AF1_SDS_2027"
+      ],
+      "count": 1,
+      "choices": "San Diego Stealth (AF1, 2027) — `!stats AF1_SDS_2027`"
+    },
+    "san_diego_stealth_2027": {
+      "keys": [
+        "AF1_SDS_2027"
+      ],
+      "count": 1,
+      "choices": "San Diego Stealth (AF1, 2027) — `!stats AF1_SDS_2027`"
+    },
+    "sds": {
+      "keys": [
+        "AF1_SDS_2027"
+      ],
+      "count": 1,
+      "choices": "San Diego Stealth (AF1, 2027) — `!stats AF1_SDS_2027`"
+    },
+    "af1 sks": {
+      "keys": [
+        "AF1_SKS_2025"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+    },
+    "af1 sks 2025": {
+      "keys": [
+        "AF1_SKS_2025"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+    },
+    "af1 southwest kansas storm": {
+      "keys": [
+        "AF1_SKS_2025"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+    },
+    "af1_sks": {
+      "keys": [
+        "AF1_SKS_2025"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+    },
+    "af1_sks_2025": {
+      "keys": [
+        "AF1_SKS_2025"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+    },
+    "af1_southwest_kansas_storm": {
+      "keys": [
+        "AF1_SKS_2025"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+    },
+    "sks": {
+      "keys": [
+        "AF1_SKS_2025"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+    },
+    "southwest kansas storm": {
+      "keys": [
+        "AF1_SKS_2025"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+    },
+    "southwest kansas storm 2025": {
+      "keys": [
+        "AF1_SKS_2025"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+    },
+    "southwest_kansas_storm": {
+      "keys": [
+        "AF1_SKS_2025"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+    },
+    "southwest_kansas_storm_2025": {
+      "keys": [
+        "AF1_SKS_2025"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+    },
+    "sw kansas storm": {
+      "keys": [
+        "AF1_SKS_2025"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+    },
+    "sw_kansas_storm": {
+      "keys": [
+        "AF1_SKS_2025"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+    },
+    "af1 sto": {
+      "keys": [
+        "AF1_STO_2027"
+      ],
+      "count": 1,
+      "choices": "Stockton Crusaders (AF1, 2027) — `!stats AF1_STO_2027`"
+    },
+    "af1 sto 2027": {
+      "keys": [
+        "AF1_STO_2027"
+      ],
+      "count": 1,
+      "choices": "Stockton Crusaders (AF1, 2027) — `!stats AF1_STO_2027`"
+    },
+    "af1 stockton crusaders": {
+      "keys": [
+        "AF1_STO_2027"
+      ],
+      "count": 1,
+      "choices": "Stockton Crusaders (AF1, 2027) — `!stats AF1_STO_2027`"
+    },
+    "af1_sto": {
+      "keys": [
+        "AF1_STO_2027"
+      ],
+      "count": 1,
+      "choices": "Stockton Crusaders (AF1, 2027) — `!stats AF1_STO_2027`"
+    },
+    "af1_sto_2027": {
+      "keys": [
+        "AF1_STO_2027"
+      ],
+      "count": 1,
+      "choices": "Stockton Crusaders (AF1, 2027) — `!stats AF1_STO_2027`"
+    },
+    "af1_stockton_crusaders": {
+      "keys": [
+        "AF1_STO_2027"
+      ],
+      "count": 1,
+      "choices": "Stockton Crusaders (AF1, 2027) — `!stats AF1_STO_2027`"
+    },
+    "stockton crusaders": {
+      "keys": [
+        "AF1_STO_2027"
+      ],
+      "count": 1,
+      "choices": "Stockton Crusaders (AF1, 2027) — `!stats AF1_STO_2027`"
+    },
+    "stockton crusaders 2027": {
+      "keys": [
+        "AF1_STO_2027"
+      ],
+      "count": 1,
+      "choices": "Stockton Crusaders (AF1, 2027) — `!stats AF1_STO_2027`"
+    },
+    "stockton_crusaders": {
+      "keys": [
+        "AF1_STO_2027"
+      ],
+      "count": 1,
+      "choices": "Stockton Crusaders (AF1, 2027) — `!stats AF1_STO_2027`"
+    },
+    "stockton_crusaders_2027": {
+      "keys": [
+        "AF1_STO_2027"
+      ],
+      "count": 1,
+      "choices": "Stockton Crusaders (AF1, 2027) — `!stats AF1_STO_2027`"
+    },
+    "af1 was": {
+      "keys": [
+        "AF1_WAS_2027"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`"
+    },
+    "af1 was 2027": {
+      "keys": [
+        "AF1_WAS_2027"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`"
+    },
+    "af1 washington wolfpack": {
+      "keys": [
+        "AF1_WAS_2027"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`"
+    },
+    "af1_was": {
+      "keys": [
+        "AF1_WAS_2027"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`"
+    },
+    "af1_was_2027": {
+      "keys": [
+        "AF1_WAS_2027"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`"
+    },
+    "af1_washington_wolfpack": {
+      "keys": [
+        "AF1_WAS_2027"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`"
+    },
+    "washington wolfpack": {
+      "keys": [
+        "AF1_WAS_2027"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`"
+    },
+    "washington wolfpack 2027": {
+      "keys": [
+        "AF1_WAS_2027"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`"
+    },
+    "washington_wolfpack": {
+      "keys": [
+        "AF1_WAS_2027"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`"
+    },
+    "washington_wolfpack_2027": {
+      "keys": [
+        "AF1_WAS_2027"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`"
+    },
+    "af1 wic": {
+      "keys": [
+        "AF1_WIC_2025"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`"
+    },
+    "af1 wic 2025": {
+      "keys": [
+        "AF1_WIC_2025"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`"
+    },
+    "af1 wichita regulators": {
+      "keys": [
+        "AF1_WIC_2025"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`"
+    },
+    "af1_wic": {
+      "keys": [
+        "AF1_WIC_2025"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`"
+    },
+    "af1_wic_2025": {
+      "keys": [
+        "AF1_WIC_2025"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`"
+    },
+    "af1_wichita_regulators": {
+      "keys": [
+        "AF1_WIC_2025"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`"
+    },
+    "wic": {
+      "keys": [
+        "AF1_WIC_2025"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`"
+    },
+    "wichita regulators": {
+      "keys": [
+        "AF1_WIC_2025"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`"
+    },
+    "wichita regulators 2025": {
+      "keys": [
+        "AF1_WIC_2025"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`"
+    },
+    "wichita_regulators": {
+      "keys": [
+        "AF1_WIC_2025"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`"
+    },
+    "wichita_regulators_2025": {
+      "keys": [
+        "AF1_WIC_2025"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`"
+    },
+    "af1 wbs": {
+      "keys": [
+        "AF1_WBS_2025"
+      ],
+      "count": 1,
+      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
+    },
+    "af1 wbs 2025": {
+      "keys": [
+        "AF1_WBS_2025"
+      ],
+      "count": 1,
+      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
+    },
+    "af1 wilkes-barre/scranton mavericks": {
+      "keys": [
+        "AF1_WBS_2025"
+      ],
+      "count": 1,
+      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
+    },
+    "af1_wbs": {
+      "keys": [
+        "AF1_WBS_2025"
+      ],
+      "count": 1,
+      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
+    },
+    "af1_wbs_2025": {
+      "keys": [
+        "AF1_WBS_2025"
+      ],
+      "count": 1,
+      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
+    },
+    "af1_wilkes-barre/scranton_mavericks": {
+      "keys": [
+        "AF1_WBS_2025"
+      ],
+      "count": 1,
+      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
+    },
+    "wbs": {
+      "keys": [
+        "AF1_WBS_2025"
+      ],
+      "count": 1,
+      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
+    },
+    "wilkes barre scranton mavericks": {
+      "keys": [
+        "AF1_WBS_2025"
+      ],
+      "count": 1,
+      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
+    },
+    "wilkes-barre scranton mavericks": {
+      "keys": [
+        "AF1_WBS_2025"
+      ],
+      "count": 1,
+      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
+    },
+    "wilkes-barre/scranton mavericks": {
+      "keys": [
+        "AF1_WBS_2025"
+      ],
+      "count": 1,
+      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
+    },
+    "wilkes-barre/scranton mavericks 2025": {
+      "keys": [
+        "AF1_WBS_2025"
+      ],
+      "count": 1,
+      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
+    },
+    "wilkes-barre/scranton_mavericks": {
+      "keys": [
+        "AF1_WBS_2025"
+      ],
+      "count": 1,
+      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
+    },
+    "wilkes-barre/scranton_mavericks_2025": {
+      "keys": [
+        "AF1_WBS_2025"
+      ],
+      "count": 1,
+      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
+    },
+    "wilkes-barre_scranton_mavericks": {
+      "keys": [
+        "AF1_WBS_2025"
+      ],
+      "count": 1,
+      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
+    },
+    "wilkes_barre_scranton_mavericks": {
+      "keys": [
+        "AF1_WBS_2025"
+      ],
+      "count": 1,
+      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
     }
   },
   "teams": {
@@ -151642,6 +153405,213 @@
       "code": "SAS",
       "file": "teams/europe/srb3.json",
       "position": 14
+    },
+    "AF1_ALB_2027": {
+      "id": "AF1_ALB",
+      "season": 2027,
+      "name": "Albany Firebirds",
+      "league": "AF1",
+      "code": "ALB",
+      "file": "teams/north_america/af1.json",
+      "position": 0
+    },
+    "AF1_ARI_2025": {
+      "id": "AF1_ARI",
+      "season": 2025,
+      "name": "Arizona Bandits",
+      "league": "AF1",
+      "code": "ARI",
+      "file": "teams/north_america/af1.json",
+      "position": 1
+    },
+    "AF1_ATX_2027": {
+      "id": "AF1_ATX",
+      "season": 2027,
+      "name": "ATX Bulls",
+      "league": "AF1",
+      "code": "ATX",
+      "file": "teams/north_america/af1.json",
+      "position": 2
+    },
+    "AF1_BEA_2027": {
+      "id": "AF1_BEA",
+      "season": 2027,
+      "name": "Beaumont Renegades",
+      "league": "AF1",
+      "code": "BEA",
+      "file": "teams/north_america/af1.json",
+      "position": 3
+    },
+    "AF1_BIL_2025": {
+      "id": "AF1_BIL",
+      "season": 2025,
+      "name": "Billings Outlaws",
+      "league": "AF1",
+      "code": "BIL",
+      "file": "teams/north_america/af1.json",
+      "position": 4
+    },
+    "AF1_CIN_2027": {
+      "id": "AF1_CIN",
+      "season": 2027,
+      "name": "Cincinnati Stacks",
+      "league": "AF1",
+      "code": "CIN",
+      "file": "teams/north_america/af1.json",
+      "position": 5
+    },
+    "AF1_CCT_2025": {
+      "id": "AF1_CCT",
+      "season": 2025,
+      "name": "Corpus Christi Tritons",
+      "league": "AF1",
+      "code": "CCT",
+      "file": "teams/north_america/af1.json",
+      "position": 6
+    },
+    "AF1_KEN_2026": {
+      "id": "AF1_KEN",
+      "season": 2026,
+      "name": "Kentucky Barrels",
+      "league": "AF1",
+      "code": "KEN",
+      "file": "teams/north_america/af1.json",
+      "position": 7
+    },
+    "AF1_MIA_2027": {
+      "id": "AF1_MIA",
+      "season": 2027,
+      "name": "Michigan Arsenal",
+      "league": "AF1",
+      "code": "MIA",
+      "file": "teams/north_america/af1.json",
+      "position": 8
+    },
+    "AF1_MIN_2027": {
+      "id": "AF1_MIN",
+      "season": 2027,
+      "name": "Minnesota Monsters",
+      "league": "AF1",
+      "code": "MIN",
+      "file": "teams/north_america/af1.json",
+      "position": 9
+    },
+    "AF1_MON_2026": {
+      "id": "AF1_MON",
+      "season": 2026,
+      "name": "Monterrey Kings",
+      "league": "AF1",
+      "code": "MON",
+      "file": "teams/north_america/af1.json",
+      "position": 10
+    },
+    "AF1_NAS_2027": {
+      "id": "AF1_NAS",
+      "season": 2027,
+      "name": "Nashville Kats",
+      "league": "AF1",
+      "code": "NAS",
+      "file": "teams/north_america/af1.json",
+      "position": 11
+    },
+    "AF1_OCB_2026": {
+      "id": "AF1_OCB",
+      "season": 2026,
+      "name": "Oceanside Bombers",
+      "league": "AF1",
+      "code": "OCB",
+      "file": "teams/north_america/af1.json",
+      "position": 12
+    },
+    "AF1_OCS_2026": {
+      "id": "AF1_OCS",
+      "season": 2026,
+      "name": "Oceanside Stealth",
+      "league": "AF1",
+      "code": "OCS",
+      "file": "teams/north_america/af1.json",
+      "position": 13
+    },
+    "AF1_ORE_2026": {
+      "id": "AF1_ORE",
+      "season": 2026,
+      "name": "Oregon Lightning",
+      "league": "AF1",
+      "code": "ORE",
+      "file": "teams/north_america/af1.json",
+      "position": 14
+    },
+    "AF1_ORL_2025": {
+      "id": "AF1_ORL",
+      "season": 2025,
+      "name": "Orlando Predators",
+      "league": "AF1",
+      "code": "ORL",
+      "file": "teams/north_america/af1.json",
+      "position": 15
+    },
+    "AF1_SAL_2025": {
+      "id": "AF1_SAL",
+      "season": 2025,
+      "name": "Salina Liberty",
+      "league": "AF1",
+      "code": "SAL",
+      "file": "teams/north_america/af1.json",
+      "position": 16
+    },
+    "AF1_SDS_2027": {
+      "id": "AF1_SDS",
+      "season": 2027,
+      "name": "San Diego Stealth",
+      "league": "AF1",
+      "code": "SDS",
+      "file": "teams/north_america/af1.json",
+      "position": 17
+    },
+    "AF1_SKS_2025": {
+      "id": "AF1_SKS",
+      "season": 2025,
+      "name": "Southwest Kansas Storm",
+      "league": "AF1",
+      "code": "SKS",
+      "file": "teams/north_america/af1.json",
+      "position": 18
+    },
+    "AF1_STO_2027": {
+      "id": "AF1_STO",
+      "season": 2027,
+      "name": "Stockton Crusaders",
+      "league": "AF1",
+      "code": "STO",
+      "file": "teams/north_america/af1.json",
+      "position": 19
+    },
+    "AF1_WAS_2027": {
+      "id": "AF1_WAS",
+      "season": 2027,
+      "name": "Washington Wolfpack",
+      "league": "AF1",
+      "code": "WAS",
+      "file": "teams/north_america/af1.json",
+      "position": 20
+    },
+    "AF1_WIC_2025": {
+      "id": "AF1_WIC",
+      "season": 2025,
+      "name": "Wichita Regulators",
+      "league": "AF1",
+      "code": "WIC",
+      "file": "teams/north_america/af1.json",
+      "position": 21
+    },
+    "AF1_WBS_2025": {
+      "id": "AF1_WBS",
+      "season": 2025,
+      "name": "Wilkes-Barre/Scranton Mavericks",
+      "league": "AF1",
+      "code": "WBS",
+      "file": "teams/north_america/af1.json",
+      "position": 22
     }
   }
 }
