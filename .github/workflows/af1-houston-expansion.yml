@@ -1,0 +1,161 @@
+name: Add Houston Falcons to AF1
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Register Houston Falcons
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          files = [
+              'teams/north_america/af1.json',
+              'catalogs/team_index.json',
+              'catalogs/browse.json',
+              'catalogs/country_browse.json'
+          ]
+
+          cat, idx, browse, country = [
+              json.loads(Path(p).read_text()) for p in files
+          ]
+
+          key = 'AF1_HOU_2027'
+          assert Path('assets/logos/af1/hou.png').is_file()
+
+          aliases = [
+              'Houston Falcons',
+              'HOU',
+              'AF1_HOU',
+              key,
+              'Houston Falcons 2027',
+              'AF1 Houston Falcons',
+              'AF1 HOU'
+          ]
+
+          t = dict(next(
+              t for t in cat['teams'] if t['code']=='CIN'
+          ))
+
+          t.update(
+              id='AF1_HOU',
+              code='HOU',
+              name='Houston Falcons',
+              aliases=aliases,
+              logo='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/hou.png',
+              emoji_name='af1_hou',
+              rating_basis='Provisional expansion estimate.',
+              season_note='2027 expansion team; roster provisional.',
+              stats=dict(
+                  passing_offense=87,
+                  rushing_offense=81,
+                  passing_defense=86,
+                  rushing_defense=82,
+                  special_teams=84,
+                  discipline=84
+              ),
+              overall=84
+          )
+
+          pos = next(
+              (i for i,x in enumerate(cat['teams'])
+               if x['id']==t['id']),
+              len(cat['teams'])
+          )
+
+          if pos == len(cat['teams']):
+              cat['teams'].append(t)
+          else:
+              cat['teams'][pos] = t
+
+          current = sorted(
+              (x for x in cat['teams']
+               if x['af1_category']=='current'),
+              key=lambda x:(-x['overall'],x['name'])
+          )
+
+          for rank,x in enumerate(current,1):
+              x['category_rank'] = rank
+
+          idx['teams'][key] = dict(
+              id=t['id'],
+              season=t['season'],
+              name=t['name'],
+              league=t['league'],
+              code=t['code'],
+              file=files[0],
+              position=pos
+          )
+
+          for alias in {
+              v for a in aliases for v in
+              (a.lower(),a.lower().replace(' ','_'))
+          }:
+              e = idx['lookup'].setdefault(alias,dict(keys=[]))
+              if key not in e['keys']:
+                  e['keys'].append(key)
+
+              e['count'] = len(e['keys'])
+              e['choices'] = '\n'.join(
+                  f"{idx['teams'][k]['name']} ({idx['teams'][k]['league']}, {idx['teams'][k]['season']}) — `!stats {k}`"
+                  for k in e['keys']
+              )
+
+          line = '`AF1_HOU_2027` — Houston Falcons (84 OVR)'
+          anchor = '`AF1_CIN_2027` — Cincinnati Stacks (85 OVR)'
+
+          for p in ['AF1_ACTIVE','AF1_ALL']:
+              page = browse['pages'][p]
+              if line not in page['body']:
+                  assert anchor in page['body']
+                  page['body'] = page['body'].replace(
+                      anchor,anchor+'\n'+line
+                  )
+
+          browse['pages']['AF1']['body'] = (
+              browse['pages']['AF1']['body']
+              .replace('23 playable','24 playable')
+              .replace('8 current/provisional','9 current/provisional')
+          )
+
+          browse['pages']['AF1_ALL']['title'] = (
+              browse['pages']['AF1_ALL']['title']
+              .replace('23 identities','24 identities')
+          )
+
+          for p in country['pages'].values():
+              p['body'] = p['body'].replace(
+                  'Arena Football One (23 playable identities)',
+                  'Arena Football One (24 playable identities)'
+              )
+
+          assert len(current) == 9
+          assert len(cat['teams']) == 24
+          assert cat['teams'][idx['teams'][key]['position']]['id']=='AF1_HOU'
+
+          for p,d in zip(files,[cat,idx,browse,country]):
+              Path(p).write_text(
+                  json.dumps(d,ensure_ascii=False,indent=2)+'\n'
+              )
+
+          print('Houston Falcons installed successfully.')
+          PY
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/north_america/af1.json catalogs/team_index.json catalogs/browse.json catalogs/country_browse.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Register Houston Falcons AF1 2027"
+            git push
+          fi
