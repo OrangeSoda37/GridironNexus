@@ -1,0 +1,104 @@
+name: Treća Liga (SRB3) Logo Setup
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Install Pillow
+        run: python3 -m pip install Pillow
+
+      - name: Validate and install logos
+        run: |
+          python3 <<'PYTHON'
+          from pathlib import Path
+          from PIL import Image
+          import io, zipfile, hashlib
+
+          NEW = {
+              'bev': 'Bečej Vidre',
+              'sof': 'Sofia Bears'
+          }
+
+          REUSED = {
+              'srb1': [
+                  'bgb','jbh','klk','krc','nim',
+                  'nwd','pan','sas','smb','soc','vrl'
+              ],
+              'srb2': ['obh','zep']
+          }
+
+          def validate(raw, label):
+              with Image.open(io.BytesIO(raw)) as im:
+                  assert im.format == 'PNG', label
+                  im.verify()
+              with Image.open(io.BytesIO(raw)) as im:
+                  rgba = im.convert('RGBA')
+                  assert min(rgba.size) >= 32
+                  assert rgba.getchannel('A').getbbox(), label
+                  return hashlib.sha256(
+                      str(rgba.size).encode() + rgba.tobytes()
+                  ).hexdigest()
+
+          seen = set()
+
+          for folder, codes in REUSED.items():
+              for code in codes:
+                  p = Path('assets/logos') / folder / (code + '.png')
+                  assert p.is_file(), f'Missing reused logo: {p}'
+                  digest = validate(p.read_bytes(), str(p))
+                  assert digest not in seen, f'Duplicate logo: {p}'
+                  seen.add(digest)
+                  print('REUSE', p)
+
+          archive = Path('srb3-logo-bundle.zip')
+          assert archive.is_file(), 'Upload srb3-logo-bundle.zip first.'
+
+          pending = {}
+
+          with zipfile.ZipFile(archive) as z:
+              assert sorted(z.namelist()) == sorted(
+                  code + '.png' for code in NEW
+              )
+
+              for code, name in NEW.items():
+                  raw = z.read(code + '.png')
+                  digest = validate(raw, name)
+                  assert digest not in seen, f'Duplicate logo: {name}'
+                  seen.add(digest)
+                  pending[code] = raw
+                  print('NEW', name)
+
+          assert len(seen) == 15
+
+          out = Path('assets/logos/srb3')
+          out.mkdir(parents=True, exist_ok=True)
+
+          for code, raw in pending.items():
+              (out / (code + '.png')).write_bytes(raw)
+
+          print('Validated 15/15 logos: 2 new, 13 reused.')
+          PYTHON
+
+      - name: Commit new logos
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- assets/logos/srb3/bev.png assets/logos/srb3/sof.png
+          if ! git diff --cached --quiet; then
+            git commit -m "Install two Treca Liga logos"
+            git push origin HEAD:main
+          fi
