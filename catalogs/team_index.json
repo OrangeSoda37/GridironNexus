@@ -507,13 +507,14 @@
       "choices": "Arizona Cardinals (NFL, 2026) — `!stats NFL_ARI_2026`\nChicago Cardinals (NFL, 1920) — `!stats NFL_ARI_1920`"
     },
     "ari": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "NFL_ARI_2026",
         "NFL_ARI_1920",
-        "AF1_ARI_2025"
+        "AF1_ARI_2025",
+        "AFL_2024_ARI_2024"
       ],
-      "choices": "Arizona Cardinals (NFL, 2026) — `!stats NFL_ARI_2026`\nChicago Cardinals (NFL, 1920) — `!stats NFL_ARI_1920`\nArizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`"
+      "choices": "Arizona Cardinals (NFL, 2026) — `!stats NFL_ARI_2026`\nChicago Cardinals (NFL, 1920) — `!stats NFL_ARI_1920`\nArizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`\nArizona Bandits (AFL_2024, 2024) — `!stats AFL_2024_ARI_2024`"
     },
     "arizona cardinals": {
       "count": 1,
@@ -696,14 +697,15 @@
       "choices": "Chicago Bears (NFL, 2026) — `!stats NFL_CHI_2026`\nChicago Bears (NFL, 1922) — `!stats NFL_CHI_1922`"
     },
     "chi": {
-      "count": 4,
+      "count": 5,
       "keys": [
         "NFL_CHI_2026",
         "NFL_CHI_1922",
         "AAFC_CHI_1946",
-        "NCAA_DIII_CHI_2026"
+        "NCAA_DIII_CHI_2026",
+        "AFL_2024_CHI_2024"
       ],
-      "choices": "Chicago Bears (NFL, 2026) — `!stats NFL_CHI_2026`\nChicago Bears (NFL, 1922) — `!stats NFL_CHI_1922`\nChicago Rockets (AAFC, 1946) — `!stats AAFC_CHI_1946`\nChicago Maroons (NCAA_DIII, 2026) — `!stats NCAA_DIII_CHI_2026`"
+      "choices": "Chicago Bears (NFL, 2026) — `!stats NFL_CHI_2026`\nChicago Bears (NFL, 1922) — `!stats NFL_CHI_1922`\nChicago Rockets (AAFC, 1946) — `!stats AAFC_CHI_1946`\nChicago Maroons (NCAA_DIII, 2026) — `!stats NCAA_DIII_CHI_2026`\nChicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`"
     },
     "chicago bears": {
       "count": 2,
@@ -1493,11 +1495,12 @@
       "choices": "Philadelphia Eagles (NFL, 2026) — `!stats NFL_PHI_2026`"
     },
     "phi": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NFL_PHI_2026"
+        "NFL_PHI_2026",
+        "AFL_2024_PHI_2024"
       ],
-      "choices": "Philadelphia Eagles (NFL, 2026) — `!stats NFL_PHI_2026`"
+      "choices": "Philadelphia Eagles (NFL, 2026) — `!stats NFL_PHI_2026`\nPhiladelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
     },
     "philadelphia eagles": {
       "count": 1,
@@ -1722,12 +1725,13 @@
       "choices": "Washington Commanders (NFL, 2026) — `!stats NFL_WAS_2026`"
     },
     "was": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NFL_WAS_2026",
-        "AF1_WAS_2027"
+        "AF1_WAS_2027",
+        "AFL_2024_WAS_2024"
       ],
-      "choices": "Washington Commanders (NFL, 2026) — `!stats NFL_WAS_2026`\nWashington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`"
+      "choices": "Washington Commanders (NFL, 2026) — `!stats NFL_WAS_2026`\nWashington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`\nWashington Wolfpack (AFL_2024, 2024) — `!stats AFL_2024_WAS_2024`"
     },
     "washington commanders": {
       "count": 1,
@@ -1939,12 +1943,13 @@
       "choices": "Louisville Kings (UFL, 2026) — `!stats UFL_LOU_2026`"
     },
     "lou": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "UFL_LOU_2026",
-        "NCAA_FBS_LOU_2026"
+        "NCAA_FBS_LOU_2026",
+        "AFL_2024_LOU_2024"
       ],
-      "choices": "Louisville Kings (UFL, 2026) — `!stats UFL_LOU_2026`\nLouisville Cardinals (NCAA_FBS, 2026) — `!stats NCAA_FBS_LOU_2026`"
+      "choices": "Louisville Kings (UFL, 2026) — `!stats UFL_LOU_2026`\nLouisville Cardinals (NCAA_FBS, 2026) — `!stats NCAA_FBS_LOU_2026`\nLouisiana VooDoo (AFL_2024, 2024) — `!stats AFL_2024_LOU_2024`"
     },
     "louisville kings": {
       "count": 1,
@@ -1975,12 +1980,13 @@
       "choices": "Orlando Storm (UFL, 2026) — `!stats UFL_ORL_2026`"
     },
     "orl": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "UFL_ORL_2026",
-        "AF1_ORL_2025"
+        "AF1_ORL_2025",
+        "AFL_2024_ORL_2024"
       ],
-      "choices": "Orlando Storm (UFL, 2026) — `!stats UFL_ORL_2026`\nOrlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`"
+      "choices": "Orlando Storm (UFL, 2026) — `!stats UFL_ORL_2026`\nOrlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`\nOrlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`"
     },
     "orlando storm": {
       "count": 1,
@@ -28101,14 +28107,15 @@
       "choices": "UAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`"
     },
     "alb": {
-      "count": 4,
+      "count": 5,
       "keys": [
         "NCAA_FCS_ALB_2026",
         "IFA_ALB_2025",
         "USPORTS_ALB_2026",
-        "AF1_ALB_2027"
+        "AF1_ALB_2027",
+        "AFL_2024_ALB_2024"
       ],
-      "choices": "UAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`\nAlabama Beavers (IFA, 2025) — `!stats IFA_ALB_2025`\nAlberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`\nAlbany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`"
+      "choices": "UAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`\nAlabama Beavers (IFA, 2025) — `!stats IFA_ALB_2025`\nAlberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`\nAlbany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`\nAlbany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`"
     },
     "fcs alb": {
       "count": 1,
@@ -53901,10 +53908,11 @@
       "keys": [
         "NCAA_DIII_SAL_2026",
         "BHFL_SAL_2021",
-        "AF1_SAL_2025"
+        "AF1_SAL_2025",
+        "AFL_2024_SAL_2024"
       ],
-      "count": 3,
-      "choices": "Salisbury Sea Gulls (NCAA_DIII, 2026) — `!stats NCAA_DIII_SAL_2026`\nTuzla Saltminers (BHFL, 2021) — `!stats BHFL_SAL_2021`\nSalina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`"
+      "count": 4,
+      "choices": "Salisbury Sea Gulls (NCAA_DIII, 2026) — `!stats NCAA_DIII_SAL_2026`\nTuzla Saltminers (BHFL, 2021) — `!stats BHFL_SAL_2021`\nSalina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`\nSalina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`"
     },
     "diii sal": {
       "keys": [
@@ -71868,10 +71876,11 @@
     "geo": {
       "keys": [
         "NAIA_GEO_2026",
-        "INT_GEO_2026"
+        "INT_GEO_2026",
+        "AFL_2024_GEO_2024"
       ],
-      "count": 2,
-      "choices": "Georgetown Tigers (NAIA, 2026) — `!stats NAIA_GEO_2026`\nGeorgia (INT, 2026) — `!stats INT_GEO_2026`"
+      "count": 3,
+      "choices": "Georgetown Tigers (NAIA, 2026) — `!stats NAIA_GEO_2026`\nGeorgia (INT, 2026) — `!stats INT_GEO_2026`\nGeorgia Force (AFL_2024, 2024) — `!stats AFL_2024_GEO_2024`"
     },
     "naia_geo": {
       "keys": [
@@ -136376,10 +136385,11 @@
     },
     "albany firebirds": {
       "keys": [
-        "AF1_ALB_2027"
+        "AF1_ALB_2027",
+        "AFL_2024_ALB_2024"
       ],
-      "count": 1,
-      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`"
+      "count": 2,
+      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`\nAlbany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`"
     },
     "albany firebirds 2027": {
       "keys": [
@@ -136390,10 +136400,11 @@
     },
     "albany_firebirds": {
       "keys": [
-        "AF1_ALB_2027"
+        "AF1_ALB_2027",
+        "AFL_2024_ALB_2024"
       ],
-      "count": 1,
-      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`"
+      "count": 2,
+      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`\nAlbany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`"
     },
     "albany_firebirds_2027": {
       "keys": [
@@ -136446,10 +136457,11 @@
     },
     "arizona bandits": {
       "keys": [
-        "AF1_ARI_2025"
+        "AF1_ARI_2025",
+        "AFL_2024_ARI_2024"
       ],
-      "count": 1,
-      "choices": "Arizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`"
+      "count": 2,
+      "choices": "Arizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`\nArizona Bandits (AFL_2024, 2024) — `!stats AFL_2024_ARI_2024`"
     },
     "arizona bandits 2025": {
       "keys": [
@@ -136460,10 +136472,11 @@
     },
     "arizona_bandits": {
       "keys": [
-        "AF1_ARI_2025"
+        "AF1_ARI_2025",
+        "AFL_2024_ARI_2024"
       ],
-      "count": 1,
-      "choices": "Arizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`"
+      "count": 2,
+      "choices": "Arizona Bandits (AF1, 2025) — `!stats AF1_ARI_2025`\nArizona Bandits (AFL_2024, 2024) — `!stats AFL_2024_ARI_2024`"
     },
     "arizona_bandits_2025": {
       "keys": [
@@ -136684,17 +136697,19 @@
     },
     "bil": {
       "keys": [
-        "AF1_BIL_2025"
+        "AF1_BIL_2025",
+        "AFL_2024_BIL_2024"
       ],
-      "count": 1,
-      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`"
+      "count": 2,
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`\nBillings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`"
     },
     "billings outlaws": {
       "keys": [
-        "AF1_BIL_2025"
+        "AF1_BIL_2025",
+        "AFL_2024_BIL_2024"
       ],
-      "count": 1,
-      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`"
+      "count": 2,
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`\nBillings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`"
     },
     "billings outlaws 2025": {
       "keys": [
@@ -136705,10 +136720,11 @@
     },
     "billings_outlaws": {
       "keys": [
-        "AF1_BIL_2025"
+        "AF1_BIL_2025",
+        "AFL_2024_BIL_2024"
       ],
-      "count": 1,
-      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`"
+      "count": 2,
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`\nBillings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`"
     },
     "billings_outlaws_2025": {
       "keys": [
@@ -137195,17 +137211,19 @@
     },
     "nas": {
       "keys": [
-        "AF1_NAS_2027"
+        "AF1_NAS_2027",
+        "AFL_2024_NAS_2024"
       ],
-      "count": 1,
-      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`"
+      "count": 2,
+      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`\nNashville Kats (AFL_2024, 2024) — `!stats AFL_2024_NAS_2024`"
     },
     "nashville kats": {
       "keys": [
-        "AF1_NAS_2027"
+        "AF1_NAS_2027",
+        "AFL_2024_NAS_2024"
       ],
-      "count": 1,
-      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`"
+      "count": 2,
+      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`\nNashville Kats (AFL_2024, 2024) — `!stats AFL_2024_NAS_2024`"
     },
     "nashville kats 2027": {
       "keys": [
@@ -137216,10 +137234,11 @@
     },
     "nashville_kats": {
       "keys": [
-        "AF1_NAS_2027"
+        "AF1_NAS_2027",
+        "AFL_2024_NAS_2024"
       ],
-      "count": 1,
-      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`"
+      "count": 2,
+      "choices": "Nashville Kats (AF1, 2027) — `!stats AF1_NAS_2027`\nNashville Kats (AFL_2024, 2024) — `!stats AFL_2024_NAS_2024`"
     },
     "nashville_kats_2027": {
       "keys": [
@@ -137496,10 +137515,11 @@
     },
     "orlando predators": {
       "keys": [
-        "AF1_ORL_2025"
+        "AF1_ORL_2025",
+        "AFL_2024_ORL_2024"
       ],
-      "count": 1,
-      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`"
+      "count": 2,
+      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`\nOrlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`"
     },
     "orlando predators 2025": {
       "keys": [
@@ -137510,10 +137530,11 @@
     },
     "orlando_predators": {
       "keys": [
-        "AF1_ORL_2025"
+        "AF1_ORL_2025",
+        "AFL_2024_ORL_2024"
       ],
-      "count": 1,
-      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`"
+      "count": 2,
+      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`\nOrlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`"
     },
     "orlando_predators_2025": {
       "keys": [
@@ -137566,10 +137587,11 @@
     },
     "salina liberty": {
       "keys": [
-        "AF1_SAL_2025"
+        "AF1_SAL_2025",
+        "AFL_2024_SAL_2024"
       ],
-      "count": 1,
-      "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`"
+      "count": 2,
+      "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`\nSalina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`"
     },
     "salina liberty 2025": {
       "keys": [
@@ -137580,10 +137602,11 @@
     },
     "salina_liberty": {
       "keys": [
-        "AF1_SAL_2025"
+        "AF1_SAL_2025",
+        "AFL_2024_SAL_2024"
       ],
-      "count": 1,
-      "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`"
+      "count": 2,
+      "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`\nSalina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`"
     },
     "salina_liberty_2025": {
       "keys": [
@@ -137713,17 +137736,19 @@
     },
     "sks": {
       "keys": [
-        "AF1_SKS_2025"
+        "AF1_SKS_2025",
+        "AFL_2024_SKS_2024"
       ],
-      "count": 1,
-      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+      "count": 2,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`\nSouthwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
     },
     "southwest kansas storm": {
       "keys": [
-        "AF1_SKS_2025"
+        "AF1_SKS_2025",
+        "AFL_2024_SKS_2024"
       ],
-      "count": 1,
-      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+      "count": 2,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`\nSouthwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
     },
     "southwest kansas storm 2025": {
       "keys": [
@@ -137734,10 +137759,11 @@
     },
     "southwest_kansas_storm": {
       "keys": [
-        "AF1_SKS_2025"
+        "AF1_SKS_2025",
+        "AFL_2024_SKS_2024"
       ],
-      "count": 1,
-      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+      "count": 2,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`\nSouthwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
     },
     "southwest_kansas_storm_2025": {
       "keys": [
@@ -137748,17 +137774,19 @@
     },
     "sw kansas storm": {
       "keys": [
-        "AF1_SKS_2025"
+        "AF1_SKS_2025",
+        "AFL_2024_SKS_2024"
       ],
-      "count": 1,
-      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+      "count": 2,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`\nSouthwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
     },
     "sw_kansas_storm": {
       "keys": [
-        "AF1_SKS_2025"
+        "AF1_SKS_2025",
+        "AFL_2024_SKS_2024"
       ],
-      "count": 1,
-      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
+      "count": 2,
+      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`\nSouthwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
     },
     "af1 sto": {
       "keys": [
@@ -137874,10 +137902,11 @@
     },
     "washington wolfpack": {
       "keys": [
-        "AF1_WAS_2027"
+        "AF1_WAS_2027",
+        "AFL_2024_WAS_2024"
       ],
-      "count": 1,
-      "choices": "Washington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`"
+      "count": 2,
+      "choices": "Washington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`\nWashington Wolfpack (AFL_2024, 2024) — `!stats AFL_2024_WAS_2024`"
     },
     "washington wolfpack 2027": {
       "keys": [
@@ -137888,10 +137917,11 @@
     },
     "washington_wolfpack": {
       "keys": [
-        "AF1_WAS_2027"
+        "AF1_WAS_2027",
+        "AFL_2024_WAS_2024"
       ],
-      "count": 1,
-      "choices": "Washington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`"
+      "count": 2,
+      "choices": "Washington Wolfpack (AF1, 2027) — `!stats AF1_WAS_2027`\nWashington Wolfpack (AFL_2024, 2024) — `!stats AFL_2024_WAS_2024`"
     },
     "washington_wolfpack_2027": {
       "keys": [
@@ -137944,17 +137974,19 @@
     },
     "wic": {
       "keys": [
-        "AF1_WIC_2025"
+        "AF1_WIC_2025",
+        "AFL_2024_WIC_2024"
       ],
-      "count": 1,
-      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`"
+      "count": 2,
+      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`\nWichita Regulators (AFL_2024, 2024) — `!stats AFL_2024_WIC_2024`"
     },
     "wichita regulators": {
       "keys": [
-        "AF1_WIC_2025"
+        "AF1_WIC_2025",
+        "AFL_2024_WIC_2024"
       ],
-      "count": 1,
-      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`"
+      "count": 2,
+      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`\nWichita Regulators (AFL_2024, 2024) — `!stats AFL_2024_WIC_2024`"
     },
     "wichita regulators 2025": {
       "keys": [
@@ -137965,10 +137997,11 @@
     },
     "wichita_regulators": {
       "keys": [
-        "AF1_WIC_2025"
+        "AF1_WIC_2025",
+        "AFL_2024_WIC_2024"
       ],
-      "count": 1,
-      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`"
+      "count": 2,
+      "choices": "Wichita Regulators (AF1, 2025) — `!stats AF1_WIC_2025`\nWichita Regulators (AFL_2024, 2024) — `!stats AFL_2024_WIC_2024`"
     },
     "wichita_regulators_2025": {
       "keys": [
@@ -138081,6 +138114,1497 @@
       ],
       "count": 1,
       "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
+    },
+    "afl 2024 alb": {
+      "keys": [
+        "AFL_2024_ALB_2024"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`"
+    },
+    "afl 2024 alb 2024": {
+      "keys": [
+        "AFL_2024_ALB_2024"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`"
+    },
+    "afl 2024 albany firebirds": {
+      "keys": [
+        "AFL_2024_ALB_2024"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`"
+    },
+    "afl_2024 alb": {
+      "keys": [
+        "AFL_2024_ALB_2024"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`"
+    },
+    "afl_2024 albany firebirds": {
+      "keys": [
+        "AFL_2024_ALB_2024"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`"
+    },
+    "afl_2024_alb": {
+      "keys": [
+        "AFL_2024_ALB_2024"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`"
+    },
+    "afl_2024_alb_2024": {
+      "keys": [
+        "AFL_2024_ALB_2024"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`"
+    },
+    "afl_2024_albany_firebirds": {
+      "keys": [
+        "AFL_2024_ALB_2024"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`"
+    },
+    "albany firebirds 2024": {
+      "keys": [
+        "AFL_2024_ALB_2024"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`"
+    },
+    "albany_firebirds_2024": {
+      "keys": [
+        "AFL_2024_ALB_2024"
+      ],
+      "count": 1,
+      "choices": "Albany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`"
+    },
+    "afl 2024 ari": {
+      "keys": [
+        "AFL_2024_ARI_2024"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AFL_2024, 2024) — `!stats AFL_2024_ARI_2024`"
+    },
+    "afl 2024 ari 2024": {
+      "keys": [
+        "AFL_2024_ARI_2024"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AFL_2024, 2024) — `!stats AFL_2024_ARI_2024`"
+    },
+    "afl 2024 arizona bandits": {
+      "keys": [
+        "AFL_2024_ARI_2024"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AFL_2024, 2024) — `!stats AFL_2024_ARI_2024`"
+    },
+    "afl_2024 ari": {
+      "keys": [
+        "AFL_2024_ARI_2024"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AFL_2024, 2024) — `!stats AFL_2024_ARI_2024`"
+    },
+    "afl_2024 arizona bandits": {
+      "keys": [
+        "AFL_2024_ARI_2024"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AFL_2024, 2024) — `!stats AFL_2024_ARI_2024`"
+    },
+    "afl_2024_ari": {
+      "keys": [
+        "AFL_2024_ARI_2024"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AFL_2024, 2024) — `!stats AFL_2024_ARI_2024`"
+    },
+    "afl_2024_ari_2024": {
+      "keys": [
+        "AFL_2024_ARI_2024"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AFL_2024, 2024) — `!stats AFL_2024_ARI_2024`"
+    },
+    "afl_2024_arizona_bandits": {
+      "keys": [
+        "AFL_2024_ARI_2024"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AFL_2024, 2024) — `!stats AFL_2024_ARI_2024`"
+    },
+    "arizona bandits 2024": {
+      "keys": [
+        "AFL_2024_ARI_2024"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AFL_2024, 2024) — `!stats AFL_2024_ARI_2024`"
+    },
+    "arizona_bandits_2024": {
+      "keys": [
+        "AFL_2024_ARI_2024"
+      ],
+      "count": 1,
+      "choices": "Arizona Bandits (AFL_2024, 2024) — `!stats AFL_2024_ARI_2024`"
+    },
+    "afl 2024 bil": {
+      "keys": [
+        "AFL_2024_BIL_2024"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`"
+    },
+    "afl 2024 bil 2024": {
+      "keys": [
+        "AFL_2024_BIL_2024"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`"
+    },
+    "afl 2024 billings outlaws": {
+      "keys": [
+        "AFL_2024_BIL_2024"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`"
+    },
+    "afl_2024 bil": {
+      "keys": [
+        "AFL_2024_BIL_2024"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`"
+    },
+    "afl_2024 billings outlaws": {
+      "keys": [
+        "AFL_2024_BIL_2024"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`"
+    },
+    "afl_2024_bil": {
+      "keys": [
+        "AFL_2024_BIL_2024"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`"
+    },
+    "afl_2024_bil_2024": {
+      "keys": [
+        "AFL_2024_BIL_2024"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`"
+    },
+    "afl_2024_billings_outlaws": {
+      "keys": [
+        "AFL_2024_BIL_2024"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`"
+    },
+    "billings outlaws 2024": {
+      "keys": [
+        "AFL_2024_BIL_2024"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`"
+    },
+    "billings_outlaws_2024": {
+      "keys": [
+        "AFL_2024_BIL_2024"
+      ],
+      "count": 1,
+      "choices": "Billings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`"
+    },
+    "afl 2024 chi": {
+      "keys": [
+        "AFL_2024_CHI_2024"
+      ],
+      "count": 1,
+      "choices": "Chicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`"
+    },
+    "afl 2024 chi 2024": {
+      "keys": [
+        "AFL_2024_CHI_2024"
+      ],
+      "count": 1,
+      "choices": "Chicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`"
+    },
+    "afl 2024 chicago rush": {
+      "keys": [
+        "AFL_2024_CHI_2024"
+      ],
+      "count": 1,
+      "choices": "Chicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`"
+    },
+    "afl_2024 chi": {
+      "keys": [
+        "AFL_2024_CHI_2024"
+      ],
+      "count": 1,
+      "choices": "Chicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`"
+    },
+    "afl_2024 chicago rush": {
+      "keys": [
+        "AFL_2024_CHI_2024"
+      ],
+      "count": 1,
+      "choices": "Chicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`"
+    },
+    "afl_2024_chi": {
+      "keys": [
+        "AFL_2024_CHI_2024"
+      ],
+      "count": 1,
+      "choices": "Chicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`"
+    },
+    "afl_2024_chi_2024": {
+      "keys": [
+        "AFL_2024_CHI_2024"
+      ],
+      "count": 1,
+      "choices": "Chicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`"
+    },
+    "afl_2024_chicago_rush": {
+      "keys": [
+        "AFL_2024_CHI_2024"
+      ],
+      "count": 1,
+      "choices": "Chicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`"
+    },
+    "chicago rush": {
+      "keys": [
+        "AFL_2024_CHI_2024"
+      ],
+      "count": 1,
+      "choices": "Chicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`"
+    },
+    "chicago rush 2024": {
+      "keys": [
+        "AFL_2024_CHI_2024"
+      ],
+      "count": 1,
+      "choices": "Chicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`"
+    },
+    "chicago rush classic strength": {
+      "keys": [
+        "AFL_2024_CHI_2024"
+      ],
+      "count": 1,
+      "choices": "Chicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`"
+    },
+    "chicago_rush": {
+      "keys": [
+        "AFL_2024_CHI_2024"
+      ],
+      "count": 1,
+      "choices": "Chicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`"
+    },
+    "chicago_rush_2024": {
+      "keys": [
+        "AFL_2024_CHI_2024"
+      ],
+      "count": 1,
+      "choices": "Chicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`"
+    },
+    "chicago_rush_classic_strength": {
+      "keys": [
+        "AFL_2024_CHI_2024"
+      ],
+      "count": 1,
+      "choices": "Chicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`"
+    },
+    "afl 2024 geo": {
+      "keys": [
+        "AFL_2024_GEO_2024"
+      ],
+      "count": 1,
+      "choices": "Georgia Force (AFL_2024, 2024) — `!stats AFL_2024_GEO_2024`"
+    },
+    "afl 2024 geo 2024": {
+      "keys": [
+        "AFL_2024_GEO_2024"
+      ],
+      "count": 1,
+      "choices": "Georgia Force (AFL_2024, 2024) — `!stats AFL_2024_GEO_2024`"
+    },
+    "afl 2024 georgia force": {
+      "keys": [
+        "AFL_2024_GEO_2024"
+      ],
+      "count": 1,
+      "choices": "Georgia Force (AFL_2024, 2024) — `!stats AFL_2024_GEO_2024`"
+    },
+    "afl_2024 geo": {
+      "keys": [
+        "AFL_2024_GEO_2024"
+      ],
+      "count": 1,
+      "choices": "Georgia Force (AFL_2024, 2024) — `!stats AFL_2024_GEO_2024`"
+    },
+    "afl_2024 georgia force": {
+      "keys": [
+        "AFL_2024_GEO_2024"
+      ],
+      "count": 1,
+      "choices": "Georgia Force (AFL_2024, 2024) — `!stats AFL_2024_GEO_2024`"
+    },
+    "afl_2024_geo": {
+      "keys": [
+        "AFL_2024_GEO_2024"
+      ],
+      "count": 1,
+      "choices": "Georgia Force (AFL_2024, 2024) — `!stats AFL_2024_GEO_2024`"
+    },
+    "afl_2024_geo_2024": {
+      "keys": [
+        "AFL_2024_GEO_2024"
+      ],
+      "count": 1,
+      "choices": "Georgia Force (AFL_2024, 2024) — `!stats AFL_2024_GEO_2024`"
+    },
+    "afl_2024_georgia_force": {
+      "keys": [
+        "AFL_2024_GEO_2024"
+      ],
+      "count": 1,
+      "choices": "Georgia Force (AFL_2024, 2024) — `!stats AFL_2024_GEO_2024`"
+    },
+    "georgia force": {
+      "keys": [
+        "AFL_2024_GEO_2024"
+      ],
+      "count": 1,
+      "choices": "Georgia Force (AFL_2024, 2024) — `!stats AFL_2024_GEO_2024`"
+    },
+    "georgia force 2024": {
+      "keys": [
+        "AFL_2024_GEO_2024"
+      ],
+      "count": 1,
+      "choices": "Georgia Force (AFL_2024, 2024) — `!stats AFL_2024_GEO_2024`"
+    },
+    "georgia_force": {
+      "keys": [
+        "AFL_2024_GEO_2024"
+      ],
+      "count": 1,
+      "choices": "Georgia Force (AFL_2024, 2024) — `!stats AFL_2024_GEO_2024`"
+    },
+    "georgia_force_2024": {
+      "keys": [
+        "AFL_2024_GEO_2024"
+      ],
+      "count": 1,
+      "choices": "Georgia Force (AFL_2024, 2024) — `!stats AFL_2024_GEO_2024`"
+    },
+    "afl 2024 iow": {
+      "keys": [
+        "AFL_2024_IOW_2024"
+      ],
+      "count": 1,
+      "choices": "Iowa Rampage (AFL_2024, 2024) — `!stats AFL_2024_IOW_2024`"
+    },
+    "afl 2024 iow 2024": {
+      "keys": [
+        "AFL_2024_IOW_2024"
+      ],
+      "count": 1,
+      "choices": "Iowa Rampage (AFL_2024, 2024) — `!stats AFL_2024_IOW_2024`"
+    },
+    "afl 2024 iowa rampage": {
+      "keys": [
+        "AFL_2024_IOW_2024"
+      ],
+      "count": 1,
+      "choices": "Iowa Rampage (AFL_2024, 2024) — `!stats AFL_2024_IOW_2024`"
+    },
+    "afl_2024 iow": {
+      "keys": [
+        "AFL_2024_IOW_2024"
+      ],
+      "count": 1,
+      "choices": "Iowa Rampage (AFL_2024, 2024) — `!stats AFL_2024_IOW_2024`"
+    },
+    "afl_2024 iowa rampage": {
+      "keys": [
+        "AFL_2024_IOW_2024"
+      ],
+      "count": 1,
+      "choices": "Iowa Rampage (AFL_2024, 2024) — `!stats AFL_2024_IOW_2024`"
+    },
+    "afl_2024_iow": {
+      "keys": [
+        "AFL_2024_IOW_2024"
+      ],
+      "count": 1,
+      "choices": "Iowa Rampage (AFL_2024, 2024) — `!stats AFL_2024_IOW_2024`"
+    },
+    "afl_2024_iow_2024": {
+      "keys": [
+        "AFL_2024_IOW_2024"
+      ],
+      "count": 1,
+      "choices": "Iowa Rampage (AFL_2024, 2024) — `!stats AFL_2024_IOW_2024`"
+    },
+    "afl_2024_iowa_rampage": {
+      "keys": [
+        "AFL_2024_IOW_2024"
+      ],
+      "count": 1,
+      "choices": "Iowa Rampage (AFL_2024, 2024) — `!stats AFL_2024_IOW_2024`"
+    },
+    "iow": {
+      "keys": [
+        "AFL_2024_IOW_2024"
+      ],
+      "count": 1,
+      "choices": "Iowa Rampage (AFL_2024, 2024) — `!stats AFL_2024_IOW_2024`"
+    },
+    "iowa rampage": {
+      "keys": [
+        "AFL_2024_IOW_2024"
+      ],
+      "count": 1,
+      "choices": "Iowa Rampage (AFL_2024, 2024) — `!stats AFL_2024_IOW_2024`"
+    },
+    "iowa rampage 2024": {
+      "keys": [
+        "AFL_2024_IOW_2024"
+      ],
+      "count": 1,
+      "choices": "Iowa Rampage (AFL_2024, 2024) — `!stats AFL_2024_IOW_2024`"
+    },
+    "iowa_rampage": {
+      "keys": [
+        "AFL_2024_IOW_2024"
+      ],
+      "count": 1,
+      "choices": "Iowa Rampage (AFL_2024, 2024) — `!stats AFL_2024_IOW_2024`"
+    },
+    "iowa_rampage_2024": {
+      "keys": [
+        "AFL_2024_IOW_2024"
+      ],
+      "count": 1,
+      "choices": "Iowa Rampage (AFL_2024, 2024) — `!stats AFL_2024_IOW_2024`"
+    },
+    "afl 2024 lou": {
+      "keys": [
+        "AFL_2024_LOU_2024"
+      ],
+      "count": 1,
+      "choices": "Louisiana VooDoo (AFL_2024, 2024) — `!stats AFL_2024_LOU_2024`"
+    },
+    "afl 2024 lou 2024": {
+      "keys": [
+        "AFL_2024_LOU_2024"
+      ],
+      "count": 1,
+      "choices": "Louisiana VooDoo (AFL_2024, 2024) — `!stats AFL_2024_LOU_2024`"
+    },
+    "afl 2024 louisiana voodoo": {
+      "keys": [
+        "AFL_2024_LOU_2024"
+      ],
+      "count": 1,
+      "choices": "Louisiana VooDoo (AFL_2024, 2024) — `!stats AFL_2024_LOU_2024`"
+    },
+    "afl_2024 lou": {
+      "keys": [
+        "AFL_2024_LOU_2024"
+      ],
+      "count": 1,
+      "choices": "Louisiana VooDoo (AFL_2024, 2024) — `!stats AFL_2024_LOU_2024`"
+    },
+    "afl_2024 louisiana voodoo": {
+      "keys": [
+        "AFL_2024_LOU_2024"
+      ],
+      "count": 1,
+      "choices": "Louisiana VooDoo (AFL_2024, 2024) — `!stats AFL_2024_LOU_2024`"
+    },
+    "afl_2024_lou": {
+      "keys": [
+        "AFL_2024_LOU_2024"
+      ],
+      "count": 1,
+      "choices": "Louisiana VooDoo (AFL_2024, 2024) — `!stats AFL_2024_LOU_2024`"
+    },
+    "afl_2024_lou_2024": {
+      "keys": [
+        "AFL_2024_LOU_2024"
+      ],
+      "count": 1,
+      "choices": "Louisiana VooDoo (AFL_2024, 2024) — `!stats AFL_2024_LOU_2024`"
+    },
+    "afl_2024_louisiana_voodoo": {
+      "keys": [
+        "AFL_2024_LOU_2024"
+      ],
+      "count": 1,
+      "choices": "Louisiana VooDoo (AFL_2024, 2024) — `!stats AFL_2024_LOU_2024`"
+    },
+    "louisiana voodoo": {
+      "keys": [
+        "AFL_2024_LOU_2024"
+      ],
+      "count": 1,
+      "choices": "Louisiana VooDoo (AFL_2024, 2024) — `!stats AFL_2024_LOU_2024`"
+    },
+    "louisiana voodoo 2024": {
+      "keys": [
+        "AFL_2024_LOU_2024"
+      ],
+      "count": 1,
+      "choices": "Louisiana VooDoo (AFL_2024, 2024) — `!stats AFL_2024_LOU_2024`"
+    },
+    "louisiana_voodoo": {
+      "keys": [
+        "AFL_2024_LOU_2024"
+      ],
+      "count": 1,
+      "choices": "Louisiana VooDoo (AFL_2024, 2024) — `!stats AFL_2024_LOU_2024`"
+    },
+    "louisiana_voodoo_2024": {
+      "keys": [
+        "AFL_2024_LOU_2024"
+      ],
+      "count": 1,
+      "choices": "Louisiana VooDoo (AFL_2024, 2024) — `!stats AFL_2024_LOU_2024`"
+    },
+    "afl 2024 minnesota myth": {
+      "keys": [
+        "AFL_2024_MNM_2024"
+      ],
+      "count": 1,
+      "choices": "Minnesota Myth (AFL_2024, 2024) — `!stats AFL_2024_MNM_2024`"
+    },
+    "afl 2024 mnm": {
+      "keys": [
+        "AFL_2024_MNM_2024"
+      ],
+      "count": 1,
+      "choices": "Minnesota Myth (AFL_2024, 2024) — `!stats AFL_2024_MNM_2024`"
+    },
+    "afl 2024 mnm 2024": {
+      "keys": [
+        "AFL_2024_MNM_2024"
+      ],
+      "count": 1,
+      "choices": "Minnesota Myth (AFL_2024, 2024) — `!stats AFL_2024_MNM_2024`"
+    },
+    "afl_2024 minnesota myth": {
+      "keys": [
+        "AFL_2024_MNM_2024"
+      ],
+      "count": 1,
+      "choices": "Minnesota Myth (AFL_2024, 2024) — `!stats AFL_2024_MNM_2024`"
+    },
+    "afl_2024 mnm": {
+      "keys": [
+        "AFL_2024_MNM_2024"
+      ],
+      "count": 1,
+      "choices": "Minnesota Myth (AFL_2024, 2024) — `!stats AFL_2024_MNM_2024`"
+    },
+    "afl_2024_minnesota_myth": {
+      "keys": [
+        "AFL_2024_MNM_2024"
+      ],
+      "count": 1,
+      "choices": "Minnesota Myth (AFL_2024, 2024) — `!stats AFL_2024_MNM_2024`"
+    },
+    "afl_2024_mnm": {
+      "keys": [
+        "AFL_2024_MNM_2024"
+      ],
+      "count": 1,
+      "choices": "Minnesota Myth (AFL_2024, 2024) — `!stats AFL_2024_MNM_2024`"
+    },
+    "afl_2024_mnm_2024": {
+      "keys": [
+        "AFL_2024_MNM_2024"
+      ],
+      "count": 1,
+      "choices": "Minnesota Myth (AFL_2024, 2024) — `!stats AFL_2024_MNM_2024`"
+    },
+    "minnesota myth": {
+      "keys": [
+        "AFL_2024_MNM_2024"
+      ],
+      "count": 1,
+      "choices": "Minnesota Myth (AFL_2024, 2024) — `!stats AFL_2024_MNM_2024`"
+    },
+    "minnesota myth 2024": {
+      "keys": [
+        "AFL_2024_MNM_2024"
+      ],
+      "count": 1,
+      "choices": "Minnesota Myth (AFL_2024, 2024) — `!stats AFL_2024_MNM_2024`"
+    },
+    "minnesota_myth": {
+      "keys": [
+        "AFL_2024_MNM_2024"
+      ],
+      "count": 1,
+      "choices": "Minnesota Myth (AFL_2024, 2024) — `!stats AFL_2024_MNM_2024`"
+    },
+    "minnesota_myth_2024": {
+      "keys": [
+        "AFL_2024_MNM_2024"
+      ],
+      "count": 1,
+      "choices": "Minnesota Myth (AFL_2024, 2024) — `!stats AFL_2024_MNM_2024`"
+    },
+    "mnm": {
+      "keys": [
+        "AFL_2024_MNM_2024"
+      ],
+      "count": 1,
+      "choices": "Minnesota Myth (AFL_2024, 2024) — `!stats AFL_2024_MNM_2024`"
+    },
+    "afl 2024 nas": {
+      "keys": [
+        "AFL_2024_NAS_2024"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AFL_2024, 2024) — `!stats AFL_2024_NAS_2024`"
+    },
+    "afl 2024 nas 2024": {
+      "keys": [
+        "AFL_2024_NAS_2024"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AFL_2024, 2024) — `!stats AFL_2024_NAS_2024`"
+    },
+    "afl 2024 nashville kats": {
+      "keys": [
+        "AFL_2024_NAS_2024"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AFL_2024, 2024) — `!stats AFL_2024_NAS_2024`"
+    },
+    "afl_2024 nas": {
+      "keys": [
+        "AFL_2024_NAS_2024"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AFL_2024, 2024) — `!stats AFL_2024_NAS_2024`"
+    },
+    "afl_2024 nashville kats": {
+      "keys": [
+        "AFL_2024_NAS_2024"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AFL_2024, 2024) — `!stats AFL_2024_NAS_2024`"
+    },
+    "afl_2024_nas": {
+      "keys": [
+        "AFL_2024_NAS_2024"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AFL_2024, 2024) — `!stats AFL_2024_NAS_2024`"
+    },
+    "afl_2024_nas_2024": {
+      "keys": [
+        "AFL_2024_NAS_2024"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AFL_2024, 2024) — `!stats AFL_2024_NAS_2024`"
+    },
+    "afl_2024_nashville_kats": {
+      "keys": [
+        "AFL_2024_NAS_2024"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AFL_2024, 2024) — `!stats AFL_2024_NAS_2024`"
+    },
+    "nashville kats 2024": {
+      "keys": [
+        "AFL_2024_NAS_2024"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AFL_2024, 2024) — `!stats AFL_2024_NAS_2024`"
+    },
+    "nashville_kats_2024": {
+      "keys": [
+        "AFL_2024_NAS_2024"
+      ],
+      "count": 1,
+      "choices": "Nashville Kats (AFL_2024, 2024) — `!stats AFL_2024_NAS_2024`"
+    },
+    "afl 2024 orb": {
+      "keys": [
+        "AFL_2024_ORB_2024"
+      ],
+      "count": 1,
+      "choices": "Oregon Blackbears (AFL_2024, 2024) — `!stats AFL_2024_ORB_2024`"
+    },
+    "afl 2024 orb 2024": {
+      "keys": [
+        "AFL_2024_ORB_2024"
+      ],
+      "count": 1,
+      "choices": "Oregon Blackbears (AFL_2024, 2024) — `!stats AFL_2024_ORB_2024`"
+    },
+    "afl 2024 oregon blackbears": {
+      "keys": [
+        "AFL_2024_ORB_2024"
+      ],
+      "count": 1,
+      "choices": "Oregon Blackbears (AFL_2024, 2024) — `!stats AFL_2024_ORB_2024`"
+    },
+    "afl_2024 orb": {
+      "keys": [
+        "AFL_2024_ORB_2024"
+      ],
+      "count": 1,
+      "choices": "Oregon Blackbears (AFL_2024, 2024) — `!stats AFL_2024_ORB_2024`"
+    },
+    "afl_2024 oregon blackbears": {
+      "keys": [
+        "AFL_2024_ORB_2024"
+      ],
+      "count": 1,
+      "choices": "Oregon Blackbears (AFL_2024, 2024) — `!stats AFL_2024_ORB_2024`"
+    },
+    "afl_2024_orb": {
+      "keys": [
+        "AFL_2024_ORB_2024"
+      ],
+      "count": 1,
+      "choices": "Oregon Blackbears (AFL_2024, 2024) — `!stats AFL_2024_ORB_2024`"
+    },
+    "afl_2024_orb_2024": {
+      "keys": [
+        "AFL_2024_ORB_2024"
+      ],
+      "count": 1,
+      "choices": "Oregon Blackbears (AFL_2024, 2024) — `!stats AFL_2024_ORB_2024`"
+    },
+    "afl_2024_oregon_blackbears": {
+      "keys": [
+        "AFL_2024_ORB_2024"
+      ],
+      "count": 1,
+      "choices": "Oregon Blackbears (AFL_2024, 2024) — `!stats AFL_2024_ORB_2024`"
+    },
+    "orb": {
+      "keys": [
+        "AFL_2024_ORB_2024"
+      ],
+      "count": 1,
+      "choices": "Oregon Blackbears (AFL_2024, 2024) — `!stats AFL_2024_ORB_2024`"
+    },
+    "oregon black bears": {
+      "keys": [
+        "AFL_2024_ORB_2024"
+      ],
+      "count": 1,
+      "choices": "Oregon Blackbears (AFL_2024, 2024) — `!stats AFL_2024_ORB_2024`"
+    },
+    "oregon blackbears": {
+      "keys": [
+        "AFL_2024_ORB_2024"
+      ],
+      "count": 1,
+      "choices": "Oregon Blackbears (AFL_2024, 2024) — `!stats AFL_2024_ORB_2024`"
+    },
+    "oregon blackbears 2024": {
+      "keys": [
+        "AFL_2024_ORB_2024"
+      ],
+      "count": 1,
+      "choices": "Oregon Blackbears (AFL_2024, 2024) — `!stats AFL_2024_ORB_2024`"
+    },
+    "oregon_black_bears": {
+      "keys": [
+        "AFL_2024_ORB_2024"
+      ],
+      "count": 1,
+      "choices": "Oregon Blackbears (AFL_2024, 2024) — `!stats AFL_2024_ORB_2024`"
+    },
+    "oregon_blackbears": {
+      "keys": [
+        "AFL_2024_ORB_2024"
+      ],
+      "count": 1,
+      "choices": "Oregon Blackbears (AFL_2024, 2024) — `!stats AFL_2024_ORB_2024`"
+    },
+    "oregon_blackbears_2024": {
+      "keys": [
+        "AFL_2024_ORB_2024"
+      ],
+      "count": 1,
+      "choices": "Oregon Blackbears (AFL_2024, 2024) — `!stats AFL_2024_ORB_2024`"
+    },
+    "afl 2024 orl": {
+      "keys": [
+        "AFL_2024_ORL_2024"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`"
+    },
+    "afl 2024 orl 2024": {
+      "keys": [
+        "AFL_2024_ORL_2024"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`"
+    },
+    "afl 2024 orlando predators": {
+      "keys": [
+        "AFL_2024_ORL_2024"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`"
+    },
+    "afl_2024 orl": {
+      "keys": [
+        "AFL_2024_ORL_2024"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`"
+    },
+    "afl_2024 orlando predators": {
+      "keys": [
+        "AFL_2024_ORL_2024"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`"
+    },
+    "afl_2024_orl": {
+      "keys": [
+        "AFL_2024_ORL_2024"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`"
+    },
+    "afl_2024_orl_2024": {
+      "keys": [
+        "AFL_2024_ORL_2024"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`"
+    },
+    "afl_2024_orlando_predators": {
+      "keys": [
+        "AFL_2024_ORL_2024"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`"
+    },
+    "orlando predators 2024": {
+      "keys": [
+        "AFL_2024_ORL_2024"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`"
+    },
+    "orlando_predators_2024": {
+      "keys": [
+        "AFL_2024_ORL_2024"
+      ],
+      "count": 1,
+      "choices": "Orlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`"
+    },
+    "2024 philadelphia soul": {
+      "keys": [
+        "AFL_2024_PHI_2024"
+      ],
+      "count": 1,
+      "choices": "Philadelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
+    },
+    "2024_philadelphia_soul": {
+      "keys": [
+        "AFL_2024_PHI_2024"
+      ],
+      "count": 1,
+      "choices": "Philadelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
+    },
+    "afl 2024 phi": {
+      "keys": [
+        "AFL_2024_PHI_2024"
+      ],
+      "count": 1,
+      "choices": "Philadelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
+    },
+    "afl 2024 phi 2024": {
+      "keys": [
+        "AFL_2024_PHI_2024"
+      ],
+      "count": 1,
+      "choices": "Philadelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
+    },
+    "afl 2024 philadelphia soul": {
+      "keys": [
+        "AFL_2024_PHI_2024"
+      ],
+      "count": 1,
+      "choices": "Philadelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
+    },
+    "afl_2024 phi": {
+      "keys": [
+        "AFL_2024_PHI_2024"
+      ],
+      "count": 1,
+      "choices": "Philadelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
+    },
+    "afl_2024 philadelphia soul": {
+      "keys": [
+        "AFL_2024_PHI_2024"
+      ],
+      "count": 1,
+      "choices": "Philadelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
+    },
+    "afl_2024_phi": {
+      "keys": [
+        "AFL_2024_PHI_2024"
+      ],
+      "count": 1,
+      "choices": "Philadelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
+    },
+    "afl_2024_phi_2024": {
+      "keys": [
+        "AFL_2024_PHI_2024"
+      ],
+      "count": 1,
+      "choices": "Philadelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
+    },
+    "afl_2024_philadelphia_soul": {
+      "keys": [
+        "AFL_2024_PHI_2024"
+      ],
+      "count": 1,
+      "choices": "Philadelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
+    },
+    "philadelphia soul": {
+      "keys": [
+        "AFL_2024_PHI_2024"
+      ],
+      "count": 1,
+      "choices": "Philadelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
+    },
+    "philadelphia soul 2024": {
+      "keys": [
+        "AFL_2024_PHI_2024"
+      ],
+      "count": 1,
+      "choices": "Philadelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
+    },
+    "philadelphia soul replacement roster": {
+      "keys": [
+        "AFL_2024_PHI_2024"
+      ],
+      "count": 1,
+      "choices": "Philadelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
+    },
+    "philadelphia_soul": {
+      "keys": [
+        "AFL_2024_PHI_2024"
+      ],
+      "count": 1,
+      "choices": "Philadelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
+    },
+    "philadelphia_soul_2024": {
+      "keys": [
+        "AFL_2024_PHI_2024"
+      ],
+      "count": 1,
+      "choices": "Philadelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
+    },
+    "philadelphia_soul_replacement_roster": {
+      "keys": [
+        "AFL_2024_PHI_2024"
+      ],
+      "count": 1,
+      "choices": "Philadelphia Soul (AFL_2024, 2024) — `!stats AFL_2024_PHI_2024`"
+    },
+    "afl 2024 rapid city marshals": {
+      "keys": [
+        "AFL_2024_RCM_2024"
+      ],
+      "count": 1,
+      "choices": "Rapid City Marshals (AFL_2024, 2024) — `!stats AFL_2024_RCM_2024`"
+    },
+    "afl 2024 rcm": {
+      "keys": [
+        "AFL_2024_RCM_2024"
+      ],
+      "count": 1,
+      "choices": "Rapid City Marshals (AFL_2024, 2024) — `!stats AFL_2024_RCM_2024`"
+    },
+    "afl 2024 rcm 2024": {
+      "keys": [
+        "AFL_2024_RCM_2024"
+      ],
+      "count": 1,
+      "choices": "Rapid City Marshals (AFL_2024, 2024) — `!stats AFL_2024_RCM_2024`"
+    },
+    "afl_2024 rapid city marshals": {
+      "keys": [
+        "AFL_2024_RCM_2024"
+      ],
+      "count": 1,
+      "choices": "Rapid City Marshals (AFL_2024, 2024) — `!stats AFL_2024_RCM_2024`"
+    },
+    "afl_2024 rcm": {
+      "keys": [
+        "AFL_2024_RCM_2024"
+      ],
+      "count": 1,
+      "choices": "Rapid City Marshals (AFL_2024, 2024) — `!stats AFL_2024_RCM_2024`"
+    },
+    "afl_2024_rapid_city_marshals": {
+      "keys": [
+        "AFL_2024_RCM_2024"
+      ],
+      "count": 1,
+      "choices": "Rapid City Marshals (AFL_2024, 2024) — `!stats AFL_2024_RCM_2024`"
+    },
+    "afl_2024_rcm": {
+      "keys": [
+        "AFL_2024_RCM_2024"
+      ],
+      "count": 1,
+      "choices": "Rapid City Marshals (AFL_2024, 2024) — `!stats AFL_2024_RCM_2024`"
+    },
+    "afl_2024_rcm_2024": {
+      "keys": [
+        "AFL_2024_RCM_2024"
+      ],
+      "count": 1,
+      "choices": "Rapid City Marshals (AFL_2024, 2024) — `!stats AFL_2024_RCM_2024`"
+    },
+    "rapid city marshals": {
+      "keys": [
+        "AFL_2024_RCM_2024"
+      ],
+      "count": 1,
+      "choices": "Rapid City Marshals (AFL_2024, 2024) — `!stats AFL_2024_RCM_2024`"
+    },
+    "rapid city marshals 2024": {
+      "keys": [
+        "AFL_2024_RCM_2024"
+      ],
+      "count": 1,
+      "choices": "Rapid City Marshals (AFL_2024, 2024) — `!stats AFL_2024_RCM_2024`"
+    },
+    "rapid_city_marshals": {
+      "keys": [
+        "AFL_2024_RCM_2024"
+      ],
+      "count": 1,
+      "choices": "Rapid City Marshals (AFL_2024, 2024) — `!stats AFL_2024_RCM_2024`"
+    },
+    "rapid_city_marshals_2024": {
+      "keys": [
+        "AFL_2024_RCM_2024"
+      ],
+      "count": 1,
+      "choices": "Rapid City Marshals (AFL_2024, 2024) — `!stats AFL_2024_RCM_2024`"
+    },
+    "rcm": {
+      "keys": [
+        "AFL_2024_RCM_2024"
+      ],
+      "count": 1,
+      "choices": "Rapid City Marshals (AFL_2024, 2024) — `!stats AFL_2024_RCM_2024`"
+    },
+    "afl 2024 sal": {
+      "keys": [
+        "AFL_2024_SAL_2024"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`"
+    },
+    "afl 2024 sal 2024": {
+      "keys": [
+        "AFL_2024_SAL_2024"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`"
+    },
+    "afl 2024 salina liberty": {
+      "keys": [
+        "AFL_2024_SAL_2024"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`"
+    },
+    "afl_2024 sal": {
+      "keys": [
+        "AFL_2024_SAL_2024"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`"
+    },
+    "afl_2024 salina liberty": {
+      "keys": [
+        "AFL_2024_SAL_2024"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`"
+    },
+    "afl_2024_sal": {
+      "keys": [
+        "AFL_2024_SAL_2024"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`"
+    },
+    "afl_2024_sal_2024": {
+      "keys": [
+        "AFL_2024_SAL_2024"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`"
+    },
+    "afl_2024_salina_liberty": {
+      "keys": [
+        "AFL_2024_SAL_2024"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`"
+    },
+    "salina liberty 2024": {
+      "keys": [
+        "AFL_2024_SAL_2024"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`"
+    },
+    "salina_liberty_2024": {
+      "keys": [
+        "AFL_2024_SAL_2024"
+      ],
+      "count": 1,
+      "choices": "Salina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`"
+    },
+    "afl 2024 sks": {
+      "keys": [
+        "AFL_2024_SKS_2024"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
+    },
+    "afl 2024 sks 2024": {
+      "keys": [
+        "AFL_2024_SKS_2024"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
+    },
+    "afl 2024 southwest kansas storm": {
+      "keys": [
+        "AFL_2024_SKS_2024"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
+    },
+    "afl_2024 sks": {
+      "keys": [
+        "AFL_2024_SKS_2024"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
+    },
+    "afl_2024 southwest kansas storm": {
+      "keys": [
+        "AFL_2024_SKS_2024"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
+    },
+    "afl_2024_sks": {
+      "keys": [
+        "AFL_2024_SKS_2024"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
+    },
+    "afl_2024_sks_2024": {
+      "keys": [
+        "AFL_2024_SKS_2024"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
+    },
+    "afl_2024_southwest_kansas_storm": {
+      "keys": [
+        "AFL_2024_SKS_2024"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
+    },
+    "southwest kansas storm 2024": {
+      "keys": [
+        "AFL_2024_SKS_2024"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
+    },
+    "southwest_kansas_storm_2024": {
+      "keys": [
+        "AFL_2024_SKS_2024"
+      ],
+      "count": 1,
+      "choices": "Southwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
+    },
+    "afl 2024 was": {
+      "keys": [
+        "AFL_2024_WAS_2024"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AFL_2024, 2024) — `!stats AFL_2024_WAS_2024`"
+    },
+    "afl 2024 was 2024": {
+      "keys": [
+        "AFL_2024_WAS_2024"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AFL_2024, 2024) — `!stats AFL_2024_WAS_2024`"
+    },
+    "afl 2024 washington wolfpack": {
+      "keys": [
+        "AFL_2024_WAS_2024"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AFL_2024, 2024) — `!stats AFL_2024_WAS_2024`"
+    },
+    "afl_2024 was": {
+      "keys": [
+        "AFL_2024_WAS_2024"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AFL_2024, 2024) — `!stats AFL_2024_WAS_2024`"
+    },
+    "afl_2024 washington wolfpack": {
+      "keys": [
+        "AFL_2024_WAS_2024"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AFL_2024, 2024) — `!stats AFL_2024_WAS_2024`"
+    },
+    "afl_2024_was": {
+      "keys": [
+        "AFL_2024_WAS_2024"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AFL_2024, 2024) — `!stats AFL_2024_WAS_2024`"
+    },
+    "afl_2024_was_2024": {
+      "keys": [
+        "AFL_2024_WAS_2024"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AFL_2024, 2024) — `!stats AFL_2024_WAS_2024`"
+    },
+    "afl_2024_washington_wolfpack": {
+      "keys": [
+        "AFL_2024_WAS_2024"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AFL_2024, 2024) — `!stats AFL_2024_WAS_2024`"
+    },
+    "washington wolfpack 2024": {
+      "keys": [
+        "AFL_2024_WAS_2024"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AFL_2024, 2024) — `!stats AFL_2024_WAS_2024`"
+    },
+    "washington_wolfpack_2024": {
+      "keys": [
+        "AFL_2024_WAS_2024"
+      ],
+      "count": 1,
+      "choices": "Washington Wolfpack (AFL_2024, 2024) — `!stats AFL_2024_WAS_2024`"
+    },
+    "afl 2024 west texas desert hawks": {
+      "keys": [
+        "AFL_2024_WTX_2024"
+      ],
+      "count": 1,
+      "choices": "West Texas Desert Hawks (AFL_2024, 2024) — `!stats AFL_2024_WTX_2024`"
+    },
+    "afl 2024 wtx": {
+      "keys": [
+        "AFL_2024_WTX_2024"
+      ],
+      "count": 1,
+      "choices": "West Texas Desert Hawks (AFL_2024, 2024) — `!stats AFL_2024_WTX_2024`"
+    },
+    "afl 2024 wtx 2024": {
+      "keys": [
+        "AFL_2024_WTX_2024"
+      ],
+      "count": 1,
+      "choices": "West Texas Desert Hawks (AFL_2024, 2024) — `!stats AFL_2024_WTX_2024`"
+    },
+    "afl_2024 west texas desert hawks": {
+      "keys": [
+        "AFL_2024_WTX_2024"
+      ],
+      "count": 1,
+      "choices": "West Texas Desert Hawks (AFL_2024, 2024) — `!stats AFL_2024_WTX_2024`"
+    },
+    "afl_2024 wtx": {
+      "keys": [
+        "AFL_2024_WTX_2024"
+      ],
+      "count": 1,
+      "choices": "West Texas Desert Hawks (AFL_2024, 2024) — `!stats AFL_2024_WTX_2024`"
+    },
+    "afl_2024_west_texas_desert_hawks": {
+      "keys": [
+        "AFL_2024_WTX_2024"
+      ],
+      "count": 1,
+      "choices": "West Texas Desert Hawks (AFL_2024, 2024) — `!stats AFL_2024_WTX_2024`"
+    },
+    "afl_2024_wtx": {
+      "keys": [
+        "AFL_2024_WTX_2024"
+      ],
+      "count": 1,
+      "choices": "West Texas Desert Hawks (AFL_2024, 2024) — `!stats AFL_2024_WTX_2024`"
+    },
+    "afl_2024_wtx_2024": {
+      "keys": [
+        "AFL_2024_WTX_2024"
+      ],
+      "count": 1,
+      "choices": "West Texas Desert Hawks (AFL_2024, 2024) — `!stats AFL_2024_WTX_2024`"
+    },
+    "west texas desert hawks": {
+      "keys": [
+        "AFL_2024_WTX_2024"
+      ],
+      "count": 1,
+      "choices": "West Texas Desert Hawks (AFL_2024, 2024) — `!stats AFL_2024_WTX_2024`"
+    },
+    "west texas desert hawks 2024": {
+      "keys": [
+        "AFL_2024_WTX_2024"
+      ],
+      "count": 1,
+      "choices": "West Texas Desert Hawks (AFL_2024, 2024) — `!stats AFL_2024_WTX_2024`"
+    },
+    "west texas deserthawks": {
+      "keys": [
+        "AFL_2024_WTX_2024"
+      ],
+      "count": 1,
+      "choices": "West Texas Desert Hawks (AFL_2024, 2024) — `!stats AFL_2024_WTX_2024`"
+    },
+    "west_texas_desert_hawks": {
+      "keys": [
+        "AFL_2024_WTX_2024"
+      ],
+      "count": 1,
+      "choices": "West Texas Desert Hawks (AFL_2024, 2024) — `!stats AFL_2024_WTX_2024`"
+    },
+    "west_texas_desert_hawks_2024": {
+      "keys": [
+        "AFL_2024_WTX_2024"
+      ],
+      "count": 1,
+      "choices": "West Texas Desert Hawks (AFL_2024, 2024) — `!stats AFL_2024_WTX_2024`"
+    },
+    "west_texas_deserthawks": {
+      "keys": [
+        "AFL_2024_WTX_2024"
+      ],
+      "count": 1,
+      "choices": "West Texas Desert Hawks (AFL_2024, 2024) — `!stats AFL_2024_WTX_2024`"
+    },
+    "wtx": {
+      "keys": [
+        "AFL_2024_WTX_2024"
+      ],
+      "count": 1,
+      "choices": "West Texas Desert Hawks (AFL_2024, 2024) — `!stats AFL_2024_WTX_2024`"
+    },
+    "afl 2024 wic": {
+      "keys": [
+        "AFL_2024_WIC_2024"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AFL_2024, 2024) — `!stats AFL_2024_WIC_2024`"
+    },
+    "afl 2024 wic 2024": {
+      "keys": [
+        "AFL_2024_WIC_2024"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AFL_2024, 2024) — `!stats AFL_2024_WIC_2024`"
+    },
+    "afl 2024 wichita regulators": {
+      "keys": [
+        "AFL_2024_WIC_2024"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AFL_2024, 2024) — `!stats AFL_2024_WIC_2024`"
+    },
+    "afl_2024 wic": {
+      "keys": [
+        "AFL_2024_WIC_2024"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AFL_2024, 2024) — `!stats AFL_2024_WIC_2024`"
+    },
+    "afl_2024 wichita regulators": {
+      "keys": [
+        "AFL_2024_WIC_2024"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AFL_2024, 2024) — `!stats AFL_2024_WIC_2024`"
+    },
+    "afl_2024_wic": {
+      "keys": [
+        "AFL_2024_WIC_2024"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AFL_2024, 2024) — `!stats AFL_2024_WIC_2024`"
+    },
+    "afl_2024_wic_2024": {
+      "keys": [
+        "AFL_2024_WIC_2024"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AFL_2024, 2024) — `!stats AFL_2024_WIC_2024`"
+    },
+    "afl_2024_wichita_regulators": {
+      "keys": [
+        "AFL_2024_WIC_2024"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AFL_2024, 2024) — `!stats AFL_2024_WIC_2024`"
+    },
+    "wichita regulators 2024": {
+      "keys": [
+        "AFL_2024_WIC_2024"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AFL_2024, 2024) — `!stats AFL_2024_WIC_2024`"
+    },
+    "wichita_regulators_2024": {
+      "keys": [
+        "AFL_2024_WIC_2024"
+      ],
+      "count": 1,
+      "choices": "Wichita Regulators (AFL_2024, 2024) — `!stats AFL_2024_WIC_2024`"
     }
   },
   "teams": {
@@ -153612,6 +155136,168 @@
       "code": "WBS",
       "file": "teams/north_america/af1.json",
       "position": 22
+    },
+    "AFL_2024_ALB_2024": {
+      "id": "AFL_2024_ALB",
+      "season": 2024,
+      "name": "Albany Firebirds",
+      "league": "AFL_2024",
+      "code": "ALB",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 0
+    },
+    "AFL_2024_ARI_2024": {
+      "id": "AFL_2024_ARI",
+      "season": 2024,
+      "name": "Arizona Bandits",
+      "league": "AFL_2024",
+      "code": "ARI",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 1
+    },
+    "AFL_2024_BIL_2024": {
+      "id": "AFL_2024_BIL",
+      "season": 2024,
+      "name": "Billings Outlaws",
+      "league": "AFL_2024",
+      "code": "BIL",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 2
+    },
+    "AFL_2024_CHI_2024": {
+      "id": "AFL_2024_CHI",
+      "season": 2024,
+      "name": "Chicago Rush",
+      "league": "AFL_2024",
+      "code": "CHI",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 3
+    },
+    "AFL_2024_GEO_2024": {
+      "id": "AFL_2024_GEO",
+      "season": 2024,
+      "name": "Georgia Force",
+      "league": "AFL_2024",
+      "code": "GEO",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 4
+    },
+    "AFL_2024_IOW_2024": {
+      "id": "AFL_2024_IOW",
+      "season": 2024,
+      "name": "Iowa Rampage",
+      "league": "AFL_2024",
+      "code": "IOW",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 5
+    },
+    "AFL_2024_LOU_2024": {
+      "id": "AFL_2024_LOU",
+      "season": 2024,
+      "name": "Louisiana VooDoo",
+      "league": "AFL_2024",
+      "code": "LOU",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 6
+    },
+    "AFL_2024_MNM_2024": {
+      "id": "AFL_2024_MNM",
+      "season": 2024,
+      "name": "Minnesota Myth",
+      "league": "AFL_2024",
+      "code": "MNM",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 7
+    },
+    "AFL_2024_NAS_2024": {
+      "id": "AFL_2024_NAS",
+      "season": 2024,
+      "name": "Nashville Kats",
+      "league": "AFL_2024",
+      "code": "NAS",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 8
+    },
+    "AFL_2024_ORB_2024": {
+      "id": "AFL_2024_ORB",
+      "season": 2024,
+      "name": "Oregon Blackbears",
+      "league": "AFL_2024",
+      "code": "ORB",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 9
+    },
+    "AFL_2024_ORL_2024": {
+      "id": "AFL_2024_ORL",
+      "season": 2024,
+      "name": "Orlando Predators",
+      "league": "AFL_2024",
+      "code": "ORL",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 10
+    },
+    "AFL_2024_PHI_2024": {
+      "id": "AFL_2024_PHI",
+      "season": 2024,
+      "name": "Philadelphia Soul",
+      "league": "AFL_2024",
+      "code": "PHI",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 11
+    },
+    "AFL_2024_RCM_2024": {
+      "id": "AFL_2024_RCM",
+      "season": 2024,
+      "name": "Rapid City Marshals",
+      "league": "AFL_2024",
+      "code": "RCM",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 12
+    },
+    "AFL_2024_SAL_2024": {
+      "id": "AFL_2024_SAL",
+      "season": 2024,
+      "name": "Salina Liberty",
+      "league": "AFL_2024",
+      "code": "SAL",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 13
+    },
+    "AFL_2024_SKS_2024": {
+      "id": "AFL_2024_SKS",
+      "season": 2024,
+      "name": "Southwest Kansas Storm",
+      "league": "AFL_2024",
+      "code": "SKS",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 14
+    },
+    "AFL_2024_WAS_2024": {
+      "id": "AFL_2024_WAS",
+      "season": 2024,
+      "name": "Washington Wolfpack",
+      "league": "AFL_2024",
+      "code": "WAS",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 15
+    },
+    "AFL_2024_WTX_2024": {
+      "id": "AFL_2024_WTX",
+      "season": 2024,
+      "name": "West Texas Desert Hawks",
+      "league": "AFL_2024",
+      "code": "WTX",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 16
+    },
+    "AFL_2024_WIC_2024": {
+      "id": "AFL_2024_WIC",
+      "season": 2024,
+      "name": "Wichita Regulators",
+      "league": "AFL_2024",
+      "code": "WIC",
+      "file": "teams/north_america/afl_2024.json",
+      "position": 17
     }
   }
 }
