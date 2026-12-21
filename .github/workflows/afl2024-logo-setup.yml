@@ -1,0 +1,99 @@
+name: AFL 2024 Logo Setup
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Install Pillow
+        run: python3 -m pip install Pillow
+
+      - name: Validate and install AFL logos
+        run: |
+          python3 <<'PYTHON'
+          from pathlib import Path
+          from PIL import Image
+          import io, zipfile, hashlib
+
+          new = 'geo iow lou mnm orb phi rcm wtx chi'.split()
+          reused = 'alb ari bil nas orl sal sks was wic'.split()
+
+          expected = {c+'.png' for c in new}
+
+          assert len(new)==9 and len(reused)==9
+
+          seen = set()
+          pending = {}
+
+          def validate(raw, label):
+              with Image.open(io.BytesIO(raw)) as im:
+                  assert im.format == 'PNG', label
+                  im.verify()
+
+              with Image.open(io.BytesIO(raw)) as im:
+                  rgba = im.convert('RGBA')
+                  assert min(rgba.size) >= 32, label
+                  assert rgba.getchannel('A').getbbox(), label
+
+                  digest = hashlib.sha256(
+                      str(rgba.size).encode()+rgba.tobytes()
+                  ).hexdigest()
+
+                  assert digest not in seen, f'Duplicate logo: {label}'
+                  seen.add(digest)
+                  print('VALID', label)
+
+          for code in reused:
+              p = Path('assets/logos/af1') / (code+'.png')
+              assert p.is_file(), f'Missing AF1 logo: {p}'
+              validate(p.read_bytes(), str(p))
+
+          archive = Path('afl2024-logo-bundle.zip')
+
+          assert archive.is_file(), 'Upload afl2024-logo-bundle.zip to the repository root first.'
+
+          with zipfile.ZipFile(archive) as z:
+              assert len(z.namelist()) == 9
+              assert set(z.namelist()) == expected, z.namelist()
+              assert z.testzip() is None
+
+              for name in sorted(expected):
+                  raw = z.read(name)
+                  validate(raw, name)
+                  pending[name] = raw
+
+          assert len(seen) == 18
+
+          out = Path('assets/logos/afl2024')
+          out.mkdir(parents=True, exist_ok=True)
+
+          for name, raw in pending.items():
+              (out / name).write_bytes(raw)
+
+          print('Validated 18 AFL identities: 9 new and 9 reused logos.')
+          PYTHON
+
+      - name: Commit new AFL logos
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+
+          git add -- assets/logos/afl2024/*.png
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Install nine 2024 AFL logos"
+            git push origin HEAD:main
+          fi
