@@ -972,14 +972,15 @@
       "choices": "Houston Texans (NFL, 2026) — `!stats NFL_HOU_2026`"
     },
     "hou": {
-      "count": 4,
+      "count": 5,
       "keys": [
         "NFL_HOU_2026",
         "UFL_HOU_2026",
         "AFL_HOU_1960",
-        "NCAA_FBS_HOU_2026"
+        "NCAA_FBS_HOU_2026",
+        "AF1_HOU_2027"
       ],
-      "choices": "Houston Texans (NFL, 2026) — `!stats NFL_HOU_2026`\nHouston Gamblers (UFL, 2026) — `!stats UFL_HOU_2026`\nHouston Oilers (AFL, 1960) — `!stats AFL_HOU_1960`\nHouston Cougars (NCAA_FBS, 2026) — `!stats NCAA_FBS_HOU_2026`"
+      "choices": "Houston Texans (NFL, 2026) — `!stats NFL_HOU_2026`\nHouston Gamblers (UFL, 2026) — `!stats UFL_HOU_2026`\nHouston Oilers (AFL, 1960) — `!stats AFL_HOU_1960`\nHouston Cougars (NCAA_FBS, 2026) — `!stats NCAA_FBS_HOU_2026`\nHouston Falcons (AF1, 2027) — `!stats AF1_HOU_2027`"
     },
     "houston texans": {
       "count": 1,
@@ -184118,6 +184119,69 @@
       ],
       "count": 1,
       "choices": "Washington Valor (AFL_US, 2019) — `!stats AFL_US_WAV_2019`"
+    },
+    "af1_hou": {
+      "keys": [
+        "AF1_HOU_2027"
+      ],
+      "count": 1,
+      "choices": "Houston Falcons (AF1, 2027) — `!stats AF1_HOU_2027`"
+    },
+    "houston falcons": {
+      "keys": [
+        "AF1_HOU_2027"
+      ],
+      "count": 1,
+      "choices": "Houston Falcons (AF1, 2027) — `!stats AF1_HOU_2027`"
+    },
+    "houston falcons 2027": {
+      "keys": [
+        "AF1_HOU_2027"
+      ],
+      "count": 1,
+      "choices": "Houston Falcons (AF1, 2027) — `!stats AF1_HOU_2027`"
+    },
+    "houston_falcons": {
+      "keys": [
+        "AF1_HOU_2027"
+      ],
+      "count": 1,
+      "choices": "Houston Falcons (AF1, 2027) — `!stats AF1_HOU_2027`"
+    },
+    "af1 hou": {
+      "keys": [
+        "AF1_HOU_2027"
+      ],
+      "count": 1,
+      "choices": "Houston Falcons (AF1, 2027) — `!stats AF1_HOU_2027`"
+    },
+    "houston_falcons_2027": {
+      "keys": [
+        "AF1_HOU_2027"
+      ],
+      "count": 1,
+      "choices": "Houston Falcons (AF1, 2027) — `!stats AF1_HOU_2027`"
+    },
+    "af1 houston falcons": {
+      "keys": [
+        "AF1_HOU_2027"
+      ],
+      "count": 1,
+      "choices": "Houston Falcons (AF1, 2027) — `!stats AF1_HOU_2027`"
+    },
+    "af1_houston_falcons": {
+      "keys": [
+        "AF1_HOU_2027"
+      ],
+      "count": 1,
+      "choices": "Houston Falcons (AF1, 2027) — `!stats AF1_HOU_2027`"
+    },
+    "af1_hou_2027": {
+      "keys": [
+        "AF1_HOU_2027"
+      ],
+      "count": 1,
+      "choices": "Houston Falcons (AF1, 2027) — `!stats AF1_HOU_2027`"
     }
   },
   "teams": {
@@ -203881,6 +203945,15 @@
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/washington_valor.png",
       "file": "teams/historical/afl_us_historical.json",
       "position": 406
+    },
+    "AF1_HOU_2027": {
+      "id": "AF1_HOU",
+      "season": 2027,
+      "name": "Houston Falcons",
+      "league": "AF1",
+      "code": "HOU",
+      "file": "teams/north_america/af1.json",
+      "position": 23
     }
   }
 }

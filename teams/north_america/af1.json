@@ -754,7 +754,7 @@
       },
       "overall": 78,
       "franchise_id": "AF1_STEALTH",
-      "category_rank": 8
+      "category_rank": 9
     },
     {
       "id": "AF1_SKS",
@@ -963,6 +963,47 @@
       },
       "overall": 76,
       "category_rank": 7
+    },
+    {
+      "id": "AF1_HOU",
+      "code": "HOU",
+      "name": "Houston Falcons",
+      "aliases": [
+        "Houston Falcons",
+        "HOU",
+        "AF1_HOU",
+        "AF1_HOU_2027",
+        "Houston Falcons 2027",
+        "AF1 Houston Falcons",
+        "AF1 HOU"
+      ],
+      "league": "AF1",
+      "country": "United States",
+      "season": 2027,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/hou.png",
+      "logo_source": "User-provided PNG; GitHub",
+      "emoji_name": "af1_hou",
+      "emoji_id": null,
+      "playable": true,
+      "status": "active",
+      "af1_category": "current",
+      "af1_played": false,
+      "roster_status": "provisional",
+      "default_ruleset": "ARENA",
+      "rating_status": "provisional",
+      "rating_version": "AF1_V1",
+      "rating_basis": "Provisional expansion estimate.",
+      "season_note": "2027 expansion team; roster provisional.",
+      "stats": {
+        "passing_offense": 87,
+        "rushing_offense": 81,
+        "passing_defense": 86,
+        "rushing_defense": 82,
+        "special_teams": 84,
+        "discipline": 84
+      },
+      "overall": 84,
+      "category_rank": 8
     }
   ]
 }
