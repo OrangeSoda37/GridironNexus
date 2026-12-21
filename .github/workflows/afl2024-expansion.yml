@@ -1,0 +1,165 @@
+name: AFL 2024 Expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install Pillow
+        run: python3 -m pip install Pillow
+      - name: Install 2024 AFL catalog and browsing pages
+        run: |
+          python3 <<'PYTHON'
+          import json, unicodedata, re, os, hashlib
+          from pathlib import Path
+          from PIL import Image
+
+          L='AFL_2024'
+          CAT='teams/north_america/afl_2024.json'
+          BASE='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          VERSION='AFL_2024_V1'
+          ATTR=['passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline']
+          # Code, name, approved OVR, season category, rating note
+          ROWS=[
+            ('BIL','Billings Outlaws',112,'finished','ArenaBowl XXXIII champion.'),
+            ('ALB','Albany Firebirds',109,'finished','ArenaBowl XXXIII runner-up.'),
+            ('NAS','Nashville Kats',103,'finished','Playoff semifinalist; postseason strength weighted.'),
+            ('SAL','Salina Liberty',101,'finished','Strong regular season and playoff participant.'),
+            ('ORL','Orlando Predators',97,'finished','2024 playoff participant.'),
+            ('WTX','West Texas Desert Hawks',93,'withdrawn','Competitive performances before withdrawal.'),
+            ('SKS','Southwest Kansas Storm',91,'finished','2024 playoff participant.'),
+            ('ORB','Oregon Blackbears',88,'withdrawn','Short competitive season; limited sample.'),
+            ('WIC','Wichita Regulators',83,'finished','2024 season estimate; separate from AF1 hypothetical rating.'),
+            ('WAS','Washington Wolfpack',78,'finished','2024 season estimate.'),
+            ('IOW','Iowa Rampage',77,'withdrawn','Short competitive season; limited sample.'),
+            ('LOU','Louisiana VooDoo',74,'withdrawn','Short competitive season; limited sample.'),
+            ('MNM','Minnesota Myth',70,'withdrawn','Short competitive season; limited sample.'),
+            ('GEO','Georgia Force',65,'withdrawn','Short competitive season; limited sample.'),
+            ('RCM','Rapid City Marshals',60,'withdrawn','Short competitive season; limited sample.'),
+            ('PHI','Philadelphia Soul',50,'withdrawn','2024 replacement-roster entry; Dallas Falcons players supplied for opener. Not the classic AFL roster.'),
+            ('CHI','Chicago Rush',116,'never','Hypothetical 2024 entry rated on classic Chicago Rush franchise strength, not a played 2024 season.'),
+            ('ARI','Arizona Bandits',80,'never','Announced identity; hypothetical rating, no 2024 AFL games.'),
+          ]
+          REUSED=set('alb ari bil nas orl sal sks was wic'.split())
+          EXTRA={'SKS':['SW Kansas Storm'], 'ORB':['Oregon Black Bears'], 'WTX':['West Texas Deserthawks'], 'PHI':['Philadelphia Soul replacement roster','2024 Philadelphia Soul'], 'CHI':['Chicago Rush classic strength']}
+          def read(p): return json.loads(Path(p).read_text(encoding='utf-8'))
+          def write(p,d):
+              p=Path(p); p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def norm(s): return ' '.join(s.strip().lower().split())
+          def variants(s):
+              plain=''.join(c for c in unicodedata.normalize('NFKD',s) if not unicodedata.combining(c))
+              return sorted({norm(v) for a in (s,plain) for v in (a,a.replace(' ','_'),a.replace('_',' ')) if v.strip()})
+          def unique(xs): return list(dict.fromkeys(xs))
+          def key(t): return f"{t['id']}_{t['season']}"
+          def page(d,k,title,body,aliases):
+              assert len(body)<=4096,(k,len(body))
+              for a in aliases:
+                  for v in variants(a):
+                      assert v not in d['aliases'] or d['aliases'][v]==k,(v,d['aliases'].get(v),k)
+                      d['aliases'][v]=k
+              d['pages'][k]={'title':title,'body':body}
+
+          index=read('catalogs/team_index.json'); leagues=read('catalogs/leagues.json'); countries=read('catalogs/countries.json')
+          browse=read('catalogs/browse.json'); cb=read('catalogs/country_browse.json')
+          old_afl=browse['aliases'].get('afl')
+          assert len(ROWS)==18 and len({r[0] for r in ROWS})==18
+          assert [sum(r[3]==g for r in ROWS) for g in ('finished','withdrawn','never')]==[8,8,2]
+          assert sum(r[2] for r in ROWS)==1547
+          teams=[]; seen=set()
+          for code,name,ovr,group,note in ROWS:
+              reused=code.lower() in REUSED
+              logo=f"assets/logos/{'af1' if reused else 'afl2024'}/{code.lower()}.png"
+              p=Path(logo); assert p.is_file(),f'Missing installed logo: {p}'
+              with Image.open(p) as im:
+                  assert im.format=='PNG' and min(im.size)>=32,logo
+                  im.verify()
+              with Image.open(p) as im:
+                  rgba=im.convert('RGBA'); assert rgba.getchannel('A').getbbox(),logo
+                  digest=hashlib.sha256(str(rgba.size).encode()+rgba.tobytes()).hexdigest()
+                  assert digest not in seen,f'Duplicate logo: {logo}'
+                  seen.add(digest)
+              ident=f'{L}_{code}'; k=f'{ident}_2024'
+              vals=[ovr+3,ovr-3,ovr+2,ovr-2,ovr,ovr]
+              if code=='CHI': vals=[120,112,118,116,115,115]
+              if code=='PHI': vals=[48,51,48,52,53,48]
+              assert sum(vals)==ovr*6 and all(10<=v<=200 for v in vals),(code,vals)
+              aliases=unique([name,code,ident,k,f'{name} 2024',f'{L} {name}',f'AFL 2024 {name}',f'{L} {code}']+EXTRA.get(code,[]))
+              t=dict(id=ident,code=code,name=name,aliases=aliases,league=L,country='United States',season=2024,logo=BASE+logo,logo_source='Reused AF1 logo' if reused else 'User-provided PNG; GitHub',emoji_name=f'afl2024_{code.lower()}',emoji_id=None,playable=True,status='historical',afl_category=group,afl_played=group!='never',default_ruleset='ARENA',rating_status='hypothetical' if group=='never' else 'estimated',rating_version=VERSION,rating_basis='User-approved historical or hypothetical simulation estimate; attribute splits are not measured player statistics.',season_note=note,stats=dict(zip(ATTR,vals)),overall=ovr)
+              if code=='PHI': t['roster_basis']='2024 replacement roster; separate from classic Philadelphia Soul'
+              if code=='CHI': t['roster_basis']='Classic Chicago Rush historical strength; hypothetical 2024 entry'
+              teams.append(t)
+          assert len(seen)==18
+          teams.sort(key=lambda t:t['name'].casefold())
+          for rank,t in enumerate(sorted((t for t in teams if t['afl_played']),key=lambda t:(-t['overall'],t['name'])),1): t['league_rank']=rank
+          # Replace only entries from this league; preserve every other team and lookup match.
+          keep={k:v for k,v in index['teams'].items() if v.get('league')!=L}
+          removed=set(index['teams'])-set(keep); index['teams']=dict(keep); changed=set()
+          for alias,v in list(index['lookup'].items()):
+              ks=[k for k in v['keys'] if k not in removed]
+              if ks!=v['keys']:
+                  if ks: v['keys']=ks; changed.add(alias)
+                  else: del index['lookup'][alias]
+          for pos,t in enumerate(teams):
+              k=key(t); assert k not in index['teams'],k
+              index['teams'][k]={a:t[a] for a in ('id','season','name','league','code')}|{'file':CAT,'position':pos}
+              for alias in sorted(set().union(*(variants(a) for a in t['aliases']))):
+                  v=index['lookup'].setdefault(alias,{'keys':[]})
+                  if k not in v['keys']: v['keys'].append(k)
+                  changed.add(alias)
+          for alias in sorted(changed):
+              v=index['lookup'][alias]; ks=unique(v['keys']); assert all(k in index['teams'] for k in ks),alias
+              v['keys']=ks; v['count']=len(ks)
+              v['choices']='\n'.join(f"{index['teams'][k]['name']} ({index['teams'][k]['league']}, {index['teams'][k]['season']}) — `!stats {k}`" for k in ks)
+          assert all(index['teams'][k]==v for k,v in keep.items())
+          for t in teams:
+              k=key(t); assert index['lookup'][norm(k)]['keys']==[k],k
+              assert teams[index['teams'][k]['position']]['id']==t['id']
+          # League and country registrations, without changing the original AFL alias.
+          league=dict(id=L,name='Arena Football League (2024)',aliases=['AFL 2024','AFL_2024','AFL2024','Arena Football League 2024','Arena Football League (2024)','2024 AFL'],category='arena',gender='men',type='arena',file=CAT,status='historical')
+          leagues['leagues']=[x for x in leagues['leagues'] if x['id']!=L]+[league]
+          usa=next(c for c in countries['countries'] if c['id']=='USA'); usa['leagues']=unique(usa['leagues']+[L])
+          body=cb['pages']['USA']['body']; marker='**🏟️ Arena Football**'
+          if '`AFL_2024` —' not in body:
+              assert marker in body
+              body=body.replace(marker,marker+'\n`AFL_2024` — Arena Football League (2024; 18 playable identities)',1)
+          body=re.sub(r'(\*\*Total Registered Leagues: )\d+(\*\*)',lambda m:m[1]+str(len(usa['leagues']))+m[2],body)
+          assert len(body)<=4096; cb['pages']['USA']['body']=body
+          def listing(ts):
+              return '\n'.join(f"`{key(t)}` — {t['name']} ({t['overall']} OVR)"+(' [hypothetical]' if not t['afl_played'] else '') for t in sorted(ts,key=lambda t:(-t['overall'],t['name'])))
+          menu='**2024 — 18 playable identities**\n\n`!leagues AFL 2024 all` — Full list\n`!leagues AFL 2024 played` — 16 competing teams\n`!leagues AFL 2024 finished` — 8 season finishers\n`!leagues AFL 2024 withdrawn` — 8 midseason exits\n`!leagues AFL 2024 never played` — 2 hypothetical entries'
+          page(browse,L,'Arena Football League (2024)',menu,league['aliases'])
+          page(browse,L+'_ALL','AFL 2024 — All 18 identities',listing(teams),['AFL 2024 all','AFL2024 all'])
+          page(browse,L+'_PLAYED','AFL 2024 — Competing teams',listing([t for t in teams if t['afl_played']]),['AFL 2024 played','AFL2024 played','AFL 2024 rankings'])
+          for group,suffix,title,aliases in [
+              ('finished','FINISHED','AFL 2024 — Season finishers',['AFL 2024 finished']),
+              ('withdrawn','WITHDRAWN','AFL 2024 — Midseason exits',['AFL 2024 withdrawn','AFL 2024 folded']),
+              ('never','NEVER_PLAYED','AFL 2024 — Hypothetical entries',['AFL 2024 never played','AFL 2024 hypothetical'])]:
+              page(browse,L+'_'+suffix,title,listing([t for t in teams if t['afl_category']==group]),aliases)
+          assert browse['aliases'].get('afl')==old_afl
+          assert browse['aliases']['afl 2024']==L and browse['aliases']['afl_2024']==L
+          assert next(t for t in teams if t['code']=='CHI')['overall']==116
+          assert next(t for t in teams if t['code']=='PHI')['overall']==50
+          catalog=dict(schema=1,league=L,season=2024,rating_version=VERSION,rating_status='estimated',rating_method='Approved 2024 estimates; Chicago and Arizona are explicitly hypothetical.',teams=teams)
+          for p,d in [(CAT,catalog),('catalogs/team_index.json',index),('catalogs/leagues.json',leagues),('catalogs/countries.json',countries),('catalogs/browse.json',browse),('catalogs/country_browse.json',cb)]: write(p,d)
+          summary='## AFL 2024 — 18 identities installed\n\n| Team | Lookup key | OVR | Category |\n|---|---|---:|---|\n'+'\n'.join(f"| {t['name']} | `{key(t)}` | {t['overall']} | {t['afl_category']} |" for t in sorted(teams,key=lambda t:-t['overall']))+'\n\nAll team keys and browse pages validated. Original AFL alias preserved.\n'
+          print(summary)
+          if os.environ.get('GITHUB_STEP_SUMMARY'): Path(os.environ['GITHUB_STEP_SUMMARY']).open('a',encoding='utf-8').write(summary)
+          PYTHON
+      - name: Commit validated AFL 2024 catalogs
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- teams/north_america/afl_2024.json catalogs/team_index.json catalogs/leagues.json catalogs/countries.json catalogs/browse.json catalogs/country_browse.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add 18 AFL 2024 identities and browse pages"
+            git push origin HEAD:main
+          fi
