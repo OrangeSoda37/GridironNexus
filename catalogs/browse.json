@@ -1129,7 +1129,27 @@
     "bih all": "BIH_ALL",
     "bih_all": "BIH_ALL",
     "bosnia all": "BIH_ALL",
-    "bosnia_all": "BIH_ALL"
+    "bosnia_all": "BIH_ALL",
+    "srb1": "SRB1",
+    "prva_liga": "SRB1",
+    "prva liga": "SRB1",
+    "prva_liga_srbije": "SRB1",
+    "prva liga srbije": "SRB1",
+    "serbian_d1": "SRB1",
+    "serbian d1": "SRB1",
+    "serbian_first_league": "SRB1",
+    "serbian first league": "SRB1",
+    "superliga srbije": "SRB1",
+    "superliga_srbije": "SRB1",
+    "srb2": "SRB2",
+    "druga_liga": "SRB2",
+    "druga liga": "SRB2",
+    "druga_liga_srbije": "SRB2",
+    "druga liga srbije": "SRB2",
+    "serbian d2": "SRB2",
+    "serbian_d2": "SRB2",
+    "serbian second league": "SRB2",
+    "serbian_second_league": "SRB2"
   },
   "pages": {
     "ALL": {
@@ -1146,7 +1166,7 @@
     },
     "EU": {
       "title": "🌍 European Football",
-      "body": "🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams Hungary` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`"
+      "body": "🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams Hungary` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`"
     },
     "AS": {
       "title": "🌏 Asian Football",
@@ -2411,6 +2431,14 @@
     "BIH_ALL": {
       "title": "🇧🇦 All Bosnian Historical Clubs",
       "body": "🇧🇦 `BHFL_SPA_2021` — Sarajevo Spartans (72 OVR)\n🇧🇦 `BHFL_SAL_2021` — Tuzla Saltminers (57 OVR)\n🇧🇦 `BHFL_REB_2021` — Banja Luka Rebels (54 OVR)\n🇧🇦 `BHFL_LAV_2018` — Lavovi Bijeljina (45 OVR)\n🇧🇦 `BIH_OTHER_BDG_2013` — Brčko District Giants (38 OVR)\n🇧🇦 `BIH_OTHER_MEG_2017` — Mostar Eagles (25 OVR)"
+    },
+    "SRB1": {
+      "title": "🇷🇸 Prva Liga",
+      "body": "**Historical teams — 34**\n\n`SRB1_KWB_2025` — Kragujevac Wild Boars (86 OVR)\n`SRB1_VUK_2025` — Belgrade Vukovi (84 OVR)\n`SRB1_NSD_2017` — Novi Sad Dukes (77 OVR)\n`SRB1_BLD_2025` — Belgrade Blue Dragons (71 OVR)\n`SRB1_BAN_2021` — Banat Bulls (70 OVR)\n`SRB1_BUC_2023` — Bucharest Rebels (68 OVR)\n`SRB1_CAW_2015` — Čačak Angel Warriors (67 OVR)\n`SRB1_IND_2019` — Inđija Indians (65 OVR)\n`SRB1_PAN_2017` — Pančevo Panthers (64 OVR)\n`SRB1_KRC_2013` — Kraljevo Royal Crowns (63 OVR)\n`SRB1_KLK_2013` — Klek Knights (60 OVR)\n`SRB1_JBH_2022` — Jagodina Black Hornets (57 OVR)\n`SRB1_NIM_2016` — Niš Imperatori (55 OVR)\n`SRB1_SIR_2018` — Sirmium Legionaries (55 OVR)\n`SRB1_NWD_2023` — Novi Sad Wild Dogs (54 OVR)\n`SRB1_JSC_2011` — Jagodina Strawberry Celts (51 OVR)\n`SRB1_KIM_2025` — Kikinda Mammoths (50 OVR)\n`SRB1_NKG_2011` — Novi Kneževac Grofovi (50 OVR)\n`SRB1_MLF_2014` — Mladenovac Forestlanders (49 OVR)\n`SRB1_OST_2009` — Obrenovac Sky Thunders (44 OVR)\n`SRB1_VRL_2009` — Vršac Lavovi (44 OVR)\n`SRB1_BGB_2018` — Bor Golden Bears (41 OVR)\n`SRB1_SOC_2017` — Sombor Celtis (41 OVR)\n`SRB1_JCU_2007` — Jagodina Ćurani (40 OVR)\n`SRB1_SMB_2007` — Smederevo Bedemi (40 OVR)\n`SRB1_ZEG_2011` — Zemun Gorštaci (40 OVR)\n`SRB1_SAS_2007` — Šabac Sharks (40 OVR)\n`SRB1_ELE_2006` — Belgrade Electricians (39 OVR)\n`SRB1_NIS_2006` — Niš Studs (39 OVR)\n`SRB1_VRH_2011` — Vrbas Hunters (39 OVR)\n`SRB1_KUH_2006` — Kula Hunters (38 OVR)\n`SRB1_POO_2011` — Požarevac Outlaws (38 OVR)\n`SRB1_CMD_2011` — Čačak Med Dogs (38 OVR)\n`SRB1_POP_2024` — Požarevac Pastuvi (34 OVR)"
+    },
+    "SRB2": {
+      "title": "🇷🇸 Druga Liga",
+      "body": "**Historical teams — 24**\n\n`SRB2_BLD_2015` — Belgrade Blue Dragons (65 OVR)\n`SRB2_BAN_2019` — Banat Bulls (64 OVR)\n`SRB2_BUC_2022` — Bucharest Rebels (63 OVR)\n`SRB2_CAW_2018` — Čačak Angel Warriors (59 OVR)\n`SRB2_IND_2013` — Inđija Indians (58 OVR)\n`SRB2_SIR_2014` — Sirmium Legionaries (56 OVR)\n`SRB2_JBH_2017` — Jagodina Black Hornets (54 OVR)\n`SRB2_KIM_2021` — Kikinda Mammoths (52 OVR)\n`SRB2_SOC_2018` — Sombor Celtis (51 OVR)\n`SRB2_KLK_2022` — Klek Knights (50 OVR)\n`SRB2_NIM_2012` — Niš Imperatori (49 OVR)\n`SRB2_NWD_2018` — Novi Sad Wild Dogs (49 OVR)\n`SRB2_KRC_2022` — Kraljevo Royal Crowns (48 OVR)\n`SRB2_MLF_2022` — Mladenovac Forestlanders (47 OVR)\n`SRB2_VRH_2014` — Vrbas Hunters (47 OVR)\n`SRB2_GLA_2021` — Belgrade Gladiators (46 OVR)\n`SRB2_OBH_2014` — Obrenovac Hawks (46 OVR)\n`SRB2_VAW_2014` — Valjevo Werewolves (46 OVR)\n`SRB2_POP_2019` — Požarevac Pastuvi (44 OVR)\n`SRB2_NKG_2014` — Novi Kneževac Grofovi (42 OVR)\n`SRB2_VRL_2016` — Vršac Lavovi (41 OVR)\n`SRB2_BGB_2017` — Bor Golden Bears (40 OVR)\n`SRB2_ZEP_2019` — Zemun Pirates (37 OVR)\n`SRB2_ZEG_2012` — Zemun Gorštaci (35 OVR)"
     }
   }
 }
