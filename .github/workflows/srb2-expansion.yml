@@ -1,0 +1,127 @@
+name: Druga Liga (SRB2) Expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build and validate Druga Liga catalog
+        run: |
+          python3 <<'PYTHON'
+          import json, unicodedata, os
+          from pathlib import Path
+          from urllib.parse import quote
+          LEAGUE='SRB2'
+          TEAMFILE='teams/europe/srb2.json'
+          BASE='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          SOURCE='https://sr.wikipedia.org/wiki/'+quote('Друга_лига_Србије_у_америчком_фудбалу')
+          VERSION='SRB2_HIST_V1'
+          # code, name (new clubs only; existing names from SRB1), last documented D2 year, overall, offense offset, evidence years
+          DATA='''BAN||2019|64|1|2019
+          BLD||2015|65|0|2015
+          BGB||2017|40|-1|2013,2014,2015,2017
+          BUC||2022|63|1|2022
+          CAW||2018|59|2|2014,2016,2017,2018
+          GLA|Belgrade Gladiators|2021|46|0|2021
+          IND||2013|58|1|2012,2013
+          JBH||2017|54|1|2016,2017
+          KIM||2021|52|0|2015,2016,2017,2019,2021
+          KLK||2022|50|0|2018,2019,2021,2022
+          KRC||2022|48|0|2014,2018,2022
+          MLF||2022|47|0|2012,2013,2022
+          NIM||2012|49|0|2012
+          NKG||2014|42|0|2012,2013,2014
+          NWD||2018|49|0|2017,2018
+          OBH|Obrenovac Hawks|2014|46|0|2014
+          POP||2019|44|0|2012,2013,2014,2015,2016,2017,2018,2019
+          SIR||2014|56|0|2012,2014
+          SOC||2018|51|0|2016,2018
+          VAW|Valjevo Werewolves|2014|46|0|2014
+          VRH||2014|47|0|2012,2013,2014
+          VRL||2016|41|0|2013,2014,2015,2016
+          ZEG||2012|35|0|2012
+          ZEP|Zemun Pirates|2019|37|0|2013,2014,2015,2016,2019'''
+          CITIES={'GLA':'Belgrade','OBH':'Obrenovac','VAW':'Valjevo','ZEP':'Zemun'}
+          NOTES={'BAN':'2019 champion.','BLD':'2015 champion.','BUC':'2022 champion.','CAW':'2014 runner-up.','IND':'2013 promoted.','SIR':'2012 and 2014 champion according to league summary.','JBH':'2017 champion.','KIM':'2021 champion; runner-up 2015–2017.','SOC':'2016 champion.','KLK':'Runner-up 2018, 2019 and 2022.','NWD':'2018 champion.','NIM':'2012 promoted.','MLF':'2013 promoted; 2022 participant.','GLA':'2021 runner-up; rating retained as approved.','OBH':'2014 participant; provisional estimate.','VAW':'2014 participant; provisional estimate.','ZEG':'2012 participant under Gorštaci identity.','ZEP':'Preserved as distinct historical identity from Gorštaci.','POP':'2012 KAF Požarevac included under Pastuvi identity.'}
+          EXTRA={'GLA':['Beograd Gladiators','Beograd Gladijatori'],'POP':['KAF Požarevac','KAF Pozarevac'],'ZEP':['Zemun Pajrats','Zemun Pirates'],'OBH':['Hawks Obrenovac'],'VAW':['Werewolves Valjevo']}
+          def read(p): return json.loads(Path(p).read_text(encoding='utf-8'))
+          def dump(p,d):
+              path=Path(p); path.parent.mkdir(parents=True,exist_ok=True); path.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def norm(s): return ' '.join(s.strip().lower().split())
+          def variants(s):
+              plain=''.join(c for c in unicodedata.normalize('NFKD',s.replace('đ','dj').replace('Đ','Dj')) if not unicodedata.combining(c))
+              return {norm(v) for a in (s,plain) for v in (a,a.replace(' ','_')) if v.strip()}
+          def source(y):
+              return 'https://it.wikipedia.org/wiki/'+('Prva_Liga_' if y<2015 else 'Druga_Liga_')+str(y) if y<=2019 else 'https://sr.wikipedia.org/wiki/'+quote('Друга_лига_Србије_у_америчком_фудбалу_'+str(y)+'.')
+          d1={t['code']:t for t in read('teams/europe/srb1.json')['teams']}
+          teams=[]
+          for line in DATA.splitlines():
+              code,name,year,overall,delta,years=line.split('|'); year,overall,delta=map(int,(year,overall,delta))
+              old=d1.get(code); ident=f'{LEAGUE}_{code}'; key=f'{ident}_{year}'
+              if old:
+                  name=old['name']; city=old['city']; country=old['country']
+                  # Carry only unqualified names/aliases, never D1-specific keys or season labels.
+                  inherited=[a for a in old.get('aliases',[]) if not any(c.isdigit() for c in a) and 'srb1' not in a.lower()]
+              else:
+                  city=CITIES[code]; country='Serbia'; inherited=[]
+              folder='srb1' if old else 'srb2'; logo_path=f'assets/logos/{folder}/{code.lower()}.png'
+              assert Path(logo_path).is_file() and Path(logo_path).read_bytes()[:8]==b'\x89PNG\r\n\x1a\n',logo_path
+              aliases=list(dict.fromkeys([name,code,ident,key,f'{name} {year}',f'{LEAGUE} {name}',f'{LEAGUE} {code}',f'Druga Liga {name}',*inherited,*EXTRA.get(code,[])]))
+              stats=dict(passing_offense=overall+delta,rushing_offense=overall+delta,passing_defense=overall-delta,rushing_defense=overall-delta,special_teams=overall,discipline=overall)
+              assert len(stats)==6 and sum(stats.values())==overall*6 and all(10<=v<=200 for v in stats.values())
+              refs=[SOURCE]+[source(int(y)) for y in years.split(',')]
+              teams.append(dict(id=ident,code=code,name=name,aliases=aliases,league=LEAGUE,country=country,city=city,season=year,conference='',division='Druga Liga',logo=BASE+logo_path,logo_source='Reused Prva Liga image' if old else 'User-provided image',logo_status=old.get('logo_status','provided') if old else 'provided',emoji_name=f'srb2_{code.lower()}',emoji_id=None,playable=True,status='historical',default_ruleset='NCAA',rating_status='estimated',rating_version=VERSION,rating_basis='Approved historical composite overall; offense and defense offsets are simulation estimates, not measured passing/rushing splits. Special teams and discipline neutral.',rating_source=SOURCE,historical_sources=refs,season_note=NOTES.get(code,'Historical D2 participant; composite estimate.'),stats=stats,overall=overall))
+          assert len(teams)==24 and len({t['id'] for t in teams})==24 and sum(t['code'] in d1 for t in teams)==20
+          for rank,t in enumerate(sorted(teams,key=lambda t:(-t['overall'],t['name'])),1): t['league_rank']=rank
+          leagues=read('catalogs/leagues.json'); countries=read('catalogs/countries.json'); index=read('catalogs/team_index.json')
+          league=dict(id=LEAGUE,name='Druga Liga',aliases=['SRB2','Druga Liga','Druga Liga Srbije','Serbian D2','Serbian Second League'],category='national',gender='men',type='outdoor',file=TEAMFILE,status='historical')
+          leagues['leagues']=[v for v in leagues['leagues'] if v['id']!=LEAGUE]+[league]
+          country=next(v for v in countries['countries'] if v['id']=='SRB')
+          assert 'SRB1' in country['leagues']
+          if LEAGUE not in country['leagues']: country['leagues'].append(LEAGUE)
+          oldkeys={k for k,t in index['teams'].items() if t.get('league')==LEAGUE}
+          for k in oldkeys: del index['teams'][k]
+          changed=set()
+          for alias,v in list(index['lookup'].items()):
+              keys=[k for k in v['keys'] if k not in oldkeys]
+              if keys!=v['keys']:
+                  if keys: index['lookup'][alias]['keys']=keys; changed.add(alias)
+                  else: del index['lookup'][alias]
+          for pos,t in enumerate(teams):
+              key=f"{t['id']}_{t['season']}"; assert key not in index['teams'],key
+              index['teams'][key]={k:t[k] for k in ('id','season','name','league','code')}; index['teams'][key].update(file=TEAMFILE,position=pos)
+              for alias in set().union(*(variants(a) for a in t['aliases'])):
+                  v=index['lookup'].setdefault(alias,{'keys':[]})
+                  if key not in v['keys']: v['keys'].append(key)
+                  changed.add(alias)
+          for alias in changed:
+              v=index['lookup'][alias]; keys=list(dict.fromkeys(v['keys'])); assert all(k in index['teams'] for k in keys),alias
+              v['keys']=keys; v['count']=len(keys); v['choices']='\n'.join(f"{index['teams'][k]['name']} ({index['teams'][k]['league']}, {index['teams'][k]['season']}) — `!stats {k}`" for k in keys)
+          for t in teams:
+              key=f"{t['id']}_{t['season']}"; v=index['teams'][key]
+              assert teams[v['position']]['id']==t['id'] and index['lookup'][norm(key)]['keys']==[key]
+              if t['code'] in d1:
+                  assert any(index['teams'][k]['league']=='SRB1' for k in index['lookup'][norm(t['name'])]['keys']),t['name']
+          catalog=dict(schema=1,league=LEAGUE,season=2022,historical_composite=True,rating_version=VERSION,rating_status='estimated',rating_method='Approved historical composite ratings; sampled standings and cross-league balance; last documented D2 season used as lookup year; excludes 2020 touch football.',sources=[SOURCE],teams=teams)
+          dump(TEAMFILE,catalog); dump('catalogs/leagues.json',leagues); dump('catalogs/countries.json',countries); dump('catalogs/team_index.json',index)
+          summary='## Druga Liga: 24 historical teams\n\n| Team | Season key | Overall |\n|---|---:|---:|\n'+'\n'.join(f"| {t['name']} | {t['season']} | {t['overall']} |" for t in sorted(teams,key=lambda t:t['league_rank']))+'\n'
+          print(summary)
+          if os.environ.get('GITHUB_STEP_SUMMARY'): Path(os.environ['GITHUB_STEP_SUMMARY']).open('a',encoding='utf-8').write(summary)
+          PYTHON
+      - name: Commit catalog and index updates
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- teams/europe/srb2.json catalogs/leagues.json catalogs/countries.json catalogs/team_index.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add 24 historical Druga Liga teams and ratings"
+            git push origin HEAD:main
+          fi
