@@ -1,0 +1,77 @@
+name: Druga Liga (SRB2) Logo Setup
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install Pillow
+        run: python3 -m pip install Pillow
+      - name: Validate new and existing logos
+        run: |
+          python3 <<'PYTHON'
+          from pathlib import Path
+          import io, zipfile, hashlib
+          from PIL import Image
+
+          NEW = {'gla': 'Belgrade Gladiators', 'obh': 'Obrenovac Hawks', 'vaw': 'Valjevo Werewolves', 'zep': 'Zemun Pirates'}
+          REUSED = ['ban', 'bld', 'bgb', 'buc', 'caw', 'ind', 'jbh', 'kim', 'klk', 'krc', 'mlf', 'nim', 'nkg', 'nwd', 'pop', 'sir', 'soc', 'vrh', 'vrl', 'zeg']
+          archive = Path('srb2-logo-bundle.zip')
+          assert archive.is_file(), 'Upload srb2-logo-bundle.zip to repository root first.'
+
+          def validate(raw, label):
+              with Image.open(io.BytesIO(raw)) as im:
+                  assert im.format == 'PNG', f'{label}: expected PNG'
+                  im.verify()
+              with Image.open(io.BytesIO(raw)) as im:
+                  rgba = im.convert('RGBA')
+                  assert min(rgba.size) >= 32 and rgba.getchannel('A').getbbox(), f'{label}: empty or too small'
+                  return hashlib.sha256(str(rgba.size).encode() + rgba.tobytes()).hexdigest()
+
+          seen = set()
+          for code in REUSED:
+              p = Path('assets/logos/srb1') / (code + '.png')
+              assert p.is_file(), f'Missing existing Prva Liga logo: {p}'
+              digest = validate(p.read_bytes(), str(p))
+              assert digest not in seen, f'Duplicate logo: {p}'
+              seen.add(digest)
+              print('REUSE', p)
+
+          pending = {}
+          with zipfile.ZipFile(archive) as z:
+              assert sorted(z.namelist()) == sorted(code + '.png' for code in NEW), 'Unexpected ZIP contents'
+              for code, name in NEW.items():
+                  raw = z.read(code + '.png')
+                  digest = validate(raw, name)
+                  assert digest not in seen, f'Duplicate logo: {name}'
+                  seen.add(digest)
+                  pending[code] = raw
+                  print('NEW', code, name)
+          assert len(seen) == 24
+          out = Path('assets/logos/srb2')
+          out.mkdir(parents=True, exist_ok=True)
+          for code, raw in pending.items():
+              (out / (code + '.png')).write_bytes(raw)
+          print('Validated 24/24 logos: 4 new, 20 reused.')
+          PYTHON
+      - name: Commit new logos
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- assets/logos/srb2
+          if ! git diff --cached --quiet; then
+            git commit -m "Install four Druga Liga logos"
+            git push origin HEAD:main
+          fi
