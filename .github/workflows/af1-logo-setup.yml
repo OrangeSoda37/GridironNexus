@@ -1,0 +1,73 @@
+name: AF1 Logo Setup
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Install Pillow
+        run: python3 -m pip install Pillow
+
+      - name: Validate and install logos
+        run: |
+          python3 <<'PYTHON'
+          from pathlib import Path
+          from PIL import Image
+          import io, zipfile, hashlib
+
+          codes = '''alb ari atx bea bil cct cin ken mia min mon nas
+          ocb ocs ore orl sal sds sks sto was wbs wic'''.split()
+          expected = {c + '.png' for c in codes}
+          archive = Path('af1-logo-bundle.zip')
+          assert archive.is_file(), 'Upload af1-logo-bundle.zip to the repository root first.'
+          pending = {}
+          seen = set()
+
+          with zipfile.ZipFile(archive) as z:
+              assert len(z.namelist()) == 23 and set(z.namelist()) == expected
+              assert z.testzip() is None
+              for name in sorted(expected):
+                  raw = z.read(name)
+                  with Image.open(io.BytesIO(raw)) as im:
+                      assert im.format == 'PNG', name
+                      im.verify()
+                  with Image.open(io.BytesIO(raw)) as im:
+                      im = im.convert('RGBA')
+                      assert min(im.size) >= 32, name
+                      assert im.getchannel('A').getextrema() == (0, 255), name
+                      digest = hashlib.sha256(str(im.size).encode() + im.tobytes()).hexdigest()
+                      assert digest not in seen, f'Duplicate image: {name}'
+                      seen.add(digest)
+                  pending[name] = raw
+                  print('VALID', name)
+
+          assert len(seen) == 23
+          out = Path('assets/logos/af1')
+          out.mkdir(parents=True, exist_ok=True)
+          for name, raw in pending.items():
+              (out / name).write_bytes(raw)
+          print('Validated and installed all 23 AF1 logos.')
+          PYTHON
+
+      - name: Commit AF1 logos
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- assets/logos/af1/*.png
+          if ! git diff --cached --quiet; then
+            git commit -m "Install 23 AF1 team logos"
+            git push origin HEAD:main
+          fi
