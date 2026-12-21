@@ -1,0 +1,82 @@
+name: Serbia Browse Repair (SRB1 and SRB2)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Register Serbian browse pages
+        run: |
+          python3 <<'PYTHON'
+          import json, unicodedata
+          from pathlib import Path
+          def read(p):
+              return json.loads(Path(p).read_text(encoding='utf-8'))
+          def variants(s):
+              s = s.strip().lower()
+              plain = ''.join(c for c in unicodedata.normalize('NFKD', s) if not unicodedata.combining(c))
+              return {v for x in (s, plain) for v in (x, x.replace(' ', '_'), x.replace('_', ' '))}
+          def page(d, key, title, body, aliases):
+              assert len(body) <= 4096, (key, len(body))
+              for alias in aliases:
+                  for a in variants(alias):
+                      assert a not in d['aliases'] or d['aliases'][a] == key, (a, d['aliases'].get(a))
+                      d['aliases'][a] = key
+              d['pages'][key] = {'title': title, 'body': body}
+          bp = 'catalogs/browse.json'
+          cp = 'catalogs/country_browse.json'
+          browse, cb = read(bp), read(cp)
+          leagues = {l['id']:l for l in read('catalogs/leagues.json')['leagues']}
+          serbia = next(c for c in read('catalogs/countries.json')['countries'] if c['id'] == 'SRB')
+          index = read('catalogs/team_index.json')
+          assert {'SRB1', 'SRB2'} <= set(serbia['leagues'])
+          country_lines = []
+          for lid, expected in [('SRB1', 34), ('SRB2', 24), ('SRB3', None)]:
+              if lid not in serbia['leagues']:
+                  assert expected is None, lid
+                  continue
+              league = leagues[lid]
+              teams = read(league['file'])['teams']
+              assert expected is None or len(teams) == expected, lid
+              rows = []
+              for t in sorted(teams, key=lambda t: (-t['overall'], t['name'])):
+                  k = f"{t['id']}_{t['season']}"
+                  entry = index['teams'][k]
+                  assert entry['league'] == lid and entry['file'] == league['file'], k
+                  assert teams[entry['position']]['id'] == t['id'], k
+                  rows.append(f"`{k}` — {t['name']} ({t['overall']} OVR)")
+              body = f'**Historical teams — {len(teams)}**\n\n' + '\n'.join(rows)
+              page(browse, lid, '🇷🇸 ' + league['name'], body, [lid, league['name'], *league.get('aliases', [])])
+              country_lines.append(f"`{lid}` — {league['name']} ({len(teams)} teams)")
+              print(lid, len(teams), 'teams; page length', len(body))
+          page(cb, 'SRB', '🇷🇸 Serbia Football', '**MEN\'S FOOTBALL — Historical leagues**\n\n' + '\n'.join(country_lines) + '\n\nUse `!leagues Prva Liga` or `!leagues Druga Liga` to browse teams.', ['Serbia', 'SRB', *serbia.get('aliases', [])])
+          for d, k in [(browse, 'EU'), (cb, 'ALL')]:
+              body = d['pages'][k]['body']
+              if '🇷🇸 Serbia' not in body:
+                  body += '\n🇷🇸 Serbia — `!teams Serbia`'
+              assert len(body) <= 4096
+              d['pages'][k]['body'] = body
+          assert browse['aliases']['prva liga'] == 'SRB1'
+          assert browse['aliases']['druga liga'] == 'SRB2'
+          assert cb['aliases']['serbia'] == 'SRB'
+          for p, d in [(bp, browse), (cp, cb)]:
+              Path(p).write_text(json.dumps(d, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+          print('Serbian browse pages validated. No teams, ratings or logos changed.')
+          PYTHON
+      - name: Commit browse repair only
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- catalogs/browse.json catalogs/country_browse.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Repair Serbian league and country browse pages"
+            git push origin HEAD:main
+          fi
