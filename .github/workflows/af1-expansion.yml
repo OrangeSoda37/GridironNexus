@@ -1,0 +1,189 @@
+name: AF1 Expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install Pillow
+        run: python3 -m pip install Pillow
+      - name: Install AF1 teams and browse pages
+        run: |
+          python3 <<'PYTHON'
+          import json, unicodedata, os
+          from pathlib import Path
+          from PIL import Image
+
+          L='AF1'
+          CAT='teams/north_america/af1.json'
+          BASE='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          VERSION='AF1_V1'
+          ATTR=['passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline']
+          # code, name, season key, OVR, category, note
+          ROWS=[
+           ('NAS','Nashville Kats',2027,111,'current','2026 Arena Crown champion; 2027 projection.'),
+           ('ALB','Albany Firebirds',2027,109,'current','2025 champion and 2026 runner-up; 2027 projection.'),
+           ('MIN','Minnesota Monsters',2027,97,'current','2026 semifinalist; 2027 projection.'),
+           ('MIA','Michigan Arsenal',2027,95,'current','2026 semifinalist; 2027 projection.'),
+           ('WAS','Washington Wolfpack',2027,88,'current','2027 projection based on improved 2026 performance.'),
+           ('BEA','Beaumont Renegades',2027,86,'current','2027 projection based on 2026 performance.'),
+           ('CIN','Cincinnati Stacks',2027,85,'current','Provisional 2027 entry; membership and franchise relationship remain subject to confirmation.'),
+           ('SDS','San Diego Stealth',2027,78,'current','2027 projection for relocated Oceanside franchise.'),
+           ('SKS','Southwest Kansas Storm',2025,95,'former','2025 playoff participant.'),
+           ('SAL','Salina Liberty',2025,93,'former','2025 playoff participant.'),
+           ('KEN','Kentucky Barrels',2026,92,'former','2026 playoff qualifier; excluded from working 2027 roster pending confirmation.'),
+           ('BIL','Billings Outlaws',2025,91,'former','Historical 2025 AF1 entry.'),
+           ('ORE','Oregon Lightning',2026,79,'former','Historical 2026 AF1 entry.'),
+           ('CCT','Corpus Christi Tritons',2025,77,'former','Historical 2025 AF1 entry.'),
+           ('OCS','Oceanside Stealth',2026,76,'former','July 2026 rebrand of Oceanside Bombers; separate playable snapshot.'),
+           ('OCB','Oceanside Bombers',2026,75,'former','Pre-July 2026 identity; separate playable snapshot.'),
+           ('ORL','Orlando Predators',2025,91,'never','Announced 2025 AF1 entry; prior arena experience outside AF1.'),
+           ('WIC','Wichita Regulators',2025,87,'never','Dormant for 2025 AF1; prior competitive experience outside AF1; user-approved increase to 87.'),
+           ('ARI','Arizona Bandits',2025,80,'never','Announced 2025 AF1 entry; withdrew before playing.'),
+           ('ATX','ATX Bulls',2027,80,'never','Withdrew before planned 2027 debut.'),
+           ('STO','Stockton Crusaders',2027,78,'never','Announced and repeatedly postponed; 2027 planned snapshot, not a played season.'),
+           ('MON','Monterrey Kings',2026,76,'never','Announced 2025 entry postponed to 2026; no AF1 games confirmed.'),
+           ('WBS','Wilkes-Barre/Scranton Mavericks',2025,76,'never','Withdrew before planned 2025 debut.'),
+          ]
+          SOURCES=[
+           'https://www.theaf1.com/',
+           'https://en.wikipedia.org/wiki/Arena_Football_One',
+           'https://www.theaf1.com/news/monterrey-and-stockton-delay-entry-to-2026',
+           'https://www.oursportscentral.com/services/releases/introducing-the-oceanside-stealth/n-6387724',
+           'https://arenainsider.com/2025/01/wichita-regulators-to-go-dormant-for-upcoming-2025-season/',
+          ]
+          EXTRA={'WBS':['Wilkes Barre Scranton Mavericks','Wilkes-Barre Scranton Mavericks'], 'MON':['Monterrey Kings Mexico'], 'ATX':['Austin Bulls'], 'SKS':['SW Kansas Storm']}
+
+          def read(p): return json.loads(Path(p).read_text(encoding='utf-8'))
+          def write(p,d):
+              p=Path(p); p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def norm(s): return ' '.join(s.strip().lower().split())
+          def variants(s):
+              plain=''.join(c for c in unicodedata.normalize('NFKD',s) if not unicodedata.combining(c))
+              return sorted({norm(v) for a in (s,plain) for v in (a,a.replace(' ','_'),a.replace('_',' ')) if v.strip()})
+          def unique(xs): return list(dict.fromkeys(xs))
+          def key(t): return f"{t['id']}_{t['season']}"
+          def page(d,k,title,body,aliases):
+              assert len(body)<=4096,(k,len(body))
+              for a in aliases:
+                  for v in variants(a):
+                      assert v not in d['aliases'] or d['aliases'][v]==k,(v,d['aliases'].get(v),k)
+                      d['aliases'][v]=k
+              d['pages'][k]={'title':title,'body':body}
+
+          index=read('catalogs/team_index.json'); leagues=read('catalogs/leagues.json'); countries=read('catalogs/countries.json')
+          browse=read('catalogs/browse.json'); cb=read('catalogs/country_browse.json')
+          assert len(ROWS)==23 and len({r[0] for r in ROWS})==23
+          assert [sum(r[4]==g for r in ROWS) for g in ('current','former','never')]==[8,8,7]
+          teams=[]
+          for code,name,year,ovr,group,note in ROWS:
+              logo=f'assets/logos/af1/{code.lower()}.png'; p=Path(logo)
+              assert p.is_file(),f'Missing installed logo: {p}'
+              with Image.open(p) as im:
+                  assert im.format=='PNG' and min(im.size)>=32,logo
+                  im.verify()
+              ident=f'{L}_{code}'; k=f'{ident}_{year}'
+              # Arena passing emphasis is a modest model assumption, not measured splits.
+              vals=[ovr+3,ovr-3,ovr+2,ovr-2,ovr,ovr]
+              if code=='WIC': vals=[89,85,87,86,88,87]
+              assert sum(vals)==ovr*6 and all(10<=v<=200 for v in vals),(code,vals)
+              aliases=unique([name,code,ident,k,f'{name} {year}',f'{L} {name}',f'{L} {code}']+EXTRA.get(code,[]))
+              t=dict(id=ident,code=code,name=name,aliases=aliases,league=L,country='Mexico' if code=='MON' else 'United States',season=year,logo=BASE+logo,logo_source='User-provided PNG; GitHub',emoji_name=f'af1_{code.lower()}',emoji_id=None,playable=True,status='active' if group=='current' else 'historical',af1_category=group,af1_played=group=='former' or (group=='current' and code!='CIN'),roster_status='provisional' if code=='CIN' else group,default_ruleset='ARENA',rating_status={'current':'provisional','former':'estimated','never':'hypothetical'}[group],rating_version=VERSION,rating_basis='User-approved overall; unit splits are simulation estimates, not measured statistics.',season_note=note,stats=dict(zip(ATTR,vals)),overall=ovr)
+              if code in ('OCB','OCS','SDS'): t['franchise_id']='AF1_STEALTH'
+              if code=='SDS': t['af1_played']=False # this identity has not played yet, unlike its predecessors
+              teams.append(t)
+          teams.sort(key=lambda t:t['name'].casefold())
+          for group in ('current','former','never'):
+              for rank,t in enumerate(sorted((t for t in teams if t['af1_category']==group),key=lambda t:(-t['overall'],t['name'])),1): t['category_rank']=rank
+
+          # Replace only AF1 index rows, retaining all other league matches and team positions.
+          keep={k:v for k,v in index['teams'].items() if v.get('league')!=L}
+          removed=set(index['teams'])-set(keep); index['teams']=dict(keep); changed=set()
+          for alias,v in list(index['lookup'].items()):
+              ks=[k for k in v['keys'] if k not in removed]
+              if ks!=v['keys']:
+                  if ks: v['keys']=ks; changed.add(alias)
+                  else: del index['lookup'][alias]
+          for pos,t in enumerate(teams):
+              k=key(t); assert k not in index['teams'],k
+              index['teams'][k]={a:t[a] for a in ('id','season','name','league','code')}|{'file':CAT,'position':pos}
+              for alias in sorted(set().union(*(variants(a) for a in t['aliases']))):
+                  v=index['lookup'].setdefault(alias,{'keys':[]})
+                  if k not in v['keys']: v['keys'].append(k)
+                  changed.add(alias)
+          for alias in sorted(changed):
+              v=index['lookup'][alias]; ks=unique(v['keys']); assert all(k in index['teams'] for k in ks),alias
+              v['keys']=ks; v['count']=len(ks)
+              v['choices']='\n'.join(f"{index['teams'][k]['name']} ({index['teams'][k]['league']}, {index['teams'][k]['season']}) — `!stats {k}`" for k in ks)
+          assert all(index['teams'][k]==v for k,v in keep.items())
+          for t in teams:
+              k=key(t); assert index['lookup'][norm(k)]['keys']==[k],k
+              assert teams[index['teams'][k]['position']]['id']==t['id']
+
+          league=dict(id=L,name='Arena Football One',aliases=['AF1','Arena Football One','Arena Football 1'],category='arena',gender='men',type='arena',file=CAT,status='active')
+          leagues['leagues']=[x for x in leagues['leagues'] if x['id']!=L]+[league]
+          usa=next(c for c in countries['countries'] if c['id']=='USA'); usa['leagues']=unique(usa['leagues']+[L])
+          # Keep existing country page content; add AF1 under Arena Football.
+          body=cb['pages']['USA']['body']; line='`AF1` — Arena Football One (23 playable identities)'
+          if '`AF1` —' not in body:
+              marker='**🏟️ Arena Football**'; assert marker in body
+              body=body.replace(marker,marker+'\n'+line,1)
+          import re
+          body=re.sub(r'(\*\*Total Registered Leagues: )\d+(\*\*)',lambda m:m[1]+str(len(usa['leagues']))+m[2],body)
+          assert len(body)<=4096; cb['pages']['USA']['body']=body
+          # Monterrey is a Mexican historical hypothetical identity, not an active Mexican league.
+          mex=next((c for c in countries['countries'] if c['id']=='MEX'),None)
+          if mex is None:
+              mex=dict(id='MEX',name='Mexico',aliases=['México','MX','MEX'],continent='NA',emoji='🇲🇽',leagues=[])
+              countries['countries'].append(mex)
+          mex['leagues']=unique(mex['leagues']+[L])
+          mxline='`AF1` — Arena Football One: Monterrey Kings (announced; never played). Use `!stats AF1_MON_2026`.'
+          if 'MEX' not in cb['pages']:
+              page(cb,'MEX','🇲🇽 Mexico Football','**Historical announced club**\n\n'+mxline,['Mexico','México','MX','MEX'])
+          elif '`AF1` —' not in cb['pages']['MEX']['body']:
+              cb['pages']['MEX']['body']+='\n\n'+mxline
+          for d,k in [(browse,'NA'),(cb,'ALL')]:
+              body=d['pages'][k]['body']
+              if '🇲🇽 Mexico' not in body: body+='\n🇲🇽 Mexico — `!teams Mexico`'
+              assert len(body)<=4096; d['pages'][k]['body']=body
+
+          def listing(ts):
+              return '\n'.join(f"`{key(t)}` — {t['name']} ({t['overall']} OVR)" for t in sorted(ts,key=lambda t:(-t['overall'],t['name'])))
+          menu='**23 playable identities — 2025–2027**\n\n`!leagues AF1 2027` — 8 current/provisional\n`!leagues AF1 historical` — 8 former identities\n`!leagues AF1 never played` — 7 hypothetical entries\n`!leagues AF1 all` — Full list'
+          page(browse,L,'Arena Football One',menu,league['aliases'])
+          page(browse,'AF1_ALL','AF1 — All 23 identities',listing(teams),['AF1 all','Arena Football One all'])
+          for group,k,title,aliases in [
+           ('current','AF1_ACTIVE','AF1 — 2027 current/provisional roster',['AF1 2027','AF1 active','AF1 current']),
+           ('former','AF1_HISTORICAL','AF1 — Former and inactive identities',['AF1 historical','AF1 former','AF1 defunct','AF1 inactive']),
+           ('never','AF1_NEVER_PLAYED','AF1 — Announced, never played',['AF1 never played','AF1 hypothetical','AF1 unplayed'])]:
+              roster=[t for t in teams if t['af1_category']==group]
+              body=listing(roster)
+              if group=='current': body+='\n\nCincinnati Stacks: provisional; 2027 roster subject to change.'
+              if group=='never': body+='\n\nSeason keys represent planned entries, not played seasons.'
+              page(browse,k,title,body,aliases)
+          assert browse['aliases']['af1']==L and browse['aliases']['af1 2027']=='AF1_ACTIVE'
+          assert next(t for t in teams if t['code']=='WIC')['overall']==87
+          catalog=dict(schema=1,league=L,season=2027,rating_version=VERSION,rating_status='estimated',rating_method='Approved simulation estimates; mixed historical, hypothetical and projected 2027 entries.',sources=SOURCES,teams=teams)
+          for p,d in [(CAT,catalog),('catalogs/team_index.json',index),('catalogs/leagues.json',leagues),('catalogs/countries.json',countries),('catalogs/browse.json',browse),('catalogs/country_browse.json',cb)]: write(p,d)
+          summary='## AF1 — 23 identities installed\n\n| Team | Lookup key | OVR | Category |\n|---|---|---:|---|\n'+'\n'.join(f"| {t['name']} | `{key(t)}` | {t['overall']} | {t['af1_category']} |" for t in sorted(teams,key=lambda t:-t['overall']))+'\n\nAll AF1 browse pages and team keys validated.\n'
+          print(summary)
+          if os.environ.get('GITHUB_STEP_SUMMARY'): Path(os.environ['GITHUB_STEP_SUMMARY']).open('a',encoding='utf-8').write(summary)
+          PYTHON
+      - name: Commit validated AF1 catalogs
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- teams/north_america/af1.json catalogs/team_index.json catalogs/leagues.json catalogs/countries.json catalogs/browse.json catalogs/country_browse.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add 23 AF1 identities and browse pages"
+            git push origin HEAD:main
+          fi
