@@ -1,0 +1,173 @@
+name: Arena Football Independents Expansion
+"on":
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install image validator
+        run: python3 -m pip install Pillow
+      - name: Register 28 team seasons
+        run: |
+          python3 <<'PYTHON'
+          import json, re
+          from pathlib import Path
+          from urllib.parse import unquote
+          from PIL import Image
+          LEAGUE='IND'
+          NAME='Arena Football Independents'
+          FILE='teams/north_america/ind.json'
+          RAW='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          SOURCE='https://sites.google.com/view/indoor-football-database/'
+          FIELDS=['passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline']
+          # Name | filename (or existing repository path)
+          LOGOS={
+              'ODE':('Odessa Drillers','1000226087.png'),
+              'SJB':('Saint Joseph Bucks','1000226089.png'),
+              'WAC':('Waco Tornadoes','1000226093.png'),
+              'CNY':('CNY Blue Devils','1000226094.png'),
+              'ABM':('Abilene Mambas','1000226096.png'),
+              'WTF':('West Texas Flyers','1000226098.png'),
+              'AUS':('Austin Falcons','1000226101.png'),
+              'OHB':('Ohio Blitz','1000226102.png'),
+              'KNB':('Knoxville Bandits','1000226104.png'),
+              'HKE':('Hardkore Eagles','1000226106.png'),
+              'DAF':('Dallas Falcons','1000226108.png'),
+              'G2S':('Grind 2 Shine Bandits','1000226110.png'),
+              'HGP':('Hidden Gemz Phenoms','1000226112.png'),
+              'JBH':('Jackson BattleHawks','1000226115.png'),
+              'PIO':('Pittsburgh Outlaws','1000226116.png'),
+              'ARL':('Arlington Longhorns','1000226119.png'),
+              'PSC':('Peach State Cats','1000226121.png'),
+              'TPG':('The Pack Gang','1000226123.png'),
+              'ALE':('Alabama Empire','1000226125.png'),
+              'NTB':('North Texas Bulls','1000226126.png'),
+              'LVK':('Las Vegas Kings','assets/logos/ifa/1797644834278.png'),
+              'UP1':('Up 1 Athletic Showcase','assets/logos/ifa/Untitled26_20261218201816.png'),
+              'DAP':('Dallas Prime','assets/logos/ifa/Untitled26_20261218192045.png'),
+              'WIC':('Wichita Regulators','assets/logos/af1/wic.png'),
+          }
+          # Season, code, overall, documented record in the cited source snapshot.
+          # Historical values are initial simulation estimates, not measured unit statistics.
+          ROWS=[
+              (2026,'ODE',76,'5-0'),(2026,'SJB',54,'0-0'),(2026,'WAC',52,'0-0'),(2026,'CNY',44,'0-4'),
+              (2026,'ABM',46,'0-1'),(2026,'WTF',35,'0-1'),(2026,'AUS',49,'0-1'),(2026,'OHB',42,'0-4'),
+              (2025,'KNB',62,'1-1'),(2025,'HKE',51,'1-2'),(2025,'DAF',38,'0-2'),(2025,'G2S',48,'0-1'),
+              (2025,'HGP',40,'0-1'),(2025,'LVK',56,'1-2'),(2025,'UP1',56,'2-2'),(2025,'OHB',40,'0-2'),
+              (2024,'JBH',45,'0-3'),(2024,'PIO',41,'0-4'),(2024,'DAP',65,'1-0'),(2024,'UP1',48,'0-2'),(2024,'KNB',62,'5-1'),
+              (2023,'ARL',47,'0-3'),(2023,'PSC',64,'8-2'),(2023,'TPG',53,'1-0'),(2023,'ALE',40,'0-3'),(2023,'WIC',70,'5-1'),
+              (2022,'NTB',57,'1-3'),(2022,'ARL',52,'1-3'),
+          ]
+          assert len(ROWS)==28 and len(LOGOS)==24
+          assert len({(y,c) for y,c,_,_ in ROWS})==28
+          assert set(c for _,c,_,_ in ROWS)==set(LOGOS)
+          def read(p): return json.loads(Path(p).read_text(encoding='utf-8'))
+          def write(p,data):
+              p=Path(p); p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def unique(a): return list(dict.fromkeys(a))
+          def norms(a):
+              a=' '.join(a.lower().strip().split())
+              return unique([a,a.replace(' ','_'),a.replace('_',' ')])
+          missing=[]
+          for code,(name,filename) in LOGOS.items():
+              path=filename if filename.startswith('assets/') else 'assets/logos/ind/'+filename
+              if not Path(unquote(path)).is_file(): missing.append(f'{name}: {path}')
+          if missing:
+              raise SystemExit('Missing logo files (upload before running):\n'+'\n'.join(missing))
+          paths={}
+          for code,(name,filename) in LOGOS.items():
+              path=filename if filename.startswith('assets/') else 'assets/logos/ind/'+filename
+              p=Path(unquote(path)); assert p.is_file(),f'Missing logo for {name}: {p}'
+              with Image.open(p) as im:
+                  assert min(im.size)>=20,(name,im.size)
+                  im.verify()
+              paths[code]=path
+          extras={'WTF':['Abilene Flyers','West Texas Flyers','Abilene Flyers 2026'],
+                  'SJB':['St. Joseph Bucks','St Joseph Bucks'],
+                  'CNY':['Central New York Blue Devils'],
+                  'G2S':['G2S Bandits','Grind 2 Shine'],
+                  'HGP':['Hidden Gemz','Phenoms'],
+                  'UP1':['Up 1','Up1 Athletic Showcase']}
+          teams=[]
+          for year,code,ovr,record in ROWS:
+              name=LOGOS[code][0]; ident=f'IND_{code}'; key=f'{ident}_{year}'
+              source='https://indoorfootballindex.com/league?league=arena-football-independents' if year==2026 and code in {'ODE','SJB','WAC','CNY'} else SOURCE+f'{year}/independents'
+              aliases=unique([name,code,ident,key,f'{name} {year}',f'IND {name}',f'IND {code}',f'IND {code} {year}',*extras.get(code,[])])
+              # No reliable per-unit statistics: neutral splits preserve approved overall.
+              stats=dict.fromkeys(FIELDS,ovr)
+              w,l=map(int,record.split('-'))
+              status='active' if year==2026 else 'historical'
+              note='Provisional simulation estimate; no documented game in source standings.' if w+l==0 else 'Provisional simulation estimate based on documented results and opponent context; neutral unit priors.'
+              t=dict(id=ident,code=code,name=name,aliases=aliases,league=LEAGUE,country='United States',season=year,logo=RAW+paths[code],logo_source='User-supplied or reused GitHub logo',emoji_name=f'ind_{code.lower()}',emoji_id=None,playable=True,status=status,default_ruleset='ARENA',rating_version='IND_V1',rating_status='provisional',rating_basis=note,overall=ovr,stats=stats,source_url=source,source_record={'wins':w,'losses':l},record_scope='Source snapshot; may include forfeits and omit other games',activity_status='not_verified')
+              if year==2026 and code=='WTF': t['season_note']='User identified West Texas Flyers branding; database lists Abilene Flyers.'
+              if year==2026 and code in {'ODE','CNY'}: t['season_note']='Included in independent index; AIF affiliation also documented.'
+              if year==2026 and code=='OHB': t['season_note']='Includes the additional reported October game; record scope may differ from database standings.'
+              teams.append(t)
+          teams.sort(key=lambda t:(-t['season'],t['name'].casefold()))
+          idx=read('catalogs/team_index.json'); browse=read('catalogs/browse.json'); leagues=read('catalogs/leagues.json'); countries=read('catalogs/countries.json'); rules=read('catalogs/rulesets.json')
+          old={k:v for k,v in idx['teams'].items() if v.get('league')!='IND'}
+          removed=set(idx['teams'])-set(old); idx['teams']=dict(old)
+          touched=set()
+          for alias,e in list(idx['lookup'].items()):
+              keep=[k for k in e['keys'] if k not in removed]
+              if keep!=e['keys']:
+                  if keep: e['keys']=keep; touched.add(alias)
+                  else: del idx['lookup'][alias]
+          for pos,t in enumerate(teams):
+              key=f"{t['id']}_{t['season']}"; assert key not in idx['teams'],key
+              idx['teams'][key]={k:t[k] for k in ('id','season','name','league','code','status','logo')}|{'file':FILE,'position':pos}
+              for alias in unique([n for a in t['aliases'] for n in norms(a)]):
+                  e=idx['lookup'].setdefault(alias,{'keys':[],'count':0,'choices':''})
+                  if key not in e['keys']: e['keys'].append(key)
+                  touched.add(alias)
+          for alias in touched:
+              e=idx['lookup'][alias]; e['count']=len(e['keys'])
+              e['choices']='\n'.join(f"{idx['teams'][k]['name']} ({idx['teams'][k]['league']}, {idx['teams'][k]['season']}) — `!stats {k}`" for k in e['keys'])
+          assert len(idx['teams'])==len(old)+28 and all(idx['teams'][k]==v for k,v in old.items())
+          for t in teams:
+              key=f"{t['id']}_{t['season']}"; assert idx['lookup'][key.lower()]['keys']==[key]
+          pa=browse['pages']; al=browse['aliases']
+          old_pages={k for k in pa if k=='IND' or k.startswith('IND_')}
+          for k in old_pages: del pa[k]
+          for a,k in list(al.items()):
+              if k in old_pages: del al[a]
+          def page(key,title,body,aliases):
+              assert len(body)<=3900
+              pa[key]={'title':title,'body':body}
+              for a in aliases:
+                  for n in norms(a):
+                      assert n not in al or al[n]==key,(n,al.get(n),key)
+                      al[n]=key
+          def listing(ts):
+              return '\n'.join(f"`{t['id']}_{t['season']}` — {t['name']} ({t['overall']} OVR)" for t in sorted(ts,key=lambda t:(-t['season'],-t['overall'],t['name'])))
+          years=range(2026,2021,-1)
+          body='**28 playable team seasons • 2022–2026**\nIndependent competition category\n\n`!leagues IND all` — all teams\n\n'+'\n'.join(f"`!leagues IND {y}` — {sum(t['season']==y for t in teams)} teams" for y in years)
+          page('IND',NAME,body,['ind','arena football independents','arena independents','independents'])
+          page('IND_ALL',NAME+' — All seasons',listing(teams),['ind all','arena football independents all'])
+          for y in years:
+              page(f'IND_{y}',f'{NAME} — {y}',listing([t for t in teams if t['season']==y]),[f'ind {y}',f'arena football independents {y}'])
+          leagues['leagues']=[x for x in leagues['leagues'] if x['id']!='IND']+[dict(id='IND',name=NAME,aliases=['IND','Arena Football Independents','Arena Independents','Independents'],category='arena',gender='men',type='arena',file=FILE)]
+          usa=next(c for c in countries['countries'] if c['id']=='USA'); usa['leagues']=unique(usa['leagues']+['IND'])
+          rules['league_defaults']['IND']='ARENA'
+          write(FILE,dict(schema=1,league='IND',season=2026,seasons=list(years),rating_version='IND_V1',rating_note='2026 user-approved ratings; historical ratings provisional; all unit splits neutral. Independent grouping combines two sources, not an official single league.',teams=teams))
+          for p,d in [('catalogs/team_index.json',idx),('catalogs/browse.json',browse),('catalogs/leagues.json',leagues),('catalogs/countries.json',countries),('catalogs/rulesets.json',rules)]: write(p,d)
+          print('Registered 28 IND team seasons and validated all 24 logo files; existing teams preserved.')
+          PYTHON
+      - name: Commit IND catalog updates
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- teams/north_america/ind.json catalogs/team_index.json catalogs/browse.json catalogs/leagues.json catalogs/countries.json catalogs/rulesets.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Register Arena Football Independents 2022-2026'
+            git push origin HEAD:main
+          fi
