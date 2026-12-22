@@ -1,0 +1,124 @@
+name: IAFL 2019 Expansion
+"on":
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install image validator
+        run: python3 -m pip install Pillow
+      - name: Register 8 IAFL teams
+        run: |
+          python3 <<'PYTHON'
+          import json, re
+          from pathlib import Path
+          from PIL import Image
+          LEAGUE='IAFL'
+          NAME='International Arena Football League'
+          FILE='teams/north_america/iafl.json'
+          RAW='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          SOURCE='https://sites.google.com/view/indoor-football-database/2019/iafl'
+          FIELDS=['passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline']
+          # Code, name, country, approved overall, source standings (regular season)
+          ROWS=[
+              ('MEX','Football Mexicah','Mexico',84,(3,0)),
+              ('RGV','Rio Grande Valley Dorados','United States',73,(5,2)),
+              ('TML','Tamps-Mex Lagartos','Mexico',70,(1,0)),
+              ('AUS','Austin Wild','United States',69,(3,2)),
+              ('SAK','San Antonio Knights','United States',39,(1,3)),
+              ('TEM','Temple Demons','United States',36,(0,4)),
+              ('DAT','Dallas Trojans','United States',30,None),
+              ('HOU','Houston Wolverines','United States',30,None),
+          ]
+          EXTRAS={'MEX':['Mexicah','Football Mexicah UDC'],'RGV':['RGV Dorados','Rio Grande Valley Dorados'],'TML':['Lagartos','Tamps Mex Lagartos'],'HOU':['Houston Shuttle','IAFL Houston','Houston IAFL'],'DAT':['IAFL Dallas']}
+          NOTES={'MEX':'2019 champion; won final 58-20.','RGV':'2019 runner-up.','TML':'Withdrew midseason; one documented game.','DAT':'Announced; no documented IAFL games. Logo identification provisional.','HOU':'Announced as Wolverines; also reported as Shuttle. No documented IAFL games. Logo identification provisional.'}
+          def read(p): return json.loads(Path(p).read_text(encoding='utf-8'))
+          def write(p,d):
+              p=Path(p); p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def unique(a): return list(dict.fromkeys(a))
+          def norms(a):
+              a=' '.join(a.lower().strip().split())
+              return unique([a,a.replace(' ','_'),a.replace('_',' ')])
+          missing=[f'assets/logos/iafl/{c.lower()}.png' for c,*_ in ROWS if not Path(f'assets/logos/iafl/{c.lower()}.png').is_file()]
+          if missing: raise SystemExit('Missing logo files:\n'+'\n'.join(missing))
+          teams=[]
+          for code,name,country,ovr,record in ROWS:
+              path=f'assets/logos/iafl/{code.lower()}.png'
+              with Image.open(path) as im:
+                  assert im.format=='PNG' and min(im.size)>=20,(name,im.size)
+                  im.verify()
+              ident=f'IAFL_{code}'; key=f'{ident}_2019'; played=record is not None
+              aliases=unique([name,code,ident,key,f'{name} 2019',f'IAFL {name}',f'IAFL {code}',*EXTRAS.get(code,[])])
+              t=dict(id=ident,code=code,name=name,aliases=aliases,league=LEAGUE,country=country,season=2019,logo=RAW+path,logo_source='User-supplied logo' if played else 'User-supplied historical crop; attribution provisional',emoji_name=ident.lower(),emoji_id=None,playable=True,status='historical',historical_category='historical_season' if played else 'never_played',roster_status='historical' if played else 'never',iafl_played=played,default_ruleset='ARENA',rating_version='IAFL_V1',rating_status='provisional' if played else 'hypothetical',rating_basis='User-approved simulation overall; neutral unit estimates, not measured statistics.' if played else 'User-approved conservative hypothetical overall; no documented IAFL games.',overall=ovr,stats=dict.fromkeys(FIELDS,ovr),season_note=NOTES.get(code,''))
+              if played: t.update(source_url=SOURCE,source_record={'wins':record[0],'losses':record[1]},record_scope='Source standings; excludes championship game')
+              else: t['source_record']=None
+              teams.append(t)
+          assert len(teams)==8
+          idx,browse,leagues,countries,rules=map(read,['catalogs/team_index.json','catalogs/browse.json','catalogs/leagues.json','catalogs/countries.json','catalogs/rulesets.json'])
+          old={k:v for k,v in idx['teams'].items() if v.get('league')!=LEAGUE}
+          removed=set(idx['teams'])-set(old); idx['teams']=dict(old)
+          touched=set()
+          for alias,e in list(idx['lookup'].items()):
+              keep=[k for k in e['keys'] if k not in removed]
+              if keep!=e['keys']:
+                  if keep: e['keys']=keep; touched.add(alias)
+                  else: del idx['lookup'][alias]
+          for pos,t in enumerate(teams):
+              key=f"{t['id']}_{t['season']}"; assert key not in idx['teams'],key
+              idx['teams'][key]={k:t[k] for k in ('id','season','name','league','code','status','logo')}|{'file':FILE,'position':pos}
+              for alias in unique([n for a in t['aliases'] for n in norms(a)]):
+                  e=idx['lookup'].setdefault(alias,{'keys':[],'count':0,'choices':''})
+                  if key not in e['keys']: e['keys'].append(key)
+                  touched.add(alias)
+          for alias in touched:
+              e=idx['lookup'][alias]; e['count']=len(e['keys'])
+              e['choices']='\n'.join(f"{idx['teams'][k]['name']} ({idx['teams'][k]['league']}, {idx['teams'][k]['season']}) — `!stats {k}`" for k in e['keys'])
+          assert len(idx['teams'])==len(old)+8 and all(idx['teams'][k]==v for k,v in old.items())
+          for t in teams:
+              key=f"{t['id']}_{t['season']}"; assert idx['lookup'][key.lower()]['keys']==[key]
+          pa=browse['pages']; al=browse['aliases']
+          old_pages={k for k in pa if k==LEAGUE or k.startswith(LEAGUE+'_')}
+          for k in old_pages: del pa[k]
+          for a,k in list(al.items()):
+              if k in old_pages: del al[a]
+          def page(key,title,body,aliases):
+              assert len(body)<=3900
+              pa[key]={'title':title,'body':body}
+              for a in aliases:
+                  for n in norms(a):
+                      assert n not in al or al[n]==key,(n,al.get(n),key)
+                      al[n]=key
+          def listing(ts):
+              return '\n'.join(f"`{t['id']}_2019` — {t['name']} ({t['overall']} OVR)"+(' · hypothetical' if not t['iafl_played'] else '') for t in ts)
+          played=[t for t in teams if t['iafl_played']]; never=[t for t in teams if not t['iafl_played']]
+          body='**2019 • 8 playable teams**\n\n`!leagues IAFL 2019` — all teams\n`!leagues IAFL never played` — announced teams\n\n**Participated**\n'+listing(played)+'\n\n**Announced, never played**\n'+listing(never)
+          page('IAFL',NAME,body,['iafl','international arena football league'])
+          page('IAFL_2019',NAME+' — 2019',listing(teams),['iafl 2019','iafl all'])
+          page('IAFL_NEVER_PLAYED',NAME+' — Announced teams',listing(never),['iafl never played','iafl announced'])
+          leagues['leagues']=[x for x in leagues['leagues'] if x['id']!=LEAGUE]+[dict(id=LEAGUE,name=NAME,aliases=['IAFL',NAME],category='arena',gender='men',type='arena',file=FILE)]
+          for cid in ('USA','MEX'):
+              country=next(c for c in countries['countries'] if c['id']==cid)
+              country['leagues']=unique(country['leagues']+[LEAGUE])
+          rules['league_defaults'][LEAGUE]='ARENA'
+          write(FILE,dict(schema=1,league=LEAGUE,season=2019,rating_version='IAFL_V1',rating_note='User-approved overall estimates; neutral unit splits; announced teams are hypothetical.',teams=teams))
+          for p,d in [('catalogs/team_index.json',idx),('catalogs/browse.json',browse),('catalogs/leagues.json',leagues),('catalogs/countries.json',countries),('catalogs/rulesets.json',rules)]: write(p,d)
+          print('Registered 8 IAFL teams, verified 8 logos, preserved existing index entries.')
+          PYTHON
+      - name: Commit IAFL catalog updates
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- teams/north_america/iafl.json catalogs/team_index.json catalogs/browse.json catalogs/leagues.json catalogs/countries.json catalogs/rulesets.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Register 2019 International Arena Football League'
+            git push origin HEAD:main
+          fi
