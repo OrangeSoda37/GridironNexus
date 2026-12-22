@@ -972,15 +972,16 @@
       "choices": "Houston Texans (NFL, 2026) — `!stats NFL_HOU_2026`"
     },
     "hou": {
-      "count": 5,
+      "count": 6,
       "keys": [
         "NFL_HOU_2026",
         "UFL_HOU_2026",
         "AFL_HOU_1960",
         "NCAA_FBS_HOU_2026",
-        "AF1_HOU_2027"
+        "AF1_HOU_2027",
+        "IAFL_HOU_2019"
       ],
-      "choices": "Houston Texans (NFL, 2026) — `!stats NFL_HOU_2026`\nHouston Gamblers (UFL, 2026) — `!stats UFL_HOU_2026`\nHouston Oilers (AFL, 1960) — `!stats AFL_HOU_1960`\nHouston Cougars (NCAA_FBS, 2026) — `!stats NCAA_FBS_HOU_2026`\nHouston Falcons (AF1, 2027) — `!stats AF1_HOU_2027`"
+      "choices": "Houston Texans (NFL, 2026) — `!stats NFL_HOU_2026`\nHouston Gamblers (UFL, 2026) — `!stats UFL_HOU_2026`\nHouston Oilers (AFL, 1960) — `!stats AFL_HOU_1960`\nHouston Cougars (NCAA_FBS, 2026) — `!stats NCAA_FBS_HOU_2026`\nHouston Falcons (AF1, 2027) — `!stats AF1_HOU_2027`\nHouston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
     },
     "houston texans": {
       "count": 1,
@@ -7709,12 +7710,13 @@
       "choices": "Dallas Texans (NFL, 1952) — `!stats NFL_DAT_1952`"
     },
     "dat": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NFL_DAT_1952",
-        "AFL_DAT_1960"
+        "AFL_DAT_1960",
+        "IAFL_DAT_2019"
       ],
-      "choices": "Dallas Texans (NFL, 1952) — `!stats NFL_DAT_1952`\nDallas Texans (AFL, 1960) — `!stats AFL_DAT_1960`"
+      "choices": "Dallas Texans (NFL, 1952) — `!stats NFL_DAT_1952`\nDallas Texans (AFL, 1960) — `!stats AFL_DAT_1960`\nDallas Trojans (IAFL, 2019) — `!stats IAFL_DAT_2019`"
     },
     "dallas_texans": {
       "count": 6,
@@ -18422,11 +18424,12 @@
       "choices": "TCU Horned Frogs (NCAA_FBS, 2026) — `!stats NCAA_FBS_TCU_2026`"
     },
     "tem": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_TEM_2026"
+        "NCAA_FBS_TEM_2026",
+        "IAFL_TEM_2019"
       ],
-      "choices": "Temple Owls (NCAA_FBS, 2026) — `!stats NCAA_FBS_TEM_2026`"
+      "choices": "Temple Owls (NCAA_FBS, 2026) — `!stats NCAA_FBS_TEM_2026`\nTemple Demons (IAFL, 2019) — `!stats IAFL_TEM_2019`"
     },
     "temple owls": {
       "count": 1,
@@ -28283,11 +28286,12 @@
       "choices": "UT Rio Grande Valley Vaqueros (NCAA_FCS, 2026) — `!stats NCAA_FCS_RGV_2026`"
     },
     "rgv": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FCS_RGV_2026"
+        "NCAA_FCS_RGV_2026",
+        "IAFL_RGV_2019"
       ],
-      "choices": "UT Rio Grande Valley Vaqueros (NCAA_FCS, 2026) — `!stats NCAA_FCS_RGV_2026`"
+      "choices": "UT Rio Grande Valley Vaqueros (NCAA_FCS, 2026) — `!stats NCAA_FCS_RGV_2026`\nRio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`"
     },
     "vaqueros": {
       "count": 1,
@@ -42911,10 +42915,11 @@
       "keys": [
         "NCAA_DIII_AUS_2026",
         "INT_AUS_2026",
-        "IND_AUS_2026"
+        "IND_AUS_2026",
+        "IAFL_AUS_2019"
       ],
-      "count": 3,
-      "choices": "Austin 'Roos (NCAA_DIII, 2026) — `!stats NCAA_DIII_AUS_2026`\nAustralia (INT, 2026) — `!stats INT_AUS_2026`\nAustin Falcons (IND, 2026) — `!stats IND_AUS_2026`"
+      "count": 4,
+      "choices": "Austin 'Roos (NCAA_DIII, 2026) — `!stats NCAA_DIII_AUS_2026`\nAustralia (INT, 2026) — `!stats INT_AUS_2026`\nAustin Falcons (IND, 2026) — `!stats IND_AUS_2026`\nAustin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
     },
     "'roos": {
       "keys": [
@@ -81822,10 +81827,11 @@
     },
     "mex": {
       "keys": [
-        "INT_MEX_2026"
+        "INT_MEX_2026",
+        "IAFL_MEX_2019"
       ],
-      "count": 1,
-      "choices": "Mexico (INT, 2026) — `!stats INT_MEX_2026`"
+      "count": 2,
+      "choices": "Mexico (INT, 2026) — `!stats INT_MEX_2026`\nFootball Mexicah (IAFL, 2019) — `!stats IAFL_MEX_2019`"
     },
     "int_mex": {
       "keys": [
@@ -186231,6 +186237,692 @@
       ],
       "count": 1,
       "choices": "North Texas Bulls (IND, 2022) — `!stats IND_NTB_2022`"
+    },
+    "football mexicah": {
+      "keys": [
+        "IAFL_MEX_2019"
+      ],
+      "count": 1,
+      "choices": "Football Mexicah (IAFL, 2019) — `!stats IAFL_MEX_2019`"
+    },
+    "football_mexicah": {
+      "keys": [
+        "IAFL_MEX_2019"
+      ],
+      "count": 1,
+      "choices": "Football Mexicah (IAFL, 2019) — `!stats IAFL_MEX_2019`"
+    },
+    "iafl_mex": {
+      "keys": [
+        "IAFL_MEX_2019"
+      ],
+      "count": 1,
+      "choices": "Football Mexicah (IAFL, 2019) — `!stats IAFL_MEX_2019`"
+    },
+    "iafl mex": {
+      "keys": [
+        "IAFL_MEX_2019"
+      ],
+      "count": 1,
+      "choices": "Football Mexicah (IAFL, 2019) — `!stats IAFL_MEX_2019`"
+    },
+    "iafl_mex_2019": {
+      "keys": [
+        "IAFL_MEX_2019"
+      ],
+      "count": 1,
+      "choices": "Football Mexicah (IAFL, 2019) — `!stats IAFL_MEX_2019`"
+    },
+    "iafl mex 2019": {
+      "keys": [
+        "IAFL_MEX_2019"
+      ],
+      "count": 1,
+      "choices": "Football Mexicah (IAFL, 2019) — `!stats IAFL_MEX_2019`"
+    },
+    "football mexicah 2019": {
+      "keys": [
+        "IAFL_MEX_2019"
+      ],
+      "count": 1,
+      "choices": "Football Mexicah (IAFL, 2019) — `!stats IAFL_MEX_2019`"
+    },
+    "football_mexicah_2019": {
+      "keys": [
+        "IAFL_MEX_2019"
+      ],
+      "count": 1,
+      "choices": "Football Mexicah (IAFL, 2019) — `!stats IAFL_MEX_2019`"
+    },
+    "iafl football mexicah": {
+      "keys": [
+        "IAFL_MEX_2019"
+      ],
+      "count": 1,
+      "choices": "Football Mexicah (IAFL, 2019) — `!stats IAFL_MEX_2019`"
+    },
+    "iafl_football_mexicah": {
+      "keys": [
+        "IAFL_MEX_2019"
+      ],
+      "count": 1,
+      "choices": "Football Mexicah (IAFL, 2019) — `!stats IAFL_MEX_2019`"
+    },
+    "mexicah": {
+      "keys": [
+        "IAFL_MEX_2019"
+      ],
+      "count": 1,
+      "choices": "Football Mexicah (IAFL, 2019) — `!stats IAFL_MEX_2019`"
+    },
+    "football mexicah udc": {
+      "keys": [
+        "IAFL_MEX_2019"
+      ],
+      "count": 1,
+      "choices": "Football Mexicah (IAFL, 2019) — `!stats IAFL_MEX_2019`"
+    },
+    "football_mexicah_udc": {
+      "keys": [
+        "IAFL_MEX_2019"
+      ],
+      "count": 1,
+      "choices": "Football Mexicah (IAFL, 2019) — `!stats IAFL_MEX_2019`"
+    },
+    "rio grande valley dorados": {
+      "keys": [
+        "IAFL_RGV_2019"
+      ],
+      "count": 1,
+      "choices": "Rio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`"
+    },
+    "rio_grande_valley_dorados": {
+      "keys": [
+        "IAFL_RGV_2019"
+      ],
+      "count": 1,
+      "choices": "Rio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`"
+    },
+    "iafl_rgv": {
+      "keys": [
+        "IAFL_RGV_2019"
+      ],
+      "count": 1,
+      "choices": "Rio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`"
+    },
+    "iafl rgv": {
+      "keys": [
+        "IAFL_RGV_2019"
+      ],
+      "count": 1,
+      "choices": "Rio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`"
+    },
+    "iafl_rgv_2019": {
+      "keys": [
+        "IAFL_RGV_2019"
+      ],
+      "count": 1,
+      "choices": "Rio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`"
+    },
+    "iafl rgv 2019": {
+      "keys": [
+        "IAFL_RGV_2019"
+      ],
+      "count": 1,
+      "choices": "Rio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`"
+    },
+    "rio grande valley dorados 2019": {
+      "keys": [
+        "IAFL_RGV_2019"
+      ],
+      "count": 1,
+      "choices": "Rio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`"
+    },
+    "rio_grande_valley_dorados_2019": {
+      "keys": [
+        "IAFL_RGV_2019"
+      ],
+      "count": 1,
+      "choices": "Rio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`"
+    },
+    "iafl rio grande valley dorados": {
+      "keys": [
+        "IAFL_RGV_2019"
+      ],
+      "count": 1,
+      "choices": "Rio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`"
+    },
+    "iafl_rio_grande_valley_dorados": {
+      "keys": [
+        "IAFL_RGV_2019"
+      ],
+      "count": 1,
+      "choices": "Rio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`"
+    },
+    "rgv dorados": {
+      "keys": [
+        "IAFL_RGV_2019"
+      ],
+      "count": 1,
+      "choices": "Rio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`"
+    },
+    "rgv_dorados": {
+      "keys": [
+        "IAFL_RGV_2019"
+      ],
+      "count": 1,
+      "choices": "Rio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`"
+    },
+    "tamps-mex lagartos": {
+      "keys": [
+        "IAFL_TML_2019"
+      ],
+      "count": 1,
+      "choices": "Tamps-Mex Lagartos (IAFL, 2019) — `!stats IAFL_TML_2019`"
+    },
+    "tamps-mex_lagartos": {
+      "keys": [
+        "IAFL_TML_2019"
+      ],
+      "count": 1,
+      "choices": "Tamps-Mex Lagartos (IAFL, 2019) — `!stats IAFL_TML_2019`"
+    },
+    "tml": {
+      "keys": [
+        "IAFL_TML_2019"
+      ],
+      "count": 1,
+      "choices": "Tamps-Mex Lagartos (IAFL, 2019) — `!stats IAFL_TML_2019`"
+    },
+    "iafl_tml": {
+      "keys": [
+        "IAFL_TML_2019"
+      ],
+      "count": 1,
+      "choices": "Tamps-Mex Lagartos (IAFL, 2019) — `!stats IAFL_TML_2019`"
+    },
+    "iafl tml": {
+      "keys": [
+        "IAFL_TML_2019"
+      ],
+      "count": 1,
+      "choices": "Tamps-Mex Lagartos (IAFL, 2019) — `!stats IAFL_TML_2019`"
+    },
+    "iafl_tml_2019": {
+      "keys": [
+        "IAFL_TML_2019"
+      ],
+      "count": 1,
+      "choices": "Tamps-Mex Lagartos (IAFL, 2019) — `!stats IAFL_TML_2019`"
+    },
+    "iafl tml 2019": {
+      "keys": [
+        "IAFL_TML_2019"
+      ],
+      "count": 1,
+      "choices": "Tamps-Mex Lagartos (IAFL, 2019) — `!stats IAFL_TML_2019`"
+    },
+    "tamps-mex lagartos 2019": {
+      "keys": [
+        "IAFL_TML_2019"
+      ],
+      "count": 1,
+      "choices": "Tamps-Mex Lagartos (IAFL, 2019) — `!stats IAFL_TML_2019`"
+    },
+    "tamps-mex_lagartos_2019": {
+      "keys": [
+        "IAFL_TML_2019"
+      ],
+      "count": 1,
+      "choices": "Tamps-Mex Lagartos (IAFL, 2019) — `!stats IAFL_TML_2019`"
+    },
+    "iafl tamps-mex lagartos": {
+      "keys": [
+        "IAFL_TML_2019"
+      ],
+      "count": 1,
+      "choices": "Tamps-Mex Lagartos (IAFL, 2019) — `!stats IAFL_TML_2019`"
+    },
+    "iafl_tamps-mex_lagartos": {
+      "keys": [
+        "IAFL_TML_2019"
+      ],
+      "count": 1,
+      "choices": "Tamps-Mex Lagartos (IAFL, 2019) — `!stats IAFL_TML_2019`"
+    },
+    "lagartos": {
+      "keys": [
+        "IAFL_TML_2019"
+      ],
+      "count": 1,
+      "choices": "Tamps-Mex Lagartos (IAFL, 2019) — `!stats IAFL_TML_2019`"
+    },
+    "tamps mex lagartos": {
+      "keys": [
+        "IAFL_TML_2019"
+      ],
+      "count": 1,
+      "choices": "Tamps-Mex Lagartos (IAFL, 2019) — `!stats IAFL_TML_2019`"
+    },
+    "tamps_mex_lagartos": {
+      "keys": [
+        "IAFL_TML_2019"
+      ],
+      "count": 1,
+      "choices": "Tamps-Mex Lagartos (IAFL, 2019) — `!stats IAFL_TML_2019`"
+    },
+    "austin wild": {
+      "keys": [
+        "IAFL_AUS_2019"
+      ],
+      "count": 1,
+      "choices": "Austin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
+    },
+    "austin_wild": {
+      "keys": [
+        "IAFL_AUS_2019"
+      ],
+      "count": 1,
+      "choices": "Austin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
+    },
+    "iafl_aus": {
+      "keys": [
+        "IAFL_AUS_2019"
+      ],
+      "count": 1,
+      "choices": "Austin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
+    },
+    "iafl aus": {
+      "keys": [
+        "IAFL_AUS_2019"
+      ],
+      "count": 1,
+      "choices": "Austin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
+    },
+    "iafl_aus_2019": {
+      "keys": [
+        "IAFL_AUS_2019"
+      ],
+      "count": 1,
+      "choices": "Austin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
+    },
+    "iafl aus 2019": {
+      "keys": [
+        "IAFL_AUS_2019"
+      ],
+      "count": 1,
+      "choices": "Austin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
+    },
+    "austin wild 2019": {
+      "keys": [
+        "IAFL_AUS_2019"
+      ],
+      "count": 1,
+      "choices": "Austin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
+    },
+    "austin_wild_2019": {
+      "keys": [
+        "IAFL_AUS_2019"
+      ],
+      "count": 1,
+      "choices": "Austin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
+    },
+    "iafl austin wild": {
+      "keys": [
+        "IAFL_AUS_2019"
+      ],
+      "count": 1,
+      "choices": "Austin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
+    },
+    "iafl_austin_wild": {
+      "keys": [
+        "IAFL_AUS_2019"
+      ],
+      "count": 1,
+      "choices": "Austin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
+    },
+    "san antonio knights": {
+      "keys": [
+        "IAFL_SAK_2019"
+      ],
+      "count": 1,
+      "choices": "San Antonio Knights (IAFL, 2019) — `!stats IAFL_SAK_2019`"
+    },
+    "san_antonio_knights": {
+      "keys": [
+        "IAFL_SAK_2019"
+      ],
+      "count": 1,
+      "choices": "San Antonio Knights (IAFL, 2019) — `!stats IAFL_SAK_2019`"
+    },
+    "sak": {
+      "keys": [
+        "IAFL_SAK_2019"
+      ],
+      "count": 1,
+      "choices": "San Antonio Knights (IAFL, 2019) — `!stats IAFL_SAK_2019`"
+    },
+    "iafl_sak": {
+      "keys": [
+        "IAFL_SAK_2019"
+      ],
+      "count": 1,
+      "choices": "San Antonio Knights (IAFL, 2019) — `!stats IAFL_SAK_2019`"
+    },
+    "iafl sak": {
+      "keys": [
+        "IAFL_SAK_2019"
+      ],
+      "count": 1,
+      "choices": "San Antonio Knights (IAFL, 2019) — `!stats IAFL_SAK_2019`"
+    },
+    "iafl_sak_2019": {
+      "keys": [
+        "IAFL_SAK_2019"
+      ],
+      "count": 1,
+      "choices": "San Antonio Knights (IAFL, 2019) — `!stats IAFL_SAK_2019`"
+    },
+    "iafl sak 2019": {
+      "keys": [
+        "IAFL_SAK_2019"
+      ],
+      "count": 1,
+      "choices": "San Antonio Knights (IAFL, 2019) — `!stats IAFL_SAK_2019`"
+    },
+    "san antonio knights 2019": {
+      "keys": [
+        "IAFL_SAK_2019"
+      ],
+      "count": 1,
+      "choices": "San Antonio Knights (IAFL, 2019) — `!stats IAFL_SAK_2019`"
+    },
+    "san_antonio_knights_2019": {
+      "keys": [
+        "IAFL_SAK_2019"
+      ],
+      "count": 1,
+      "choices": "San Antonio Knights (IAFL, 2019) — `!stats IAFL_SAK_2019`"
+    },
+    "iafl san antonio knights": {
+      "keys": [
+        "IAFL_SAK_2019"
+      ],
+      "count": 1,
+      "choices": "San Antonio Knights (IAFL, 2019) — `!stats IAFL_SAK_2019`"
+    },
+    "iafl_san_antonio_knights": {
+      "keys": [
+        "IAFL_SAK_2019"
+      ],
+      "count": 1,
+      "choices": "San Antonio Knights (IAFL, 2019) — `!stats IAFL_SAK_2019`"
+    },
+    "temple demons": {
+      "keys": [
+        "IAFL_TEM_2019"
+      ],
+      "count": 1,
+      "choices": "Temple Demons (IAFL, 2019) — `!stats IAFL_TEM_2019`"
+    },
+    "temple_demons": {
+      "keys": [
+        "IAFL_TEM_2019"
+      ],
+      "count": 1,
+      "choices": "Temple Demons (IAFL, 2019) — `!stats IAFL_TEM_2019`"
+    },
+    "iafl_tem": {
+      "keys": [
+        "IAFL_TEM_2019"
+      ],
+      "count": 1,
+      "choices": "Temple Demons (IAFL, 2019) — `!stats IAFL_TEM_2019`"
+    },
+    "iafl tem": {
+      "keys": [
+        "IAFL_TEM_2019"
+      ],
+      "count": 1,
+      "choices": "Temple Demons (IAFL, 2019) — `!stats IAFL_TEM_2019`"
+    },
+    "iafl_tem_2019": {
+      "keys": [
+        "IAFL_TEM_2019"
+      ],
+      "count": 1,
+      "choices": "Temple Demons (IAFL, 2019) — `!stats IAFL_TEM_2019`"
+    },
+    "iafl tem 2019": {
+      "keys": [
+        "IAFL_TEM_2019"
+      ],
+      "count": 1,
+      "choices": "Temple Demons (IAFL, 2019) — `!stats IAFL_TEM_2019`"
+    },
+    "temple demons 2019": {
+      "keys": [
+        "IAFL_TEM_2019"
+      ],
+      "count": 1,
+      "choices": "Temple Demons (IAFL, 2019) — `!stats IAFL_TEM_2019`"
+    },
+    "temple_demons_2019": {
+      "keys": [
+        "IAFL_TEM_2019"
+      ],
+      "count": 1,
+      "choices": "Temple Demons (IAFL, 2019) — `!stats IAFL_TEM_2019`"
+    },
+    "iafl temple demons": {
+      "keys": [
+        "IAFL_TEM_2019"
+      ],
+      "count": 1,
+      "choices": "Temple Demons (IAFL, 2019) — `!stats IAFL_TEM_2019`"
+    },
+    "iafl_temple_demons": {
+      "keys": [
+        "IAFL_TEM_2019"
+      ],
+      "count": 1,
+      "choices": "Temple Demons (IAFL, 2019) — `!stats IAFL_TEM_2019`"
+    },
+    "dallas trojans": {
+      "keys": [
+        "IAFL_DAT_2019"
+      ],
+      "count": 1,
+      "choices": "Dallas Trojans (IAFL, 2019) — `!stats IAFL_DAT_2019`"
+    },
+    "dallas_trojans": {
+      "keys": [
+        "IAFL_DAT_2019"
+      ],
+      "count": 1,
+      "choices": "Dallas Trojans (IAFL, 2019) — `!stats IAFL_DAT_2019`"
+    },
+    "iafl_dat": {
+      "keys": [
+        "IAFL_DAT_2019"
+      ],
+      "count": 1,
+      "choices": "Dallas Trojans (IAFL, 2019) — `!stats IAFL_DAT_2019`"
+    },
+    "iafl dat": {
+      "keys": [
+        "IAFL_DAT_2019"
+      ],
+      "count": 1,
+      "choices": "Dallas Trojans (IAFL, 2019) — `!stats IAFL_DAT_2019`"
+    },
+    "iafl_dat_2019": {
+      "keys": [
+        "IAFL_DAT_2019"
+      ],
+      "count": 1,
+      "choices": "Dallas Trojans (IAFL, 2019) — `!stats IAFL_DAT_2019`"
+    },
+    "iafl dat 2019": {
+      "keys": [
+        "IAFL_DAT_2019"
+      ],
+      "count": 1,
+      "choices": "Dallas Trojans (IAFL, 2019) — `!stats IAFL_DAT_2019`"
+    },
+    "dallas trojans 2019": {
+      "keys": [
+        "IAFL_DAT_2019"
+      ],
+      "count": 1,
+      "choices": "Dallas Trojans (IAFL, 2019) — `!stats IAFL_DAT_2019`"
+    },
+    "dallas_trojans_2019": {
+      "keys": [
+        "IAFL_DAT_2019"
+      ],
+      "count": 1,
+      "choices": "Dallas Trojans (IAFL, 2019) — `!stats IAFL_DAT_2019`"
+    },
+    "iafl dallas trojans": {
+      "keys": [
+        "IAFL_DAT_2019"
+      ],
+      "count": 1,
+      "choices": "Dallas Trojans (IAFL, 2019) — `!stats IAFL_DAT_2019`"
+    },
+    "iafl_dallas_trojans": {
+      "keys": [
+        "IAFL_DAT_2019"
+      ],
+      "count": 1,
+      "choices": "Dallas Trojans (IAFL, 2019) — `!stats IAFL_DAT_2019`"
+    },
+    "iafl dallas": {
+      "keys": [
+        "IAFL_DAT_2019"
+      ],
+      "count": 1,
+      "choices": "Dallas Trojans (IAFL, 2019) — `!stats IAFL_DAT_2019`"
+    },
+    "iafl_dallas": {
+      "keys": [
+        "IAFL_DAT_2019"
+      ],
+      "count": 1,
+      "choices": "Dallas Trojans (IAFL, 2019) — `!stats IAFL_DAT_2019`"
+    },
+    "houston wolverines": {
+      "keys": [
+        "IAFL_HOU_2019"
+      ],
+      "count": 1,
+      "choices": "Houston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
+    },
+    "houston_wolverines": {
+      "keys": [
+        "IAFL_HOU_2019"
+      ],
+      "count": 1,
+      "choices": "Houston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
+    },
+    "iafl_hou": {
+      "keys": [
+        "IAFL_HOU_2019"
+      ],
+      "count": 1,
+      "choices": "Houston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
+    },
+    "iafl hou": {
+      "keys": [
+        "IAFL_HOU_2019"
+      ],
+      "count": 1,
+      "choices": "Houston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
+    },
+    "iafl_hou_2019": {
+      "keys": [
+        "IAFL_HOU_2019"
+      ],
+      "count": 1,
+      "choices": "Houston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
+    },
+    "iafl hou 2019": {
+      "keys": [
+        "IAFL_HOU_2019"
+      ],
+      "count": 1,
+      "choices": "Houston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
+    },
+    "houston wolverines 2019": {
+      "keys": [
+        "IAFL_HOU_2019"
+      ],
+      "count": 1,
+      "choices": "Houston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
+    },
+    "houston_wolverines_2019": {
+      "keys": [
+        "IAFL_HOU_2019"
+      ],
+      "count": 1,
+      "choices": "Houston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
+    },
+    "iafl houston wolverines": {
+      "keys": [
+        "IAFL_HOU_2019"
+      ],
+      "count": 1,
+      "choices": "Houston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
+    },
+    "iafl_houston_wolverines": {
+      "keys": [
+        "IAFL_HOU_2019"
+      ],
+      "count": 1,
+      "choices": "Houston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
+    },
+    "houston shuttle": {
+      "keys": [
+        "IAFL_HOU_2019"
+      ],
+      "count": 1,
+      "choices": "Houston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
+    },
+    "houston_shuttle": {
+      "keys": [
+        "IAFL_HOU_2019"
+      ],
+      "count": 1,
+      "choices": "Houston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
+    },
+    "iafl houston": {
+      "keys": [
+        "IAFL_HOU_2019"
+      ],
+      "count": 1,
+      "choices": "Houston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
+    },
+    "iafl_houston": {
+      "keys": [
+        "IAFL_HOU_2019"
+      ],
+      "count": 1,
+      "choices": "Houston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
+    },
+    "houston iafl": {
+      "keys": [
+        "IAFL_HOU_2019"
+      ],
+      "count": 1,
+      "choices": "Houston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
+    },
+    "houston_iafl": {
+      "keys": [
+        "IAFL_HOU_2019"
+      ],
+      "count": 1,
+      "choices": "Houston Wolverines (IAFL, 2019) — `!stats IAFL_HOU_2019`"
     }
   },
   "teams": {
@@ -206311,6 +207003,94 @@
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ind/1000226126.png",
       "file": "teams/north_america/ind.json",
       "position": 27
+    },
+    "IAFL_MEX_2019": {
+      "id": "IAFL_MEX",
+      "season": 2019,
+      "name": "Football Mexicah",
+      "league": "IAFL",
+      "code": "MEX",
+      "status": "historical",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/iafl/mex.png",
+      "file": "teams/north_america/iafl.json",
+      "position": 0
+    },
+    "IAFL_RGV_2019": {
+      "id": "IAFL_RGV",
+      "season": 2019,
+      "name": "Rio Grande Valley Dorados",
+      "league": "IAFL",
+      "code": "RGV",
+      "status": "historical",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/iafl/rgv.png",
+      "file": "teams/north_america/iafl.json",
+      "position": 1
+    },
+    "IAFL_TML_2019": {
+      "id": "IAFL_TML",
+      "season": 2019,
+      "name": "Tamps-Mex Lagartos",
+      "league": "IAFL",
+      "code": "TML",
+      "status": "historical",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/iafl/tml.png",
+      "file": "teams/north_america/iafl.json",
+      "position": 2
+    },
+    "IAFL_AUS_2019": {
+      "id": "IAFL_AUS",
+      "season": 2019,
+      "name": "Austin Wild",
+      "league": "IAFL",
+      "code": "AUS",
+      "status": "historical",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/iafl/aus.png",
+      "file": "teams/north_america/iafl.json",
+      "position": 3
+    },
+    "IAFL_SAK_2019": {
+      "id": "IAFL_SAK",
+      "season": 2019,
+      "name": "San Antonio Knights",
+      "league": "IAFL",
+      "code": "SAK",
+      "status": "historical",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/iafl/sak.png",
+      "file": "teams/north_america/iafl.json",
+      "position": 4
+    },
+    "IAFL_TEM_2019": {
+      "id": "IAFL_TEM",
+      "season": 2019,
+      "name": "Temple Demons",
+      "league": "IAFL",
+      "code": "TEM",
+      "status": "historical",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/iafl/tem.png",
+      "file": "teams/north_america/iafl.json",
+      "position": 5
+    },
+    "IAFL_DAT_2019": {
+      "id": "IAFL_DAT",
+      "season": 2019,
+      "name": "Dallas Trojans",
+      "league": "IAFL",
+      "code": "DAT",
+      "status": "historical",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/iafl/dat.png",
+      "file": "teams/north_america/iafl.json",
+      "position": 6
+    },
+    "IAFL_HOU_2019": {
+      "id": "IAFL_HOU",
+      "season": 2019,
+      "name": "Houston Wolverines",
+      "league": "IAFL",
+      "code": "HOU",
+      "status": "historical",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/iafl/hou.png",
+      "file": "teams/north_america/iafl.json",
+      "position": 7
     }
   }
 }
