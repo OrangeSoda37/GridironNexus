@@ -1,0 +1,120 @@
+name: NFL 1970s season expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install historical seasons
+        run: |
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+          C='teams/historical/nfl_historical.json'
+          I='catalogs/team_index.json'
+          B='catalogs/browse.json'
+          def read(p): return json.loads(Path(p).read_text())
+          cat,idx,browse=map(read,(C,I,B))
+          modern=read('teams/north_america/nfl.json')['teams']
+          teams=cat['teams']
+          key=lambda t:f"{t['id']}_{t['season']}"
+          positions={key(t):i for i,t in enumerate(teams)}
+          assert len(positions)==len(teams), 'Duplicate historical team-season keys'
+          # Code, wins, losses, ties, points for, points against (standings tables).
+          raw={
+          1970:'BALC 11 2 1 321 234; MIA 10 4 0 297 228; NYJ 4 10 0 255 286; BUF 3 10 1 204 337; BOP 2 12 0 149 361; CIN 8 6 0 312 255; CLE 7 7 0 286 265; PIT 5 9 0 210 272; HOUO 3 10 1 217 352; OAK 8 4 2 300 293; KCC 7 5 2 272 244; SDC 5 6 3 282 278; DEN 5 8 1 253 264; DAL 10 4 0 299 221; NYG 9 5 0 301 270; SLC 8 5 1 325 228; WASR 6 8 0 297 314; PHI 3 10 1 241 332; MIN 12 2 0 335 143; DET 10 4 0 347 202; GNB 6 8 0 196 293; CHI 6 8 0 256 261; SFO 10 3 1 352 267; LAR 9 4 1 325 202; ATL 4 8 2 206 261; NOS 2 11 1 172 347',
+          1971:'MIA 10 3 1 315 174; BALC 10 4 0 313 140; NEP 6 8 0 238 325; NYJ 6 8 0 212 299; BUF 1 13 0 184 394; CLE 9 5 0 285 273; PIT 6 8 0 246 292; HOUO 4 9 1 251 330; CIN 4 10 0 284 265; KCC 10 3 1 302 208; OAK 8 4 2 344 278; SDC 6 8 0 311 341; DEN 4 9 1 203 275; DAL 11 3 0 406 222; WASR 9 4 1 276 190; PHI 6 7 1 221 302; SLC 4 9 1 231 279; NYG 4 10 0 228 362; MIN 11 3 0 245 139; DET 7 6 1 341 286; CHI 6 8 0 185 276; GNB 4 8 2 274 298; SFO 9 5 0 300 216; LAR 8 5 1 313 260; ATL 7 6 1 274 277; NOS 4 8 2 266 347',
+          1972:'MIA 14 0 0 385 171; NYJ 7 7 0 367 324; BALC 5 9 0 235 252; BUF 4 9 1 257 377; NEP 3 11 0 192 446; PIT 11 3 0 343 175; CLE 10 4 0 268 249; CIN 8 6 0 299 229; HOUO 1 13 0 164 380; OAK 10 3 1 365 248; KCC 8 6 0 287 254; DEN 5 9 0 325 350; SDC 4 9 1 264 344; WASR 11 3 0 336 218; DAL 10 4 0 319 240; NYG 8 6 0 331 247; SLC 4 9 1 193 303; PHI 2 11 1 145 352; GNB 10 4 0 304 226; DET 8 5 1 339 290; MIN 7 7 0 301 252; CHI 4 9 1 225 275; SFO 8 5 1 353 249; ATL 7 7 0 269 274; LAR 6 7 1 291 286; NOS 2 11 1 215 361',
+          1973:'MIA 12 2 0 343 150; BUF 9 5 0 259 230; NEP 5 9 0 258 300; NYJ 4 10 0 240 306; BALC 4 10 0 226 341; CIN 10 4 0 286 231; PIT 10 4 0 347 210; CLE 7 5 2 234 255; HOUO 1 13 0 199 447; OAK 9 4 1 292 175; KCC 7 5 2 231 192; DEN 7 5 2 354 296; SDC 2 11 1 188 386; DAL 10 4 0 382 203; WASR 10 4 0 325 198; PHI 5 8 1 310 393; SLC 4 9 1 286 365; NYG 2 11 1 226 362; MIN 12 2 0 296 168; DET 6 7 1 271 247; GNB 5 7 2 202 259; CHI 3 11 0 195 334; LAR 12 2 0 388 178; ATL 9 5 0 318 224; SFO 5 9 0 262 319; NOS 5 9 0 163 312',
+          1974:'MIA 11 3 0 327 216; BUF 9 5 0 264 244; NYJ 7 7 0 279 300; NEP 7 7 0 348 289; BALC 2 12 0 190 329; PIT 10 3 1 305 189; HOUO 7 7 0 236 282; CIN 7 7 0 283 259; CLE 4 10 0 251 344; OAK 12 2 0 355 228; DEN 7 6 1 302 294; KCC 5 9 0 233 293; SDC 5 9 0 212 285; SLC 10 4 0 285 218; WASR 10 4 0 320 196; DAL 8 6 0 297 235; PHI 7 7 0 242 217; NYG 2 12 0 195 299; MIN 10 4 0 310 195; DET 7 7 0 256 270; GNB 6 8 0 210 206; CHI 4 10 0 152 279; LAR 10 4 0 263 181; SFO 6 8 0 226 236; NOS 5 9 0 166 263; ATL 3 11 0 111 271',
+          1975:'BALC 10 4 0 395 269; MIA 10 4 0 357 222; BUF 8 6 0 420 355; NYJ 3 11 0 258 433; NEP 3 11 0 258 358; PIT 12 2 0 373 162; CIN 11 3 0 340 246; HOUO 10 4 0 293 226; CLE 3 11 0 218 372; OAK 11 3 0 375 255; DEN 6 8 0 254 307; KCC 5 9 0 282 341; SDC 2 12 0 189 345; SLC 11 3 0 356 276; DAL 10 4 0 350 268; WASR 8 6 0 325 276; NYG 5 9 0 216 306; PHI 4 10 0 225 302; MIN 12 2 0 377 180; DET 7 7 0 245 262; CHI 4 10 0 191 379; GNB 4 10 0 226 285; LAR 12 2 0 312 135; SFO 5 9 0 255 286; ATL 4 10 0 240 289; NOS 2 12 0 165 360',
+          1976:'BALC 11 3 0 417 246; NEP 11 3 0 376 236; MIA 6 8 0 263 264; NYJ 3 11 0 169 383; BUF 2 12 0 245 363; PIT 10 4 0 342 138; CIN 10 4 0 335 210; CLE 9 5 0 267 287; HOUO 5 9 0 222 273; OAK 13 1 0 350 237; DEN 9 5 0 315 206; SDC 6 8 0 248 285; KCC 5 9 0 290 376; TBB 0 14 0 125 412; DAL 11 3 0 296 194; WASR 10 4 0 291 217; SLC 10 4 0 309 267; PHI 4 10 0 165 286; NYG 3 11 0 170 250; MIN 11 2 1 305 176; CHI 7 7 0 253 216; DET 6 8 0 262 220; GNB 5 9 0 218 299; LAR 10 3 1 351 190; SFO 8 6 0 270 190; NOS 4 10 0 253 346; ATL 4 10 0 172 312; SEA 2 12 0 229 429',
+          1977:'BALC 10 4 0 295 221; MIA 10 4 0 313 197; NEP 9 5 0 278 217; NYJ 3 11 0 191 300; BUF 3 11 0 160 313; PIT 9 5 0 283 243; HOUO 8 6 0 299 230; CIN 8 6 0 238 235; CLE 6 8 0 269 267; DEN 12 2 0 274 148; OAK 11 3 0 351 230; SDC 7 7 0 222 205; SEA 5 9 0 282 373; KCC 2 12 0 225 349; DAL 12 2 0 345 212; WASR 9 5 0 196 189; SLC 7 7 0 272 287; PHI 5 9 0 220 207; NYG 5 9 0 181 265; MIN 9 5 0 231 227; CHI 9 5 0 255 253; DET 6 8 0 183 252; GNB 4 10 0 134 219; TBB 2 12 0 103 223; LAR 10 4 0 302 146; ATL 7 7 0 179 129; SFO 5 9 0 220 260; NOS 3 11 0 232 336',
+          1978:'NEP 11 5 0 358 286; MIA 11 5 0 372 254; NYJ 8 8 0 359 364; BUF 5 11 0 302 354; BALC 5 11 0 239 421; PIT 14 2 0 356 195; HOUO 10 6 0 283 298; CLE 8 8 0 334 356; CIN 4 12 0 252 284; DEN 10 6 0 282 198; OAK 9 7 0 311 283; SEA 9 7 0 345 358; SDC 9 7 0 355 309; KCC 4 12 0 243 327; DAL 12 4 0 384 208; PHI 9 7 0 270 250; WASR 8 8 0 273 283; SLC 6 10 0 248 296; NYG 6 10 0 264 298; MIN 8 7 1 294 306; GNB 8 7 1 249 269; DET 7 9 0 290 300; CHI 7 9 0 253 274; TBB 5 11 0 241 259; LAR 12 4 0 316 245; ATL 9 7 0 240 290; NOS 7 9 0 281 298; SFO 2 14 0 219 350',
+          1979:'MIA 10 6 0 341 257; NEP 9 7 0 411 326; NYJ 8 8 0 337 383; BUF 7 9 0 268 279; BALC 5 11 0 271 351; PIT 12 4 0 416 262; HOUO 11 5 0 362 331; CLE 9 7 0 359 352; CIN 4 12 0 337 421; SDC 12 4 0 411 246; DEN 10 6 0 289 262; SEA 9 7 0 378 372; OAK 9 7 0 365 337; KCC 7 9 0 238 262; DAL 11 5 0 371 313; PHI 11 5 0 339 282; WASR 10 6 0 348 295; NYG 6 10 0 237 323; SLC 5 11 0 307 358; TBB 10 6 0 273 237; CHI 10 6 0 306 249; MIN 7 9 0 259 337; GNB 5 11 0 246 316; DET 2 14 0 219 365; LAR 9 7 0 323 309; NOS 8 8 0 370 360; ATL 6 10 0 300 388; SFO 2 14 0 308 416',
+          }
+          expected={1970: 26, 1971: 26, 1972: 26, 1973: 26, 1974: 26, 1975: 26, 1976: 28, 1977: 28, 1978: 28, 1979: 28}
+          champs={1970: 'BALC', 1971: 'DAL', 1972: 'MIA', 1973: 'MIA', 1974: 'PIT', 1975: 'PIT', 1976: 'OAK', 1977: 'DAL', 1978: 'PIT', 1979: 'PIT'}
+          names={'CLE': 'Cleveland Browns', 'NYG': 'New York Giants', 'PIT': 'Pittsburgh Steelers', 'PHI': 'Philadelphia Eagles', 'SLC': 'St. Louis Cardinals', 'WASR': 'Washington Redskins', 'LAR': 'Los Angeles Rams', 'CHI': 'Chicago Bears', 'DET': 'Detroit Lions', 'SFO': 'San Francisco 49ers', 'GNB': 'Green Bay Packers', 'BALC': 'Baltimore Colts', 'DAL': 'Dallas Cowboys', 'MIN': 'Minnesota Vikings', 'ATL': 'Atlanta Falcons', 'NOS': 'New Orleans Saints', 'MIA': 'Miami Dolphins', 'NYJ': 'New York Jets', 'BUF': 'Buffalo Bills', 'BOP': 'Boston Patriots', 'CIN': 'Cincinnati Bengals', 'HOUO': 'Houston Oilers', 'OAK': 'Oakland Raiders', 'KCC': 'Kansas City Chiefs', 'SDC': 'San Diego Chargers', 'DEN': 'Denver Broncos', 'NEP': 'New England Patriots', 'TBB': 'Tampa Bay Buccaneers', 'SEA': 'Seattle Seahawks'}
+          # Use closest historical image for the same code/name, or the modern same-city identity.
+          all_templates=[t for t in teams+modern if t['league']=='NFL']
+          generic='https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png'
+          def template(code,y):
+              options=[t for t in all_templates if t['code']==code and t['name']==names[code]]
+              if options: return min(options,key=lambda t:abs(t['season']-y))
+              return dict(id='NFL_'+code,code=code,name=names[code],league='NFL',country='USA',logo=generic,logo_source='Neutral NFL placeholder; no new logo required',emoji_id=None)
+          def clamp(v,lo=10,hi=200): return max(lo,min(hi,round(v)))
+          affected=set()
+          for y,block in raw.items():
+              rows=[(p[0],*map(int,p[1:])) for p in (s.split() for s in block.split(';'))]
+              assert len(rows)==expected[y] and len({r[0] for r in rows})==expected[y]
+              assert sum(r[1] for r in rows)==sum(r[2] for r in rows)
+              assert sum(r[4] for r in rows)==sum(r[5] for r in rows)
+              assert all(sum(r[1:4])==(14 if y<1978 else 16) for r in rows)
+              avg=sum(r[4] for r in rows)/sum(sum(r[1:4]) for r in rows)
+              for j,(code,w,l,t,pf,pa) in enumerate(rows):
+                  k=f'NFL_{code}_{y}'
+                  name=names[code]
+                  base=template(code,y)
+                  g=w+l+t
+                  pct=(w+0.5*t+2)/(g+4)
+                  off=(pf+4*avg)/(g+4)
+                  allowed=(pa+4*avg)/(g+4)
+                  # Same scoring-rate framework, with a modest era adjustment.
+                  o=135+32*(pct-.5)+20*(off/max(avg,1)-1)
+                  d=134+32*(pct-.5)+20*(1-allowed/max(avg,1))
+                  s=123+30*(pct-.5)
+                  pass_factor=1.03+.004*(y-1970)
+                  stats=dict(passing_offense=clamp(o*pass_factor,40,190),rushing_offense=clamp(o*1.10,60,190),passing_defense=clamp(d*1.02,50,190),rushing_defense=clamp(d*1.08,60,190),special_teams=clamp(s,65,150),discipline=clamp(s+3,65,155))
+                  pos=positions.get(k)
+                  x=dict(teams[pos] if pos is not None else base)
+                  sizes=[5,4,4+(y>=1976),5,4+(y>=1977),4+(y==1976)]
+                  ends=[sum(sizes[:i+1]) for i in range(6)]
+                  group=next(i for i,end in enumerate(ends) if j<end)
+                  conference='AFC' if group<3 else 'NFC'
+                  division=('East','Central','West')[group%3]
+                  x.update(id='NFL_'+code,code=code,name=name,league='NFL',country='USA',season=y,conference=conference,division=division,emoji_name=f'nfl_{code.lower()}_{y}',stats=stats,overall=round(sum(stats.values())/6),playable=True,status='historical',rating_status='estimated',rating_version='NFL_1970S_V1',rating_basis='Season record and scoring rates, era-adjusted simulation estimates; no measured unit splits.',rating_source=f'https://en.wikipedia.org/wiki/{y}_NFL_season',record=dict(wins=w,losses=l,ties=t,points_for=pf,points_against=pa),champion=code==champs[y])
+                  x['aliases']=list(dict.fromkeys(x.get('aliases',[]) if pos is not None else []))
+                  x['aliases']=list(dict.fromkeys(x['aliases']+[name,name.replace(' ','_'),f'{name} {y}',code,x['id'],k]))
+                  if pos is None:
+                      pos=len(teams);positions[k]=pos;teams.append(x);x['emoji_id']=None
+                  else: teams[pos]=x
+                  idx['teams'][k]=dict(id=x['id'],season=y,name=name,league='NFL',code=code,file=C,position=pos)
+                  affected.add(k)
+                  for a in x['aliases']:
+                      for alias in {a.lower(),a.lower().replace(' ','_')}:
+                          e=idx['lookup'].setdefault(alias,dict(keys=[]))
+                          if k not in e['keys']: e['keys'].append(k)
+          for alias,e in idx['lookup'].items():
+              if affected.intersection(e['keys']):
+                  e['keys']=list(dict.fromkeys(e['keys']))
+                  e['count']=len(e['keys'])
+                  e['choices']='\n'.join(f"{idx['teams'][k]['name']} ({idx['teams'][k]['league']}, {idx['teams'][k]['season']}) — `!stats {k}`" for k in e['keys'])
+          for y,n in expected.items():
+              a=[x for x in teams if x['league']=='NFL' and x['season']==y]
+              assert len(a)==n,(y,len(a),n)
+              assert sum(x.get('champion',False) for x in a)==1
+              for x in a: assert idx['teams'][key(x)]['position']==positions[key(x)]
+              p=f'NFL_{y}'
+              browse['aliases'][f'nfl {y}']=p
+              browse['aliases'][f'nfl_{y}']=p
+              browse['pages'][p]={'title':f'🇺🇸 NFL Historical — {y}','body':'\n'.join(f"`{key(x)}` — {x['name']}" for x in sorted(a,key=lambda x:x['name']))}
+          hist=browse['pages']['NFL_HIST']
+          years=set(map(int,re.findall(r'!leagues NFL (\d{4})',hist['body'])))|set(expected)
+          hist['body']='\n'.join(f'`!leagues NFL {y}`' for y in sorted(years))
+          assert len(affected)==268
+          for p,d in [(C,cat),(I,idx),(B,browse)]: Path(p).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          print('Validated 268 NFL team-seasons from 1970–1979.')
+          PY
+      - name: Commit season expansion
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/historical/nfl_historical.json catalogs/team_index.json catalogs/browse.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Expand NFL historical seasons 1970–1979"
+            git push
+          fi
