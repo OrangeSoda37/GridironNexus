@@ -1,0 +1,233 @@
+name: WLAF complete 1991-1997 expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: wlaf-expansion
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install image and HTML readers
+        run: python -m pip install requests beautifulsoup4 pillow
+      - name: Install all WLAF seasons and logos
+        run: |
+          python - <<'PYTHON'
+          import copy, io, json, re, time, hashlib, os
+          from collections import defaultdict
+          from pathlib import Path
+          from urllib.parse import urljoin, urlparse
+          import requests
+          from bs4 import BeautifulSoup
+          from PIL import Image
+
+          def primary_links(soup,url):
+              # Limit selection to the actual Primary Logos History section, not alternate,
+              # anniversary, helmet or franchise timeline links.
+              heads=[h for h in soup.find_all(['h2','h3','h4','h5']) if 'primary logos history' in h.get_text(' ',strip=True).lower()]
+              if not heads: return []
+              head=heads[0]; level=int(head.name[1]); found=[]
+              for tag in head.next_elements:
+                  if getattr(tag,'name',None) in {'h1','h2','h3','h4','h5'} and int(tag.name[1])<=level: break
+                  if getattr(tag,'name',None)!='a' or not tag.get('href'): continue
+                  link=urljoin(url,tag['href']); p=urlparse(link)
+                  if p.hostname not in {'sportslogos.net','www.sportslogos.net'}: continue
+                  if '/logos/view/' in p.path and re.search(r'/Primary[-_]Logo/?$',p.path,re.I):
+                      found.append(link.split('?')[0].rstrip('/'))
+              return list(dict.fromkeys(found))
+
+          def detail(soup,url):
+              pat=r'Primary\s+Logo\s*\(\s*(\d{4})(?:\s*[-–—]\s*(\d{4}|Pres(?:ent)?\.?))?\s*\)'
+              match=None
+              for h in soup.find_all(['h1','h2','h3','h4','h5']):
+                  match=re.search(pat,h.get_text(' ',strip=True),re.I)
+                  if match: break
+              if not match: raise ValueError('No dated primary logo heading')
+              start=int(match[1]); end=int(match[2]) if match[2] and match[2].isdigit() else 9999 if match[2] else start
+              if not (1800<=start<=2026 and start<=end): raise ValueError('Invalid date range')
+              images=[]
+              for a in soup.find_all('a',href=True):
+                  u=urljoin(url,a['href']); p=urlparse(u)
+                  if p.hostname=='content.sportslogos.net' and '/logos/' in p.path and '/full/' in p.path: images.append(u)
+              if not images:
+                  for im in soup.find_all('img'):
+                      if 'primary logo' not in im.get('alt','').lower(): continue
+                      for attr in ['data-src','src']:
+                          if not im.get(attr): continue
+                          u=urljoin(url,im[attr]); p=urlparse(u)
+                          if p.hostname=='content.sportslogos.net' and '/logos/' in p.path and '/full/' in p.path: images.append(u)
+              images=list(dict.fromkeys(images))
+              if not images: raise ValueError('No full-size primary image URL')
+              return start,end,images[0]
+
+          def choose(variants,year):
+              matches=[v for v in variants if v['start']<=year<=v['end']]
+              if not matches: return None
+              # The later starting design takes precedence in an overlapping season.
+              return sorted(matches,key=lambda v:(-v['start'],v['end'],v['source']))[0]
+
+          class Client:
+              def __init__(self):
+                  self.s=requests.Session(); self.s.headers['User-Agent']='GridironNexus historical logo reference project'
+              def fetch(self,url):
+                  # One request at a time, with spacing; do not bypass access restrictions.
+                  time.sleep(.75)
+                  r=self.s.get(url,timeout=(10,30)); r.raise_for_status()
+                  if len(r.content)>12*1024*1024: raise ValueError('Response too large')
+                  return r.content
+              def soup(self,url): return BeautifulSoup(self.fetch(url),'html.parser')
+
+
+          RAW={
+          1991:'LON 9 1 0 310 121; BAR 8 2 0 206 126; FRA 7 3 0 155 139; NYN 5 5 0 257 155; ORL 5 5 0 242 286; MTL 4 6 0 145 244; RAL 0 10 0 123 300; BIR 5 5 0 140 140; SAR 4 6 0 176 196; SAC 3 7 0 179 226',
+          1992:'BAR 5 5 0 104 161; FRA 3 7 0 150 257; LON 2 7 1 178 203; ORL 8 2 0 247 127; NYN 6 4 0 284 188; MTL 2 8 0 175 274; OHI 1 9 0 132 230; SAC 8 2 0 250 152; BIR 7 2 1 192 165; SAR 7 3 0 195 150',
+          1995:'AMS 9 1 0 246 152; FRA 6 4 0 279 202; BAR 5 5 0 237 247; LON 4 6 0 174 220; RHE 4 6 0 221 279; SCO 2 8 0 153 210',
+          1996:'SCO 7 3 0 233 190; FRA 6 4 0 221 220; AMS 5 5 0 250 210; BAR 5 5 0 192 230; LON 4 6 0 161 192; RHE 3 7 0 176 191',
+          1997:'RHE 7 3 0 206 146; BAR 5 5 0 236 209; AMS 5 5 0 156 160; SCO 5 5 0 134 154; FRA 4 6 0 147 142; LON 4 6 0 116 184',
+          }
+          # Team name, country, SportsLogos archive page identifier and slug.
+          TEAMS={
+          'AMS':('Amsterdam Admirals','NLD',3082,'Amsterdam-Admirals'),
+          'BAR':('Barcelona Dragons','ESP',3083,'Barcelona-Dragons'),
+          'BIR':('Birmingham Fire','USA',3074,'Birmingham-Fire'),
+          'FRA':('Frankfurt Galaxy','GER',3084,'Frankfurt-Galaxy'),
+          'LON':('London Monarchs','GBR',3085,'London-Monarchs'),
+          'MTL':('Montreal Machine','CAN',3075,'Montreal-Machine'),
+          'NYN':('New York/New Jersey Knights','USA',3076,'New-YorkNew-Jersey-Knights'),
+          'OHI':('Ohio Glory','USA',3077,'Ohio-Glory'),
+          'ORL':('Orlando Thunder','USA',3078,'Orlando-Thunder'),
+          'RAL':('Raleigh-Durham Skyhawks','USA',3079,'Raleigh-Durham-Skyhawks'),
+          'RHE':('Rhein Fire','GER',3086,'Rhein-Fire'),
+          'SAC':('Sacramento Surge','USA',3080,'Sacramento-Surge'),
+          'SAR':('San Antonio Riders','USA',3081,'San-Antonio-Riders'),
+          'SCO':('Scottish Claymores','GBR',3087,'Scottish-Claymores'),
+          }
+          CHAMPS={1991:'LON',1992:'SAC',1995:'FRA',1996:'SCO',1997:'BAR'}
+          COUNTRIES={'USA':('United States','🇺🇸','NA',[]),'CAN':('Canada','🇨🇦','NA',[]),'GER':('Germany','🇩🇪','EU',[]),'ESP':('Spain','🇪🇸','EU',['España']),'GBR':('United Kingdom','🇬🇧','EU',['Great Britain','UK','England','Scotland']),'NLD':('Netherlands','🇳🇱','EU',['Holland','Nederland'])}
+          C='teams/historical/wlaf.json'; I='catalogs/team_index.json'; B='catalogs/browse.json'; L='catalogs/leagues.json'; CO='catalogs/countries.json'; CB='catalogs/country_browse.json'; ASSET='assets/logos/wlaf'; REPORT='catalogs/wlaf_logo_report.json'
+          ROOT='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          def key(t):return f"{t['id']}_{t['season']}"
+          def read(p):return json.loads(Path(p).read_text(encoding='utf-8'))
+          def write(p,obj):
+              p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def division(code,y):
+              if y>=1995:return 'Europe'
+              if code in {'BAR','FRA','LON'}:return 'European'
+              if code in {'NYN','ORL','MTL','RAL','OHI'}:return 'North American East'
+              return 'North American West'
+          def ratings(w,l,t,pf,pa,avg):
+              g=w+l+t;pct=(w+.5*t+2)/(g+4);off=(pf+4*avg)/(g+4);allowed=(pa+4*avg)/(g+4)
+              # Developmental professional league: conservative relative to the existing CFL scale.
+              o=112+40*(pct-.5)+31*(off/avg-1);d=112+40*(pct-.5)+31*(1-allowed/avg);s=107+26*(pct-.5)
+              clamp=lambda x:max(75,min(140,round(x)))
+              return dict(passing_offense=clamp(o*.98),rushing_offense=clamp(o*1.04),passing_defense=clamp(d),rushing_defense=clamp(d*1.03),special_teams=clamp(s),discipline=clamp(s+2))
+          def data_rows():
+              allteams=[]
+              for y,block in RAW.items():
+                  rows=[(a[0],*map(int,a[1:])) for a in (r.split() for r in block.split(';'))]
+                  assert len(rows)==(10 if y<1993 else 6) and len({r[0] for r in rows})==len(rows)
+                  assert all(sum(r[1:4])==10 for r in rows) and sum(r[1] for r in rows)==sum(r[2] for r in rows) and sum(r[3] for r in rows)%2==0 and sum(r[4] for r in rows)==sum(r[5] for r in rows),y
+                  avg=sum(r[4] for r in rows)/(10*len(rows))
+                  for code,w,l,t,pf,pa in rows:
+                      name,country,_,_=TEAMS[code];stats=ratings(w,l,t,pf,pa,avg);id='WLAF_'+code;k=f'{id}_{y}'
+                      aliases=[name,name.replace(' ','_'),f'{name} {y}',id,k]
+                      if code=='NYN':aliases+=['New York New Jersey Knights','NY/NJ Knights','New York Knights']
+                      if code=='MTL':aliases+=['Montréal Machine',f'Montréal Machine {y}']
+                      if code=='RAL':aliases+=['Raleigh Durham Skyhawks']
+                      allteams.append(dict(id=id,code=code,name=name,league='WLAF',country=country,season=y,conference='',division=division(code,y),aliases=aliases,stats=stats,overall=round(sum(stats.values())/6),emoji_name=f'wlaf_{code.lower()}_{y}',emoji_id=None,status='historical',playable=True,rating_status='estimated',rating_version='WLAF_1991_1997_V1',rating_basis='Regular-season win rate and era-relative scoring per game; provisional gameplay estimates, not measured unit splits.',rating_source=f'https://www.statscrew.com/football/standings/l-WLAF/y-{y}',record=dict(wins=w,losses=l,ties=t,points_for=pf,points_against=pa),champion=code==CHAMPS[y]))
+              assert len(allteams)==38 and {t['code'] for t in allteams}==set(TEAMS) and len({key(t) for t in allteams})==38
+              return allteams
+
+          def retrieve_logos(teams,client):
+              assets=Path(ASSET);assets.mkdir(parents=True,exist_ok=True);manifest=[]
+              for code,(name,country,team_id,slug) in TEAMS.items():
+                  entries=[t for t in teams if t['code']==code];years={t['season'] for t in entries};page=f'https://www.sportslogos.net/logos/list_by_team/{team_id}/{slug}-Logos/'
+                  variants=[];errors=[]
+                  for link in primary_links(client.soup(page),page):
+                      try:
+                          a,b,img=detail(client.soup(link),link)
+                          if not any(a<=y<=b for y in years):continue
+                          path=assets/f'{code.lower()}_{a}.png'
+                          with Image.open(io.BytesIO(client.fetch(img))) as im:
+                              im.load();assert min(im.size)>=32;im=im.convert('RGBA');im.thumbnail((512,512));im.save(path,'PNG',optimize=True)
+                          v=dict(start=a,end=b,source=link,image_source=img,file=path.as_posix(),code=code);variants.append(v);manifest.append(v)
+                      except Exception as e:errors.append(f'{link}: {e}')
+                  for t in entries:
+                      v=choose(variants,t['season'])
+                      if not v:raise RuntimeError(f'No dated primary logo for {name} {t["season"]}: {errors}; no catalog committed')
+                      t.update(logo=ROOT+v['file'],logo_source=v['source'])
+                  print(f'{name}: {len(entries)} season(s) matched',flush=True)
+              write(REPORT,dict(source_credit='Chris Creamer’s SportsLogos.Net — https://www.sportslogos.net',matched_seasons=len(teams),logos=manifest))
+              (assets/'README.md').write_text('# WLAF historical primary logos\n\nSource: [Chris Creamer’s SportsLogos.Net](https://www.sportslogos.net/teams/list_by_league/100/World-League-of-American-Football-Logos/WLAF-Logos/). Historical reference only. Trademarks belong to their respective owners; no license or affiliation implied. See `catalogs/wlaf_logo_report.json`.\n',encoding='utf-8')
+
+          def install(teams):
+              idx,br,leagues,countries,cb=map(read,(I,B,L,CO,CB));existing={k:v for k,v in idx['teams'].items() if v['league']!='WLAF'};assert all(k not in existing for k in map(key,teams))
+              for k in list(idx['teams']):
+                  if idx['teams'][k]['league']=='WLAF':del idx['teams'][k]
+              for p,t in enumerate(teams):
+                  k=key(t);idx['teams'][k]=dict(file=C,position=p,id=t['id'],season=t['season'],name=t['name'],league='WLAF',code=t['code'])
+                  for alias in t['aliases']:
+                      for a in {alias.lower(),alias.lower().replace(' ','_')}:
+                          e=idx['lookup'].setdefault(a,{'keys':[]});e.setdefault('keys',[])
+                          if k not in e['keys']:e['keys'].append(k)
+              assert len(idx['teams'])==len(existing)+38
+              assert all(idx['teams'][k]==v for k,v in existing.items())
+              def page(p,title,body,aliases):
+                  br['pages'][p]=dict(title=title,body=body)
+                  for a in aliases:br['aliases'][a]=p
+              for y in RAW:
+                  rows=[t for t in teams if t['season']==y];divs=list(dict.fromkeys(t['division'] for t in rows))
+                  body='\n\n'.join('**'+div+'**\n'+'\n'.join(f'`{key(t)}` — {t["name"]} ({t["overall"]} OVR)'+(' 🏆' if t['champion'] else '') for t in rows if t['division']==div) for div in divs)
+                  page(f'WLAF_{y}',f'WLAF — {y}',body,[f'wlaf {y}',f'wlaf_{y}',f'world league of american football {y}'])
+              for y in (1993,1994):page(f'WLAF_{y}',f'WLAF — {y}','League suspended; no season played.',[f'wlaf {y}',f'wlaf_{y}'])
+              page('WLAF','🌐 World League of American Football','**1991–1997 • 14 identities • 38 team-seasons**\n\n**Transatlantic era**\n`!leagues WLAF 1991`\n`!leagues WLAF 1992`\n\n1993–1994: no play\n\n**European-only era**\n`!leagues WLAF 1995`\n`!leagues WLAF 1996`\n`!leagues WLAF 1997`\n\n`!leagues WLAF all` — all 14 team identities\n\nNFL Europe and NFL Europa are separate eras.',['wlaf','world league','world league of american football','wlaf seasons'])
+              latest={t['code']:t for t in teams}
+              page('WLAF_ALL','WLAF — All team identities','\n'.join(f'{COUNTRIES[t["country"]][1]} `{key(t)}` — {t["name"]}' for t in sorted(latest.values(),key=lambda t:t['name']))+'\n\nLatest WLAF season shown per identity. Use `!leagues WLAF` for year-by-year selection.',['wlaf all','wlaf_all'])
+              for k in ('ALL','NA','EU'):
+                  msg='🌐 `!leagues WLAF` — historical transatlantic football (1991–1997)'
+                  if k in br['pages'] and msg not in br['pages'][k]['body']:br['pages'][k]['body']+='\n\n'+msg
+              leagues['leagues']=[x for x in leagues['leagues'] if x['id']!='WLAF']+[dict(id='WLAF',name='World League of American Football',aliases=['WLAF','World League'],category='spring',gender='men',type='outdoor',file=C)]
+              for cid,(name,flag,continent,aliases) in COUNTRIES.items():
+                  entry=next((x for x in countries['countries'] if x['id']==cid),None)
+                  if entry is None:
+                      entry=dict(id=cid,name=name,aliases=aliases,continent=continent,emoji=flag,leagues=[]);countries['countries'].append(entry)
+                  if 'WLAF' not in entry['leagues']:entry['leagues'].append('WLAF')
+                  for a in [cid,name]+aliases:
+                      cb['aliases'].setdefault(a.lower(),cid);cb['aliases'].setdefault(a.lower().replace(' ','_'),cid)
+                  if cid not in cb['pages']:cb['pages'][cid]=dict(title=f'{flag} {name} Football',body='**MEN’S FOOTBALL**\n\n**Outdoor Football**')
+                  msg='`WLAF` — World League of American Football (historical)'
+                  old=cb['pages'][cid]['body']
+                  if msg not in old:
+                      if '**WOMEN' in old:old=old.replace('**WOMEN','\n'+msg+'\n\n**WOMEN',1)
+                      else:old+='\n\n'+msg
+                  old=re.sub(r'(\*\*Total Registered Leagues: )\d+(\*\*)',lambda m:m[1]+str(len(entry['leagues']))+m[2],old)
+                  cb['pages'][cid]['body']=old
+                  if continent=='EU' and f'{flag} {name}' not in br['pages']['EU']['body']:br['pages']['EU']['body']+=f'\n{flag} {name} — `!teams {name}`'
+                  if f'{flag} {name}' not in cb['pages']['ALL']['body']:cb['pages']['ALL']['body']+=f'\n{flag} {name} — `!teams {name}`'
+              write(C,dict(schema=1,league='WLAF',season='1991–1997',rating_status='estimated',teams=teams))
+              for p,obj in ((I,idx),(B,br),(L,leagues),(CO,countries),(CB,cb)):write(p,obj)
+              print('Installed 38 WLAF team-seasons, all five played seasons, no NFL Europe or NFL Europa entries.')
+
+          if __name__=="__main__":
+              teams=data_rows();retrieve_logos(teams,Client());install(teams)
+          PYTHON
+      - name: Update Smart Team Search
+        run: python3 scripts/normalize_team_search.py
+      - name: Commit WLAF expansion
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/historical/wlaf.json catalogs/team_index.json catalogs/browse.json catalogs/leagues.json catalogs/countries.json catalogs/country_browse.json catalogs/wlaf_logo_report.json assets/logos/wlaf
+          if ! git diff --cached --quiet; then
+            git commit -m "Add complete WLAF 1991-1997 historical league"
+            git push
+          fi
