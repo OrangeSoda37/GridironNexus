@@ -1,0 +1,128 @@
+name: UFL 2024-2026 season expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ufl-season-expansion
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install played UFL seasons and preserve 2027 lineup
+        run: |
+          python3 - <<'PYTHON'
+          import copy, json, re
+          from pathlib import Path
+          M='teams/north_america/ufl.json'
+          H='teams/historical/ufl_historical.json'
+          I='catalogs/team_index.json'
+          B='catalogs/browse.json'
+          RAW={
+          2024:'BIR 9 1 265 180; MCH 7 3 228 189; MEM 2 8 188 290; HRN 1 9 158 233; STL 7 3 260 202; SAB 7 3 192 153; DCD 4 6 209 251; ARL 3 7 247 249',
+          2025:'BIR 7 3 244 167; MCH 6 4 245 198; MEM 2 8 148 246; HRN 5 5 183 201; DCD 6 4 225 224; ARL 5 5 229 168; SAB 1 9 136 274; STL 8 2 231 163',
+          2026:'ORL 8 2 232 186; STL 6 4 212 197; LOU 6 4 265 219; DCD 5 5 281 224; DAL 4 6 224 259; BIR 4 6 190 229; HOU 4 6 189 236; COL 3 7 216 259',
+          }
+          CHAMPS={2024:'BIR',2025:'DCD',2026:'LOU'}
+          EARLY={'BIR','MCH','MEM','HRN','STL','SAB','DCD','ARL'}
+          LATE={'ORL','STL','LOU','DCD','DAL','BIR','HOU','COL'}
+          USFL={'BIR','MCH','MEM','HRN'}
+          KEYS=('passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline')
+          def read(p):return json.loads(Path(p).read_text(encoding='utf-8'))
+          def write(p,o):Path(p).write_text(json.dumps(o,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def key(t):return f"{t['id']}_{t['season']}"
+          def ratings(w,l,pf,pa,avg,template):
+              # Shrink short season results toward the UFL baseline. Preserve a modest amount of
+              # existing team-specific pass/rush and special-teams shape, not the original overall.
+              g=w+l; pct=(w+2)/(g+4); off=(pf+4*avg)/(g+4); allowed=(pa+4*avg)/(g+4)
+              o=124+40*(pct-.5)+31*(off/avg-1)
+              d=124+40*(pct-.5)+31*(1-allowed/avg)
+              s=119+26*(pct-.5)
+              vals=[o*.98,o*1.04,d,d*1.03,s,s+2]
+              oldavg=sum(template[k] for k in KEYS)/6
+              return {k:max(80,min(150,round(v+.35*(template[k]-oldavg)))) for k,v in zip(KEYS,vals)}
+          def main():
+              modern,hist,idx,browse=map(read,(M,H,I,B))
+              catalog={M:modern['teams'],H:hist['teams']}
+              original={key(t):copy.deepcopy(t) for ts in catalog.values() for t in ts}
+              assert len(original)==sum(map(len,catalog.values())), 'Duplicate UFL entry before install'
+              locations={key(t):(p,i) for p,ts in catalog.items() for i,t in enumerate(ts)}
+              templates={}
+              for t in original.values():
+                  assert t['league']=='UFL'
+                  if t['code'] not in templates or t['season']>templates[t['code']]['season']:templates[t['code']]=t
+              assert EARLY|LATE<=set(templates), 'Missing existing team identity'
+              assert all(templates[c].get('logo') for c in EARLY|LATE), 'Missing logo URL'
+              oldindex=copy.deepcopy(idx['teams']); played={}; newkeys=set(); result=[]
+              for y,block in RAW.items():
+                  rows=[(s[0],*map(int,s[1:])) for s in (r.split() for r in block.split(';'))]
+                  assert len(rows)==8 and {r[0] for r in rows}==(LATE if y==2026 else EARLY), y
+                  assert all(w+l==10 for _,w,l,_,_ in rows) and sum(r[1] for r in rows)==sum(r[2] for r in rows)==40,y
+                  assert sum(r[3] for r in rows)==sum(r[4] for r in rows),y
+                  avg=sum(r[3] for r in rows)/80
+                  for c,w,l,pf,pa in rows:
+                      template=templates[c]; k=f'UFL_{c}_{y}'; assert template['id']==f'UFL_{c}'
+                      if k in locations:
+                          p,pos=locations[k]; t=catalog[p][pos]
+                      else:
+                          t=copy.deepcopy(template)
+                          for field in ('first_season','last_season','announced_for_season','disposition','rating_basis','overall','record','champion','rating_source'):
+                              t.pop(field,None)
+                          t.update(season=y,emoji_name=f'ufl_{c.lower()}_{y}',emoji_id=None,status='historical',playable=True,rating_status='estimated',rating_version='UFL_2024_2026_V1',rating_basis='Regular-season scoring per game and win rate, shrunk toward the existing UFL balance scale; six unit ratings are gameplay estimates, not measured splits.',stats=ratings(w,l,pf,pa,avg,template['stats']))
+                          t['aliases']=[a for a in t.get('aliases',[]) if not re.search(r'\b20\d\d\b|_20\d\d$',a)]
+                          p=H;pos=len(catalog[p]);catalog[p].append(t);locations[k]=(p,pos);newkeys.add(k)
+                      conf=('USFL' if c in USFL else 'XFL') if y<=2025 else ''
+                      t.update(conference=conf,division='',record=dict(wins=w,losses=l,ties=0,points_for=pf,points_against=pa),champion=c==CHAMPS[y],record_source=f'https://www.statscrew.com/football/standings/l-UFL2/y-{y}')
+                      if k in newkeys:t['rating_source']=t['record_source']
+                      t['overall']=round(sum(t['stats'][s] for s in KEYS)/6)
+                      t['aliases']=list(dict.fromkeys(t.get('aliases',[])+[t['name'],t['name'].replace(' ','_'),f'{t["name"]} {y}',f'UFL {t["name"]} {y}',t['id'],k]))
+                      idx['teams'][k]=dict(file=p,position=pos,id=t['id'],season=y,name=t['name'],league='UFL',code=c)
+                      for a in t['aliases']:
+                          for alias in {a.lower(),a.lower().replace(' ','_')}:
+                              e=idx['lookup'].setdefault(alias,{'keys':[]});e.setdefault('keys',[])
+                              if k not in e['keys']:e['keys'].append(k)
+                      played[k]=t; result.append(t)
+                  yr=[t for t in result if t['season']==y]
+                  assert len(yr)==8 and sum(t['champion'] for t in yr)==1
+                  def lines(ts):return '\n'.join(f'`{key(t)}` — {t["name"]} ({t["overall"]} OVR)'+(' 🏆' if t['champion'] else '') for t in ts)
+                  body='\n\n'.join(f'**{conf} Conference**\n'+lines([t for t in yr if t['conference']==conf]) for conf in ('USFL','XFL')) if y<=2025 else lines(yr)
+                  browse['pages'][f'UFL_{y}']=dict(title=f'🇺🇸 UFL — {y}',body=body)
+                  for a in (f'ufl {y}',f'ufl_{y}',f'united football league {y}'):browse['aliases'][a]=f'UFL_{y}'
+              assert len(played)==24
+              assert all(t['stats']==original[k]['stats'] and t['logo']==original[k]['logo'] for k,t in played.items() if k in original)
+              assert all(catalog[p][pos]==original[k] for k,(p,pos) in locations.items() if k in original and k not in played)
+              assert all(idx['teams'][k]==v for k,v in oldindex.items() if k not in played)
+              # Explicit 2027 preview uses existing 2026 baselines, not fictional played 2027 records.
+              preview=modern['teams']; assert len(preview)==8 and {t['code'] for t in preview}=={'CST','COL','DCD','DAL','LOU','ORL','RIB','STL'}
+              browse['pages']['UFL_2027']=dict(title='🇺🇸 UFL — 2027 announced lineup',body='**Upcoming season — no played results**\n\n'+'\n'.join(f'`{key(t)}` — {t["name"]}'+(' (2027 projection)' if t['season']==2027 else ' (2026 baseline)') for t in preview))
+              for a in ('ufl 2027','ufl_2027','united football league 2027'):browse['aliases'][a]='UFL_2027'
+              browse['pages']['UFL_SEASONS']=dict(title='🇺🇸 UFL — Seasons',body='\n'.join(f'`!leagues UFL {y}` — 8 teams' for y in RAW)+'\n\n`!leagues UFL 2027` — announced lineup (projected)')
+              for a in ('ufl seasons','ufl_seasons','united football league seasons'):browse['aliases'][a]='UFL_SEASONS'
+              for p in ('UFL','UFL_HIST'):
+                  msg='Browse year by year: `!leagues UFL seasons`.'
+                  if msg not in browse['pages'][p]['body']:browse['pages'][p]['body']+='\n\n'+msg
+              hist['season_note']='Historical UFL identities and individual seasons 2024–2026; continuing 2026 entries are in the current roster catalog.'
+              hist['season']='2024–2026'
+              assert len({key(t) for ts in catalog.values() for t in ts})==sum(map(len,catalog.values()))
+              for k,(p,pos) in locations.items():
+                  assert idx['teams'][k]['file']==p and idx['teams'][k]['position']==pos,k
+              for p,o in ((M,modern),(H,hist),(I,idx),(B,browse)):write(p,o)
+              print(f'Validated {len(played)} played UFL team-seasons; added {len(newkeys)} entries; retained 2027 preview and existing rating profiles.')
+              print('New OVR range:', min((played[k]['overall'] for k in newkeys),default=None),max((played[k]['overall'] for k in newkeys),default=None))
+          if __name__=='__main__':main()
+          PYTHON
+      - name: Update Smart Team Search
+        run: python3 scripts/normalize_team_search.py
+      - name: Commit UFL historical seasons
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/north_america/ufl.json teams/historical/ufl_historical.json catalogs/team_index.json catalogs/browse.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Expand modern UFL historical seasons 2024-2026"
+            git push
+          fi
