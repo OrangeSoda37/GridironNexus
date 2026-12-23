@@ -55,14 +55,6 @@
       "file": "teams/north_america/cofl.json"
     },
     {
-      "id": "USFL",
-      "name": "United States Football League",
-      "category": "spring",
-      "gender": "men",
-      "type": "outdoor",
-      "file": "teams/north_america/usfl.json"
-    },
-    {
       "id": "AFLE",
       "name": "American Football League Europe",
       "category": "professional",
@@ -482,6 +474,18 @@
       "gender": "men",
       "type": "outdoor",
       "file": "teams/historical/aaf.json"
+    },
+    {
+      "id": "USFL",
+      "name": "United States Football League",
+      "aliases": [
+        "USFL",
+        "USFL2"
+      ],
+      "category": "spring",
+      "gender": "men",
+      "type": "outdoor",
+      "file": "teams/north_america/usfl.json"
     }
   ]
 }
