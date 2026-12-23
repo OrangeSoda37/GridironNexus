@@ -1,0 +1,115 @@
+name: NFL 1920s season expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install historical seasons
+        run: |
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+          C='teams/historical/nfl_historical.json'
+          I='catalogs/team_index.json'
+          B='catalogs/browse.json'
+          def read(p): return json.loads(Path(p).read_text())
+          cat,idx,browse=map(read,(C,I,B))
+          modern=read('teams/north_america/nfl.json')['teams']
+          teams=cat['teams']
+          key=lambda t:f"{t['id']}_{t['season']}"
+          positions={key(t):i for i,t in enumerate(teams)}
+          assert len(positions)==len(teams), 'Duplicate historical team-season keys'
+          templates={t['code']:t for t in modern if t['league']=='NFL'}
+          for t in reversed(teams):
+              if t['league']=='NFL': templates[t['code']]=t
+          # Code, wins, losses, ties, points for, points against.
+          # Standings: Wikipedia season tables, with league games only as reported.
+          raw={
+          1921:'''CST 9 1 1 128 53; BAA 9 1 2 211 29; AKP 8 3 1 148 31; CAN 5 2 3 106 55; RII 4 2 1 65 30; ECG 3 2 0 89 46; GNB 3 2 1 70 55; DAY 4 4 1 96 67; ARI 3 3 2 54 53; ROC 2 3 0 85 76; CLI 3 5 0 95 58; WSE 1 2 0 21 43; CCT 1 3 0 14 117; HAM 1 3 1 17 45; MMA 1 3 0 37 41; DTG 1 5 1 19 109; CPH 1 8 0 47 222; TON 0 1 0 0 45; MUN 0 2 0 0 28; LBR 0 2 0 0 27; NBG 0 2 0 0 72''',
+          1922:'''CAN 10 0 2 184 15; CHI 9 3 0 123 44; ARI 8 3 0 96 50; TOL 5 2 2 94 59; RII 4 2 1 154 27; RLE 6 4 1 122 56; DAY 4 3 1 80 62; GNB 4 3 3 70 54; BAA 5 4 1 87 41; AKP 3 5 2 146 95; MIL 2 4 3 51 71; OOR 3 6 0 69 190; MMA 1 3 0 19 40; LBR 1 3 0 13 140; ECG 0 3 0 6 88; ROC 0 4 1 13 76; HAM 0 5 1 0 69; CPH 0 8 0 24 174''',
+          1923:'''CAN 11 0 1 246 19; CHI 9 2 1 123 35; GNB 7 2 1 85 34; MIL 7 2 3 100 49; CLI 3 1 3 52 49; ARI 8 4 0 161 56; DUK 4 3 0 35 33; BAA 5 4 3 94 43; COT 5 4 1 119 35; TOL 3 3 2 35 66; RLE 4 4 2 86 76; RII 2 3 3 84 62; MMA 2 5 2 48 81; SLA 1 4 2 14 39; HAM 1 5 1 14 59; AKP 1 6 0 25 74; DAY 1 6 1 16 95; OOR 1 10 0 50 257; LBR 0 3 0 0 90; ROC 0 4 0 6 141''',
+          1924:'''CLB 7 1 1 229 60; CHI 6 1 4 136 55; FYJ 11 2 1 326 109; DUK 5 1 0 56 16; RII 5 2 2 88 38; GNB 7 4 0 108 38; RLE 4 3 3 69 47; ARI 5 4 1 90 67; BBI 6 5 0 120 140; COT 4 4 0 91 68; HAM 2 2 1 18 45; MIL 5 8 0 142 188; AKP 2 6 0 59 132; DAY 2 6 0 45 148; KCB 2 7 0 46 124; KEN 0 4 1 12 117; MMA 0 6 0 14 108; ROC 0 7 0 7 156''',
+          1925:'''ARI 11 2 1 230 65; POT 10 2 0 270 45; DPA 8 2 2 129 39; AKP 4 2 2 65 51; NYG 8 4 0 122 67; FYJ 13 7 0 190 169; CHI 9 5 3 158 96; RII 5 3 3 99 58; GNB 8 5 0 151 110; PSR 6 5 1 111 101; CAN 4 4 0 50 73; CLB 5 8 1 75 135; KCW 2 5 1 65 97; HAM 1 4 0 23 87; BBI 1 6 2 33 113; DUK 0 3 0 6 25; ROC 0 6 1 26 111; MIL 0 6 0 7 191; DAY 0 7 1 3 84; COT 0 9 0 28 124''',
+          1926:'''FYJ 14 1 2 236 49; CHI 12 1 3 216 63; POT 10 2 2 155 29; KCW 8 3 0 76 53; GNB 7 3 3 151 61; NYG 8 4 1 147 51; LAB 6 3 1 67 57; DUE 6 5 3 113 81; BRA 4 4 2 53 62; ARI 5 6 1 74 98; PSR 5 7 1 89 103; DPA 4 6 2 107 60; HBL 3 7 0 57 99; BLI 3 8 0 60 150; MIL 2 7 0 41 66; DAY 1 4 1 15 82; AKI 1 4 3 23 89; RTO 1 4 0 8 92; COT 1 6 0 26 93; CAN 1 9 3 46 161; HAM 0 4 0 3 56; LCO 0 4 0 0 108''',
+          1927:'''NYG 11 1 1 197 20; GNB 7 2 1 113 43; CHI 9 3 2 149 98; CLB 8 4 1 209 107; PSR 8 5 1 105 88; NYY 7 8 1 142 174; FYJ 6 9 3 152 166; POT 5 8 0 80 163; ARI 3 7 1 69 134; DAY 1 6 1 15 57; DUE 1 8 0 68 134; BBI 0 5 0 8 123''',
+          1928:'''PSR 8 1 2 128 42; FYJ 11 3 2 175 84; DEW 7 2 1 189 76; GNB 6 4 3 120 92; CHI 7 5 1 182 85; NYG 4 7 2 79 136; NYY 4 8 1 103 179; POT 2 8 0 74 134; ARI 1 5 0 7 107; DAY 0 7 0 9 131''',
+          1929:'''GNB 12 0 1 198 22; NYG 13 1 1 312 86; FYJ 10 4 5 129 128; ARI 6 6 1 154 83; BOSB 4 4 0 98 73; SIS 3 4 3 89 65; PSR 4 6 2 107 117; ORT 3 5 4 35 80; CHI 4 9 2 119 227; BBI 1 7 1 48 142; MRJ 1 9 0 48 185; DAY 0 6 0 7 136'''
+          }
+          expected={1920:14,1921:21,1922:18,1923:20,1924:18,1925:20,1926:22,1927:12,1928:10,1929:12}
+          champs={1921:'CST',1922:'CAN',1923:'CAN',1924:'CLB',1925:'ARI',1926:'FYJ',1927:'NYG',1928:'PSR',1929:'GNB'}
+          generic='https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png'
+          # No logo uploads required. Use existing identity art; neutral shield if absent.
+          missing={'CLB':'Cleveland Bulldogs','DEW':'Detroit Wolverines','MRJ':'Minneapolis Red Jackets'}
+          for code,name in missing.items():
+              if code not in templates:
+                  templates[code]=dict(id='NFL_'+code,code=code,name=name,league='NFL',country='USA',logo=templates['MMA']['logo'] if code=='MRJ' else generic,logo_source='Existing related franchise image' if code=='MRJ' else 'Neutral NFL placeholder; no new logo required',emoji_id=None)
+          def clamp(v,lo=10,hi=200): return max(lo,min(hi,round(v)))
+          for y,block in raw.items():
+              rows=[(p[0],*map(int,p[1:])) for p in (s.split() for s in block.split(';'))]
+              assert len(rows)==expected[y] and len({r[0] for r in rows})==expected[y]
+              avg=sum(r[4] for r in rows)/sum(sum(r[1:4]) for r in rows)
+              source=f'https://en.wikipedia.org/wiki/{y}_{"APFA" if y==1921 else "NFL"}_season'
+              for code,w,l,t,pf,pa in rows:
+                  k=f'NFL_{code}_{y}'
+                  base=templates[code]
+                  g=w+l+t
+                  # Shrink short schedules toward average; rushing dominates in early NFL.
+                  pct=(w+0.5*t+2)/(g+4)
+                  off=(pf+4*avg)/(g+4)
+                  allowed=(pa+4*avg)/(g+4)
+                  o=100+32*(pct-.5)+20*(off/max(avg,1)-1)
+                  d=99+32*(pct-.5)+20*(1-allowed/max(avg,1))
+                  s=88+30*(pct-.5)
+                  stats=dict(passing_offense=clamp(o*.65,40,105),rushing_offense=clamp(o*1.13,60,155),passing_defense=clamp(d*.85,50,135),rushing_defense=clamp(d*1.10,60,155),special_teams=clamp(s,65,110),discipline=clamp(s+3,65,115))
+                  pos=positions.get(k)
+                  x=dict(teams[pos] if pos is not None else base)
+                  name=base['name'] if pos is None else x['name']
+                  if code=='CLI': name='Cleveland Tigers' if y==1921 else 'Cleveland Indians'
+                  x.update(id='NFL_'+code,code=code,name=name,league='NFL',country='USA',season=y,conference='',division='',emoji_name=f'nfl_{code.lower()}_{y}',stats=stats,overall=round(sum(stats.values())/6),playable=True,status='historical',rating_status='estimated',rating_version='NFL_1920S_V1',rating_basis='Season record and scoring rates, era-adjusted simulation estimates; no measured unit splits.',rating_source=source,record=dict(wins=w,losses=l,ties=t,points_for=pf,points_against=pa),champion=code==champs[y])
+                  x['aliases']=list(dict.fromkeys([name,name.replace(' ','_'),f'{name} {y}',code,x['id'],k]+(['Cleveland Indians'] if code=='CLI' and y==1921 else [])))
+                  if pos is None:
+                      pos=len(teams); positions[k]=pos; teams.append(x)
+                      x['emoji_id']=None
+                  else: teams[pos]=x
+                  idx['teams'][k]=dict(id=x['id'],season=y,name=name,league='NFL',code=code,file=C,position=pos)
+                  for a in x['aliases']:
+                      for alias in {a.lower(),a.lower().replace(' ','_')}:
+                          e=idx['lookup'].setdefault(alias,dict(keys=[]))
+                          if k not in e['keys']: e['keys'].append(k)
+          # Update all affected alias display labels, preserving other keys and aliases.
+          affected={key(x) for x in teams if x['league']=='NFL' and 1920<=x['season']<=1929}
+          for alias,e in idx['lookup'].items():
+              if affected.intersection(e['keys']):
+                  e['keys']=list(dict.fromkeys(e['keys']))
+                  e['count']=len(e['keys'])
+                  e['choices']='\n'.join(f"{idx['teams'][k]['name']} ({idx['teams'][k]['league']}, {idx['teams'][k]['season']}) — `!stats {k}`" for k in e['keys'])
+          for y,n in expected.items():
+              a=[x for x in teams if x['league']=='NFL' and x['season']==y]
+              assert len(a)==n,(y,len(a),n)
+              for x in a:
+                  assert idx['teams'][key(x)]['position']==positions[key(x)]
+              p=f'NFL_{y}'
+              browse['aliases'][f'nfl {y}']=p
+              browse['aliases'][f'nfl_{y}']=p
+              browse['pages'][p]={'title':f'🇺🇸 NFL Historical — {y}','body':'\n'.join(f"`{key(x)}` — {x['name']}" for x in sorted(a,key=lambda x:x['name']))}
+          # Preserve other historical season pages; make the directory chronological.
+          hist=browse['pages']['NFL_HIST']
+          years=set(map(int,re.findall(r'!leagues NFL (\d{4})',hist['body'])))|set(expected)
+          hist['body']='\n'.join(f'`!leagues NFL {y}`' for y in sorted(years))
+          assert sum(1 for x in teams if x['league']=='NFL' and 1920<=x['season']<=1929)==167
+          for p,d in [(C,cat),(I,idx),(B,browse)]: Path(p).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          print('Validated 167 NFL team-seasons from 1920–1929. Existing 1920 ratings retained.')
+          PY
+      - name: Commit season expansion
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/historical/nfl_historical.json catalogs/team_index.json catalogs/browse.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Expand NFL historical seasons 1920–1929"
+            git push
+          fi
