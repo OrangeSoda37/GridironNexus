@@ -1,0 +1,130 @@
+name: NFL 2000s season expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install historical seasons
+        run: |
+          python3 - <<'PY'
+          import csv, io, json, re, urllib.request
+          from collections import defaultdict
+          from pathlib import Path
+          C='teams/historical/nfl_historical.json'
+          I='catalogs/team_index.json'
+          B='catalogs/browse.json'
+          def read(p): return json.loads(Path(p).read_text())
+          cat,idx,browse=map(read,(C,I,B))
+          modern=read('teams/north_america/nfl.json')['teams']
+          teams=cat['teams']
+          key=lambda t:f"{t['id']}_{t['season']}"
+          positions={key(t):i for i,t in enumerate(teams)}
+          assert len(positions)==len(teams), 'Duplicate historical team-season keys'
+          source='https://raw.githubusercontent.com/fivethirtyeight/nfl-elo-game/fbec1afa38ece5befe24fb21be8ddba8eb160fe6/data/nfl_games.csv'
+          request=urllib.request.Request(source,headers={'User-Agent':'GridironNexus historical catalog'})
+          with urllib.request.urlopen(request,timeout=90) as response:
+              games=list(csv.DictReader(io.StringIO(response.read().decode('utf-8-sig'))))
+          raw=defaultdict(lambda:defaultdict(lambda:[0,0,0,0,0]))
+          for game in games:
+              y=int(game['season'])
+              if not 2000<=y<=2009 or game['playoff']!='0': continue
+              a,b=game['team1'],game['team2']
+              pf,pa=int(game['score1']),int(game['score2'])
+              for code,f,g in [(a,pf,pa),(b,pa,pf)]:
+                  row=raw[y][code]
+                  row[0 if f>g else 1 if f<g else 2]+=1
+                  row[3]+=f; row[4]+=g
+          old_groups=[('AFC','East','BUF IND MIA NE NYJ'),('AFC','Central','CIN CLE PIT TEN JAX BAL'),('AFC','West','DEN KC LAC OAK SEA'),('NFC','East','ARI DAL NYG PHI WSH'),('NFC','Central','CHI DET GB MIN TB'),('NFC','West','ATL LAR NO SF CAR')]
+          new_groups=[('AFC','East','BUF MIA NE NYJ'),('AFC','North','BAL CIN CLE PIT'),('AFC','South','HOU IND JAX TEN'),('AFC','West','DEN KC LAC OAK'),('NFC','East','DAL NYG PHI WSH'),('NFC','North','CHI DET GB MIN'),('NFC','South','ATL CAR NO TB'),('NFC','West','ARI LAR SEA SF')]
+          def division_map(y):
+              return {code:(conf,div) for conf,div,codes in (old_groups if y<2002 else new_groups) for code in codes.split()}
+          common={'GB':'GNB','KC':'KCC','NE':'NEP','NO':'NOS','SF':'SFO','TB':'TBB','WSH':'WASR','LAC':'SDC','LAR':'SLR'}
+          names={'SLR':'St. Louis Rams','OAK':'Oakland Raiders','SDC':'San Diego Chargers','WASR':'Washington Redskins'}
+          names.update({t['code']:t['name'] for t in modern if t['code'] not in names})
+          def historical_code(code,y): return common.get(code,code)
+          champs={2000:'BAL',2001:'NE',2002:'TB',2003:'NE',2004:'NE',2005:'PIT',2006:'IND',2007:'NYG',2008:'PIT',2009:'NO'}
+          expected={y:31 if y<2002 else 32 for y in range(2000,2010)}
+          def historical_name(code,y): return names[code]
+          all_templates=[t for t in teams+modern if t['league']=='NFL']
+          generic='https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png'
+          def template(code,y):
+              options=[t for t in all_templates if t['code']==code and t['name']==historical_name(code,y)]
+              if options: return min(options,key=lambda t:abs(t['season']-y))
+              return dict(id='NFL_'+code,code=code,name=historical_name(code,y),league='NFL',country='USA',logo=generic,logo_source='Neutral NFL placeholder; no new logo required',emoji_id=None)
+          def clamp(v,lo=10,hi=200): return max(lo,min(hi,round(v)))
+          affected=set()
+          assert set(raw)==set(range(2000,2010)), 'Missing seasons'
+          for y in range(2000,2010):
+              data=raw[y]
+              divisions=division_map(y)
+              active=set(divisions)
+              assert set(data)==active and len(data)==expected[y], (y,set(data)^active)
+              n_games=16
+              assert all(sum(r[:3])==n_games for r in data.values()),(y,'Incorrect games played')
+              assert sum(r[0] for r in data.values())==sum(r[1] for r in data.values())
+              assert sum(r[3] for r in data.values())==sum(r[4] for r in data.values())
+              avg=sum(r[3] for r in data.values())/sum(sum(r[:3]) for r in data.values())
+              for old_code,(w,l,t,pf,pa) in sorted(data.items()):
+                  code=historical_code(old_code,y)
+                  k=f'NFL_{code}_{y}'
+                  name=historical_name(code,y)
+                  base=template(code,y)
+                  g=w+l+t
+                  pct=(w+0.5*t+2)/(g+4)
+                  off=(pf+4*avg)/(g+4)
+                  allowed=(pa+4*avg)/(g+4)
+                  o=157+32*(pct-.5)+20*(off/max(avg,1)-1)
+                  d=156+32*(pct-.5)+20*(1-allowed/max(avg,1))
+                  s=145+30*(pct-.5)
+                  pass_factor=1.10+.003*(y-2000)
+                  stats=dict(passing_offense=clamp(o*pass_factor,40,195),rushing_offense=clamp(o*1.09,60,195),passing_defense=clamp(d*1.04,50,195),rushing_defense=clamp(d*1.07,60,195),special_teams=clamp(s,65,175),discipline=clamp(s+3,65,180))
+                  pos=positions.get(k)
+                  x=dict(teams[pos] if pos is not None else base)
+                  conf,div=divisions[old_code]
+                  x.update(id='NFL_'+code,code=code,name=name,league='NFL',country='USA',season=y,conference=conf,division=div,emoji_name=f'nfl_{code.lower()}_{y}',stats=stats,overall=round(sum(stats.values())/6),playable=True,status='historical',rating_status='estimated',rating_version='NFL_2000S_V1',rating_basis='Regular-season game results and scoring rates, era-adjusted simulation estimates; no measured unit splits.',rating_source=source,record=dict(wins=w,losses=l,ties=t,points_for=pf,points_against=pa),champion=old_code==champs[y])
+                  x['aliases']=list(dict.fromkeys((x.get('aliases',[]) if pos is not None else [])+[name,name.replace(' ','_'),f'{name} {y}',code,x['id'],k]))
+                  if pos is None:
+                      pos=len(teams);positions[k]=pos;teams.append(x);x['emoji_id']=None
+                  else: teams[pos]=x
+                  idx['teams'][k]=dict(id=x['id'],season=y,name=name,league='NFL',code=code,file=C,position=pos)
+                  affected.add(k)
+                  for a in x['aliases']:
+                      for alias in {a.lower(),a.lower().replace(' ','_')}:
+                          e=idx['lookup'].setdefault(alias,dict(keys=[]))
+                          if k not in e['keys']: e['keys'].append(k)
+          for alias,e in idx['lookup'].items():
+              if affected.intersection(e['keys']):
+                  e['keys']=list(dict.fromkeys(e['keys']))
+                  e['count']=len(e['keys'])
+                  e['choices']='\n'.join(f"{idx['teams'][k]['name']} ({idx['teams'][k]['league']}, {idx['teams'][k]['season']}) — `!stats {k}`" for k in e['keys'])
+          for y in range(2000,2010):
+              a=[x for x in teams if x['league']=='NFL' and x['season']==y]
+              assert len(a)==expected[y],(y,len(a))
+              assert sum(x.get('champion',False) for x in a)==1
+              for x in a: assert idx['teams'][key(x)]['position']==positions[key(x)]
+              p=f'NFL_{y}'
+              browse['aliases'][f'nfl {y}']=p
+              browse['aliases'][f'nfl_{y}']=p
+              browse['pages'][p]={'title':f'🇺🇸 NFL Historical — {y}','body':'\n'.join(f"`{key(x)}` — {x['name']}" for x in sorted(a,key=lambda x:x['name']))}
+          hist=browse['pages']['NFL_HIST']
+          years=set(map(int,re.findall(r'!leagues NFL (\d{4})',hist['body'])))|set(range(2000,2010))
+          hist['body']='\n'.join(f'`!leagues NFL {y}`' for y in sorted(years))
+          assert len(affected)==318
+          for p,d in [(C,cat),(I,idx),(B,browse)]: Path(p).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          print('Validated 318 NFL team-seasons from 2000–2009.')
+          PY
+      - name: Update Smart Team Search
+        run: python3 scripts/normalize_team_search.py
+      - name: Commit season expansion
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/historical/nfl_historical.json catalogs/team_index.json catalogs/browse.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Expand NFL historical seasons 2000–2009"
+            git push
+          fi
