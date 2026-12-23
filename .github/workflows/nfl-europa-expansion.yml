@@ -1,0 +1,96 @@
+name: NFL Europa 2007 expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: nfleu-expansion
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install NFL Europa 2007
+        run: |
+          python3 - <<'PYTHON'
+          import copy,json,re
+          from pathlib import Path
+          C='teams/historical/nfleu.json'; I='catalogs/team_index.json'; B='catalogs/browse.json'; L='catalogs/leagues.json'; CO='catalogs/countries.json'; CB='catalogs/country_browse.json'
+          ROOT='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          RAW=[('HAM',7,3,231,176),('FRA',7,3,254,179),('COL',6,4,205,172),('RHE',4,6,166,212),('AMS',4,6,194,250),('BER',2,8,146,207)]
+          SOURCE='https://www.profootballarchives.com/2007nfle.html'
+          def read(p):return json.loads(Path(p).read_text(encoding='utf-8'))
+          def write(p,obj):
+              p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def key(t):return f"{t['id']}_{t['season']}"
+          def ratings(w,l,pf,pa,avg):
+              g=w+l;pct=(w+2)/(g+4);off=(pf+4*avg)/(g+4);allowed=(pa+4*avg)/(g+4)
+              o=112+40*(pct-.5)+31*(off/avg-1);d=112+40*(pct-.5)+31*(1-allowed/avg);s=107+26*(pct-.5)
+              clamp=lambda x:max(75,min(140,round(x)))
+              return dict(passing_offense=clamp(o*.98),rushing_offense=clamp(o*1.04),passing_defense=clamp(d),rushing_defense=clamp(d*1.03),special_teams=clamp(s),discipline=clamp(s+2))
+          def main():
+              assert len(RAW)==6 and all(w+l==10 for _,w,l,pf,pa in RAW)
+              assert sum(r[1] for r in RAW)==sum(r[2] for r in RAW)==30
+              assert sum(r[3] for r in RAW)==sum(r[4] for r in RAW)
+              avg=sum(r[3] for r in RAW)/60
+              prev={t['code']:t for t in read('teams/historical/nfle.json')['teams'] if t['season']==2006}
+              logos=read('catalogs/nfle_logo_report.json')['logos']; teams=[]
+              for code,w,l,pf,pa in RAW:
+                  old=prev[code]; name=old['name']; ident='NFLEU_'+code;k=ident+'_2007'
+                  variants=[v for v in logos if v['code']==code and v['start']<=2007<=v['end']]
+                  assert variants, f'No documented 2007 logo for {code}'
+                  v=max(variants,key=lambda x:x['start']); path=Path(v['file'])
+                  assert path.is_file() and path.read_bytes()[:8]==b'\x89PNG\r\n\x1a\n', f'Missing or invalid logo: {path}'
+                  stats=ratings(w,l,pf,pa,avg)
+                  teams.append(dict(id=ident,code=code,name=name,league='NFLEU',country=old['country'],season=2007,conference='',division='Europe',aliases=[name,name.replace(' ','_'),f'{name} 2007',ident,k],stats=stats,overall=round(sum(stats.values())/6),emoji_name=f'nfleu_{code.lower()}_2007',emoji_id=None,status='historical',playable=True,rating_status='estimated',rating_version='NFLEU_2007_V1',rating_basis='Regular-season win rate and era-relative scoring per game; provisional gameplay estimates, not measured unit splits.',rating_source=SOURCE,record=dict(wins=w,losses=l,ties=0,points_for=pf,points_against=pa),champion=code=='HAM',logo=ROOT+v['file'],logo_source=v['source']))
+              idx,br,leagues,countries,cb=map(read,(I,B,L,CO,CB))
+              existing={k:v for k,v in idx['teams'].items() if v['league']!='NFLEU'}
+              assert len([v for v in existing.values() if v['league']=='NFLE'])==54
+              assert len([v for v in existing.values() if v['league']=='WLAF'])==38
+              for k in list(idx['teams']):
+                  if idx['teams'][k]['league']=='NFLEU':del idx['teams'][k]
+              for p,t in enumerate(teams):
+                  k=key(t);assert k not in existing
+                  idx['teams'][k]=dict(file=C,position=p,id=t['id'],season=2007,name=t['name'],league='NFLEU',code=t['code'])
+                  for alias in t['aliases']:
+                      for a in {alias.lower(),alias.lower().replace(' ','_')}:
+                          e=idx['lookup'].setdefault(a,{'keys':[]});e.setdefault('keys',[])
+                          if k not in e['keys']:e['keys'].append(k)
+              assert len(idx['teams'])==len(existing)+6 and all(idx['teams'][k]==v for k,v in existing.items())
+              def page(p,title,body,aliases):
+                  br['pages'][p]=dict(title=title,body=body)
+                  for a in aliases:br['aliases'][a]=p
+              body='\n'.join(f'`{key(t)}` — {t["name"]} ({t["overall"]} OVR)'+(' 🏆' if t['champion'] else '') for t in teams)
+              page('NFLEU','🏈 NFL Europa — 2007','**Final season • 6 teams**\n\n'+body+'\n\nWorld Bowl XV: Hamburg 37–28 Frankfurt.\n\nWLAF (1991–1997) and NFL Europe (1998–2006) are separate eras.',['nfleu','nfl europa','nfl_europa','nfleu 2007','nfleu_2007','nfl europa 2007','nfl_europa_2007','nfleu all','nfleu_all','nfl europa all','nfl_europa_all'])
+              for p in ('ALL','EU'):
+                  msg='🌐 `!leagues NFLEU` — NFL Europa (2007)'
+                  if msg not in br['pages'][p]['body']:br['pages'][p]['body']+='\n\n'+msg
+              leagues['leagues']=[x for x in leagues['leagues'] if x['id']!='NFLEU']+[dict(id='NFLEU',name='NFL Europa',aliases=['NFLEU','NFL Europa'],category='spring',gender='men',type='outdoor',file=C)]
+              for cid in ('GER','NLD'):
+                  entry=next(x for x in countries['countries'] if x['id']==cid)
+                  if 'NFLEU' not in entry['leagues']:entry['leagues'].append('NFLEU')
+                  msg='`NFLEU` — NFL Europa (2007)';old=cb['pages'][cid]['body']
+                  if msg not in old:
+                      if '**WOMEN' in old:old=old.replace('**WOMEN','\n'+msg+'\n\n**WOMEN',1)
+                      else:old+='\n\n'+msg
+                  cb['pages'][cid]['body']=re.sub(r'(\*\*Total Registered Leagues: )\d+(\*\*)',lambda m:m[1]+str(len(entry['leagues']))+m[2],old)
+              write(C,dict(schema=1,league='NFLEU',season=2007,rating_status='estimated',teams=teams))
+              for p,obj in ((I,idx),(B,br),(L,leagues),(CO,countries),(CB,cb)):write(p,obj)
+              print('Installed six NFL Europa 2007 entries; existing WLAF and NFLE index entries unchanged.')
+              print([(t['name'],t['overall']) for t in teams])
+          if __name__=='__main__':main()
+          PYTHON
+      - name: Update Smart Team Search
+        run: python3 scripts/normalize_team_search.py
+      - name: Commit NFL Europa expansion
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/historical/nfleu.json catalogs/team_index.json catalogs/browse.json catalogs/leagues.json catalogs/countries.json catalogs/country_browse.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add NFL Europa final 2007 season"
+            git push
+          fi
