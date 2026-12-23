@@ -7746,15 +7746,16 @@
       ]
     },
     "mia": {
-      "count": 5,
+      "count": 6,
       "keys": [
         "AF1_MIA_2027",
         "NFL_MIA_2026",
         "NCAA_FBS_MIA_2026",
+        "CFL_MIA_1996",
         "AFL_MIA_1966",
         "AAFC_MIA_1946"
       ],
-      "choices": "Michigan Arsenal (AF1, 2027) — `!stats AF1_MIA_2027`\nMiami Dolphins (NFL, 2026) — `!stats NFL_MIA_2026`\nMiami Hurricanes (NCAA_FBS, 2026) — `!stats NCAA_FBS_MIA_2026`\nMiami Dolphins (AFL, 1966) — `!stats AFL_MIA_1966`\nMiami Seahawks (AAFC, 1946) — `!stats AAFC_MIA_1946`",
+      "choices": "Michigan Arsenal (AF1, 2027) — `!stats AF1_MIA_2027`\nMiami Dolphins (NFL, 2026) — `!stats NFL_MIA_2026`\nMiami Hurricanes (NCAA_FBS, 2026) — `!stats NCAA_FBS_MIA_2026`\nMiami Manatees (CFL, 1996) — `!stats CFL_MIA_1996`\nMiami Dolphins (AFL, 1966) — `!stats AFL_MIA_1966`\nMiami Seahawks (AAFC, 1946) — `!stats AAFC_MIA_1946`",
       "all_keys": [
         "AF1_MIA_2027",
         "NFL_MIA_2026",
@@ -7789,6 +7790,7 @@
         "NFL_MIA_1998",
         "NFL_MIA_1997",
         "NFL_MIA_1996",
+        "CFL_MIA_1996",
         "NFL_MIA_1995",
         "NFL_MIA_1994",
         "NFL_MIA_1993",
@@ -274397,6 +274399,111 @@
         "CFL_EDM_2025"
       ],
       "choices": "Edmonton Elks (CFL, 2025) — `!stats CFL_EDM_2025`"
+    },
+    "miami manatees": {
+      "count": 1,
+      "keys": [
+        "CFL_MIA_1996"
+      ],
+      "choices": "Miami Manatees (CFL, 1996) — `!stats CFL_MIA_1996`"
+    },
+    "miami_manatees": {
+      "count": 1,
+      "keys": [
+        "CFL_MIA_1996"
+      ],
+      "choices": "Miami Manatees (CFL, 1996) — `!stats CFL_MIA_1996`"
+    },
+    "miami manatees 1996": {
+      "count": 1,
+      "keys": [
+        "CFL_MIA_1996"
+      ],
+      "choices": "Miami Manatees (CFL, 1996) — `!stats CFL_MIA_1996`"
+    },
+    "miami_manatees_1996": {
+      "count": 1,
+      "keys": [
+        "CFL_MIA_1996"
+      ],
+      "choices": "Miami Manatees (CFL, 1996) — `!stats CFL_MIA_1996`"
+    },
+    "cfl_mia": {
+      "count": 1,
+      "keys": [
+        "CFL_MIA_1996"
+      ],
+      "choices": "Miami Manatees (CFL, 1996) — `!stats CFL_MIA_1996`"
+    },
+    "cfl_mia_1996": {
+      "count": 1,
+      "keys": [
+        "CFL_MIA_1996"
+      ],
+      "choices": "Miami Manatees (CFL, 1996) — `!stats CFL_MIA_1996`"
+    },
+    "miami_manatees_1995": {
+      "count": 1,
+      "keys": [
+        "CFL_MIA_1996"
+      ],
+      "choices": "Miami Manatees (CFL, 1996) — `!stats CFL_MIA_1996`"
+    },
+    "miami manatees 1995": {
+      "count": 1,
+      "keys": [
+        "CFL_MIA_1996"
+      ],
+      "choices": "Miami Manatees (CFL, 1996) — `!stats CFL_MIA_1996`"
+    },
+    "atlantic schooners": {
+      "count": 1,
+      "keys": [
+        "CFL_ATS_1984"
+      ],
+      "choices": "Atlantic Schooners (CFL, 1984) — `!stats CFL_ATS_1984`"
+    },
+    "atlantic_schooners": {
+      "count": 1,
+      "keys": [
+        "CFL_ATS_1984"
+      ],
+      "choices": "Atlantic Schooners (CFL, 1984) — `!stats CFL_ATS_1984`"
+    },
+    "atlantic schooners 1984": {
+      "count": 1,
+      "keys": [
+        "CFL_ATS_1984"
+      ],
+      "choices": "Atlantic Schooners (CFL, 1984) — `!stats CFL_ATS_1984`"
+    },
+    "atlantic_schooners_1984": {
+      "count": 1,
+      "keys": [
+        "CFL_ATS_1984"
+      ],
+      "choices": "Atlantic Schooners (CFL, 1984) — `!stats CFL_ATS_1984`"
+    },
+    "ats": {
+      "count": 1,
+      "keys": [
+        "CFL_ATS_1984"
+      ],
+      "choices": "Atlantic Schooners (CFL, 1984) — `!stats CFL_ATS_1984`"
+    },
+    "cfl_ats": {
+      "count": 1,
+      "keys": [
+        "CFL_ATS_1984"
+      ],
+      "choices": "Atlantic Schooners (CFL, 1984) — `!stats CFL_ATS_1984`"
+    },
+    "cfl_ats_1984": {
+      "count": 1,
+      "keys": [
+        "CFL_ATS_1984"
+      ],
+      "choices": "Atlantic Schooners (CFL, 1984) — `!stats CFL_ATS_1984`"
     }
   },
   "teams": {
@@ -319702,6 +319809,24 @@
       "name": "Edmonton Elks",
       "league": "CFL",
       "code": "EDM"
+    },
+    "CFL_MIA_1996": {
+      "file": "teams/historical/cfl_unplayed.json",
+      "position": 0,
+      "id": "CFL_MIA",
+      "season": 1996,
+      "name": "Miami Manatees",
+      "league": "CFL",
+      "code": "MIA"
+    },
+    "CFL_ATS_1984": {
+      "file": "teams/historical/cfl_unplayed.json",
+      "position": 1,
+      "id": "CFL_ATS",
+      "season": 1984,
+      "name": "Atlantic Schooners",
+      "league": "CFL",
+      "code": "ATS"
     }
   }
 }

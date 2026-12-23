@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "league": "CFL",
+  "season_note": "Hypothetical expansion franchises that never played; intended debut years only.",
+  "rating_status": "hypothetical",
+  "teams": [
+    {
+      "id": "CFL_MIA",
+      "code": "MIA",
+      "name": "Miami Manatees",
+      "aliases": [
+        "Miami Manatees",
+        "Miami_Manatees",
+        "Miami Manatees 1996",
+        "MIA",
+        "CFL_MIA",
+        "CFL_MIA_1996",
+        "Miami Manatees 1995",
+        "Miami_Manatees_1995"
+      ],
+      "league": "CFL",
+      "country": "USA",
+      "season": 1996,
+      "conference": "",
+      "division": "",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/cfl_unplayed/miami_manatees.png",
+      "logo_source": "user_supplied_image",
+      "emoji_name": "cfl_mia_1996",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 102,
+        "rushing_offense": 104,
+        "passing_defense": 99,
+        "rushing_defense": 101,
+        "special_teams": 103,
+        "discipline": 96
+      },
+      "overall": 101,
+      "status": "proposed_unplayed",
+      "playable": true,
+      "rating_status": "hypothetical",
+      "rating_version": "CFL_UNPLAYED_V1",
+      "rating_basis": "Hypothetical gameplay estimates; franchise never played a CFL game.",
+      "announced_year": 1995,
+      "intended_debut": 1996,
+      "played": false,
+      "champion": false
+    },
+    {
+      "id": "CFL_ATS",
+      "code": "ATS",
+      "name": "Atlantic Schooners",
+      "aliases": [
+        "Atlantic Schooners",
+        "Atlantic_Schooners",
+        "Atlantic Schooners 1984",
+        "ATS",
+        "CFL_ATS",
+        "CFL_ATS_1984"
+      ],
+      "league": "CFL",
+      "country": "CAN",
+      "season": 1984,
+      "conference": "",
+      "division": "",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/cfl_unplayed/atlantic_schooners.png",
+      "logo_source": "user_supplied_image",
+      "emoji_name": "cfl_ats_1984",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 95,
+        "rushing_offense": 99,
+        "passing_defense": 93,
+        "rushing_defense": 96,
+        "special_teams": 98,
+        "discipline": 95
+      },
+      "overall": 96,
+      "status": "canceled_unplayed",
+      "playable": true,
+      "rating_status": "hypothetical",
+      "rating_version": "CFL_UNPLAYED_V1",
+      "rating_basis": "Hypothetical gameplay estimates; franchise never played a CFL game.",
+      "announced_year": 1982,
+      "intended_debut": 1984,
+      "played": false,
+      "champion": false
+    }
+  ]
+}
