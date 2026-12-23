@@ -1,0 +1,100 @@
+name: Dutch Eredivisie 2001-2005 historical expansion
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/ned1-2001-2005-expansion.yml'
+permissions:
+  contents: write
+concurrency:
+  group: ned1-expansion
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install historical seasons using existing logos
+        run: |
+          python3 - <<'PYTHON'
+          import base64, json, copy
+          from pathlib import Path
+          ROOT='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          C='teams/europe/ned1.json'; I='catalogs/team_index.json'; B='catalogs/browse.json'
+          R='catalogs/ned1_logo_report.json'; M='catalogs/dutch_trojans_logo_variants.json'
+          RAW={2001: [('HIL', 'Hilversum Hurricanes', 91, 'champion'), ('MAA', 'Limburg Wildcats', 90, 'runner-up'), ('TRO', 'Rotterdam Trojans', 75, '')], 2002: [('AMC', 'Amsterdam Crusaders', 95, 'champion'), ('TRO', 'Rotterdam Trojans', 89, 'runner-up')], 2003: [('AMC', 'Amsterdam Crusaders', 94, 'champion'), ('HIL', 'Hilversum Hurricanes', 90, 'runner-up'), ('TRO', 'Rotterdam Trojans', 76, '')], 2004: [('AMC', 'Amsterdam Crusaders', 98, 'champion'), ('HIL', 'Hilversum Hurricanes', 85, 'runner-up'), ('TRO', 'Rotterdam Trojans', 76, '')], 2005: [('AMC', 'Amsterdam Crusaders', 97, 'champion'), ('HIL', 'Hilversum Hurricanes', 86, 'runner-up'), ('TRO', 'Rotterdam Trojans', 76, '')]}
+          SOURCES={2001: 'https://en.wikipedia.org/wiki/Tulip_Bowl', 2002: 'https://en.wikipedia.org/wiki/Tulip_Bowl', 2003: 'https://en.wikipedia.org/wiki/Tulip_Bowl', 2004: 'https://en.wikipedia.org/wiki/Tulip_Bowl', 2005: 'https://en.wikipedia.org/wiki/Tulip_Bowl'}
+          H='assets/logos/dutch_historical/'
+          N='assets/logos/ned1/'
+          LOGOS={'DEL':H+'delft_dragons.png','ALP':H+'alphen_eagles.png','AMC':N+'amc_2026.png','ARN':N+'arn_2026.png','GRO':N+'gro_2026.png','LEI':N+'lei_2026.png','UTR':N+'utr_2026.png','LEL':H+'lelystad_commanders.png','HIL':H+'hilversum_hurricanes.png','FLE':H+'flevo_phantoms.png','PAN':H+'amsterdam_panthers.png','MAA':H+'maastricht_wildcats.png','NIJ':H+'nijmegen_pirates.png','DEN':H+'den_haag_raiders.png'}
+          ERAS=[(1984,2005,'rotterdam_trojans_red_gold.png'),(2006,2012,'rotterdam_trojans_circular.png'),(2013,2022,'010_trojans_shield.png'),(2023,9999,'rotterdam_trojans_modern.png')]
+          def trojan_logo(year):
+              return H+next(f for start,end,f in ERAS if start<=year<=end)
+          def read(p): return json.loads(Path(p).read_text(encoding='utf-8'))
+          def write(p,o): Path(p).write_text(json.dumps(o,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def key(t): return f"{t['id']}_{t['season']}"
+          cat=read(C); idx=read(I); br=read(B); old=copy.deepcopy(idx['teams']); teams=cat['teams']; positions={key(t):i for i,t in enumerate(teams)}
+          assert len(positions)==len(teams)
+          incoming=set()
+          for year,rows in RAW.items():
+              for code,name,ovr,note in rows:
+                  ident='NED1_'+code; k=f'{ident}_{year}'; incoming.add(k)
+                  path=trojan_logo(year) if code=='TRO' else LOGOS[code]
+                  if not Path(path).is_file():
+                      candidates=[p for p in Path(H).glob("*.png") if p.stem.replace("_", "").lower()==Path(path).stem.replace("_", "").lower()]
+                      assert len(candidates)==1,path
+                      path=candidates[0].as_posix()
+                  aliases=[name,name.replace(' ','_'),f'{name} {year}',ident,k,f'NED1 {name}',f'NED1 {name} {year}']
+                  if code=='TRO': aliases += ['010 Trojans','Rotterdam Trojans',f'010 Trojans {year}',f'Rotterdam Trojans {year}']
+                  if code=='MAA': aliases += ['Maastricht Wildcats','Limburg Wildcats',f'Maastricht Wildcats {year}']
+                  if code=='LEI': aliases += ['Leiden Lightning',f'Leiden Lightning {year}']
+                  if code=='AMC': aliases += ['Cru','Amsterdam Cru']
+                  if year==2022: aliases += [f'{name} 2021-2022',f'{name} 2021/2022']
+                  if year==2024 and code=='FLE': aliases += ['Flevo/Lelystad','Flevo Lelystad 2024']
+                  stats=dict(zip(('passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline'),[ovr+1,ovr+2,ovr,ovr+1,ovr-2,ovr-2]))
+                  t=dict(id=ident,code=code,name=name,league='NED1',country='Netherlands',continent='EU',season=year,conference='',division='Eredivisie',aliases=aliases,stats=stats,overall=ovr,emoji_name=f'ned1_{code.lower()}_{year}',emoji_id=None,status='historical',playable=True,default_ruleset='AMERICAN',rating_status='estimated',rating_version='NED1_HIST_V1',rating_basis='Estimated simulation strength from contemporary league reports and playoff results, not measured unit stats. Full regular-season records not verified; All 2001–2005 rosters are partial; only documented participants included; non-finalist Trojans ratings are provisional based on club division membership.',rating_source=SOURCES[year],season_note=note,champion=note=='champion',logo=ROOT+path,logo_source='user_supplied_image')
+                  if year==2022:t['season_label']='2021–2022'
+                  if code=='TRO':t['logo_note']='Historical design selected from provisional logo timeline.'
+                  if k in positions:teams[positions[k]]=t
+                  else:positions[k]=len(teams); teams.append(t)
+                  assert k not in old or old[k]['league']=='NED1'
+                  idx['teams'][k]=dict(file=C,position=positions[k],id=ident,season=year,name=name,league='NED1',code=code)
+                  for a in aliases:
+                      for alias in {a.lower(),a.lower().replace(' ','_')}:
+                          e=idx['lookup'].setdefault(alias,{'keys':[]}); ks=e.setdefault('keys',[])
+                          if k not in ks:ks.append(k)
+          assert all(idx['teams'][k]==v for k,v in old.items() if k not in incoming)
+          assert len(idx['teams'])==len(set(old)|incoming)
+          years=sorted({t['season'] for t in teams},reverse=True)
+          cat.update(season=f'{min(years)}–{max(years)}')
+          def page(k,title,body,aliases):
+              br['pages'][k]=dict(title=title,body=body)
+              for a in aliases:br['aliases'][a]=k
+          def line(t):return f"`{key(t)}` — {t['name']} ({t['overall']} OVR)"+(' 🏆' if t.get('champion') else '')
+          for year in RAW:
+              label='2021–2022' if year==2022 else str(year)
+              aliases=[f'ned1 {year}',f'ned1_{year}',f'eredivisie {year}',f'afbn eredivisie {year}']
+              if year==2022:aliases+=['ned1 2021','ned1 2021-2022','ned1 2021/2022','eredivisie 2021']
+              page(f'NED1_{year}',f'Dutch Eredivisie — {label}',('Partial roster — additional clubs not yet verified.\n\n' if year in RAW else 'Interrupted season — no champion.\n\n' if year==2020 else '')+'\n'.join(line(t) for t in sorted((x for x in teams if x['season']==year),key=lambda x:-x['overall'])),aliases)
+          page('NED1','Dutch Eredivisie','**Dutch top division**\n\n'+'\n'.join(f'`!leagues NED1 {y}`'+(' — 2021–2022 season' if y==2022 else '') for y in years)+'\n\n`!leagues NED1 all` — Latest entry for each club.',['ned1','eredivisie','afbn eredivisie','gridiron eredivisie','dutch eredivisie','dutch football league','dutch american football league'])
+          latest={}
+          for t in sorted(teams,key=lambda x:x['season']):latest[t['id']]=t
+          page('NED1_ALL','Dutch Eredivisie — All clubs','\n'.join(line(t) for t in sorted(latest.values(),key=lambda x:x['name'])),['ned1 all','ned1_all','eredivisie all'])
+          for p,o in [(C,cat),(I,idx),(B,br)]:write(p,o)
+          write(R,dict(target_seasons=len(teams),matched_seasons=len(teams),missing=[],logos=[dict(id=key(t),logo=t['logo']) for t in teams]))
+          print(f'Installed {len(incoming)} historical entries using existing logos; preserved other catalog positions.')
+          PYTHON
+      - name: Update Smart Team Search
+        run: python3 scripts/normalize_team_search.py
+      - name: Commit Dutch historical expansion
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/europe/ned1.json catalogs/team_index.json catalogs/browse.json catalogs/ned1_logo_report.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add Dutch Eredivisie 2001-2005 historical seasons"
+            git push origin HEAD:main
+          fi
