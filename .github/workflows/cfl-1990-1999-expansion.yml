@@ -1,0 +1,118 @@
+name: CFL 1990-1999 season expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install historical CFL seasons
+        run: |
+          python3 - <<'PYTHON'
+          import json,re,copy
+          from pathlib import Path
+          C='teams/historical/cfl_historical.json'
+          M='teams/north_america/cfl.json'
+          I='catalogs/team_index.json'
+          B='catalogs/browse.json'
+          # Regular-season W, L, T, PF, PA; all teams played 18 games.
+          raw={
+          1990:'CGY 11 6 1 588 566; EDM 10 8 0 612 510; SSK 9 9 0 557 592; BCL 6 11 1 520 620; WPG 12 6 0 472 398; TOR 10 8 0 689 538; ORR 7 11 0 540 602; HAM 6 12 0 476 628',
+          1991:'EDM 12 6 0 671 569; CGY 11 7 0 596 552; BCL 11 7 0 661 587; SSK 6 12 0 606 710; TOR 13 5 0 647 526; WPG 9 9 0 516 499; ORR 7 11 0 522 577; HAM 3 15 0 400 599',
+          1992:'CGY 13 5 0 607 430; EDM 10 8 0 552 515; SSK 9 9 0 505 545; BCL 3 15 0 472 667; WPG 11 7 0 507 499; HAM 11 7 0 536 514; ORR 9 9 0 484 439; TOR 6 12 0 469 523',
+          1993:'CGY 15 3 0 646 418; EDM 12 6 0 507 372; SSK 11 7 0 511 495; BCL 10 8 0 574 583; SGM 6 12 0 498 509; WPG 14 4 0 646 421; HAM 6 12 0 316 567; ORR 4 14 0 387 517; TOR 3 15 0 390 593',
+          1994:'CGY 15 3 0 698 355; EDM 13 5 0 518 401; BCL 11 6 1 604 456; SSK 11 7 0 512 454; SGM 9 8 1 436 436; LVP 5 13 0 447 622; WPG 13 5 0 651 572; BTS 12 6 0 561 431; TOR 7 11 0 504 578; ORR 4 14 0 480 647; HAM 4 14 0 435 562; SHP 3 15 0 330 662',
+          1995:'CGY 15 3 0 631 404; EDM 13 5 0 599 359; BCL 10 8 0 535 470; HAM 8 10 0 427 509; WPG 7 11 0 404 653; SSK 6 12 0 422 451; TOR 4 14 0 376 519; ORR 3 15 0 348 685; BTS 15 3 0 541 369; SAT 12 6 0 630 457; BBA 10 8 0 548 518; MMD 9 9 0 346 364; SHP 5 13 0 465 514',
+          1996:'CGY 13 5 0 608 365; EDM 11 7 0 459 354; WPG 9 9 0 421 496; BCL 5 13 0 410 486; SSK 5 13 0 360 498; TOR 15 3 0 556 359; MTL 12 6 0 534 469; HAM 8 10 0 426 576; ORR 3 15 0 353 524',
+          1997:'EDM 12 6 0 479 400; CGY 10 8 0 519 443; SSK 8 10 0 413 479; BCL 8 10 0 429 536; TOR 15 3 0 660 327; MTL 13 5 0 509 532; WPG 4 14 0 443 548; HAM 2 16 0 362 549',
+          1998:'CGY 12 6 0 558 397; EDM 9 9 0 396 450; BCL 9 9 0 394 427; SSK 5 13 0 411 525; HAM 12 5 1 503 351; MTL 12 5 1 470 435; TOR 9 9 0 452 410; WPG 3 15 0 399 588',
+          1999:'BCL 13 5 0 429 373; CGY 12 6 0 503 393; EDM 6 12 0 459 502; SSK 3 15 0 370 592; MTL 12 6 0 495 395; HAM 11 7 0 603 378; TOR 9 9 0 386 373; WPG 6 12 0 362 601',
+          }
+          champs={1990: 'WPG', 1991: 'TOR', 1992: 'CGY', 1993: 'EDM', 1994: 'BCL', 1995: 'BTS', 1996: 'TOR', 1997: 'TOR', 1998: 'CGY', 1999: 'HAM'}
+          names={'HAM': 'Hamilton Tiger-Cats', 'MTL': 'Montreal Alouettes', 'ORR': 'Ottawa Rough Riders', 'TOR': 'Toronto Argonauts', 'WPG': 'Winnipeg Blue Bombers', 'EDM': 'Edmonton Eskimos', 'SSK': 'Saskatchewan Roughriders', 'CGY': 'Calgary Stampeders', 'BCL': 'BC Lions', 'SGM': 'Sacramento Gold Miners', 'LVP': 'Las Vegas Posse', 'BTS': 'Baltimore Stallions', 'SHP': 'Shreveport Pirates', 'SAT': 'San Antonio Texans', 'BBA': 'Birmingham Barracudas', 'MMD': 'Memphis Mad Dogs'}
+          us={'SGM','LVP','BTS','SHP','SAT','BBA','MMD'}
+          def name(code,y):return 'Baltimore CFLers' if code=='BTS' and y==1994 else names[code]
+          def division(code,y):
+              if y==1995:return 'South' if code in us else 'North'
+              return 'East' if code in {'HAM','MTL','ORR','TOR','BTS','SHP'} or (code=='WPG' and y!=1996) else 'West'
+          def read(p):return json.loads(Path(p).read_text(encoding='utf-8'))
+          def write(p,obj):Path(p).write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def key(t):return f"{t['id']}_{t['season']}"
+          cat,modern,idx,browse=map(read,(C,M,I,B));teams=cat['teams'];positions={key(t):i for i,t in enumerate(teams)}
+          assert len(positions)==len(teams)
+          original=copy.deepcopy(teams);oldkeys=set(positions)
+          templates=copy.deepcopy(teams+modern['teams'])
+          def template(code,y):
+              options=[t for t in templates if t['league']=='CFL' and t['code']==code]
+              assert options,code
+              return min(options,key=lambda t:(t['name']!=name(code,y),abs(int(t['season'])-y)))
+          def clamp(x):return max(75,min(150,round(x)))
+          changes=set()
+          for y,block in raw.items():
+              rows=[(s[0],*map(int,s[1:])) for s in (r.split() for r in block.split(';'))]
+              active={'HAM','TOR','WPG','EDM','SSK','CGY','BCL'}
+              if y<=1996:active.add('ORR')
+              if y>=1996:active.add('MTL')
+              if y in (1993,1994):active.add('SGM')
+              if y==1994:active.update({'LVP','BTS','SHP'})
+              if y==1995:active.update({'BTS','SHP','SAT','BBA','MMD'})
+              assert len(rows)==len(active) and {r[0] for r in rows}==active,y
+              assert all(sum(r[1:4])==18 for r in rows),y
+              assert sum(r[1] for r in rows)==sum(r[2] for r in rows),y
+              assert sum(r[3] for r in rows)%2==0,y
+              assert sum(r[4] for r in rows)==sum(r[5] for r in rows),y
+              avg=sum(r[4] for r in rows)/sum(sum(r[1:4]) for r in rows)
+              for code,w,l,t,pf,pa in rows:
+                  k=f'CFL_{code}_{y}';g=w+l+t;pct=(w+.5*t+2)/(g+4)
+                  off=(pf+4*avg)/(g+4);allowed=(pa+4*avg)/(g+4)
+                  o=124+40*(pct-.5)+31*(off/avg-1)
+                  d=124+40*(pct-.5)+31*(1-allowed/avg)
+                  s=119+26*(pct-.5)
+                  stats=dict(passing_offense=clamp(o*.98),rushing_offense=clamp(o*1.04),passing_defense=clamp(d),rushing_defense=clamp(d*1.03),special_teams=clamp(s),discipline=clamp(s+2))
+                  pos=positions.get(k);base=teams[pos] if pos is not None else template(code,y);x=copy.deepcopy(base)
+                  if pos is None:
+                      for field in ('first_season','last_season','balance_revision','season_note'):
+                          x.pop(field,None)
+                  source=f'https://www.profootballarchives.com/{y}cfl.html' if y in (1994,1996,1997) else f'https://en.wikipedia.org/wiki/{y}_CFL_season'
+                  x.update(id='CFL_'+code,code=code,name=name(code,y),league='CFL',country='USA' if code in us else 'CAN',season=y,conference='',division=division(code,y),stats=stats,overall=round(sum(stats.values())/6),emoji_name=f'cfl_{code.lower()}_{y}',status='historical',playable=True,rating_status='estimated',rating_version='CFL_1990_1999_V1',rating_basis='Regular-season scoring per game and win rate; era-adjusted gameplay estimates, not measured unit splits.',rating_source=source,record=dict(wins=w,losses=l,ties=t,points_for=pf,points_against=pa),champion=code==champs[y])
+                  x['aliases']=list(dict.fromkeys((x.get('aliases',[]) if pos is not None else [])+[name(code,y),name(code,y).replace(' ','_'),f'{name(code,y)} {y}',code,x['id'],k]+(['Baltimore Stallions 1994','Baltimore CFLs 1994','Baltimore Football Club 1994'] if code=='BTS' and y==1994 else [])))
+                  if pos is None:
+                      pos=len(teams);positions[k]=pos;teams.append(x);x['emoji_id']=None
+                  else:teams[pos]=x
+                  idx['teams'][k]=dict(file=C,position=pos,id=x['id'],season=y,name=x['name'],league='CFL',code=code)
+                  for a in x['aliases']:
+                      for alias in {a.lower(),a.lower().replace(' ','_')}:
+                          entry=idx['lookup'].setdefault(alias,{'keys':[]});entry.setdefault('keys',[])
+                          if k not in entry['keys']:entry['keys'].append(k)
+                  changes.add(k)
+              p=f'CFL_{y}';a=[x for x in teams if x['league']=='CFL' and x['season']==y]
+              assert len(a)==len(active) and sum(x.get('champion',False) for x in a)==1,y
+              body='\n\n'.join(f'**{div.upper()}**\n'+'\n'.join(f'`{key(x)}` — {x["name"]}' for x in sorted(a,key=lambda t:t['name']) if x['division']==div) for div in (('North','South') if y==1995 else ('East','West')))
+              browse['pages'][p]={'title':f'🇨🇦 CFL Historical — {y}','body':body}
+              for alias in (f'cfl {y}',f'cfl_{y}',f'canadian football league {y}'):
+                  browse['aliases'][alias]=p
+          assert len(changes)==91
+          assert all(teams[positions[key(x)]]==x for x in original if key(x) not in changes)
+          # Keep the existing historic identity and defunct browse pages intact.
+          p='CFL_SEASONS';years=set(raw)|set(map(int,re.findall(r'!leagues CFL (\d{4})',browse['pages'].get(p,{}).get('body',''))))
+          browse['pages'][p]={'title':'🇨🇦 CFL — Historical Seasons','body':'\n'.join(f'`!leagues CFL {y}`' for y in sorted(years))}
+          for alias in ('cfl seasons','cfl_seasons','canadian football league seasons'):browse['aliases'][alias]=p
+          for page in ('CFL','CFL_HIST'):
+              msg='Browse year-by-year: `!leagues CFL seasons`.'
+              if msg not in browse['pages'][page]['body']:browse['pages'][page]['body']+='\n\n'+msg
+          for path,obj in ((C,cat),(I,idx),(B,browse)):write(path,obj)
+          print('Validated 91 CFL team-seasons (1990–1999); existing teams outside this batch unchanged.')
+          PYTHON
+      - name: Update Smart Team Search
+        run: python3 scripts/normalize_team_search.py
+      - name: Commit CFL historical seasons
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/historical/cfl_historical.json catalogs/team_index.json catalogs/browse.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Expand CFL historical seasons 1990–1999"
+            git push
+          fi
