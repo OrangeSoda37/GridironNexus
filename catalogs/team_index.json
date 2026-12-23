@@ -22827,12 +22827,22 @@
       "choices": "Frankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`"
     },
     "frankfurt galaxy": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "EFA_FRA_2026",
-        "ELF_FRA_2025"
+        "ELF_FRA_2025",
+        "WLAF_FRA_1997"
       ],
-      "choices": "Frankfurt Galaxy (EFA, 2026) — `!stats EFA_FRA_2026`\nFrankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`"
+      "choices": "Frankfurt Galaxy (EFA, 2026) — `!stats EFA_FRA_2026`\nFrankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`\nFrankfurt Galaxy (WLAF, 1997) — `!stats WLAF_FRA_1997`",
+      "all_keys": [
+        "EFA_FRA_2026",
+        "ELF_FRA_2025",
+        "WLAF_FRA_1997",
+        "WLAF_FRA_1996",
+        "WLAF_FRA_1995",
+        "WLAF_FRA_1992",
+        "WLAF_FRA_1991"
+      ]
     },
     "fra": {
       "count": 3,
@@ -23057,12 +23067,20 @@
       "choices": "Rhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`"
     },
     "rhein fire": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "AFLE_RHF_2026",
-        "ELF_RHF_2025"
+        "ELF_RHF_2025",
+        "WLAF_RHE_1997"
       ],
-      "choices": "Rhein Fire (AFLE, 2026) — `!stats AFLE_RHF_2026`\nRhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`"
+      "choices": "Rhein Fire (AFLE, 2026) — `!stats AFLE_RHF_2026`\nRhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`\nRhein Fire (WLAF, 1997) — `!stats WLAF_RHE_1997`",
+      "all_keys": [
+        "AFLE_RHF_2026",
+        "ELF_RHF_2025",
+        "WLAF_RHE_1997",
+        "WLAF_RHE_1996",
+        "WLAF_RHE_1995"
+      ]
     },
     "elf rhf": {
       "count": 1,
@@ -154361,11 +154379,17 @@
       "choices": "New York Knights (AFL_US, 1988) — `!stats AFL_US_NYK_1988`"
     },
     "new york knights": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "WLAF_NYN_1992",
         "AFL_US_NYK_1988"
       ],
-      "choices": "New York Knights (AFL_US, 1988) — `!stats AFL_US_NYK_1988`"
+      "choices": "New York/New Jersey Knights (WLAF, 1992) — `!stats WLAF_NYN_1992`\nNew York Knights (AFL_US, 1988) — `!stats AFL_US_NYK_1988`",
+      "all_keys": [
+        "WLAF_NYN_1992",
+        "WLAF_NYN_1991",
+        "AFL_US_NYK_1988"
+      ]
     },
     "new york knights 1988": {
       "count": 1,
@@ -154375,11 +154399,17 @@
       "choices": "New York Knights (AFL_US, 1988) — `!stats AFL_US_NYK_1988`"
     },
     "new_york_knights": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "WLAF_NYN_1992",
         "AFL_US_NYK_1988"
       ],
-      "choices": "New York Knights (AFL_US, 1988) — `!stats AFL_US_NYK_1988`"
+      "choices": "New York/New Jersey Knights (WLAF, 1992) — `!stats WLAF_NYN_1992`\nNew York Knights (AFL_US, 1988) — `!stats AFL_US_NYK_1988`",
+      "all_keys": [
+        "WLAF_NYN_1992",
+        "WLAF_NYN_1991",
+        "AFL_US_NYK_1988"
+      ]
     },
     "new_york_knights_1988": {
       "count": 1,
@@ -220550,12 +220580,22 @@
       "choices": "Cologne Centurions (ELF, 2025) — `!stats ELF_CCE_2025`"
     },
     "frankfurt_galaxy": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "EFA_FRA_2026",
-        "ELF_FRA_2025"
+        "ELF_FRA_2025",
+        "WLAF_FRA_1997"
       ],
-      "choices": "Frankfurt Galaxy (EFA, 2026) — `!stats EFA_FRA_2026`\nFrankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`"
+      "choices": "Frankfurt Galaxy (EFA, 2026) — `!stats EFA_FRA_2026`\nFrankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`\nFrankfurt Galaxy (WLAF, 1997) — `!stats WLAF_FRA_1997`",
+      "all_keys": [
+        "EFA_FRA_2026",
+        "ELF_FRA_2025",
+        "WLAF_FRA_1997",
+        "WLAF_FRA_1996",
+        "WLAF_FRA_1995",
+        "WLAF_FRA_1992",
+        "WLAF_FRA_1991"
+      ]
     },
     "frankfurt_galaxy_2025": {
       "count": 1,
@@ -220608,12 +220648,20 @@
       "choices": "Munich Ravens (ELF, 2025) — `!stats ELF_MUN_2025`"
     },
     "rhein_fire": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "AFLE_RHF_2026",
-        "ELF_RHF_2025"
+        "ELF_RHF_2025",
+        "WLAF_RHE_1997"
       ],
-      "choices": "Rhein Fire (AFLE, 2026) — `!stats AFLE_RHF_2026`\nRhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`"
+      "choices": "Rhein Fire (AFLE, 2026) — `!stats AFLE_RHF_2026`\nRhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`\nRhein Fire (WLAF, 1997) — `!stats WLAF_RHE_1997`",
+      "all_keys": [
+        "AFLE_RHF_2026",
+        "ELF_RHF_2025",
+        "WLAF_RHE_1997",
+        "WLAF_RHE_1996",
+        "WLAF_RHE_1995"
+      ]
     },
     "rhein_fire_2025": {
       "count": 1,
@@ -274504,6 +274552,1334 @@
         "CFL_ATS_1984"
       ],
       "choices": "Atlantic Schooners (CFL, 1984) — `!stats CFL_ATS_1984`"
+    },
+    "london_monarchs": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1997"
+      ],
+      "choices": "London Monarchs (WLAF, 1997) — `!stats WLAF_LON_1997`",
+      "all_keys": [
+        "WLAF_LON_1997",
+        "WLAF_LON_1996",
+        "WLAF_LON_1995",
+        "WLAF_LON_1992",
+        "WLAF_LON_1991"
+      ]
+    },
+    "london monarchs": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1997"
+      ],
+      "choices": "London Monarchs (WLAF, 1997) — `!stats WLAF_LON_1997`",
+      "all_keys": [
+        "WLAF_LON_1997",
+        "WLAF_LON_1996",
+        "WLAF_LON_1995",
+        "WLAF_LON_1992",
+        "WLAF_LON_1991"
+      ]
+    },
+    "london monarchs 1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1991"
+      ],
+      "choices": "London Monarchs (WLAF, 1991) — `!stats WLAF_LON_1991`"
+    },
+    "london_monarchs_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1991"
+      ],
+      "choices": "London Monarchs (WLAF, 1991) — `!stats WLAF_LON_1991`"
+    },
+    "wlaf_lon": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1997"
+      ],
+      "choices": "London Monarchs (WLAF, 1997) — `!stats WLAF_LON_1997`",
+      "all_keys": [
+        "WLAF_LON_1997",
+        "WLAF_LON_1996",
+        "WLAF_LON_1995",
+        "WLAF_LON_1992",
+        "WLAF_LON_1991"
+      ]
+    },
+    "wlaf_lon_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1991"
+      ],
+      "choices": "London Monarchs (WLAF, 1991) — `!stats WLAF_LON_1991`"
+    },
+    "barcelona dragons": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1997"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1997) — `!stats WLAF_BAR_1997`",
+      "all_keys": [
+        "WLAF_BAR_1997",
+        "WLAF_BAR_1996",
+        "WLAF_BAR_1995",
+        "WLAF_BAR_1992",
+        "WLAF_BAR_1991"
+      ]
+    },
+    "barcelona_dragons": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1997"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1997) — `!stats WLAF_BAR_1997`",
+      "all_keys": [
+        "WLAF_BAR_1997",
+        "WLAF_BAR_1996",
+        "WLAF_BAR_1995",
+        "WLAF_BAR_1992",
+        "WLAF_BAR_1991"
+      ]
+    },
+    "barcelona_dragons_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1991"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1991) — `!stats WLAF_BAR_1991`"
+    },
+    "barcelona dragons 1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1991"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1991) — `!stats WLAF_BAR_1991`"
+    },
+    "wlaf_bar": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1997"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1997) — `!stats WLAF_BAR_1997`",
+      "all_keys": [
+        "WLAF_BAR_1997",
+        "WLAF_BAR_1996",
+        "WLAF_BAR_1995",
+        "WLAF_BAR_1992",
+        "WLAF_BAR_1991"
+      ]
+    },
+    "wlaf_bar_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1991"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1991) — `!stats WLAF_BAR_1991`"
+    },
+    "frankfurt galaxy 1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_FRA_1991"
+      ],
+      "choices": "Frankfurt Galaxy (WLAF, 1991) — `!stats WLAF_FRA_1991`"
+    },
+    "frankfurt_galaxy_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_FRA_1991"
+      ],
+      "choices": "Frankfurt Galaxy (WLAF, 1991) — `!stats WLAF_FRA_1991`"
+    },
+    "wlaf_fra": {
+      "count": 1,
+      "keys": [
+        "WLAF_FRA_1997"
+      ],
+      "choices": "Frankfurt Galaxy (WLAF, 1997) — `!stats WLAF_FRA_1997`",
+      "all_keys": [
+        "WLAF_FRA_1997",
+        "WLAF_FRA_1996",
+        "WLAF_FRA_1995",
+        "WLAF_FRA_1992",
+        "WLAF_FRA_1991"
+      ]
+    },
+    "wlaf_fra_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_FRA_1991"
+      ],
+      "choices": "Frankfurt Galaxy (WLAF, 1991) — `!stats WLAF_FRA_1991`"
+    },
+    "new_york/new_jersey_knights": {
+      "count": 1,
+      "keys": [
+        "WLAF_NYN_1992"
+      ],
+      "choices": "New York/New Jersey Knights (WLAF, 1992) — `!stats WLAF_NYN_1992`",
+      "all_keys": [
+        "WLAF_NYN_1992",
+        "WLAF_NYN_1991"
+      ]
+    },
+    "new york/new jersey knights": {
+      "count": 1,
+      "keys": [
+        "WLAF_NYN_1992"
+      ],
+      "choices": "New York/New Jersey Knights (WLAF, 1992) — `!stats WLAF_NYN_1992`",
+      "all_keys": [
+        "WLAF_NYN_1992",
+        "WLAF_NYN_1991"
+      ]
+    },
+    "new york/new jersey knights 1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_NYN_1991"
+      ],
+      "choices": "New York/New Jersey Knights (WLAF, 1991) — `!stats WLAF_NYN_1991`"
+    },
+    "new_york/new_jersey_knights_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_NYN_1991"
+      ],
+      "choices": "New York/New Jersey Knights (WLAF, 1991) — `!stats WLAF_NYN_1991`"
+    },
+    "wlaf_nyn": {
+      "count": 1,
+      "keys": [
+        "WLAF_NYN_1992"
+      ],
+      "choices": "New York/New Jersey Knights (WLAF, 1992) — `!stats WLAF_NYN_1992`",
+      "all_keys": [
+        "WLAF_NYN_1992",
+        "WLAF_NYN_1991"
+      ]
+    },
+    "wlaf_nyn_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_NYN_1991"
+      ],
+      "choices": "New York/New Jersey Knights (WLAF, 1991) — `!stats WLAF_NYN_1991`"
+    },
+    "new_york_new_jersey_knights": {
+      "count": 1,
+      "keys": [
+        "WLAF_NYN_1992"
+      ],
+      "choices": "New York/New Jersey Knights (WLAF, 1992) — `!stats WLAF_NYN_1992`",
+      "all_keys": [
+        "WLAF_NYN_1992",
+        "WLAF_NYN_1991"
+      ]
+    },
+    "new york new jersey knights": {
+      "count": 1,
+      "keys": [
+        "WLAF_NYN_1992"
+      ],
+      "choices": "New York/New Jersey Knights (WLAF, 1992) — `!stats WLAF_NYN_1992`",
+      "all_keys": [
+        "WLAF_NYN_1992",
+        "WLAF_NYN_1991"
+      ]
+    },
+    "ny/nj knights": {
+      "count": 1,
+      "keys": [
+        "WLAF_NYN_1992"
+      ],
+      "choices": "New York/New Jersey Knights (WLAF, 1992) — `!stats WLAF_NYN_1992`",
+      "all_keys": [
+        "WLAF_NYN_1992",
+        "WLAF_NYN_1991"
+      ]
+    },
+    "ny/nj_knights": {
+      "count": 1,
+      "keys": [
+        "WLAF_NYN_1992"
+      ],
+      "choices": "New York/New Jersey Knights (WLAF, 1992) — `!stats WLAF_NYN_1992`",
+      "all_keys": [
+        "WLAF_NYN_1992",
+        "WLAF_NYN_1991"
+      ]
+    },
+    "orlando thunder": {
+      "count": 1,
+      "keys": [
+        "WLAF_ORL_1992"
+      ],
+      "choices": "Orlando Thunder (WLAF, 1992) — `!stats WLAF_ORL_1992`",
+      "all_keys": [
+        "WLAF_ORL_1992",
+        "WLAF_ORL_1991"
+      ]
+    },
+    "orlando_thunder": {
+      "count": 1,
+      "keys": [
+        "WLAF_ORL_1992"
+      ],
+      "choices": "Orlando Thunder (WLAF, 1992) — `!stats WLAF_ORL_1992`",
+      "all_keys": [
+        "WLAF_ORL_1992",
+        "WLAF_ORL_1991"
+      ]
+    },
+    "orlando thunder 1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_ORL_1991"
+      ],
+      "choices": "Orlando Thunder (WLAF, 1991) — `!stats WLAF_ORL_1991`"
+    },
+    "orlando_thunder_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_ORL_1991"
+      ],
+      "choices": "Orlando Thunder (WLAF, 1991) — `!stats WLAF_ORL_1991`"
+    },
+    "wlaf_orl": {
+      "count": 1,
+      "keys": [
+        "WLAF_ORL_1992"
+      ],
+      "choices": "Orlando Thunder (WLAF, 1992) — `!stats WLAF_ORL_1992`",
+      "all_keys": [
+        "WLAF_ORL_1992",
+        "WLAF_ORL_1991"
+      ]
+    },
+    "wlaf_orl_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_ORL_1991"
+      ],
+      "choices": "Orlando Thunder (WLAF, 1991) — `!stats WLAF_ORL_1991`"
+    },
+    "montreal_machine": {
+      "count": 1,
+      "keys": [
+        "WLAF_MTL_1992"
+      ],
+      "choices": "Montreal Machine (WLAF, 1992) — `!stats WLAF_MTL_1992`",
+      "all_keys": [
+        "WLAF_MTL_1992",
+        "WLAF_MTL_1991"
+      ]
+    },
+    "montreal machine": {
+      "count": 1,
+      "keys": [
+        "WLAF_MTL_1992"
+      ],
+      "choices": "Montreal Machine (WLAF, 1992) — `!stats WLAF_MTL_1992`",
+      "all_keys": [
+        "WLAF_MTL_1992",
+        "WLAF_MTL_1991"
+      ]
+    },
+    "montreal_machine_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_MTL_1991"
+      ],
+      "choices": "Montreal Machine (WLAF, 1991) — `!stats WLAF_MTL_1991`"
+    },
+    "montreal machine 1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_MTL_1991"
+      ],
+      "choices": "Montreal Machine (WLAF, 1991) — `!stats WLAF_MTL_1991`"
+    },
+    "wlaf_mtl": {
+      "count": 1,
+      "keys": [
+        "WLAF_MTL_1992"
+      ],
+      "choices": "Montreal Machine (WLAF, 1992) — `!stats WLAF_MTL_1992`",
+      "all_keys": [
+        "WLAF_MTL_1992",
+        "WLAF_MTL_1991"
+      ]
+    },
+    "wlaf_mtl_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_MTL_1991"
+      ],
+      "choices": "Montreal Machine (WLAF, 1991) — `!stats WLAF_MTL_1991`"
+    },
+    "montréal machine": {
+      "count": 1,
+      "keys": [
+        "WLAF_MTL_1992"
+      ],
+      "choices": "Montreal Machine (WLAF, 1992) — `!stats WLAF_MTL_1992`",
+      "all_keys": [
+        "WLAF_MTL_1992",
+        "WLAF_MTL_1991"
+      ]
+    },
+    "montréal_machine": {
+      "count": 1,
+      "keys": [
+        "WLAF_MTL_1992"
+      ],
+      "choices": "Montreal Machine (WLAF, 1992) — `!stats WLAF_MTL_1992`",
+      "all_keys": [
+        "WLAF_MTL_1992",
+        "WLAF_MTL_1991"
+      ]
+    },
+    "montréal machine 1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_MTL_1991"
+      ],
+      "choices": "Montreal Machine (WLAF, 1991) — `!stats WLAF_MTL_1991`"
+    },
+    "montréal_machine_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_MTL_1991"
+      ],
+      "choices": "Montreal Machine (WLAF, 1991) — `!stats WLAF_MTL_1991`"
+    },
+    "raleigh-durham_skyhawks": {
+      "count": 1,
+      "keys": [
+        "WLAF_RAL_1991"
+      ],
+      "choices": "Raleigh-Durham Skyhawks (WLAF, 1991) — `!stats WLAF_RAL_1991`"
+    },
+    "raleigh-durham skyhawks": {
+      "count": 1,
+      "keys": [
+        "WLAF_RAL_1991"
+      ],
+      "choices": "Raleigh-Durham Skyhawks (WLAF, 1991) — `!stats WLAF_RAL_1991`"
+    },
+    "raleigh-durham_skyhawks_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_RAL_1991"
+      ],
+      "choices": "Raleigh-Durham Skyhawks (WLAF, 1991) — `!stats WLAF_RAL_1991`"
+    },
+    "raleigh-durham skyhawks 1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_RAL_1991"
+      ],
+      "choices": "Raleigh-Durham Skyhawks (WLAF, 1991) — `!stats WLAF_RAL_1991`"
+    },
+    "wlaf_ral": {
+      "count": 1,
+      "keys": [
+        "WLAF_RAL_1991"
+      ],
+      "choices": "Raleigh-Durham Skyhawks (WLAF, 1991) — `!stats WLAF_RAL_1991`"
+    },
+    "wlaf_ral_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_RAL_1991"
+      ],
+      "choices": "Raleigh-Durham Skyhawks (WLAF, 1991) — `!stats WLAF_RAL_1991`"
+    },
+    "raleigh durham skyhawks": {
+      "count": 1,
+      "keys": [
+        "WLAF_RAL_1991"
+      ],
+      "choices": "Raleigh-Durham Skyhawks (WLAF, 1991) — `!stats WLAF_RAL_1991`"
+    },
+    "raleigh_durham_skyhawks": {
+      "count": 1,
+      "keys": [
+        "WLAF_RAL_1991"
+      ],
+      "choices": "Raleigh-Durham Skyhawks (WLAF, 1991) — `!stats WLAF_RAL_1991`"
+    },
+    "birmingham fire": {
+      "count": 1,
+      "keys": [
+        "WLAF_BIR_1992"
+      ],
+      "choices": "Birmingham Fire (WLAF, 1992) — `!stats WLAF_BIR_1992`",
+      "all_keys": [
+        "WLAF_BIR_1992",
+        "WLAF_BIR_1991"
+      ]
+    },
+    "birmingham_fire": {
+      "count": 1,
+      "keys": [
+        "WLAF_BIR_1992"
+      ],
+      "choices": "Birmingham Fire (WLAF, 1992) — `!stats WLAF_BIR_1992`",
+      "all_keys": [
+        "WLAF_BIR_1992",
+        "WLAF_BIR_1991"
+      ]
+    },
+    "birmingham fire 1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_BIR_1991"
+      ],
+      "choices": "Birmingham Fire (WLAF, 1991) — `!stats WLAF_BIR_1991`"
+    },
+    "birmingham_fire_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_BIR_1991"
+      ],
+      "choices": "Birmingham Fire (WLAF, 1991) — `!stats WLAF_BIR_1991`"
+    },
+    "wlaf_bir": {
+      "count": 1,
+      "keys": [
+        "WLAF_BIR_1992"
+      ],
+      "choices": "Birmingham Fire (WLAF, 1992) — `!stats WLAF_BIR_1992`",
+      "all_keys": [
+        "WLAF_BIR_1992",
+        "WLAF_BIR_1991"
+      ]
+    },
+    "wlaf_bir_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_BIR_1991"
+      ],
+      "choices": "Birmingham Fire (WLAF, 1991) — `!stats WLAF_BIR_1991`"
+    },
+    "san antonio riders": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAR_1992"
+      ],
+      "choices": "San Antonio Riders (WLAF, 1992) — `!stats WLAF_SAR_1992`",
+      "all_keys": [
+        "WLAF_SAR_1992",
+        "WLAF_SAR_1991"
+      ]
+    },
+    "san_antonio_riders": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAR_1992"
+      ],
+      "choices": "San Antonio Riders (WLAF, 1992) — `!stats WLAF_SAR_1992`",
+      "all_keys": [
+        "WLAF_SAR_1992",
+        "WLAF_SAR_1991"
+      ]
+    },
+    "san antonio riders 1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAR_1991"
+      ],
+      "choices": "San Antonio Riders (WLAF, 1991) — `!stats WLAF_SAR_1991`"
+    },
+    "san_antonio_riders_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAR_1991"
+      ],
+      "choices": "San Antonio Riders (WLAF, 1991) — `!stats WLAF_SAR_1991`"
+    },
+    "wlaf_sar": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAR_1992"
+      ],
+      "choices": "San Antonio Riders (WLAF, 1992) — `!stats WLAF_SAR_1992`",
+      "all_keys": [
+        "WLAF_SAR_1992",
+        "WLAF_SAR_1991"
+      ]
+    },
+    "wlaf_sar_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAR_1991"
+      ],
+      "choices": "San Antonio Riders (WLAF, 1991) — `!stats WLAF_SAR_1991`"
+    },
+    "sacramento_surge": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAC_1992"
+      ],
+      "choices": "Sacramento Surge (WLAF, 1992) — `!stats WLAF_SAC_1992`",
+      "all_keys": [
+        "WLAF_SAC_1992",
+        "WLAF_SAC_1991"
+      ]
+    },
+    "sacramento surge": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAC_1992"
+      ],
+      "choices": "Sacramento Surge (WLAF, 1992) — `!stats WLAF_SAC_1992`",
+      "all_keys": [
+        "WLAF_SAC_1992",
+        "WLAF_SAC_1991"
+      ]
+    },
+    "sacramento surge 1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAC_1991"
+      ],
+      "choices": "Sacramento Surge (WLAF, 1991) — `!stats WLAF_SAC_1991`"
+    },
+    "sacramento_surge_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAC_1991"
+      ],
+      "choices": "Sacramento Surge (WLAF, 1991) — `!stats WLAF_SAC_1991`"
+    },
+    "wlaf_sac": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAC_1992"
+      ],
+      "choices": "Sacramento Surge (WLAF, 1992) — `!stats WLAF_SAC_1992`",
+      "all_keys": [
+        "WLAF_SAC_1992",
+        "WLAF_SAC_1991"
+      ]
+    },
+    "wlaf_sac_1991": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAC_1991"
+      ],
+      "choices": "Sacramento Surge (WLAF, 1991) — `!stats WLAF_SAC_1991`"
+    },
+    "barcelona dragons 1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1992"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1992) — `!stats WLAF_BAR_1992`"
+    },
+    "barcelona_dragons_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1992"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1992) — `!stats WLAF_BAR_1992`"
+    },
+    "wlaf_bar_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1992"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1992) — `!stats WLAF_BAR_1992`"
+    },
+    "frankfurt_galaxy_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_FRA_1992"
+      ],
+      "choices": "Frankfurt Galaxy (WLAF, 1992) — `!stats WLAF_FRA_1992`"
+    },
+    "frankfurt galaxy 1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_FRA_1992"
+      ],
+      "choices": "Frankfurt Galaxy (WLAF, 1992) — `!stats WLAF_FRA_1992`"
+    },
+    "wlaf_fra_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_FRA_1992"
+      ],
+      "choices": "Frankfurt Galaxy (WLAF, 1992) — `!stats WLAF_FRA_1992`"
+    },
+    "london monarchs 1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1992"
+      ],
+      "choices": "London Monarchs (WLAF, 1992) — `!stats WLAF_LON_1992`"
+    },
+    "london_monarchs_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1992"
+      ],
+      "choices": "London Monarchs (WLAF, 1992) — `!stats WLAF_LON_1992`"
+    },
+    "wlaf_lon_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1992"
+      ],
+      "choices": "London Monarchs (WLAF, 1992) — `!stats WLAF_LON_1992`"
+    },
+    "orlando thunder 1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_ORL_1992"
+      ],
+      "choices": "Orlando Thunder (WLAF, 1992) — `!stats WLAF_ORL_1992`"
+    },
+    "orlando_thunder_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_ORL_1992"
+      ],
+      "choices": "Orlando Thunder (WLAF, 1992) — `!stats WLAF_ORL_1992`"
+    },
+    "wlaf_orl_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_ORL_1992"
+      ],
+      "choices": "Orlando Thunder (WLAF, 1992) — `!stats WLAF_ORL_1992`"
+    },
+    "new_york/new_jersey_knights_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_NYN_1992"
+      ],
+      "choices": "New York/New Jersey Knights (WLAF, 1992) — `!stats WLAF_NYN_1992`"
+    },
+    "new york/new jersey knights 1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_NYN_1992"
+      ],
+      "choices": "New York/New Jersey Knights (WLAF, 1992) — `!stats WLAF_NYN_1992`"
+    },
+    "wlaf_nyn_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_NYN_1992"
+      ],
+      "choices": "New York/New Jersey Knights (WLAF, 1992) — `!stats WLAF_NYN_1992`"
+    },
+    "montreal_machine_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_MTL_1992"
+      ],
+      "choices": "Montreal Machine (WLAF, 1992) — `!stats WLAF_MTL_1992`"
+    },
+    "montreal machine 1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_MTL_1992"
+      ],
+      "choices": "Montreal Machine (WLAF, 1992) — `!stats WLAF_MTL_1992`"
+    },
+    "wlaf_mtl_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_MTL_1992"
+      ],
+      "choices": "Montreal Machine (WLAF, 1992) — `!stats WLAF_MTL_1992`"
+    },
+    "montréal machine 1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_MTL_1992"
+      ],
+      "choices": "Montreal Machine (WLAF, 1992) — `!stats WLAF_MTL_1992`"
+    },
+    "montréal_machine_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_MTL_1992"
+      ],
+      "choices": "Montreal Machine (WLAF, 1992) — `!stats WLAF_MTL_1992`"
+    },
+    "ohio glory": {
+      "count": 1,
+      "keys": [
+        "WLAF_OHI_1992"
+      ],
+      "choices": "Ohio Glory (WLAF, 1992) — `!stats WLAF_OHI_1992`"
+    },
+    "ohio_glory": {
+      "count": 1,
+      "keys": [
+        "WLAF_OHI_1992"
+      ],
+      "choices": "Ohio Glory (WLAF, 1992) — `!stats WLAF_OHI_1992`"
+    },
+    "ohio glory 1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_OHI_1992"
+      ],
+      "choices": "Ohio Glory (WLAF, 1992) — `!stats WLAF_OHI_1992`"
+    },
+    "ohio_glory_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_OHI_1992"
+      ],
+      "choices": "Ohio Glory (WLAF, 1992) — `!stats WLAF_OHI_1992`"
+    },
+    "wlaf_ohi": {
+      "count": 1,
+      "keys": [
+        "WLAF_OHI_1992"
+      ],
+      "choices": "Ohio Glory (WLAF, 1992) — `!stats WLAF_OHI_1992`"
+    },
+    "wlaf_ohi_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_OHI_1992"
+      ],
+      "choices": "Ohio Glory (WLAF, 1992) — `!stats WLAF_OHI_1992`"
+    },
+    "sacramento surge 1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAC_1992"
+      ],
+      "choices": "Sacramento Surge (WLAF, 1992) — `!stats WLAF_SAC_1992`"
+    },
+    "sacramento_surge_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAC_1992"
+      ],
+      "choices": "Sacramento Surge (WLAF, 1992) — `!stats WLAF_SAC_1992`"
+    },
+    "wlaf_sac_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAC_1992"
+      ],
+      "choices": "Sacramento Surge (WLAF, 1992) — `!stats WLAF_SAC_1992`"
+    },
+    "birmingham_fire_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_BIR_1992"
+      ],
+      "choices": "Birmingham Fire (WLAF, 1992) — `!stats WLAF_BIR_1992`"
+    },
+    "birmingham fire 1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_BIR_1992"
+      ],
+      "choices": "Birmingham Fire (WLAF, 1992) — `!stats WLAF_BIR_1992`"
+    },
+    "wlaf_bir_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_BIR_1992"
+      ],
+      "choices": "Birmingham Fire (WLAF, 1992) — `!stats WLAF_BIR_1992`"
+    },
+    "san_antonio_riders_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAR_1992"
+      ],
+      "choices": "San Antonio Riders (WLAF, 1992) — `!stats WLAF_SAR_1992`"
+    },
+    "san antonio riders 1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAR_1992"
+      ],
+      "choices": "San Antonio Riders (WLAF, 1992) — `!stats WLAF_SAR_1992`"
+    },
+    "wlaf_sar_1992": {
+      "count": 1,
+      "keys": [
+        "WLAF_SAR_1992"
+      ],
+      "choices": "San Antonio Riders (WLAF, 1992) — `!stats WLAF_SAR_1992`"
+    },
+    "amsterdam admirals": {
+      "count": 1,
+      "keys": [
+        "WLAF_AMS_1997"
+      ],
+      "choices": "Amsterdam Admirals (WLAF, 1997) — `!stats WLAF_AMS_1997`",
+      "all_keys": [
+        "WLAF_AMS_1997",
+        "WLAF_AMS_1996",
+        "WLAF_AMS_1995"
+      ]
+    },
+    "amsterdam_admirals": {
+      "count": 1,
+      "keys": [
+        "WLAF_AMS_1997"
+      ],
+      "choices": "Amsterdam Admirals (WLAF, 1997) — `!stats WLAF_AMS_1997`",
+      "all_keys": [
+        "WLAF_AMS_1997",
+        "WLAF_AMS_1996",
+        "WLAF_AMS_1995"
+      ]
+    },
+    "amsterdam_admirals_1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_AMS_1995"
+      ],
+      "choices": "Amsterdam Admirals (WLAF, 1995) — `!stats WLAF_AMS_1995`"
+    },
+    "amsterdam admirals 1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_AMS_1995"
+      ],
+      "choices": "Amsterdam Admirals (WLAF, 1995) — `!stats WLAF_AMS_1995`"
+    },
+    "wlaf_ams": {
+      "count": 1,
+      "keys": [
+        "WLAF_AMS_1997"
+      ],
+      "choices": "Amsterdam Admirals (WLAF, 1997) — `!stats WLAF_AMS_1997`",
+      "all_keys": [
+        "WLAF_AMS_1997",
+        "WLAF_AMS_1996",
+        "WLAF_AMS_1995"
+      ]
+    },
+    "wlaf_ams_1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_AMS_1995"
+      ],
+      "choices": "Amsterdam Admirals (WLAF, 1995) — `!stats WLAF_AMS_1995`"
+    },
+    "frankfurt galaxy 1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_FRA_1995"
+      ],
+      "choices": "Frankfurt Galaxy (WLAF, 1995) — `!stats WLAF_FRA_1995`"
+    },
+    "frankfurt_galaxy_1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_FRA_1995"
+      ],
+      "choices": "Frankfurt Galaxy (WLAF, 1995) — `!stats WLAF_FRA_1995`"
+    },
+    "wlaf_fra_1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_FRA_1995"
+      ],
+      "choices": "Frankfurt Galaxy (WLAF, 1995) — `!stats WLAF_FRA_1995`"
+    },
+    "barcelona dragons 1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1995"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1995) — `!stats WLAF_BAR_1995`"
+    },
+    "barcelona_dragons_1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1995"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1995) — `!stats WLAF_BAR_1995`"
+    },
+    "wlaf_bar_1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1995"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1995) — `!stats WLAF_BAR_1995`"
+    },
+    "london monarchs 1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1995"
+      ],
+      "choices": "London Monarchs (WLAF, 1995) — `!stats WLAF_LON_1995`"
+    },
+    "london_monarchs_1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1995"
+      ],
+      "choices": "London Monarchs (WLAF, 1995) — `!stats WLAF_LON_1995`"
+    },
+    "wlaf_lon_1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1995"
+      ],
+      "choices": "London Monarchs (WLAF, 1995) — `!stats WLAF_LON_1995`"
+    },
+    "rhein fire 1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_RHE_1995"
+      ],
+      "choices": "Rhein Fire (WLAF, 1995) — `!stats WLAF_RHE_1995`"
+    },
+    "rhein_fire_1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_RHE_1995"
+      ],
+      "choices": "Rhein Fire (WLAF, 1995) — `!stats WLAF_RHE_1995`"
+    },
+    "wlaf_rhe": {
+      "count": 1,
+      "keys": [
+        "WLAF_RHE_1997"
+      ],
+      "choices": "Rhein Fire (WLAF, 1997) — `!stats WLAF_RHE_1997`",
+      "all_keys": [
+        "WLAF_RHE_1997",
+        "WLAF_RHE_1996",
+        "WLAF_RHE_1995"
+      ]
+    },
+    "wlaf_rhe_1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_RHE_1995"
+      ],
+      "choices": "Rhein Fire (WLAF, 1995) — `!stats WLAF_RHE_1995`"
+    },
+    "scottish_claymores": {
+      "count": 1,
+      "keys": [
+        "WLAF_SCO_1997"
+      ],
+      "choices": "Scottish Claymores (WLAF, 1997) — `!stats WLAF_SCO_1997`",
+      "all_keys": [
+        "WLAF_SCO_1997",
+        "WLAF_SCO_1996",
+        "WLAF_SCO_1995"
+      ]
+    },
+    "scottish claymores": {
+      "count": 1,
+      "keys": [
+        "WLAF_SCO_1997"
+      ],
+      "choices": "Scottish Claymores (WLAF, 1997) — `!stats WLAF_SCO_1997`",
+      "all_keys": [
+        "WLAF_SCO_1997",
+        "WLAF_SCO_1996",
+        "WLAF_SCO_1995"
+      ]
+    },
+    "scottish claymores 1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_SCO_1995"
+      ],
+      "choices": "Scottish Claymores (WLAF, 1995) — `!stats WLAF_SCO_1995`"
+    },
+    "scottish_claymores_1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_SCO_1995"
+      ],
+      "choices": "Scottish Claymores (WLAF, 1995) — `!stats WLAF_SCO_1995`"
+    },
+    "wlaf_sco": {
+      "count": 1,
+      "keys": [
+        "WLAF_SCO_1997"
+      ],
+      "choices": "Scottish Claymores (WLAF, 1997) — `!stats WLAF_SCO_1997`",
+      "all_keys": [
+        "WLAF_SCO_1997",
+        "WLAF_SCO_1996",
+        "WLAF_SCO_1995"
+      ]
+    },
+    "wlaf_sco_1995": {
+      "count": 1,
+      "keys": [
+        "WLAF_SCO_1995"
+      ],
+      "choices": "Scottish Claymores (WLAF, 1995) — `!stats WLAF_SCO_1995`"
+    },
+    "scottish_claymores_1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_SCO_1996"
+      ],
+      "choices": "Scottish Claymores (WLAF, 1996) — `!stats WLAF_SCO_1996`"
+    },
+    "scottish claymores 1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_SCO_1996"
+      ],
+      "choices": "Scottish Claymores (WLAF, 1996) — `!stats WLAF_SCO_1996`"
+    },
+    "wlaf_sco_1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_SCO_1996"
+      ],
+      "choices": "Scottish Claymores (WLAF, 1996) — `!stats WLAF_SCO_1996`"
+    },
+    "frankfurt galaxy 1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_FRA_1996"
+      ],
+      "choices": "Frankfurt Galaxy (WLAF, 1996) — `!stats WLAF_FRA_1996`"
+    },
+    "frankfurt_galaxy_1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_FRA_1996"
+      ],
+      "choices": "Frankfurt Galaxy (WLAF, 1996) — `!stats WLAF_FRA_1996`"
+    },
+    "wlaf_fra_1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_FRA_1996"
+      ],
+      "choices": "Frankfurt Galaxy (WLAF, 1996) — `!stats WLAF_FRA_1996`"
+    },
+    "amsterdam admirals 1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_AMS_1996"
+      ],
+      "choices": "Amsterdam Admirals (WLAF, 1996) — `!stats WLAF_AMS_1996`"
+    },
+    "amsterdam_admirals_1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_AMS_1996"
+      ],
+      "choices": "Amsterdam Admirals (WLAF, 1996) — `!stats WLAF_AMS_1996`"
+    },
+    "wlaf_ams_1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_AMS_1996"
+      ],
+      "choices": "Amsterdam Admirals (WLAF, 1996) — `!stats WLAF_AMS_1996`"
+    },
+    "barcelona dragons 1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1996"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1996) — `!stats WLAF_BAR_1996`"
+    },
+    "barcelona_dragons_1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1996"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1996) — `!stats WLAF_BAR_1996`"
+    },
+    "wlaf_bar_1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1996"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1996) — `!stats WLAF_BAR_1996`"
+    },
+    "london_monarchs_1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1996"
+      ],
+      "choices": "London Monarchs (WLAF, 1996) — `!stats WLAF_LON_1996`"
+    },
+    "london monarchs 1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1996"
+      ],
+      "choices": "London Monarchs (WLAF, 1996) — `!stats WLAF_LON_1996`"
+    },
+    "wlaf_lon_1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1996"
+      ],
+      "choices": "London Monarchs (WLAF, 1996) — `!stats WLAF_LON_1996`"
+    },
+    "rhein_fire_1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_RHE_1996"
+      ],
+      "choices": "Rhein Fire (WLAF, 1996) — `!stats WLAF_RHE_1996`"
+    },
+    "rhein fire 1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_RHE_1996"
+      ],
+      "choices": "Rhein Fire (WLAF, 1996) — `!stats WLAF_RHE_1996`"
+    },
+    "wlaf_rhe_1996": {
+      "count": 1,
+      "keys": [
+        "WLAF_RHE_1996"
+      ],
+      "choices": "Rhein Fire (WLAF, 1996) — `!stats WLAF_RHE_1996`"
+    },
+    "rhein fire 1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_RHE_1997"
+      ],
+      "choices": "Rhein Fire (WLAF, 1997) — `!stats WLAF_RHE_1997`"
+    },
+    "rhein_fire_1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_RHE_1997"
+      ],
+      "choices": "Rhein Fire (WLAF, 1997) — `!stats WLAF_RHE_1997`"
+    },
+    "wlaf_rhe_1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_RHE_1997"
+      ],
+      "choices": "Rhein Fire (WLAF, 1997) — `!stats WLAF_RHE_1997`"
+    },
+    "barcelona_dragons_1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1997"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1997) — `!stats WLAF_BAR_1997`"
+    },
+    "barcelona dragons 1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1997"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1997) — `!stats WLAF_BAR_1997`"
+    },
+    "wlaf_bar_1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_BAR_1997"
+      ],
+      "choices": "Barcelona Dragons (WLAF, 1997) — `!stats WLAF_BAR_1997`"
+    },
+    "amsterdam admirals 1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_AMS_1997"
+      ],
+      "choices": "Amsterdam Admirals (WLAF, 1997) — `!stats WLAF_AMS_1997`"
+    },
+    "amsterdam_admirals_1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_AMS_1997"
+      ],
+      "choices": "Amsterdam Admirals (WLAF, 1997) — `!stats WLAF_AMS_1997`"
+    },
+    "wlaf_ams_1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_AMS_1997"
+      ],
+      "choices": "Amsterdam Admirals (WLAF, 1997) — `!stats WLAF_AMS_1997`"
+    },
+    "scottish claymores 1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_SCO_1997"
+      ],
+      "choices": "Scottish Claymores (WLAF, 1997) — `!stats WLAF_SCO_1997`"
+    },
+    "scottish_claymores_1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_SCO_1997"
+      ],
+      "choices": "Scottish Claymores (WLAF, 1997) — `!stats WLAF_SCO_1997`"
+    },
+    "wlaf_sco_1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_SCO_1997"
+      ],
+      "choices": "Scottish Claymores (WLAF, 1997) — `!stats WLAF_SCO_1997`"
+    },
+    "frankfurt galaxy 1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_FRA_1997"
+      ],
+      "choices": "Frankfurt Galaxy (WLAF, 1997) — `!stats WLAF_FRA_1997`"
+    },
+    "frankfurt_galaxy_1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_FRA_1997"
+      ],
+      "choices": "Frankfurt Galaxy (WLAF, 1997) — `!stats WLAF_FRA_1997`"
+    },
+    "wlaf_fra_1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_FRA_1997"
+      ],
+      "choices": "Frankfurt Galaxy (WLAF, 1997) — `!stats WLAF_FRA_1997`"
+    },
+    "london_monarchs_1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1997"
+      ],
+      "choices": "London Monarchs (WLAF, 1997) — `!stats WLAF_LON_1997`"
+    },
+    "london monarchs 1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1997"
+      ],
+      "choices": "London Monarchs (WLAF, 1997) — `!stats WLAF_LON_1997`"
+    },
+    "wlaf_lon_1997": {
+      "count": 1,
+      "keys": [
+        "WLAF_LON_1997"
+      ],
+      "choices": "London Monarchs (WLAF, 1997) — `!stats WLAF_LON_1997`"
     }
   },
   "teams": {
@@ -319827,6 +321203,348 @@
       "name": "Atlantic Schooners",
       "league": "CFL",
       "code": "ATS"
+    },
+    "WLAF_LON_1991": {
+      "file": "teams/historical/wlaf.json",
+      "position": 0,
+      "id": "WLAF_LON",
+      "season": 1991,
+      "name": "London Monarchs",
+      "league": "WLAF",
+      "code": "LON"
+    },
+    "WLAF_BAR_1991": {
+      "file": "teams/historical/wlaf.json",
+      "position": 1,
+      "id": "WLAF_BAR",
+      "season": 1991,
+      "name": "Barcelona Dragons",
+      "league": "WLAF",
+      "code": "BAR"
+    },
+    "WLAF_FRA_1991": {
+      "file": "teams/historical/wlaf.json",
+      "position": 2,
+      "id": "WLAF_FRA",
+      "season": 1991,
+      "name": "Frankfurt Galaxy",
+      "league": "WLAF",
+      "code": "FRA"
+    },
+    "WLAF_NYN_1991": {
+      "file": "teams/historical/wlaf.json",
+      "position": 3,
+      "id": "WLAF_NYN",
+      "season": 1991,
+      "name": "New York/New Jersey Knights",
+      "league": "WLAF",
+      "code": "NYN"
+    },
+    "WLAF_ORL_1991": {
+      "file": "teams/historical/wlaf.json",
+      "position": 4,
+      "id": "WLAF_ORL",
+      "season": 1991,
+      "name": "Orlando Thunder",
+      "league": "WLAF",
+      "code": "ORL"
+    },
+    "WLAF_MTL_1991": {
+      "file": "teams/historical/wlaf.json",
+      "position": 5,
+      "id": "WLAF_MTL",
+      "season": 1991,
+      "name": "Montreal Machine",
+      "league": "WLAF",
+      "code": "MTL"
+    },
+    "WLAF_RAL_1991": {
+      "file": "teams/historical/wlaf.json",
+      "position": 6,
+      "id": "WLAF_RAL",
+      "season": 1991,
+      "name": "Raleigh-Durham Skyhawks",
+      "league": "WLAF",
+      "code": "RAL"
+    },
+    "WLAF_BIR_1991": {
+      "file": "teams/historical/wlaf.json",
+      "position": 7,
+      "id": "WLAF_BIR",
+      "season": 1991,
+      "name": "Birmingham Fire",
+      "league": "WLAF",
+      "code": "BIR"
+    },
+    "WLAF_SAR_1991": {
+      "file": "teams/historical/wlaf.json",
+      "position": 8,
+      "id": "WLAF_SAR",
+      "season": 1991,
+      "name": "San Antonio Riders",
+      "league": "WLAF",
+      "code": "SAR"
+    },
+    "WLAF_SAC_1991": {
+      "file": "teams/historical/wlaf.json",
+      "position": 9,
+      "id": "WLAF_SAC",
+      "season": 1991,
+      "name": "Sacramento Surge",
+      "league": "WLAF",
+      "code": "SAC"
+    },
+    "WLAF_BAR_1992": {
+      "file": "teams/historical/wlaf.json",
+      "position": 10,
+      "id": "WLAF_BAR",
+      "season": 1992,
+      "name": "Barcelona Dragons",
+      "league": "WLAF",
+      "code": "BAR"
+    },
+    "WLAF_FRA_1992": {
+      "file": "teams/historical/wlaf.json",
+      "position": 11,
+      "id": "WLAF_FRA",
+      "season": 1992,
+      "name": "Frankfurt Galaxy",
+      "league": "WLAF",
+      "code": "FRA"
+    },
+    "WLAF_LON_1992": {
+      "file": "teams/historical/wlaf.json",
+      "position": 12,
+      "id": "WLAF_LON",
+      "season": 1992,
+      "name": "London Monarchs",
+      "league": "WLAF",
+      "code": "LON"
+    },
+    "WLAF_ORL_1992": {
+      "file": "teams/historical/wlaf.json",
+      "position": 13,
+      "id": "WLAF_ORL",
+      "season": 1992,
+      "name": "Orlando Thunder",
+      "league": "WLAF",
+      "code": "ORL"
+    },
+    "WLAF_NYN_1992": {
+      "file": "teams/historical/wlaf.json",
+      "position": 14,
+      "id": "WLAF_NYN",
+      "season": 1992,
+      "name": "New York/New Jersey Knights",
+      "league": "WLAF",
+      "code": "NYN"
+    },
+    "WLAF_MTL_1992": {
+      "file": "teams/historical/wlaf.json",
+      "position": 15,
+      "id": "WLAF_MTL",
+      "season": 1992,
+      "name": "Montreal Machine",
+      "league": "WLAF",
+      "code": "MTL"
+    },
+    "WLAF_OHI_1992": {
+      "file": "teams/historical/wlaf.json",
+      "position": 16,
+      "id": "WLAF_OHI",
+      "season": 1992,
+      "name": "Ohio Glory",
+      "league": "WLAF",
+      "code": "OHI"
+    },
+    "WLAF_SAC_1992": {
+      "file": "teams/historical/wlaf.json",
+      "position": 17,
+      "id": "WLAF_SAC",
+      "season": 1992,
+      "name": "Sacramento Surge",
+      "league": "WLAF",
+      "code": "SAC"
+    },
+    "WLAF_BIR_1992": {
+      "file": "teams/historical/wlaf.json",
+      "position": 18,
+      "id": "WLAF_BIR",
+      "season": 1992,
+      "name": "Birmingham Fire",
+      "league": "WLAF",
+      "code": "BIR"
+    },
+    "WLAF_SAR_1992": {
+      "file": "teams/historical/wlaf.json",
+      "position": 19,
+      "id": "WLAF_SAR",
+      "season": 1992,
+      "name": "San Antonio Riders",
+      "league": "WLAF",
+      "code": "SAR"
+    },
+    "WLAF_AMS_1995": {
+      "file": "teams/historical/wlaf.json",
+      "position": 20,
+      "id": "WLAF_AMS",
+      "season": 1995,
+      "name": "Amsterdam Admirals",
+      "league": "WLAF",
+      "code": "AMS"
+    },
+    "WLAF_FRA_1995": {
+      "file": "teams/historical/wlaf.json",
+      "position": 21,
+      "id": "WLAF_FRA",
+      "season": 1995,
+      "name": "Frankfurt Galaxy",
+      "league": "WLAF",
+      "code": "FRA"
+    },
+    "WLAF_BAR_1995": {
+      "file": "teams/historical/wlaf.json",
+      "position": 22,
+      "id": "WLAF_BAR",
+      "season": 1995,
+      "name": "Barcelona Dragons",
+      "league": "WLAF",
+      "code": "BAR"
+    },
+    "WLAF_LON_1995": {
+      "file": "teams/historical/wlaf.json",
+      "position": 23,
+      "id": "WLAF_LON",
+      "season": 1995,
+      "name": "London Monarchs",
+      "league": "WLAF",
+      "code": "LON"
+    },
+    "WLAF_RHE_1995": {
+      "file": "teams/historical/wlaf.json",
+      "position": 24,
+      "id": "WLAF_RHE",
+      "season": 1995,
+      "name": "Rhein Fire",
+      "league": "WLAF",
+      "code": "RHE"
+    },
+    "WLAF_SCO_1995": {
+      "file": "teams/historical/wlaf.json",
+      "position": 25,
+      "id": "WLAF_SCO",
+      "season": 1995,
+      "name": "Scottish Claymores",
+      "league": "WLAF",
+      "code": "SCO"
+    },
+    "WLAF_SCO_1996": {
+      "file": "teams/historical/wlaf.json",
+      "position": 26,
+      "id": "WLAF_SCO",
+      "season": 1996,
+      "name": "Scottish Claymores",
+      "league": "WLAF",
+      "code": "SCO"
+    },
+    "WLAF_FRA_1996": {
+      "file": "teams/historical/wlaf.json",
+      "position": 27,
+      "id": "WLAF_FRA",
+      "season": 1996,
+      "name": "Frankfurt Galaxy",
+      "league": "WLAF",
+      "code": "FRA"
+    },
+    "WLAF_AMS_1996": {
+      "file": "teams/historical/wlaf.json",
+      "position": 28,
+      "id": "WLAF_AMS",
+      "season": 1996,
+      "name": "Amsterdam Admirals",
+      "league": "WLAF",
+      "code": "AMS"
+    },
+    "WLAF_BAR_1996": {
+      "file": "teams/historical/wlaf.json",
+      "position": 29,
+      "id": "WLAF_BAR",
+      "season": 1996,
+      "name": "Barcelona Dragons",
+      "league": "WLAF",
+      "code": "BAR"
+    },
+    "WLAF_LON_1996": {
+      "file": "teams/historical/wlaf.json",
+      "position": 30,
+      "id": "WLAF_LON",
+      "season": 1996,
+      "name": "London Monarchs",
+      "league": "WLAF",
+      "code": "LON"
+    },
+    "WLAF_RHE_1996": {
+      "file": "teams/historical/wlaf.json",
+      "position": 31,
+      "id": "WLAF_RHE",
+      "season": 1996,
+      "name": "Rhein Fire",
+      "league": "WLAF",
+      "code": "RHE"
+    },
+    "WLAF_RHE_1997": {
+      "file": "teams/historical/wlaf.json",
+      "position": 32,
+      "id": "WLAF_RHE",
+      "season": 1997,
+      "name": "Rhein Fire",
+      "league": "WLAF",
+      "code": "RHE"
+    },
+    "WLAF_BAR_1997": {
+      "file": "teams/historical/wlaf.json",
+      "position": 33,
+      "id": "WLAF_BAR",
+      "season": 1997,
+      "name": "Barcelona Dragons",
+      "league": "WLAF",
+      "code": "BAR"
+    },
+    "WLAF_AMS_1997": {
+      "file": "teams/historical/wlaf.json",
+      "position": 34,
+      "id": "WLAF_AMS",
+      "season": 1997,
+      "name": "Amsterdam Admirals",
+      "league": "WLAF",
+      "code": "AMS"
+    },
+    "WLAF_SCO_1997": {
+      "file": "teams/historical/wlaf.json",
+      "position": 35,
+      "id": "WLAF_SCO",
+      "season": 1997,
+      "name": "Scottish Claymores",
+      "league": "WLAF",
+      "code": "SCO"
+    },
+    "WLAF_FRA_1997": {
+      "file": "teams/historical/wlaf.json",
+      "position": 36,
+      "id": "WLAF_FRA",
+      "season": 1997,
+      "name": "Frankfurt Galaxy",
+      "league": "WLAF",
+      "code": "FRA"
+    },
+    "WLAF_LON_1997": {
+      "file": "teams/historical/wlaf.json",
+      "position": 37,
+      "id": "WLAF_LON",
+      "season": 1997,
+      "name": "London Monarchs",
+      "league": "WLAF",
+      "code": "LON"
     }
   }
 }

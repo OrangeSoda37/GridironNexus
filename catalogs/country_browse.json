@@ -45,24 +45,39 @@
     "mexico": "MEX",
     "méxico": "MEX",
     "mx": "MEX",
-    "mex": "MEX"
+    "mex": "MEX",
+    "esp": "ESP",
+    "spain": "ESP",
+    "españa": "ESP",
+    "gbr": "GBR",
+    "united kingdom": "GBR",
+    "united_kingdom": "GBR",
+    "great britain": "GBR",
+    "great_britain": "GBR",
+    "uk": "GBR",
+    "england": "GBR",
+    "scotland": "GBR",
+    "nld": "NLD",
+    "netherlands": "NLD",
+    "holland": "NLD",
+    "nederland": "NLD"
   },
   "pages": {
     "ALL": {
       "title": "🌐 Available Countries",
-      "body": "🇺🇸 United States\n🇨🇦 Canada\n🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams [country]` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`\n🇲🇽 Mexico — `!teams Mexico`"
+      "body": "🇺🇸 United States\n🇨🇦 Canada\n🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams [country]` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`\n🇲🇽 Mexico — `!teams Mexico`\n🇪🇸 Spain — `!teams Spain`\n🇬🇧 United Kingdom — `!teams United Kingdom`\n🇳🇱 Netherlands — `!teams Netherlands`"
     },
     "USA": {
       "title": "🇺🇸 United States Football",
-      "body": "**MEN'S FOOTBALL**\n\n**🏈 Outdoor Football**\n`NFL` — National Football League\n`NCAA_FBS` — NCAA Division I FBS\n`UFL` — United Football League\n`USFL` — United States Football League\n\n**🏟️ Arena Football**\n`AFL_US` — Original Arena Football League (1987–2019)\n`AFL_2024` — Arena Football League (2024; 18 playable identities)\n`AF1` — Arena Football One (24 playable identities)\n`AAL` — American Arena League\n`AAL2` — American Arena League 2\n\n**🏟️ Indoor Football**\n`IFL` — Indoor Football League\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 13**\n\nUse `!leagues NFL` to browse teams."
+      "body": "**MEN'S FOOTBALL**\n\n**🏈 Outdoor Football**\n`NFL` — National Football League\n`NCAA_FBS` — NCAA Division I FBS\n`UFL` — United Football League\n`USFL` — United States Football League\n\n**🏟️ Arena Football**\n`AFL_US` — Original Arena Football League (1987–2019)\n`AFL_2024` — Arena Football League (2024; 18 playable identities)\n`AF1` — Arena Football One (24 playable identities)\n`AAL` — American Arena League\n`AAL2` — American Arena League 2\n\n**🏟️ Indoor Football**\n`IFL` — Indoor Football League\n\n\n`WLAF` — World League of American Football (historical)\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 16**\n\nUse `!leagues NFL` to browse teams."
     },
     "CAN": {
       "title": "🇨🇦 Canadian Football",
-      "body": "**MEN'S FOOTBALL**\n\n**🏈 Canadian Football**\n`CFL` — Canadian Football League\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 3**\n\nUse `!leagues CFL` to browse teams.\n\n**🏟️ Arena Football**\n`AFL_US` — Original Arena Football League (Toronto Phantoms, 2001–2002)"
+      "body": "**MEN'S FOOTBALL**\n\n**🏈 Canadian Football**\n`CFL` — Canadian Football League\n\n\n`WLAF` — World League of American Football (historical)\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 4**\n\nUse `!leagues CFL` to browse teams.\n\n**🏟️ Arena Football**\n`AFL_US` — Original Arena Football League (Toronto Phantoms, 2001–2002)"
     },
     "GER": {
       "title": "🇩🇪 German Football",
-      "body": "**MEN'S FOOTBALL**\n\n**🏈 Outdoor Football**\n`GFL` — German Football League\n`GFL2` — German Football League 2\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 2**\n\nUse `!leagues GFL` to browse teams."
+      "body": "**MEN'S FOOTBALL**\n\n**🏈 Outdoor Football**\n`GFL` — German Football League\n`GFL2` — German Football League 2\n\n\n`WLAF` — World League of American Football (historical)\n\n**WOMEN'S FOOTBALL**\nNo leagues registered yet.\n\n**Total Registered Leagues: 3**\n\nUse `!leagues GFL` to browse teams."
     },
     "HUN": {
       "title": "🇭🇺 Hungarian Football",
@@ -91,6 +106,18 @@
     "MEX": {
       "title": "🇲🇽 Mexico Football",
       "body": "**Historical announced club**\n\n`AF1` — Arena Football One: Monterrey Kings (announced; never played). Use `!stats AF1_MON_2026`."
+    },
+    "ESP": {
+      "title": "🇪🇸 Spain Football",
+      "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n\n`WLAF` — World League of American Football (historical)"
+    },
+    "GBR": {
+      "title": "🇬🇧 United Kingdom Football",
+      "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n\n`WLAF` — World League of American Football (historical)"
+    },
+    "NLD": {
+      "title": "🇳🇱 Netherlands Football",
+      "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n\n`WLAF` — World League of American Football (historical)"
     }
   }
 }

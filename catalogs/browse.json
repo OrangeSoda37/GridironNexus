@@ -1898,16 +1898,41 @@
     "canadian football league 2020": "CFL_2020",
     "cfl unplayed": "CFL_UNPLAYED",
     "cfl_unplayed": "CFL_UNPLAYED",
-    "canadian football league unplayed": "CFL_UNPLAYED"
+    "canadian football league unplayed": "CFL_UNPLAYED",
+    "wlaf 1991": "WLAF_1991",
+    "wlaf_1991": "WLAF_1991",
+    "world league of american football 1991": "WLAF_1991",
+    "wlaf 1992": "WLAF_1992",
+    "wlaf_1992": "WLAF_1992",
+    "world league of american football 1992": "WLAF_1992",
+    "wlaf 1995": "WLAF_1995",
+    "wlaf_1995": "WLAF_1995",
+    "world league of american football 1995": "WLAF_1995",
+    "wlaf 1996": "WLAF_1996",
+    "wlaf_1996": "WLAF_1996",
+    "world league of american football 1996": "WLAF_1996",
+    "wlaf 1997": "WLAF_1997",
+    "wlaf_1997": "WLAF_1997",
+    "world league of american football 1997": "WLAF_1997",
+    "wlaf 1993": "WLAF_1993",
+    "wlaf_1993": "WLAF_1993",
+    "wlaf 1994": "WLAF_1994",
+    "wlaf_1994": "WLAF_1994",
+    "wlaf": "WLAF",
+    "world league": "WLAF",
+    "world league of american football": "WLAF",
+    "wlaf seasons": "WLAF",
+    "wlaf all": "WLAF_ALL",
+    "wlaf_all": "WLAF_ALL"
   },
   "pages": {
     "ALL": {
       "title": "🌐 Worldwide Football",
-      "body": "🌎 North America\n🌎 South America\n🌍 Europe\n🌏 Asia\n🌍 Africa\n🌏 Oceania\n\nUse `!leagues Europe` to browse a continent.\n\n🌐 `!leagues INT` — International representative teams"
+      "body": "🌎 North America\n🌎 South America\n🌍 Europe\n🌏 Asia\n🌍 Africa\n🌏 Oceania\n\nUse `!leagues Europe` to browse a continent.\n\n🌐 `!leagues INT` — International representative teams\n\n🌐 `!leagues WLAF` — historical transatlantic football (1991–1997)"
     },
     "NA": {
       "title": "🌎 North American Football",
-      "body": "🇺🇸 United States\n🇨🇦 Canada\n\nUse `!teams United States` to browse leagues.\n🇲🇽 Mexico — `!teams Mexico`"
+      "body": "🇺🇸 United States\n🇨🇦 Canada\n\nUse `!teams United States` to browse leagues.\n🇲🇽 Mexico — `!teams Mexico`\n\n🌐 `!leagues WLAF` — historical transatlantic football (1991–1997)"
     },
     "SA": {
       "title": "🌎 South American Football",
@@ -1915,7 +1940,7 @@
     },
     "EU": {
       "title": "🌍 European Football",
-      "body": "🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams Hungary` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`"
+      "body": "🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams Hungary` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`\n\n🌐 `!leagues WLAF` — historical transatlantic football (1991–1997)\n🇪🇸 Spain — `!teams Spain`\n🇬🇧 United Kingdom — `!teams United Kingdom`\n🇳🇱 Netherlands — `!teams Netherlands`"
     },
     "AS": {
       "title": "🌏 Asian Football",
@@ -3996,6 +4021,42 @@
     "CFL_UNPLAYED": {
       "title": "🇨🇦 CFL — Unplayed Expansion Franchises",
       "body": "🇺🇸 **Miami Manatees** — intended 1996 debut\n`CFL_MIA_1996` — Overall 101/200\n\n🇨🇦 **Atlantic Schooners** — intended 1984 debut\n`CFL_ATS_1984` — Overall 96/200\n\nBoth are playable hypothetical franchises. Neither played a CFL game."
+    },
+    "WLAF_1991": {
+      "title": "WLAF — 1991",
+      "body": "**European**\n`WLAF_LON_1991` — London Monarchs (129 OVR) 🏆\n`WLAF_BAR_1991` — Barcelona Dragons (122 OVR)\n`WLAF_FRA_1991` — Frankfurt Galaxy (118 OVR)\n\n**North American East**\n`WLAF_NYN_1991` — New York/New Jersey Knights (116 OVR)\n`WLAF_ORL_1991` — Orlando Thunder (110 OVR)\n`WLAF_MTL_1991` — Montreal Machine (105 OVR)\n`WLAF_RAL_1991` — Raleigh-Durham Skyhawks (92 OVR)\n\n**North American West**\n`WLAF_BIR_1991` — Birmingham Fire (112 OVR)\n`WLAF_SAR_1991` — San Antonio Riders (108 OVR)\n`WLAF_SAC_1991` — Sacramento Surge (105 OVR)"
+    },
+    "WLAF_1992": {
+      "title": "WLAF — 1992",
+      "body": "**European**\n`WLAF_BAR_1992` — Barcelona Dragons (109 OVR)\n`WLAF_FRA_1992` — Frankfurt Galaxy (102 OVR)\n`WLAF_LON_1992` — London Monarchs (104 OVR)\n\n**North American East**\n`WLAF_ORL_1992` — Orlando Thunder (124 OVR)\n`WLAF_NYN_1992` — New York/New Jersey Knights (118 OVR)\n`WLAF_MTL_1992` — Montreal Machine (100 OVR)\n`WLAF_OHI_1992` — Ohio Glory (98 OVR)\n\n**North American West**\n`WLAF_SAC_1992` — Sacramento Surge (123 OVR) 🏆\n`WLAF_BIR_1992` — Birmingham Fire (119 OVR)\n`WLAF_SAR_1992` — San Antonio Riders (118 OVR)"
+    },
+    "WLAF_1995": {
+      "title": "WLAF — 1995",
+      "body": "**Europe**\n`WLAF_AMS_1995` — Amsterdam Admirals (125 OVR)\n`WLAF_FRA_1995` — Frankfurt Galaxy (117 OVR) 🏆\n`WLAF_BAR_1995` — Barcelona Dragons (111 OVR)\n`WLAF_LON_1995` — London Monarchs (108 OVR)\n`WLAF_RHE_1995` — Rhein Fire (107 OVR)\n`WLAF_SCO_1995` — Scottish Claymores (102 OVR)"
+    },
+    "WLAF_1996": {
+      "title": "WLAF — 1996",
+      "body": "**Europe**\n`WLAF_SCO_1996` — Scottish Claymores (118 OVR) 🏆\n`WLAF_FRA_1996` — Frankfurt Galaxy (114 OVR)\n`WLAF_AMS_1996` — Amsterdam Admirals (113 OVR)\n`WLAF_BAR_1996` — Barcelona Dragons (110 OVR)\n`WLAF_LON_1996` — London Monarchs (108 OVR)\n`WLAF_RHE_1996` — Rhein Fire (106 OVR)"
+    },
+    "WLAF_1997": {
+      "title": "WLAF — 1997",
+      "body": "**Europe**\n`WLAF_RHE_1997` — Rhein Fire (120 OVR)\n`WLAF_BAR_1997` — Barcelona Dragons (113 OVR) 🏆\n`WLAF_AMS_1997` — Amsterdam Admirals (111 OVR)\n`WLAF_SCO_1997` — Scottish Claymores (111 OVR)\n`WLAF_FRA_1997` — Frankfurt Galaxy (109 OVR)\n`WLAF_LON_1997` — London Monarchs (106 OVR)"
+    },
+    "WLAF_1993": {
+      "title": "WLAF — 1993",
+      "body": "League suspended; no season played."
+    },
+    "WLAF_1994": {
+      "title": "WLAF — 1994",
+      "body": "League suspended; no season played."
+    },
+    "WLAF": {
+      "title": "🌐 World League of American Football",
+      "body": "**1991–1997 • 14 identities • 38 team-seasons**\n\n**Transatlantic era**\n`!leagues WLAF 1991`\n`!leagues WLAF 1992`\n\n1993–1994: no play\n\n**European-only era**\n`!leagues WLAF 1995`\n`!leagues WLAF 1996`\n`!leagues WLAF 1997`\n\n`!leagues WLAF all` — all 14 team identities\n\nNFL Europe and NFL Europa are separate eras."
+    },
+    "WLAF_ALL": {
+      "title": "WLAF — All team identities",
+      "body": "🇳🇱 `WLAF_AMS_1997` — Amsterdam Admirals\n🇪🇸 `WLAF_BAR_1997` — Barcelona Dragons\n🇺🇸 `WLAF_BIR_1992` — Birmingham Fire\n🇩🇪 `WLAF_FRA_1997` — Frankfurt Galaxy\n🇬🇧 `WLAF_LON_1997` — London Monarchs\n🇨🇦 `WLAF_MTL_1992` — Montreal Machine\n🇺🇸 `WLAF_NYN_1992` — New York/New Jersey Knights\n🇺🇸 `WLAF_OHI_1992` — Ohio Glory\n🇺🇸 `WLAF_ORL_1992` — Orlando Thunder\n🇺🇸 `WLAF_RAL_1991` — Raleigh-Durham Skyhawks\n🇩🇪 `WLAF_RHE_1997` — Rhein Fire\n🇺🇸 `WLAF_SAC_1992` — Sacramento Surge\n🇺🇸 `WLAF_SAR_1992` — San Antonio Riders\n🇬🇧 `WLAF_SCO_1997` — Scottish Claymores\n\nLatest WLAF season shown per identity. Use `!leagues WLAF` for year-by-year selection."
     }
   }
 }
