@@ -22703,12 +22703,25 @@
       "choices": "Berlin Thunder (ELF, 2025) — `!stats ELF_BER_2025`"
     },
     "berlin thunder": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "AFLE_BER_2026",
-        "ELF_BER_2025"
+        "ELF_BER_2025",
+        "NFLE_BER_2006"
       ],
-      "choices": "Berlin Thunder (AFLE, 2026) — `!stats AFLE_BER_2026`\nBerlin Thunder (ELF, 2025) — `!stats ELF_BER_2025`"
+      "choices": "Berlin Thunder (AFLE, 2026) — `!stats AFLE_BER_2026`\nBerlin Thunder (ELF, 2025) — `!stats ELF_BER_2025`\nBerlin Thunder (NFLE, 2006) — `!stats NFLE_BER_2006`",
+      "all_keys": [
+        "AFLE_BER_2026",
+        "ELF_BER_2025",
+        "NFLE_BER_2006",
+        "NFLE_BER_2005",
+        "NFLE_BER_2004",
+        "NFLE_BER_2003",
+        "NFLE_BER_2002",
+        "NFLE_BER_2001",
+        "NFLE_BER_2000",
+        "NFLE_BER_1999"
+      ]
     },
     "elf_ber": {
       "count": 1,
@@ -22784,11 +22797,18 @@
       "choices": "Cologne Centurions (ELF, 2025) — `!stats ELF_CCE_2025`"
     },
     "cologne centurions": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "ELF_CCE_2025"
+        "ELF_CCE_2025",
+        "NFLE_COL_2006"
       ],
-      "choices": "Cologne Centurions (ELF, 2025) — `!stats ELF_CCE_2025`"
+      "choices": "Cologne Centurions (ELF, 2025) — `!stats ELF_CCE_2025`\nCologne Centurions (NFLE, 2006) — `!stats NFLE_COL_2006`",
+      "all_keys": [
+        "ELF_CCE_2025",
+        "NFLE_COL_2006",
+        "NFLE_COL_2005",
+        "NFLE_COL_2004"
+      ]
     },
     "elf frankfurt galaxy": {
       "count": 1,
@@ -22827,16 +22847,26 @@
       "choices": "Frankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`"
     },
     "frankfurt galaxy": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "EFA_FRA_2026",
         "ELF_FRA_2025",
+        "NFLE_FRA_2006",
         "WLAF_FRA_1997"
       ],
-      "choices": "Frankfurt Galaxy (EFA, 2026) — `!stats EFA_FRA_2026`\nFrankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`\nFrankfurt Galaxy (WLAF, 1997) — `!stats WLAF_FRA_1997`",
+      "choices": "Frankfurt Galaxy (EFA, 2026) — `!stats EFA_FRA_2026`\nFrankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`\nFrankfurt Galaxy (NFLE, 2006) — `!stats NFLE_FRA_2006`\nFrankfurt Galaxy (WLAF, 1997) — `!stats WLAF_FRA_1997`",
       "all_keys": [
         "EFA_FRA_2026",
         "ELF_FRA_2025",
+        "NFLE_FRA_2006",
+        "NFLE_FRA_2005",
+        "NFLE_FRA_2004",
+        "NFLE_FRA_2003",
+        "NFLE_FRA_2002",
+        "NFLE_FRA_2001",
+        "NFLE_FRA_2000",
+        "NFLE_FRA_1999",
+        "NFLE_FRA_1998",
         "WLAF_FRA_1997",
         "WLAF_FRA_1996",
         "WLAF_FRA_1995",
@@ -22889,11 +22919,17 @@
       "choices": "Hamburg Sea Devils (ELF, 2025) — `!stats ELF_HAM_2025`"
     },
     "hamburg sea devils": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "ELF_HAM_2025"
+        "ELF_HAM_2025",
+        "NFLE_HAM_2006"
       ],
-      "choices": "Hamburg Sea Devils (ELF, 2025) — `!stats ELF_HAM_2025`"
+      "choices": "Hamburg Sea Devils (ELF, 2025) — `!stats ELF_HAM_2025`\nHamburg Sea Devils (NFLE, 2006) — `!stats NFLE_HAM_2006`",
+      "all_keys": [
+        "ELF_HAM_2025",
+        "NFLE_HAM_2006",
+        "NFLE_HAM_2005"
+      ]
     },
     "elf_ham": {
       "count": 1,
@@ -23067,16 +23103,26 @@
       "choices": "Rhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`"
     },
     "rhein fire": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "AFLE_RHF_2026",
         "ELF_RHF_2025",
+        "NFLE_RHE_2006",
         "WLAF_RHE_1997"
       ],
-      "choices": "Rhein Fire (AFLE, 2026) — `!stats AFLE_RHF_2026`\nRhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`\nRhein Fire (WLAF, 1997) — `!stats WLAF_RHE_1997`",
+      "choices": "Rhein Fire (AFLE, 2026) — `!stats AFLE_RHF_2026`\nRhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`\nRhein Fire (NFLE, 2006) — `!stats NFLE_RHE_2006`\nRhein Fire (WLAF, 1997) — `!stats WLAF_RHE_1997`",
       "all_keys": [
         "AFLE_RHF_2026",
         "ELF_RHF_2025",
+        "NFLE_RHE_2006",
+        "NFLE_RHE_2005",
+        "NFLE_RHE_2004",
+        "NFLE_RHE_2003",
+        "NFLE_RHE_2002",
+        "NFLE_RHE_2001",
+        "NFLE_RHE_2000",
+        "NFLE_RHE_1999",
+        "NFLE_RHE_1998",
         "WLAF_RHE_1997",
         "WLAF_RHE_1996",
         "WLAF_RHE_1995"
@@ -220551,12 +220597,25 @@
       "choices": "Halifax Highlanders (IAL, 2026) — `!stats IAL_HAL_2026`"
     },
     "berlin_thunder": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "AFLE_BER_2026",
-        "ELF_BER_2025"
+        "ELF_BER_2025",
+        "NFLE_BER_2006"
       ],
-      "choices": "Berlin Thunder (AFLE, 2026) — `!stats AFLE_BER_2026`\nBerlin Thunder (ELF, 2025) — `!stats ELF_BER_2025`"
+      "choices": "Berlin Thunder (AFLE, 2026) — `!stats AFLE_BER_2026`\nBerlin Thunder (ELF, 2025) — `!stats ELF_BER_2025`\nBerlin Thunder (NFLE, 2006) — `!stats NFLE_BER_2006`",
+      "all_keys": [
+        "AFLE_BER_2026",
+        "ELF_BER_2025",
+        "NFLE_BER_2006",
+        "NFLE_BER_2005",
+        "NFLE_BER_2004",
+        "NFLE_BER_2003",
+        "NFLE_BER_2002",
+        "NFLE_BER_2001",
+        "NFLE_BER_2000",
+        "NFLE_BER_1999"
+      ]
     },
     "berlin_thunder_2025": {
       "count": 1,
@@ -220566,11 +220625,18 @@
       "choices": "Berlin Thunder (ELF, 2025) — `!stats ELF_BER_2025`"
     },
     "cologne_centurions": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "ELF_CCE_2025"
+        "ELF_CCE_2025",
+        "NFLE_COL_2006"
       ],
-      "choices": "Cologne Centurions (ELF, 2025) — `!stats ELF_CCE_2025`"
+      "choices": "Cologne Centurions (ELF, 2025) — `!stats ELF_CCE_2025`\nCologne Centurions (NFLE, 2006) — `!stats NFLE_COL_2006`",
+      "all_keys": [
+        "ELF_CCE_2025",
+        "NFLE_COL_2006",
+        "NFLE_COL_2005",
+        "NFLE_COL_2004"
+      ]
     },
     "cologne_centurions_2025": {
       "count": 1,
@@ -220580,16 +220646,26 @@
       "choices": "Cologne Centurions (ELF, 2025) — `!stats ELF_CCE_2025`"
     },
     "frankfurt_galaxy": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "EFA_FRA_2026",
         "ELF_FRA_2025",
+        "NFLE_FRA_2006",
         "WLAF_FRA_1997"
       ],
-      "choices": "Frankfurt Galaxy (EFA, 2026) — `!stats EFA_FRA_2026`\nFrankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`\nFrankfurt Galaxy (WLAF, 1997) — `!stats WLAF_FRA_1997`",
+      "choices": "Frankfurt Galaxy (EFA, 2026) — `!stats EFA_FRA_2026`\nFrankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`\nFrankfurt Galaxy (NFLE, 2006) — `!stats NFLE_FRA_2006`\nFrankfurt Galaxy (WLAF, 1997) — `!stats WLAF_FRA_1997`",
       "all_keys": [
         "EFA_FRA_2026",
         "ELF_FRA_2025",
+        "NFLE_FRA_2006",
+        "NFLE_FRA_2005",
+        "NFLE_FRA_2004",
+        "NFLE_FRA_2003",
+        "NFLE_FRA_2002",
+        "NFLE_FRA_2001",
+        "NFLE_FRA_2000",
+        "NFLE_FRA_1999",
+        "NFLE_FRA_1998",
         "WLAF_FRA_1997",
         "WLAF_FRA_1996",
         "WLAF_FRA_1995",
@@ -220605,11 +220681,17 @@
       "choices": "Frankfurt Galaxy (ELF, 2025) — `!stats ELF_FRA_2025`"
     },
     "hamburg_sea_devils": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "ELF_HAM_2025"
+        "ELF_HAM_2025",
+        "NFLE_HAM_2006"
       ],
-      "choices": "Hamburg Sea Devils (ELF, 2025) — `!stats ELF_HAM_2025`"
+      "choices": "Hamburg Sea Devils (ELF, 2025) — `!stats ELF_HAM_2025`\nHamburg Sea Devils (NFLE, 2006) — `!stats NFLE_HAM_2006`",
+      "all_keys": [
+        "ELF_HAM_2025",
+        "NFLE_HAM_2006",
+        "NFLE_HAM_2005"
+      ]
     },
     "hamburg_sea_devils_2025": {
       "count": 1,
@@ -220648,16 +220730,26 @@
       "choices": "Munich Ravens (ELF, 2025) — `!stats ELF_MUN_2025`"
     },
     "rhein_fire": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "AFLE_RHF_2026",
         "ELF_RHF_2025",
+        "NFLE_RHE_2006",
         "WLAF_RHE_1997"
       ],
-      "choices": "Rhein Fire (AFLE, 2026) — `!stats AFLE_RHF_2026`\nRhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`\nRhein Fire (WLAF, 1997) — `!stats WLAF_RHE_1997`",
+      "choices": "Rhein Fire (AFLE, 2026) — `!stats AFLE_RHF_2026`\nRhein Fire (ELF, 2025) — `!stats ELF_RHF_2025`\nRhein Fire (NFLE, 2006) — `!stats NFLE_RHE_2006`\nRhein Fire (WLAF, 1997) — `!stats WLAF_RHE_1997`",
       "all_keys": [
         "AFLE_RHF_2026",
         "ELF_RHF_2025",
+        "NFLE_RHE_2006",
+        "NFLE_RHE_2005",
+        "NFLE_RHE_2004",
+        "NFLE_RHE_2003",
+        "NFLE_RHE_2002",
+        "NFLE_RHE_2001",
+        "NFLE_RHE_2000",
+        "NFLE_RHE_1999",
+        "NFLE_RHE_1998",
         "WLAF_RHE_1997",
         "WLAF_RHE_1996",
         "WLAF_RHE_1995"
@@ -274617,12 +274709,20 @@
       "choices": "London Monarchs (WLAF, 1991) — `!stats WLAF_LON_1991`"
     },
     "barcelona dragons": {
-      "count": 1,
+      "count": 3,
       "keys": [
+        "NFLE_BAR_2003",
+        "NFLE_BAR_2001",
         "WLAF_BAR_1997"
       ],
-      "choices": "Barcelona Dragons (WLAF, 1997) — `!stats WLAF_BAR_1997`",
+      "choices": "FC Barcelona Dragons (NFLE, 2003) — `!stats NFLE_BAR_2003`\nBarcelona Dragons (NFLE, 2001) — `!stats NFLE_BAR_2001`\nBarcelona Dragons (WLAF, 1997) — `!stats WLAF_BAR_1997`",
       "all_keys": [
+        "NFLE_BAR_2003",
+        "NFLE_BAR_2002",
+        "NFLE_BAR_2001",
+        "NFLE_BAR_2000",
+        "NFLE_BAR_1999",
+        "NFLE_BAR_1998",
         "WLAF_BAR_1997",
         "WLAF_BAR_1996",
         "WLAF_BAR_1995",
@@ -274631,12 +274731,20 @@
       ]
     },
     "barcelona_dragons": {
-      "count": 1,
+      "count": 3,
       "keys": [
+        "NFLE_BAR_2003",
+        "NFLE_BAR_2001",
         "WLAF_BAR_1997"
       ],
-      "choices": "Barcelona Dragons (WLAF, 1997) — `!stats WLAF_BAR_1997`",
+      "choices": "FC Barcelona Dragons (NFLE, 2003) — `!stats NFLE_BAR_2003`\nBarcelona Dragons (NFLE, 2001) — `!stats NFLE_BAR_2001`\nBarcelona Dragons (WLAF, 1997) — `!stats WLAF_BAR_1997`",
       "all_keys": [
+        "NFLE_BAR_2003",
+        "NFLE_BAR_2002",
+        "NFLE_BAR_2001",
+        "NFLE_BAR_2000",
+        "NFLE_BAR_1999",
+        "NFLE_BAR_1998",
         "WLAF_BAR_1997",
         "WLAF_BAR_1996",
         "WLAF_BAR_1995",
@@ -275420,24 +275528,44 @@
       "choices": "San Antonio Riders (WLAF, 1992) — `!stats WLAF_SAR_1992`"
     },
     "amsterdam admirals": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NFLE_AMS_2006",
         "WLAF_AMS_1997"
       ],
-      "choices": "Amsterdam Admirals (WLAF, 1997) — `!stats WLAF_AMS_1997`",
+      "choices": "Amsterdam Admirals (NFLE, 2006) — `!stats NFLE_AMS_2006`\nAmsterdam Admirals (WLAF, 1997) — `!stats WLAF_AMS_1997`",
       "all_keys": [
+        "NFLE_AMS_2006",
+        "NFLE_AMS_2005",
+        "NFLE_AMS_2004",
+        "NFLE_AMS_2003",
+        "NFLE_AMS_2002",
+        "NFLE_AMS_2001",
+        "NFLE_AMS_2000",
+        "NFLE_AMS_1999",
+        "NFLE_AMS_1998",
         "WLAF_AMS_1997",
         "WLAF_AMS_1996",
         "WLAF_AMS_1995"
       ]
     },
     "amsterdam_admirals": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NFLE_AMS_2006",
         "WLAF_AMS_1997"
       ],
-      "choices": "Amsterdam Admirals (WLAF, 1997) — `!stats WLAF_AMS_1997`",
+      "choices": "Amsterdam Admirals (NFLE, 2006) — `!stats NFLE_AMS_2006`\nAmsterdam Admirals (WLAF, 1997) — `!stats WLAF_AMS_1997`",
       "all_keys": [
+        "NFLE_AMS_2006",
+        "NFLE_AMS_2005",
+        "NFLE_AMS_2004",
+        "NFLE_AMS_2003",
+        "NFLE_AMS_2002",
+        "NFLE_AMS_2001",
+        "NFLE_AMS_2000",
+        "NFLE_AMS_1999",
+        "NFLE_AMS_1998",
         "WLAF_AMS_1997",
         "WLAF_AMS_1996",
         "WLAF_AMS_1995"
@@ -275573,24 +275701,40 @@
       "choices": "Rhein Fire (WLAF, 1995) — `!stats WLAF_RHE_1995`"
     },
     "scottish_claymores": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NFLE_SCO_2004",
         "WLAF_SCO_1997"
       ],
-      "choices": "Scottish Claymores (WLAF, 1997) — `!stats WLAF_SCO_1997`",
+      "choices": "Scottish Claymores (NFLE, 2004) — `!stats NFLE_SCO_2004`\nScottish Claymores (WLAF, 1997) — `!stats WLAF_SCO_1997`",
       "all_keys": [
+        "NFLE_SCO_2004",
+        "NFLE_SCO_2003",
+        "NFLE_SCO_2002",
+        "NFLE_SCO_2001",
+        "NFLE_SCO_2000",
+        "NFLE_SCO_1999",
+        "NFLE_SCO_1998",
         "WLAF_SCO_1997",
         "WLAF_SCO_1996",
         "WLAF_SCO_1995"
       ]
     },
     "scottish claymores": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NFLE_SCO_2004",
         "WLAF_SCO_1997"
       ],
-      "choices": "Scottish Claymores (WLAF, 1997) — `!stats WLAF_SCO_1997`",
+      "choices": "Scottish Claymores (NFLE, 2004) — `!stats NFLE_SCO_2004`\nScottish Claymores (WLAF, 1997) — `!stats WLAF_SCO_1997`",
       "all_keys": [
+        "NFLE_SCO_2004",
+        "NFLE_SCO_2003",
+        "NFLE_SCO_2002",
+        "NFLE_SCO_2001",
+        "NFLE_SCO_2000",
+        "NFLE_SCO_1999",
+        "NFLE_SCO_1998",
         "WLAF_SCO_1997",
         "WLAF_SCO_1996",
         "WLAF_SCO_1995"
@@ -275880,6 +276024,1415 @@
         "WLAF_LON_1997"
       ],
       "choices": "London Monarchs (WLAF, 1997) — `!stats WLAF_LON_1997`"
+    },
+    "rhein_fire_1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_1998"
+      ],
+      "choices": "Rhein Fire (NFLE, 1998) — `!stats NFLE_RHE_1998`"
+    },
+    "rhein fire 1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_1998"
+      ],
+      "choices": "Rhein Fire (NFLE, 1998) — `!stats NFLE_RHE_1998`"
+    },
+    "nfle_rhe": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2006"
+      ],
+      "choices": "Rhein Fire (NFLE, 2006) — `!stats NFLE_RHE_2006`",
+      "all_keys": [
+        "NFLE_RHE_2006",
+        "NFLE_RHE_2005",
+        "NFLE_RHE_2004",
+        "NFLE_RHE_2003",
+        "NFLE_RHE_2002",
+        "NFLE_RHE_2001",
+        "NFLE_RHE_2000",
+        "NFLE_RHE_1999",
+        "NFLE_RHE_1998"
+      ]
+    },
+    "nfle_rhe_1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_1998"
+      ],
+      "choices": "Rhein Fire (NFLE, 1998) — `!stats NFLE_RHE_1998`"
+    },
+    "frankfurt galaxy 1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_1998"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 1998) — `!stats NFLE_FRA_1998`"
+    },
+    "frankfurt_galaxy_1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_1998"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 1998) — `!stats NFLE_FRA_1998`"
+    },
+    "nfle_fra": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2006"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2006) — `!stats NFLE_FRA_2006`",
+      "all_keys": [
+        "NFLE_FRA_2006",
+        "NFLE_FRA_2005",
+        "NFLE_FRA_2004",
+        "NFLE_FRA_2003",
+        "NFLE_FRA_2002",
+        "NFLE_FRA_2001",
+        "NFLE_FRA_2000",
+        "NFLE_FRA_1999",
+        "NFLE_FRA_1998"
+      ]
+    },
+    "nfle_fra_1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_1998"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 1998) — `!stats NFLE_FRA_1998`"
+    },
+    "amsterdam admirals 1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_1998"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 1998) — `!stats NFLE_AMS_1998`"
+    },
+    "amsterdam_admirals_1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_1998"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 1998) — `!stats NFLE_AMS_1998`"
+    },
+    "nfle_ams": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2006"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2006) — `!stats NFLE_AMS_2006`",
+      "all_keys": [
+        "NFLE_AMS_2006",
+        "NFLE_AMS_2005",
+        "NFLE_AMS_2004",
+        "NFLE_AMS_2003",
+        "NFLE_AMS_2002",
+        "NFLE_AMS_2001",
+        "NFLE_AMS_2000",
+        "NFLE_AMS_1999",
+        "NFLE_AMS_1998"
+      ]
+    },
+    "nfle_ams_1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_1998"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 1998) — `!stats NFLE_AMS_1998`"
+    },
+    "barcelona dragons 1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_1998"
+      ],
+      "choices": "Barcelona Dragons (NFLE, 1998) — `!stats NFLE_BAR_1998`"
+    },
+    "barcelona_dragons_1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_1998"
+      ],
+      "choices": "Barcelona Dragons (NFLE, 1998) — `!stats NFLE_BAR_1998`"
+    },
+    "nfle_bar": {
+      "count": 2,
+      "keys": [
+        "NFLE_BAR_2003",
+        "NFLE_BAR_2001"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2003) — `!stats NFLE_BAR_2003`\nBarcelona Dragons (NFLE, 2001) — `!stats NFLE_BAR_2001`",
+      "all_keys": [
+        "NFLE_BAR_2003",
+        "NFLE_BAR_2002",
+        "NFLE_BAR_2001",
+        "NFLE_BAR_2000",
+        "NFLE_BAR_1999",
+        "NFLE_BAR_1998"
+      ]
+    },
+    "nfle_bar_1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_1998"
+      ],
+      "choices": "Barcelona Dragons (NFLE, 1998) — `!stats NFLE_BAR_1998`"
+    },
+    "england_monarchs": {
+      "count": 1,
+      "keys": [
+        "NFLE_ENG_1998"
+      ],
+      "choices": "England Monarchs (NFLE, 1998) — `!stats NFLE_ENG_1998`"
+    },
+    "england monarchs": {
+      "count": 1,
+      "keys": [
+        "NFLE_ENG_1998"
+      ],
+      "choices": "England Monarchs (NFLE, 1998) — `!stats NFLE_ENG_1998`"
+    },
+    "england_monarchs_1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_ENG_1998"
+      ],
+      "choices": "England Monarchs (NFLE, 1998) — `!stats NFLE_ENG_1998`"
+    },
+    "england monarchs 1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_ENG_1998"
+      ],
+      "choices": "England Monarchs (NFLE, 1998) — `!stats NFLE_ENG_1998`"
+    },
+    "nfle_eng": {
+      "count": 1,
+      "keys": [
+        "NFLE_ENG_1998"
+      ],
+      "choices": "England Monarchs (NFLE, 1998) — `!stats NFLE_ENG_1998`"
+    },
+    "nfle_eng_1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_ENG_1998"
+      ],
+      "choices": "England Monarchs (NFLE, 1998) — `!stats NFLE_ENG_1998`"
+    },
+    "london monarchs 1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_ENG_1998"
+      ],
+      "choices": "England Monarchs (NFLE, 1998) — `!stats NFLE_ENG_1998`"
+    },
+    "london_monarchs_1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_ENG_1998"
+      ],
+      "choices": "England Monarchs (NFLE, 1998) — `!stats NFLE_ENG_1998`"
+    },
+    "monarchs 1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_ENG_1998"
+      ],
+      "choices": "England Monarchs (NFLE, 1998) — `!stats NFLE_ENG_1998`"
+    },
+    "monarchs_1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_ENG_1998"
+      ],
+      "choices": "England Monarchs (NFLE, 1998) — `!stats NFLE_ENG_1998`"
+    },
+    "scottish claymores 1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_1998"
+      ],
+      "choices": "Scottish Claymores (NFLE, 1998) — `!stats NFLE_SCO_1998`"
+    },
+    "scottish_claymores_1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_1998"
+      ],
+      "choices": "Scottish Claymores (NFLE, 1998) — `!stats NFLE_SCO_1998`"
+    },
+    "nfle_sco": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_2004"
+      ],
+      "choices": "Scottish Claymores (NFLE, 2004) — `!stats NFLE_SCO_2004`",
+      "all_keys": [
+        "NFLE_SCO_2004",
+        "NFLE_SCO_2003",
+        "NFLE_SCO_2002",
+        "NFLE_SCO_2001",
+        "NFLE_SCO_2000",
+        "NFLE_SCO_1999",
+        "NFLE_SCO_1998"
+      ]
+    },
+    "nfle_sco_1998": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_1998"
+      ],
+      "choices": "Scottish Claymores (NFLE, 1998) — `!stats NFLE_SCO_1998`"
+    },
+    "barcelona dragons 1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_1999"
+      ],
+      "choices": "Barcelona Dragons (NFLE, 1999) — `!stats NFLE_BAR_1999`"
+    },
+    "barcelona_dragons_1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_1999"
+      ],
+      "choices": "Barcelona Dragons (NFLE, 1999) — `!stats NFLE_BAR_1999`"
+    },
+    "nfle_bar_1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_1999"
+      ],
+      "choices": "Barcelona Dragons (NFLE, 1999) — `!stats NFLE_BAR_1999`"
+    },
+    "frankfurt galaxy 1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_1999"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 1999) — `!stats NFLE_FRA_1999`"
+    },
+    "frankfurt_galaxy_1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_1999"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 1999) — `!stats NFLE_FRA_1999`"
+    },
+    "nfle_fra_1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_1999"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 1999) — `!stats NFLE_FRA_1999`"
+    },
+    "rhein fire 1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_1999"
+      ],
+      "choices": "Rhein Fire (NFLE, 1999) — `!stats NFLE_RHE_1999`"
+    },
+    "rhein_fire_1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_1999"
+      ],
+      "choices": "Rhein Fire (NFLE, 1999) — `!stats NFLE_RHE_1999`"
+    },
+    "nfle_rhe_1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_1999"
+      ],
+      "choices": "Rhein Fire (NFLE, 1999) — `!stats NFLE_RHE_1999`"
+    },
+    "amsterdam admirals 1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_1999"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 1999) — `!stats NFLE_AMS_1999`"
+    },
+    "amsterdam_admirals_1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_1999"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 1999) — `!stats NFLE_AMS_1999`"
+    },
+    "nfle_ams_1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_1999"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 1999) — `!stats NFLE_AMS_1999`"
+    },
+    "scottish claymores 1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_1999"
+      ],
+      "choices": "Scottish Claymores (NFLE, 1999) — `!stats NFLE_SCO_1999`"
+    },
+    "scottish_claymores_1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_1999"
+      ],
+      "choices": "Scottish Claymores (NFLE, 1999) — `!stats NFLE_SCO_1999`"
+    },
+    "nfle_sco_1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_1999"
+      ],
+      "choices": "Scottish Claymores (NFLE, 1999) — `!stats NFLE_SCO_1999`"
+    },
+    "berlin thunder 1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_1999"
+      ],
+      "choices": "Berlin Thunder (NFLE, 1999) — `!stats NFLE_BER_1999`"
+    },
+    "berlin_thunder_1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_1999"
+      ],
+      "choices": "Berlin Thunder (NFLE, 1999) — `!stats NFLE_BER_1999`"
+    },
+    "nfle_ber": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2006"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2006) — `!stats NFLE_BER_2006`",
+      "all_keys": [
+        "NFLE_BER_2006",
+        "NFLE_BER_2005",
+        "NFLE_BER_2004",
+        "NFLE_BER_2003",
+        "NFLE_BER_2002",
+        "NFLE_BER_2001",
+        "NFLE_BER_2000",
+        "NFLE_BER_1999"
+      ]
+    },
+    "nfle_ber_1999": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_1999"
+      ],
+      "choices": "Berlin Thunder (NFLE, 1999) — `!stats NFLE_BER_1999`"
+    },
+    "rhein_fire_2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2000"
+      ],
+      "choices": "Rhein Fire (NFLE, 2000) — `!stats NFLE_RHE_2000`"
+    },
+    "rhein fire 2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2000"
+      ],
+      "choices": "Rhein Fire (NFLE, 2000) — `!stats NFLE_RHE_2000`"
+    },
+    "nfle_rhe_2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2000"
+      ],
+      "choices": "Rhein Fire (NFLE, 2000) — `!stats NFLE_RHE_2000`"
+    },
+    "scottish claymores 2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_2000"
+      ],
+      "choices": "Scottish Claymores (NFLE, 2000) — `!stats NFLE_SCO_2000`"
+    },
+    "scottish_claymores_2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_2000"
+      ],
+      "choices": "Scottish Claymores (NFLE, 2000) — `!stats NFLE_SCO_2000`"
+    },
+    "nfle_sco_2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_2000"
+      ],
+      "choices": "Scottish Claymores (NFLE, 2000) — `!stats NFLE_SCO_2000`"
+    },
+    "barcelona dragons 2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2000"
+      ],
+      "choices": "Barcelona Dragons (NFLE, 2000) — `!stats NFLE_BAR_2000`"
+    },
+    "barcelona_dragons_2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2000"
+      ],
+      "choices": "Barcelona Dragons (NFLE, 2000) — `!stats NFLE_BAR_2000`"
+    },
+    "nfle_bar_2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2000"
+      ],
+      "choices": "Barcelona Dragons (NFLE, 2000) — `!stats NFLE_BAR_2000`"
+    },
+    "amsterdam admirals 2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2000"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2000) — `!stats NFLE_AMS_2000`"
+    },
+    "amsterdam_admirals_2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2000"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2000) — `!stats NFLE_AMS_2000`"
+    },
+    "nfle_ams_2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2000"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2000) — `!stats NFLE_AMS_2000`"
+    },
+    "berlin_thunder_2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2000"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2000) — `!stats NFLE_BER_2000`"
+    },
+    "berlin thunder 2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2000"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2000) — `!stats NFLE_BER_2000`"
+    },
+    "nfle_ber_2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2000"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2000) — `!stats NFLE_BER_2000`"
+    },
+    "frankfurt_galaxy_2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2000"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2000) — `!stats NFLE_FRA_2000`"
+    },
+    "frankfurt galaxy 2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2000"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2000) — `!stats NFLE_FRA_2000`"
+    },
+    "nfle_fra_2000": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2000"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2000) — `!stats NFLE_FRA_2000`"
+    },
+    "barcelona dragons 2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2001"
+      ],
+      "choices": "Barcelona Dragons (NFLE, 2001) — `!stats NFLE_BAR_2001`"
+    },
+    "barcelona_dragons_2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2001"
+      ],
+      "choices": "Barcelona Dragons (NFLE, 2001) — `!stats NFLE_BAR_2001`"
+    },
+    "nfle_bar_2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2001"
+      ],
+      "choices": "Barcelona Dragons (NFLE, 2001) — `!stats NFLE_BAR_2001`"
+    },
+    "berlin_thunder_2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2001"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2001) — `!stats NFLE_BER_2001`"
+    },
+    "berlin thunder 2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2001"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2001) — `!stats NFLE_BER_2001`"
+    },
+    "nfle_ber_2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2001"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2001) — `!stats NFLE_BER_2001`"
+    },
+    "rhein_fire_2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2001"
+      ],
+      "choices": "Rhein Fire (NFLE, 2001) — `!stats NFLE_RHE_2001`"
+    },
+    "rhein fire 2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2001"
+      ],
+      "choices": "Rhein Fire (NFLE, 2001) — `!stats NFLE_RHE_2001`"
+    },
+    "nfle_rhe_2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2001"
+      ],
+      "choices": "Rhein Fire (NFLE, 2001) — `!stats NFLE_RHE_2001`"
+    },
+    "amsterdam admirals 2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2001"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2001) — `!stats NFLE_AMS_2001`"
+    },
+    "amsterdam_admirals_2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2001"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2001) — `!stats NFLE_AMS_2001`"
+    },
+    "nfle_ams_2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2001"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2001) — `!stats NFLE_AMS_2001`"
+    },
+    "scottish claymores 2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_2001"
+      ],
+      "choices": "Scottish Claymores (NFLE, 2001) — `!stats NFLE_SCO_2001`"
+    },
+    "scottish_claymores_2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_2001"
+      ],
+      "choices": "Scottish Claymores (NFLE, 2001) — `!stats NFLE_SCO_2001`"
+    },
+    "nfle_sco_2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_2001"
+      ],
+      "choices": "Scottish Claymores (NFLE, 2001) — `!stats NFLE_SCO_2001`"
+    },
+    "frankfurt galaxy 2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2001"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2001) — `!stats NFLE_FRA_2001`"
+    },
+    "frankfurt_galaxy_2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2001"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2001) — `!stats NFLE_FRA_2001`"
+    },
+    "nfle_fra_2001": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2001"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2001) — `!stats NFLE_FRA_2001`"
+    },
+    "rhein_fire_2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2002"
+      ],
+      "choices": "Rhein Fire (NFLE, 2002) — `!stats NFLE_RHE_2002`"
+    },
+    "rhein fire 2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2002"
+      ],
+      "choices": "Rhein Fire (NFLE, 2002) — `!stats NFLE_RHE_2002`"
+    },
+    "nfle_rhe_2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2002"
+      ],
+      "choices": "Rhein Fire (NFLE, 2002) — `!stats NFLE_RHE_2002`"
+    },
+    "berlin_thunder_2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2002"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2002) — `!stats NFLE_BER_2002`"
+    },
+    "berlin thunder 2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2002"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2002) — `!stats NFLE_BER_2002`"
+    },
+    "nfle_ber_2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2002"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2002) — `!stats NFLE_BER_2002`"
+    },
+    "frankfurt galaxy 2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2002"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2002) — `!stats NFLE_FRA_2002`"
+    },
+    "frankfurt_galaxy_2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2002"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2002) — `!stats NFLE_FRA_2002`"
+    },
+    "nfle_fra_2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2002"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2002) — `!stats NFLE_FRA_2002`"
+    },
+    "scottish claymores 2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_2002"
+      ],
+      "choices": "Scottish Claymores (NFLE, 2002) — `!stats NFLE_SCO_2002`"
+    },
+    "scottish_claymores_2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_2002"
+      ],
+      "choices": "Scottish Claymores (NFLE, 2002) — `!stats NFLE_SCO_2002`"
+    },
+    "nfle_sco_2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_2002"
+      ],
+      "choices": "Scottish Claymores (NFLE, 2002) — `!stats NFLE_SCO_2002`"
+    },
+    "amsterdam_admirals_2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2002"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2002) — `!stats NFLE_AMS_2002`"
+    },
+    "amsterdam admirals 2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2002"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2002) — `!stats NFLE_AMS_2002`"
+    },
+    "nfle_ams_2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2002"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2002) — `!stats NFLE_AMS_2002`"
+    },
+    "fc barcelona dragons": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2003"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2003) — `!stats NFLE_BAR_2003`",
+      "all_keys": [
+        "NFLE_BAR_2003",
+        "NFLE_BAR_2002"
+      ]
+    },
+    "fc_barcelona_dragons": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2003"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2003) — `!stats NFLE_BAR_2003`",
+      "all_keys": [
+        "NFLE_BAR_2003",
+        "NFLE_BAR_2002"
+      ]
+    },
+    "fc_barcelona_dragons_2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2002"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2002) — `!stats NFLE_BAR_2002`"
+    },
+    "fc barcelona dragons 2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2002"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2002) — `!stats NFLE_BAR_2002`"
+    },
+    "nfle_bar_2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2002"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2002) — `!stats NFLE_BAR_2002`"
+    },
+    "barcelona_dragons_2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2002"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2002) — `!stats NFLE_BAR_2002`"
+    },
+    "barcelona dragons 2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2002"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2002) — `!stats NFLE_BAR_2002`"
+    },
+    "f.c. barcelona dragons": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2003"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2003) — `!stats NFLE_BAR_2003`",
+      "all_keys": [
+        "NFLE_BAR_2003",
+        "NFLE_BAR_2002"
+      ]
+    },
+    "f.c._barcelona_dragons": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2003"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2003) — `!stats NFLE_BAR_2003`",
+      "all_keys": [
+        "NFLE_BAR_2003",
+        "NFLE_BAR_2002"
+      ]
+    },
+    "f.c._barcelona_dragons_2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2002"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2002) — `!stats NFLE_BAR_2002`"
+    },
+    "f.c. barcelona dragons 2002": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2002"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2002) — `!stats NFLE_BAR_2002`"
+    },
+    "frankfurt galaxy 2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2003"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2003) — `!stats NFLE_FRA_2003`"
+    },
+    "frankfurt_galaxy_2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2003"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2003) — `!stats NFLE_FRA_2003`"
+    },
+    "nfle_fra_2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2003"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2003) — `!stats NFLE_FRA_2003`"
+    },
+    "rhein_fire_2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2003"
+      ],
+      "choices": "Rhein Fire (NFLE, 2003) — `!stats NFLE_RHE_2003`"
+    },
+    "rhein fire 2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2003"
+      ],
+      "choices": "Rhein Fire (NFLE, 2003) — `!stats NFLE_RHE_2003`"
+    },
+    "nfle_rhe_2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2003"
+      ],
+      "choices": "Rhein Fire (NFLE, 2003) — `!stats NFLE_RHE_2003`"
+    },
+    "scottish_claymores_2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_2003"
+      ],
+      "choices": "Scottish Claymores (NFLE, 2003) — `!stats NFLE_SCO_2003`"
+    },
+    "scottish claymores 2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_2003"
+      ],
+      "choices": "Scottish Claymores (NFLE, 2003) — `!stats NFLE_SCO_2003`"
+    },
+    "nfle_sco_2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_2003"
+      ],
+      "choices": "Scottish Claymores (NFLE, 2003) — `!stats NFLE_SCO_2003`"
+    },
+    "fc barcelona dragons 2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2003"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2003) — `!stats NFLE_BAR_2003`"
+    },
+    "fc_barcelona_dragons_2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2003"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2003) — `!stats NFLE_BAR_2003`"
+    },
+    "nfle_bar_2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2003"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2003) — `!stats NFLE_BAR_2003`"
+    },
+    "barcelona dragons 2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2003"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2003) — `!stats NFLE_BAR_2003`"
+    },
+    "barcelona_dragons_2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2003"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2003) — `!stats NFLE_BAR_2003`"
+    },
+    "f.c._barcelona_dragons_2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2003"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2003) — `!stats NFLE_BAR_2003`"
+    },
+    "f.c. barcelona dragons 2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_BAR_2003"
+      ],
+      "choices": "FC Barcelona Dragons (NFLE, 2003) — `!stats NFLE_BAR_2003`"
+    },
+    "amsterdam_admirals_2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2003"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2003) — `!stats NFLE_AMS_2003`"
+    },
+    "amsterdam admirals 2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2003"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2003) — `!stats NFLE_AMS_2003`"
+    },
+    "nfle_ams_2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2003"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2003) — `!stats NFLE_AMS_2003`"
+    },
+    "berlin thunder 2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2003"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2003) — `!stats NFLE_BER_2003`"
+    },
+    "berlin_thunder_2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2003"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2003) — `!stats NFLE_BER_2003`"
+    },
+    "nfle_ber_2003": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2003"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2003) — `!stats NFLE_BER_2003`"
+    },
+    "berlin thunder 2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2004"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2004) — `!stats NFLE_BER_2004`"
+    },
+    "berlin_thunder_2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2004"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2004) — `!stats NFLE_BER_2004`"
+    },
+    "nfle_ber_2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2004"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2004) — `!stats NFLE_BER_2004`"
+    },
+    "frankfurt galaxy 2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2004"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2004) — `!stats NFLE_FRA_2004`"
+    },
+    "frankfurt_galaxy_2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2004"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2004) — `!stats NFLE_FRA_2004`"
+    },
+    "nfle_fra_2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2004"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2004) — `!stats NFLE_FRA_2004`"
+    },
+    "amsterdam admirals 2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2004"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2004) — `!stats NFLE_AMS_2004`"
+    },
+    "amsterdam_admirals_2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2004"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2004) — `!stats NFLE_AMS_2004`"
+    },
+    "nfle_ams_2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2004"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2004) — `!stats NFLE_AMS_2004`"
+    },
+    "cologne_centurions_2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_COL_2004"
+      ],
+      "choices": "Cologne Centurions (NFLE, 2004) — `!stats NFLE_COL_2004`"
+    },
+    "cologne centurions 2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_COL_2004"
+      ],
+      "choices": "Cologne Centurions (NFLE, 2004) — `!stats NFLE_COL_2004`"
+    },
+    "nfle_col": {
+      "count": 1,
+      "keys": [
+        "NFLE_COL_2006"
+      ],
+      "choices": "Cologne Centurions (NFLE, 2006) — `!stats NFLE_COL_2006`",
+      "all_keys": [
+        "NFLE_COL_2006",
+        "NFLE_COL_2005",
+        "NFLE_COL_2004"
+      ]
+    },
+    "nfle_col_2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_COL_2004"
+      ],
+      "choices": "Cologne Centurions (NFLE, 2004) — `!stats NFLE_COL_2004`"
+    },
+    "rhein_fire_2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2004"
+      ],
+      "choices": "Rhein Fire (NFLE, 2004) — `!stats NFLE_RHE_2004`"
+    },
+    "rhein fire 2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2004"
+      ],
+      "choices": "Rhein Fire (NFLE, 2004) — `!stats NFLE_RHE_2004`"
+    },
+    "nfle_rhe_2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2004"
+      ],
+      "choices": "Rhein Fire (NFLE, 2004) — `!stats NFLE_RHE_2004`"
+    },
+    "scottish_claymores_2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_2004"
+      ],
+      "choices": "Scottish Claymores (NFLE, 2004) — `!stats NFLE_SCO_2004`"
+    },
+    "scottish claymores 2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_2004"
+      ],
+      "choices": "Scottish Claymores (NFLE, 2004) — `!stats NFLE_SCO_2004`"
+    },
+    "nfle_sco_2004": {
+      "count": 1,
+      "keys": [
+        "NFLE_SCO_2004"
+      ],
+      "choices": "Scottish Claymores (NFLE, 2004) — `!stats NFLE_SCO_2004`"
+    },
+    "berlin_thunder_2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2005"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2005) — `!stats NFLE_BER_2005`"
+    },
+    "berlin thunder 2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2005"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2005) — `!stats NFLE_BER_2005`"
+    },
+    "nfle_ber_2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2005"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2005) — `!stats NFLE_BER_2005`"
+    },
+    "amsterdam admirals 2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2005"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2005) — `!stats NFLE_AMS_2005`"
+    },
+    "amsterdam_admirals_2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2005"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2005) — `!stats NFLE_AMS_2005`"
+    },
+    "nfle_ams_2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2005"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2005) — `!stats NFLE_AMS_2005`"
+    },
+    "cologne_centurions_2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_COL_2005"
+      ],
+      "choices": "Cologne Centurions (NFLE, 2005) — `!stats NFLE_COL_2005`"
+    },
+    "cologne centurions 2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_COL_2005"
+      ],
+      "choices": "Cologne Centurions (NFLE, 2005) — `!stats NFLE_COL_2005`"
+    },
+    "nfle_col_2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_COL_2005"
+      ],
+      "choices": "Cologne Centurions (NFLE, 2005) — `!stats NFLE_COL_2005`"
+    },
+    "hamburg sea devils 2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_HAM_2005"
+      ],
+      "choices": "Hamburg Sea Devils (NFLE, 2005) — `!stats NFLE_HAM_2005`"
+    },
+    "hamburg_sea_devils_2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_HAM_2005"
+      ],
+      "choices": "Hamburg Sea Devils (NFLE, 2005) — `!stats NFLE_HAM_2005`"
+    },
+    "nfle_ham": {
+      "count": 1,
+      "keys": [
+        "NFLE_HAM_2006"
+      ],
+      "choices": "Hamburg Sea Devils (NFLE, 2006) — `!stats NFLE_HAM_2006`",
+      "all_keys": [
+        "NFLE_HAM_2006",
+        "NFLE_HAM_2005"
+      ]
+    },
+    "nfle_ham_2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_HAM_2005"
+      ],
+      "choices": "Hamburg Sea Devils (NFLE, 2005) — `!stats NFLE_HAM_2005`"
+    },
+    "frankfurt galaxy 2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2005"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2005) — `!stats NFLE_FRA_2005`"
+    },
+    "frankfurt_galaxy_2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2005"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2005) — `!stats NFLE_FRA_2005`"
+    },
+    "nfle_fra_2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2005"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2005) — `!stats NFLE_FRA_2005`"
+    },
+    "rhein_fire_2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2005"
+      ],
+      "choices": "Rhein Fire (NFLE, 2005) — `!stats NFLE_RHE_2005`"
+    },
+    "rhein fire 2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2005"
+      ],
+      "choices": "Rhein Fire (NFLE, 2005) — `!stats NFLE_RHE_2005`"
+    },
+    "nfle_rhe_2005": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2005"
+      ],
+      "choices": "Rhein Fire (NFLE, 2005) — `!stats NFLE_RHE_2005`"
+    },
+    "amsterdam admirals 2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2006"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2006) — `!stats NFLE_AMS_2006`"
+    },
+    "amsterdam_admirals_2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2006"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2006) — `!stats NFLE_AMS_2006`"
+    },
+    "nfle_ams_2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_AMS_2006"
+      ],
+      "choices": "Amsterdam Admirals (NFLE, 2006) — `!stats NFLE_AMS_2006`"
+    },
+    "frankfurt_galaxy_2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2006"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2006) — `!stats NFLE_FRA_2006`"
+    },
+    "frankfurt galaxy 2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2006"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2006) — `!stats NFLE_FRA_2006`"
+    },
+    "nfle_fra_2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_FRA_2006"
+      ],
+      "choices": "Frankfurt Galaxy (NFLE, 2006) — `!stats NFLE_FRA_2006`"
+    },
+    "rhein fire 2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2006"
+      ],
+      "choices": "Rhein Fire (NFLE, 2006) — `!stats NFLE_RHE_2006`"
+    },
+    "rhein_fire_2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2006"
+      ],
+      "choices": "Rhein Fire (NFLE, 2006) — `!stats NFLE_RHE_2006`"
+    },
+    "nfle_rhe_2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_RHE_2006"
+      ],
+      "choices": "Rhein Fire (NFLE, 2006) — `!stats NFLE_RHE_2006`"
+    },
+    "cologne_centurions_2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_COL_2006"
+      ],
+      "choices": "Cologne Centurions (NFLE, 2006) — `!stats NFLE_COL_2006`"
+    },
+    "cologne centurions 2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_COL_2006"
+      ],
+      "choices": "Cologne Centurions (NFLE, 2006) — `!stats NFLE_COL_2006`"
+    },
+    "nfle_col_2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_COL_2006"
+      ],
+      "choices": "Cologne Centurions (NFLE, 2006) — `!stats NFLE_COL_2006`"
+    },
+    "hamburg sea devils 2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_HAM_2006"
+      ],
+      "choices": "Hamburg Sea Devils (NFLE, 2006) — `!stats NFLE_HAM_2006`"
+    },
+    "hamburg_sea_devils_2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_HAM_2006"
+      ],
+      "choices": "Hamburg Sea Devils (NFLE, 2006) — `!stats NFLE_HAM_2006`"
+    },
+    "nfle_ham_2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_HAM_2006"
+      ],
+      "choices": "Hamburg Sea Devils (NFLE, 2006) — `!stats NFLE_HAM_2006`"
+    },
+    "berlin thunder 2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2006"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2006) — `!stats NFLE_BER_2006`"
+    },
+    "berlin_thunder_2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2006"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2006) — `!stats NFLE_BER_2006`"
+    },
+    "nfle_ber_2006": {
+      "count": 1,
+      "keys": [
+        "NFLE_BER_2006"
+      ],
+      "choices": "Berlin Thunder (NFLE, 2006) — `!stats NFLE_BER_2006`"
     }
   },
   "teams": {
@@ -321545,6 +323098,492 @@
       "name": "London Monarchs",
       "league": "WLAF",
       "code": "LON"
+    },
+    "NFLE_RHE_1998": {
+      "file": "teams/historical/nfle.json",
+      "position": 0,
+      "id": "NFLE_RHE",
+      "season": 1998,
+      "name": "Rhein Fire",
+      "league": "NFLE",
+      "code": "RHE"
+    },
+    "NFLE_FRA_1998": {
+      "file": "teams/historical/nfle.json",
+      "position": 1,
+      "id": "NFLE_FRA",
+      "season": 1998,
+      "name": "Frankfurt Galaxy",
+      "league": "NFLE",
+      "code": "FRA"
+    },
+    "NFLE_AMS_1998": {
+      "file": "teams/historical/nfle.json",
+      "position": 2,
+      "id": "NFLE_AMS",
+      "season": 1998,
+      "name": "Amsterdam Admirals",
+      "league": "NFLE",
+      "code": "AMS"
+    },
+    "NFLE_BAR_1998": {
+      "file": "teams/historical/nfle.json",
+      "position": 3,
+      "id": "NFLE_BAR",
+      "season": 1998,
+      "name": "Barcelona Dragons",
+      "league": "NFLE",
+      "code": "BAR"
+    },
+    "NFLE_ENG_1998": {
+      "file": "teams/historical/nfle.json",
+      "position": 4,
+      "id": "NFLE_ENG",
+      "season": 1998,
+      "name": "England Monarchs",
+      "league": "NFLE",
+      "code": "ENG"
+    },
+    "NFLE_SCO_1998": {
+      "file": "teams/historical/nfle.json",
+      "position": 5,
+      "id": "NFLE_SCO",
+      "season": 1998,
+      "name": "Scottish Claymores",
+      "league": "NFLE",
+      "code": "SCO"
+    },
+    "NFLE_BAR_1999": {
+      "file": "teams/historical/nfle.json",
+      "position": 6,
+      "id": "NFLE_BAR",
+      "season": 1999,
+      "name": "Barcelona Dragons",
+      "league": "NFLE",
+      "code": "BAR"
+    },
+    "NFLE_FRA_1999": {
+      "file": "teams/historical/nfle.json",
+      "position": 7,
+      "id": "NFLE_FRA",
+      "season": 1999,
+      "name": "Frankfurt Galaxy",
+      "league": "NFLE",
+      "code": "FRA"
+    },
+    "NFLE_RHE_1999": {
+      "file": "teams/historical/nfle.json",
+      "position": 8,
+      "id": "NFLE_RHE",
+      "season": 1999,
+      "name": "Rhein Fire",
+      "league": "NFLE",
+      "code": "RHE"
+    },
+    "NFLE_AMS_1999": {
+      "file": "teams/historical/nfle.json",
+      "position": 9,
+      "id": "NFLE_AMS",
+      "season": 1999,
+      "name": "Amsterdam Admirals",
+      "league": "NFLE",
+      "code": "AMS"
+    },
+    "NFLE_SCO_1999": {
+      "file": "teams/historical/nfle.json",
+      "position": 10,
+      "id": "NFLE_SCO",
+      "season": 1999,
+      "name": "Scottish Claymores",
+      "league": "NFLE",
+      "code": "SCO"
+    },
+    "NFLE_BER_1999": {
+      "file": "teams/historical/nfle.json",
+      "position": 11,
+      "id": "NFLE_BER",
+      "season": 1999,
+      "name": "Berlin Thunder",
+      "league": "NFLE",
+      "code": "BER"
+    },
+    "NFLE_RHE_2000": {
+      "file": "teams/historical/nfle.json",
+      "position": 12,
+      "id": "NFLE_RHE",
+      "season": 2000,
+      "name": "Rhein Fire",
+      "league": "NFLE",
+      "code": "RHE"
+    },
+    "NFLE_SCO_2000": {
+      "file": "teams/historical/nfle.json",
+      "position": 13,
+      "id": "NFLE_SCO",
+      "season": 2000,
+      "name": "Scottish Claymores",
+      "league": "NFLE",
+      "code": "SCO"
+    },
+    "NFLE_BAR_2000": {
+      "file": "teams/historical/nfle.json",
+      "position": 14,
+      "id": "NFLE_BAR",
+      "season": 2000,
+      "name": "Barcelona Dragons",
+      "league": "NFLE",
+      "code": "BAR"
+    },
+    "NFLE_AMS_2000": {
+      "file": "teams/historical/nfle.json",
+      "position": 15,
+      "id": "NFLE_AMS",
+      "season": 2000,
+      "name": "Amsterdam Admirals",
+      "league": "NFLE",
+      "code": "AMS"
+    },
+    "NFLE_BER_2000": {
+      "file": "teams/historical/nfle.json",
+      "position": 16,
+      "id": "NFLE_BER",
+      "season": 2000,
+      "name": "Berlin Thunder",
+      "league": "NFLE",
+      "code": "BER"
+    },
+    "NFLE_FRA_2000": {
+      "file": "teams/historical/nfle.json",
+      "position": 17,
+      "id": "NFLE_FRA",
+      "season": 2000,
+      "name": "Frankfurt Galaxy",
+      "league": "NFLE",
+      "code": "FRA"
+    },
+    "NFLE_BAR_2001": {
+      "file": "teams/historical/nfle.json",
+      "position": 18,
+      "id": "NFLE_BAR",
+      "season": 2001,
+      "name": "Barcelona Dragons",
+      "league": "NFLE",
+      "code": "BAR"
+    },
+    "NFLE_BER_2001": {
+      "file": "teams/historical/nfle.json",
+      "position": 19,
+      "id": "NFLE_BER",
+      "season": 2001,
+      "name": "Berlin Thunder",
+      "league": "NFLE",
+      "code": "BER"
+    },
+    "NFLE_RHE_2001": {
+      "file": "teams/historical/nfle.json",
+      "position": 20,
+      "id": "NFLE_RHE",
+      "season": 2001,
+      "name": "Rhein Fire",
+      "league": "NFLE",
+      "code": "RHE"
+    },
+    "NFLE_AMS_2001": {
+      "file": "teams/historical/nfle.json",
+      "position": 21,
+      "id": "NFLE_AMS",
+      "season": 2001,
+      "name": "Amsterdam Admirals",
+      "league": "NFLE",
+      "code": "AMS"
+    },
+    "NFLE_SCO_2001": {
+      "file": "teams/historical/nfle.json",
+      "position": 22,
+      "id": "NFLE_SCO",
+      "season": 2001,
+      "name": "Scottish Claymores",
+      "league": "NFLE",
+      "code": "SCO"
+    },
+    "NFLE_FRA_2001": {
+      "file": "teams/historical/nfle.json",
+      "position": 23,
+      "id": "NFLE_FRA",
+      "season": 2001,
+      "name": "Frankfurt Galaxy",
+      "league": "NFLE",
+      "code": "FRA"
+    },
+    "NFLE_RHE_2002": {
+      "file": "teams/historical/nfle.json",
+      "position": 24,
+      "id": "NFLE_RHE",
+      "season": 2002,
+      "name": "Rhein Fire",
+      "league": "NFLE",
+      "code": "RHE"
+    },
+    "NFLE_BER_2002": {
+      "file": "teams/historical/nfle.json",
+      "position": 25,
+      "id": "NFLE_BER",
+      "season": 2002,
+      "name": "Berlin Thunder",
+      "league": "NFLE",
+      "code": "BER"
+    },
+    "NFLE_FRA_2002": {
+      "file": "teams/historical/nfle.json",
+      "position": 26,
+      "id": "NFLE_FRA",
+      "season": 2002,
+      "name": "Frankfurt Galaxy",
+      "league": "NFLE",
+      "code": "FRA"
+    },
+    "NFLE_SCO_2002": {
+      "file": "teams/historical/nfle.json",
+      "position": 27,
+      "id": "NFLE_SCO",
+      "season": 2002,
+      "name": "Scottish Claymores",
+      "league": "NFLE",
+      "code": "SCO"
+    },
+    "NFLE_AMS_2002": {
+      "file": "teams/historical/nfle.json",
+      "position": 28,
+      "id": "NFLE_AMS",
+      "season": 2002,
+      "name": "Amsterdam Admirals",
+      "league": "NFLE",
+      "code": "AMS"
+    },
+    "NFLE_BAR_2002": {
+      "file": "teams/historical/nfle.json",
+      "position": 29,
+      "id": "NFLE_BAR",
+      "season": 2002,
+      "name": "FC Barcelona Dragons",
+      "league": "NFLE",
+      "code": "BAR"
+    },
+    "NFLE_FRA_2003": {
+      "file": "teams/historical/nfle.json",
+      "position": 30,
+      "id": "NFLE_FRA",
+      "season": 2003,
+      "name": "Frankfurt Galaxy",
+      "league": "NFLE",
+      "code": "FRA"
+    },
+    "NFLE_RHE_2003": {
+      "file": "teams/historical/nfle.json",
+      "position": 31,
+      "id": "NFLE_RHE",
+      "season": 2003,
+      "name": "Rhein Fire",
+      "league": "NFLE",
+      "code": "RHE"
+    },
+    "NFLE_SCO_2003": {
+      "file": "teams/historical/nfle.json",
+      "position": 32,
+      "id": "NFLE_SCO",
+      "season": 2003,
+      "name": "Scottish Claymores",
+      "league": "NFLE",
+      "code": "SCO"
+    },
+    "NFLE_BAR_2003": {
+      "file": "teams/historical/nfle.json",
+      "position": 33,
+      "id": "NFLE_BAR",
+      "season": 2003,
+      "name": "FC Barcelona Dragons",
+      "league": "NFLE",
+      "code": "BAR"
+    },
+    "NFLE_AMS_2003": {
+      "file": "teams/historical/nfle.json",
+      "position": 34,
+      "id": "NFLE_AMS",
+      "season": 2003,
+      "name": "Amsterdam Admirals",
+      "league": "NFLE",
+      "code": "AMS"
+    },
+    "NFLE_BER_2003": {
+      "file": "teams/historical/nfle.json",
+      "position": 35,
+      "id": "NFLE_BER",
+      "season": 2003,
+      "name": "Berlin Thunder",
+      "league": "NFLE",
+      "code": "BER"
+    },
+    "NFLE_BER_2004": {
+      "file": "teams/historical/nfle.json",
+      "position": 36,
+      "id": "NFLE_BER",
+      "season": 2004,
+      "name": "Berlin Thunder",
+      "league": "NFLE",
+      "code": "BER"
+    },
+    "NFLE_FRA_2004": {
+      "file": "teams/historical/nfle.json",
+      "position": 37,
+      "id": "NFLE_FRA",
+      "season": 2004,
+      "name": "Frankfurt Galaxy",
+      "league": "NFLE",
+      "code": "FRA"
+    },
+    "NFLE_AMS_2004": {
+      "file": "teams/historical/nfle.json",
+      "position": 38,
+      "id": "NFLE_AMS",
+      "season": 2004,
+      "name": "Amsterdam Admirals",
+      "league": "NFLE",
+      "code": "AMS"
+    },
+    "NFLE_COL_2004": {
+      "file": "teams/historical/nfle.json",
+      "position": 39,
+      "id": "NFLE_COL",
+      "season": 2004,
+      "name": "Cologne Centurions",
+      "league": "NFLE",
+      "code": "COL"
+    },
+    "NFLE_RHE_2004": {
+      "file": "teams/historical/nfle.json",
+      "position": 40,
+      "id": "NFLE_RHE",
+      "season": 2004,
+      "name": "Rhein Fire",
+      "league": "NFLE",
+      "code": "RHE"
+    },
+    "NFLE_SCO_2004": {
+      "file": "teams/historical/nfle.json",
+      "position": 41,
+      "id": "NFLE_SCO",
+      "season": 2004,
+      "name": "Scottish Claymores",
+      "league": "NFLE",
+      "code": "SCO"
+    },
+    "NFLE_BER_2005": {
+      "file": "teams/historical/nfle.json",
+      "position": 42,
+      "id": "NFLE_BER",
+      "season": 2005,
+      "name": "Berlin Thunder",
+      "league": "NFLE",
+      "code": "BER"
+    },
+    "NFLE_AMS_2005": {
+      "file": "teams/historical/nfle.json",
+      "position": 43,
+      "id": "NFLE_AMS",
+      "season": 2005,
+      "name": "Amsterdam Admirals",
+      "league": "NFLE",
+      "code": "AMS"
+    },
+    "NFLE_COL_2005": {
+      "file": "teams/historical/nfle.json",
+      "position": 44,
+      "id": "NFLE_COL",
+      "season": 2005,
+      "name": "Cologne Centurions",
+      "league": "NFLE",
+      "code": "COL"
+    },
+    "NFLE_HAM_2005": {
+      "file": "teams/historical/nfle.json",
+      "position": 45,
+      "id": "NFLE_HAM",
+      "season": 2005,
+      "name": "Hamburg Sea Devils",
+      "league": "NFLE",
+      "code": "HAM"
+    },
+    "NFLE_FRA_2005": {
+      "file": "teams/historical/nfle.json",
+      "position": 46,
+      "id": "NFLE_FRA",
+      "season": 2005,
+      "name": "Frankfurt Galaxy",
+      "league": "NFLE",
+      "code": "FRA"
+    },
+    "NFLE_RHE_2005": {
+      "file": "teams/historical/nfle.json",
+      "position": 47,
+      "id": "NFLE_RHE",
+      "season": 2005,
+      "name": "Rhein Fire",
+      "league": "NFLE",
+      "code": "RHE"
+    },
+    "NFLE_AMS_2006": {
+      "file": "teams/historical/nfle.json",
+      "position": 48,
+      "id": "NFLE_AMS",
+      "season": 2006,
+      "name": "Amsterdam Admirals",
+      "league": "NFLE",
+      "code": "AMS"
+    },
+    "NFLE_FRA_2006": {
+      "file": "teams/historical/nfle.json",
+      "position": 49,
+      "id": "NFLE_FRA",
+      "season": 2006,
+      "name": "Frankfurt Galaxy",
+      "league": "NFLE",
+      "code": "FRA"
+    },
+    "NFLE_RHE_2006": {
+      "file": "teams/historical/nfle.json",
+      "position": 50,
+      "id": "NFLE_RHE",
+      "season": 2006,
+      "name": "Rhein Fire",
+      "league": "NFLE",
+      "code": "RHE"
+    },
+    "NFLE_COL_2006": {
+      "file": "teams/historical/nfle.json",
+      "position": 51,
+      "id": "NFLE_COL",
+      "season": 2006,
+      "name": "Cologne Centurions",
+      "league": "NFLE",
+      "code": "COL"
+    },
+    "NFLE_HAM_2006": {
+      "file": "teams/historical/nfle.json",
+      "position": 52,
+      "id": "NFLE_HAM",
+      "season": 2006,
+      "name": "Hamburg Sea Devils",
+      "league": "NFLE",
+      "code": "HAM"
+    },
+    "NFLE_BER_2006": {
+      "file": "teams/historical/nfle.json",
+      "position": 53,
+      "id": "NFLE_BER",
+      "season": 2006,
+      "name": "Berlin Thunder",
+      "league": "NFLE",
+      "code": "BER"
     }
   }
 }
