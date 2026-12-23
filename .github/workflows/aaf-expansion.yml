@@ -1,0 +1,182 @@
+name: AAF 2019 expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: aaf-expansion
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install image and HTML readers
+        run: python -m pip install requests beautifulsoup4 pillow
+      - name: Install all AAF seasons and logos
+        run: |
+          python - <<'PYTHON'
+          import copy, io, json, re, time, hashlib, os
+          from collections import defaultdict
+          from pathlib import Path
+          from urllib.parse import urljoin, urlparse
+          import requests
+          from bs4 import BeautifulSoup
+          from PIL import Image
+
+          def primary_links(soup,url):
+              # Limit selection to the actual Primary Logos History section, not alternate,
+              # anniversary, helmet or franchise timeline links.
+              heads=[h for h in soup.find_all(['h2','h3','h4','h5']) if 'primary logos history' in h.get_text(' ',strip=True).lower()]
+              if not heads: return []
+              head=heads[0]; level=int(head.name[1]); found=[]
+              for tag in head.next_elements:
+                  if getattr(tag,'name',None) in {'h1','h2','h3','h4','h5'} and int(tag.name[1])<=level: break
+                  if getattr(tag,'name',None)!='a' or not tag.get('href'): continue
+                  link=urljoin(url,tag['href']); p=urlparse(link)
+                  if p.hostname not in {'sportslogos.net','www.sportslogos.net'}: continue
+                  if '/logos/view/' in p.path and re.search(r'/Primary[-_]Logo/?$',p.path,re.I):
+                      found.append(link.split('?')[0].rstrip('/'))
+              return list(dict.fromkeys(found))
+
+          def detail(soup,url):
+              pat=r'Primary\s+Logo\s*\(\s*(\d{4})(?:\s*[-–—]\s*(\d{4}|Pres(?:ent)?\.?))?\s*\)'
+              match=None
+              for h in soup.find_all(['h1','h2','h3','h4','h5']):
+                  match=re.search(pat,h.get_text(' ',strip=True),re.I)
+                  if match: break
+              if not match: raise ValueError('No dated primary logo heading')
+              start=int(match[1]); end=int(match[2]) if match[2] and match[2].isdigit() else 9999 if match[2] else start
+              if not (1800<=start<=2026 and start<=end): raise ValueError('Invalid date range')
+              images=[]
+              for a in soup.find_all('a',href=True):
+                  u=urljoin(url,a['href']); p=urlparse(u)
+                  if p.hostname=='content.sportslogos.net' and '/logos/' in p.path and '/full/' in p.path: images.append(u)
+              if not images:
+                  for im in soup.find_all('img'):
+                      if 'primary logo' not in im.get('alt','').lower(): continue
+                      for attr in ['data-src','src']:
+                          if not im.get(attr): continue
+                          u=urljoin(url,im[attr]); p=urlparse(u)
+                          if p.hostname=='content.sportslogos.net' and '/logos/' in p.path and '/full/' in p.path: images.append(u)
+              images=list(dict.fromkeys(images))
+              if not images: raise ValueError('No full-size primary image URL')
+              return start,end,images[0]
+
+          def choose(variants,year):
+              matches=[v for v in variants if v['start']<=year<=v['end']]
+              if not matches: return None
+              # The later starting design takes precedence in an overlapping season.
+              return sorted(matches,key=lambda v:(-v['start'],v['end'],v['source']))[0]
+
+          class Client:
+              def __init__(self):
+                  self.s=requests.Session(); self.s.headers['User-Agent']='GridironNexus historical logo reference project'
+              def fetch(self,url):
+                  # One request at a time, with spacing; do not bypass access restrictions.
+                  time.sleep(.75)
+                  r=self.s.get(url,timeout=(10,30)); r.raise_for_status()
+                  if len(r.content)>12*1024*1024: raise ValueError('Response too large')
+                  return r.content
+              def soup(self,url): return BeautifulSoup(self.fetch(url),'html.parser')
+
+
+
+          # name, conference, W, L, PF, PA, documented primary logo page ID
+          ROWS=[
+          ('ORL','Orlando Apollos','East',7,1,236,136,'663689232019'),
+          ('BIR','Birmingham Iron','East',5,3,165,133,'663426172019'),
+          ('MEM','Memphis Express','East',2,6,152,194,'663569962019'),
+          ('ATL','Atlanta Legends','East',2,6,88,213,'663224602019'),
+          ('ARI','Arizona Hotshots','West',5,3,186,144,'663388252019'),
+          ('SAC','San Antonio Commanders','West',5,3,158,154,'663812932019'),
+          ('SLS','Salt Lake Stallions','West',3,5,135,143,'663725632019'),
+          ('SDF','San Diego Fleet','West',3,5,158,161,'663981922019')]
+          C='teams/historical/aaf.json'; I='catalogs/team_index.json'; B='catalogs/browse.json'; L='catalogs/leagues.json'; CO='catalogs/countries.json'; CB='catalogs/country_browse.json'; ASSET='assets/logos/aaf'; REPORT='catalogs/aaf_logo_report.json'
+          ROOT='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          DIRECTORY='https://www.sportslogos.net/teams/list_by_year/2292019/2019-AAF-Logos-By-Year/'
+          SOURCE='https://www.statscrew.com/football/standings/l-AAF/y-2019'
+          def key(t):return f"{t['id']}_{t['season']}"
+          def read(p):return json.loads(Path(p).read_text(encoding='utf-8'))
+          def write(p,obj):
+              p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def data_rows():
+              assert len(ROWS)==8 and len({r[0] for r in ROWS})==8
+              assert all(r[3]+r[4]==8 for r in ROWS)
+              assert sum(r[3] for r in ROWS)==sum(r[4] for r in ROWS)==32
+              assert sum(r[5] for r in ROWS)==sum(r[6] for r in ROWS)
+              avg=sum(r[5] for r in ROWS)/64; result=[]
+              for code,name,conf,w,l,pf,pa,_ in ROWS:
+                  base=121; prior=4; g=8
+                  pct=(w+prior/2)/(g+prior); off=(pf+prior*avg)/(g+prior); allowed=(pa+prior*avg)/(g+prior)
+                  o=base+40*(pct-.5)+31*(off/avg-1);d=base+40*(pct-.5)+31*(1-allowed/avg);s=base-5+26*(pct-.5)
+                  clamp=lambda n:max(75,min(150,round(n)))
+                  stats=dict(passing_offense=clamp(o*1.02),rushing_offense=clamp(o),passing_defense=clamp(d),rushing_defense=clamp(d*1.01),special_teams=clamp(s),discipline=clamp(s+2))
+                  id='AAF_'+code
+                  result.append(dict(id=id,code=code,name=name,league='AAF',country='USA',season=2019,conference=conf,division=conf,aliases=[name,name.replace(' ','_'),f'{name} 2019',id,f'{id}_2019',f'AAF {name}',f'AAF {name} 2019'],stats=stats,overall=round(sum(stats.values())/6),emoji_name=f'aaf_{code.lower()}',emoji_id=None,status='historical',playable=True,default_ruleset='SPRING',rating_status='estimated',rating_version='AAF_V1',rating_basis='Regular-season scoring per game and win rate, shrunk toward league mean; gameplay estimates, not measured unit splits.',rating_source=SOURCE,record=dict(wins=w,losses=l,ties=0,points_for=pf,points_against=pa),champion=False))
+              return result
+
+          def retrieve_logos(teams,client):
+              assets=Path(ASSET);assets.mkdir(parents=True,exist_ok=True); manifest=[]
+              ids={r[0]:r[-1] for r in ROWS}
+              for t in teams:
+                  code=t['code'];name=t['name'];slug=name.replace(' ','-')
+                  page=f'https://www.sportslogos.net/logos/view/{ids[code]}/{slug}-Logo/2019/Primary-Logo'
+                  soup=client.soup(page)
+                  assert any(h.get_text(' ',strip=True).lower()==(name+' Logo').lower() for h in soup.find_all('h1')), f'Unexpected logo identity: {name}'
+                  start,end,img=detail(soup,page)
+                  assert start<=2019<=end,name
+                  path=assets/f'{code.lower()}_2019.png'
+                  with Image.open(io.BytesIO(client.fetch(img))) as im:
+                      im.load();assert min(im.size)>=32;im=im.convert('RGBA');im.thumbnail((512,512));im.save(path,'PNG',optimize=True)
+                  t.update(logo=ROOT+path.as_posix(),logo_source=page)
+                  manifest.append(dict(code=code,name=name,start=start,end=end,source=page,image_source=img,file=path.as_posix()))
+                  print(f'{name}: logo validated',flush=True)
+              write(REPORT,dict(source_credit='Chris Creamer’s SportsLogos.Net',matched_seasons=len(teams),logos=manifest))
+              (assets/'README.md').write_text('# AAF 2019 primary logos\n\nSource: [Chris Creamer’s SportsLogos.Net]('+DIRECTORY+'). Historical reference only; team marks belong to their respective owners. See `catalogs/aaf_logo_report.json`.\n',encoding='utf-8')
+
+          def install(teams):
+              idx,br,leagues,countries,cb=map(read,(I,B,L,CO,CB));existing={k:v for k,v in idx['teams'].items() if v['league']!='AAF'}
+              assert len(teams)==8 and not set(map(key,teams)) & existing.keys()
+              for k in list(idx['teams']):
+                  if idx['teams'][k]['league']=='AAF':del idx['teams'][k]
+              for p,t in enumerate(teams):
+                  k=key(t);idx['teams'][k]=dict(file=C,position=p,id=t['id'],season=t['season'],name=t['name'],league='AAF',code=t['code'])
+                  for alias in t['aliases']:
+                      for a in {alias.lower(),alias.lower().replace(' ','_')}:
+                          e=idx['lookup'].setdefault(a,{'keys':[]});e.setdefault('keys',[])
+                          if k not in e['keys']:e['keys'].append(k)
+              assert len(idx['teams'])==len(existing)+8 and all(idx['teams'][k]==v for k,v in existing.items())
+              body='\n\n'.join('**'+conf.upper()+'ERN CONFERENCE**\n'+'\n'.join(f'`{key(t)}` — {t["name"]} ({t["overall"]} OVR)' for t in teams if t['conference']==conf) for conf in ('East','West'))+'\n\n8 teams • Season suspended after eight weeks; no champion.'
+              for p,title,content,aliases in [('AAF','🇺🇸 Alliance of American Football','**2019 — 8 playable teams**\n\n`!leagues AAF 2019` — all teams\n\n'+body,['aaf','alliance of american football','alliance_of_american_football','aaf seasons']),('AAF_2019','AAF — 2019',body,['aaf 2019','aaf_2019','aaf all','aaf_all','alliance of american football 2019'])]:
+                  br['pages'][p]=dict(title=title,body=content)
+                  for a in aliases:br['aliases'][a]=p
+              leagues['leagues']=[x for x in leagues['leagues'] if x['id']!='AAF']+[dict(id='AAF',name='Alliance of American Football',aliases=['AAF'],category='spring',gender='men',type='outdoor',file=C)]
+              usa=next(x for x in countries['countries'] if x['id']=='USA')
+              if 'AAF' not in usa['leagues']:usa['leagues'].append('AAF')
+              msg='`AAF` — Alliance of American Football (2019)';old=cb['pages']['USA']['body']
+              if msg not in old:old=old.replace('**🏟️ Arena Football**',msg+'\n\n**🏟️ Arena Football**',1) if '**🏟️ Arena Football**' in old else old+'\n\n'+msg
+              cb['pages']['USA']['body']=re.sub(r'(\*\*Total Registered Leagues: )\d+(\*\*)',lambda m:m[1]+str(len(usa['leagues']))+m[2],old)
+              write(C,dict(schema=1,league='AAF',season=2019,season_note='Eight games per club; suspended April 2, 2019; no playoffs or champion.',rating_status='estimated',teams=teams))
+              for p,obj in ((I,idx),(B,br),(L,leagues),(CO,countries),(CB,cb)):write(p,obj)
+              print('Installed 8 AAF team-seasons; other team index entries unchanged.')
+          if __name__=='__main__':
+              teams=data_rows();retrieve_logos(teams,Client());install(teams)
+          PYTHON
+      - name: Update Smart Team Search
+        run: python3 scripts/normalize_team_search.py
+      - name: Commit AAF expansion
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/historical/aaf.json catalogs/team_index.json catalogs/browse.json catalogs/leagues.json catalogs/countries.json catalogs/country_browse.json catalogs/aaf_logo_report.json assets/logos/aaf
+          if ! git diff --cached --quiet; then
+            git commit -m "Add complete AAF 2019 historical season"
+            git push
+          fi
