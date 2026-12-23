@@ -60,12 +60,20 @@
     "nld": "NLD",
     "netherlands": "NLD",
     "holland": "NLD",
-    "nederland": "NLD"
+    "nederland": "NLD",
+    "bel": "BEL",
+    "belgium": "BEL",
+    "belgië": "BEL",
+    "belgique": "BEL",
+    "lux": "LUX",
+    "luxembourg": "LUX",
+    "luxemburg": "LUX",
+    "lëtzebuerg": "LUX"
   },
   "pages": {
     "ALL": {
       "title": "🌐 Available Countries",
-      "body": "🇺🇸 United States\n🇨🇦 Canada\n🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams [country]` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`\n🇲🇽 Mexico — `!teams Mexico`\n🇪🇸 Spain — `!teams Spain`\n🇬🇧 United Kingdom — `!teams United Kingdom`\n🇳🇱 Netherlands — `!teams Netherlands`"
+      "body": "🇺🇸 United States\n🇨🇦 Canada\n🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams [country]` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`\n🇲🇽 Mexico — `!teams Mexico`\n🇪🇸 Spain — `!teams Spain`\n🇬🇧 United Kingdom — `!teams United Kingdom`\n🇳🇱 Netherlands — `!teams Netherlands`\n🇧🇪 Belgium — `!teams Belgium`\n🇱🇺 Luxembourg — `!teams Luxembourg`"
     },
     "USA": {
       "title": "🇺🇸 United States Football",
@@ -117,7 +125,15 @@
     },
     "NLD": {
       "title": "🇳🇱 Netherlands Football",
-      "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n\n`WLAF` — World League of American Football (historical)\n\n`NFLE` — NFL Europe (historical)\n\n`NFLEU` — NFL Europa (2007)"
+      "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n\n`WLAF` — World League of American Football (historical)\n\n`NFLE` — NFL Europe (historical)\n\n`NFLEU` — NFL Europa (2007)\n\n`BFD` — BeNeLux Big Five Division (historical)"
+    },
+    "BEL": {
+      "title": "🇧🇪 Belgium Football",
+      "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n\n`BFD` — BeNeLux Big Five Division (historical)"
+    },
+    "LUX": {
+      "title": "🇱🇺 Luxembourg Football",
+      "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n\n`BFD` — BeNeLux Big Five Division (historical)\n\n`INT` — Luxembourg historical representative team"
     }
   }
 }
