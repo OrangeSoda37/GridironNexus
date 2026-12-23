@@ -1968,12 +1968,23 @@
     "nfle all": "NFLE_ALL",
     "nfle_all": "NFLE_ALL",
     "nfl europe all": "NFLE_ALL",
-    "nfl_europe_all": "NFLE_ALL"
+    "nfl_europe_all": "NFLE_ALL",
+    "nfleu": "NFLEU",
+    "nfl europa": "NFLEU",
+    "nfl_europa": "NFLEU",
+    "nfleu 2007": "NFLEU",
+    "nfleu_2007": "NFLEU",
+    "nfl europa 2007": "NFLEU",
+    "nfl_europa_2007": "NFLEU",
+    "nfleu all": "NFLEU",
+    "nfleu_all": "NFLEU",
+    "nfl europa all": "NFLEU",
+    "nfl_europa_all": "NFLEU"
   },
   "pages": {
     "ALL": {
       "title": "🌐 Worldwide Football",
-      "body": "🌎 North America\n🌎 South America\n🌍 Europe\n🌏 Asia\n🌍 Africa\n🌏 Oceania\n\nUse `!leagues Europe` to browse a continent.\n\n🌐 `!leagues INT` — International representative teams\n\n🌐 `!leagues WLAF` — historical transatlantic football (1991–1997)\n\n🌐 `!leagues NFLE` — historical European football (1998–2006)"
+      "body": "🌎 North America\n🌎 South America\n🌍 Europe\n🌏 Asia\n🌍 Africa\n🌏 Oceania\n\nUse `!leagues Europe` to browse a continent.\n\n🌐 `!leagues INT` — International representative teams\n\n🌐 `!leagues WLAF` — historical transatlantic football (1991–1997)\n\n🌐 `!leagues NFLE` — historical European football (1998–2006)\n\n🌐 `!leagues NFLEU` — NFL Europa (2007)"
     },
     "NA": {
       "title": "🌎 North American Football",
@@ -1985,7 +1996,7 @@
     },
     "EU": {
       "title": "🌍 European Football",
-      "body": "🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams Hungary` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`\n\n🌐 `!leagues WLAF` — historical transatlantic football (1991–1997)\n🇪🇸 Spain — `!teams Spain`\n🇬🇧 United Kingdom — `!teams United Kingdom`\n🇳🇱 Netherlands — `!teams Netherlands`\n\n🌐 `!leagues NFLE` — historical European football (1998–2006)"
+      "body": "🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams Hungary` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`\n\n🌐 `!leagues WLAF` — historical transatlantic football (1991–1997)\n🇪🇸 Spain — `!teams Spain`\n🇬🇧 United Kingdom — `!teams United Kingdom`\n🇳🇱 Netherlands — `!teams Netherlands`\n\n🌐 `!leagues NFLE` — historical European football (1998–2006)\n\n🌐 `!leagues NFLEU` — NFL Europa (2007)"
     },
     "AS": {
       "title": "🌏 Asian Football",
@@ -4146,6 +4157,10 @@
     "NFLE_ALL": {
       "title": "NFL Europe — All franchises",
       "body": "🇳🇱 `NFLE_AMS_2006` — Amsterdam Admirals\n🇩🇪 `NFLE_BER_2006` — Berlin Thunder\n🇩🇪 `NFLE_COL_2006` — Cologne Centurions\n🇬🇧 `NFLE_ENG_1998` — England Monarchs\n🇪🇸 `NFLE_BAR_2003` — FC Barcelona Dragons\n🇩🇪 `NFLE_FRA_2006` — Frankfurt Galaxy\n🇩🇪 `NFLE_HAM_2006` — Hamburg Sea Devils\n🇩🇪 `NFLE_RHE_2006` — Rhein Fire\n🇬🇧 `NFLE_SCO_2004` — Scottish Claymores\n\nLatest NFLE season shown per identity. Use `!leagues NFLE` for year-by-year selection."
+    },
+    "NFLEU": {
+      "title": "🏈 NFL Europa — 2007",
+      "body": "**Final season • 6 teams**\n\n`NFLEU_HAM_2007` — Hamburg Sea Devils (119 OVR) 🏆\n`NFLEU_FRA_2007` — Frankfurt Galaxy (120 OVR)\n`NFLEU_COL_2007` — Cologne Centurions (115 OVR)\n`NFLEU_RHE_2007` — Rhein Fire (107 OVR)\n`NFLEU_AMS_2007` — Amsterdam Admirals (107 OVR)\n`NFLEU_BER_2007` — Berlin Thunder (102 OVR)\n\nWorld Bowl XV: Hamburg 37–28 Frankfurt.\n\nWLAF (1991–1997) and NFL Europe (1998–2006) are separate eras."
     }
   }
 }
