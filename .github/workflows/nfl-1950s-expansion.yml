@@ -1,0 +1,114 @@
+name: NFL 1950s season expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install historical seasons
+        run: |
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+          C='teams/historical/nfl_historical.json'
+          I='catalogs/team_index.json'
+          B='catalogs/browse.json'
+          def read(p): return json.loads(Path(p).read_text())
+          cat,idx,browse=map(read,(C,I,B))
+          modern=read('teams/north_america/nfl.json')['teams']
+          teams=cat['teams']
+          key=lambda t:f"{t['id']}_{t['season']}"
+          positions={key(t):i for i,t in enumerate(teams)}
+          assert len(positions)==len(teams), 'Duplicate historical team-season keys'
+          # Code, wins, losses, ties, points for, points against (standings tables).
+          raw={
+          1950:'CLE 10 2 0 310 144; NYG 10 2 0 268 150; PIT 6 6 0 180 195; PHI 6 6 0 254 141; ARI 5 7 0 233 287; WASR 3 9 0 232 326; LAR 9 3 0 466 309; CHI 9 3 0 279 207; NYK 7 5 0 366 367; DET 6 6 0 321 285; SFO 3 9 0 213 300; GNB 3 9 0 244 406; BAC 1 11 0 213 462',
+          1951:'CLE 11 1 0 331 152; NYG 9 2 1 254 161; WASR 5 7 0 183 296; PIT 4 7 1 183 235; PHI 4 8 0 234 264; ARI 3 9 0 210 287; LAR 8 4 0 392 261; SFO 7 4 1 255 205; DET 7 4 1 336 259; CHI 7 5 0 286 282; GNB 3 9 0 254 375; NYK 1 9 2 241 382',
+          1952:'CLE 8 4 0 310 213; PHI 7 5 0 252 271; NYG 7 5 0 234 231; PIT 5 7 0 300 273; ARI 4 8 0 172 221; WASR 4 8 0 240 287; DET 9 3 0 344 192; LAR 9 3 0 349 234; SFO 7 5 0 285 221; GNB 6 6 0 295 312; CHI 5 7 0 245 326; DAT 1 11 0 182 427',
+          1953:'CLE 11 1 0 348 162; PHI 7 4 1 352 215; WASR 6 5 1 208 215; PIT 6 6 0 211 263; NYG 3 9 0 179 277; ARI 1 10 1 190 337; DET 10 2 0 271 205; SFO 9 3 0 372 237; LAR 8 3 1 366 236; CHI 3 8 1 218 262; BALC 3 9 0 182 350; GNB 2 9 1 200 338',
+          1954:'CLE 9 3 0 336 162; PHI 7 4 1 284 230; NYG 7 5 0 293 184; PIT 5 7 0 219 263; WASR 3 9 0 207 432; ARI 2 10 0 183 347; DET 9 2 1 337 189; CHI 8 4 0 301 279; SFO 7 4 1 313 251; LAR 6 5 1 314 285; GNB 4 8 0 234 251; BALC 3 9 0 131 279',
+          1955:'CLE 9 2 1 349 218; WASR 8 4 0 246 222; NYG 6 5 1 267 223; PHI 4 7 1 248 231; ARI 4 7 1 224 252; PIT 4 8 0 195 285; LAR 8 3 1 260 231; CHI 8 4 0 294 251; GNB 6 6 0 258 276; BALC 5 6 1 214 239; SFO 4 8 0 216 298; DET 3 9 0 230 275',
+          1956:'NYG 8 3 1 264 197; ARI 7 5 0 240 182; WASR 6 6 0 183 225; CLE 5 7 0 167 177; PIT 5 7 0 217 250; PHI 3 8 1 143 215; CHI 9 2 1 363 246; DET 9 3 0 300 188; SFO 5 6 1 233 284; BALC 5 7 0 270 322; LAR 4 8 0 291 307; GNB 4 8 0 264 342',
+          1957:'CLE 9 2 1 269 172; NYG 7 5 0 254 211; PIT 6 6 0 161 178; WASR 5 6 1 251 230; PHI 4 8 0 173 230; ARI 3 9 0 200 299; DET 8 4 0 251 231; SFO 8 4 0 260 264; BALC 7 5 0 303 235; LAR 6 6 0 307 278; CHI 5 7 0 203 211; GNB 3 9 0 218 311',
+          1958:'NYG 9 3 0 246 183; CLE 9 3 0 302 217; PIT 7 4 1 261 230; WASR 4 7 1 214 268; ARI 2 9 1 261 356; PHI 2 9 1 235 306; BALC 9 3 0 381 203; LAR 8 4 0 344 278; CHI 8 4 0 298 230; SFO 6 6 0 257 324; DET 4 7 1 261 276; GNB 1 10 1 193 382',
+          1959:'NYG 10 2 0 284 170; PHI 7 5 0 268 278; CLE 7 5 0 270 214; PIT 6 5 1 257 216; WASR 3 9 0 185 350; ARI 2 10 0 234 324; BALC 9 3 0 374 251; CHI 8 4 0 252 196; SFO 7 5 0 255 237; GNB 7 5 0 248 246; DET 3 8 1 203 275; LAR 2 10 0 242 315',
+          }
+          expected={1950: 13, 1951: 12, 1952: 12, 1953: 12, 1954: 12, 1955: 12, 1956: 12, 1957: 12, 1958: 12, 1959: 12}
+          champs={1950: 'CLE', 1951: 'LAR', 1952: 'DET', 1953: 'DET', 1954: 'CLE', 1955: 'CLE', 1956: 'NYG', 1957: 'DET', 1958: 'BALC', 1959: 'BALC'}
+          names={'CLE': 'Cleveland Browns', 'NYG': 'New York Giants', 'PIT': 'Pittsburgh Steelers', 'PHI': 'Philadelphia Eagles', 'ARI': 'Chicago Cardinals', 'WASR': 'Washington Redskins', 'LAR': 'Los Angeles Rams', 'CHI': 'Chicago Bears', 'NYK': 'New York Yanks', 'DET': 'Detroit Lions', 'SFO': 'San Francisco 49ers', 'GNB': 'Green Bay Packers', 'BAC': 'Baltimore Colts', 'DAT': 'Dallas Texans', 'BALC': 'Baltimore Colts'}
+          # Use closest historical image for the same code/name, or the modern same-city identity.
+          all_templates=[t for t in teams+modern if t['league']=='NFL']
+          generic='https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png'
+          def template(code,y):
+              options=[t for t in all_templates if t['code']==code and t['name']==names[code]]
+              if options: return min(options,key=lambda t:abs(t['season']-y))
+              return dict(id='NFL_'+code,code=code,name=names[code],league='NFL',country='USA',logo=generic,logo_source='Neutral NFL placeholder; no new logo required',emoji_id=None)
+          def clamp(v,lo=10,hi=200): return max(lo,min(hi,round(v)))
+          affected=set()
+          for y,block in raw.items():
+              rows=[(p[0],*map(int,p[1:])) for p in (s.split() for s in block.split(';'))]
+              assert len(rows)==expected[y] and len({r[0] for r in rows})==expected[y]
+              avg=sum(r[4] for r in rows)/sum(sum(r[1:4]) for r in rows)
+              for j,(code,w,l,t,pf,pa) in enumerate(rows):
+                  k=f'NFL_{code}_{y}'
+                  name=names[code]
+                  base=template(code,y)
+                  g=w+l+t
+                  pct=(w+0.5*t+2)/(g+4)
+                  off=(pf+4*avg)/(g+4)
+                  allowed=(pa+4*avg)/(g+4)
+                  # Same scoring-rate framework, with a modest era adjustment.
+                  o=114+32*(pct-.5)+20*(off/max(avg,1)-1)
+                  d=113+32*(pct-.5)+20*(1-allowed/max(avg,1))
+                  s=102+30*(pct-.5)
+                  pass_factor=.96+.007*(y-1950)
+                  stats=dict(passing_offense=clamp(o*pass_factor,40,165),rushing_offense=clamp(o*1.10,60,165),passing_defense=clamp(d*.98,50,165),rushing_defense=clamp(d*1.08,60,165),special_teams=clamp(s,65,120),discipline=clamp(s+3,65,125))
+                  pos=positions.get(k)
+                  x=dict(teams[pos] if pos is not None else base)
+                  conference=('American' if j<6 else 'National') if y<=1952 else ('Eastern' if j<6 else 'Western')
+                  division='' 
+                  x.update(id='NFL_'+code,code=code,name=name,league='NFL',country='USA',season=y,conference=conference,division=division,emoji_name=f'nfl_{code.lower()}_{y}',stats=stats,overall=round(sum(stats.values())/6),playable=True,status='historical',rating_status='estimated',rating_version='NFL_1950S_V1',rating_basis='Season record and scoring rates, era-adjusted simulation estimates; no measured unit splits.',rating_source=f'https://en.wikipedia.org/wiki/{y}_NFL_season',record=dict(wins=w,losses=l,ties=t,points_for=pf,points_against=pa),champion=code==champs[y])
+                  x['aliases']=list(dict.fromkeys(x.get('aliases',[]) if pos is not None else []))
+                  x['aliases']=list(dict.fromkeys(x['aliases']+[name,name.replace(' ','_'),f'{name} {y}',code,x['id'],k]))
+                  if pos is None:
+                      pos=len(teams);positions[k]=pos;teams.append(x);x['emoji_id']=None
+                  else: teams[pos]=x
+                  idx['teams'][k]=dict(id=x['id'],season=y,name=name,league='NFL',code=code,file=C,position=pos)
+                  affected.add(k)
+                  for a in x['aliases']:
+                      for alias in {a.lower(),a.lower().replace(' ','_')}:
+                          e=idx['lookup'].setdefault(alias,dict(keys=[]))
+                          if k not in e['keys']: e['keys'].append(k)
+          for alias,e in idx['lookup'].items():
+              if affected.intersection(e['keys']):
+                  e['keys']=list(dict.fromkeys(e['keys']))
+                  e['count']=len(e['keys'])
+                  e['choices']='\n'.join(f"{idx['teams'][k]['name']} ({idx['teams'][k]['league']}, {idx['teams'][k]['season']}) — `!stats {k}`" for k in e['keys'])
+          for y,n in expected.items():
+              a=[x for x in teams if x['league']=='NFL' and x['season']==y]
+              assert len(a)==n,(y,len(a),n)
+              assert sum(x.get('champion',False) for x in a)==1
+              for x in a: assert idx['teams'][key(x)]['position']==positions[key(x)]
+              p=f'NFL_{y}'
+              browse['aliases'][f'nfl {y}']=p
+              browse['aliases'][f'nfl_{y}']=p
+              browse['pages'][p]={'title':f'🇺🇸 NFL Historical — {y}','body':'\n'.join(f"`{key(x)}` — {x['name']}" for x in sorted(a,key=lambda x:x['name']))}
+          hist=browse['pages']['NFL_HIST']
+          years=set(map(int,re.findall(r'!leagues NFL (\d{4})',hist['body'])))|set(expected)
+          hist['body']='\n'.join(f'`!leagues NFL {y}`' for y in sorted(years))
+          assert len(affected)==121
+          for p,d in [(C,cat),(I,idx),(B,browse)]: Path(p).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          print('Validated 121 NFL team-seasons from 1950–1959.')
+          PY
+      - name: Commit season expansion
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/historical/nfl_historical.json catalogs/team_index.json catalogs/browse.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Expand NFL historical seasons 1950–1959"
+            git push
+          fi
