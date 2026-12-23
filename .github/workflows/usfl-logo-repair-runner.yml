@@ -1,0 +1,42 @@
+name: USFL logo repair (small runner)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: usfl-logo-repair
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Extract and run the verified repair payload
+        run: |
+          python - <<'PYTHON'
+          import subprocess, hashlib
+          blob = 'bd24c66b704dd1c5e1b8139f7e6e4d6c7e8080eb'
+          data = subprocess.check_output(['git', 'cat-file', 'blob', blob])
+          assert hashlib.sha1(f'blob {len(data)}\0'.encode() + data).hexdigest() == blob
+          lines = data.decode('utf-8').splitlines()
+          a = lines.index("          python - <<'PYTHON'")
+          b = lines.index('          PYTHON', a + 1)
+          assert all(not line or line.startswith('          ') for line in lines[a+1:b])
+          script = '\n'.join(line[10:] for line in lines[a+1:b]) + '\n'
+          exec(compile(script, 'verified-usfl-repair.py', 'exec'), {'__name__': '__main__'})
+          PYTHON
+      - name: Commit repaired logos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/north_america/usfl.json catalogs/usfl_logo_report.json assets/logos/usfl/usfl2_*_repair.png
+          if ! git diff --cached --quiet; then
+            git commit -m "Repair all revived USFL team logos"
+            git push
+          fi
