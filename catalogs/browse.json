@@ -1989,7 +1989,22 @@
     "european league of football 2025": "ELF_2025",
     "european league of football all": "ELF_ALL",
     "elf seasons": "ELF",
-    "elf_seasons": "ELF"
+    "elf_seasons": "ELF",
+    "ufl 2024": "UFL_2024",
+    "ufl_2024": "UFL_2024",
+    "united football league 2024": "UFL_2024",
+    "ufl 2025": "UFL_2025",
+    "ufl_2025": "UFL_2025",
+    "united football league 2025": "UFL_2025",
+    "ufl 2026": "UFL_2026",
+    "ufl_2026": "UFL_2026",
+    "united football league 2026": "UFL_2026",
+    "ufl 2027": "UFL_2027",
+    "ufl_2027": "UFL_2027",
+    "united football league 2027": "UFL_2027",
+    "ufl seasons": "UFL_SEASONS",
+    "ufl_seasons": "UFL_SEASONS",
+    "united football league seasons": "UFL_SEASONS"
   },
   "pages": {
     "ALL": {
@@ -2030,11 +2045,11 @@
     },
     "UFL": {
       "title": "🇺🇸 United Football League",
-      "body": "**2027 LINEUP**\n`CST` — 🇺🇸 Colorado Stampede (upcoming)\n`COL` — 🇺🇸 Columbus Aviators\n`DCD` — 🇺🇸 DC Defenders\n`DAL` — 🇺🇸 Dallas Renegades\n`LOU` — 🇺🇸 Louisville Kings\n`ORL` — 🇺🇸 Orlando Storm\n`RIB` — 🇺🇸 Rhode Island Breakers (upcoming)\n`STL` — 🇺🇸 St. Louis Battlehawks\n\n**Total Teams: 8**\nContinuing teams use 2026 rating baselines.\n\nUse `!leagues UFL historical` for all 7 former identities."
+      "body": "**2027 LINEUP**\n`CST` — 🇺🇸 Colorado Stampede (upcoming)\n`COL` — 🇺🇸 Columbus Aviators\n`DCD` — 🇺🇸 DC Defenders\n`DAL` — 🇺🇸 Dallas Renegades\n`LOU` — 🇺🇸 Louisville Kings\n`ORL` — 🇺🇸 Orlando Storm\n`RIB` — 🇺🇸 Rhode Island Breakers (upcoming)\n`STL` — 🇺🇸 St. Louis Battlehawks\n\n**Total Teams: 8**\nContinuing teams use 2026 rating baselines.\n\nUse `!leagues UFL historical` for all 7 former identities.\n\nBrowse year by year: `!leagues UFL seasons`."
     },
     "UFL_HIST": {
       "title": "🇺🇸 UFL — Historical Teams",
-      "body": "**DISCONTINUED TEAM IDENTITIES**\n`BIR` — 🇺🇸 Birmingham Stallions (2024–2026)\n`HOU` — 🇺🇸 Houston Gamblers (2026)\n`MEM` — 🇺🇸 Memphis Showboats (2024–2025)\n`MCH` — 🇺🇸 Michigan Panthers (2024–2025)\n`SAB` — 🇺🇸 San Antonio Brahmas (2024–2025)\n\n**REBRANDED IDENTITIES**\n`ARL` — 🇺🇸 Arlington Renegades (2024–2025)\n`HRN` — 🇺🇸 Houston Roughnecks (2024–2025)\n\n**Total Teams: 7**\nAll remain playable in `!sim`."
+      "body": "**DISCONTINUED TEAM IDENTITIES**\n`BIR` — 🇺🇸 Birmingham Stallions (2024–2026)\n`HOU` — 🇺🇸 Houston Gamblers (2026)\n`MEM` — 🇺🇸 Memphis Showboats (2024–2025)\n`MCH` — 🇺🇸 Michigan Panthers (2024–2025)\n`SAB` — 🇺🇸 San Antonio Brahmas (2024–2025)\n\n**REBRANDED IDENTITIES**\n`ARL` — 🇺🇸 Arlington Renegades (2024–2025)\n`HRN` — 🇺🇸 Houston Roughnecks (2024–2025)\n\n**Total Teams: 7**\nAll remain playable in `!sim`.\n\nBrowse year by year: `!leagues UFL seasons`."
     },
     "UFL_DEFUNCT": {
       "title": "🇺🇸 UFL — Discontinued Teams",
@@ -4175,6 +4190,26 @@
     "ELF_2021": {
       "title": "ELF — 2021",
       "body": "**North**\n`ELF_HAM_2021` — Hamburg Sea Devils (96 OVR)\n`ELF_WRO_2021` — Wrocław Panthers (94 OVR)\n`ELF_LEI_2021` — Leipzig Kings (91 OVR)\n`ELF_BER_2021` — Berlin Thunder (86 OVR)\n\n**South**\n`ELF_FRA_2021` — Frankfurt Galaxy (102 OVR) 🏆\n`ELF_CCE_2021` — Cologne Centurions (90 OVR)\n`ELF_BAR_2021` — Barcelona Dragons (87 OVR)\n`ELF_STU_2021` — Stuttgart Surge (83 OVR)"
+    },
+    "UFL_2024": {
+      "title": "🇺🇸 UFL — 2024",
+      "body": "**USFL Conference**\n`UFL_BIR_2024` — Birmingham Stallions (137 OVR) 🏆\n`UFL_MCH_2024` — Michigan Panthers (130 OVR)\n`UFL_MEM_2024` — Memphis Showboats (112 OVR)\n`UFL_HRN_2024` — Houston Roughnecks (111 OVR)\n\n**XFL Conference**\n`UFL_STL_2024` — St. Louis Battlehawks (131 OVR)\n`UFL_SAB_2024` — San Antonio Brahmas (130 OVR)\n`UFL_DCD_2024` — DC Defenders (120 OVR)\n`UFL_ARL_2024` — Arlington Renegades (119 OVR)"
+    },
+    "UFL_2025": {
+      "title": "🇺🇸 UFL — 2025",
+      "body": "**USFL Conference**\n`UFL_BIR_2025` — Birmingham Stallions (132 OVR)\n`UFL_MCH_2025` — Michigan Panthers (132 OVR)\n`UFL_MEM_2025` — Memphis Showboats (110 OVR)\n`UFL_HRN_2025` — Houston Roughnecks (119 OVR)\n\n**XFL Conference**\n`UFL_DCD_2025` — DC Defenders (126 OVR) 🏆\n`UFL_ARL_2025` — Arlington Renegades (121 OVR)\n`UFL_SAB_2025` — San Antonio Brahmas (108 OVR)\n`UFL_STL_2025` — St. Louis Battlehawks (134 OVR)"
+    },
+    "UFL_2026": {
+      "title": "🇺🇸 UFL — 2026",
+      "body": "`UFL_ORL_2026` — Orlando Storm (136 OVR)\n`UFL_STL_2026` — St. Louis Battlehawks (132 OVR)\n`UFL_LOU_2026` — Louisville Kings (136 OVR) 🏆\n`UFL_DCD_2026` — DC Defenders (132 OVR)\n`UFL_DAL_2026` — Dallas Renegades (120 OVR)\n`UFL_BIR_2026` — Birmingham Stallions (120 OVR)\n`UFL_HOU_2026` — Houston Gamblers (118 OVR)\n`UFL_COL_2026` — Columbus Aviators (116 OVR)"
+    },
+    "UFL_2027": {
+      "title": "🇺🇸 UFL — 2027 announced lineup",
+      "body": "**Upcoming season — no played results**\n\n`UFL_CST_2027` — Colorado Stampede (2027 projection)\n`UFL_COL_2026` — Columbus Aviators (2026 baseline)\n`UFL_DCD_2026` — DC Defenders (2026 baseline)\n`UFL_DAL_2026` — Dallas Renegades (2026 baseline)\n`UFL_LOU_2026` — Louisville Kings (2026 baseline)\n`UFL_ORL_2026` — Orlando Storm (2026 baseline)\n`UFL_RIB_2027` — Rhode Island Breakers (2027 projection)\n`UFL_STL_2026` — St. Louis Battlehawks (2026 baseline)"
+    },
+    "UFL_SEASONS": {
+      "title": "🇺🇸 UFL — Seasons",
+      "body": "`!leagues UFL 2024` — 8 teams\n`!leagues UFL 2025` — 8 teams\n`!leagues UFL 2026` — 8 teams\n\n`!leagues UFL 2027` — announced lineup (projected)"
     }
   }
 }

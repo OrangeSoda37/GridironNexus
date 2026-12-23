@@ -1,21 +1,26 @@
 {
   "schema": 1,
   "league": "UFL",
-  "season": 2026,
+  "season": "2024–2026",
   "rating_status": "provisional_gameplay_estimates_not_official_statistics",
-  "season_note": "Most recent season under each former UFL identity; see individual team season",
+  "season_note": "Historical UFL identities and individual seasons 2024–2026; continuing 2026 entries are in the current roster catalog.",
   "teams": [
     {
       "id": "UFL_ARL",
       "code": "ARL",
       "name": "Arlington Renegades",
       "aliases": [
-        "Arlington_Renegades"
+        "Arlington_Renegades",
+        "Arlington Renegades",
+        "Arlington Renegades 2025",
+        "UFL Arlington Renegades 2025",
+        "UFL_ARL",
+        "UFL_ARL_2025"
       ],
       "league": "UFL",
       "country": "USA",
       "season": 2025,
-      "conference": "",
+      "conference": "XFL",
       "division": "",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d2/ArlingtonRenegadesLogo.png",
       "logo_source": "https://commons.wikimedia.org/wiki/File:ArlingtonRenegadesLogo.png",
@@ -33,14 +38,29 @@
       "playable": true,
       "rating_status": "provisional_gameplay_estimates_not_official_statistics",
       "first_season": 2024,
-      "last_season": 2025
+      "last_season": 2025,
+      "record": {
+        "wins": 5,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 229,
+        "points_against": 168
+      },
+      "champion": false,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2025",
+      "overall": 121
     },
     {
       "id": "UFL_BIR",
       "code": "BIR",
       "name": "Birmingham Stallions",
       "aliases": [
-        "Birmingham_Stallions"
+        "Birmingham_Stallions",
+        "Birmingham Stallions",
+        "Birmingham Stallions 2026",
+        "UFL Birmingham Stallions 2026",
+        "UFL_BIR",
+        "UFL_BIR_2026"
       ],
       "league": "UFL",
       "country": "USA",
@@ -62,7 +82,17 @@
       "status": "defunct",
       "rating_status": "provisional_gameplay_estimates_not_official_statistics",
       "first_season": 2024,
-      "last_season": 2026
+      "last_season": 2026,
+      "record": {
+        "wins": 4,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 190,
+        "points_against": 229
+      },
+      "champion": false,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2026",
+      "overall": 120
     },
     {
       "id": "UFL_HOU",
@@ -70,7 +100,12 @@
       "name": "Houston Gamblers",
       "aliases": [
         "Houston_Gamblers",
-        "Gamblers"
+        "Gamblers",
+        "Houston Gamblers",
+        "Houston Gamblers 2026",
+        "UFL Houston Gamblers 2026",
+        "UFL_HOU",
+        "UFL_HOU_2026"
       ],
       "league": "UFL",
       "country": "USA",
@@ -92,7 +127,17 @@
       "status": "defunct",
       "rating_status": "provisional_gameplay_estimates_not_official_statistics",
       "first_season": 2026,
-      "last_season": 2026
+      "last_season": 2026,
+      "record": {
+        "wins": 4,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 189,
+        "points_against": 236
+      },
+      "champion": false,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2026",
+      "overall": 118
     },
     {
       "id": "UFL_HRN",
@@ -100,12 +145,17 @@
       "name": "Houston Roughnecks",
       "aliases": [
         "Houston_Roughnecks",
-        "Roughnecks"
+        "Roughnecks",
+        "Houston Roughnecks",
+        "Houston Roughnecks 2025",
+        "UFL Houston Roughnecks 2025",
+        "UFL_HRN",
+        "UFL_HRN_2025"
       ],
       "league": "UFL",
       "country": "USA",
       "season": 2025,
-      "conference": "",
+      "conference": "USFL",
       "division": "",
       "logo": "https://underarmour.scene7.com/is/image/Underarmour/LOGO_Houston_RoughnecksLP_1_1?hei=500&qlt=85&wid=500",
       "logo_source": "https://www.underarmour.com/en-us/t/ufl-fan-gear/",
@@ -123,7 +173,17 @@
       "playable": true,
       "rating_status": "provisional_gameplay_estimates_not_official_statistics",
       "first_season": 2024,
-      "last_season": 2025
+      "last_season": 2025,
+      "record": {
+        "wins": 5,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 183,
+        "points_against": 201
+      },
+      "champion": false,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2025",
+      "overall": 119
     },
     {
       "id": "UFL_MEM",
@@ -131,12 +191,17 @@
       "name": "Memphis Showboats",
       "aliases": [
         "Memphis_Showboats",
-        "Showboats"
+        "Showboats",
+        "Memphis Showboats",
+        "Memphis Showboats 2025",
+        "UFL Memphis Showboats 2025",
+        "UFL_MEM",
+        "UFL_MEM_2025"
       ],
       "league": "UFL",
       "country": "USA",
       "season": 2025,
-      "conference": "",
+      "conference": "USFL",
       "division": "",
       "logo": "https://b.fssta.com/uploads/application/ufl/team-logos/Showboats.png",
       "logo_source": "https://www.foxsports.com/ufl/memphis-showboats-team",
@@ -155,7 +220,17 @@
       "rating_status": "provisional_gameplay_estimates_not_official_statistics",
       "first_season": 2024,
       "last_season": 2025,
-      "disposition": "market discontinued"
+      "disposition": "market discontinued",
+      "record": {
+        "wins": 2,
+        "losses": 8,
+        "ties": 0,
+        "points_for": 148,
+        "points_against": 246
+      },
+      "champion": false,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2025",
+      "overall": 110
     },
     {
       "id": "UFL_MCH",
@@ -163,12 +238,17 @@
       "name": "Michigan Panthers",
       "aliases": [
         "Michigan_Panthers",
-        "Panthers"
+        "Panthers",
+        "Michigan Panthers",
+        "Michigan Panthers 2025",
+        "UFL Michigan Panthers 2025",
+        "UFL_MCH",
+        "UFL_MCH_2025"
       ],
       "league": "UFL",
       "country": "USA",
       "season": 2025,
-      "conference": "",
+      "conference": "USFL",
       "division": "",
       "logo": "https://www.theufl.com/imgproxy/e2mNNidhxe6DwzNyGbxIefduI7tOhC2EONEFTpZjyDc/rs%3Afit%3A3000%3A0%3A0/g%3Ace/q%3A90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3VmbGVhZ3VlLXByb2QvMjAyNS8wMS8yNy80YzU3YTA5Yy1mNTczLTRlZjUtOGQ2Yy01OWZjMTZhMzMzOWMucG5n.png",
       "logo_source": "https://www.theufl.com/teams/michigan/ej-perry/stats",
@@ -187,7 +267,17 @@
       "rating_status": "provisional_gameplay_estimates_not_official_statistics",
       "first_season": 2024,
       "last_season": 2025,
-      "disposition": "market discontinued"
+      "disposition": "market discontinued",
+      "record": {
+        "wins": 6,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 245,
+        "points_against": 198
+      },
+      "champion": false,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2025",
+      "overall": 132
     },
     {
       "id": "UFL_SAB",
@@ -195,12 +285,17 @@
       "name": "San Antonio Brahmas",
       "aliases": [
         "San_Antonio_Brahmas",
-        "Brahmas"
+        "Brahmas",
+        "San Antonio Brahmas",
+        "San Antonio Brahmas 2025",
+        "UFL San Antonio Brahmas 2025",
+        "UFL_SAB",
+        "UFL_SAB_2025"
       ],
       "league": "UFL",
       "country": "USA",
       "season": 2025,
-      "conference": "",
+      "conference": "XFL",
       "division": "",
       "logo": "https://b.fssta.com/uploads/application/ufl/team-logos/Brahmas.png",
       "logo_source": "https://www.foxsports.com/ufl/san-antonio-brahmas-team",
@@ -219,7 +314,533 @@
       "rating_status": "provisional_gameplay_estimates_not_official_statistics",
       "first_season": 2024,
       "last_season": 2025,
-      "disposition": "market discontinued"
+      "disposition": "market discontinued",
+      "record": {
+        "wins": 1,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 136,
+        "points_against": 274
+      },
+      "champion": false,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2025",
+      "overall": 108
+    },
+    {
+      "id": "UFL_BIR",
+      "code": "BIR",
+      "name": "Birmingham Stallions",
+      "aliases": [
+        "Birmingham_Stallions",
+        "Birmingham Stallions",
+        "Birmingham Stallions 2024",
+        "UFL Birmingham Stallions 2024",
+        "UFL_BIR",
+        "UFL_BIR_2024"
+      ],
+      "league": "UFL",
+      "country": "USA",
+      "season": 2024,
+      "conference": "USFL",
+      "division": "",
+      "logo": "https://b.fssta.com/uploads/application/usfl/team-logos/Stallions.png",
+      "emoji_name": "ufl_bir_2024",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 135,
+        "rushing_offense": 146,
+        "passing_defense": 140,
+        "rushing_defense": 143,
+        "special_teams": 128,
+        "discipline": 129
+      },
+      "playable": true,
+      "status": "historical",
+      "rating_status": "estimated",
+      "rating_version": "UFL_2024_2026_V1",
+      "rating_basis": "Regular-season scoring per game and win rate, shrunk toward the existing UFL balance scale; six unit ratings are gameplay estimates, not measured splits.",
+      "record": {
+        "wins": 9,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 265,
+        "points_against": 180
+      },
+      "champion": true,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2024",
+      "rating_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2024",
+      "overall": 137
+    },
+    {
+      "id": "UFL_MCH",
+      "code": "MCH",
+      "name": "Michigan Panthers",
+      "aliases": [
+        "Michigan_Panthers",
+        "Panthers",
+        "Michigan Panthers",
+        "Michigan Panthers 2024",
+        "UFL Michigan Panthers 2024",
+        "UFL_MCH",
+        "UFL_MCH_2024"
+      ],
+      "league": "UFL",
+      "country": "USA",
+      "season": 2024,
+      "conference": "USFL",
+      "division": "",
+      "logo": "https://www.theufl.com/imgproxy/e2mNNidhxe6DwzNyGbxIefduI7tOhC2EONEFTpZjyDc/rs%3Afit%3A3000%3A0%3A0/g%3Ace/q%3A90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3VmbGVhZ3VlLXByb2QvMjAyNS8wMS8yNy80YzU3YTA5Yy1mNTczLTRlZjUtOGQ2Yy01OWZjMTZhMzMzOWMucG5n.png",
+      "logo_source": "https://www.theufl.com/teams/michigan/ej-perry/stats",
+      "emoji_name": "ufl_mch_2024",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 127,
+        "rushing_offense": 138,
+        "passing_defense": 133,
+        "rushing_defense": 138,
+        "special_teams": 121,
+        "discipline": 124
+      },
+      "status": "historical",
+      "playable": true,
+      "rating_status": "estimated",
+      "rating_version": "UFL_2024_2026_V1",
+      "rating_basis": "Regular-season scoring per game and win rate, shrunk toward the existing UFL balance scale; six unit ratings are gameplay estimates, not measured splits.",
+      "record": {
+        "wins": 7,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 228,
+        "points_against": 189
+      },
+      "champion": false,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2024",
+      "rating_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2024",
+      "overall": 130
+    },
+    {
+      "id": "UFL_MEM",
+      "code": "MEM",
+      "name": "Memphis Showboats",
+      "aliases": [
+        "Memphis_Showboats",
+        "Showboats",
+        "Memphis Showboats",
+        "Memphis Showboats 2024",
+        "UFL Memphis Showboats 2024",
+        "UFL_MEM",
+        "UFL_MEM_2024"
+      ],
+      "league": "UFL",
+      "country": "USA",
+      "season": 2024,
+      "conference": "USFL",
+      "division": "",
+      "logo": "https://b.fssta.com/uploads/application/ufl/team-logos/Showboats.png",
+      "logo_source": "https://www.foxsports.com/ufl/memphis-showboats-team",
+      "emoji_name": "ufl_mem_2024",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 109,
+        "rushing_offense": 117,
+        "passing_defense": 109,
+        "rushing_defense": 111,
+        "special_teams": 114,
+        "discipline": 115
+      },
+      "status": "historical",
+      "playable": true,
+      "rating_status": "estimated",
+      "rating_version": "UFL_2024_2026_V1",
+      "rating_basis": "Regular-season scoring per game and win rate, shrunk toward the existing UFL balance scale; six unit ratings are gameplay estimates, not measured splits.",
+      "record": {
+        "wins": 2,
+        "losses": 8,
+        "ties": 0,
+        "points_for": 188,
+        "points_against": 290
+      },
+      "champion": false,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2024",
+      "rating_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2024",
+      "overall": 112
+    },
+    {
+      "id": "UFL_HRN",
+      "code": "HRN",
+      "name": "Houston Roughnecks",
+      "aliases": [
+        "Houston_Roughnecks",
+        "Roughnecks",
+        "Houston Roughnecks",
+        "Houston Roughnecks 2024",
+        "UFL Houston Roughnecks 2024",
+        "UFL_HRN",
+        "UFL_HRN_2024"
+      ],
+      "league": "UFL",
+      "country": "USA",
+      "season": 2024,
+      "conference": "USFL",
+      "division": "",
+      "logo": "https://underarmour.scene7.com/is/image/Underarmour/LOGO_Houston_RoughnecksLP_1_1?hei=500&qlt=85&wid=500",
+      "logo_source": "https://www.underarmour.com/en-us/t/ufl-fan-gear/",
+      "emoji_name": "ufl_hrn_2024",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 104,
+        "rushing_offense": 110,
+        "passing_defense": 111,
+        "rushing_defense": 116,
+        "special_teams": 111,
+        "discipline": 113
+      },
+      "status": "historical",
+      "playable": true,
+      "rating_status": "estimated",
+      "rating_version": "UFL_2024_2026_V1",
+      "rating_basis": "Regular-season scoring per game and win rate, shrunk toward the existing UFL balance scale; six unit ratings are gameplay estimates, not measured splits.",
+      "record": {
+        "wins": 1,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 158,
+        "points_against": 233
+      },
+      "champion": false,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2024",
+      "rating_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2024",
+      "overall": 111
+    },
+    {
+      "id": "UFL_STL",
+      "code": "STL",
+      "name": "St. Louis Battlehawks",
+      "aliases": [
+        "St._Louis_Battlehawks",
+        "St Louis Battlehawks",
+        "St_Louis_Battlehawks",
+        "Battlehawks",
+        "St. Louis Battlehawks",
+        "St. Louis Battlehawks 2024",
+        "UFL St. Louis Battlehawks 2024",
+        "UFL_STL",
+        "UFL_STL_2024"
+      ],
+      "league": "UFL",
+      "country": "USA",
+      "season": 2024,
+      "conference": "XFL",
+      "division": "",
+      "logo": "https://www.theufl.com/imgproxy/3Wz6GWjmTX8KXpfmlkyJboAKZMeE_Ovabbr3pZD1-J4/rs%3Afit%3A3000%3A0%3A0/g%3Ace/q%3A90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3VmbGVhZ3VlLXByb2QvMjAyNS8wMS8yMS80ZjY1MjBjZi1lNGM5LTQ0MWQtOTlmMC03MGJlMTViMTExMmMucG5n.png",
+      "emoji_name": "ufl_stl_2024",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 129,
+        "rushing_offense": 138,
+        "passing_defense": 133,
+        "rushing_defense": 136,
+        "special_teams": 123,
+        "discipline": 126
+      },
+      "playable": true,
+      "status": "historical",
+      "rating_status": "estimated",
+      "rating_version": "UFL_2024_2026_V1",
+      "rating_basis": "Regular-season scoring per game and win rate, shrunk toward the existing UFL balance scale; six unit ratings are gameplay estimates, not measured splits.",
+      "record": {
+        "wins": 7,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 260,
+        "points_against": 202
+      },
+      "champion": false,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2024",
+      "rating_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2024",
+      "overall": 131
+    },
+    {
+      "id": "UFL_SAB",
+      "code": "SAB",
+      "name": "San Antonio Brahmas",
+      "aliases": [
+        "San_Antonio_Brahmas",
+        "Brahmas",
+        "San Antonio Brahmas",
+        "San Antonio Brahmas 2024",
+        "UFL San Antonio Brahmas 2024",
+        "UFL_SAB",
+        "UFL_SAB_2024"
+      ],
+      "league": "UFL",
+      "country": "USA",
+      "season": 2024,
+      "conference": "XFL",
+      "division": "",
+      "logo": "https://b.fssta.com/uploads/application/ufl/team-logos/Brahmas.png",
+      "logo_source": "https://www.foxsports.com/ufl/san-antonio-brahmas-team",
+      "emoji_name": "ufl_sab_2024",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 122,
+        "rushing_offense": 134,
+        "passing_defense": 136,
+        "rushing_defense": 141,
+        "special_teams": 124,
+        "discipline": 125
+      },
+      "status": "historical",
+      "playable": true,
+      "rating_status": "estimated",
+      "rating_version": "UFL_2024_2026_V1",
+      "rating_basis": "Regular-season scoring per game and win rate, shrunk toward the existing UFL balance scale; six unit ratings are gameplay estimates, not measured splits.",
+      "record": {
+        "wins": 7,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 192,
+        "points_against": 153
+      },
+      "champion": false,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2024",
+      "rating_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2024",
+      "overall": 130
+    },
+    {
+      "id": "UFL_DCD",
+      "code": "DCD",
+      "name": "DC Defenders",
+      "aliases": [
+        "DC_Defenders",
+        "DC",
+        "D.C. Defenders",
+        "D.C._Defenders",
+        "DC Defenders",
+        "DC Defenders 2024",
+        "UFL DC Defenders 2024",
+        "UFL_DCD",
+        "UFL_DCD_2024"
+      ],
+      "league": "UFL",
+      "country": "USA",
+      "season": 2024,
+      "conference": "XFL",
+      "division": "",
+      "logo": "https://www.theufl.com/imgproxy/tvo4D9nsY8CsczSsHCjaKgxRZ9P2jYaQtUeUMxaoCVI/rs%3Afit%3A3000%3A0%3A0/g%3Ace/q%3A90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3VmbGVhZ3VlLXByb2QvMjAyNS8wMS8yMS81MDQ3ZDM1Yi05Yzg2LTQ3MDMtYjEwMC0wZTExNDRkNGIwMmEucG5n.png",
+      "emoji_name": "ufl_dcd_2024",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 121,
+        "rushing_offense": 125,
+        "passing_defense": 117,
+        "rushing_defense": 121,
+        "special_teams": 116,
+        "discipline": 118
+      },
+      "playable": true,
+      "status": "historical",
+      "rating_status": "estimated",
+      "rating_version": "UFL_2024_2026_V1",
+      "rating_basis": "Regular-season scoring per game and win rate, shrunk toward the existing UFL balance scale; six unit ratings are gameplay estimates, not measured splits.",
+      "record": {
+        "wins": 4,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 209,
+        "points_against": 251
+      },
+      "champion": false,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2024",
+      "rating_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2024",
+      "overall": 120
+    },
+    {
+      "id": "UFL_ARL",
+      "code": "ARL",
+      "name": "Arlington Renegades",
+      "aliases": [
+        "Arlington_Renegades",
+        "Arlington Renegades",
+        "Arlington Renegades 2024",
+        "UFL Arlington Renegades 2024",
+        "UFL_ARL",
+        "UFL_ARL_2024"
+      ],
+      "league": "UFL",
+      "country": "USA",
+      "season": 2024,
+      "conference": "XFL",
+      "division": "",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d2/ArlingtonRenegadesLogo.png",
+      "logo_source": "https://commons.wikimedia.org/wiki/File:ArlingtonRenegadesLogo.png",
+      "emoji_name": "ufl_arl_2024",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 120,
+        "rushing_offense": 127,
+        "passing_defense": 115,
+        "rushing_defense": 118,
+        "special_teams": 115,
+        "discipline": 117
+      },
+      "status": "historical",
+      "playable": true,
+      "rating_status": "estimated",
+      "rating_version": "UFL_2024_2026_V1",
+      "rating_basis": "Regular-season scoring per game and win rate, shrunk toward the existing UFL balance scale; six unit ratings are gameplay estimates, not measured splits.",
+      "record": {
+        "wins": 3,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 247,
+        "points_against": 249
+      },
+      "champion": false,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2024",
+      "rating_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2024",
+      "overall": 119
+    },
+    {
+      "id": "UFL_BIR",
+      "code": "BIR",
+      "name": "Birmingham Stallions",
+      "aliases": [
+        "Birmingham_Stallions",
+        "Birmingham Stallions",
+        "Birmingham Stallions 2025",
+        "UFL Birmingham Stallions 2025",
+        "UFL_BIR",
+        "UFL_BIR_2025"
+      ],
+      "league": "UFL",
+      "country": "USA",
+      "season": 2025,
+      "conference": "USFL",
+      "division": "",
+      "logo": "https://b.fssta.com/uploads/application/usfl/team-logos/Stallions.png",
+      "emoji_name": "ufl_bir_2025",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 128,
+        "rushing_offense": 139,
+        "passing_defense": 135,
+        "rushing_defense": 138,
+        "special_teams": 124,
+        "discipline": 125
+      },
+      "playable": true,
+      "status": "historical",
+      "rating_status": "estimated",
+      "rating_version": "UFL_2024_2026_V1",
+      "rating_basis": "Regular-season scoring per game and win rate, shrunk toward the existing UFL balance scale; six unit ratings are gameplay estimates, not measured splits.",
+      "record": {
+        "wins": 7,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 244,
+        "points_against": 167
+      },
+      "champion": false,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2025",
+      "rating_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2025",
+      "overall": 132
+    },
+    {
+      "id": "UFL_DCD",
+      "code": "DCD",
+      "name": "DC Defenders",
+      "aliases": [
+        "DC_Defenders",
+        "DC",
+        "D.C. Defenders",
+        "D.C._Defenders",
+        "DC Defenders",
+        "DC Defenders 2025",
+        "UFL DC Defenders 2025",
+        "UFL_DCD",
+        "UFL_DCD_2025"
+      ],
+      "league": "UFL",
+      "country": "USA",
+      "season": 2025,
+      "conference": "XFL",
+      "division": "",
+      "logo": "https://www.theufl.com/imgproxy/tvo4D9nsY8CsczSsHCjaKgxRZ9P2jYaQtUeUMxaoCVI/rs%3Afit%3A3000%3A0%3A0/g%3Ace/q%3A90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3VmbGVhZ3VlLXByb2QvMjAyNS8wMS8yMS81MDQ3ZDM1Yi05Yzg2LTQ3MDMtYjEwMC0wZTExNDRkNGIwMmEucG5n.png",
+      "emoji_name": "ufl_dcd_2025",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 129,
+        "rushing_offense": 135,
+        "passing_defense": 124,
+        "rushing_defense": 128,
+        "special_teams": 120,
+        "discipline": 122
+      },
+      "playable": true,
+      "status": "historical",
+      "rating_status": "estimated",
+      "rating_version": "UFL_2024_2026_V1",
+      "rating_basis": "Regular-season scoring per game and win rate, shrunk toward the existing UFL balance scale; six unit ratings are gameplay estimates, not measured splits.",
+      "record": {
+        "wins": 6,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 225,
+        "points_against": 224
+      },
+      "champion": true,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2025",
+      "rating_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2025",
+      "overall": 126
+    },
+    {
+      "id": "UFL_STL",
+      "code": "STL",
+      "name": "St. Louis Battlehawks",
+      "aliases": [
+        "St._Louis_Battlehawks",
+        "St Louis Battlehawks",
+        "St_Louis_Battlehawks",
+        "Battlehawks",
+        "St. Louis Battlehawks",
+        "St. Louis Battlehawks 2025",
+        "UFL St. Louis Battlehawks 2025",
+        "UFL_STL",
+        "UFL_STL_2025"
+      ],
+      "league": "UFL",
+      "country": "USA",
+      "season": 2025,
+      "conference": "XFL",
+      "division": "",
+      "logo": "https://www.theufl.com/imgproxy/3Wz6GWjmTX8KXpfmlkyJboAKZMeE_Ovabbr3pZD1-J4/rs%3Afit%3A3000%3A0%3A0/g%3Ace/q%3A90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3VmbGVhZ3VlLXByb2QvMjAyNS8wMS8yMS80ZjY1MjBjZi1lNGM5LTQ0MWQtOTlmMC03MGJlMTViMTExMmMucG5n.png",
+      "emoji_name": "ufl_stl_2025",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 130,
+        "rushing_offense": 140,
+        "passing_defense": 139,
+        "rushing_defense": 142,
+        "special_teams": 125,
+        "discipline": 127
+      },
+      "playable": true,
+      "status": "historical",
+      "rating_status": "estimated",
+      "rating_version": "UFL_2024_2026_V1",
+      "rating_basis": "Regular-season scoring per game and win rate, shrunk toward the existing UFL balance scale; six unit ratings are gameplay estimates, not measured splits.",
+      "record": {
+        "wins": 8,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 231,
+        "points_against": 163
+      },
+      "champion": false,
+      "record_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2025",
+      "rating_source": "https://www.statscrew.com/football/standings/l-UFL2/y-2025",
+      "overall": 134
     }
   ]
 }
