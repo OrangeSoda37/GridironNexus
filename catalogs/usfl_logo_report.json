@@ -1,105 +1,8 @@
 {
   "source_credit": "SportsLogos.Net, StatsCrew, Sports Logo History",
   "target_seasons": 60,
-  "matched_seasons": 44,
-  "missing": [
-    {
-      "id": "USFL2_NJG_2022",
-      "name": "New Jersey Generals",
-      "error": "No team logo image",
-      "retained": false
-    },
-    {
-      "id": "USFL2_PHI_2022",
-      "name": "Philadelphia Stars",
-      "error": "No team logo image",
-      "retained": false
-    },
-    {
-      "id": "USFL2_MCH_2022",
-      "name": "Michigan Panthers",
-      "error": "No team logo image",
-      "retained": false
-    },
-    {
-      "id": "USFL2_PIT_2022",
-      "name": "Pittsburgh Maulers",
-      "error": "No team logo image",
-      "retained": false
-    },
-    {
-      "id": "USFL2_BIR_2022",
-      "name": "Birmingham Stallions",
-      "error": "No team logo image",
-      "retained": false
-    },
-    {
-      "id": "USFL2_NOB_2022",
-      "name": "New Orleans Breakers",
-      "error": "No team logo image",
-      "retained": false
-    },
-    {
-      "id": "USFL2_TBB_2022",
-      "name": "Tampa Bay Bandits",
-      "error": "No team logo image",
-      "retained": false
-    },
-    {
-      "id": "USFL2_HOU_2022",
-      "name": "Houston Gamblers",
-      "error": "No team logo image",
-      "retained": false
-    },
-    {
-      "id": "USFL2_PIT_2023",
-      "name": "Pittsburgh Maulers",
-      "error": "2023 black/gold logo not retrieved",
-      "retained": false
-    },
-    {
-      "id": "USFL2_MCH_2023",
-      "name": "Michigan Panthers",
-      "error": "No team logo image",
-      "retained": false
-    },
-    {
-      "id": "USFL2_PHI_2023",
-      "name": "Philadelphia Stars",
-      "error": "No team logo image",
-      "retained": false
-    },
-    {
-      "id": "USFL2_NJG_2023",
-      "name": "New Jersey Generals",
-      "error": "No team logo image",
-      "retained": false
-    },
-    {
-      "id": "USFL2_BIR_2023",
-      "name": "Birmingham Stallions",
-      "error": "No team logo image",
-      "retained": false
-    },
-    {
-      "id": "USFL2_NOB_2023",
-      "name": "New Orleans Breakers",
-      "error": "No team logo image",
-      "retained": false
-    },
-    {
-      "id": "USFL2_HOU_2023",
-      "name": "Houston Gamblers",
-      "error": "No team logo image",
-      "retained": false
-    },
-    {
-      "id": "USFL2_MEM_2023",
-      "name": "Memphis Showboats",
-      "error": "No team logo image",
-      "retained": false
-    }
-  ],
+  "matched_seasons": 60,
+  "missing": [],
   "logos": [
     {
       "id": "USFL_PHI_1983",
@@ -364,6 +267,114 @@
       "source": "https://www.sportslogos.net/logos/view/5738/Los-Angeles-Express-Logo/1983/Primary-Logo",
       "image_source": "https://content.sportslogos.net/logos/22/1262/full/5738.gif",
       "file": "assets/logos/usfl/usfl_lax_1985.png"
+    },
+    {
+      "id": "USFL2_NJG_2022",
+      "source": "user_supplied_image",
+      "image_source": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/usfl/usfl2_njg_repair.png",
+      "file": "assets/logos/usfl/usfl2_njg_repair.png",
+      "validation": "embedded_png"
+    },
+    {
+      "id": "USFL2_PHI_2022",
+      "source": "user_supplied_image",
+      "image_source": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/usfl/usfl2_phi_repair.png",
+      "file": "assets/logos/usfl/usfl2_phi_repair.png",
+      "validation": "embedded_png"
+    },
+    {
+      "id": "USFL2_MCH_2022",
+      "source": "reused_UFL_MCH_2024",
+      "image_source": "https://www.theufl.com/imgproxy/e2mNNidhxe6DwzNyGbxIefduI7tOhC2EONEFTpZjyDc/rs%3Afit%3A3000%3A0%3A0/g%3Ace/q%3A90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3VmbGVhZ3VlLXByb2QvMjAyNS8wMS8yNy80YzU3YTA5Yy1mNTczLTRlZjUtOGQ2Yy01OWZjMTZhMzMzOWMucG5n.png",
+      "validation": "existing_catalog_reference"
+    },
+    {
+      "id": "USFL2_PIT_2022",
+      "source": "user_supplied_image",
+      "image_source": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/usfl/usfl2_pit_2022_repair.png",
+      "file": "assets/logos/usfl/usfl2_pit_2022_repair.png",
+      "validation": "embedded_png"
+    },
+    {
+      "id": "USFL2_BIR_2022",
+      "source": "reused_UFL_BIR_2024",
+      "image_source": "https://b.fssta.com/uploads/application/usfl/team-logos/Stallions.png",
+      "validation": "existing_catalog_reference"
+    },
+    {
+      "id": "USFL2_NOB_2022",
+      "source": "user_supplied_image",
+      "image_source": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/usfl/usfl2_nob_repair.png",
+      "file": "assets/logos/usfl/usfl2_nob_repair.png",
+      "validation": "embedded_png"
+    },
+    {
+      "id": "USFL2_TBB_2022",
+      "source": "user_supplied_image",
+      "image_source": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/usfl/usfl2_tbb_repair.png",
+      "file": "assets/logos/usfl/usfl2_tbb_repair.png",
+      "validation": "embedded_png"
+    },
+    {
+      "id": "USFL2_HOU_2022",
+      "source": "reused_USFL_HOU_1984",
+      "image_source": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/usfl/usfl_hou_1984.png",
+      "validation": "existing_catalog_reference",
+      "file": "assets/logos/usfl/usfl_hou_1984.png"
+    },
+    {
+      "id": "USFL2_PIT_2023",
+      "source": "user_supplied_image",
+      "image_source": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/usfl/usfl2_pit_2023_repair.png",
+      "file": "assets/logos/usfl/usfl2_pit_2023_repair.png",
+      "validation": "embedded_png"
+    },
+    {
+      "id": "USFL2_MCH_2023",
+      "source": "reused_UFL_MCH_2024",
+      "image_source": "https://www.theufl.com/imgproxy/e2mNNidhxe6DwzNyGbxIefduI7tOhC2EONEFTpZjyDc/rs%3Afit%3A3000%3A0%3A0/g%3Ace/q%3A90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3VmbGVhZ3VlLXByb2QvMjAyNS8wMS8yNy80YzU3YTA5Yy1mNTczLTRlZjUtOGQ2Yy01OWZjMTZhMzMzOWMucG5n.png",
+      "validation": "existing_catalog_reference"
+    },
+    {
+      "id": "USFL2_PHI_2023",
+      "source": "user_supplied_image",
+      "image_source": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/usfl/usfl2_phi_repair.png",
+      "file": "assets/logos/usfl/usfl2_phi_repair.png",
+      "validation": "embedded_png"
+    },
+    {
+      "id": "USFL2_NJG_2023",
+      "source": "user_supplied_image",
+      "image_source": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/usfl/usfl2_njg_repair.png",
+      "file": "assets/logos/usfl/usfl2_njg_repair.png",
+      "validation": "embedded_png"
+    },
+    {
+      "id": "USFL2_BIR_2023",
+      "source": "reused_UFL_BIR_2024",
+      "image_source": "https://b.fssta.com/uploads/application/usfl/team-logos/Stallions.png",
+      "validation": "existing_catalog_reference"
+    },
+    {
+      "id": "USFL2_NOB_2023",
+      "source": "user_supplied_image",
+      "image_source": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/usfl/usfl2_nob_repair.png",
+      "file": "assets/logos/usfl/usfl2_nob_repair.png",
+      "validation": "embedded_png"
+    },
+    {
+      "id": "USFL2_HOU_2023",
+      "source": "reused_USFL_HOU_1984",
+      "image_source": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/usfl/usfl_hou_1984.png",
+      "validation": "existing_catalog_reference",
+      "file": "assets/logos/usfl/usfl_hou_1984.png"
+    },
+    {
+      "id": "USFL2_MEM_2023",
+      "source": "reused_UFL_MEM_2024",
+      "image_source": "https://b.fssta.com/uploads/application/ufl/team-logos/Showboats.png",
+      "validation": "existing_catalog_reference"
     }
-  ]
+  ],
+  "repair_note": "Six supplied PNG assets and four existing team logo references. External UFL URLs reused without network revalidation."
 }
