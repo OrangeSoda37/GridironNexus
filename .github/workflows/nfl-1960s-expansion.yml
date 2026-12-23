@@ -1,0 +1,114 @@
+name: NFL 1960s season expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install historical seasons
+        run: |
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+          C='teams/historical/nfl_historical.json'
+          I='catalogs/team_index.json'
+          B='catalogs/browse.json'
+          def read(p): return json.loads(Path(p).read_text())
+          cat,idx,browse=map(read,(C,I,B))
+          modern=read('teams/north_america/nfl.json')['teams']
+          teams=cat['teams']
+          key=lambda t:f"{t['id']}_{t['season']}"
+          positions={key(t):i for i,t in enumerate(teams)}
+          assert len(positions)==len(teams), 'Duplicate historical team-season keys'
+          # Code, wins, losses, ties, points for, points against (standings tables).
+          raw={
+          1960:'PHI 10 2 0 321 246; CLE 8 3 1 362 217; NYG 6 4 2 271 261; SLC 6 5 1 288 230; PIT 5 6 1 240 275; WASR 1 9 2 178 309; GNB 8 4 0 332 209; DET 7 5 0 239 212; SFO 7 5 0 208 205; BALC 6 6 0 288 234; CHI 5 6 1 194 299; LAR 4 7 1 265 297; DAL 0 11 1 177 369',
+          1961:'NYG 10 3 1 368 220; PHI 10 4 0 361 297; CLE 8 5 1 319 270; SLC 7 7 0 279 267; PIT 6 8 0 295 287; DAL 4 9 1 236 380; WASR 1 12 1 174 392; GNB 11 3 0 391 223; DET 8 5 1 270 258; CHI 8 6 0 326 302; BALC 8 6 0 302 307; SFO 7 6 1 346 272; LAR 4 10 0 263 333; MIN 3 11 0 285 407',
+          1962:'NYG 12 2 0 398 283; PIT 9 5 0 312 363; CLE 7 6 1 291 257; WASR 5 7 2 305 376; DAL 5 8 1 398 402; SLC 4 9 1 287 361; PHI 3 10 1 282 356; GNB 13 1 0 415 148; DET 11 3 0 315 177; CHI 9 5 0 321 287; BALC 7 7 0 293 288; SFO 6 8 0 282 331; MIN 2 11 1 254 410; LAR 1 12 1 220 334',
+          1963:'NYG 11 3 0 448 280; CLE 10 4 0 343 262; SLC 9 5 0 341 283; PIT 7 4 3 321 295; DAL 4 10 0 305 378; WASR 3 11 0 279 398; PHI 2 10 2 242 381; CHI 11 1 2 301 144; GNB 11 2 1 369 206; BALC 8 6 0 316 285; DET 5 8 1 326 265; MIN 5 8 1 309 390; LAR 5 9 0 210 350; SFO 2 12 0 198 391',
+          1964:'CLE 10 3 1 415 293; SLC 9 3 2 357 331; PHI 6 8 0 312 313; WASR 6 8 0 307 305; DAL 5 8 1 250 289; PIT 5 9 0 253 315; NYG 2 10 2 241 399; BALC 12 2 0 428 225; GNB 8 5 1 342 245; MIN 8 5 1 355 296; DET 7 5 2 280 260; LAR 5 7 2 283 339; CHI 5 9 0 260 379; SFO 4 10 0 236 330',
+          1965:'CLE 11 3 0 363 325; DAL 7 7 0 325 280; NYG 7 7 0 270 338; WASR 6 8 0 257 301; PHI 5 9 0 363 359; SLC 5 9 0 296 309; PIT 2 12 0 202 397; GNB 10 3 1 316 224; BALC 10 3 1 389 284; CHI 9 5 0 409 275; SFO 7 6 1 421 402; MIN 7 7 0 383 403; DET 6 7 1 257 295; LAR 4 10 0 269 328',
+          1966:'DAL 10 3 1 445 239; CLE 9 5 0 403 259; PHI 9 5 0 326 340; SLC 8 5 1 264 265; WASR 7 7 0 351 355; PIT 5 8 1 316 347; ATL 3 11 0 204 437; NYG 1 12 1 263 501; GNB 12 2 0 335 163; BALC 9 5 0 314 226; LAR 8 6 0 289 212; SFO 6 6 2 320 325; CHI 5 7 2 234 272; DET 4 9 1 206 317; MIN 4 9 1 292 304',
+          1967:'DAL 9 5 0 342 268; PHI 6 7 1 351 409; WASR 5 6 3 347 353; NOS 3 11 0 233 379; CLE 9 5 0 334 297; NYG 7 7 0 369 379; SLC 6 7 1 333 356; PIT 4 9 1 281 320; LAR 11 1 2 398 196; BALC 11 1 2 394 198; SFO 7 7 0 273 337; ATL 1 12 1 175 422; GNB 9 4 1 332 209; CHI 7 6 1 239 218; DET 5 7 2 260 259; MIN 3 8 3 233 294',
+          1968:'DAL 12 2 0 431 186; NYG 7 7 0 294 325; WASR 5 9 0 249 358; PHI 2 12 0 202 351; CLE 10 4 0 394 273; SLC 9 4 1 325 289; NOS 4 9 1 246 327; PIT 2 11 1 244 397; BALC 13 1 0 402 144; LAR 10 3 1 312 200; SFO 7 6 1 303 310; ATL 2 12 0 170 389; MIN 8 6 0 282 242; CHI 7 7 0 250 333; GNB 6 7 1 281 227; DET 4 8 2 207 241',
+          1969:'DAL 11 2 1 369 223; WASR 7 5 2 307 319; NOS 5 9 0 311 393; PHI 4 9 1 279 377; CLE 10 3 1 351 300; NYG 6 8 0 264 298; SLC 4 9 1 314 389; PIT 1 13 0 218 404; LAR 11 3 0 320 243; BALC 8 5 1 279 268; ATL 6 8 0 276 268; SFO 4 8 2 277 319; MIN 12 2 0 379 133; DET 9 4 1 259 188; GNB 8 6 0 269 221; CHI 1 13 0 210 339',
+          }
+          expected={1960: 13, 1961: 14, 1962: 14, 1963: 14, 1964: 14, 1965: 14, 1966: 15, 1967: 16, 1968: 16, 1969: 16}
+          champs={1960: 'PHI', 1961: 'GNB', 1962: 'GNB', 1963: 'CHI', 1964: 'CLE', 1965: 'GNB', 1966: 'GNB', 1967: 'GNB', 1968: 'BALC', 1969: 'MIN'}
+          names={'CLE': 'Cleveland Browns', 'NYG': 'New York Giants', 'PIT': 'Pittsburgh Steelers', 'PHI': 'Philadelphia Eagles', 'SLC': 'St. Louis Cardinals', 'WASR': 'Washington Redskins', 'LAR': 'Los Angeles Rams', 'CHI': 'Chicago Bears', 'DET': 'Detroit Lions', 'SFO': 'San Francisco 49ers', 'GNB': 'Green Bay Packers', 'BALC': 'Baltimore Colts', 'DAL': 'Dallas Cowboys', 'MIN': 'Minnesota Vikings', 'ATL': 'Atlanta Falcons', 'NOS': 'New Orleans Saints'}
+          # Use closest historical image for the same code/name, or the modern same-city identity.
+          all_templates=[t for t in teams+modern if t['league']=='NFL']
+          generic='https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png'
+          def template(code,y):
+              options=[t for t in all_templates if t['code']==code and t['name']==names[code]]
+              if options: return min(options,key=lambda t:abs(t['season']-y))
+              return dict(id='NFL_'+code,code=code,name=names[code],league='NFL',country='USA',logo=generic,logo_source='Neutral NFL placeholder; no new logo required',emoji_id=None)
+          def clamp(v,lo=10,hi=200): return max(lo,min(hi,round(v)))
+          affected=set()
+          for y,block in raw.items():
+              rows=[(p[0],*map(int,p[1:])) for p in (s.split() for s in block.split(';'))]
+              assert len(rows)==expected[y] and len({r[0] for r in rows})==expected[y]
+              avg=sum(r[4] for r in rows)/sum(sum(r[1:4]) for r in rows)
+              for j,(code,w,l,t,pf,pa) in enumerate(rows):
+                  k=f'NFL_{code}_{y}'
+                  name=names[code]
+                  base=template(code,y)
+                  g=w+l+t
+                  pct=(w+0.5*t+2)/(g+4)
+                  off=(pf+4*avg)/(g+4)
+                  allowed=(pa+4*avg)/(g+4)
+                  # Same scoring-rate framework, with a modest era adjustment.
+                  o=125+32*(pct-.5)+20*(off/max(avg,1)-1)
+                  d=124+32*(pct-.5)+20*(1-allowed/max(avg,1))
+                  s=113+30*(pct-.5)
+                  pass_factor=1.02+.004*(y-1960)
+                  stats=dict(passing_offense=clamp(o*pass_factor,40,180),rushing_offense=clamp(o*1.10,60,180),passing_defense=clamp(d*1.02,50,180),rushing_defense=clamp(d*1.08,60,180),special_teams=clamp(s,65,140),discipline=clamp(s+3,65,145))
+                  pos=positions.get(k)
+                  x=dict(teams[pos] if pos is not None else base)
+                  conference='Eastern' if j<(6 if y==1960 else 7 if y<=1965 else 8) else 'Western'
+                  division=('Capitol','Century','Coastal','Central')[j//4] if y>=1967 else '' 
+                  x.update(id='NFL_'+code,code=code,name=name,league='NFL',country='USA',season=y,conference=conference,division=division,emoji_name=f'nfl_{code.lower()}_{y}',stats=stats,overall=round(sum(stats.values())/6),playable=True,status='historical',rating_status='estimated',rating_version='NFL_1960S_V1',rating_basis='Season record and scoring rates, era-adjusted simulation estimates; no measured unit splits.',rating_source=f'https://en.wikipedia.org/wiki/{y}_NFL_season',record=dict(wins=w,losses=l,ties=t,points_for=pf,points_against=pa),champion=code==champs[y])
+                  x['aliases']=list(dict.fromkeys(x.get('aliases',[]) if pos is not None else []))
+                  x['aliases']=list(dict.fromkeys(x['aliases']+[name,name.replace(' ','_'),f'{name} {y}',code,x['id'],k]))
+                  if pos is None:
+                      pos=len(teams);positions[k]=pos;teams.append(x);x['emoji_id']=None
+                  else: teams[pos]=x
+                  idx['teams'][k]=dict(id=x['id'],season=y,name=name,league='NFL',code=code,file=C,position=pos)
+                  affected.add(k)
+                  for a in x['aliases']:
+                      for alias in {a.lower(),a.lower().replace(' ','_')}:
+                          e=idx['lookup'].setdefault(alias,dict(keys=[]))
+                          if k not in e['keys']: e['keys'].append(k)
+          for alias,e in idx['lookup'].items():
+              if affected.intersection(e['keys']):
+                  e['keys']=list(dict.fromkeys(e['keys']))
+                  e['count']=len(e['keys'])
+                  e['choices']='\n'.join(f"{idx['teams'][k]['name']} ({idx['teams'][k]['league']}, {idx['teams'][k]['season']}) — `!stats {k}`" for k in e['keys'])
+          for y,n in expected.items():
+              a=[x for x in teams if x['league']=='NFL' and x['season']==y]
+              assert len(a)==n,(y,len(a),n)
+              assert sum(x.get('champion',False) for x in a)==1
+              for x in a: assert idx['teams'][key(x)]['position']==positions[key(x)]
+              p=f'NFL_{y}'
+              browse['aliases'][f'nfl {y}']=p
+              browse['aliases'][f'nfl_{y}']=p
+              browse['pages'][p]={'title':f'🇺🇸 NFL Historical — {y}','body':'\n'.join(f"`{key(x)}` — {x['name']}" for x in sorted(a,key=lambda x:x['name']))}
+          hist=browse['pages']['NFL_HIST']
+          years=set(map(int,re.findall(r'!leagues NFL (\d{4})',hist['body'])))|set(expected)
+          hist['body']='\n'.join(f'`!leagues NFL {y}`' for y in sorted(years))
+          assert len(affected)==146
+          for p,d in [(C,cat),(I,idx),(B,browse)]: Path(p).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          print('Validated 146 NFL team-seasons from 1960–1969.')
+          PY
+      - name: Commit season expansion
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/historical/nfl_historical.json catalogs/team_index.json catalogs/browse.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Expand NFL historical seasons 1960–1969"
+            git push
+          fi
