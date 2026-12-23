@@ -1,0 +1,224 @@
+name: USFL complete historical expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: usfl-expansion
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install readers
+        run: python -m pip install requests beautifulsoup4 pillow
+      - name: Install USFL seasons and logos
+        run: |
+          python - <<'PYTHON'
+          import copy, io, json, re, time, hashlib, os
+          from collections import defaultdict
+          from pathlib import Path
+          from urllib.parse import urljoin, urlparse
+          import requests
+          from bs4 import BeautifulSoup
+          from PIL import Image
+
+          def primary_links(soup,url):
+              # Limit selection to the actual Primary Logos History section, not alternate,
+              # anniversary, helmet or franchise timeline links.
+              heads=[h for h in soup.find_all(['h2','h3','h4','h5']) if 'primary logos history' in h.get_text(' ',strip=True).lower()]
+              if not heads: return []
+              head=heads[0]; level=int(head.name[1]); found=[]
+              for tag in head.next_elements:
+                  if getattr(tag,'name',None) in {'h1','h2','h3','h4','h5'} and int(tag.name[1])<=level: break
+                  if getattr(tag,'name',None)!='a' or not tag.get('href'): continue
+                  link=urljoin(url,tag['href']); p=urlparse(link)
+                  if p.hostname not in {'sportslogos.net','www.sportslogos.net'}: continue
+                  if '/logos/view/' in p.path and re.search(r'/Primary[-_]Logo/?$',p.path,re.I):
+                      found.append(link.split('?')[0].rstrip('/'))
+              return list(dict.fromkeys(found))
+
+          def detail(soup,url):
+              pat=r'Primary\s+Logo\s*\(\s*(\d{4})(?:\s*[-–—]\s*(\d{4}|Pres(?:ent)?\.?))?\s*\)'
+              match=None
+              for h in soup.find_all(['h1','h2','h3','h4','h5']):
+                  match=re.search(pat,h.get_text(' ',strip=True),re.I)
+                  if match: break
+              if not match: raise ValueError('No dated primary logo heading')
+              start=int(match[1]); end=int(match[2]) if match[2] and match[2].isdigit() else 9999 if match[2] else start
+              if not (1800<=start<=2026 and start<=end): raise ValueError('Invalid date range')
+              images=[]
+              for a in soup.find_all('a',href=True):
+                  u=urljoin(url,a['href']); p=urlparse(u)
+                  if p.hostname=='content.sportslogos.net' and '/logos/' in p.path and '/full/' in p.path: images.append(u)
+              if not images:
+                  for im in soup.find_all('img'):
+                      if 'primary logo' not in im.get('alt','').lower(): continue
+                      for attr in ['data-src','src']:
+                          if not im.get(attr): continue
+                          u=urljoin(url,im[attr]); p=urlparse(u)
+                          if p.hostname=='content.sportslogos.net' and '/logos/' in p.path and '/full/' in p.path: images.append(u)
+              images=list(dict.fromkeys(images))
+              if not images: raise ValueError('No full-size primary image URL')
+              return start,end,images[0]
+
+          def choose(variants,year):
+              matches=[v for v in variants if v['start']<=year<=v['end']]
+              if not matches: return None
+              # The later starting design takes precedence in an overlapping season.
+              return sorted(matches,key=lambda v:(-v['start'],v['end'],v['source']))[0]
+
+          class Client:
+              def __init__(self):
+                  self.s=requests.Session(); self.s.headers['User-Agent']='GridironNexus historical logo reference project'
+              def fetch(self,url):
+                  # One request at a time, with spacing; do not bypass access restrictions.
+                  time.sleep(.75)
+                  r=self.s.get(url,timeout=(10,30)); r.raise_for_status()
+                  if len(r.content)>12*1024*1024: raise ValueError('Response too large')
+                  return r.content
+              def soup(self,url): return BeautifulSoup(self.fetch(url),'html.parser')
+
+
+
+          RAW='1983|Atlantic|PHI 15 3 0 379 204;BOS 11 7 0 399 334;NJG 6 12 0 314 437;WAS 4 14 0 297 442\n1983|Central|MCH 12 6 0 451 337;CHI 12 6 0 456 271;TBB 11 7 0 363 378;BIR 9 9 0 343 326\n1983|Pacific|OAK 9 9 0 319 317;LAX 8 10 0 296 370;DEN 7 11 0 284 304;ARW 4 14 0 261 442\n1984|Atlantic|PHI 16 2 0 479 225;NJG 14 4 0 430 312;PIT 3 15 0 259 379;WAS 3 15 0 270 492\n1984|South|BIR 14 4 0 539 316;TBB 14 4 0 498 347;NOB 8 10 0 348 395;MEM 7 11 0 320 455;JAX 6 12 0 327 455\n1984|Pacific|LAX 10 8 0 338 373;ARW 10 8 0 502 284;DEN 9 9 0 356 413;OAK 7 11 0 242 348\n1984|West|HOU 13 5 0 618 400;MCH 10 8 0 400 382;SAG 7 11 0 309 325;OKO 6 12 0 251 459;CHI 5 13 0 340 466\n1985|Eastern|BIR 13 5 0 436 299;NJG 11 7 0 418 378;MEM 11 7 0 429 337;BAL 10 7 1 368 260;TBB 10 8 0 405 422;JAX 9 9 0 407 402;ORL 5 13 0 308 481\n1985|Western|OAK 13 4 1 473 359;DEN 11 7 0 433 389;HOU 10 8 0 544 388;ARO 8 10 0 376 405;POR 6 12 0 275 422;SAG 5 13 0 296 436;LAX 3 15 0 266 456\n2022|North|NJG 9 1 0 232 182;PHI 6 4 0 262 243;MCH 2 8 0 211 236;PIT 1 9 0 147 243\n2022|South|BIR 9 1 0 234 169;NOB 6 4 0 196 164;TBB 4 6 0 162 195;HOU 3 7 0 196 208\n2023|North|PIT 4 6 0 177 178;MCH 4 6 0 171 215;PHI 4 6 0 220 258;NJG 3 7 0 187 212\n2023|South|BIR 8 2 0 287 196;NOB 7 3 0 237 184;HOU 5 5 0 223 236;MEM 5 5 0 190 213\n'
+          NAMES=dict(ARW='Arizona Wranglers',ARO='Arizona Outlaws',BAL='Baltimore Stars',BIR='Birmingham Stallions',BOS='Boston Breakers',CHI='Chicago Blitz',DEN='Denver Gold',HOU='Houston Gamblers',JAX='Jacksonville Bulls',LAX='Los Angeles Express',MEM='Memphis Showboats',MCH='Michigan Panthers',NJG='New Jersey Generals',NOB='New Orleans Breakers',OAK='Oakland Invaders',OKO='Oklahoma Outlaws',ORL='Orlando Renegades',PHI='Philadelphia Stars',PIT='Pittsburgh Maulers',POR='Portland Breakers',SAG='San Antonio Gunslingers',TBB='Tampa Bay Bandits',WAS='Washington Federals')
+          CHAMPS={1983:'MCH',1984:'PHI',1985:'BAL',2022:'BIR',2023:'BIR'}
+          C='teams/north_america/usfl.json'; I='catalogs/team_index.json'; B='catalogs/browse.json'; L='catalogs/leagues.json'; CO='catalogs/countries.json'; CB='catalogs/country_browse.json'; ASSET='assets/logos/usfl'; REPORT='catalogs/usfl_logo_report.json'
+          ROOT='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          DIRECTORY='https://www.sportslogos.net/teams/list_by_league/22/United-States-Football-League-Logos/USFL-Logos/'
+          def key(t):return f"{t['id']}_{t['season']}"
+          def read(p):return json.loads(Path(p).read_text(encoding='utf-8'))
+          def write(p,obj):
+              p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def slug(s):return re.sub(r'[^a-z0-9]+','-',s.lower()).strip('-')
+          def data_rows():
+              groups=defaultdict(list)
+              for line in RAW.strip().splitlines():
+                  y,div,block=line.split('|');groups[int(y)].extend((div,r[0],*map(int,r[1:])) for r in (x.split() for x in block.split(';')))
+              result=[]
+              for y,rows in groups.items():
+                  games=18 if y<2000 else 10
+                  assert len(rows)=={1983:12,1984:18,1985:14,2022:8,2023:8}[y]
+                  assert len({r[1] for r in rows})==len(rows)
+                  assert all(w+l+t==games for _,_,w,l,t,pf,pa in rows)
+                  assert sum(r[2] for r in rows)==sum(r[3] for r in rows) and sum(r[4] for r in rows)%2==0 and sum(r[5] for r in rows)==sum(r[6] for r in rows),y
+                  avg=sum(r[5] for r in rows)/(len(rows)*games)
+                  for div,code,w,l,t,pf,pa in rows:
+                      name=NAMES[code]; era='original' if y<2000 else 'revived';id=('USFL_' if era=='original' else 'USFL2_')+code;k=f'{id}_{y}'
+                      base=134 if y<2000 else 124;prior=4;pct=(w+t*.5+prior/2)/(games+prior);off=(pf+prior*avg)/(games+prior);allowed=(pa+prior*avg)/(games+prior)
+                      o=base+40*(pct-.5)+31*(off/avg-1);d=base+40*(pct-.5)+31*(1-allowed/avg);s=base-5+26*(pct-.5)
+                      clamp=lambda n:max(75,min(165 if y<2000 else 150,round(n)))
+                      stats=dict(passing_offense=clamp(o*1.02),rushing_offense=clamp(o),passing_defense=clamp(d),rushing_defense=clamp(d*1.01),special_teams=clamp(s),discipline=clamp(s+2))
+                      aliases=[name,name.replace(' ','_'),f'{name} {y}',id,k,f'USFL {name} {y}',f'USFL {era} {name}']
+                      conf= ('Eastern' if div in {'Atlantic','South'} else 'Western') if y==1984 else div if y==1985 else ''
+                      source=f'https://www.statscrew.com/football/standings/l-{ "USFL" if y<2000 else "USFL2"}/y-{y}'
+                      result.append(dict(id=id,code=code,name=name,league='USFL',era=era,country='USA',season=y,conference=conf,division=div,aliases=aliases,stats=stats,overall=round(sum(stats.values())/6),emoji_name=f'usfl_{code.lower()}_{y}',emoji_id=None,status='historical',playable=True,default_ruleset='SPRING' if y>=2000 else 'AMERICAN',rating_status='estimated',rating_version='USFL_V1',rating_basis='Regular-season points per game and win rate; era-adjusted provisional gameplay estimates, not measured unit splits.',rating_source=source,record=dict(wins=w,losses=l,ties=t,points_for=pf,points_against=pa),champion=code==CHAMPS[y]))
+              assert len(result)==60 and len({key(t) for t in result})==60 and len({t['id'] for t in result})==32
+              return result
+
+          def retrieve_logos(teams,client):
+              assets=Path(ASSET);assets.mkdir(parents=True,exist_ok=True);manifest=[];missing=[];pages={}
+              try:
+                  for a in client.soup(DIRECTORY).find_all('a',href=True):
+                      u=urljoin(DIRECTORY,a['href']);p=urlparse(u);m=re.search(r'/logos/list_by_team/\d+/([^/?#]+)',p.path,re.I)
+                      if m and p.hostname in {'sportslogos.net','www.sportslogos.net'}:pages[re.sub(r'-logos?$','',m[1].lower())]=u.split('?')[0]
+              except Exception as e:print('Original logo directory unavailable:',e)
+              def save(t,img,source):
+                  path=assets/f'{t["id"].lower()}_{t["season"]}.png'
+                  with Image.open(io.BytesIO(client.fetch(img))) as im:
+                      im.load();assert min(im.size)>=32;im=im.convert('RGBA');im.thumbnail((512,512));im.save(path,'PNG',optimize=True)
+                  t.update(logo=ROOT+path.as_posix(),logo_source=source)
+                  manifest.append(dict(id=key(t),source=source,image_source=img,file=path.as_posix()))
+              cached={}
+              for t in teams:
+                  y=t['season'];name=t['name'];code=t['code'];k=key(t)
+                  try:
+                      if y<2000:
+                          page=pages[slug(name)]
+                          if page not in cached:
+                              variants=[]
+                              for link in primary_links(client.soup(page),page):
+                                  a,b,img=detail(client.soup(link),link);variants.append(dict(start=a,end=b,source=link,image=img))
+                              cached[page]=variants
+                          v=choose(cached[page],y);assert v,'No dated primary mark';save(t,v['image'],v['source'])
+                      elif code=='PIT' and y==2023:
+                          # StatsCrew uses the 2022 purple mark in both years. Use the 2023-specific archive mark instead.
+                          page='https://sportslogohistory.com/pittsburgh-maulers-logos/'
+                          soup=client.soup(page);images=[]
+                          for im in soup.find_all('img'):
+                              for attr in ('data-src','src','data-lazy-src'):
+                                  u=urljoin(page,im.get(attr,''));p=urlparse(u)
+                                  if p.hostname in {'sportslogohistory.com','www.sportslogohistory.com'} and re.search(r'pittsburgh[_-]maulers[_-]2023',p.path,re.I) and not re.search(r'alternate|wordmark',p.path,re.I):images.append(u)
+                          assert images,'2023 black/gold logo not retrieved';save(t,images[0],page)
+                      else:
+                          page=f'https://www.statscrew.com/football/logos/l-USFL2/y-{y}'
+                          if page not in cached:cached[page]=client.soup(page)
+                          links=[urljoin(page,a['href']) for a in cached[page].find_all('a',href=True) if '/football/logos/t-' in a['href'] and (name.lower() in a.get_text(' ',strip=True).lower() or any(name.lower() in im.get('alt','').lower() for im in a.find_all('img')))]
+                          assert links,'No matching season logo page';page=links[0];soup=client.soup(page)
+                          images=[urljoin(page,a['href']) for a in soup.find_all('a',href=True) if '/graphics/teams_full/' in a['href']]
+                          assert images,'No team logo image';save(t,images[0],page)
+                  except Exception as e:
+                      # Do not substitute an unrelated or wrong-era mark. Retain a previously installed verified image if available.
+                      old=read(C)['teams'] if Path(C).exists() else []
+                      prior=next((x for x in old if key(x)==k and x.get('logo')),None)
+                      if prior:t.update(logo=prior['logo'],logo_source=prior.get('logo_source','existing'))
+                      else:t.update(logo='',logo_source='pending_historical_logo')
+                      missing.append(dict(id=k,name=name,error=str(e),retained=bool(prior)))
+                  print(k, 'logo assigned' if t['logo'] else 'logo pending',flush=True)
+              write(REPORT,dict(source_credit='SportsLogos.Net, StatsCrew, Sports Logo History',target_seasons=len(teams),matched_seasons=len(manifest),missing=missing,logos=manifest))
+              (assets/'README.md').write_text('# USFL historical team logos\n\nSources: SportsLogos.Net, StatsCrew, SportsLogoHistory.com. Historical reference only; trademarks belong to their owners. See catalogs/usfl_logo_report.json for dates and source URLs.\n',encoding='utf-8')
+
+          def install(teams):
+              idx,br,leagues,countries,cb=map(read,(I,B,L,CO,CB));existing={k:v for k,v in idx['teams'].items() if v['league']!='USFL'}
+              assert not set(map(key,teams)) & existing.keys()
+              for k in list(idx['teams']):
+                  if idx['teams'][k]['league']=='USFL':del idx['teams'][k]
+              for p,t in enumerate(teams):
+                  k=key(t);idx['teams'][k]=dict(file=C,position=p,id=t['id'],season=t['season'],name=t['name'],league='USFL',code=t['code'])
+                  for alias in t['aliases']:
+                      for a in {alias.lower(),alias.lower().replace(' ','_')}:
+                          e=idx['lookup'].setdefault(a,{'keys':[]});e.setdefault('keys',[])
+                          if k not in e['keys']:e['keys'].append(k)
+              assert len(idx['teams'])==len(existing)+60 and all(idx['teams'][k]==v for k,v in existing.items())
+              def page(p,title,body,aliases):
+                  br['pages'][p]=dict(title=title,body=body)
+                  for a in aliases:br['aliases'][a]=p
+              for y in CHAMPS:
+                  rows=[t for t in teams if t['season']==y];divs=list(dict.fromkeys(t['division'] for t in rows))
+                  body='\n\n'.join('**'+div+'**\n'+'\n'.join(f'`{key(t)}` — {t["name"]} ({t["overall"]} OVR)'+(' 🏆' if t['champion'] else '') for t in rows if t['division']==div) for div in divs)
+                  page(f'USFL_{y}',f'USFL — {y}',body,[f'usfl {y}',f'usfl_{y}',f'united states football league {y}']+([f'usfl2 {y}',f'usfl2_{y}'] if y>=2000 else []))
+              page('USFL','🇺🇸 United States Football League','**1983–1985, 2022–2023 — 60 team-seasons**\n\n'+'\n'.join(f'`!leagues USFL {y}`' for y in CHAMPS)+'\n\n`!leagues USFL original` — original teams\n`!leagues USFL revived` — revived teams\n\n1986 was not played. UFL is separate.',['usfl','united states football league','usfl seasons','usfl_seasons'])
+              for era in ('original','revived'):
+                  latest={t['id']:t for t in teams if t['era']==era}
+                  page('USFL_'+era.upper(),'USFL — '+era.title()+' identities','\n'.join(f'`{key(t)}` — {t["name"]}' for t in sorted(latest.values(),key=lambda t:t['name']))+'\n\nLatest played season per named identity.',[f'usfl {era}',f'usfl_{era}']+(['usfl2'] if era=='revived' else []))
+              leagues['leagues']=[x for x in leagues['leagues'] if x['id']!='USFL']+[dict(id='USFL',name='United States Football League',aliases=['USFL','USFL2'],category='spring',gender='men',type='outdoor',file=C)]
+              usa=next(x for x in countries['countries'] if x['id']=='USA')
+              if 'USFL' not in usa['leagues']:usa['leagues'].append('USFL')
+              msg='`USFL` — United States Football League (1983–1985, 2022–2023)';old=cb['pages']['USA']['body']
+              old=re.sub(r'(?m)^`USFL` —[^\n]*$',msg,old) if '`USFL` —' in old else old+'\n\n'+msg
+              cb['pages']['USA']['body']=re.sub(r'(\*\*Total Registered Leagues: )\d+(\*\*)',lambda m:m[1]+str(len(usa['leagues']))+m[2],old)
+              write(C,dict(schema=1,league='USFL',season='1983–1985, 2022–2023',rating_status='estimated',teams=teams))
+              for p,obj in ((I,idx),(B,br),(L,leagues),(CO,countries),(CB,cb)):write(p,obj)
+              print('Installed 60 USFL team-seasons; all non-USFL team index entries unchanged.')
+          if __name__=='__main__':
+              teams=data_rows();retrieve_logos(teams,Client());install(teams)
+          PYTHON
+      - name: Update Smart Team Search
+        run: python3 scripts/normalize_team_search.py
+      - name: Commit USFL expansion
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/north_america/usfl.json catalogs/team_index.json catalogs/browse.json catalogs/leagues.json catalogs/countries.json catalogs/country_browse.json catalogs/usfl_logo_report.json assets/logos/usfl
+          if ! git diff --cached --quiet; then
+            git commit -m "Add all played USFL seasons 1983-1985 and 2022-2023"
+            git push
+          fi
