@@ -1,0 +1,213 @@
+name: NFL retro primary logo expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: nfl-retro-primary-logos
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install image and HTML readers
+        run: python -m pip install requests beautifulsoup4 pillow
+      - name: Retrieve and assign dated primary logos
+        run: |
+          python - <<'PYTHON'
+          import copy, io, json, re, time, hashlib, os
+          from collections import defaultdict
+          from pathlib import Path
+          from urllib.parse import urljoin, urlparse
+          import requests
+          from bs4 import BeautifulSoup
+          from PIL import Image
+
+          BASE='https://www.sportslogos.net'
+          DIRS={
+          'NFL':BASE+'/teams/list_by_league/7/National-Football-League-Logos/NFL-Logos/',
+          'AFL':BASE+'/teams/list_by_league/99/American-Football-League-Logos/AFL-Logos/',
+          'AAFC':BASE+'/teams/list_by_league/237/All-America-Football-Conference-Logos/AAFC-Logos/'}
+          # Explicit franchise continuity, not a city-name match. 1950 Colts, 1952 Texans,
+          # AAFC Buffalo and the wartime combined teams are intentionally excluded.
+          CURRENT={'ARI','ATL','BAL','BUF','CAR','CHI','CIN','CLE','DAL','DEN','DET','GNB','HOU','IND','JAX','KCC','LAC','LAR','LVR','MIA','MIN','NEP','NOS','NYG','NYJ','PHI','PIT','SEA','SFO','TBB','TEN','WAS'}
+          OLD={'DST':'CHI','CST':'CHI','SLC':'ARI','PHXC':'ARI','POR':'DET','BOB':'WAS','BOR':'WAS','WASR':'WAS','WFT':'WAS','PIR':'PIT','CLR':'LAR','SLR':'LAR','BALC':'IND','BOP':'NEP','HOUO':'TEN','SDC':'LAC','LARAI':'LVR','OAK':'LVR'}
+          AFL={'BOP':'NEP','BUF':'BUF','DAT':'KCC','DEN':'DEN','HOU':'TEN','LAC':'LAC','NYT':'NYJ','OAK':'LVR','SDC':'LAC','KCC':'KCC','NYJ':'NYJ','MIA':'MIA','CIN':'CIN'}
+          AAFC={'CBR':'CLE','SFF':'SFO'}
+
+          def franchise(t):
+              league=t['league']; code=t['id'].split('_',1)[-1]
+              if league=='NFL': return code if code in CURRENT else OLD.get(code)
+              if league=='AFL': return AFL.get(code)
+              if league=='AAFC': return AAFC.get(code)
+              return None
+
+          def slug(s): return re.sub(r'[^a-z0-9]+','-',s.lower()).strip('-')
+          def team_slug(url):
+              m=re.search(r'/logos/list_by_team/\d+/([^/?#]+)',url,re.I)
+              return re.sub(r'-logos?$', '', m.group(1).lower()) if m else None
+
+          def directories(soup, url):
+              links=defaultdict(set)
+              for a in soup.find_all('a',href=True):
+                  target=urljoin(url,a['href']); key=team_slug(target)
+                  if key and urlparse(target).hostname in {'sportslogos.net','www.sportslogos.net'}:
+                      links[key].add(target.split('?')[0].rstrip('/')+'/')
+              return links
+
+          def primary_links(soup,url):
+              # Limit selection to the actual Primary Logos History section, not alternate,
+              # anniversary, helmet or franchise timeline links.
+              heads=[h for h in soup.find_all(['h2','h3','h4','h5']) if 'primary logos history' in h.get_text(' ',strip=True).lower()]
+              if not heads: return []
+              head=heads[0]; level=int(head.name[1]); found=[]
+              for tag in head.next_elements:
+                  if getattr(tag,'name',None) in {'h1','h2','h3','h4','h5'} and int(tag.name[1])<=level: break
+                  if getattr(tag,'name',None)!='a' or not tag.get('href'): continue
+                  link=urljoin(url,tag['href']); p=urlparse(link)
+                  if p.hostname not in {'sportslogos.net','www.sportslogos.net'}: continue
+                  if '/logos/view/' in p.path and re.search(r'/Primary[-_]Logo/?$',p.path,re.I):
+                      found.append(link.split('?')[0].rstrip('/'))
+              return list(dict.fromkeys(found))
+
+          def detail(soup,url):
+              pat=r'Primary\s+Logo\s*\(\s*(\d{4})(?:\s*[-–—]\s*(\d{4}|Pres(?:ent)?\.?))?\s*\)'
+              match=None
+              for h in soup.find_all(['h1','h2','h3','h4','h5']):
+                  match=re.search(pat,h.get_text(' ',strip=True),re.I)
+                  if match: break
+              if not match: raise ValueError('No dated primary logo heading')
+              start=int(match[1]); end=int(match[2]) if match[2] and match[2].isdigit() else 9999 if match[2] else start
+              if not (1900<=start<=2026 and start<=end): raise ValueError('Invalid date range')
+              images=[]
+              for a in soup.find_all('a',href=True):
+                  u=urljoin(url,a['href']); p=urlparse(u)
+                  if p.hostname=='content.sportslogos.net' and '/logos/' in p.path and '/full/' in p.path: images.append(u)
+              if not images:
+                  for im in soup.find_all('img'):
+                      if 'primary logo' not in im.get('alt','').lower(): continue
+                      for attr in ['data-src','src']:
+                          if not im.get(attr): continue
+                          u=urljoin(url,im[attr]); p=urlparse(u)
+                          if p.hostname=='content.sportslogos.net' and '/logos/' in p.path and '/full/' in p.path: images.append(u)
+              images=list(dict.fromkeys(images))
+              if not images: raise ValueError('No full-size primary image URL')
+              return start,end,images[0]
+
+          def choose(variants,year):
+              matches=[v for v in variants if v['start']<=year<=v['end']]
+              if not matches: return None
+              # The later starting design takes precedence in an overlapping season.
+              return sorted(matches,key=lambda v:(-v['start'],v['end'],v['source']))[0]
+
+          class Client:
+              def __init__(self):
+                  self.s=requests.Session(); self.s.headers['User-Agent']='GridironNexus historical logo reference project'
+              def fetch(self,url):
+                  # One request at a time, with spacing; do not bypass access restrictions.
+                  time.sleep(.75)
+                  r=self.s.get(url,timeout=(10,30)); r.raise_for_status()
+                  if len(r.content)>12*1024*1024: raise ValueError('Response too large')
+                  return r.content
+              def soup(self,url): return BeautifulSoup(self.fetch(url),'html.parser')
+
+
+          def main():
+              p=Path('teams/historical/nfl_historical.json')
+              data=json.loads(p.read_text()); before=copy.deepcopy(data)
+              current=json.loads(Path('teams/north_america/nfl.json').read_text())['teams']
+              assert {t['id'].split('_',1)[-1] for t in current}==CURRENT
+              index=Path('catalogs/team_index.json'); index_hash=hashlib.sha256(index.read_bytes()).hexdigest()
+              client=Client(); dirs={}; errors=[]; missing=[]; variants_by_identity={}; manifest=[]
+              for league,url in DIRS.items():
+                  try: dirs[league]=directories(client.soup(url),url)
+                  except Exception as e: errors.append({'source':url,'error':str(e)}); dirs[league]={}
+              assert len(dirs['NFL'])>=32, 'NFL source directory unavailable or page structure changed; no edits made'
+              # Only work on existing season entries, including current franchises' original AFL/AAFC teams.
+              targets=defaultdict(list)
+              for t in data['teams']:
+                  f=franchise(t)
+                  if f: targets[(t['league'],t['name'],f)].append(t)
+              assert {k[2] for k in targets}==CURRENT, 'Some current franchises are missing'
+              assets=Path('assets/logos/nfl_retro_primary'); assets.mkdir(parents=True,exist_ok=True)
+              root='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+              cache={}; updated=0; matched=0
+              for (league,name,f), entries in sorted(targets.items()):
+                  print(f'Checking {league}: {name} ({f})',flush=True)
+                  key=slug(name)
+                  if name=='Titans of New York': key='new-york-titans'
+                  pages=sorted(dirs[league].get(key,()))
+                  # Only use the exact identity's page. Unlisted predecessor years stay unchanged.
+                  candidates=[]
+                  for page in pages:
+                      try:
+                          links=primary_links(client.soup(page),page)
+                          if not links: raise ValueError('No primary logo links found')
+                      except Exception as e: errors.append({'source':page,'error':str(e)}); continue
+                      for link in links:
+                          try:
+                              if link not in cache:
+                                  a,b,img=detail(client.soup(link),link)
+                                  cache[link]=(a,b,img)
+                              a,b,img=cache[link]
+                              # Keep all documented primary variants of the selected identity, even
+                              # when a pre-merger identity has only one existing team-season.
+                              token=hashlib.sha256(link.encode()).hexdigest()[:10]
+                              out=assets/f'{f.lower()}_{league.lower()}_{key}_{a}_{token}.png'
+                              if not out.exists():
+                                  content=client.fetch(img)
+                                  with Image.open(io.BytesIO(content)) as im:
+                                      im.load()
+                                      if im.width<32 or im.height<32: raise ValueError('Logo image too small')
+                                      im=im.convert('RGBA'); im.thumbnail((512,512)); im.save(out,'PNG',optimize=True)
+                              else:
+                                  with Image.open(out) as im: im.verify()
+                              v={'franchise':f,'league':league,'name':name,'start':a,'end':b,'source':link,'image_source':img,'file':out.as_posix()}
+                              candidates.append(v); manifest.append(v)
+                          except Exception as e: errors.append({'source':link,'error':str(e)})
+                  candidates=list({v['source']:v for v in candidates}.values())
+                  variants_by_identity[(league,name,f)]=candidates
+                  for t in entries:
+                      y=int(t['season']); v=choose(candidates,y)
+                      if not v:
+                          missing.append({'id':t['id'],'name':name,'league':league,'season':y,'reason':'No verified dated primary logo retrieved; original retained'})
+                          continue
+                      matched+=1
+                      logo=root+v['file']
+                      if t.get('logo')!=logo: updated+=1
+                      t['logo']=logo; t['logo_source']=v['source']
+              assert matched>0, 'No season-specific images retrieved; no catalog edits made'
+              # Prove that only the two logo fields have changed, and only for allowed teams.
+              assert len(data['teams'])==len(before['teams'])
+              for old,new in zip(before['teams'],data['teams']):
+                  if not franchise(old): assert old==new
+                  assert {k:v for k,v in old.items() if k not in ('logo','logo_source')}=={k:v for k,v in new.items() if k not in ('logo','logo_source')}
+              assert hashlib.sha256(index.read_bytes()).hexdigest()==index_hash
+              manifest=list({v['file']:v for v in manifest}.values())
+              report={'source_credit':'Chris Creamer’s SportsLogos.Net — https://www.sportslogos.net','scope':'Current 32 NFL franchises; documented primary marks; existing seasons only; no defunct-only teams or joint wartime identities modified','target_seasons':sum(map(len,targets.values())),'matched_seasons':matched,'updated_seasons':updated,'archived_primary_images':len(manifest),'missing_seasons':missing,'retrieval_errors':errors,'logos':sorted(manifest,key=lambda v:(v['franchise'],v['league'],v['name'],v['start']))}
+              Path('catalogs/nfl_retro_logo_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+              (assets/'README.md').write_text('# NFL historical primary logos\n\nCredit: [Chris Creamer’s SportsLogos.Net](https://www.sportslogos.net). Historical reference only. Team marks belong to their respective owners; no affiliation or commercial license is implied. See [image usage guidance](https://www.sportslogos.net/image-usage/) and [the source and coverage report](../../../catalogs/nfl_retro_logo_report.json).\n')
+              p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+              summary=f"## NFL retro logo import\n\n- Current franchises in scope: 32\n- Target historical seasons: {report['target_seasons']}\n- Verified dated matches: {matched}\n- Updated: {updated}\n- Archived primary logos: {len(manifest)}\n- Unmatched seasons (original kept): {len(missing)}\n- Retrieval errors: {len(errors)}\n\nSee `catalogs/nfl_retro_logo_report.json` for all gaps and source links.\n"
+              print(summary)
+              if os.getenv('GITHUB_STEP_SUMMARY'):
+                  with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write(summary)
+
+          if __name__=='__main__': main()
+          PYTHON
+      - name: Commit verified logo updates and source report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teams/historical/nfl_historical.json catalogs/nfl_retro_logo_report.json assets/logos/nfl_retro_primary
+          if ! git diff --cached --quiet; then
+            git commit -m "Assign documented retro NFL primary logos"
+            git push
+          fi
