@@ -288492,13 +288492,14 @@
       "choices": "Luxembourg (INT, 1999) — `!stats INT_LUX_1999`"
     },
     "amsterdam crusaders": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "NED1_AMC_2026",
         "AFLE_AMC_1995",
-        "FLE_AMC_1994"
+        "FLE_AMC_1994",
+        "VB_AMC_1985"
       ],
-      "choices": "Amsterdam Crusaders (NED1, 2026) — `!stats NED1_AMC_2026`\nAmsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`\nAmsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`",
+      "choices": "Amsterdam Crusaders (NED1, 2026) — `!stats NED1_AMC_2026`\nAmsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`\nAmsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`\nAmsterdam Crusaders (VB, 1985) — `!stats VB_AMC_1985`",
       "all_keys": [
         "NED1_AMC_2026",
         "NED1_AMC_2025",
@@ -288534,17 +288535,19 @@
         "NED1_AMC_1989",
         "NED1_AMC_1988",
         "NED1_AMC_1987",
-        "NED1_AMC_1985"
+        "NED1_AMC_1985",
+        "VB_AMC_1985"
       ]
     },
     "amsterdam_crusaders": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "NED1_AMC_2026",
         "AFLE_AMC_1995",
-        "FLE_AMC_1994"
+        "FLE_AMC_1994",
+        "VB_AMC_1985"
       ],
-      "choices": "Amsterdam Crusaders (NED1, 2026) — `!stats NED1_AMC_2026`\nAmsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`\nAmsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`",
+      "choices": "Amsterdam Crusaders (NED1, 2026) — `!stats NED1_AMC_2026`\nAmsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`\nAmsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`\nAmsterdam Crusaders (VB, 1985) — `!stats VB_AMC_1985`",
       "all_keys": [
         "NED1_AMC_2026",
         "NED1_AMC_2025",
@@ -288580,7 +288583,8 @@
         "NED1_AMC_1989",
         "NED1_AMC_1988",
         "NED1_AMC_1987",
-        "NED1_AMC_1985"
+        "NED1_AMC_1985",
+        "VB_AMC_1985"
       ]
     },
     "amsterdam_crusaders_2026": {
@@ -294971,18 +294975,20 @@
       "choices": "Amsterdam Rams (NED1, 1985) — `!stats NED1_RAM_1985`"
     },
     "amsterdam crusaders 1985": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NED1_AMC_1985"
+        "NED1_AMC_1985",
+        "VB_AMC_1985"
       ],
-      "choices": "Amsterdam Crusaders (NED1, 1985) — `!stats NED1_AMC_1985`"
+      "choices": "Amsterdam Crusaders (NED1, 1985) — `!stats NED1_AMC_1985`\nAmsterdam Crusaders (VB, 1985) — `!stats VB_AMC_1985`"
     },
     "amsterdam_crusaders_1985": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NED1_AMC_1985"
+        "NED1_AMC_1985",
+        "VB_AMC_1985"
       ],
-      "choices": "Amsterdam Crusaders (NED1, 1985) — `!stats NED1_AMC_1985`"
+      "choices": "Amsterdam Crusaders (NED1, 1985) — `!stats NED1_AMC_1985`\nAmsterdam Crusaders (VB, 1985) — `!stats VB_AMC_1985`"
     },
     "ned1_amc_1985": {
       "count": 1,
@@ -295510,18 +295516,20 @@
       "choices": "Den Haag Raiders (NED1, 1992) — `!stats NED1_DEN_1992`"
     },
     "utrecht vikings": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NED1_VIK_1992"
+        "NED1_VIK_1992",
+        "VB_UTV_1985"
       ],
-      "choices": "Utrecht Vikings (NED1, 1992) — `!stats NED1_VIK_1992`"
+      "choices": "Utrecht Vikings (NED1, 1992) — `!stats NED1_VIK_1992`\nUtrecht Vikings (VB, 1985) — `!stats VB_UTV_1985`"
     },
     "utrecht_vikings": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NED1_VIK_1992"
+        "NED1_VIK_1992",
+        "VB_UTV_1985"
       ],
-      "choices": "Utrecht Vikings (NED1, 1992) — `!stats NED1_VIK_1992`"
+      "choices": "Utrecht Vikings (NED1, 1992) — `!stats NED1_VIK_1992`\nUtrecht Vikings (VB, 1985) — `!stats VB_UTV_1985`"
     },
     "utrecht_vikings_1992": {
       "count": 1,
@@ -297958,6 +297966,188 @@
         "AFLE_BBF_1995"
       ],
       "choices": "Bayern Blue Falcons (AFLE, 1995) — `!stats AFLE_BBF_1995`"
+    },
+    "lugano seagulls": {
+      "count": 1,
+      "keys": [
+        "VB_LUG_1985"
+      ],
+      "choices": "Lugano Seagulls (VB, 1985) — `!stats VB_LUG_1985`"
+    },
+    "lugano_seagulls": {
+      "count": 1,
+      "keys": [
+        "VB_LUG_1985"
+      ],
+      "choices": "Lugano Seagulls (VB, 1985) — `!stats VB_LUG_1985`"
+    },
+    "lugano_seagulls_1985": {
+      "count": 1,
+      "keys": [
+        "VB_LUG_1985"
+      ],
+      "choices": "Lugano Seagulls (VB, 1985) — `!stats VB_LUG_1985`"
+    },
+    "lugano seagulls 1985": {
+      "count": 1,
+      "keys": [
+        "VB_LUG_1985"
+      ],
+      "choices": "Lugano Seagulls (VB, 1985) — `!stats VB_LUG_1985`"
+    },
+    "vb_lug": {
+      "count": 1,
+      "keys": [
+        "VB_LUG_1985"
+      ],
+      "choices": "Lugano Seagulls (VB, 1985) — `!stats VB_LUG_1985`"
+    },
+    "vb_lug_1985": {
+      "count": 1,
+      "keys": [
+        "VB_LUG_1985"
+      ],
+      "choices": "Lugano Seagulls (VB, 1985) — `!stats VB_LUG_1985`"
+    },
+    "vb lugano seagulls 1985": {
+      "count": 1,
+      "keys": [
+        "VB_LUG_1985"
+      ],
+      "choices": "Lugano Seagulls (VB, 1985) — `!stats VB_LUG_1985`"
+    },
+    "vb_lugano_seagulls_1985": {
+      "count": 1,
+      "keys": [
+        "VB_LUG_1985"
+      ],
+      "choices": "Lugano Seagulls (VB, 1985) — `!stats VB_LUG_1985`"
+    },
+    "utrecht_vikings_1985": {
+      "count": 1,
+      "keys": [
+        "VB_UTV_1985"
+      ],
+      "choices": "Utrecht Vikings (VB, 1985) — `!stats VB_UTV_1985`"
+    },
+    "utrecht vikings 1985": {
+      "count": 1,
+      "keys": [
+        "VB_UTV_1985"
+      ],
+      "choices": "Utrecht Vikings (VB, 1985) — `!stats VB_UTV_1985`"
+    },
+    "vb_utv": {
+      "count": 1,
+      "keys": [
+        "VB_UTV_1985"
+      ],
+      "choices": "Utrecht Vikings (VB, 1985) — `!stats VB_UTV_1985`"
+    },
+    "vb_utv_1985": {
+      "count": 1,
+      "keys": [
+        "VB_UTV_1985"
+      ],
+      "choices": "Utrecht Vikings (VB, 1985) — `!stats VB_UTV_1985`"
+    },
+    "vb utrecht vikings 1985": {
+      "count": 1,
+      "keys": [
+        "VB_UTV_1985"
+      ],
+      "choices": "Utrecht Vikings (VB, 1985) — `!stats VB_UTV_1985`"
+    },
+    "vb_utrecht_vikings_1985": {
+      "count": 1,
+      "keys": [
+        "VB_UTV_1985"
+      ],
+      "choices": "Utrecht Vikings (VB, 1985) — `!stats VB_UTV_1985`"
+    },
+    "vb_amc": {
+      "count": 1,
+      "keys": [
+        "VB_AMC_1985"
+      ],
+      "choices": "Amsterdam Crusaders (VB, 1985) — `!stats VB_AMC_1985`"
+    },
+    "vb_amc_1985": {
+      "count": 1,
+      "keys": [
+        "VB_AMC_1985"
+      ],
+      "choices": "Amsterdam Crusaders (VB, 1985) — `!stats VB_AMC_1985`"
+    },
+    "vb_amsterdam_crusaders_1985": {
+      "count": 1,
+      "keys": [
+        "VB_AMC_1985"
+      ],
+      "choices": "Amsterdam Crusaders (VB, 1985) — `!stats VB_AMC_1985`"
+    },
+    "vb amsterdam crusaders 1985": {
+      "count": 1,
+      "keys": [
+        "VB_AMC_1985"
+      ],
+      "choices": "Amsterdam Crusaders (VB, 1985) — `!stats VB_AMC_1985`"
+    },
+    "wien_vikings": {
+      "count": 1,
+      "keys": [
+        "VB_WVI_1985"
+      ],
+      "choices": "Wien Vikings (VB, 1985) — `!stats VB_WVI_1985`"
+    },
+    "wien vikings": {
+      "count": 1,
+      "keys": [
+        "VB_WVI_1985"
+      ],
+      "choices": "Wien Vikings (VB, 1985) — `!stats VB_WVI_1985`"
+    },
+    "wien vikings 1985": {
+      "count": 1,
+      "keys": [
+        "VB_WVI_1985"
+      ],
+      "choices": "Wien Vikings (VB, 1985) — `!stats VB_WVI_1985`"
+    },
+    "wien_vikings_1985": {
+      "count": 1,
+      "keys": [
+        "VB_WVI_1985"
+      ],
+      "choices": "Wien Vikings (VB, 1985) — `!stats VB_WVI_1985`"
+    },
+    "vb_wvi": {
+      "count": 1,
+      "keys": [
+        "VB_WVI_1985"
+      ],
+      "choices": "Wien Vikings (VB, 1985) — `!stats VB_WVI_1985`"
+    },
+    "vb_wvi_1985": {
+      "count": 1,
+      "keys": [
+        "VB_WVI_1985"
+      ],
+      "choices": "Wien Vikings (VB, 1985) — `!stats VB_WVI_1985`"
+    },
+    "vb wien vikings 1985": {
+      "count": 1,
+      "keys": [
+        "VB_WVI_1985"
+      ],
+      "choices": "Wien Vikings (VB, 1985) — `!stats VB_WVI_1985`"
+    },
+    "vb_wien_vikings_1985": {
+      "count": 1,
+      "keys": [
+        "VB_WVI_1985"
+      ],
+      "choices": "Wien Vikings (VB, 1985) — `!stats VB_WVI_1985`"
     }
   },
   "teams": {
@@ -347271,6 +347461,46 @@
       "league": "AFLE",
       "code": "BBF",
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/bbf.png"
+    },
+    "VB_LUG_1985": {
+      "file": "teams/historical/vb_1985.json",
+      "position": 0,
+      "id": "VB_LUG",
+      "season": 1985,
+      "name": "Lugano Seagulls",
+      "league": "VB",
+      "code": "LUG",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/lug.png"
+    },
+    "VB_UTV_1985": {
+      "file": "teams/historical/vb_1985.json",
+      "position": 1,
+      "id": "VB_UTV",
+      "season": 1985,
+      "name": "Utrecht Vikings",
+      "league": "VB",
+      "code": "UTV",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/utv.png"
+    },
+    "VB_AMC_1985": {
+      "file": "teams/historical/vb_1985.json",
+      "position": 2,
+      "id": "VB_AMC",
+      "season": 1985,
+      "name": "Amsterdam Crusaders",
+      "league": "VB",
+      "code": "AMC",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/amc.png"
+    },
+    "VB_WVI_1985": {
+      "file": "teams/historical/vb_1985.json",
+      "position": 3,
+      "id": "VB_WVI",
+      "season": 1985,
+      "name": "Wien Vikings",
+      "league": "VB",
+      "code": "WVI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/wvi.png"
     }
   }
 }
