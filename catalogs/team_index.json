@@ -75217,20 +75217,22 @@
       "choices": "Berlin Adler (GFL2, 2027) — `!stats GFL2_BAD_2027`\nBerlin Adler (GFL, 2024) — `!stats GFL_BAD_2024`"
     },
     "berlin adler": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "GFL2_BAD_2027",
-        "GFL_BAD_2024"
+        "GFL_BAD_2024",
+        "EFL_BER_1988"
       ],
-      "choices": "Berlin Adler (GFL2, 2027) — `!stats GFL2_BAD_2027`\nBerlin Adler (GFL, 2024) — `!stats GFL_BAD_2024`"
+      "choices": "Berlin Adler (GFL2, 2027) — `!stats GFL2_BAD_2027`\nBerlin Adler (GFL, 2024) — `!stats GFL_BAD_2024`\nBerlin Adler (EFL, 1988) — `!stats EFL_BER_1988`"
     },
     "berlin_adler": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "GFL2_BAD_2027",
-        "GFL_BAD_2024"
+        "GFL_BAD_2024",
+        "EFL_BER_1988"
       ],
-      "choices": "Berlin Adler (GFL2, 2027) — `!stats GFL2_BAD_2027`\nBerlin Adler (GFL, 2024) — `!stats GFL_BAD_2024`"
+      "choices": "Berlin Adler (GFL2, 2027) — `!stats GFL2_BAD_2027`\nBerlin Adler (GFL, 2024) — `!stats GFL_BAD_2024`\nBerlin Adler (EFL, 1988) — `!stats EFL_BER_1988`"
     },
     "gfl bad": {
       "count": 1,
@@ -77323,25 +77325,29 @@
       ]
     },
     "graz giants": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AFL_AT_GRG_2027"
+        "AFL_AT_GRG_2027",
+        "EFL_GRA_1988"
       ],
-      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`",
+      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`\nGraz Giants (EFL, 1988) — `!stats EFL_GRA_1988`",
       "all_keys": [
         "AFL_AT_GRG_2027",
-        "AFL_AT_GRG_2026"
+        "AFL_AT_GRG_2026",
+        "EFL_GRA_1988"
       ]
     },
     "graz_giants": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AFL_AT_GRG_2027"
+        "AFL_AT_GRG_2027",
+        "EFL_GRA_1988"
       ],
-      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`",
+      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`\nGraz Giants (EFL, 1988) — `!stats EFL_GRA_1988`",
       "all_keys": [
         "AFL_AT_GRG_2027",
-        "AFL_AT_GRG_2026"
+        "AFL_AT_GRG_2026",
+        "EFL_GRA_1988"
       ]
     },
     "grg": {
@@ -288492,14 +288498,15 @@
       "choices": "Luxembourg (INT, 1999) — `!stats INT_LUX_1999`"
     },
     "amsterdam crusaders": {
-      "count": 4,
+      "count": 5,
       "keys": [
         "NED1_AMC_2026",
         "AFLE_AMC_1995",
         "FLE_AMC_1994",
+        "EFL_AMC_1988",
         "VB_AMC_1985"
       ],
-      "choices": "Amsterdam Crusaders (NED1, 2026) — `!stats NED1_AMC_2026`\nAmsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`\nAmsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`\nAmsterdam Crusaders (VB, 1985) — `!stats VB_AMC_1985`",
+      "choices": "Amsterdam Crusaders (NED1, 2026) — `!stats NED1_AMC_2026`\nAmsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`\nAmsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`\nAmsterdam Crusaders (EFL, 1988) — `!stats EFL_AMC_1988`\nAmsterdam Crusaders (VB, 1985) — `!stats VB_AMC_1985`",
       "all_keys": [
         "NED1_AMC_2026",
         "NED1_AMC_2025",
@@ -288533,6 +288540,7 @@
         "NED1_AMC_1991",
         "NED1_AMC_1990",
         "NED1_AMC_1989",
+        "EFL_AMC_1988",
         "NED1_AMC_1988",
         "NED1_AMC_1987",
         "NED1_AMC_1985",
@@ -288540,14 +288548,15 @@
       ]
     },
     "amsterdam_crusaders": {
-      "count": 4,
+      "count": 5,
       "keys": [
         "NED1_AMC_2026",
         "AFLE_AMC_1995",
         "FLE_AMC_1994",
+        "EFL_AMC_1988",
         "VB_AMC_1985"
       ],
-      "choices": "Amsterdam Crusaders (NED1, 2026) — `!stats NED1_AMC_2026`\nAmsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`\nAmsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`\nAmsterdam Crusaders (VB, 1985) — `!stats VB_AMC_1985`",
+      "choices": "Amsterdam Crusaders (NED1, 2026) — `!stats NED1_AMC_2026`\nAmsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`\nAmsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`\nAmsterdam Crusaders (EFL, 1988) — `!stats EFL_AMC_1988`\nAmsterdam Crusaders (VB, 1985) — `!stats VB_AMC_1985`",
       "all_keys": [
         "NED1_AMC_2026",
         "NED1_AMC_2025",
@@ -288581,6 +288590,7 @@
         "NED1_AMC_1991",
         "NED1_AMC_1990",
         "NED1_AMC_1989",
+        "EFL_AMC_1988",
         "NED1_AMC_1988",
         "NED1_AMC_1987",
         "NED1_AMC_1985",
@@ -295158,18 +295168,20 @@
       "choices": "Den Haag Raiders (NED1, 1987) — `!stats NED1_DEN_1987`"
     },
     "amsterdam crusaders 1988": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "EFL_AMC_1988",
         "NED1_AMC_1988"
       ],
-      "choices": "Amsterdam Crusaders (NED1, 1988) — `!stats NED1_AMC_1988`"
+      "choices": "Amsterdam Crusaders (EFL, 1988) — `!stats EFL_AMC_1988`\nAmsterdam Crusaders (NED1, 1988) — `!stats NED1_AMC_1988`"
     },
     "amsterdam_crusaders_1988": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "EFL_AMC_1988",
         "NED1_AMC_1988"
       ],
-      "choices": "Amsterdam Crusaders (NED1, 1988) — `!stats NED1_AMC_1988`"
+      "choices": "Amsterdam Crusaders (EFL, 1988) — `!stats EFL_AMC_1988`\nAmsterdam Crusaders (NED1, 1988) — `!stats NED1_AMC_1988`"
     },
     "ned1_amc_1988": {
       "count": 1,
@@ -297624,18 +297636,20 @@
       "choices": "Berlin Bears (FLE, 1994) — `!stats FLE_BBE_1994`"
     },
     "helsinki roosters": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "FLE_HRO_1994"
+        "FLE_HRO_1994",
+        "EFL_HRO_1988"
       ],
-      "choices": "Helsinki Roosters (FLE, 1994) — `!stats FLE_HRO_1994`"
+      "choices": "Helsinki Roosters (FLE, 1994) — `!stats FLE_HRO_1994`\nHelsinki Roosters (EFL, 1988) — `!stats EFL_HRO_1988`"
     },
     "helsinki_roosters": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "FLE_HRO_1994"
+        "FLE_HRO_1994",
+        "EFL_HRO_1988"
       ],
-      "choices": "Helsinki Roosters (FLE, 1994) — `!stats FLE_HRO_1994`"
+      "choices": "Helsinki Roosters (FLE, 1994) — `!stats FLE_HRO_1994`\nHelsinki Roosters (EFL, 1988) — `!stats EFL_HRO_1988`"
     },
     "helsinki roosters 1994": {
       "count": 1,
@@ -298618,6 +298632,440 @@
         "EFL_LUG_1986"
       ],
       "choices": "Lugano Seagulls (EFL, 1986) — `!stats EFL_LUG_1986`"
+    },
+    "helsinki roosters 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_HRO_1988"
+      ],
+      "choices": "Helsinki Roosters (EFL, 1988) — `!stats EFL_HRO_1988`"
+    },
+    "helsinki_roosters_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_HRO_1988"
+      ],
+      "choices": "Helsinki Roosters (EFL, 1988) — `!stats EFL_HRO_1988`"
+    },
+    "efl_hro": {
+      "count": 1,
+      "keys": [
+        "EFL_HRO_1988"
+      ],
+      "choices": "Helsinki Roosters (EFL, 1988) — `!stats EFL_HRO_1988`"
+    },
+    "efl_hro_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_HRO_1988"
+      ],
+      "choices": "Helsinki Roosters (EFL, 1988) — `!stats EFL_HRO_1988`"
+    },
+    "efl_helsinki_roosters_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_HRO_1988"
+      ],
+      "choices": "Helsinki Roosters (EFL, 1988) — `!stats EFL_HRO_1988`"
+    },
+    "efl helsinki roosters 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_HRO_1988"
+      ],
+      "choices": "Helsinki Roosters (EFL, 1988) — `!stats EFL_HRO_1988`"
+    },
+    "legnano frogs": {
+      "count": 1,
+      "keys": [
+        "EFL_FRO_1988"
+      ],
+      "choices": "Legnano Frogs (EFL, 1988) — `!stats EFL_FRO_1988`"
+    },
+    "legnano_frogs": {
+      "count": 1,
+      "keys": [
+        "EFL_FRO_1988"
+      ],
+      "choices": "Legnano Frogs (EFL, 1988) — `!stats EFL_FRO_1988`"
+    },
+    "legnano_frogs_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_FRO_1988"
+      ],
+      "choices": "Legnano Frogs (EFL, 1988) — `!stats EFL_FRO_1988`"
+    },
+    "legnano frogs 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_FRO_1988"
+      ],
+      "choices": "Legnano Frogs (EFL, 1988) — `!stats EFL_FRO_1988`"
+    },
+    "efl_fro": {
+      "count": 1,
+      "keys": [
+        "EFL_FRO_1988"
+      ],
+      "choices": "Legnano Frogs (EFL, 1988) — `!stats EFL_FRO_1988`"
+    },
+    "efl_fro_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_FRO_1988"
+      ],
+      "choices": "Legnano Frogs (EFL, 1988) — `!stats EFL_FRO_1988`"
+    },
+    "efl legnano frogs 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_FRO_1988"
+      ],
+      "choices": "Legnano Frogs (EFL, 1988) — `!stats EFL_FRO_1988`"
+    },
+    "efl_legnano_frogs_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_FRO_1988"
+      ],
+      "choices": "Legnano Frogs (EFL, 1988) — `!stats EFL_FRO_1988`"
+    },
+    "efl_amc": {
+      "count": 1,
+      "keys": [
+        "EFL_AMC_1988"
+      ],
+      "choices": "Amsterdam Crusaders (EFL, 1988) — `!stats EFL_AMC_1988`"
+    },
+    "efl_amc_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_AMC_1988"
+      ],
+      "choices": "Amsterdam Crusaders (EFL, 1988) — `!stats EFL_AMC_1988`"
+    },
+    "efl_amsterdam_crusaders_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_AMC_1988"
+      ],
+      "choices": "Amsterdam Crusaders (EFL, 1988) — `!stats EFL_AMC_1988`"
+    },
+    "efl amsterdam crusaders 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_AMC_1988"
+      ],
+      "choices": "Amsterdam Crusaders (EFL, 1988) — `!stats EFL_AMC_1988`"
+    },
+    "berlin adler 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_BER_1988"
+      ],
+      "choices": "Berlin Adler (EFL, 1988) — `!stats EFL_BER_1988`"
+    },
+    "berlin_adler_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_BER_1988"
+      ],
+      "choices": "Berlin Adler (EFL, 1988) — `!stats EFL_BER_1988`"
+    },
+    "efl_ber": {
+      "count": 1,
+      "keys": [
+        "EFL_BER_1988"
+      ],
+      "choices": "Berlin Adler (EFL, 1988) — `!stats EFL_BER_1988`"
+    },
+    "efl_ber_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_BER_1988"
+      ],
+      "choices": "Berlin Adler (EFL, 1988) — `!stats EFL_BER_1988`"
+    },
+    "efl berlin adler 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_BER_1988"
+      ],
+      "choices": "Berlin Adler (EFL, 1988) — `!stats EFL_BER_1988`"
+    },
+    "efl_berlin_adler_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_BER_1988"
+      ],
+      "choices": "Berlin Adler (EFL, 1988) — `!stats EFL_BER_1988`"
+    },
+    "london_ravens": {
+      "count": 1,
+      "keys": [
+        "EFL_LON_1988"
+      ],
+      "choices": "London Ravens (EFL, 1988) — `!stats EFL_LON_1988`"
+    },
+    "london ravens": {
+      "count": 1,
+      "keys": [
+        "EFL_LON_1988"
+      ],
+      "choices": "London Ravens (EFL, 1988) — `!stats EFL_LON_1988`"
+    },
+    "london ravens 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_LON_1988"
+      ],
+      "choices": "London Ravens (EFL, 1988) — `!stats EFL_LON_1988`"
+    },
+    "london_ravens_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_LON_1988"
+      ],
+      "choices": "London Ravens (EFL, 1988) — `!stats EFL_LON_1988`"
+    },
+    "efl_lon": {
+      "count": 1,
+      "keys": [
+        "EFL_LON_1988"
+      ],
+      "choices": "London Ravens (EFL, 1988) — `!stats EFL_LON_1988`"
+    },
+    "efl_lon_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_LON_1988"
+      ],
+      "choices": "London Ravens (EFL, 1988) — `!stats EFL_LON_1988`"
+    },
+    "efl london ravens 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_LON_1988"
+      ],
+      "choices": "London Ravens (EFL, 1988) — `!stats EFL_LON_1988`"
+    },
+    "efl_london_ravens_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_LON_1988"
+      ],
+      "choices": "London Ravens (EFL, 1988) — `!stats EFL_LON_1988`"
+    },
+    "graz_giants_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_1988"
+      ],
+      "choices": "Graz Giants (EFL, 1988) — `!stats EFL_GRA_1988`"
+    },
+    "graz giants 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_1988"
+      ],
+      "choices": "Graz Giants (EFL, 1988) — `!stats EFL_GRA_1988`"
+    },
+    "efl_gra": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_1988"
+      ],
+      "choices": "Graz Giants (EFL, 1988) — `!stats EFL_GRA_1988`"
+    },
+    "efl_gra_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_1988"
+      ],
+      "choices": "Graz Giants (EFL, 1988) — `!stats EFL_GRA_1988`"
+    },
+    "efl graz giants 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_1988"
+      ],
+      "choices": "Graz Giants (EFL, 1988) — `!stats EFL_GRA_1988`"
+    },
+    "efl_graz_giants_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_1988"
+      ],
+      "choices": "Graz Giants (EFL, 1988) — `!stats EFL_GRA_1988`"
+    },
+    "dublin celts": {
+      "count": 1,
+      "keys": [
+        "EFL_DUB_1988"
+      ],
+      "choices": "Dublin Celts (EFL, 1988) — `!stats EFL_DUB_1988`"
+    },
+    "dublin_celts": {
+      "count": 1,
+      "keys": [
+        "EFL_DUB_1988"
+      ],
+      "choices": "Dublin Celts (EFL, 1988) — `!stats EFL_DUB_1988`"
+    },
+    "dublin_celts_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_DUB_1988"
+      ],
+      "choices": "Dublin Celts (EFL, 1988) — `!stats EFL_DUB_1988`"
+    },
+    "dublin celts 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_DUB_1988"
+      ],
+      "choices": "Dublin Celts (EFL, 1988) — `!stats EFL_DUB_1988`"
+    },
+    "efl_dub": {
+      "count": 1,
+      "keys": [
+        "EFL_DUB_1988"
+      ],
+      "choices": "Dublin Celts (EFL, 1988) — `!stats EFL_DUB_1988`"
+    },
+    "efl_dub_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_DUB_1988"
+      ],
+      "choices": "Dublin Celts (EFL, 1988) — `!stats EFL_DUB_1988`"
+    },
+    "efl dublin celts 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_DUB_1988"
+      ],
+      "choices": "Dublin Celts (EFL, 1988) — `!stats EFL_DUB_1988`"
+    },
+    "efl_dublin_celts_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_DUB_1988"
+      ],
+      "choices": "Dublin Celts (EFL, 1988) — `!stats EFL_DUB_1988`"
+    },
+    "paris castors": {
+      "count": 1,
+      "keys": [
+        "EFL_CAS_1988"
+      ],
+      "choices": "Paris Castors (EFL, 1988) — `!stats EFL_CAS_1988`"
+    },
+    "paris_castors": {
+      "count": 1,
+      "keys": [
+        "EFL_CAS_1988"
+      ],
+      "choices": "Paris Castors (EFL, 1988) — `!stats EFL_CAS_1988`"
+    },
+    "paris castors 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_CAS_1988"
+      ],
+      "choices": "Paris Castors (EFL, 1988) — `!stats EFL_CAS_1988`"
+    },
+    "paris_castors_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_CAS_1988"
+      ],
+      "choices": "Paris Castors (EFL, 1988) — `!stats EFL_CAS_1988`"
+    },
+    "efl_cas": {
+      "count": 1,
+      "keys": [
+        "EFL_CAS_1988"
+      ],
+      "choices": "Paris Castors (EFL, 1988) — `!stats EFL_CAS_1988`"
+    },
+    "efl_cas_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_CAS_1988"
+      ],
+      "choices": "Paris Castors (EFL, 1988) — `!stats EFL_CAS_1988`"
+    },
+    "efl_paris_castors_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_CAS_1988"
+      ],
+      "choices": "Paris Castors (EFL, 1988) — `!stats EFL_CAS_1988`"
+    },
+    "efl paris castors 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_CAS_1988"
+      ],
+      "choices": "Paris Castors (EFL, 1988) — `!stats EFL_CAS_1988`"
+    },
+    "zürich renegades": {
+      "count": 1,
+      "keys": [
+        "EFL_ZUR_1988"
+      ],
+      "choices": "Zürich Renegades (EFL, 1988) — `!stats EFL_ZUR_1988`"
+    },
+    "zürich_renegades": {
+      "count": 1,
+      "keys": [
+        "EFL_ZUR_1988"
+      ],
+      "choices": "Zürich Renegades (EFL, 1988) — `!stats EFL_ZUR_1988`"
+    },
+    "zürich_renegades_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_ZUR_1988"
+      ],
+      "choices": "Zürich Renegades (EFL, 1988) — `!stats EFL_ZUR_1988`"
+    },
+    "zürich renegades 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_ZUR_1988"
+      ],
+      "choices": "Zürich Renegades (EFL, 1988) — `!stats EFL_ZUR_1988`"
+    },
+    "efl_zur": {
+      "count": 1,
+      "keys": [
+        "EFL_ZUR_1988"
+      ],
+      "choices": "Zürich Renegades (EFL, 1988) — `!stats EFL_ZUR_1988`"
+    },
+    "efl_zur_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_ZUR_1988"
+      ],
+      "choices": "Zürich Renegades (EFL, 1988) — `!stats EFL_ZUR_1988`"
+    },
+    "efl zürich renegades 1988": {
+      "count": 1,
+      "keys": [
+        "EFL_ZUR_1988"
+      ],
+      "choices": "Zürich Renegades (EFL, 1988) — `!stats EFL_ZUR_1988`"
+    },
+    "efl_zürich_renegades_1988": {
+      "count": 1,
+      "keys": [
+        "EFL_ZUR_1988"
+      ],
+      "choices": "Zürich Renegades (EFL, 1988) — `!stats EFL_ZUR_1988`"
     }
   },
   "teams": {
@@ -348061,6 +348509,96 @@
       "league": "EFL",
       "code": "LUG",
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/lug.png"
+    },
+    "EFL_HRO_1988": {
+      "file": "teams/historical/efl_1988.json",
+      "position": 0,
+      "id": "EFL_HRO",
+      "season": 1988,
+      "name": "Helsinki Roosters",
+      "league": "EFL",
+      "code": "HRO",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/hro.png"
+    },
+    "EFL_FRO_1988": {
+      "file": "teams/historical/efl_1988.json",
+      "position": 1,
+      "id": "EFL_FRO",
+      "season": 1988,
+      "name": "Legnano Frogs",
+      "league": "EFL",
+      "code": "FRO",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/fro.png"
+    },
+    "EFL_AMC_1988": {
+      "file": "teams/historical/efl_1988.json",
+      "position": 2,
+      "id": "EFL_AMC",
+      "season": 1988,
+      "name": "Amsterdam Crusaders",
+      "league": "EFL",
+      "code": "AMC",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/amc.png"
+    },
+    "EFL_BER_1988": {
+      "file": "teams/historical/efl_1988.json",
+      "position": 3,
+      "id": "EFL_BER",
+      "season": 1988,
+      "name": "Berlin Adler",
+      "league": "EFL",
+      "code": "BER",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/ber.png"
+    },
+    "EFL_LON_1988": {
+      "file": "teams/historical/efl_1988.json",
+      "position": 4,
+      "id": "EFL_LON",
+      "season": 1988,
+      "name": "London Ravens",
+      "league": "EFL",
+      "code": "LON",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/lon.png"
+    },
+    "EFL_GRA_1988": {
+      "file": "teams/historical/efl_1988.json",
+      "position": 5,
+      "id": "EFL_GRA",
+      "season": 1988,
+      "name": "Graz Giants",
+      "league": "EFL",
+      "code": "GRA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/gra.png"
+    },
+    "EFL_DUB_1988": {
+      "file": "teams/historical/efl_1988.json",
+      "position": 6,
+      "id": "EFL_DUB",
+      "season": 1988,
+      "name": "Dublin Celts",
+      "league": "EFL",
+      "code": "DUB",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/dub.png"
+    },
+    "EFL_CAS_1988": {
+      "file": "teams/historical/efl_1988.json",
+      "position": 7,
+      "id": "EFL_CAS",
+      "season": 1988,
+      "name": "Paris Castors",
+      "league": "EFL",
+      "code": "CAS",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/cas.png"
+    },
+    "EFL_ZUR_1988": {
+      "file": "teams/historical/efl_1988.json",
+      "position": 8,
+      "id": "EFL_ZUR",
+      "season": 1988,
+      "name": "Zürich Renegades",
+      "league": "EFL",
+      "code": "ZUR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/zur.png"
     }
   }
 }
