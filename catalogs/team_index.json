@@ -294875,27 +294875,31 @@
       "choices": "Rotterdam Trojans (NED1, 2005) — `!stats NED1_TRO_2005`"
     },
     "amsterdam rams": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NED1_RAM_1989"
+        "NED1_RAM_1989",
+        "EFL_RAM_1986"
       ],
-      "choices": "Amsterdam Rams (NED1, 1989) — `!stats NED1_RAM_1989`",
+      "choices": "Amsterdam Rams (NED1, 1989) — `!stats NED1_RAM_1989`\nAmsterdam Rams (EFL, 1986) — `!stats EFL_RAM_1986`",
       "all_keys": [
         "NED1_RAM_1989",
         "NED1_RAM_1988",
+        "EFL_RAM_1986",
         "NED1_RAM_1986",
         "NED1_RAM_1985"
       ]
     },
     "amsterdam_rams": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NED1_RAM_1989"
+        "NED1_RAM_1989",
+        "EFL_RAM_1986"
       ],
-      "choices": "Amsterdam Rams (NED1, 1989) — `!stats NED1_RAM_1989`",
+      "choices": "Amsterdam Rams (NED1, 1989) — `!stats NED1_RAM_1989`\nAmsterdam Rams (EFL, 1986) — `!stats EFL_RAM_1986`",
       "all_keys": [
         "NED1_RAM_1989",
         "NED1_RAM_1988",
+        "EFL_RAM_1986",
         "NED1_RAM_1986",
         "NED1_RAM_1985"
       ]
@@ -295047,18 +295051,20 @@
       "choices": "Den Haag Raiders (NED1, 1986) — `!stats NED1_DEN_1986`"
     },
     "amsterdam_rams_1986": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "EFL_RAM_1986",
         "NED1_RAM_1986"
       ],
-      "choices": "Amsterdam Rams (NED1, 1986) — `!stats NED1_RAM_1986`"
+      "choices": "Amsterdam Rams (EFL, 1986) — `!stats EFL_RAM_1986`\nAmsterdam Rams (NED1, 1986) — `!stats NED1_RAM_1986`"
     },
     "amsterdam rams 1986": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "EFL_RAM_1986",
         "NED1_RAM_1986"
       ],
-      "choices": "Amsterdam Rams (NED1, 1986) — `!stats NED1_RAM_1986`"
+      "choices": "Amsterdam Rams (EFL, 1986) — `!stats EFL_RAM_1986`\nAmsterdam Rams (NED1, 1986) — `!stats NED1_RAM_1986`"
     },
     "ned1_ram_1986": {
       "count": 1,
@@ -297968,18 +297974,20 @@
       "choices": "Bayern Blue Falcons (AFLE, 1995) — `!stats AFLE_BBF_1995`"
     },
     "lugano seagulls": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "EFL_LUG_1986",
         "VB_LUG_1985"
       ],
-      "choices": "Lugano Seagulls (VB, 1985) — `!stats VB_LUG_1985`"
+      "choices": "Lugano Seagulls (EFL, 1986) — `!stats EFL_LUG_1986`\nLugano Seagulls (VB, 1985) — `!stats VB_LUG_1985`"
     },
     "lugano_seagulls": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "EFL_LUG_1986",
         "VB_LUG_1985"
       ],
-      "choices": "Lugano Seagulls (VB, 1985) — `!stats VB_LUG_1985`"
+      "choices": "Lugano Seagulls (EFL, 1986) — `!stats EFL_LUG_1986`\nLugano Seagulls (VB, 1985) — `!stats VB_LUG_1985`"
     },
     "lugano_seagulls_1985": {
       "count": 1,
@@ -298148,6 +298156,468 @@
         "VB_WVI_1985"
       ],
       "choices": "Wien Vikings (VB, 1985) — `!stats VB_WVI_1985`"
+    },
+    "vantaa taft": {
+      "count": 1,
+      "keys": [
+        "EFL_TAF_1986"
+      ],
+      "choices": "Vantaa TAFT (EFL, 1986) — `!stats EFL_TAF_1986`"
+    },
+    "vantaa_taft": {
+      "count": 1,
+      "keys": [
+        "EFL_TAF_1986"
+      ],
+      "choices": "Vantaa TAFT (EFL, 1986) — `!stats EFL_TAF_1986`"
+    },
+    "vantaa taft 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_TAF_1986"
+      ],
+      "choices": "Vantaa TAFT (EFL, 1986) — `!stats EFL_TAF_1986`"
+    },
+    "vantaa_taft_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_TAF_1986"
+      ],
+      "choices": "Vantaa TAFT (EFL, 1986) — `!stats EFL_TAF_1986`"
+    },
+    "efl_taf": {
+      "count": 1,
+      "keys": [
+        "EFL_TAF_1986"
+      ],
+      "choices": "Vantaa TAFT (EFL, 1986) — `!stats EFL_TAF_1986`"
+    },
+    "efl_taf_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_TAF_1986"
+      ],
+      "choices": "Vantaa TAFT (EFL, 1986) — `!stats EFL_TAF_1986`"
+    },
+    "efl_vantaa_taft_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_TAF_1986"
+      ],
+      "choices": "Vantaa TAFT (EFL, 1986) — `!stats EFL_TAF_1986`"
+    },
+    "efl vantaa taft 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_TAF_1986"
+      ],
+      "choices": "Vantaa TAFT (EFL, 1986) — `!stats EFL_TAF_1986`"
+    },
+    "bologna doves": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_1986"
+      ],
+      "choices": "Bologna Doves (EFL, 1986) — `!stats EFL_BOL_1986`"
+    },
+    "bologna_doves": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_1986"
+      ],
+      "choices": "Bologna Doves (EFL, 1986) — `!stats EFL_BOL_1986`"
+    },
+    "bologna doves 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_1986"
+      ],
+      "choices": "Bologna Doves (EFL, 1986) — `!stats EFL_BOL_1986`"
+    },
+    "bologna_doves_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_1986"
+      ],
+      "choices": "Bologna Doves (EFL, 1986) — `!stats EFL_BOL_1986`"
+    },
+    "efl_bol": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_1986"
+      ],
+      "choices": "Bologna Doves (EFL, 1986) — `!stats EFL_BOL_1986`"
+    },
+    "efl_bol_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_1986"
+      ],
+      "choices": "Bologna Doves (EFL, 1986) — `!stats EFL_BOL_1986`"
+    },
+    "efl bologna doves 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_1986"
+      ],
+      "choices": "Bologna Doves (EFL, 1986) — `!stats EFL_BOL_1986`"
+    },
+    "efl_bologna_doves_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_1986"
+      ],
+      "choices": "Bologna Doves (EFL, 1986) — `!stats EFL_BOL_1986`"
+    },
+    "birmingham_bulls": {
+      "count": 1,
+      "keys": [
+        "EFL_BIR_1986"
+      ],
+      "choices": "Birmingham Bulls (EFL, 1986) — `!stats EFL_BIR_1986`"
+    },
+    "birmingham bulls": {
+      "count": 1,
+      "keys": [
+        "EFL_BIR_1986"
+      ],
+      "choices": "Birmingham Bulls (EFL, 1986) — `!stats EFL_BIR_1986`"
+    },
+    "birmingham bulls 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_BIR_1986"
+      ],
+      "choices": "Birmingham Bulls (EFL, 1986) — `!stats EFL_BIR_1986`"
+    },
+    "birmingham_bulls_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_BIR_1986"
+      ],
+      "choices": "Birmingham Bulls (EFL, 1986) — `!stats EFL_BIR_1986`"
+    },
+    "efl_bir": {
+      "count": 1,
+      "keys": [
+        "EFL_BIR_1986"
+      ],
+      "choices": "Birmingham Bulls (EFL, 1986) — `!stats EFL_BIR_1986`"
+    },
+    "efl_bir_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_BIR_1986"
+      ],
+      "choices": "Birmingham Bulls (EFL, 1986) — `!stats EFL_BIR_1986`"
+    },
+    "efl birmingham bulls 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_BIR_1986"
+      ],
+      "choices": "Birmingham Bulls (EFL, 1986) — `!stats EFL_BIR_1986`"
+    },
+    "efl_birmingham_bulls_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_BIR_1986"
+      ],
+      "choices": "Birmingham Bulls (EFL, 1986) — `!stats EFL_BIR_1986`"
+    },
+    "efl_ram": {
+      "count": 1,
+      "keys": [
+        "EFL_RAM_1986"
+      ],
+      "choices": "Amsterdam Rams (EFL, 1986) — `!stats EFL_RAM_1986`"
+    },
+    "efl_ram_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_RAM_1986"
+      ],
+      "choices": "Amsterdam Rams (EFL, 1986) — `!stats EFL_RAM_1986`"
+    },
+    "efl amsterdam rams 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_RAM_1986"
+      ],
+      "choices": "Amsterdam Rams (EFL, 1986) — `!stats EFL_RAM_1986`"
+    },
+    "efl_amsterdam_rams_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_RAM_1986"
+      ],
+      "choices": "Amsterdam Rams (EFL, 1986) — `!stats EFL_RAM_1986`"
+    },
+    "ansbach grizzlies": {
+      "count": 1,
+      "keys": [
+        "EFL_ANS_1986"
+      ],
+      "choices": "Ansbach Grizzlies (EFL, 1986) — `!stats EFL_ANS_1986`"
+    },
+    "ansbach_grizzlies": {
+      "count": 1,
+      "keys": [
+        "EFL_ANS_1986"
+      ],
+      "choices": "Ansbach Grizzlies (EFL, 1986) — `!stats EFL_ANS_1986`"
+    },
+    "ansbach_grizzlies_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_ANS_1986"
+      ],
+      "choices": "Ansbach Grizzlies (EFL, 1986) — `!stats EFL_ANS_1986`"
+    },
+    "ansbach grizzlies 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_ANS_1986"
+      ],
+      "choices": "Ansbach Grizzlies (EFL, 1986) — `!stats EFL_ANS_1986`"
+    },
+    "efl_ans": {
+      "count": 1,
+      "keys": [
+        "EFL_ANS_1986"
+      ],
+      "choices": "Ansbach Grizzlies (EFL, 1986) — `!stats EFL_ANS_1986`"
+    },
+    "efl_ans_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_ANS_1986"
+      ],
+      "choices": "Ansbach Grizzlies (EFL, 1986) — `!stats EFL_ANS_1986`"
+    },
+    "efl_ansbach_grizzlies_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_ANS_1986"
+      ],
+      "choices": "Ansbach Grizzlies (EFL, 1986) — `!stats EFL_ANS_1986`"
+    },
+    "efl ansbach grizzlies 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_ANS_1986"
+      ],
+      "choices": "Ansbach Grizzlies (EFL, 1986) — `!stats EFL_ANS_1986`"
+    },
+    "leicester_panthers": {
+      "count": 1,
+      "keys": [
+        "EFL_LEI_1986"
+      ],
+      "choices": "Leicester Panthers (EFL, 1986) — `!stats EFL_LEI_1986`"
+    },
+    "leicester panthers": {
+      "count": 1,
+      "keys": [
+        "EFL_LEI_1986"
+      ],
+      "choices": "Leicester Panthers (EFL, 1986) — `!stats EFL_LEI_1986`"
+    },
+    "leicester panthers 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_LEI_1986"
+      ],
+      "choices": "Leicester Panthers (EFL, 1986) — `!stats EFL_LEI_1986`"
+    },
+    "leicester_panthers_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_LEI_1986"
+      ],
+      "choices": "Leicester Panthers (EFL, 1986) — `!stats EFL_LEI_1986`"
+    },
+    "efl_lei": {
+      "count": 1,
+      "keys": [
+        "EFL_LEI_1986"
+      ],
+      "choices": "Leicester Panthers (EFL, 1986) — `!stats EFL_LEI_1986`"
+    },
+    "efl_lei_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_LEI_1986"
+      ],
+      "choices": "Leicester Panthers (EFL, 1986) — `!stats EFL_LEI_1986`"
+    },
+    "efl leicester panthers 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_LEI_1986"
+      ],
+      "choices": "Leicester Panthers (EFL, 1986) — `!stats EFL_LEI_1986`"
+    },
+    "efl_leicester_panthers_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_LEI_1986"
+      ],
+      "choices": "Leicester Panthers (EFL, 1986) — `!stats EFL_LEI_1986`"
+    },
+    "salzburg_lions": {
+      "count": 1,
+      "keys": [
+        "EFL_SAL_1986"
+      ],
+      "choices": "Salzburg Lions (EFL, 1986) — `!stats EFL_SAL_1986`"
+    },
+    "salzburg lions": {
+      "count": 1,
+      "keys": [
+        "EFL_SAL_1986"
+      ],
+      "choices": "Salzburg Lions (EFL, 1986) — `!stats EFL_SAL_1986`"
+    },
+    "salzburg_lions_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_SAL_1986"
+      ],
+      "choices": "Salzburg Lions (EFL, 1986) — `!stats EFL_SAL_1986`"
+    },
+    "salzburg lions 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_SAL_1986"
+      ],
+      "choices": "Salzburg Lions (EFL, 1986) — `!stats EFL_SAL_1986`"
+    },
+    "efl_sal": {
+      "count": 1,
+      "keys": [
+        "EFL_SAL_1986"
+      ],
+      "choices": "Salzburg Lions (EFL, 1986) — `!stats EFL_SAL_1986`"
+    },
+    "efl_sal_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_SAL_1986"
+      ],
+      "choices": "Salzburg Lions (EFL, 1986) — `!stats EFL_SAL_1986`"
+    },
+    "efl_salzburg_lions_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_SAL_1986"
+      ],
+      "choices": "Salzburg Lions (EFL, 1986) — `!stats EFL_SAL_1986`"
+    },
+    "efl salzburg lions 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_SAL_1986"
+      ],
+      "choices": "Salzburg Lions (EFL, 1986) — `!stats EFL_SAL_1986`"
+    },
+    "paris_jets": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_1986"
+      ],
+      "choices": "Paris Jets (EFL, 1986) — `!stats EFL_PAR_1986`"
+    },
+    "paris jets": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_1986"
+      ],
+      "choices": "Paris Jets (EFL, 1986) — `!stats EFL_PAR_1986`"
+    },
+    "paris_jets_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_1986"
+      ],
+      "choices": "Paris Jets (EFL, 1986) — `!stats EFL_PAR_1986`"
+    },
+    "paris jets 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_1986"
+      ],
+      "choices": "Paris Jets (EFL, 1986) — `!stats EFL_PAR_1986`"
+    },
+    "efl_par": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_1986"
+      ],
+      "choices": "Paris Jets (EFL, 1986) — `!stats EFL_PAR_1986`"
+    },
+    "efl_par_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_1986"
+      ],
+      "choices": "Paris Jets (EFL, 1986) — `!stats EFL_PAR_1986`"
+    },
+    "efl paris jets 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_1986"
+      ],
+      "choices": "Paris Jets (EFL, 1986) — `!stats EFL_PAR_1986`"
+    },
+    "efl_paris_jets_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_1986"
+      ],
+      "choices": "Paris Jets (EFL, 1986) — `!stats EFL_PAR_1986`"
+    },
+    "lugano seagulls 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_LUG_1986"
+      ],
+      "choices": "Lugano Seagulls (EFL, 1986) — `!stats EFL_LUG_1986`"
+    },
+    "lugano_seagulls_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_LUG_1986"
+      ],
+      "choices": "Lugano Seagulls (EFL, 1986) — `!stats EFL_LUG_1986`"
+    },
+    "efl_lug": {
+      "count": 1,
+      "keys": [
+        "EFL_LUG_1986"
+      ],
+      "choices": "Lugano Seagulls (EFL, 1986) — `!stats EFL_LUG_1986`"
+    },
+    "efl_lug_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_LUG_1986"
+      ],
+      "choices": "Lugano Seagulls (EFL, 1986) — `!stats EFL_LUG_1986`"
+    },
+    "efl lugano seagulls 1986": {
+      "count": 1,
+      "keys": [
+        "EFL_LUG_1986"
+      ],
+      "choices": "Lugano Seagulls (EFL, 1986) — `!stats EFL_LUG_1986`"
+    },
+    "efl_lugano_seagulls_1986": {
+      "count": 1,
+      "keys": [
+        "EFL_LUG_1986"
+      ],
+      "choices": "Lugano Seagulls (EFL, 1986) — `!stats EFL_LUG_1986`"
     }
   },
   "teams": {
@@ -347501,6 +347971,96 @@
       "league": "VB",
       "code": "WVI",
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/wvi.png"
+    },
+    "EFL_TAF_1986": {
+      "file": "teams/historical/efl_1986.json",
+      "position": 0,
+      "id": "EFL_TAF",
+      "season": 1986,
+      "name": "Vantaa TAFT",
+      "league": "EFL",
+      "code": "TAF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/taf.png"
+    },
+    "EFL_BOL_1986": {
+      "file": "teams/historical/efl_1986.json",
+      "position": 1,
+      "id": "EFL_BOL",
+      "season": 1986,
+      "name": "Bologna Doves",
+      "league": "EFL",
+      "code": "BOL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/bol.png"
+    },
+    "EFL_BIR_1986": {
+      "file": "teams/historical/efl_1986.json",
+      "position": 2,
+      "id": "EFL_BIR",
+      "season": 1986,
+      "name": "Birmingham Bulls",
+      "league": "EFL",
+      "code": "BIR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/bir.png"
+    },
+    "EFL_RAM_1986": {
+      "file": "teams/historical/efl_1986.json",
+      "position": 3,
+      "id": "EFL_RAM",
+      "season": 1986,
+      "name": "Amsterdam Rams",
+      "league": "EFL",
+      "code": "RAM",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/dutch_historical/amsterdam_rams.png"
+    },
+    "EFL_ANS_1986": {
+      "file": "teams/historical/efl_1986.json",
+      "position": 4,
+      "id": "EFL_ANS",
+      "season": 1986,
+      "name": "Ansbach Grizzlies",
+      "league": "EFL",
+      "code": "ANS",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/ans.png"
+    },
+    "EFL_LEI_1986": {
+      "file": "teams/historical/efl_1986.json",
+      "position": 5,
+      "id": "EFL_LEI",
+      "season": 1986,
+      "name": "Leicester Panthers",
+      "league": "EFL",
+      "code": "LEI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/lei.png"
+    },
+    "EFL_SAL_1986": {
+      "file": "teams/historical/efl_1986.json",
+      "position": 6,
+      "id": "EFL_SAL",
+      "season": 1986,
+      "name": "Salzburg Lions",
+      "league": "EFL",
+      "code": "SAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/sal.png"
+    },
+    "EFL_PAR_1986": {
+      "file": "teams/historical/efl_1986.json",
+      "position": 7,
+      "id": "EFL_PAR",
+      "season": 1986,
+      "name": "Paris Jets",
+      "league": "EFL",
+      "code": "PAR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/par.png"
+    },
+    "EFL_LUG_1986": {
+      "file": "teams/historical/efl_1986.json",
+      "position": 8,
+      "id": "EFL_LUG",
+      "season": 1986,
+      "name": "Lugano Seagulls",
+      "league": "EFL",
+      "code": "LUG",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/lug.png"
     }
   }
 }
