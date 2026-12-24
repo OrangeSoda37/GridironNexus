@@ -2250,7 +2250,35 @@
     "ned1 2000": "NED1_2000",
     "ned1_2000": "NED1_2000",
     "eredivisie 2000": "NED1_2000",
-    "afbn eredivisie 2000": "NED1_2000"
+    "afbn eredivisie 2000": "NED1_2000",
+    "trust 1948": "TRUST_1948",
+    "trust_1948": "TRUST_1948",
+    "trieste 1948": "TRUST_1948",
+    "trust 1949": "TRUST_1949",
+    "trust_1949": "TRUST_1949",
+    "trieste 1949": "TRUST_1949",
+    "trust 1950": "TRUST_1950",
+    "trust_1950": "TRUST_1950",
+    "trieste 1950": "TRUST_1950",
+    "trust 1951": "TRUST_1951",
+    "trust_1951": "TRUST_1951",
+    "trieste 1951": "TRUST_1951",
+    "trust 1952": "TRUST_1952",
+    "trust_1952": "TRUST_1952",
+    "trieste 1952": "TRUST_1952",
+    "trust 1953": "TRUST_1953",
+    "trust_1953": "TRUST_1953",
+    "trieste 1953": "TRUST_1953",
+    "trust 1954": "TRUST_1954",
+    "trust_1954": "TRUST_1954",
+    "trieste 1954": "TRUST_1954",
+    "trust": "TRUST",
+    "trieste united states troops": "TRUST",
+    "trieste football league": "TRUST",
+    "trust all": "TRUST_ALL",
+    "trust_all": "TRUST_ALL",
+    "trieste": "TRIESTE",
+    "free territory of trieste": "TRIESTE"
   },
   "pages": {
     "ALL": {
@@ -2267,7 +2295,7 @@
     },
     "EU": {
       "title": "🌍 European Football",
-      "body": "🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams Hungary` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`\n\n🌐 `!leagues WLAF` — historical transatlantic football (1991–1997)\n🇪🇸 Spain — `!teams Spain`\n🇬🇧 United Kingdom — `!teams United Kingdom`\n🇳🇱 Netherlands — `!teams Netherlands`\n\n🌐 `!leagues NFLE` — historical European football (1998–2006)\n\n🌐 `!leagues NFLEU` — NFL Europa (2007)\n\n🌐 `!leagues BFD` — BeNeLux Big Five Division (1999–2000)\n🇧🇪 Belgium — `!teams Belgium`\n🇱🇺 Luxembourg — `!teams Luxembourg`"
+      "body": "🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams Hungary` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`\n\n🌐 `!leagues WLAF` — historical transatlantic football (1991–1997)\n🇪🇸 Spain — `!teams Spain`\n🇬🇧 United Kingdom — `!teams United Kingdom`\n🇳🇱 Netherlands — `!teams Netherlands`\n\n🌐 `!leagues NFLE` — historical European football (1998–2006)\n\n🌐 `!leagues NFLEU` — NFL Europa (2007)\n\n🌐 `!leagues BFD` — BeNeLux Big Five Division (1999–2000)\n🇧🇪 Belgium — `!teams Belgium`\n🇱🇺 Luxembourg — `!teams Luxembourg`\n🌐 `!leagues TRUST` — Trieste military football (1948–1954)"
     },
     "AS": {
       "title": "🌏 Asian Football",
@@ -4704,6 +4732,46 @@
     "NED1_2000": {
       "title": "Dutch Eredivisie — 2000",
       "body": "Partial roster — additional clubs not yet verified.\n\n`NED1_HIL_2000` — Hilversum Hurricanes (98 OVR) 🏆\n`NED1_AMC_2000` — Amsterdam Crusaders (86 OVR)\n`NED1_TRO_2000` — Rotterdam Trojans (83 OVR)"
+    },
+    "TRUST_1948": {
+      "title": "TrUST — 1948",
+      "body": "Documented teams only; scores unavailable.\n\n`TRUST_TIG_1948` — Tigers Trieste (38 OVR) 🏆\n`TRUST_DON_1948` — Dons Trieste (28 OVR)\n`TRUST_RAM_1948` — Rams Trieste (28 OVR)\n`TRUST_RED_1948` — Redskins Trieste (28 OVR)"
+    },
+    "TRUST_1949": {
+      "title": "TrUST — 1949",
+      "body": "Documented teams only; scores unavailable.\n\n`TRUST_GLB_1949` — Golden Bears Trieste (39 OVR)\n`TRUST_TIG_1949` — Tigers Trieste (36 OVR)"
+    },
+    "TRUST_1950": {
+      "title": "TrUST — 1950",
+      "body": "Documented teams only; scores unavailable.\n\n`TRUST_GLB_1950` — Golden Bears Trieste (42 OVR) 🏆"
+    },
+    "TRUST_1951": {
+      "title": "TrUST — 1951",
+      "body": "Documented teams only; scores unavailable.\n\n`TRUST_GLB_1951` — Golden Bears Trieste (43 OVR) 🏆"
+    },
+    "TRUST_1952": {
+      "title": "TrUST — 1952",
+      "body": "Documented teams only; scores unavailable.\n\n`TRUST_GLB_1952` — Golden Bears Trieste (40 OVR)"
+    },
+    "TRUST_1953": {
+      "title": "TrUST — 1953",
+      "body": "Documented teams only; scores unavailable.\n\n`TRUST_GLB_1953` — Golden Bears Trieste (40 OVR)"
+    },
+    "TRUST_1954": {
+      "title": "TrUST — 1954",
+      "body": "Documented teams only; scores unavailable.\n\n`TRUST_GLB_1954` — Golden Bears Trieste (40 OVR)"
+    },
+    "TRUST": {
+      "title": "Trieste United States Troops",
+      "body": "Historical military football • 1948–1954\n\n`!leagues TRUST 1948`\n`!leagues TRUST 1949`\n`!leagues TRUST 1950`\n`!leagues TRUST 1951`\n`!leagues TRUST 1952`\n`!leagues TRUST 1953`\n`!leagues TRUST 1954`\n`!leagues TRUST all`"
+    },
+    "TRUST_ALL": {
+      "title": "TrUST — All clubs",
+      "body": "`TRUST_DON_1948` — Dons Trieste (28 OVR)\n`TRUST_GLB_1954` — Golden Bears Trieste (40 OVR)\n`TRUST_RAM_1948` — Rams Trieste (28 OVR)\n`TRUST_RED_1948` — Redskins Trieste (28 OVR)\n`TRUST_TIG_1949` — Tigers Trieste (36 OVR)"
+    },
+    "TRIESTE": {
+      "title": "Free Territory of Trieste",
+      "body": "`!leagues TRUST` — Historical military football"
     }
   }
 }
