@@ -288492,11 +288492,13 @@
       "choices": "Luxembourg (INT, 1999) — `!stats INT_LUX_1999`"
     },
     "amsterdam crusaders": {
-      "count": 1,
+      "count": 3,
       "keys": [
-        "NED1_AMC_2026"
+        "NED1_AMC_2026",
+        "AFLE_AMC_1995",
+        "FLE_AMC_1994"
       ],
-      "choices": "Amsterdam Crusaders (NED1, 2026) — `!stats NED1_AMC_2026`",
+      "choices": "Amsterdam Crusaders (NED1, 2026) — `!stats NED1_AMC_2026`\nAmsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`\nAmsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`",
       "all_keys": [
         "NED1_AMC_2026",
         "NED1_AMC_2025",
@@ -288524,6 +288526,8 @@
         "NED1_AMC_1998",
         "NED1_AMC_1997",
         "NED1_AMC_1996",
+        "AFLE_AMC_1995",
+        "FLE_AMC_1994",
         "NED1_AMC_1993",
         "NED1_AMC_1991",
         "NED1_AMC_1990",
@@ -288534,11 +288538,13 @@
       ]
     },
     "amsterdam_crusaders": {
-      "count": 1,
+      "count": 3,
       "keys": [
-        "NED1_AMC_2026"
+        "NED1_AMC_2026",
+        "AFLE_AMC_1995",
+        "FLE_AMC_1994"
       ],
-      "choices": "Amsterdam Crusaders (NED1, 2026) — `!stats NED1_AMC_2026`",
+      "choices": "Amsterdam Crusaders (NED1, 2026) — `!stats NED1_AMC_2026`\nAmsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`\nAmsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`",
       "all_keys": [
         "NED1_AMC_2026",
         "NED1_AMC_2025",
@@ -288566,6 +288572,8 @@
         "NED1_AMC_1998",
         "NED1_AMC_1997",
         "NED1_AMC_1996",
+        "AFLE_AMC_1995",
+        "FLE_AMC_1994",
         "NED1_AMC_1993",
         "NED1_AMC_1991",
         "NED1_AMC_1990",
@@ -297218,6 +297226,738 @@
         "TRUST_GLB_1954"
       ],
       "choices": "Golden Bears Trieste (TRUST, 1954) — `!stats TRUST_GLB_1954`"
+    },
+    "stockholm nordic vikings": {
+      "count": 2,
+      "keys": [
+        "AFLE_SNV_1995",
+        "FLE_SNV_1994"
+      ],
+      "choices": "Stockholm Nordic Vikings (AFLE, 1995) — `!stats AFLE_SNV_1995`\nStockholm Nordic Vikings (FLE, 1994) — `!stats FLE_SNV_1994`"
+    },
+    "stockholm_nordic_vikings": {
+      "count": 2,
+      "keys": [
+        "AFLE_SNV_1995",
+        "FLE_SNV_1994"
+      ],
+      "choices": "Stockholm Nordic Vikings (AFLE, 1995) — `!stats AFLE_SNV_1995`\nStockholm Nordic Vikings (FLE, 1994) — `!stats FLE_SNV_1994`"
+    },
+    "stockholm nordic vikings 1994": {
+      "count": 1,
+      "keys": [
+        "FLE_SNV_1994"
+      ],
+      "choices": "Stockholm Nordic Vikings (FLE, 1994) — `!stats FLE_SNV_1994`"
+    },
+    "stockholm_nordic_vikings_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_SNV_1994"
+      ],
+      "choices": "Stockholm Nordic Vikings (FLE, 1994) — `!stats FLE_SNV_1994`"
+    },
+    "fle_snv": {
+      "count": 1,
+      "keys": [
+        "FLE_SNV_1994"
+      ],
+      "choices": "Stockholm Nordic Vikings (FLE, 1994) — `!stats FLE_SNV_1994`"
+    },
+    "fle_snv_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_SNV_1994"
+      ],
+      "choices": "Stockholm Nordic Vikings (FLE, 1994) — `!stats FLE_SNV_1994`"
+    },
+    "fle stockholm nordic vikings 1994": {
+      "count": 1,
+      "keys": [
+        "FLE_SNV_1994"
+      ],
+      "choices": "Stockholm Nordic Vikings (FLE, 1994) — `!stats FLE_SNV_1994`"
+    },
+    "fle_stockholm_nordic_vikings_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_SNV_1994"
+      ],
+      "choices": "Stockholm Nordic Vikings (FLE, 1994) — `!stats FLE_SNV_1994`"
+    },
+    "hamburg_blue_devils": {
+      "count": 1,
+      "keys": [
+        "FLE_HBD_1994"
+      ],
+      "choices": "Hamburg Blue Devils (FLE, 1994) — `!stats FLE_HBD_1994`"
+    },
+    "hamburg blue devils": {
+      "count": 1,
+      "keys": [
+        "FLE_HBD_1994"
+      ],
+      "choices": "Hamburg Blue Devils (FLE, 1994) — `!stats FLE_HBD_1994`"
+    },
+    "hamburg_blue_devils_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_HBD_1994"
+      ],
+      "choices": "Hamburg Blue Devils (FLE, 1994) — `!stats FLE_HBD_1994`"
+    },
+    "hamburg blue devils 1994": {
+      "count": 1,
+      "keys": [
+        "FLE_HBD_1994"
+      ],
+      "choices": "Hamburg Blue Devils (FLE, 1994) — `!stats FLE_HBD_1994`"
+    },
+    "fle_hbd": {
+      "count": 1,
+      "keys": [
+        "FLE_HBD_1994"
+      ],
+      "choices": "Hamburg Blue Devils (FLE, 1994) — `!stats FLE_HBD_1994`"
+    },
+    "fle_hbd_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_HBD_1994"
+      ],
+      "choices": "Hamburg Blue Devils (FLE, 1994) — `!stats FLE_HBD_1994`"
+    },
+    "fle hamburg blue devils 1994": {
+      "count": 1,
+      "keys": [
+        "FLE_HBD_1994"
+      ],
+      "choices": "Hamburg Blue Devils (FLE, 1994) — `!stats FLE_HBD_1994`"
+    },
+    "fle_hamburg_blue_devils_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_HBD_1994"
+      ],
+      "choices": "Hamburg Blue Devils (FLE, 1994) — `!stats FLE_HBD_1994`"
+    },
+    "munich_thunder": {
+      "count": 1,
+      "keys": [
+        "FLE_MTH_1994"
+      ],
+      "choices": "Munich Thunder (FLE, 1994) — `!stats FLE_MTH_1994`"
+    },
+    "munich thunder": {
+      "count": 1,
+      "keys": [
+        "FLE_MTH_1994"
+      ],
+      "choices": "Munich Thunder (FLE, 1994) — `!stats FLE_MTH_1994`"
+    },
+    "munich_thunder_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_MTH_1994"
+      ],
+      "choices": "Munich Thunder (FLE, 1994) — `!stats FLE_MTH_1994`"
+    },
+    "munich thunder 1994": {
+      "count": 1,
+      "keys": [
+        "FLE_MTH_1994"
+      ],
+      "choices": "Munich Thunder (FLE, 1994) — `!stats FLE_MTH_1994`"
+    },
+    "fle_mth": {
+      "count": 1,
+      "keys": [
+        "FLE_MTH_1994"
+      ],
+      "choices": "Munich Thunder (FLE, 1994) — `!stats FLE_MTH_1994`"
+    },
+    "fle_mth_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_MTH_1994"
+      ],
+      "choices": "Munich Thunder (FLE, 1994) — `!stats FLE_MTH_1994`"
+    },
+    "fle_munich_thunder_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_MTH_1994"
+      ],
+      "choices": "Munich Thunder (FLE, 1994) — `!stats FLE_MTH_1994`"
+    },
+    "fle munich thunder 1994": {
+      "count": 1,
+      "keys": [
+        "FLE_MTH_1994"
+      ],
+      "choices": "Munich Thunder (FLE, 1994) — `!stats FLE_MTH_1994`"
+    },
+    "amsterdam crusaders 1994": {
+      "count": 1,
+      "keys": [
+        "FLE_AMC_1994"
+      ],
+      "choices": "Amsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`"
+    },
+    "amsterdam_crusaders_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_AMC_1994"
+      ],
+      "choices": "Amsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`"
+    },
+    "fle_amc": {
+      "count": 1,
+      "keys": [
+        "FLE_AMC_1994"
+      ],
+      "choices": "Amsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`"
+    },
+    "fle_amc_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_AMC_1994"
+      ],
+      "choices": "Amsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`"
+    },
+    "fle amsterdam crusaders 1994": {
+      "count": 1,
+      "keys": [
+        "FLE_AMC_1994"
+      ],
+      "choices": "Amsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`"
+    },
+    "fle_amsterdam_crusaders_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_AMC_1994"
+      ],
+      "choices": "Amsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`"
+    },
+    "great_britain_spartans": {
+      "count": 2,
+      "keys": [
+        "AFLE_GBS_1995",
+        "FLE_GBS_1994"
+      ],
+      "choices": "Great Britain Spartans (AFLE, 1995) — `!stats AFLE_GBS_1995`\nGreat Britain Spartans (FLE, 1994) — `!stats FLE_GBS_1994`"
+    },
+    "great britain spartans": {
+      "count": 2,
+      "keys": [
+        "AFLE_GBS_1995",
+        "FLE_GBS_1994"
+      ],
+      "choices": "Great Britain Spartans (AFLE, 1995) — `!stats AFLE_GBS_1995`\nGreat Britain Spartans (FLE, 1994) — `!stats FLE_GBS_1994`"
+    },
+    "great britain spartans 1994": {
+      "count": 1,
+      "keys": [
+        "FLE_GBS_1994"
+      ],
+      "choices": "Great Britain Spartans (FLE, 1994) — `!stats FLE_GBS_1994`"
+    },
+    "great_britain_spartans_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_GBS_1994"
+      ],
+      "choices": "Great Britain Spartans (FLE, 1994) — `!stats FLE_GBS_1994`"
+    },
+    "fle_gbs": {
+      "count": 1,
+      "keys": [
+        "FLE_GBS_1994"
+      ],
+      "choices": "Great Britain Spartans (FLE, 1994) — `!stats FLE_GBS_1994`"
+    },
+    "fle_gbs_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_GBS_1994"
+      ],
+      "choices": "Great Britain Spartans (FLE, 1994) — `!stats FLE_GBS_1994`"
+    },
+    "fle_great_britain_spartans_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_GBS_1994"
+      ],
+      "choices": "Great Britain Spartans (FLE, 1994) — `!stats FLE_GBS_1994`"
+    },
+    "fle great britain spartans 1994": {
+      "count": 1,
+      "keys": [
+        "FLE_GBS_1994"
+      ],
+      "choices": "Great Britain Spartans (FLE, 1994) — `!stats FLE_GBS_1994`"
+    },
+    "frankfurt gamblers": {
+      "count": 1,
+      "keys": [
+        "FLE_FGA_1994"
+      ],
+      "choices": "Frankfurt Gamblers (FLE, 1994) — `!stats FLE_FGA_1994`"
+    },
+    "frankfurt_gamblers": {
+      "count": 1,
+      "keys": [
+        "FLE_FGA_1994"
+      ],
+      "choices": "Frankfurt Gamblers (FLE, 1994) — `!stats FLE_FGA_1994`"
+    },
+    "frankfurt gamblers 1994": {
+      "count": 1,
+      "keys": [
+        "FLE_FGA_1994"
+      ],
+      "choices": "Frankfurt Gamblers (FLE, 1994) — `!stats FLE_FGA_1994`"
+    },
+    "frankfurt_gamblers_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_FGA_1994"
+      ],
+      "choices": "Frankfurt Gamblers (FLE, 1994) — `!stats FLE_FGA_1994`"
+    },
+    "fle_fga": {
+      "count": 1,
+      "keys": [
+        "FLE_FGA_1994"
+      ],
+      "choices": "Frankfurt Gamblers (FLE, 1994) — `!stats FLE_FGA_1994`"
+    },
+    "fle_fga_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_FGA_1994"
+      ],
+      "choices": "Frankfurt Gamblers (FLE, 1994) — `!stats FLE_FGA_1994`"
+    },
+    "fle frankfurt gamblers 1994": {
+      "count": 1,
+      "keys": [
+        "FLE_FGA_1994"
+      ],
+      "choices": "Frankfurt Gamblers (FLE, 1994) — `!stats FLE_FGA_1994`"
+    },
+    "fle_frankfurt_gamblers_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_FGA_1994"
+      ],
+      "choices": "Frankfurt Gamblers (FLE, 1994) — `!stats FLE_FGA_1994`"
+    },
+    "berlin bears": {
+      "count": 1,
+      "keys": [
+        "FLE_BBE_1994"
+      ],
+      "choices": "Berlin Bears (FLE, 1994) — `!stats FLE_BBE_1994`"
+    },
+    "berlin_bears": {
+      "count": 1,
+      "keys": [
+        "FLE_BBE_1994"
+      ],
+      "choices": "Berlin Bears (FLE, 1994) — `!stats FLE_BBE_1994`"
+    },
+    "berlin_bears_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_BBE_1994"
+      ],
+      "choices": "Berlin Bears (FLE, 1994) — `!stats FLE_BBE_1994`"
+    },
+    "berlin bears 1994": {
+      "count": 1,
+      "keys": [
+        "FLE_BBE_1994"
+      ],
+      "choices": "Berlin Bears (FLE, 1994) — `!stats FLE_BBE_1994`"
+    },
+    "fle_bbe": {
+      "count": 1,
+      "keys": [
+        "FLE_BBE_1994"
+      ],
+      "choices": "Berlin Bears (FLE, 1994) — `!stats FLE_BBE_1994`"
+    },
+    "fle_bbe_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_BBE_1994"
+      ],
+      "choices": "Berlin Bears (FLE, 1994) — `!stats FLE_BBE_1994`"
+    },
+    "fle berlin bears 1994": {
+      "count": 1,
+      "keys": [
+        "FLE_BBE_1994"
+      ],
+      "choices": "Berlin Bears (FLE, 1994) — `!stats FLE_BBE_1994`"
+    },
+    "fle_berlin_bears_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_BBE_1994"
+      ],
+      "choices": "Berlin Bears (FLE, 1994) — `!stats FLE_BBE_1994`"
+    },
+    "helsinki roosters": {
+      "count": 1,
+      "keys": [
+        "FLE_HRO_1994"
+      ],
+      "choices": "Helsinki Roosters (FLE, 1994) — `!stats FLE_HRO_1994`"
+    },
+    "helsinki_roosters": {
+      "count": 1,
+      "keys": [
+        "FLE_HRO_1994"
+      ],
+      "choices": "Helsinki Roosters (FLE, 1994) — `!stats FLE_HRO_1994`"
+    },
+    "helsinki roosters 1994": {
+      "count": 1,
+      "keys": [
+        "FLE_HRO_1994"
+      ],
+      "choices": "Helsinki Roosters (FLE, 1994) — `!stats FLE_HRO_1994`"
+    },
+    "helsinki_roosters_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_HRO_1994"
+      ],
+      "choices": "Helsinki Roosters (FLE, 1994) — `!stats FLE_HRO_1994`"
+    },
+    "fle_hro": {
+      "count": 1,
+      "keys": [
+        "FLE_HRO_1994"
+      ],
+      "choices": "Helsinki Roosters (FLE, 1994) — `!stats FLE_HRO_1994`"
+    },
+    "fle_hro_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_HRO_1994"
+      ],
+      "choices": "Helsinki Roosters (FLE, 1994) — `!stats FLE_HRO_1994`"
+    },
+    "fle helsinki roosters 1994": {
+      "count": 1,
+      "keys": [
+        "FLE_HRO_1994"
+      ],
+      "choices": "Helsinki Roosters (FLE, 1994) — `!stats FLE_HRO_1994`"
+    },
+    "fle_helsinki_roosters_1994": {
+      "count": 1,
+      "keys": [
+        "FLE_HRO_1994"
+      ],
+      "choices": "Helsinki Roosters (FLE, 1994) — `!stats FLE_HRO_1994`"
+    },
+    "stockholm nordic vikings 1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_SNV_1995"
+      ],
+      "choices": "Stockholm Nordic Vikings (AFLE, 1995) — `!stats AFLE_SNV_1995`"
+    },
+    "stockholm_nordic_vikings_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_SNV_1995"
+      ],
+      "choices": "Stockholm Nordic Vikings (AFLE, 1995) — `!stats AFLE_SNV_1995`"
+    },
+    "afle_snv": {
+      "count": 1,
+      "keys": [
+        "AFLE_SNV_1995"
+      ],
+      "choices": "Stockholm Nordic Vikings (AFLE, 1995) — `!stats AFLE_SNV_1995`"
+    },
+    "afle_snv_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_SNV_1995"
+      ],
+      "choices": "Stockholm Nordic Vikings (AFLE, 1995) — `!stats AFLE_SNV_1995`"
+    },
+    "afle_stockholm_nordic_vikings_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_SNV_1995"
+      ],
+      "choices": "Stockholm Nordic Vikings (AFLE, 1995) — `!stats AFLE_SNV_1995`"
+    },
+    "afle stockholm nordic vikings 1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_SNV_1995"
+      ],
+      "choices": "Stockholm Nordic Vikings (AFLE, 1995) — `!stats AFLE_SNV_1995`"
+    },
+    "bergamo_lions": {
+      "count": 1,
+      "keys": [
+        "AFLE_BLI_1995"
+      ],
+      "choices": "Bergamo Lions (AFLE, 1995) — `!stats AFLE_BLI_1995`"
+    },
+    "bergamo lions": {
+      "count": 1,
+      "keys": [
+        "AFLE_BLI_1995"
+      ],
+      "choices": "Bergamo Lions (AFLE, 1995) — `!stats AFLE_BLI_1995`"
+    },
+    "bergamo_lions_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_BLI_1995"
+      ],
+      "choices": "Bergamo Lions (AFLE, 1995) — `!stats AFLE_BLI_1995`"
+    },
+    "bergamo lions 1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_BLI_1995"
+      ],
+      "choices": "Bergamo Lions (AFLE, 1995) — `!stats AFLE_BLI_1995`"
+    },
+    "afle_bli": {
+      "count": 1,
+      "keys": [
+        "AFLE_BLI_1995"
+      ],
+      "choices": "Bergamo Lions (AFLE, 1995) — `!stats AFLE_BLI_1995`"
+    },
+    "afle_bli_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_BLI_1995"
+      ],
+      "choices": "Bergamo Lions (AFLE, 1995) — `!stats AFLE_BLI_1995`"
+    },
+    "afle bergamo lions 1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_BLI_1995"
+      ],
+      "choices": "Bergamo Lions (AFLE, 1995) — `!stats AFLE_BLI_1995`"
+    },
+    "afle_bergamo_lions_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_BLI_1995"
+      ],
+      "choices": "Bergamo Lions (AFLE, 1995) — `!stats AFLE_BLI_1995`"
+    },
+    "amsterdam_crusaders_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_AMC_1995"
+      ],
+      "choices": "Amsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`"
+    },
+    "amsterdam crusaders 1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_AMC_1995"
+      ],
+      "choices": "Amsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`"
+    },
+    "afle_amc": {
+      "count": 1,
+      "keys": [
+        "AFLE_AMC_1995"
+      ],
+      "choices": "Amsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`"
+    },
+    "afle_amc_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_AMC_1995"
+      ],
+      "choices": "Amsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`"
+    },
+    "afle amsterdam crusaders 1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_AMC_1995"
+      ],
+      "choices": "Amsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`"
+    },
+    "afle_amsterdam_crusaders_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_AMC_1995"
+      ],
+      "choices": "Amsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`"
+    },
+    "frankfurt_knights": {
+      "count": 1,
+      "keys": [
+        "AFLE_FKN_1995"
+      ],
+      "choices": "Frankfurt Knights (AFLE, 1995) — `!stats AFLE_FKN_1995`"
+    },
+    "frankfurt knights": {
+      "count": 1,
+      "keys": [
+        "AFLE_FKN_1995"
+      ],
+      "choices": "Frankfurt Knights (AFLE, 1995) — `!stats AFLE_FKN_1995`"
+    },
+    "frankfurt knights 1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_FKN_1995"
+      ],
+      "choices": "Frankfurt Knights (AFLE, 1995) — `!stats AFLE_FKN_1995`"
+    },
+    "frankfurt_knights_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_FKN_1995"
+      ],
+      "choices": "Frankfurt Knights (AFLE, 1995) — `!stats AFLE_FKN_1995`"
+    },
+    "afle_fkn": {
+      "count": 1,
+      "keys": [
+        "AFLE_FKN_1995"
+      ],
+      "choices": "Frankfurt Knights (AFLE, 1995) — `!stats AFLE_FKN_1995`"
+    },
+    "afle_fkn_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_FKN_1995"
+      ],
+      "choices": "Frankfurt Knights (AFLE, 1995) — `!stats AFLE_FKN_1995`"
+    },
+    "afle_frankfurt_knights_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_FKN_1995"
+      ],
+      "choices": "Frankfurt Knights (AFLE, 1995) — `!stats AFLE_FKN_1995`"
+    },
+    "afle frankfurt knights 1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_FKN_1995"
+      ],
+      "choices": "Frankfurt Knights (AFLE, 1995) — `!stats AFLE_FKN_1995`"
+    },
+    "great_britain_spartans_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_GBS_1995"
+      ],
+      "choices": "Great Britain Spartans (AFLE, 1995) — `!stats AFLE_GBS_1995`"
+    },
+    "great britain spartans 1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_GBS_1995"
+      ],
+      "choices": "Great Britain Spartans (AFLE, 1995) — `!stats AFLE_GBS_1995`"
+    },
+    "afle_gbs": {
+      "count": 1,
+      "keys": [
+        "AFLE_GBS_1995"
+      ],
+      "choices": "Great Britain Spartans (AFLE, 1995) — `!stats AFLE_GBS_1995`"
+    },
+    "afle_gbs_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_GBS_1995"
+      ],
+      "choices": "Great Britain Spartans (AFLE, 1995) — `!stats AFLE_GBS_1995`"
+    },
+    "afle great britain spartans 1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_GBS_1995"
+      ],
+      "choices": "Great Britain Spartans (AFLE, 1995) — `!stats AFLE_GBS_1995`"
+    },
+    "afle_great_britain_spartans_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_GBS_1995"
+      ],
+      "choices": "Great Britain Spartans (AFLE, 1995) — `!stats AFLE_GBS_1995`"
+    },
+    "bayern_blue_falcons": {
+      "count": 1,
+      "keys": [
+        "AFLE_BBF_1995"
+      ],
+      "choices": "Bayern Blue Falcons (AFLE, 1995) — `!stats AFLE_BBF_1995`"
+    },
+    "bayern blue falcons": {
+      "count": 1,
+      "keys": [
+        "AFLE_BBF_1995"
+      ],
+      "choices": "Bayern Blue Falcons (AFLE, 1995) — `!stats AFLE_BBF_1995`"
+    },
+    "bayern blue falcons 1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_BBF_1995"
+      ],
+      "choices": "Bayern Blue Falcons (AFLE, 1995) — `!stats AFLE_BBF_1995`"
+    },
+    "bayern_blue_falcons_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_BBF_1995"
+      ],
+      "choices": "Bayern Blue Falcons (AFLE, 1995) — `!stats AFLE_BBF_1995`"
+    },
+    "afle_bbf": {
+      "count": 1,
+      "keys": [
+        "AFLE_BBF_1995"
+      ],
+      "choices": "Bayern Blue Falcons (AFLE, 1995) — `!stats AFLE_BBF_1995`"
+    },
+    "afle_bbf_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_BBF_1995"
+      ],
+      "choices": "Bayern Blue Falcons (AFLE, 1995) — `!stats AFLE_BBF_1995`"
+    },
+    "afle_bayern_blue_falcons_1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_BBF_1995"
+      ],
+      "choices": "Bayern Blue Falcons (AFLE, 1995) — `!stats AFLE_BBF_1995`"
+    },
+    "afle bayern blue falcons 1995": {
+      "count": 1,
+      "keys": [
+        "AFLE_BBF_1995"
+      ],
+      "choices": "Bayern Blue Falcons (AFLE, 1995) — `!stats AFLE_BBF_1995`"
     }
   },
   "teams": {
@@ -346391,6 +347131,146 @@
       "league": "TRUST",
       "code": "GLB",
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/trust/glb.png"
+    },
+    "FLE_SNV_1994": {
+      "file": "teams/historical/fle_1994.json",
+      "position": 0,
+      "id": "FLE_SNV",
+      "season": 1994,
+      "name": "Stockholm Nordic Vikings",
+      "league": "FLE",
+      "code": "SNV",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/snv.png"
+    },
+    "FLE_HBD_1994": {
+      "file": "teams/historical/fle_1994.json",
+      "position": 1,
+      "id": "FLE_HBD",
+      "season": 1994,
+      "name": "Hamburg Blue Devils",
+      "league": "FLE",
+      "code": "HBD",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/hbd.png"
+    },
+    "FLE_MTH_1994": {
+      "file": "teams/historical/fle_1994.json",
+      "position": 2,
+      "id": "FLE_MTH",
+      "season": 1994,
+      "name": "Munich Thunder",
+      "league": "FLE",
+      "code": "MTH",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/mth.png"
+    },
+    "FLE_AMC_1994": {
+      "file": "teams/historical/fle_1994.json",
+      "position": 3,
+      "id": "FLE_AMC",
+      "season": 1994,
+      "name": "Amsterdam Crusaders",
+      "league": "FLE",
+      "code": "AMC",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/amc.png"
+    },
+    "FLE_GBS_1994": {
+      "file": "teams/historical/fle_1994.json",
+      "position": 4,
+      "id": "FLE_GBS",
+      "season": 1994,
+      "name": "Great Britain Spartans",
+      "league": "FLE",
+      "code": "GBS",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/gbs.png"
+    },
+    "FLE_FGA_1994": {
+      "file": "teams/historical/fle_1994.json",
+      "position": 5,
+      "id": "FLE_FGA",
+      "season": 1994,
+      "name": "Frankfurt Gamblers",
+      "league": "FLE",
+      "code": "FGA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/fga.png"
+    },
+    "FLE_BBE_1994": {
+      "file": "teams/historical/fle_1994.json",
+      "position": 6,
+      "id": "FLE_BBE",
+      "season": 1994,
+      "name": "Berlin Bears",
+      "league": "FLE",
+      "code": "BBE",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/bbe.png"
+    },
+    "FLE_HRO_1994": {
+      "file": "teams/historical/fle_1994.json",
+      "position": 7,
+      "id": "FLE_HRO",
+      "season": 1994,
+      "name": "Helsinki Roosters",
+      "league": "FLE",
+      "code": "HRO",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/hro.png"
+    },
+    "AFLE_SNV_1995": {
+      "file": "teams/historical/afle_1995.json",
+      "position": 0,
+      "id": "AFLE_SNV",
+      "season": 1995,
+      "name": "Stockholm Nordic Vikings",
+      "league": "AFLE",
+      "code": "SNV",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/snv.png"
+    },
+    "AFLE_BLI_1995": {
+      "file": "teams/historical/afle_1995.json",
+      "position": 1,
+      "id": "AFLE_BLI",
+      "season": 1995,
+      "name": "Bergamo Lions",
+      "league": "AFLE",
+      "code": "BLI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/bli.png"
+    },
+    "AFLE_AMC_1995": {
+      "file": "teams/historical/afle_1995.json",
+      "position": 2,
+      "id": "AFLE_AMC",
+      "season": 1995,
+      "name": "Amsterdam Crusaders",
+      "league": "AFLE",
+      "code": "AMC",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/amc.png"
+    },
+    "AFLE_FKN_1995": {
+      "file": "teams/historical/afle_1995.json",
+      "position": 3,
+      "id": "AFLE_FKN",
+      "season": 1995,
+      "name": "Frankfurt Knights",
+      "league": "AFLE",
+      "code": "FKN",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/fkn.png"
+    },
+    "AFLE_GBS_1995": {
+      "file": "teams/historical/afle_1995.json",
+      "position": 4,
+      "id": "AFLE_GBS",
+      "season": 1995,
+      "name": "Great Britain Spartans",
+      "league": "AFLE",
+      "code": "GBS",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/gbs.png"
+    },
+    "AFLE_BBF_1995": {
+      "file": "teams/historical/afle_1995.json",
+      "position": 5,
+      "id": "AFLE_BBF",
+      "season": 1995,
+      "name": "Bayern Blue Falcons",
+      "league": "AFLE",
+      "code": "BBF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/bbf.png"
     }
   }
 }

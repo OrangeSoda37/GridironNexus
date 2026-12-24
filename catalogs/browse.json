@@ -2278,7 +2278,15 @@
     "trust all": "TRUST_ALL",
     "trust_all": "TRUST_ALL",
     "trieste": "TRIESTE",
-    "free territory of trieste": "TRIESTE"
+    "free territory of trieste": "TRIESTE",
+    "fle 1994": "FLE_1994",
+    "fle_1994": "FLE_1994",
+    "fle": "FLE",
+    "football league of europe": "FLE",
+    "fle all": "FLE",
+    "afle 1995": "AFLE_1995",
+    "afle_1995": "AFLE_1995",
+    "fle 1995": "AFLE_1995"
   },
   "pages": {
     "ALL": {
@@ -2295,7 +2303,7 @@
     },
     "EU": {
       "title": "🌍 European Football",
-      "body": "🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams Hungary` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`\n\n🌐 `!leagues WLAF` — historical transatlantic football (1991–1997)\n🇪🇸 Spain — `!teams Spain`\n🇬🇧 United Kingdom — `!teams United Kingdom`\n🇳🇱 Netherlands — `!teams Netherlands`\n\n🌐 `!leagues NFLE` — historical European football (1998–2006)\n\n🌐 `!leagues NFLEU` — NFL Europa (2007)\n\n🌐 `!leagues BFD` — BeNeLux Big Five Division (1999–2000)\n🇧🇪 Belgium — `!teams Belgium`\n🇱🇺 Luxembourg — `!teams Luxembourg`\n🌐 `!leagues TRUST` — Trieste military football (1948–1954)"
+      "body": "🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams Hungary` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`\n\n🌐 `!leagues WLAF` — historical transatlantic football (1991–1997)\n🇪🇸 Spain — `!teams Spain`\n🇬🇧 United Kingdom — `!teams United Kingdom`\n🇳🇱 Netherlands — `!teams Netherlands`\n\n🌐 `!leagues NFLE` — historical European football (1998–2006)\n\n🌐 `!leagues NFLEU` — NFL Europa (2007)\n\n🌐 `!leagues BFD` — BeNeLux Big Five Division (1999–2000)\n🇧🇪 Belgium — `!teams Belgium`\n🇱🇺 Luxembourg — `!teams Luxembourg`\n🌐 `!leagues TRUST` — Trieste military football (1948–1954)\n🌐 `!leagues FLE` — Football League of Europe (1994)\n🌐 `!leagues AFLE` — American Football League of Europe (1995)"
     },
     "AS": {
       "title": "🌏 Asian Football",
@@ -4772,6 +4780,18 @@
     "TRIESTE": {
       "title": "Free Territory of Trieste",
       "body": "`!leagues TRUST` — Historical military football"
+    },
+    "FLE_1994": {
+      "title": "Football League of Europe — 1994",
+      "body": "`FLE_SNV_1994` — Stockholm Nordic Vikings (105 OVR) 🏆\n`FLE_HBD_1994` — Hamburg Blue Devils (98 OVR)\n`FLE_MTH_1994` — Munich Thunder (94 OVR)\n`FLE_AMC_1994` — Amsterdam Crusaders (91 OVR)\n`FLE_GBS_1994` — Great Britain Spartans (85 OVR)\n`FLE_FGA_1994` — Frankfurt Gamblers (77 OVR)\n`FLE_BBE_1994` — Berlin Bears (73 OVR)\n`FLE_HRO_1994` — Helsinki Roosters (72 OVR)"
+    },
+    "FLE": {
+      "title": "Football League of Europe",
+      "body": "`FLE_SNV_1994` — Stockholm Nordic Vikings (105 OVR) 🏆\n`FLE_HBD_1994` — Hamburg Blue Devils (98 OVR)\n`FLE_MTH_1994` — Munich Thunder (94 OVR)\n`FLE_AMC_1994` — Amsterdam Crusaders (91 OVR)\n`FLE_GBS_1994` — Great Britain Spartans (85 OVR)\n`FLE_FGA_1994` — Frankfurt Gamblers (77 OVR)\n`FLE_BBE_1994` — Berlin Bears (73 OVR)\n`FLE_HRO_1994` — Helsinki Roosters (72 OVR)\n\n`!leagues AFLE` — Other season"
+    },
+    "AFLE_1995": {
+      "title": "American Football League of Europe — 1995",
+      "body": "`AFLE_SNV_1995` — Stockholm Nordic Vikings (100 OVR) 🏆\n`AFLE_BLI_1995` — Bergamo Lions (98 OVR)\n`AFLE_AMC_1995` — Amsterdam Crusaders (92 OVR)\n`AFLE_FKN_1995` — Frankfurt Knights (85 OVR)\n`AFLE_GBS_1995` — Great Britain Spartans (76 OVR)\n`AFLE_BBF_1995` — Bayern Blue Falcons (56 OVR)"
     }
   }
 }
