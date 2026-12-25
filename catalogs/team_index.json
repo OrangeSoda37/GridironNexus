@@ -23872,20 +23872,22 @@
       ]
     },
     "vienna vikings": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "AFL_AT_AVV_2027",
         "AFLE_VIK_2026",
-        "ELF_VIK_2025"
+        "ELF_VIK_2025",
+        "EFL_WVI_1995"
       ],
-      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`\nVienna Vikings (AFLE, 2026) — `!stats AFLE_VIK_2026`\nVienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`",
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`\nVienna Vikings (AFLE, 2026) — `!stats AFLE_VIK_2026`\nVienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`\nVienna Vikings (EFL, 1995) — `!stats EFL_WVI_1995`",
       "all_keys": [
         "AFL_AT_AVV_2027",
         "AFLE_VIK_2026",
         "ELF_VIK_2025",
         "ELF_VIK_2024",
         "ELF_VIK_2023",
-        "ELF_VIK_2022"
+        "ELF_VIK_2022",
+        "EFL_WVI_1995"
       ]
     },
     "vik": {
@@ -74556,17 +74558,27 @@
       "count": 2,
       "keys": [
         "GFL_DUP_2026",
-        "EFL_DUP_1993"
+        "EFL_DUP_1995"
       ],
-      "choices": "Düsseldorf Panther (GFL, 2026) — `!stats GFL_DUP_2026`\nDüsseldorf Panther (EFL, 1993) — `!stats EFL_DUP_1993`"
+      "choices": "Düsseldorf Panther (GFL, 2026) — `!stats GFL_DUP_2026`\nDüsseldorf Panther (EFL, 1995) — `!stats EFL_DUP_1995`",
+      "all_keys": [
+        "GFL_DUP_2026",
+        "EFL_DUP_1995",
+        "EFL_DUP_1993"
+      ]
     },
     "düsseldorf_panther": {
       "count": 2,
       "keys": [
         "GFL_DUP_2026",
-        "EFL_DUP_1993"
+        "EFL_DUP_1995"
       ],
-      "choices": "Düsseldorf Panther (GFL, 2026) — `!stats GFL_DUP_2026`\nDüsseldorf Panther (EFL, 1993) — `!stats EFL_DUP_1993`"
+      "choices": "Düsseldorf Panther (GFL, 2026) — `!stats GFL_DUP_2026`\nDüsseldorf Panther (EFL, 1995) — `!stats EFL_DUP_1995`",
+      "all_keys": [
+        "GFL_DUP_2026",
+        "EFL_DUP_1995",
+        "EFL_DUP_1993"
+      ]
     },
     "duesseldorf panther": {
       "count": 1,
@@ -221704,18 +221716,20 @@
       "choices": "Raiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`"
     },
     "vienna_vikings": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "AFLE_VIK_2026",
-        "ELF_VIK_2025"
+        "ELF_VIK_2025",
+        "EFL_WVI_1995"
       ],
-      "choices": "Vienna Vikings (AFLE, 2026) — `!stats AFLE_VIK_2026`\nVienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`",
+      "choices": "Vienna Vikings (AFLE, 2026) — `!stats AFLE_VIK_2026`\nVienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`\nVienna Vikings (EFL, 1995) — `!stats EFL_WVI_1995`",
       "all_keys": [
         "AFLE_VIK_2026",
         "ELF_VIK_2025",
         "ELF_VIK_2024",
         "ELF_VIK_2023",
-        "ELF_VIK_2022"
+        "ELF_VIK_2022",
+        "EFL_WVI_1995"
       ]
     },
     "vienna_vikings_2025": {
@@ -287858,14 +287872,15 @@
       "choices": "Tournai Cardinals (BFD, 1999) — `!stats BFD_CAR_1999`"
     },
     "rotterdam trojans": {
-      "count": 4,
+      "count": 5,
       "keys": [
         "NED1_TRO_2023",
         "NED1_TRO_2022",
         "NED1_TRO_2018",
-        "BFD_TRO_2000"
+        "BFD_TRO_2000",
+        "EFL_TRO_1995"
       ],
-      "choices": "Rotterdam Trojans (NED1, 2023) — `!stats NED1_TRO_2023`\n010 Trojans (NED1, 2022) — `!stats NED1_TRO_2022`\n010 Trojans / Spijkenisse Scouts (NED1, 2018) — `!stats NED1_TRO_2018`\nRotterdam Trojans (BFD, 2000) — `!stats BFD_TRO_2000`",
+      "choices": "Rotterdam Trojans (NED1, 2023) — `!stats NED1_TRO_2023`\n010 Trojans (NED1, 2022) — `!stats NED1_TRO_2022`\n010 Trojans / Spijkenisse Scouts (NED1, 2018) — `!stats NED1_TRO_2018`\nRotterdam Trojans (BFD, 2000) — `!stats BFD_TRO_2000`\nRotterdam Trojans (EFL, 1995) — `!stats EFL_TRO_1995`",
       "all_keys": [
         "NED1_TRO_2023",
         "NED1_TRO_2022",
@@ -287886,6 +287901,7 @@
         "NED1_TRO_1998",
         "NED1_TRO_1997",
         "NED1_TRO_1996",
+        "EFL_TRO_1995",
         "NED1_TRO_1995",
         "NED1_TRO_1994",
         "NED1_TRO_1993",
@@ -287893,14 +287909,15 @@
       ]
     },
     "rotterdam_trojans": {
-      "count": 4,
+      "count": 5,
       "keys": [
         "NED1_TRO_2023",
         "NED1_TRO_2022",
         "NED1_TRO_2018",
-        "BFD_TRO_2000"
+        "BFD_TRO_2000",
+        "EFL_TRO_1995"
       ],
-      "choices": "Rotterdam Trojans (NED1, 2023) — `!stats NED1_TRO_2023`\n010 Trojans (NED1, 2022) — `!stats NED1_TRO_2022`\n010 Trojans / Spijkenisse Scouts (NED1, 2018) — `!stats NED1_TRO_2018`\nRotterdam Trojans (BFD, 2000) — `!stats BFD_TRO_2000`",
+      "choices": "Rotterdam Trojans (NED1, 2023) — `!stats NED1_TRO_2023`\n010 Trojans (NED1, 2022) — `!stats NED1_TRO_2022`\n010 Trojans / Spijkenisse Scouts (NED1, 2018) — `!stats NED1_TRO_2018`\nRotterdam Trojans (BFD, 2000) — `!stats BFD_TRO_2000`\nRotterdam Trojans (EFL, 1995) — `!stats EFL_TRO_1995`",
       "all_keys": [
         "NED1_TRO_2023",
         "NED1_TRO_2022",
@@ -287921,6 +287938,7 @@
         "NED1_TRO_1998",
         "NED1_TRO_1997",
         "NED1_TRO_1996",
+        "EFL_TRO_1995",
         "NED1_TRO_1995",
         "NED1_TRO_1994",
         "NED1_TRO_1993",
@@ -295998,18 +296016,20 @@
       "choices": "Tilburg Steelers (NED1, 1995) — `!stats NED1_TIL_1995`"
     },
     "rotterdam trojans 1995": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "EFL_TRO_1995",
         "NED1_TRO_1995"
       ],
-      "choices": "Rotterdam Trojans (NED1, 1995) — `!stats NED1_TRO_1995`"
+      "choices": "Rotterdam Trojans (EFL, 1995) — `!stats EFL_TRO_1995`\nRotterdam Trojans (NED1, 1995) — `!stats NED1_TRO_1995`"
     },
     "rotterdam_trojans_1995": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "EFL_TRO_1995",
         "NED1_TRO_1995"
       ],
-      "choices": "Rotterdam Trojans (NED1, 1995) — `!stats NED1_TRO_1995`"
+      "choices": "Rotterdam Trojans (EFL, 1995) — `!stats EFL_TRO_1995`\nRotterdam Trojans (NED1, 1995) — `!stats NED1_TRO_1995`"
     },
     "ned1_tro_1995": {
       "count": 1,
@@ -298364,10 +298384,11 @@
     "birmingham_bulls": {
       "count": 1,
       "keys": [
-        "EFL_BIR_1992"
+        "EFL_BIR_1995"
       ],
-      "choices": "Birmingham Bulls (EFL, 1992) — `!stats EFL_BIR_1992`",
+      "choices": "Birmingham Bulls (EFL, 1995) — `!stats EFL_BIR_1995`",
       "all_keys": [
+        "EFL_BIR_1995",
         "EFL_BIR_1992",
         "EFL_BIR_1989",
         "EFL_BIR_1986"
@@ -298376,10 +298397,11 @@
     "birmingham bulls": {
       "count": 1,
       "keys": [
-        "EFL_BIR_1992"
+        "EFL_BIR_1995"
       ],
-      "choices": "Birmingham Bulls (EFL, 1992) — `!stats EFL_BIR_1992`",
+      "choices": "Birmingham Bulls (EFL, 1995) — `!stats EFL_BIR_1995`",
       "all_keys": [
+        "EFL_BIR_1995",
         "EFL_BIR_1992",
         "EFL_BIR_1989",
         "EFL_BIR_1986"
@@ -298402,10 +298424,11 @@
     "efl_bir": {
       "count": 1,
       "keys": [
-        "EFL_BIR_1992"
+        "EFL_BIR_1995"
       ],
-      "choices": "Birmingham Bulls (EFL, 1992) — `!stats EFL_BIR_1992`",
+      "choices": "Birmingham Bulls (EFL, 1995) — `!stats EFL_BIR_1995`",
       "all_keys": [
+        "EFL_BIR_1995",
         "EFL_BIR_1992",
         "EFL_BIR_1989",
         "EFL_BIR_1986"
@@ -298788,10 +298811,11 @@
     "legnano frogs": {
       "count": 1,
       "keys": [
-        "EFL_FRO_1991"
+        "EFL_FRO_1995"
       ],
-      "choices": "Legnano Frogs (EFL, 1991) — `!stats EFL_FRO_1991`",
+      "choices": "Legnano Frogs (EFL, 1995) — `!stats EFL_FRO_1995`",
       "all_keys": [
+        "EFL_FRO_1995",
         "EFL_FRO_1991",
         "EFL_FRO_1990",
         "EFL_FRO_1989",
@@ -298801,10 +298825,11 @@
     "legnano_frogs": {
       "count": 1,
       "keys": [
-        "EFL_FRO_1991"
+        "EFL_FRO_1995"
       ],
-      "choices": "Legnano Frogs (EFL, 1991) — `!stats EFL_FRO_1991`",
+      "choices": "Legnano Frogs (EFL, 1995) — `!stats EFL_FRO_1995`",
       "all_keys": [
+        "EFL_FRO_1995",
         "EFL_FRO_1991",
         "EFL_FRO_1990",
         "EFL_FRO_1989",
@@ -298828,10 +298853,11 @@
     "efl_fro": {
       "count": 1,
       "keys": [
-        "EFL_FRO_1991"
+        "EFL_FRO_1995"
       ],
-      "choices": "Legnano Frogs (EFL, 1991) — `!stats EFL_FRO_1991`",
+      "choices": "Legnano Frogs (EFL, 1995) — `!stats EFL_FRO_1995`",
       "all_keys": [
+        "EFL_FRO_1995",
         "EFL_FRO_1991",
         "EFL_FRO_1990",
         "EFL_FRO_1989",
@@ -299955,10 +299981,11 @@
     "brussels_raiders": {
       "count": 1,
       "keys": [
-        "EFL_BRU_1992"
+        "EFL_BRU_1995"
       ],
-      "choices": "Brussels Raiders (EFL, 1992) — `!stats EFL_BRU_1992`",
+      "choices": "Brussels Raiders (EFL, 1995) — `!stats EFL_BRU_1995`",
       "all_keys": [
+        "EFL_BRU_1995",
         "EFL_BRU_1992",
         "EFL_BRU_1991",
         "EFL_BRU_1990"
@@ -299967,10 +299994,11 @@
     "brussels raiders": {
       "count": 1,
       "keys": [
-        "EFL_BRU_1992"
+        "EFL_BRU_1995"
       ],
-      "choices": "Brussels Raiders (EFL, 1992) — `!stats EFL_BRU_1992`",
+      "choices": "Brussels Raiders (EFL, 1995) — `!stats EFL_BRU_1995`",
       "all_keys": [
+        "EFL_BRU_1995",
         "EFL_BRU_1992",
         "EFL_BRU_1991",
         "EFL_BRU_1990"
@@ -299993,10 +300021,11 @@
     "efl_bru": {
       "count": 1,
       "keys": [
-        "EFL_BRU_1992"
+        "EFL_BRU_1995"
       ],
-      "choices": "Brussels Raiders (EFL, 1992) — `!stats EFL_BRU_1992`",
+      "choices": "Brussels Raiders (EFL, 1995) — `!stats EFL_BRU_1995`",
       "all_keys": [
+        "EFL_BRU_1995",
         "EFL_BRU_1992",
         "EFL_BRU_1991",
         "EFL_BRU_1990"
@@ -301094,10 +301123,11 @@
     "east city giants helsinki": {
       "count": 1,
       "keys": [
-        "EFL_ECG_1994"
+        "EFL_ECG_1995"
       ],
-      "choices": "East City Giants Helsinki (EFL, 1994) — `!stats EFL_ECG_1994`",
+      "choices": "East City Giants Helsinki (EFL, 1995) — `!stats EFL_ECG_1995`",
       "all_keys": [
+        "EFL_ECG_1995",
         "EFL_ECG_1994",
         "EFL_ECG_1993",
         "EFL_ECG_1992"
@@ -301106,10 +301136,11 @@
     "east_city_giants_helsinki": {
       "count": 1,
       "keys": [
-        "EFL_ECG_1994"
+        "EFL_ECG_1995"
       ],
-      "choices": "East City Giants Helsinki (EFL, 1994) — `!stats EFL_ECG_1994`",
+      "choices": "East City Giants Helsinki (EFL, 1995) — `!stats EFL_ECG_1995`",
       "all_keys": [
+        "EFL_ECG_1995",
         "EFL_ECG_1994",
         "EFL_ECG_1993",
         "EFL_ECG_1992"
@@ -301132,10 +301163,11 @@
     "efl_ecg": {
       "count": 1,
       "keys": [
-        "EFL_ECG_1994"
+        "EFL_ECG_1995"
       ],
-      "choices": "East City Giants Helsinki (EFL, 1994) — `!stats EFL_ECG_1994`",
+      "choices": "East City Giants Helsinki (EFL, 1995) — `!stats EFL_ECG_1995`",
       "all_keys": [
+        "EFL_ECG_1995",
         "EFL_ECG_1994",
         "EFL_ECG_1993",
         "EFL_ECG_1992"
@@ -301473,10 +301505,11 @@
     "london olympians": {
       "count": 1,
       "keys": [
-        "EFL_LOL_1994"
+        "EFL_LOL_1995"
       ],
-      "choices": "London Olympians (EFL, 1994) — `!stats EFL_LOL_1994`",
+      "choices": "London Olympians (EFL, 1995) — `!stats EFL_LOL_1995`",
       "all_keys": [
+        "EFL_LOL_1995",
         "EFL_LOL_1994",
         "EFL_LOL_1993"
       ]
@@ -301484,10 +301517,11 @@
     "london_olympians": {
       "count": 1,
       "keys": [
-        "EFL_LOL_1994"
+        "EFL_LOL_1995"
       ],
-      "choices": "London Olympians (EFL, 1994) — `!stats EFL_LOL_1994`",
+      "choices": "London Olympians (EFL, 1995) — `!stats EFL_LOL_1995`",
       "all_keys": [
+        "EFL_LOL_1995",
         "EFL_LOL_1994",
         "EFL_LOL_1993"
       ]
@@ -301509,10 +301543,11 @@
     "efl_lol": {
       "count": 1,
       "keys": [
-        "EFL_LOL_1994"
+        "EFL_LOL_1995"
       ],
-      "choices": "London Olympians (EFL, 1994) — `!stats EFL_LOL_1994`",
+      "choices": "London Olympians (EFL, 1995) — `!stats EFL_LOL_1995`",
       "all_keys": [
+        "EFL_LOL_1995",
         "EFL_LOL_1994",
         "EFL_LOL_1993"
       ]
@@ -301576,9 +301611,13 @@
     "efl_dup": {
       "count": 1,
       "keys": [
-        "EFL_DUP_1993"
+        "EFL_DUP_1995"
       ],
-      "choices": "Düsseldorf Panther (EFL, 1993) — `!stats EFL_DUP_1993`"
+      "choices": "Düsseldorf Panther (EFL, 1995) — `!stats EFL_DUP_1995`",
+      "all_keys": [
+        "EFL_DUP_1995",
+        "EFL_DUP_1993"
+      ]
     },
     "efl_dup_1993": {
       "count": 1,
@@ -302144,18 +302183,20 @@
       "choices": "Munich Cowboys (EFL, 1994) — `!stats EFL_MUC_1994`"
     },
     "paris castor/sphinx": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "EFL_PCS_1995",
         "EFL_PCS_1994"
       ],
-      "choices": "Paris Castor/Sphinx (EFL, 1994) — `!stats EFL_PCS_1994`"
+      "choices": "Castors-Sphinx du Plessis-Robinson (EFL, 1995) — `!stats EFL_PCS_1995`\nParis Castor/Sphinx (EFL, 1994) — `!stats EFL_PCS_1994`"
     },
     "paris_castor/sphinx": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "EFL_PCS_1995",
         "EFL_PCS_1994"
       ],
-      "choices": "Paris Castor/Sphinx (EFL, 1994) — `!stats EFL_PCS_1994`"
+      "choices": "Castors-Sphinx du Plessis-Robinson (EFL, 1995) — `!stats EFL_PCS_1995`\nParis Castor/Sphinx (EFL, 1994) — `!stats EFL_PCS_1994`"
     },
     "paris_castor/sphinx_1994": {
       "count": 1,
@@ -302172,11 +302213,12 @@
       "choices": "Paris Castor/Sphinx (EFL, 1994) — `!stats EFL_PCS_1994`"
     },
     "efl_pcs": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "EFL_PCS_1995",
         "EFL_PCS_1994"
       ],
-      "choices": "Paris Castor/Sphinx (EFL, 1994) — `!stats EFL_PCS_1994`"
+      "choices": "Castors-Sphinx du Plessis-Robinson (EFL, 1995) — `!stats EFL_PCS_1995`\nParis Castor/Sphinx (EFL, 1994) — `!stats EFL_PCS_1994`"
     },
     "efl_pcs_1994": {
       "count": 1,
@@ -302200,46 +302242,58 @@
       "choices": "Paris Castor/Sphinx (EFL, 1994) — `!stats EFL_PCS_1994`"
     },
     "paris_castors/sphinx": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "EFL_PCS_1995",
         "EFL_PCS_1994"
       ],
-      "choices": "Paris Castor/Sphinx (EFL, 1994) — `!stats EFL_PCS_1994`"
+      "choices": "Castors-Sphinx du Plessis-Robinson (EFL, 1995) — `!stats EFL_PCS_1995`\nParis Castor/Sphinx (EFL, 1994) — `!stats EFL_PCS_1994`"
     },
     "paris castors/sphinx": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "EFL_PCS_1995",
         "EFL_PCS_1994"
       ],
-      "choices": "Paris Castor/Sphinx (EFL, 1994) — `!stats EFL_PCS_1994`"
+      "choices": "Castors-Sphinx du Plessis-Robinson (EFL, 1995) — `!stats EFL_PCS_1995`\nParis Castor/Sphinx (EFL, 1994) — `!stats EFL_PCS_1994`"
     },
     "castors-sphinx_du_plessis-robinson": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "EFL_PCS_1995",
         "EFL_PCS_1994"
       ],
-      "choices": "Paris Castor/Sphinx (EFL, 1994) — `!stats EFL_PCS_1994`"
+      "choices": "Castors-Sphinx du Plessis-Robinson (EFL, 1995) — `!stats EFL_PCS_1995`\nParis Castor/Sphinx (EFL, 1994) — `!stats EFL_PCS_1994`"
     },
     "castors-sphinx du plessis-robinson": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "EFL_PCS_1995",
         "EFL_PCS_1994"
       ],
-      "choices": "Paris Castor/Sphinx (EFL, 1994) — `!stats EFL_PCS_1994`"
+      "choices": "Castors-Sphinx du Plessis-Robinson (EFL, 1995) — `!stats EFL_PCS_1995`\nParis Castor/Sphinx (EFL, 1994) — `!stats EFL_PCS_1994`"
     },
     "copenhagen_towers": {
       "count": 1,
       "keys": [
-        "EFL_COT_1994"
+        "EFL_COT_1995"
       ],
-      "choices": "Copenhagen Towers (EFL, 1994) — `!stats EFL_COT_1994`"
+      "choices": "Copenhagen Towers (EFL, 1995) — `!stats EFL_COT_1995`",
+      "all_keys": [
+        "EFL_COT_1995",
+        "EFL_COT_1994"
+      ]
     },
     "copenhagen towers": {
       "count": 1,
       "keys": [
-        "EFL_COT_1994"
+        "EFL_COT_1995"
       ],
-      "choices": "Copenhagen Towers (EFL, 1994) — `!stats EFL_COT_1994`"
+      "choices": "Copenhagen Towers (EFL, 1995) — `!stats EFL_COT_1995`",
+      "all_keys": [
+        "EFL_COT_1995",
+        "EFL_COT_1994"
+      ]
     },
     "copenhagen towers 1994": {
       "count": 1,
@@ -302258,9 +302312,13 @@
     "efl_cot": {
       "count": 1,
       "keys": [
-        "EFL_COT_1994"
+        "EFL_COT_1995"
       ],
-      "choices": "Copenhagen Towers (EFL, 1994) — `!stats EFL_COT_1994`"
+      "choices": "Copenhagen Towers (EFL, 1995) — `!stats EFL_COT_1995`",
+      "all_keys": [
+        "EFL_COT_1995",
+        "EFL_COT_1994"
+      ]
     },
     "efl_cot_1994": {
       "count": 1,
@@ -302286,16 +302344,24 @@
     "limhamn griffins": {
       "count": 1,
       "keys": [
-        "EFL_LGR_1994"
+        "EFL_LGR_1995"
       ],
-      "choices": "Limhamn Griffins (EFL, 1994) — `!stats EFL_LGR_1994`"
+      "choices": "Limhamn Griffins (EFL, 1995) — `!stats EFL_LGR_1995`",
+      "all_keys": [
+        "EFL_LGR_1995",
+        "EFL_LGR_1994"
+      ]
     },
     "limhamn_griffins": {
       "count": 1,
       "keys": [
-        "EFL_LGR_1994"
+        "EFL_LGR_1995"
       ],
-      "choices": "Limhamn Griffins (EFL, 1994) — `!stats EFL_LGR_1994`"
+      "choices": "Limhamn Griffins (EFL, 1995) — `!stats EFL_LGR_1995`",
+      "all_keys": [
+        "EFL_LGR_1995",
+        "EFL_LGR_1994"
+      ]
     },
     "limhamn griffins 1994": {
       "count": 1,
@@ -302314,9 +302380,13 @@
     "efl_lgr": {
       "count": 1,
       "keys": [
-        "EFL_LGR_1994"
+        "EFL_LGR_1995"
       ],
-      "choices": "Limhamn Griffins (EFL, 1994) — `!stats EFL_LGR_1994`"
+      "choices": "Limhamn Griffins (EFL, 1995) — `!stats EFL_LGR_1995`",
+      "all_keys": [
+        "EFL_LGR_1995",
+        "EFL_LGR_1994"
+      ]
     },
     "efl_lgr_1994": {
       "count": 1,
@@ -302475,16 +302545,24 @@
     "basilisk mean machine": {
       "count": 1,
       "keys": [
-        "EFL_BMM_1994"
+        "EFL_BMM_1995"
       ],
-      "choices": "Basilisk Mean Machine (EFL, 1994) — `!stats EFL_BMM_1994`"
+      "choices": "Basilisk Mean Machine (EFL, 1995) — `!stats EFL_BMM_1995`",
+      "all_keys": [
+        "EFL_BMM_1995",
+        "EFL_BMM_1994"
+      ]
     },
     "basilisk_mean_machine": {
       "count": 1,
       "keys": [
-        "EFL_BMM_1994"
+        "EFL_BMM_1995"
       ],
-      "choices": "Basilisk Mean Machine (EFL, 1994) — `!stats EFL_BMM_1994`"
+      "choices": "Basilisk Mean Machine (EFL, 1995) — `!stats EFL_BMM_1995`",
+      "all_keys": [
+        "EFL_BMM_1995",
+        "EFL_BMM_1994"
+      ]
     },
     "basilisk_mean_machine_1994": {
       "count": 1,
@@ -302503,9 +302581,13 @@
     "efl_bmm": {
       "count": 1,
       "keys": [
-        "EFL_BMM_1994"
+        "EFL_BMM_1995"
       ],
-      "choices": "Basilisk Mean Machine (EFL, 1994) — `!stats EFL_BMM_1994`"
+      "choices": "Basilisk Mean Machine (EFL, 1995) — `!stats EFL_BMM_1995`",
+      "all_keys": [
+        "EFL_BMM_1995",
+        "EFL_BMM_1994"
+      ]
     },
     "efl_bmm_1994": {
       "count": 1,
@@ -302527,6 +302609,426 @@
         "EFL_BMM_1994"
       ],
       "choices": "Basilisk Mean Machine (EFL, 1994) — `!stats EFL_BMM_1994`"
+    },
+    "düsseldorf_panther_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_DUP_1995"
+      ],
+      "choices": "Düsseldorf Panther (EFL, 1995) — `!stats EFL_DUP_1995`"
+    },
+    "düsseldorf panther 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_DUP_1995"
+      ],
+      "choices": "Düsseldorf Panther (EFL, 1995) — `!stats EFL_DUP_1995`"
+    },
+    "efl_dup_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_DUP_1995"
+      ],
+      "choices": "Düsseldorf Panther (EFL, 1995) — `!stats EFL_DUP_1995`"
+    },
+    "efl_düsseldorf_panther_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_DUP_1995"
+      ],
+      "choices": "Düsseldorf Panther (EFL, 1995) — `!stats EFL_DUP_1995`"
+    },
+    "efl düsseldorf panther 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_DUP_1995"
+      ],
+      "choices": "Düsseldorf Panther (EFL, 1995) — `!stats EFL_DUP_1995`"
+    },
+    "london olympians 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_LOL_1995"
+      ],
+      "choices": "London Olympians (EFL, 1995) — `!stats EFL_LOL_1995`"
+    },
+    "london_olympians_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_LOL_1995"
+      ],
+      "choices": "London Olympians (EFL, 1995) — `!stats EFL_LOL_1995`"
+    },
+    "efl_lol_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_LOL_1995"
+      ],
+      "choices": "London Olympians (EFL, 1995) — `!stats EFL_LOL_1995`"
+    },
+    "efl_london_olympians_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_LOL_1995"
+      ],
+      "choices": "London Olympians (EFL, 1995) — `!stats EFL_LOL_1995`"
+    },
+    "efl london olympians 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_LOL_1995"
+      ],
+      "choices": "London Olympians (EFL, 1995) — `!stats EFL_LOL_1995`"
+    },
+    "legnano frogs 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_FRO_1995"
+      ],
+      "choices": "Legnano Frogs (EFL, 1995) — `!stats EFL_FRO_1995`"
+    },
+    "legnano_frogs_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_FRO_1995"
+      ],
+      "choices": "Legnano Frogs (EFL, 1995) — `!stats EFL_FRO_1995`"
+    },
+    "efl_fro_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_FRO_1995"
+      ],
+      "choices": "Legnano Frogs (EFL, 1995) — `!stats EFL_FRO_1995`"
+    },
+    "efl_legnano_frogs_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_FRO_1995"
+      ],
+      "choices": "Legnano Frogs (EFL, 1995) — `!stats EFL_FRO_1995`"
+    },
+    "efl legnano frogs 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_FRO_1995"
+      ],
+      "choices": "Legnano Frogs (EFL, 1995) — `!stats EFL_FRO_1995`"
+    },
+    "east_city_giants_helsinki_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_ECG_1995"
+      ],
+      "choices": "East City Giants Helsinki (EFL, 1995) — `!stats EFL_ECG_1995`"
+    },
+    "east city giants helsinki 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_ECG_1995"
+      ],
+      "choices": "East City Giants Helsinki (EFL, 1995) — `!stats EFL_ECG_1995`"
+    },
+    "efl_ecg_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_ECG_1995"
+      ],
+      "choices": "East City Giants Helsinki (EFL, 1995) — `!stats EFL_ECG_1995`"
+    },
+    "efl_east_city_giants_helsinki_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_ECG_1995"
+      ],
+      "choices": "East City Giants Helsinki (EFL, 1995) — `!stats EFL_ECG_1995`"
+    },
+    "efl east city giants helsinki 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_ECG_1995"
+      ],
+      "choices": "East City Giants Helsinki (EFL, 1995) — `!stats EFL_ECG_1995`"
+    },
+    "castors-sphinx du plessis-robinson 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_PCS_1995"
+      ],
+      "choices": "Castors-Sphinx du Plessis-Robinson (EFL, 1995) — `!stats EFL_PCS_1995`"
+    },
+    "castors-sphinx_du_plessis-robinson_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_PCS_1995"
+      ],
+      "choices": "Castors-Sphinx du Plessis-Robinson (EFL, 1995) — `!stats EFL_PCS_1995`"
+    },
+    "efl_pcs_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_PCS_1995"
+      ],
+      "choices": "Castors-Sphinx du Plessis-Robinson (EFL, 1995) — `!stats EFL_PCS_1995`"
+    },
+    "efl castors-sphinx du plessis-robinson 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_PCS_1995"
+      ],
+      "choices": "Castors-Sphinx du Plessis-Robinson (EFL, 1995) — `!stats EFL_PCS_1995`"
+    },
+    "efl_castors-sphinx_du_plessis-robinson_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_PCS_1995"
+      ],
+      "choices": "Castors-Sphinx du Plessis-Robinson (EFL, 1995) — `!stats EFL_PCS_1995`"
+    },
+    "limhamn griffins 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_LGR_1995"
+      ],
+      "choices": "Limhamn Griffins (EFL, 1995) — `!stats EFL_LGR_1995`"
+    },
+    "limhamn_griffins_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_LGR_1995"
+      ],
+      "choices": "Limhamn Griffins (EFL, 1995) — `!stats EFL_LGR_1995`"
+    },
+    "efl_lgr_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_LGR_1995"
+      ],
+      "choices": "Limhamn Griffins (EFL, 1995) — `!stats EFL_LGR_1995`"
+    },
+    "efl limhamn griffins 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_LGR_1995"
+      ],
+      "choices": "Limhamn Griffins (EFL, 1995) — `!stats EFL_LGR_1995`"
+    },
+    "efl_limhamn_griffins_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_LGR_1995"
+      ],
+      "choices": "Limhamn Griffins (EFL, 1995) — `!stats EFL_LGR_1995`"
+    },
+    "vienna_vikings_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_1995"
+      ],
+      "choices": "Vienna Vikings (EFL, 1995) — `!stats EFL_WVI_1995`"
+    },
+    "vienna vikings 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_1995"
+      ],
+      "choices": "Vienna Vikings (EFL, 1995) — `!stats EFL_WVI_1995`"
+    },
+    "efl_wvi": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_1995"
+      ],
+      "choices": "Vienna Vikings (EFL, 1995) — `!stats EFL_WVI_1995`"
+    },
+    "efl_wvi_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_1995"
+      ],
+      "choices": "Vienna Vikings (EFL, 1995) — `!stats EFL_WVI_1995`"
+    },
+    "efl_vienna_vikings_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_1995"
+      ],
+      "choices": "Vienna Vikings (EFL, 1995) — `!stats EFL_WVI_1995`"
+    },
+    "efl vienna vikings 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_1995"
+      ],
+      "choices": "Vienna Vikings (EFL, 1995) — `!stats EFL_WVI_1995`"
+    },
+    "birmingham bulls 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_BIR_1995"
+      ],
+      "choices": "Birmingham Bulls (EFL, 1995) — `!stats EFL_BIR_1995`"
+    },
+    "birmingham_bulls_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_BIR_1995"
+      ],
+      "choices": "Birmingham Bulls (EFL, 1995) — `!stats EFL_BIR_1995`"
+    },
+    "efl_bir_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_BIR_1995"
+      ],
+      "choices": "Birmingham Bulls (EFL, 1995) — `!stats EFL_BIR_1995`"
+    },
+    "efl_birmingham_bulls_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_BIR_1995"
+      ],
+      "choices": "Birmingham Bulls (EFL, 1995) — `!stats EFL_BIR_1995`"
+    },
+    "efl birmingham bulls 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_BIR_1995"
+      ],
+      "choices": "Birmingham Bulls (EFL, 1995) — `!stats EFL_BIR_1995`"
+    },
+    "copenhagen towers 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_COT_1995"
+      ],
+      "choices": "Copenhagen Towers (EFL, 1995) — `!stats EFL_COT_1995`"
+    },
+    "copenhagen_towers_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_COT_1995"
+      ],
+      "choices": "Copenhagen Towers (EFL, 1995) — `!stats EFL_COT_1995`"
+    },
+    "efl_cot_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_COT_1995"
+      ],
+      "choices": "Copenhagen Towers (EFL, 1995) — `!stats EFL_COT_1995`"
+    },
+    "efl_copenhagen_towers_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_COT_1995"
+      ],
+      "choices": "Copenhagen Towers (EFL, 1995) — `!stats EFL_COT_1995`"
+    },
+    "efl copenhagen towers 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_COT_1995"
+      ],
+      "choices": "Copenhagen Towers (EFL, 1995) — `!stats EFL_COT_1995`"
+    },
+    "efl_tro": {
+      "count": 1,
+      "keys": [
+        "EFL_TRO_1995"
+      ],
+      "choices": "Rotterdam Trojans (EFL, 1995) — `!stats EFL_TRO_1995`"
+    },
+    "efl_tro_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_TRO_1995"
+      ],
+      "choices": "Rotterdam Trojans (EFL, 1995) — `!stats EFL_TRO_1995`"
+    },
+    "efl rotterdam trojans 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_TRO_1995"
+      ],
+      "choices": "Rotterdam Trojans (EFL, 1995) — `!stats EFL_TRO_1995`"
+    },
+    "efl_rotterdam_trojans_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_TRO_1995"
+      ],
+      "choices": "Rotterdam Trojans (EFL, 1995) — `!stats EFL_TRO_1995`"
+    },
+    "basilisk mean machine 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_BMM_1995"
+      ],
+      "choices": "Basilisk Mean Machine (EFL, 1995) — `!stats EFL_BMM_1995`"
+    },
+    "basilisk_mean_machine_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_BMM_1995"
+      ],
+      "choices": "Basilisk Mean Machine (EFL, 1995) — `!stats EFL_BMM_1995`"
+    },
+    "efl_bmm_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_BMM_1995"
+      ],
+      "choices": "Basilisk Mean Machine (EFL, 1995) — `!stats EFL_BMM_1995`"
+    },
+    "efl basilisk mean machine 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_BMM_1995"
+      ],
+      "choices": "Basilisk Mean Machine (EFL, 1995) — `!stats EFL_BMM_1995`"
+    },
+    "efl_basilisk_mean_machine_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_BMM_1995"
+      ],
+      "choices": "Basilisk Mean Machine (EFL, 1995) — `!stats EFL_BMM_1995`"
+    },
+    "brussels raiders 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_BRU_1995"
+      ],
+      "choices": "Brussels Raiders (EFL, 1995) — `!stats EFL_BRU_1995`"
+    },
+    "brussels_raiders_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_BRU_1995"
+      ],
+      "choices": "Brussels Raiders (EFL, 1995) — `!stats EFL_BRU_1995`"
+    },
+    "efl_bru_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_BRU_1995"
+      ],
+      "choices": "Brussels Raiders (EFL, 1995) — `!stats EFL_BRU_1995`"
+    },
+    "efl brussels raiders 1995": {
+      "count": 1,
+      "keys": [
+        "EFL_BRU_1995"
+      ],
+      "choices": "Brussels Raiders (EFL, 1995) — `!stats EFL_BRU_1995`"
+    },
+    "efl_brussels_raiders_1995": {
+      "count": 1,
+      "keys": [
+        "EFL_BRU_1995"
+      ],
+      "choices": "Brussels Raiders (EFL, 1995) — `!stats EFL_BRU_1995`"
     }
   },
   "teams": {
@@ -352770,6 +353272,126 @@
       "league": "EFL",
       "code": "BMM",
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/bmm.png"
+    },
+    "EFL_DUP_1995": {
+      "file": "teams/historical/efl_1995.json",
+      "position": 0,
+      "id": "EFL_DUP",
+      "season": 1995,
+      "name": "Düsseldorf Panther",
+      "league": "EFL",
+      "code": "DUP",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfl/dup.png"
+    },
+    "EFL_LOL_1995": {
+      "file": "teams/historical/efl_1995.json",
+      "position": 1,
+      "id": "EFL_LOL",
+      "season": 1995,
+      "name": "London Olympians",
+      "league": "EFL",
+      "code": "LOL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/lol_1993.png"
+    },
+    "EFL_FRO_1995": {
+      "file": "teams/historical/efl_1995.json",
+      "position": 2,
+      "id": "EFL_FRO",
+      "season": 1995,
+      "name": "Legnano Frogs",
+      "league": "EFL",
+      "code": "FRO",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/fro.png"
+    },
+    "EFL_ECG_1995": {
+      "file": "teams/historical/efl_1995.json",
+      "position": 3,
+      "id": "EFL_ECG",
+      "season": 1995,
+      "name": "East City Giants Helsinki",
+      "league": "EFL",
+      "code": "ECG",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/ecg.png"
+    },
+    "EFL_PCS_1995": {
+      "file": "teams/historical/efl_1995.json",
+      "position": 4,
+      "id": "EFL_PCS",
+      "season": 1995,
+      "name": "Castors-Sphinx du Plessis-Robinson",
+      "league": "EFL",
+      "code": "PCS",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/pcs.png"
+    },
+    "EFL_LGR_1995": {
+      "file": "teams/historical/efl_1995.json",
+      "position": 5,
+      "id": "EFL_LGR",
+      "season": 1995,
+      "name": "Limhamn Griffins",
+      "league": "EFL",
+      "code": "LGR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/lgr.png"
+    },
+    "EFL_WVI_1995": {
+      "file": "teams/historical/efl_1995.json",
+      "position": 6,
+      "id": "EFL_WVI",
+      "season": 1995,
+      "name": "Vienna Vikings",
+      "league": "EFL",
+      "code": "WVI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/wvi.png"
+    },
+    "EFL_BIR_1995": {
+      "file": "teams/historical/efl_1995.json",
+      "position": 7,
+      "id": "EFL_BIR",
+      "season": 1995,
+      "name": "Birmingham Bulls",
+      "league": "EFL",
+      "code": "BIR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/bir.png"
+    },
+    "EFL_COT_1995": {
+      "file": "teams/historical/efl_1995.json",
+      "position": 8,
+      "id": "EFL_COT",
+      "season": 1995,
+      "name": "Copenhagen Towers",
+      "league": "EFL",
+      "code": "COT",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/cot.png"
+    },
+    "EFL_TRO_1995": {
+      "file": "teams/historical/efl_1995.json",
+      "position": 9,
+      "id": "EFL_TRO",
+      "season": 1995,
+      "name": "Rotterdam Trojans",
+      "league": "EFL",
+      "code": "TRO",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/tro_1995.png"
+    },
+    "EFL_BMM_1995": {
+      "file": "teams/historical/efl_1995.json",
+      "position": 10,
+      "id": "EFL_BMM",
+      "season": 1995,
+      "name": "Basilisk Mean Machine",
+      "league": "EFL",
+      "code": "BMM",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/bmm.png"
+    },
+    "EFL_BRU_1995": {
+      "file": "teams/historical/efl_1995.json",
+      "position": 11,
+      "id": "EFL_BRU",
+      "season": 1995,
+      "name": "Brussels Raiders",
+      "league": "EFL",
+      "code": "BRU",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/bru.png"
     }
   }
 }
