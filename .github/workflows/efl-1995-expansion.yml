@@ -1,0 +1,71 @@
+name: EFL 1995 Expansion
+'on':
+  workflow_dispatch: {}
+  push:
+    paths:
+    - .github/workflows/efl-1995-expansion.yml
+permissions:
+  contents: write
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+    - name: Install TRO logo
+      run: 'mkdir -p assets/logos/efl
+
+        printf ''%s'' ''iVBORw0KGgoAAAANSUhEUgAAAG8AAACACAMAAAAyCccFAAABMmlDQ1BJQ0MgUHJvZmlsZQAAeJx9kD9Lw0AYxn+Wgv8H0dEhYxelKuigLlUsOkmNYHVK0zQVmhiSlCK4+QX8EIKzowi6CjoIgpvgRxAH1/qkQdIlvsd797vnHu7ufaEwhqJYBs+Pw1q1YhzVj43RT0Y0BmHZUUB+yPXznnrfFv7x5cV404lsrV/KZqjHdaUpnnNTbifcSPki4V4cxOKrhEOztiW+FpfcIW4MsR2Eif9FvOF1unb2b6Yc//BA645ynm1OiQjoYHGOwT4rmqvaeXSJxT05YtqiiJpOKiKTUA5fSgtHTNK/9InLD9h86Pf795m29wi3azBxl2mldZiZhKfnTMt6GlihNZCKykKrBd83MF2H2Vfdc/LXyJzajEFtVc40XNXmSNnVf20WRcuUWWL1Fx+iTfmvd1mpAAAAwFBMVEXdmVehKRydVxzgcVvCYTqzY0Twxxj+1ZTWpyJZGgB8Qwr8poW1gxe8iUmRBAOMFQpzFwKOJhF3CAFzJQWONxOvRy6wVzCRRhPyxzH0xk/PZ0yyZy+pOCbRdlDrt076x27Rh0/KWUW2dSzzt3CTREGWVRPtpm53NAnWlk/ul27NlzOhBgnpuTWnZxjEeDjGiDPrhmnmqVKYRib6x4ymWBnoeWOiJxv81Gv3uYVZFwCtdhjDSjv60lK6hCjYpzb40TDrOELSAAAAQHRSTlP/////////////////////////////////////////////////////////////////////////////////////73leyQAAFsBJREFUeNq1Wwlb2zrTtbNc6PJGli3JjWUHL58dJyXOQhIgFPr//9V3RrJDKAm9q57n9lIafKxZzpwZCef/Rt36btbpX0f/ynrzIOcDPPrDZfS175/8/Ju/2O/8BnD0Z/BeF9uzEWPd13u+d2Mpn7BkjLXnrPtH+4kPIU/wRhfgRozjGXjo3nUJAGBykEVRhgVMA4rl7hn7vXFP8UZv4L7/YjIWZ7vdri/tejL7k5ldUdTv7zIZs1NT/R5vdClC9rE0G5LYBXc5FmMuFuNmYdt4AXwg5r972lu8s9bc7/dPUX+3iwZ7ev+zVoOx9/RGkrN/iMdjmKuPJ8XYE2LTrBaDURyxVzdn/V0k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''
+        | base64 -d > assets/logos/efl/tro_1995.png
+
+        '
+    - name: Install historical season
+      run: "python3 - <<'PYTHON'\nimport json,copy,base64\nfrom pathlib import Path\n\
+        ROOT='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'\n\
+        I='catalogs/team_index.json'; B='catalogs/browse.json'; C='teams/historical/efl_1995.json'\n\
+        def read(p): return json.loads(Path(p).read_text(encoding='utf-8'))\ndef write(p,o):\n\
+        \    Path(p).parent.mkdir(parents=True,exist_ok=True)\n    Path(p).write_text(json.dumps(o,ensure_ascii=False,indent=2)+'\\\
+        n',encoding='utf-8')\nrows=[('DUP', 'Düsseldorf Panther', 'Germany', 96, '3–0',\
+        \ 71, 45, [98, 101, 95, 95, 93, 94]), ('LOL', 'London Olympians', 'Great Britain',\
+        \ 93, '2–1', 59, 40, [94, 99, 91, 91, 91, 92]), ('FRO', 'Legnano Frogs', 'Italy',\
+        \ 90, '1–1', 64, 67, [95, 94, 86, 86, 89, 90]), ('ECG', 'East City Giants\
+        \ Helsinki', 'Finland', 89, '1–1', 28, 26, [88, 90, 90, 91, 87, 88]), ('PCS',\
+        \ 'Castors-Sphinx du Plessis-Robinson', 'France', 87, '1–1', 83, 41, [92,\
+        \ 91, 83, 84, 85, 87]), ('LGR', 'Limhamn Griffins', 'Sweden', 84, '1–1', 57,\
+        \ 29, [86, 87, 83, 83, 82, 83]), ('WVI', 'Vienna Vikings', 'Austria', 79,\
+        \ '1–1', 35, 22, [79, 82, 77, 78, 78, 80]), ('BIR', 'Birmingham Bulls', 'Great\
+        \ Britain', 77, '1–1', 46, 43, [79, 80, 74, 75, 76, 78]), ('COT', 'Copenhagen\
+        \ Towers', 'Denmark', 65, '0–1', 14, 45, [65, 67, 61, 62, 67, 68]), ('TRO',\
+        \ 'Rotterdam Trojans', 'Netherlands', 63, '0–1', 12, 40, [63, 65, 59, 60,\
+        \ 65, 66]), ('BMM', 'Basilisk Mean Machine', 'Switzerland', 60, '0–1', 7,\
+        \ 35, [57, 59, 59, 60, 62, 63]), ('BRU', 'Brussels Raiders', 'Belgium', 48,\
+        \ '0–1', 8, 51, [46, 48, 43, 44, 52, 55])]\nidx=read(I); br=read(B); old=copy.deepcopy(idx['teams']);\
+        \ incoming=set()\ncat=dict(schema=1,league='EFL',name='European Football League',country='Europe',continent='EU',season=1995,teams=[])\n\
+        lines=[]\nfor code,name,country,ovr,record,pf,pa,ratings in rows:\n    ident=f'EFL_{code}';\
+        \ k=f'{ident}_1995'; incoming.add(k)\n    aliases=[name,name.replace(' ','_'),f'{name}\
+        \ 1995',ident,k,f'EFL {name} 1995']\n    aliases += {\"PCS\":[\"Paris Castor/Sphinx\"\
+        ,\"Paris Castors/Sphinx\"],\"DEN\":[\"Cardkey Raiders Den Haag\"]}.get(code,[])\n\
+        \    stats=dict(zip(('passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline'),ratings))\n\
+        \    logo={'LOL':'assets/logos/efl/lol_1993.png','DUP':'assets/logos/gfl/dup.png','WVI':'assets/logos/vb/wvi.png','TRO':'assets/logos/efl/tro_1995.png'}.get(code,f'assets/logos/efl/{code.lower()}.png')\n\
+        \    assert Path(logo).is_file(),logo\n    status='participant'\n    t=dict(id=ident,code=code,name=name,league='EFL',country=country,continent='EU',season=1995,conference='',division='',aliases=aliases,stats=stats,overall=ovr,emoji_name=f'efl_{code.lower()}_1995',emoji_id=None,status='historical',playable=True,default_ruleset='AMERICAN',rating_status='estimated',rating_version='EFL_HIST_V1',rating_basis='Estimated\
+        \ from 1995 qualification and knockout results; opponent strength and prior\
+        \ season calibration',rating_source='https://de.wikipedia.org/wiki/European_Football_League_1995',champion=code=='DUP',record=record,points_for=pf,points_against=pa,logo=ROOT+logo,logo_source='user_supplied_unverified',participation_status=status)\n\
+        \    idx['teams'][k]=dict(file=C,position=len(cat['teams']),id=ident,season=1995,name=name,league='EFL',code=code,logo=t['logo']);\
+        \ cat['teams'].append(t)\n    for a in aliases:\n        for alias in {a.lower(),a.lower().replace('\
+        \ ','_')}:\n            ks=idx['lookup'].setdefault(alias,{'keys':[]}).setdefault('keys',[])\n\
+        \            if k not in ks: ks.append(k)\n    lines.append(f'`{k}` — {name}\
+        \ ({ovr} OVR)'+(' \U0001F3C6' if code=='DUP' else ''))\nwrite(C,cat)\nbr['pages']['EFL_1995']=dict(title='European\
+        \ Football League — 1995',body='\\n'.join(lines))\nfor a in ('efl 1995','efl_1995','european\
+        \ football league 1995'): br['aliases'][a]='EFL_1995'\nbr['pages']['EFL']=dict(title='European\
+        \ Football League',body='\\n'.join(br['pages'][key]['body'] for key in sorted(br['pages'])\
+        \ if key.startswith('EFL_') and key[4:].isdigit()))\nassert len(incoming)==12\
+        \ and all(idx['teams'][k]==v for k,v in old.items() if k not in incoming)\n\
+        write(I,idx); write(B,br)\nPYTHON\n"
+    - name: Update Smart Team Search
+      run: python3 scripts/normalize_team_search.py
+    - name: Commit expansion
+      run: "git config user.name \"github-actions[bot]\"\ngit config user.email \"\
+        41898282+github-actions[bot]@users.noreply.github.com\"\ngit add teams/historical/efl_1995.json\
+        \ catalogs assets/logos/efl\nif ! git diff --cached --quiet; then\n  git commit\
+        \ -m \"Add 1995 EFL\"\n  git push origin HEAD:main\nfi\n"
