@@ -144031,12 +144031,19 @@
       "choices": "Bucharest Rebels (SRB1, 2023) — `!stats SRB1_BUC_2023`"
     },
     "bucharest_rebels": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "SRB1_BUC_2023",
-        "SRB2_BUC_2022"
+        "SRB2_BUC_2022",
+        "GFLIAC_BUC_2018"
       ],
-      "choices": "Bucharest Rebels (SRB1, 2023) — `!stats SRB1_BUC_2023`\nBucharest Rebels (SRB2, 2022) — `!stats SRB2_BUC_2022`"
+      "choices": "Bucharest Rebels (SRB1, 2023) — `!stats SRB1_BUC_2023`\nBucharest Rebels (SRB2, 2022) — `!stats SRB2_BUC_2022`\nBucharest Rebels (GFLIAC, 2018) — `!stats GFLIAC_BUC_2018`",
+      "all_keys": [
+        "SRB1_BUC_2023",
+        "SRB2_BUC_2022",
+        "GFLIAC_BUC_2018",
+        "GFLIAC_BUC_2017"
+      ]
     },
     "srb1 bucharest rebels": {
       "count": 1,
@@ -144046,12 +144053,19 @@
       "choices": "Bucharest Rebels (SRB1, 2023) — `!stats SRB1_BUC_2023`"
     },
     "bucharest rebels": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "SRB1_BUC_2023",
-        "SRB2_BUC_2022"
+        "SRB2_BUC_2022",
+        "GFLIAC_BUC_2018"
       ],
-      "choices": "Bucharest Rebels (SRB1, 2023) — `!stats SRB1_BUC_2023`\nBucharest Rebels (SRB2, 2022) — `!stats SRB2_BUC_2022`"
+      "choices": "Bucharest Rebels (SRB1, 2023) — `!stats SRB1_BUC_2023`\nBucharest Rebels (SRB2, 2022) — `!stats SRB2_BUC_2022`\nBucharest Rebels (GFLIAC, 2018) — `!stats GFLIAC_BUC_2018`",
+      "all_keys": [
+        "SRB1_BUC_2023",
+        "SRB2_BUC_2022",
+        "GFLIAC_BUC_2018",
+        "GFLIAC_BUC_2017"
+      ]
     },
     "buc": {
       "count": 2,
@@ -288216,23 +288230,27 @@
       "choices": "Brussels Angels (BFD, 1999) — `!stats BFD_ANG_1999`"
     },
     "brussels_black_angels": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "GFLIAC_BBA_2016",
         "BFD_ANG_2000"
       ],
-      "choices": "Brussels Angels (BFD, 2000) — `!stats BFD_ANG_2000`",
+      "choices": "Brussels Black Angels (GFLIAC, 2016) — `!stats GFLIAC_BBA_2016`\nBrussels Angels (BFD, 2000) — `!stats BFD_ANG_2000`",
       "all_keys": [
+        "GFLIAC_BBA_2016",
         "BFD_ANG_2000",
         "BFD_ANG_1999"
       ]
     },
     "brussels black angels": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "GFLIAC_BBA_2016",
         "BFD_ANG_2000"
       ],
-      "choices": "Brussels Angels (BFD, 2000) — `!stats BFD_ANG_2000`",
+      "choices": "Brussels Black Angels (GFLIAC, 2016) — `!stats GFLIAC_BBA_2016`\nBrussels Angels (BFD, 2000) — `!stats BFD_ANG_2000`",
       "all_keys": [
+        "GFLIAC_BBA_2016",
         "BFD_ANG_2000",
         "BFD_ANG_1999"
       ]
@@ -289318,11 +289336,12 @@
       "choices": "Lightning Leiden (NED1, 2026) — `!stats NED1_LEI_2026`"
     },
     "groningen_giants": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NED1_GRO_2026"
+        "NED1_GRO_2026",
+        "GFLIAC_GRO_2016"
       ],
-      "choices": "Groningen Giants (NED1, 2026) — `!stats NED1_GRO_2026`",
+      "choices": "Groningen Giants (NED1, 2026) — `!stats NED1_GRO_2026`\nGroningen Giants (GFLIAC, 2016) — `!stats GFLIAC_GRO_2016`",
       "all_keys": [
         "NED1_GRO_2026",
         "NED1_GRO_2025",
@@ -289331,16 +289350,19 @@
         "NED1_GRO_2022",
         "NED1_GRO_2020",
         "NED1_GRO_2019",
+        "GFLIAC_GRO_2016",
         "NED1_GRO_2016",
+        "GFLIAC_GRO_2015",
         "NED1_GRO_2015"
       ]
     },
     "groningen giants": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NED1_GRO_2026"
+        "NED1_GRO_2026",
+        "GFLIAC_GRO_2016"
       ],
-      "choices": "Groningen Giants (NED1, 2026) — `!stats NED1_GRO_2026`",
+      "choices": "Groningen Giants (NED1, 2026) — `!stats NED1_GRO_2026`\nGroningen Giants (GFLIAC, 2016) — `!stats GFLIAC_GRO_2016`",
       "all_keys": [
         "NED1_GRO_2026",
         "NED1_GRO_2025",
@@ -289349,7 +289371,9 @@
         "NED1_GRO_2022",
         "NED1_GRO_2020",
         "NED1_GRO_2019",
+        "GFLIAC_GRO_2016",
         "NED1_GRO_2016",
+        "GFLIAC_GRO_2015",
         "NED1_GRO_2015"
       ]
     },
@@ -290126,16 +290150,18 @@
       "choices": "Groningen Giants (NED1, 2022) — `!stats NED1_GRO_2022`"
     },
     "hilversum_hurricanes": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NED1_HIL_2023"
+        "NED1_HIL_2023",
+        "GFLIAC_HIL_2018"
       ],
-      "choices": "Hilversum Hurricanes (NED1, 2023) — `!stats NED1_HIL_2023`",
+      "choices": "Hilversum Hurricanes (NED1, 2023) — `!stats NED1_HIL_2023`\nHilversum Hurricanes (GFLIAC, 2018) — `!stats GFLIAC_HIL_2018`",
       "all_keys": [
         "NED1_HIL_2023",
         "NED1_HIL_2022",
         "NED1_HIL_2020",
         "NED1_HIL_2019",
+        "GFLIAC_HIL_2018",
         "NED1_HIL_2018",
         "NED1_HIL_2017",
         "NED1_HIL_2016",
@@ -290151,16 +290177,18 @@
       ]
     },
     "hilversum hurricanes": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NED1_HIL_2023"
+        "NED1_HIL_2023",
+        "GFLIAC_HIL_2018"
       ],
-      "choices": "Hilversum Hurricanes (NED1, 2023) — `!stats NED1_HIL_2023`",
+      "choices": "Hilversum Hurricanes (NED1, 2023) — `!stats NED1_HIL_2023`\nHilversum Hurricanes (GFLIAC, 2018) — `!stats GFLIAC_HIL_2018`",
       "all_keys": [
         "NED1_HIL_2023",
         "NED1_HIL_2022",
         "NED1_HIL_2020",
         "NED1_HIL_2019",
+        "GFLIAC_HIL_2018",
         "NED1_HIL_2018",
         "NED1_HIL_2017",
         "NED1_HIL_2016",
@@ -291729,18 +291757,20 @@
       "choices": "Amsterdam Panthers (NED1, 2016) — `!stats NED1_PAN_2016`"
     },
     "groningen giants 2016": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "GFLIAC_GRO_2016",
         "NED1_GRO_2016"
       ],
-      "choices": "Groningen Giants (NED1, 2016) — `!stats NED1_GRO_2016`"
+      "choices": "Groningen Giants (GFLIAC, 2016) — `!stats GFLIAC_GRO_2016`\nGroningen Giants (NED1, 2016) — `!stats NED1_GRO_2016`"
     },
     "groningen_giants_2016": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "GFLIAC_GRO_2016",
         "NED1_GRO_2016"
       ],
-      "choices": "Groningen Giants (NED1, 2016) — `!stats NED1_GRO_2016`"
+      "choices": "Groningen Giants (GFLIAC, 2016) — `!stats GFLIAC_GRO_2016`\nGroningen Giants (NED1, 2016) — `!stats NED1_GRO_2016`"
     },
     "ned1_gro_2016": {
       "count": 1,
@@ -291932,18 +291962,20 @@
       "choices": "Hilversum Hurricanes (NED1, 2017) — `!stats NED1_HIL_2017`"
     },
     "hilversum hurricanes 2018": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "GFLIAC_HIL_2018",
         "NED1_HIL_2018"
       ],
-      "choices": "Hilversum Hurricanes (NED1, 2018) — `!stats NED1_HIL_2018`"
+      "choices": "Hilversum Hurricanes (GFLIAC, 2018) — `!stats GFLIAC_HIL_2018`\nHilversum Hurricanes (NED1, 2018) — `!stats NED1_HIL_2018`"
     },
     "hilversum_hurricanes_2018": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "GFLIAC_HIL_2018",
         "NED1_HIL_2018"
       ],
-      "choices": "Hilversum Hurricanes (NED1, 2018) — `!stats NED1_HIL_2018`"
+      "choices": "Hilversum Hurricanes (GFLIAC, 2018) — `!stats GFLIAC_HIL_2018`\nHilversum Hurricanes (NED1, 2018) — `!stats NED1_HIL_2018`"
     },
     "ned1_hil_2018": {
       "count": 1,
@@ -293961,18 +293993,20 @@
       "choices": "010 Trojans (NED1, 2015) — `!stats NED1_TRO_2015`"
     },
     "groningen giants 2015": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "GFLIAC_GRO_2015",
         "NED1_GRO_2015"
       ],
-      "choices": "Groningen Giants (NED1, 2015) — `!stats NED1_GRO_2015`"
+      "choices": "Groningen Giants (GFLIAC, 2015) — `!stats GFLIAC_GRO_2015`\nGroningen Giants (NED1, 2015) — `!stats NED1_GRO_2015`"
     },
     "groningen_giants_2015": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "GFLIAC_GRO_2015",
         "NED1_GRO_2015"
       ],
-      "choices": "Groningen Giants (NED1, 2015) — `!stats NED1_GRO_2015`"
+      "choices": "Groningen Giants (GFLIAC, 2015) — `!stats GFLIAC_GRO_2015`\nGroningen Giants (NED1, 2015) — `!stats NED1_GRO_2015`"
     },
     "ned1_gro_2015": {
       "count": 1,
@@ -313050,6 +313084,728 @@
         "EFL_AMI_2013"
       ],
       "choices": "Amiens Spartiates (EFL, 2013) — `!stats EFL_AMI_2013`"
+    },
+    "belfast trojans": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BEL_2016"
+      ],
+      "choices": "Belfast Trojans (GFLIAC, 2016) — `!stats GFLIAC_BEL_2016`",
+      "all_keys": [
+        "GFLIAC_BEL_2016",
+        "GFLIAC_BEL_2015"
+      ]
+    },
+    "belfast_trojans": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BEL_2016"
+      ],
+      "choices": "Belfast Trojans (GFLIAC, 2016) — `!stats GFLIAC_BEL_2016`",
+      "all_keys": [
+        "GFLIAC_BEL_2016",
+        "GFLIAC_BEL_2015"
+      ]
+    },
+    "belfast trojans 2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BEL_2015"
+      ],
+      "choices": "Belfast Trojans (GFLIAC, 2015) — `!stats GFLIAC_BEL_2015`"
+    },
+    "belfast_trojans_2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BEL_2015"
+      ],
+      "choices": "Belfast Trojans (GFLIAC, 2015) — `!stats GFLIAC_BEL_2015`"
+    },
+    "gfliac_bel": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BEL_2016"
+      ],
+      "choices": "Belfast Trojans (GFLIAC, 2016) — `!stats GFLIAC_BEL_2016`",
+      "all_keys": [
+        "GFLIAC_BEL_2016",
+        "GFLIAC_BEL_2015"
+      ]
+    },
+    "gfliac_bel_2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BEL_2015"
+      ],
+      "choices": "Belfast Trojans (GFLIAC, 2015) — `!stats GFLIAC_BEL_2015`"
+    },
+    "gfliac belfast trojans 2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BEL_2015"
+      ],
+      "choices": "Belfast Trojans (GFLIAC, 2015) — `!stats GFLIAC_BEL_2015`"
+    },
+    "gfliac_belfast_trojans_2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BEL_2015"
+      ],
+      "choices": "Belfast Trojans (GFLIAC, 2015) — `!stats GFLIAC_BEL_2015`"
+    },
+    "gfliac_gro": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_GRO_2016"
+      ],
+      "choices": "Groningen Giants (GFLIAC, 2016) — `!stats GFLIAC_GRO_2016`",
+      "all_keys": [
+        "GFLIAC_GRO_2016",
+        "GFLIAC_GRO_2015"
+      ]
+    },
+    "gfliac_gro_2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_GRO_2015"
+      ],
+      "choices": "Groningen Giants (GFLIAC, 2015) — `!stats GFLIAC_GRO_2015`"
+    },
+    "gfliac groningen giants 2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_GRO_2015"
+      ],
+      "choices": "Groningen Giants (GFLIAC, 2015) — `!stats GFLIAC_GRO_2015`"
+    },
+    "gfliac_groningen_giants_2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_GRO_2015"
+      ],
+      "choices": "Groningen Giants (GFLIAC, 2015) — `!stats GFLIAC_GRO_2015`"
+    },
+    "ghent gators": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_GHE_2015"
+      ],
+      "choices": "Ghent Gators (GFLIAC, 2015) — `!stats GFLIAC_GHE_2015`"
+    },
+    "ghent_gators": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_GHE_2015"
+      ],
+      "choices": "Ghent Gators (GFLIAC, 2015) — `!stats GFLIAC_GHE_2015`"
+    },
+    "ghent_gators_2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_GHE_2015"
+      ],
+      "choices": "Ghent Gators (GFLIAC, 2015) — `!stats GFLIAC_GHE_2015`"
+    },
+    "ghent gators 2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_GHE_2015"
+      ],
+      "choices": "Ghent Gators (GFLIAC, 2015) — `!stats GFLIAC_GHE_2015`"
+    },
+    "gfliac_ghe": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_GHE_2015"
+      ],
+      "choices": "Ghent Gators (GFLIAC, 2015) — `!stats GFLIAC_GHE_2015`"
+    },
+    "gfliac_ghe_2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_GHE_2015"
+      ],
+      "choices": "Ghent Gators (GFLIAC, 2015) — `!stats GFLIAC_GHE_2015`"
+    },
+    "gfliac_ghent_gators_2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_GHE_2015"
+      ],
+      "choices": "Ghent Gators (GFLIAC, 2015) — `!stats GFLIAC_GHE_2015`"
+    },
+    "gfliac ghent gators 2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_GHE_2015"
+      ],
+      "choices": "Ghent Gators (GFLIAC, 2015) — `!stats GFLIAC_GHE_2015`"
+    },
+    "dudelange_steelers": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2016"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2016) — `!stats GFLIAC_DUD_2016`",
+      "all_keys": [
+        "GFLIAC_DUD_2016",
+        "GFLIAC_DUD_2015"
+      ]
+    },
+    "dudelange steelers": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2016"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2016) — `!stats GFLIAC_DUD_2016`",
+      "all_keys": [
+        "GFLIAC_DUD_2016",
+        "GFLIAC_DUD_2015"
+      ]
+    },
+    "dudelange_steelers_2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2015"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2015) — `!stats GFLIAC_DUD_2015`"
+    },
+    "dudelange steelers 2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2015"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2015) — `!stats GFLIAC_DUD_2015`"
+    },
+    "gfliac_dud": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2016"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2016) — `!stats GFLIAC_DUD_2016`",
+      "all_keys": [
+        "GFLIAC_DUD_2016",
+        "GFLIAC_DUD_2015"
+      ]
+    },
+    "gfliac_dud_2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2015"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2015) — `!stats GFLIAC_DUD_2015`"
+    },
+    "gfliac_dudelange_steelers_2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2015"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2015) — `!stats GFLIAC_DUD_2015`"
+    },
+    "gfliac dudelange steelers 2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2015"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2015) — `!stats GFLIAC_DUD_2015`"
+    },
+    "luxembourg steelers": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2016"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2016) — `!stats GFLIAC_DUD_2016`",
+      "all_keys": [
+        "GFLIAC_DUD_2016",
+        "GFLIAC_DUD_2015"
+      ]
+    },
+    "luxembourg_steelers": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2016"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2016) — `!stats GFLIAC_DUD_2016`",
+      "all_keys": [
+        "GFLIAC_DUD_2016",
+        "GFLIAC_DUD_2015"
+      ]
+    },
+    "luxembourg_steelers_2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2015"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2015) — `!stats GFLIAC_DUD_2015`"
+    },
+    "luxembourg steelers 2015": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2015"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2015) — `!stats GFLIAC_DUD_2015`"
+    },
+    "brussels_black_angels_2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BBA_2016"
+      ],
+      "choices": "Brussels Black Angels (GFLIAC, 2016) — `!stats GFLIAC_BBA_2016`"
+    },
+    "brussels black angels 2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BBA_2016"
+      ],
+      "choices": "Brussels Black Angels (GFLIAC, 2016) — `!stats GFLIAC_BBA_2016`"
+    },
+    "gfliac_bba": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BBA_2016"
+      ],
+      "choices": "Brussels Black Angels (GFLIAC, 2016) — `!stats GFLIAC_BBA_2016`"
+    },
+    "gfliac_bba_2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BBA_2016"
+      ],
+      "choices": "Brussels Black Angels (GFLIAC, 2016) — `!stats GFLIAC_BBA_2016`"
+    },
+    "gfliac_brussels_black_angels_2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BBA_2016"
+      ],
+      "choices": "Brussels Black Angels (GFLIAC, 2016) — `!stats GFLIAC_BBA_2016`"
+    },
+    "gfliac brussels black angels 2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BBA_2016"
+      ],
+      "choices": "Brussels Black Angels (GFLIAC, 2016) — `!stats GFLIAC_BBA_2016`"
+    },
+    "gfliac_gro_2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_GRO_2016"
+      ],
+      "choices": "Groningen Giants (GFLIAC, 2016) — `!stats GFLIAC_GRO_2016`"
+    },
+    "gfliac_groningen_giants_2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_GRO_2016"
+      ],
+      "choices": "Groningen Giants (GFLIAC, 2016) — `!stats GFLIAC_GRO_2016`"
+    },
+    "gfliac groningen giants 2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_GRO_2016"
+      ],
+      "choices": "Groningen Giants (GFLIAC, 2016) — `!stats GFLIAC_GRO_2016`"
+    },
+    "belfast trojans 2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BEL_2016"
+      ],
+      "choices": "Belfast Trojans (GFLIAC, 2016) — `!stats GFLIAC_BEL_2016`"
+    },
+    "belfast_trojans_2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BEL_2016"
+      ],
+      "choices": "Belfast Trojans (GFLIAC, 2016) — `!stats GFLIAC_BEL_2016`"
+    },
+    "gfliac_bel_2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BEL_2016"
+      ],
+      "choices": "Belfast Trojans (GFLIAC, 2016) — `!stats GFLIAC_BEL_2016`"
+    },
+    "gfliac belfast trojans 2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BEL_2016"
+      ],
+      "choices": "Belfast Trojans (GFLIAC, 2016) — `!stats GFLIAC_BEL_2016`"
+    },
+    "gfliac_belfast_trojans_2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BEL_2016"
+      ],
+      "choices": "Belfast Trojans (GFLIAC, 2016) — `!stats GFLIAC_BEL_2016`"
+    },
+    "dudelange_steelers_2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2016"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2016) — `!stats GFLIAC_DUD_2016`"
+    },
+    "dudelange steelers 2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2016"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2016) — `!stats GFLIAC_DUD_2016`"
+    },
+    "gfliac_dud_2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2016"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2016) — `!stats GFLIAC_DUD_2016`"
+    },
+    "gfliac_dudelange_steelers_2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2016"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2016) — `!stats GFLIAC_DUD_2016`"
+    },
+    "gfliac dudelange steelers 2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2016"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2016) — `!stats GFLIAC_DUD_2016`"
+    },
+    "luxembourg steelers 2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2016"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2016) — `!stats GFLIAC_DUD_2016`"
+    },
+    "luxembourg_steelers_2016": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUD_2016"
+      ],
+      "choices": "Dudelange Steelers (GFLIAC, 2016) — `!stats GFLIAC_DUD_2016`"
+    },
+    "dublin rebels": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUB_2018"
+      ],
+      "choices": "Dublin Rebels (GFLIAC, 2018) — `!stats GFLIAC_DUB_2018`",
+      "all_keys": [
+        "GFLIAC_DUB_2018",
+        "GFLIAC_DUB_2017"
+      ]
+    },
+    "dublin_rebels": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUB_2018"
+      ],
+      "choices": "Dublin Rebels (GFLIAC, 2018) — `!stats GFLIAC_DUB_2018`",
+      "all_keys": [
+        "GFLIAC_DUB_2018",
+        "GFLIAC_DUB_2017"
+      ]
+    },
+    "dublin rebels 2017": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUB_2017"
+      ],
+      "choices": "Dublin Rebels (GFLIAC, 2017) — `!stats GFLIAC_DUB_2017`"
+    },
+    "dublin_rebels_2017": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUB_2017"
+      ],
+      "choices": "Dublin Rebels (GFLIAC, 2017) — `!stats GFLIAC_DUB_2017`"
+    },
+    "gfliac_dub": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUB_2018"
+      ],
+      "choices": "Dublin Rebels (GFLIAC, 2018) — `!stats GFLIAC_DUB_2018`",
+      "all_keys": [
+        "GFLIAC_DUB_2018",
+        "GFLIAC_DUB_2017"
+      ]
+    },
+    "gfliac_dub_2017": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUB_2017"
+      ],
+      "choices": "Dublin Rebels (GFLIAC, 2017) — `!stats GFLIAC_DUB_2017`"
+    },
+    "gfliac dublin rebels 2017": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUB_2017"
+      ],
+      "choices": "Dublin Rebels (GFLIAC, 2017) — `!stats GFLIAC_DUB_2017`"
+    },
+    "gfliac_dublin_rebels_2017": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUB_2017"
+      ],
+      "choices": "Dublin Rebels (GFLIAC, 2017) — `!stats GFLIAC_DUB_2017`"
+    },
+    "bucharest rebels 2017": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BUC_2017"
+      ],
+      "choices": "Bucharest Rebels (GFLIAC, 2017) — `!stats GFLIAC_BUC_2017`"
+    },
+    "bucharest_rebels_2017": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BUC_2017"
+      ],
+      "choices": "Bucharest Rebels (GFLIAC, 2017) — `!stats GFLIAC_BUC_2017`"
+    },
+    "gfliac_buc": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BUC_2018"
+      ],
+      "choices": "Bucharest Rebels (GFLIAC, 2018) — `!stats GFLIAC_BUC_2018`",
+      "all_keys": [
+        "GFLIAC_BUC_2018",
+        "GFLIAC_BUC_2017"
+      ]
+    },
+    "gfliac_buc_2017": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BUC_2017"
+      ],
+      "choices": "Bucharest Rebels (GFLIAC, 2017) — `!stats GFLIAC_BUC_2017`"
+    },
+    "gfliac bucharest rebels 2017": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BUC_2017"
+      ],
+      "choices": "Bucharest Rebels (GFLIAC, 2017) — `!stats GFLIAC_BUC_2017`"
+    },
+    "gfliac_bucharest_rebels_2017": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BUC_2017"
+      ],
+      "choices": "Bucharest Rebels (GFLIAC, 2017) — `!stats GFLIAC_BUC_2017`"
+    },
+    "villepinte diables rouges": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_VDR_2018"
+      ],
+      "choices": "Villepinte Diables Rouges (GFLIAC, 2018) — `!stats GFLIAC_VDR_2018`",
+      "all_keys": [
+        "GFLIAC_VDR_2018",
+        "GFLIAC_VDR_2017"
+      ]
+    },
+    "villepinte_diables_rouges": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_VDR_2018"
+      ],
+      "choices": "Villepinte Diables Rouges (GFLIAC, 2018) — `!stats GFLIAC_VDR_2018`",
+      "all_keys": [
+        "GFLIAC_VDR_2018",
+        "GFLIAC_VDR_2017"
+      ]
+    },
+    "villepinte_diables_rouges_2017": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_VDR_2017"
+      ],
+      "choices": "Villepinte Diables Rouges (GFLIAC, 2017) — `!stats GFLIAC_VDR_2017`"
+    },
+    "villepinte diables rouges 2017": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_VDR_2017"
+      ],
+      "choices": "Villepinte Diables Rouges (GFLIAC, 2017) — `!stats GFLIAC_VDR_2017`"
+    },
+    "gfliac_vdr": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_VDR_2018"
+      ],
+      "choices": "Villepinte Diables Rouges (GFLIAC, 2018) — `!stats GFLIAC_VDR_2018`",
+      "all_keys": [
+        "GFLIAC_VDR_2018",
+        "GFLIAC_VDR_2017"
+      ]
+    },
+    "gfliac_vdr_2017": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_VDR_2017"
+      ],
+      "choices": "Villepinte Diables Rouges (GFLIAC, 2017) — `!stats GFLIAC_VDR_2017`"
+    },
+    "gfliac_villepinte_diables_rouges_2017": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_VDR_2017"
+      ],
+      "choices": "Villepinte Diables Rouges (GFLIAC, 2017) — `!stats GFLIAC_VDR_2017`"
+    },
+    "gfliac villepinte diables rouges 2017": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_VDR_2017"
+      ],
+      "choices": "Villepinte Diables Rouges (GFLIAC, 2017) — `!stats GFLIAC_VDR_2017`"
+    },
+    "villepinte diables rouges 2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_VDR_2018"
+      ],
+      "choices": "Villepinte Diables Rouges (GFLIAC, 2018) — `!stats GFLIAC_VDR_2018`"
+    },
+    "villepinte_diables_rouges_2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_VDR_2018"
+      ],
+      "choices": "Villepinte Diables Rouges (GFLIAC, 2018) — `!stats GFLIAC_VDR_2018`"
+    },
+    "gfliac_vdr_2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_VDR_2018"
+      ],
+      "choices": "Villepinte Diables Rouges (GFLIAC, 2018) — `!stats GFLIAC_VDR_2018`"
+    },
+    "gfliac villepinte diables rouges 2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_VDR_2018"
+      ],
+      "choices": "Villepinte Diables Rouges (GFLIAC, 2018) — `!stats GFLIAC_VDR_2018`"
+    },
+    "gfliac_villepinte_diables_rouges_2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_VDR_2018"
+      ],
+      "choices": "Villepinte Diables Rouges (GFLIAC, 2018) — `!stats GFLIAC_VDR_2018`"
+    },
+    "bucharest rebels 2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BUC_2018"
+      ],
+      "choices": "Bucharest Rebels (GFLIAC, 2018) — `!stats GFLIAC_BUC_2018`"
+    },
+    "bucharest_rebels_2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BUC_2018"
+      ],
+      "choices": "Bucharest Rebels (GFLIAC, 2018) — `!stats GFLIAC_BUC_2018`"
+    },
+    "gfliac_buc_2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BUC_2018"
+      ],
+      "choices": "Bucharest Rebels (GFLIAC, 2018) — `!stats GFLIAC_BUC_2018`"
+    },
+    "gfliac_bucharest_rebels_2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BUC_2018"
+      ],
+      "choices": "Bucharest Rebels (GFLIAC, 2018) — `!stats GFLIAC_BUC_2018`"
+    },
+    "gfliac bucharest rebels 2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_BUC_2018"
+      ],
+      "choices": "Bucharest Rebels (GFLIAC, 2018) — `!stats GFLIAC_BUC_2018`"
+    },
+    "gfliac_hil": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_HIL_2018"
+      ],
+      "choices": "Hilversum Hurricanes (GFLIAC, 2018) — `!stats GFLIAC_HIL_2018`"
+    },
+    "gfliac_hil_2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_HIL_2018"
+      ],
+      "choices": "Hilversum Hurricanes (GFLIAC, 2018) — `!stats GFLIAC_HIL_2018`"
+    },
+    "gfliac hilversum hurricanes 2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_HIL_2018"
+      ],
+      "choices": "Hilversum Hurricanes (GFLIAC, 2018) — `!stats GFLIAC_HIL_2018`"
+    },
+    "gfliac_hilversum_hurricanes_2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_HIL_2018"
+      ],
+      "choices": "Hilversum Hurricanes (GFLIAC, 2018) — `!stats GFLIAC_HIL_2018`"
+    },
+    "dublin_rebels_2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUB_2018"
+      ],
+      "choices": "Dublin Rebels (GFLIAC, 2018) — `!stats GFLIAC_DUB_2018`"
+    },
+    "dublin rebels 2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUB_2018"
+      ],
+      "choices": "Dublin Rebels (GFLIAC, 2018) — `!stats GFLIAC_DUB_2018`"
+    },
+    "gfliac_dub_2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUB_2018"
+      ],
+      "choices": "Dublin Rebels (GFLIAC, 2018) — `!stats GFLIAC_DUB_2018`"
+    },
+    "gfliac dublin rebels 2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUB_2018"
+      ],
+      "choices": "Dublin Rebels (GFLIAC, 2018) — `!stats GFLIAC_DUB_2018`"
+    },
+    "gfliac_dublin_rebels_2018": {
+      "count": 1,
+      "keys": [
+        "GFLIAC_DUB_2018"
+      ],
+      "choices": "Dublin Rebels (GFLIAC, 2018) — `!stats GFLIAC_DUB_2018`"
     }
   },
   "teams": {
@@ -365703,6 +366459,156 @@
       "league": "EFL",
       "code": "AMI",
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/ami_1999_2008.png"
+    },
+    "GFLIAC_BEL_2015": {
+      "file": "teams/historical/gfliac_2015.json",
+      "position": 0,
+      "id": "GFLIAC_BEL",
+      "season": 2015,
+      "name": "Belfast Trojans",
+      "league": "GFLIAC",
+      "code": "BEL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfliac/bel.png"
+    },
+    "GFLIAC_GRO_2015": {
+      "file": "teams/historical/gfliac_2015.json",
+      "position": 1,
+      "id": "GFLIAC_GRO",
+      "season": 2015,
+      "name": "Groningen Giants",
+      "league": "GFLIAC",
+      "code": "GRO",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ned1/gro_2026.png"
+    },
+    "GFLIAC_GHE_2015": {
+      "file": "teams/historical/gfliac_2015.json",
+      "position": 2,
+      "id": "GFLIAC_GHE",
+      "season": 2015,
+      "name": "Ghent Gators",
+      "league": "GFLIAC",
+      "code": "GHE",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfliac/ghe.png"
+    },
+    "GFLIAC_DUD_2015": {
+      "file": "teams/historical/gfliac_2015.json",
+      "position": 3,
+      "id": "GFLIAC_DUD",
+      "season": 2015,
+      "name": "Dudelange Steelers",
+      "league": "GFLIAC",
+      "code": "DUD",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfliac/dud.png"
+    },
+    "GFLIAC_BBA_2016": {
+      "file": "teams/historical/gfliac_2016.json",
+      "position": 0,
+      "id": "GFLIAC_BBA",
+      "season": 2016,
+      "name": "Brussels Black Angels",
+      "league": "GFLIAC",
+      "code": "BBA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfliac/bba.png"
+    },
+    "GFLIAC_GRO_2016": {
+      "file": "teams/historical/gfliac_2016.json",
+      "position": 1,
+      "id": "GFLIAC_GRO",
+      "season": 2016,
+      "name": "Groningen Giants",
+      "league": "GFLIAC",
+      "code": "GRO",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ned1/gro_2026.png"
+    },
+    "GFLIAC_BEL_2016": {
+      "file": "teams/historical/gfliac_2016.json",
+      "position": 2,
+      "id": "GFLIAC_BEL",
+      "season": 2016,
+      "name": "Belfast Trojans",
+      "league": "GFLIAC",
+      "code": "BEL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfliac/bel.png"
+    },
+    "GFLIAC_DUD_2016": {
+      "file": "teams/historical/gfliac_2016.json",
+      "position": 3,
+      "id": "GFLIAC_DUD",
+      "season": 2016,
+      "name": "Dudelange Steelers",
+      "league": "GFLIAC",
+      "code": "DUD",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfliac/dud.png"
+    },
+    "GFLIAC_DUB_2017": {
+      "file": "teams/historical/gfliac_2017.json",
+      "position": 0,
+      "id": "GFLIAC_DUB",
+      "season": 2017,
+      "name": "Dublin Rebels",
+      "league": "GFLIAC",
+      "code": "DUB",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfliac/dub.png"
+    },
+    "GFLIAC_BUC_2017": {
+      "file": "teams/historical/gfliac_2017.json",
+      "position": 1,
+      "id": "GFLIAC_BUC",
+      "season": 2017,
+      "name": "Bucharest Rebels",
+      "league": "GFLIAC",
+      "code": "BUC",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/srb1/buc.png"
+    },
+    "GFLIAC_VDR_2017": {
+      "file": "teams/historical/gfliac_2017.json",
+      "position": 2,
+      "id": "GFLIAC_VDR",
+      "season": 2017,
+      "name": "Villepinte Diables Rouges",
+      "league": "GFLIAC",
+      "code": "VDR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfliac/vdr.png"
+    },
+    "GFLIAC_VDR_2018": {
+      "file": "teams/historical/gfliac_2018.json",
+      "position": 0,
+      "id": "GFLIAC_VDR",
+      "season": 2018,
+      "name": "Villepinte Diables Rouges",
+      "league": "GFLIAC",
+      "code": "VDR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfliac/vdr.png"
+    },
+    "GFLIAC_BUC_2018": {
+      "file": "teams/historical/gfliac_2018.json",
+      "position": 1,
+      "id": "GFLIAC_BUC",
+      "season": 2018,
+      "name": "Bucharest Rebels",
+      "league": "GFLIAC",
+      "code": "BUC",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/srb1/buc.png"
+    },
+    "GFLIAC_HIL_2018": {
+      "file": "teams/historical/gfliac_2018.json",
+      "position": 2,
+      "id": "GFLIAC_HIL",
+      "season": 2018,
+      "name": "Hilversum Hurricanes",
+      "league": "GFLIAC",
+      "code": "HIL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/dutch_historical/hilversum_hurricanes.png"
+    },
+    "GFLIAC_DUB_2018": {
+      "file": "teams/historical/gfliac_2018.json",
+      "position": 3,
+      "id": "GFLIAC_DUB",
+      "season": 2018,
+      "name": "Dublin Rebels",
+      "league": "GFLIAC",
+      "code": "DUB",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfliac/dub.png"
     }
   }
 }
