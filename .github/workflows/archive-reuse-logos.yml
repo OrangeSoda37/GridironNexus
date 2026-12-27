@@ -1,0 +1,83 @@
+name: Reuse archive logos
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  logos:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Match confirmed teams to existing catalog logos
+        run: |
+          python3 - <<'PYTHON'
+          import json, base64, zlib
+          from pathlib import Path
+          rows=json.loads(zlib.decompress(base64.b64decode('''
+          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
+          P4rW4ff/A/jM/sA=
+          ''')))
+          file=Path('archives/biggest_wins.json')
+          data=json.loads(file.read_text())
+          games=[g for page in data['pages'] for g in page['games']]
+          assert len(games)==data['total_games']
+          changed=0
+          root='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          for year,w,l,side,catalog,name,url in rows:
+              matches=[g for g in games if (g['year'],g['winner'],g['loser'])==(year,w,l)]
+              if len(matches)!=1:
+                  print('Skipped ambiguous or missing game',year,w,l)
+                  continue
+              g=matches[0]
+              key=side+'_logo'
+              if g.get(key): continue
+              teams=json.loads(Path(catalog).read_text())['teams']
+              if not any(t['name']==name and t.get('logo')==url for t in teams):
+                  print('Catalog changed, skipped',name)
+                  continue
+              if url.startswith(root) and not Path(url[len(root):]).is_file():
+                  print('Missing image',name)
+                  continue
+              g[key]=url
+              changed+=1
+              print(year,g[side],'=>',name)
+          print('Logo fields added',changed)
+          if changed:
+              file.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+          PYTHON
+      - name: Save only archive changes
+        run: |
+          git add -- archives/biggest_wins.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Reuse confirmed team logos in Biggest Wins archive"
+          git push origin HEAD:main
