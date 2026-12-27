@@ -6620,6 +6620,7 @@
         "NFL_IND_2020",
         "AAL_IND_2020",
         "NFL_IND_2019",
+        "AAL_IND_2019",
         "SRB1_IND_2019",
         "NFL_IND_2018",
         "NFL_IND_2017",
@@ -29513,11 +29514,12 @@
       "choices": "Nebraska Cornhuskers (NCAA_FBS, 2026) — `!stats NCAA_FBS_NEB_2026`"
     },
     "neb": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_NEB_2026"
+        "NCAA_FBS_NEB_2026",
+        "AAL_NEB_2019"
       ],
-      "choices": "Nebraska Cornhuskers (NCAA_FBS, 2026) — `!stats NCAA_FBS_NEB_2026`"
+      "choices": "Nebraska Cornhuskers (NCAA_FBS, 2026) — `!stats NCAA_FBS_NEB_2026`\nNew England Bobcats (AAL, 2019) — `!stats AAL_NEB_2019`"
     },
     "nevada": {
       "count": 1,
@@ -72551,7 +72553,8 @@
       "all_keys": [
         "AAL2_CPR_2027",
         "AAL_CPR_2021",
-        "AAL_CPR_2020"
+        "AAL_CPR_2020",
+        "AAL_CPR_2019"
       ]
     },
     "aal2 carolina predators": {
@@ -72571,7 +72574,8 @@
       "all_keys": [
         "AAL2_CPR_2027",
         "AAL_CPR_2021",
-        "AAL_CPR_2020"
+        "AAL_CPR_2020",
+        "AAL_CPR_2019"
       ]
     },
     "aal2_ms29_2027": {
@@ -89465,12 +89469,13 @@
       "choices": "Peru State Bobcats (NAIA, 2026) — `!stats NAIA_PSC_2026`"
     },
     "psc": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NAIA_PSC_2026",
-        "IND_PSC_2023"
+        "IND_PSC_2023",
+        "AAL_PSC_2019"
       ],
-      "choices": "Peru State Bobcats (NAIA, 2026) — `!stats NAIA_PSC_2026`\nPeach State Cats (IND, 2023) — `!stats IND_PSC_2023`"
+      "choices": "Peru State Bobcats (NAIA, 2026) — `!stats NAIA_PSC_2026`\nPeach State Cats (IND, 2023) — `!stats IND_PSC_2023`\nPeach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`"
     },
     "naia_psc": {
       "count": 1,
@@ -200737,18 +200742,20 @@
       ]
     },
     "peach state cats": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IND_PSC_2023"
+        "IND_PSC_2023",
+        "AAL_PSC_2019"
       ],
-      "choices": "Peach State Cats (IND, 2023) — `!stats IND_PSC_2023`"
+      "choices": "Peach State Cats (IND, 2023) — `!stats IND_PSC_2023`\nPeach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`"
     },
     "peach_state_cats": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IND_PSC_2023"
+        "IND_PSC_2023",
+        "AAL_PSC_2019"
       ],
-      "choices": "Peach State Cats (IND, 2023) — `!stats IND_PSC_2023`"
+      "choices": "Peach State Cats (IND, 2023) — `!stats IND_PSC_2023`\nPeach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`"
     },
     "ind_psc": {
       "count": 1,
@@ -232871,7 +232878,8 @@
       "all_keys": [
         "AAL2_CPR_2027",
         "AAL_CPR_2021",
-        "AAL_CPR_2020"
+        "AAL_CPR_2020",
+        "AAL_CPR_2019"
       ]
     },
     "carolina_predators_2027": {
@@ -316959,7 +316967,8 @@
       "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`",
       "all_keys": [
         "AAL_WMI_2021",
-        "AAL_WMI_2020"
+        "AAL_WMI_2020",
+        "AAL_WMI_2019"
       ]
     },
     "west michigan ironmen": {
@@ -316970,7 +316979,8 @@
       "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`",
       "all_keys": [
         "AAL_WMI_2021",
-        "AAL_WMI_2020"
+        "AAL_WMI_2020",
+        "AAL_WMI_2019"
       ]
     },
     "west michigan ironmen 2021": {
@@ -316995,7 +317005,8 @@
       "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`",
       "all_keys": [
         "AAL_WMI_2021",
-        "AAL_WMI_2020"
+        "AAL_WMI_2020",
+        "AAL_WMI_2019"
       ]
     },
     "aal_wmi_2021": {
@@ -317034,7 +317045,8 @@
       "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`",
       "all_keys": [
         "AAL_WMI_2021",
-        "AAL_WMI_2020"
+        "AAL_WMI_2020",
+        "AAL_WMI_2019"
       ]
     },
     "san_antonio_gunslingers_2021": {
@@ -317217,7 +317229,8 @@
       "choices": "Indianapolis Enforcers (AAL, 2021) — `!stats AAL_IND_2021`",
       "all_keys": [
         "AAL_IND_2021",
-        "AAL_IND_2020"
+        "AAL_IND_2020",
+        "AAL_IND_2019"
       ]
     },
     "indianapolis enforcers": {
@@ -317228,7 +317241,8 @@
       "choices": "Indianapolis Enforcers (AAL, 2021) — `!stats AAL_IND_2021`",
       "all_keys": [
         "AAL_IND_2021",
-        "AAL_IND_2020"
+        "AAL_IND_2020",
+        "AAL_IND_2019"
       ]
     },
     "indianapolis_enforcers_2021": {
@@ -317253,7 +317267,8 @@
       "choices": "Indianapolis Enforcers (AAL, 2021) — `!stats AAL_IND_2021`",
       "all_keys": [
         "AAL_IND_2021",
-        "AAL_IND_2020"
+        "AAL_IND_2020",
+        "AAL_IND_2019"
       ]
     },
     "aal_ind_2021": {
@@ -317530,7 +317545,8 @@
       "choices": "Carolina Predators (AAL, 2021) — `!stats AAL_CPR_2021`",
       "all_keys": [
         "AAL_CPR_2021",
-        "AAL_CPR_2020"
+        "AAL_CPR_2020",
+        "AAL_CPR_2019"
       ]
     },
     "aal_cpr_2021": {
@@ -318412,14 +318428,22 @@
       "keys": [
         "AAL_CCZ_2020"
       ],
-      "choices": "Carolina Cowboyz (AAL, 2020) — `!stats AAL_CCZ_2020`"
+      "choices": "Carolina Cowboyz (AAL, 2020) — `!stats AAL_CCZ_2020`",
+      "all_keys": [
+        "AAL_CCZ_2020",
+        "AAL_CCZ_2019"
+      ]
     },
     "carolina_cowboyz": {
       "count": 1,
       "keys": [
         "AAL_CCZ_2020"
       ],
-      "choices": "Carolina Cowboyz (AAL, 2020) — `!stats AAL_CCZ_2020`"
+      "choices": "Carolina Cowboyz (AAL, 2020) — `!stats AAL_CCZ_2020`",
+      "all_keys": [
+        "AAL_CCZ_2020",
+        "AAL_CCZ_2019"
+      ]
     },
     "carolina_cowboyz_2020": {
       "count": 1,
@@ -318440,7 +318464,11 @@
       "keys": [
         "AAL_CCZ_2020"
       ],
-      "choices": "Carolina Cowboyz (AAL, 2020) — `!stats AAL_CCZ_2020`"
+      "choices": "Carolina Cowboyz (AAL, 2020) — `!stats AAL_CCZ_2020`",
+      "all_keys": [
+        "AAL_CCZ_2020",
+        "AAL_CCZ_2019"
+      ]
     },
     "aal_ccz_2020": {
       "count": 1,
@@ -318475,7 +318503,11 @@
       "keys": [
         "AAL_CCZ_2020"
       ],
-      "choices": "Carolina Cowboyz (AAL, 2020) — `!stats AAL_CCZ_2020`"
+      "choices": "Carolina Cowboyz (AAL, 2020) — `!stats AAL_CCZ_2020`",
+      "all_keys": [
+        "AAL_CCZ_2020",
+        "AAL_CCZ_2019"
+      ]
     },
     "carolina_predators_2020": {
       "count": 1,
@@ -318889,6 +318921,916 @@
         "AAL_PCH_2020"
       ],
       "choices": "Pennsylvania Copperheads (AAL, 2020) — `!stats AAL_PCH_2020`"
+    },
+    "west virginia roughriders": {
+      "count": 1,
+      "keys": [
+        "AAL_WVR_2019"
+      ],
+      "choices": "West Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
+    },
+    "west_virginia_roughriders": {
+      "count": 1,
+      "keys": [
+        "AAL_WVR_2019"
+      ],
+      "choices": "West Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
+    },
+    "west_virginia_roughriders_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_WVR_2019"
+      ],
+      "choices": "West Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
+    },
+    "west virginia roughriders 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_WVR_2019"
+      ],
+      "choices": "West Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
+    },
+    "aal_wvr": {
+      "count": 1,
+      "keys": [
+        "AAL_WVR_2019"
+      ],
+      "choices": "West Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
+    },
+    "aal_wvr_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_WVR_2019"
+      ],
+      "choices": "West Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
+    },
+    "aal_west_virginia_roughriders_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_WVR_2019"
+      ],
+      "choices": "West Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
+    },
+    "aal west virginia roughriders 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_WVR_2019"
+      ],
+      "choices": "West Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
+    },
+    "aal wvr 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_WVR_2019"
+      ],
+      "choices": "West Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
+    },
+    "wvr": {
+      "count": 1,
+      "keys": [
+        "AAL_WVR_2019"
+      ],
+      "choices": "West Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
+    },
+    "carolina_energy": {
+      "count": 1,
+      "keys": [
+        "AAL_CEN_2019"
+      ],
+      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`"
+    },
+    "carolina energy": {
+      "count": 1,
+      "keys": [
+        "AAL_CEN_2019"
+      ],
+      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`"
+    },
+    "carolina energy 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CEN_2019"
+      ],
+      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`"
+    },
+    "carolina_energy_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CEN_2019"
+      ],
+      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`"
+    },
+    "aal_cen": {
+      "count": 1,
+      "keys": [
+        "AAL_CEN_2019"
+      ],
+      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`"
+    },
+    "aal_cen_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CEN_2019"
+      ],
+      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`"
+    },
+    "aal_carolina_energy_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CEN_2019"
+      ],
+      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`"
+    },
+    "aal carolina energy 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CEN_2019"
+      ],
+      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`"
+    },
+    "aal cen 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CEN_2019"
+      ],
+      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`"
+    },
+    "cen": {
+      "count": 1,
+      "keys": [
+        "AAL_CEN_2019"
+      ],
+      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`"
+    },
+    "carolina havoc": {
+      "count": 1,
+      "keys": [
+        "AAL_CHV_2019"
+      ],
+      "choices": "Carolina Havoc (AAL, 2019) — `!stats AAL_CHV_2019`"
+    },
+    "carolina_havoc": {
+      "count": 1,
+      "keys": [
+        "AAL_CHV_2019"
+      ],
+      "choices": "Carolina Havoc (AAL, 2019) — `!stats AAL_CHV_2019`"
+    },
+    "carolina_havoc_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CHV_2019"
+      ],
+      "choices": "Carolina Havoc (AAL, 2019) — `!stats AAL_CHV_2019`"
+    },
+    "carolina havoc 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CHV_2019"
+      ],
+      "choices": "Carolina Havoc (AAL, 2019) — `!stats AAL_CHV_2019`"
+    },
+    "aal_chv": {
+      "count": 1,
+      "keys": [
+        "AAL_CHV_2019"
+      ],
+      "choices": "Carolina Havoc (AAL, 2019) — `!stats AAL_CHV_2019`"
+    },
+    "aal_chv_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CHV_2019"
+      ],
+      "choices": "Carolina Havoc (AAL, 2019) — `!stats AAL_CHV_2019`"
+    },
+    "aal_carolina_havoc_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CHV_2019"
+      ],
+      "choices": "Carolina Havoc (AAL, 2019) — `!stats AAL_CHV_2019`"
+    },
+    "aal carolina havoc 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CHV_2019"
+      ],
+      "choices": "Carolina Havoc (AAL, 2019) — `!stats AAL_CHV_2019`"
+    },
+    "aal chv 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CHV_2019"
+      ],
+      "choices": "Carolina Havoc (AAL, 2019) — `!stats AAL_CHV_2019`"
+    },
+    "chv": {
+      "count": 1,
+      "keys": [
+        "AAL_CHV_2019"
+      ],
+      "choices": "Carolina Havoc (AAL, 2019) — `!stats AAL_CHV_2019`"
+    },
+    "west_michigan_ironmen_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_WMI_2019"
+      ],
+      "choices": "West Michigan Ironmen (AAL, 2019) — `!stats AAL_WMI_2019`"
+    },
+    "west michigan ironmen 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_WMI_2019"
+      ],
+      "choices": "West Michigan Ironmen (AAL, 2019) — `!stats AAL_WMI_2019`"
+    },
+    "aal_wmi_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_WMI_2019"
+      ],
+      "choices": "West Michigan Ironmen (AAL, 2019) — `!stats AAL_WMI_2019`"
+    },
+    "aal west michigan ironmen 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_WMI_2019"
+      ],
+      "choices": "West Michigan Ironmen (AAL, 2019) — `!stats AAL_WMI_2019`"
+    },
+    "aal_west_michigan_ironmen_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_WMI_2019"
+      ],
+      "choices": "West Michigan Ironmen (AAL, 2019) — `!stats AAL_WMI_2019`"
+    },
+    "aal wmi 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_WMI_2019"
+      ],
+      "choices": "West Michigan Ironmen (AAL, 2019) — `!stats AAL_WMI_2019`"
+    },
+    "cape_fear_heroes": {
+      "count": 1,
+      "keys": [
+        "AAL_CFH_2019"
+      ],
+      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`"
+    },
+    "cape fear heroes": {
+      "count": 1,
+      "keys": [
+        "AAL_CFH_2019"
+      ],
+      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`"
+    },
+    "cape_fear_heroes_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CFH_2019"
+      ],
+      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`"
+    },
+    "cape fear heroes 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CFH_2019"
+      ],
+      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`"
+    },
+    "aal_cfh": {
+      "count": 1,
+      "keys": [
+        "AAL_CFH_2019"
+      ],
+      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`"
+    },
+    "aal_cfh_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CFH_2019"
+      ],
+      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`"
+    },
+    "aal_cape_fear_heroes_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CFH_2019"
+      ],
+      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`"
+    },
+    "aal cape fear heroes 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CFH_2019"
+      ],
+      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`"
+    },
+    "aal cfh 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CFH_2019"
+      ],
+      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`"
+    },
+    "cfh": {
+      "count": 1,
+      "keys": [
+        "AAL_CFH_2019"
+      ],
+      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`"
+    },
+    "peach state cats 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_PSC_2019"
+      ],
+      "choices": "Peach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`"
+    },
+    "peach_state_cats_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_PSC_2019"
+      ],
+      "choices": "Peach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`"
+    },
+    "aal_psc": {
+      "count": 1,
+      "keys": [
+        "AAL_PSC_2019"
+      ],
+      "choices": "Peach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`"
+    },
+    "aal_psc_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_PSC_2019"
+      ],
+      "choices": "Peach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`"
+    },
+    "aal_peach_state_cats_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_PSC_2019"
+      ],
+      "choices": "Peach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`"
+    },
+    "aal peach state cats 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_PSC_2019"
+      ],
+      "choices": "Peach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`"
+    },
+    "aal psc 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_PSC_2019"
+      ],
+      "choices": "Peach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`"
+    },
+    "jersey_flight": {
+      "count": 1,
+      "keys": [
+        "AAL_JFL_2019"
+      ],
+      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`"
+    },
+    "jersey flight": {
+      "count": 1,
+      "keys": [
+        "AAL_JFL_2019"
+      ],
+      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`"
+    },
+    "jersey flight 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_JFL_2019"
+      ],
+      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`"
+    },
+    "jersey_flight_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_JFL_2019"
+      ],
+      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`"
+    },
+    "aal_jfl": {
+      "count": 1,
+      "keys": [
+        "AAL_JFL_2019"
+      ],
+      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`"
+    },
+    "aal_jfl_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_JFL_2019"
+      ],
+      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`"
+    },
+    "aal_jersey_flight_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_JFL_2019"
+      ],
+      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`"
+    },
+    "aal jersey flight 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_JFL_2019"
+      ],
+      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`"
+    },
+    "aal jfl 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_JFL_2019"
+      ],
+      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`"
+    },
+    "jfl": {
+      "count": 1,
+      "keys": [
+        "AAL_JFL_2019"
+      ],
+      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`"
+    },
+    "georgia_doom": {
+      "count": 1,
+      "keys": [
+        "AAL_GDO_2019"
+      ],
+      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`"
+    },
+    "georgia doom": {
+      "count": 1,
+      "keys": [
+        "AAL_GDO_2019"
+      ],
+      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`"
+    },
+    "georgia_doom_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_GDO_2019"
+      ],
+      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`"
+    },
+    "georgia doom 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_GDO_2019"
+      ],
+      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`"
+    },
+    "aal_gdo": {
+      "count": 1,
+      "keys": [
+        "AAL_GDO_2019"
+      ],
+      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`"
+    },
+    "aal_gdo_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_GDO_2019"
+      ],
+      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`"
+    },
+    "aal georgia doom 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_GDO_2019"
+      ],
+      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`"
+    },
+    "aal_georgia_doom_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_GDO_2019"
+      ],
+      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`"
+    },
+    "aal gdo 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_GDO_2019"
+      ],
+      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`"
+    },
+    "gdo": {
+      "count": 1,
+      "keys": [
+        "AAL_GDO_2019"
+      ],
+      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`"
+    },
+    "indianapolis enforcers 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_IND_2019"
+      ],
+      "choices": "Indianapolis Enforcers (AAL, 2019) — `!stats AAL_IND_2019`"
+    },
+    "indianapolis_enforcers_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_IND_2019"
+      ],
+      "choices": "Indianapolis Enforcers (AAL, 2019) — `!stats AAL_IND_2019`"
+    },
+    "aal_ind_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_IND_2019"
+      ],
+      "choices": "Indianapolis Enforcers (AAL, 2019) — `!stats AAL_IND_2019`"
+    },
+    "aal indianapolis enforcers 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_IND_2019"
+      ],
+      "choices": "Indianapolis Enforcers (AAL, 2019) — `!stats AAL_IND_2019`"
+    },
+    "aal_indianapolis_enforcers_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_IND_2019"
+      ],
+      "choices": "Indianapolis Enforcers (AAL, 2019) — `!stats AAL_IND_2019`"
+    },
+    "aal ind 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_IND_2019"
+      ],
+      "choices": "Indianapolis Enforcers (AAL, 2019) — `!stats AAL_IND_2019`"
+    },
+    "new_england_bobcats": {
+      "count": 1,
+      "keys": [
+        "AAL_NEB_2019"
+      ],
+      "choices": "New England Bobcats (AAL, 2019) — `!stats AAL_NEB_2019`"
+    },
+    "new england bobcats": {
+      "count": 1,
+      "keys": [
+        "AAL_NEB_2019"
+      ],
+      "choices": "New England Bobcats (AAL, 2019) — `!stats AAL_NEB_2019`"
+    },
+    "new_england_bobcats_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_NEB_2019"
+      ],
+      "choices": "New England Bobcats (AAL, 2019) — `!stats AAL_NEB_2019`"
+    },
+    "new england bobcats 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_NEB_2019"
+      ],
+      "choices": "New England Bobcats (AAL, 2019) — `!stats AAL_NEB_2019`"
+    },
+    "aal_neb": {
+      "count": 1,
+      "keys": [
+        "AAL_NEB_2019"
+      ],
+      "choices": "New England Bobcats (AAL, 2019) — `!stats AAL_NEB_2019`"
+    },
+    "aal_neb_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_NEB_2019"
+      ],
+      "choices": "New England Bobcats (AAL, 2019) — `!stats AAL_NEB_2019`"
+    },
+    "aal_new_england_bobcats_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_NEB_2019"
+      ],
+      "choices": "New England Bobcats (AAL, 2019) — `!stats AAL_NEB_2019`"
+    },
+    "aal new england bobcats 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_NEB_2019"
+      ],
+      "choices": "New England Bobcats (AAL, 2019) — `!stats AAL_NEB_2019`"
+    },
+    "aal neb 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_NEB_2019"
+      ],
+      "choices": "New England Bobcats (AAL, 2019) — `!stats AAL_NEB_2019`"
+    },
+    "high country grizzlies": {
+      "count": 1,
+      "keys": [
+        "AAL_HCG_2019"
+      ],
+      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`"
+    },
+    "high_country_grizzlies": {
+      "count": 1,
+      "keys": [
+        "AAL_HCG_2019"
+      ],
+      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`"
+    },
+    "high_country_grizzlies_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_HCG_2019"
+      ],
+      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`"
+    },
+    "high country grizzlies 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_HCG_2019"
+      ],
+      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`"
+    },
+    "aal_hcg": {
+      "count": 1,
+      "keys": [
+        "AAL_HCG_2019"
+      ],
+      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`"
+    },
+    "aal_hcg_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_HCG_2019"
+      ],
+      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`"
+    },
+    "aal_high_country_grizzlies_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_HCG_2019"
+      ],
+      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`"
+    },
+    "aal high country grizzlies 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_HCG_2019"
+      ],
+      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`"
+    },
+    "aal hcg 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_HCG_2019"
+      ],
+      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`"
+    },
+    "hcg": {
+      "count": 1,
+      "keys": [
+        "AAL_HCG_2019"
+      ],
+      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`"
+    },
+    "carolina_cowboyz_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CCZ_2019"
+      ],
+      "choices": "Carolina Cowboyz (AAL, 2019) — `!stats AAL_CCZ_2019`"
+    },
+    "carolina cowboyz 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CCZ_2019"
+      ],
+      "choices": "Carolina Cowboyz (AAL, 2019) — `!stats AAL_CCZ_2019`"
+    },
+    "aal_ccz_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CCZ_2019"
+      ],
+      "choices": "Carolina Cowboyz (AAL, 2019) — `!stats AAL_CCZ_2019`"
+    },
+    "aal carolina cowboyz 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CCZ_2019"
+      ],
+      "choices": "Carolina Cowboyz (AAL, 2019) — `!stats AAL_CCZ_2019`"
+    },
+    "aal_carolina_cowboyz_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CCZ_2019"
+      ],
+      "choices": "Carolina Cowboyz (AAL, 2019) — `!stats AAL_CCZ_2019`"
+    },
+    "aal ccz 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CCZ_2019"
+      ],
+      "choices": "Carolina Cowboyz (AAL, 2019) — `!stats AAL_CCZ_2019`"
+    },
+    "chicago aztecs": {
+      "count": 1,
+      "keys": [
+        "AAL_CAZ_2019"
+      ],
+      "choices": "Chicago Aztecs (AAL, 2019) — `!stats AAL_CAZ_2019`"
+    },
+    "chicago_aztecs": {
+      "count": 1,
+      "keys": [
+        "AAL_CAZ_2019"
+      ],
+      "choices": "Chicago Aztecs (AAL, 2019) — `!stats AAL_CAZ_2019`"
+    },
+    "chicago aztecs 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CAZ_2019"
+      ],
+      "choices": "Chicago Aztecs (AAL, 2019) — `!stats AAL_CAZ_2019`"
+    },
+    "chicago_aztecs_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CAZ_2019"
+      ],
+      "choices": "Chicago Aztecs (AAL, 2019) — `!stats AAL_CAZ_2019`"
+    },
+    "aal_caz": {
+      "count": 1,
+      "keys": [
+        "AAL_CAZ_2019"
+      ],
+      "choices": "Chicago Aztecs (AAL, 2019) — `!stats AAL_CAZ_2019`"
+    },
+    "aal_caz_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CAZ_2019"
+      ],
+      "choices": "Chicago Aztecs (AAL, 2019) — `!stats AAL_CAZ_2019`"
+    },
+    "aal chicago aztecs 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CAZ_2019"
+      ],
+      "choices": "Chicago Aztecs (AAL, 2019) — `!stats AAL_CAZ_2019`"
+    },
+    "aal_chicago_aztecs_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CAZ_2019"
+      ],
+      "choices": "Chicago Aztecs (AAL, 2019) — `!stats AAL_CAZ_2019`"
+    },
+    "aal caz 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CAZ_2019"
+      ],
+      "choices": "Chicago Aztecs (AAL, 2019) — `!stats AAL_CAZ_2019`"
+    },
+    "caz": {
+      "count": 1,
+      "keys": [
+        "AAL_CAZ_2019"
+      ],
+      "choices": "Chicago Aztecs (AAL, 2019) — `!stats AAL_CAZ_2019`"
+    },
+    "carolina predators 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CPR_2019"
+      ],
+      "choices": "Carolina Predators (AAL, 2019) — `!stats AAL_CPR_2019`"
+    },
+    "carolina_predators_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CPR_2019"
+      ],
+      "choices": "Carolina Predators (AAL, 2019) — `!stats AAL_CPR_2019`"
+    },
+    "aal_cpr_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CPR_2019"
+      ],
+      "choices": "Carolina Predators (AAL, 2019) — `!stats AAL_CPR_2019`"
+    },
+    "aal_carolina_predators_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CPR_2019"
+      ],
+      "choices": "Carolina Predators (AAL, 2019) — `!stats AAL_CPR_2019`"
+    },
+    "aal carolina predators 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CPR_2019"
+      ],
+      "choices": "Carolina Predators (AAL, 2019) — `!stats AAL_CPR_2019`"
+    },
+    "aal cpr 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_CPR_2019"
+      ],
+      "choices": "Carolina Predators (AAL, 2019) — `!stats AAL_CPR_2019`"
+    },
+    "burgh defenders": {
+      "count": 1,
+      "keys": [
+        "AAL_BD_2019"
+      ],
+      "choices": "Burgh Defenders (AAL, 2019) — `!stats AAL_BD_2019`"
+    },
+    "burgh_defenders": {
+      "count": 1,
+      "keys": [
+        "AAL_BD_2019"
+      ],
+      "choices": "Burgh Defenders (AAL, 2019) — `!stats AAL_BD_2019`"
+    },
+    "burgh defenders 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_BD_2019"
+      ],
+      "choices": "Burgh Defenders (AAL, 2019) — `!stats AAL_BD_2019`"
+    },
+    "burgh_defenders_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_BD_2019"
+      ],
+      "choices": "Burgh Defenders (AAL, 2019) — `!stats AAL_BD_2019`"
+    },
+    "aal_bd": {
+      "count": 1,
+      "keys": [
+        "AAL_BD_2019"
+      ],
+      "choices": "Burgh Defenders (AAL, 2019) — `!stats AAL_BD_2019`"
+    },
+    "aal_bd_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_BD_2019"
+      ],
+      "choices": "Burgh Defenders (AAL, 2019) — `!stats AAL_BD_2019`"
+    },
+    "aal burgh defenders 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_BD_2019"
+      ],
+      "choices": "Burgh Defenders (AAL, 2019) — `!stats AAL_BD_2019`"
+    },
+    "aal_burgh_defenders_2019": {
+      "count": 1,
+      "keys": [
+        "AAL_BD_2019"
+      ],
+      "choices": "Burgh Defenders (AAL, 2019) — `!stats AAL_BD_2019`"
+    },
+    "aal bd 2019": {
+      "count": 1,
+      "keys": [
+        "AAL_BD_2019"
+      ],
+      "choices": "Burgh Defenders (AAL, 2019) — `!stats AAL_BD_2019`"
+    },
+    "bd": {
+      "count": 1,
+      "keys": [
+        "AAL_BD_2019"
+      ],
+      "choices": "Burgh Defenders (AAL, 2019) — `!stats AAL_BD_2019`"
     }
   },
   "teams": {
@@ -372662,6 +373604,156 @@
       "league": "AAL",
       "code": "PCH",
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/pch_2020.png"
+    },
+    "AAL_WVR_2019": {
+      "file": "teams/historical/aal_2019.json",
+      "position": 0,
+      "id": "AAL_WVR",
+      "season": 2019,
+      "name": "West Virginia Roughriders",
+      "league": "AAL",
+      "code": "WVR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/wvr_2019.png"
+    },
+    "AAL_CEN_2019": {
+      "file": "teams/historical/aal_2019.json",
+      "position": 1,
+      "id": "AAL_CEN",
+      "season": 2019,
+      "name": "Carolina Energy",
+      "league": "AAL",
+      "code": "CEN",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/cen_2019.png"
+    },
+    "AAL_CHV_2019": {
+      "file": "teams/historical/aal_2019.json",
+      "position": 2,
+      "id": "AAL_CHV",
+      "season": 2019,
+      "name": "Carolina Havoc",
+      "league": "AAL",
+      "code": "CHV",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/chv_2019.png"
+    },
+    "AAL_WMI_2019": {
+      "file": "teams/historical/aal_2019.json",
+      "position": 3,
+      "id": "AAL_WMI",
+      "season": 2019,
+      "name": "West Michigan Ironmen",
+      "league": "AAL",
+      "code": "WMI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/wmi_2021.png"
+    },
+    "AAL_CFH_2019": {
+      "file": "teams/historical/aal_2019.json",
+      "position": 4,
+      "id": "AAL_CFH",
+      "season": 2019,
+      "name": "Cape Fear Heroes",
+      "league": "AAL",
+      "code": "CFH",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/cfh_2019.png"
+    },
+    "AAL_PSC_2019": {
+      "file": "teams/historical/aal_2019.json",
+      "position": 5,
+      "id": "AAL_PSC",
+      "season": 2019,
+      "name": "Peach State Cats",
+      "league": "AAL",
+      "code": "PSC",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ind/1000226121.png"
+    },
+    "AAL_JFL_2019": {
+      "file": "teams/historical/aal_2019.json",
+      "position": 6,
+      "id": "AAL_JFL",
+      "season": 2019,
+      "name": "Jersey Flight",
+      "league": "AAL",
+      "code": "JFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/jfl_2019.png"
+    },
+    "AAL_GDO_2019": {
+      "file": "teams/historical/aal_2019.json",
+      "position": 7,
+      "id": "AAL_GDO",
+      "season": 2019,
+      "name": "Georgia Doom",
+      "league": "AAL",
+      "code": "GDO",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/gdo_2019.png"
+    },
+    "AAL_IND_2019": {
+      "file": "teams/historical/aal_2019.json",
+      "position": 8,
+      "id": "AAL_IND",
+      "season": 2019,
+      "name": "Indianapolis Enforcers",
+      "league": "AAL",
+      "code": "IND",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/ind_2021.png"
+    },
+    "AAL_NEB_2019": {
+      "file": "teams/historical/aal_2019.json",
+      "position": 9,
+      "id": "AAL_NEB",
+      "season": 2019,
+      "name": "New England Bobcats",
+      "league": "AAL",
+      "code": "NEB",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/neb_2019.png"
+    },
+    "AAL_HCG_2019": {
+      "file": "teams/historical/aal_2019.json",
+      "position": 10,
+      "id": "AAL_HCG",
+      "season": 2019,
+      "name": "High Country Grizzlies",
+      "league": "AAL",
+      "code": "HCG",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/hcg_2019.png"
+    },
+    "AAL_CCZ_2019": {
+      "file": "teams/historical/aal_2019.json",
+      "position": 11,
+      "id": "AAL_CCZ",
+      "season": 2019,
+      "name": "Carolina Cowboyz",
+      "league": "AAL",
+      "code": "CCZ",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/ccz_2020.png"
+    },
+    "AAL_CAZ_2019": {
+      "file": "teams/historical/aal_2019.json",
+      "position": 12,
+      "id": "AAL_CAZ",
+      "season": 2019,
+      "name": "Chicago Aztecs",
+      "league": "AAL",
+      "code": "CAZ",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/caz_2019.png"
+    },
+    "AAL_CPR_2019": {
+      "file": "teams/historical/aal_2019.json",
+      "position": 13,
+      "id": "AAL_CPR",
+      "season": 2019,
+      "name": "Carolina Predators",
+      "league": "AAL",
+      "code": "CPR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal2/1751920400-full.png"
+    },
+    "AAL_BD_2019": {
+      "file": "teams/historical/aal_2019.json",
+      "position": 14,
+      "id": "AAL_BD",
+      "season": 2019,
+      "name": "Burgh Defenders",
+      "league": "AAL",
+      "code": "BD",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/bd_2019.png"
     }
   }
 }
