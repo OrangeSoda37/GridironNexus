@@ -13575,22 +13575,24 @@
       "choices": "Belgrade Blue Dragons (HFL, 2026) — `!stats HFL_BBD_2026`\nBrooklyn Dodgers (AAFC, 1946) — `!stats AAFC_BBD_1946`"
     },
     "belgrade blue dragons": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "HFL_BBD_2026",
         "SRB1_BLD_2025",
-        "SRB2_BLD_2015"
+        "SRB2_BLD_2015",
+        "EFL_BLD_2010"
       ],
-      "choices": "Belgrade Blue Dragons (HFL, 2026) — `!stats HFL_BBD_2026`\nBelgrade Blue Dragons (SRB1, 2025) — `!stats SRB1_BLD_2025`\nBelgrade Blue Dragons (SRB2, 2015) — `!stats SRB2_BLD_2015`"
+      "choices": "Belgrade Blue Dragons (HFL, 2026) — `!stats HFL_BBD_2026`\nBelgrade Blue Dragons (SRB1, 2025) — `!stats SRB1_BLD_2025`\nBelgrade Blue Dragons (SRB2, 2015) — `!stats SRB2_BLD_2015`\nBelgrade Blue Dragons (EFL, 2010) — `!stats EFL_BLD_2010`"
     },
     "belgrade_blue_dragons": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "HFL_BBD_2026",
         "SRB1_BLD_2025",
-        "SRB2_BLD_2015"
+        "SRB2_BLD_2015",
+        "EFL_BLD_2010"
       ],
-      "choices": "Belgrade Blue Dragons (HFL, 2026) — `!stats HFL_BBD_2026`\nBelgrade Blue Dragons (SRB1, 2025) — `!stats SRB1_BLD_2025`\nBelgrade Blue Dragons (SRB2, 2015) — `!stats SRB2_BLD_2015`"
+      "choices": "Belgrade Blue Dragons (HFL, 2026) — `!stats HFL_BBD_2026`\nBelgrade Blue Dragons (SRB1, 2025) — `!stats SRB1_BLD_2025`\nBelgrade Blue Dragons (SRB2, 2015) — `!stats SRB2_BLD_2015`\nBelgrade Blue Dragons (EFL, 2010) — `!stats EFL_BLD_2010`"
     },
     "hfl_bhc_2013": {
       "count": 1,
@@ -23877,9 +23879,9 @@
         "AFL_AT_AVV_2027",
         "AFLE_VIK_2026",
         "ELF_VIK_2025",
-        "EFL_WVI_2008"
+        "EFL_WVI_2013"
       ],
-      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`\nVienna Vikings (AFLE, 2026) — `!stats AFLE_VIK_2026`\nVienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`\nVienna Vikings (EFL, 2008) — `!stats EFL_WVI_2008`",
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`\nVienna Vikings (AFLE, 2026) — `!stats AFLE_VIK_2026`\nVienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`\nVienna Vikings (EFL, 2013) — `!stats EFL_WVI_2013`",
       "all_keys": [
         "AFL_AT_AVV_2027",
         "AFLE_VIK_2026",
@@ -23887,6 +23889,11 @@
         "ELF_VIK_2024",
         "ELF_VIK_2023",
         "ELF_VIK_2022",
+        "EFL_WVI_2013",
+        "EFL_WVI_2012",
+        "EFL_WVI_2011",
+        "EFL_WVI_2010",
+        "EFL_WVI_2009",
         "EFL_WVI_2008",
         "EFL_WVI_2007",
         "EFL_WVI_2006",
@@ -72918,12 +72925,13 @@
       "count": 2,
       "keys": [
         "GFL_BSL_2027",
-        "EFL_BRA_2006"
+        "EFL_BRA_2009"
       ],
-      "choices": "Braunschweig Lions (GFL, 2027) — `!stats GFL_BSL_2027`\nBraunschweig Lions (EFL, 2006) — `!stats EFL_BRA_2006`",
+      "choices": "Braunschweig Lions (GFL, 2027) — `!stats GFL_BSL_2027`\nBraunschweig Lions (EFL, 2009) — `!stats EFL_BRA_2009`",
       "all_keys": [
         "GFL_BSL_2027",
         "GFL_BSL_2026",
+        "EFL_BRA_2009",
         "EFL_BRA_2006",
         "EFL_BRA_2003",
         "EFL_BRA_2002",
@@ -72936,12 +72944,13 @@
       "count": 2,
       "keys": [
         "GFL_BSL_2027",
-        "EFL_BRA_2006"
+        "EFL_BRA_2009"
       ],
-      "choices": "Braunschweig Lions (GFL, 2027) — `!stats GFL_BSL_2027`\nBraunschweig Lions (EFL, 2006) — `!stats EFL_BRA_2006`",
+      "choices": "Braunschweig Lions (GFL, 2027) — `!stats GFL_BSL_2027`\nBraunschweig Lions (EFL, 2009) — `!stats EFL_BRA_2009`",
       "all_keys": [
         "GFL_BSL_2027",
         "GFL_BSL_2026",
+        "EFL_BRA_2009",
         "EFL_BRA_2006",
         "EFL_BRA_2003",
         "EFL_BRA_2002",
@@ -73231,25 +73240,29 @@
       "choices": "Kiel Baltic Hurricanes (GFL, 2027) — `!stats GFL_KBH_2027`"
     },
     "kiel baltic hurricanes": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "GFL_KBH_2027"
+        "GFL_KBH_2027",
+        "EFL_KBH_2011"
       ],
-      "choices": "Kiel Baltic Hurricanes (GFL, 2027) — `!stats GFL_KBH_2027`",
+      "choices": "Kiel Baltic Hurricanes (GFL, 2027) — `!stats GFL_KBH_2027`\nKiel Baltic Hurricanes (EFL, 2011) — `!stats EFL_KBH_2011`",
       "all_keys": [
         "GFL_KBH_2027",
-        "GFL_KBH_2026"
+        "GFL_KBH_2026",
+        "EFL_KBH_2011"
       ]
     },
     "kiel_baltic_hurricanes": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "GFL_KBH_2027"
+        "GFL_KBH_2027",
+        "EFL_KBH_2011"
       ],
-      "choices": "Kiel Baltic Hurricanes (GFL, 2027) — `!stats GFL_KBH_2027`",
+      "choices": "Kiel Baltic Hurricanes (GFL, 2027) — `!stats GFL_KBH_2027`\nKiel Baltic Hurricanes (EFL, 2011) — `!stats EFL_KBH_2011`",
       "all_keys": [
         "GFL_KBH_2027",
-        "GFL_KBH_2026"
+        "GFL_KBH_2026",
+        "EFL_KBH_2011"
       ]
     },
     "baltic hurricanes": {
@@ -73910,25 +73923,31 @@
       ]
     },
     "schwäbisch hall unicorns": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "GFL_SHU_2027"
+        "GFL_SHU_2027",
+        "EFL_SHU_2013"
       ],
-      "choices": "Schwäbisch Hall Unicorns (GFL, 2027) — `!stats GFL_SHU_2027`",
+      "choices": "Schwäbisch Hall Unicorns (GFL, 2027) — `!stats GFL_SHU_2027`\nSchwäbisch Hall Unicorns (EFL, 2013) — `!stats EFL_SHU_2013`",
       "all_keys": [
         "GFL_SHU_2027",
-        "GFL_SHU_2026"
+        "GFL_SHU_2026",
+        "EFL_SHU_2013",
+        "EFL_SHU_2012"
       ]
     },
     "schwäbisch_hall_unicorns": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "GFL_SHU_2027"
+        "GFL_SHU_2027",
+        "EFL_SHU_2013"
       ],
-      "choices": "Schwäbisch Hall Unicorns (GFL, 2027) — `!stats GFL_SHU_2027`",
+      "choices": "Schwäbisch Hall Unicorns (GFL, 2027) — `!stats GFL_SHU_2027`\nSchwäbisch Hall Unicorns (EFL, 2013) — `!stats EFL_SHU_2013`",
       "all_keys": [
         "GFL_SHU_2027",
-        "GFL_SHU_2026"
+        "GFL_SHU_2026",
+        "EFL_SHU_2013",
+        "EFL_SHU_2012"
       ]
     },
     "schwaebisch hall unicorns": {
@@ -75264,16 +75283,22 @@
       "choices": "Berlin Adler (GFL2, 2027) — `!stats GFL2_BAD_2027`\nBerlin Adler (GFL, 2024) — `!stats GFL_BAD_2024`"
     },
     "berlin adler": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "GFL2_BAD_2027",
         "GFL_BAD_2024",
+        "EFL_BLA_2013",
         "EFL_BER_1996"
       ],
-      "choices": "Berlin Adler (GFL2, 2027) — `!stats GFL2_BAD_2027`\nBerlin Adler (GFL, 2024) — `!stats GFL_BAD_2024`\nBerlin Adler (EFL, 1996) — `!stats EFL_BER_1996`",
+      "choices": "Berlin Adler (GFL2, 2027) — `!stats GFL2_BAD_2027`\nBerlin Adler (GFL, 2024) — `!stats GFL_BAD_2024`\nBerlin Adler (EFL, 2013) — `!stats EFL_BLA_2013`\nBerlin Adler (EFL, 1996) — `!stats EFL_BER_1996`",
       "all_keys": [
         "GFL2_BAD_2027",
         "GFL_BAD_2024",
+        "EFL_BLA_2013",
+        "EFL_BLA_2012",
+        "EFL_BLA_2011",
+        "EFL_BLA_2010",
+        "EFL_BLA_2009",
         "EFL_BER_1996",
         "EFL_BER_1992",
         "EFL_BER_1991",
@@ -75282,16 +75307,22 @@
       ]
     },
     "berlin_adler": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "GFL2_BAD_2027",
         "GFL_BAD_2024",
+        "EFL_BLA_2013",
         "EFL_BER_1996"
       ],
-      "choices": "Berlin Adler (GFL2, 2027) — `!stats GFL2_BAD_2027`\nBerlin Adler (GFL, 2024) — `!stats GFL_BAD_2024`\nBerlin Adler (EFL, 1996) — `!stats EFL_BER_1996`",
+      "choices": "Berlin Adler (GFL2, 2027) — `!stats GFL2_BAD_2027`\nBerlin Adler (GFL, 2024) — `!stats GFL_BAD_2024`\nBerlin Adler (EFL, 2013) — `!stats EFL_BLA_2013`\nBerlin Adler (EFL, 1996) — `!stats EFL_BER_1996`",
       "all_keys": [
         "GFL2_BAD_2027",
         "GFL_BAD_2024",
+        "EFL_BLA_2013",
+        "EFL_BLA_2012",
+        "EFL_BLA_2011",
+        "EFL_BLA_2010",
+        "EFL_BLA_2009",
         "EFL_BER_1996",
         "EFL_BER_1992",
         "EFL_BER_1991",
@@ -77393,14 +77424,19 @@
       "count": 4,
       "keys": [
         "AFL_AT_GRG_2027",
-        "EFL_GRA_2008",
+        "EFL_GRA_2013",
         "EFL_GRA_1998",
         "EFL_GRA_1993"
       ],
-      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`\nGraz Giants (EFL, 2008) — `!stats EFL_GRA_2008`\nLevi's Giants Graz (EFL, 1998) — `!stats EFL_GRA_1998`\nGraz Levi's Giants (EFL, 1993) — `!stats EFL_GRA_1993`",
+      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`\nGraz Giants (EFL, 2013) — `!stats EFL_GRA_2013`\nLevi's Giants Graz (EFL, 1998) — `!stats EFL_GRA_1998`\nGraz Levi's Giants (EFL, 1993) — `!stats EFL_GRA_1993`",
       "all_keys": [
         "AFL_AT_GRG_2027",
         "AFL_AT_GRG_2026",
+        "EFL_GRA_2013",
+        "EFL_GRA_2012",
+        "EFL_GRA_2011",
+        "EFL_GRA_2010",
+        "EFL_GRA_2009",
         "EFL_GRA_2008",
         "EFL_GRA_2004",
         "EFL_GRA_1999",
@@ -77417,14 +77453,19 @@
       "count": 4,
       "keys": [
         "AFL_AT_GRG_2027",
-        "EFL_GRA_2008",
+        "EFL_GRA_2013",
         "EFL_GRA_1998",
         "EFL_GRA_1993"
       ],
-      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`\nGraz Giants (EFL, 2008) — `!stats EFL_GRA_2008`\nLevi's Giants Graz (EFL, 1998) — `!stats EFL_GRA_1998`\nGraz Levi's Giants (EFL, 1993) — `!stats EFL_GRA_1993`",
+      "choices": "Graz Giants (AFL_AT, 2027) — `!stats AFL_AT_GRG_2027`\nGraz Giants (EFL, 2013) — `!stats EFL_GRA_2013`\nLevi's Giants Graz (EFL, 1998) — `!stats EFL_GRA_1998`\nGraz Levi's Giants (EFL, 1993) — `!stats EFL_GRA_1993`",
       "all_keys": [
         "AFL_AT_GRG_2027",
         "AFL_AT_GRG_2026",
+        "EFL_GRA_2013",
+        "EFL_GRA_2012",
+        "EFL_GRA_2011",
+        "EFL_GRA_2010",
+        "EFL_GRA_2009",
         "EFL_GRA_2008",
         "EFL_GRA_2004",
         "EFL_GRA_1999",
@@ -77512,25 +77553,33 @@
       ]
     },
     "danube dragons": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AFL_AT_DDR_2027"
+        "AFL_AT_DDR_2027",
+        "EFL_DDR_2012"
       ],
-      "choices": "Danube Dragons (AFL_AT, 2027) — `!stats AFL_AT_DDR_2027`",
+      "choices": "Danube Dragons (AFL_AT, 2027) — `!stats AFL_AT_DDR_2027`\nDanube Dragons (EFL, 2012) — `!stats EFL_DDR_2012`",
       "all_keys": [
         "AFL_AT_DDR_2027",
-        "AFL_AT_DDR_2026"
+        "AFL_AT_DDR_2026",
+        "EFL_DDR_2012",
+        "EFL_DDR_2011",
+        "EFL_DDR_2010"
       ]
     },
     "danube_dragons": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AFL_AT_DDR_2027"
+        "AFL_AT_DDR_2027",
+        "EFL_DDR_2012"
       ],
-      "choices": "Danube Dragons (AFL_AT, 2027) — `!stats AFL_AT_DDR_2027`",
+      "choices": "Danube Dragons (AFL_AT, 2027) — `!stats AFL_AT_DDR_2027`\nDanube Dragons (EFL, 2012) — `!stats EFL_DDR_2012`",
       "all_keys": [
         "AFL_AT_DDR_2027",
-        "AFL_AT_DDR_2026"
+        "AFL_AT_DDR_2026",
+        "EFL_DDR_2012",
+        "EFL_DDR_2011",
+        "EFL_DDR_2010"
       ]
     },
     "ddr": {
@@ -77608,25 +77657,29 @@
       ]
     },
     "prague black panthers": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AFL_AT_PBP_2027"
+        "AFL_AT_PBP_2027",
+        "EFL_PBP_2013"
       ],
-      "choices": "Prague Black Panthers (AFL_AT, 2027) — `!stats AFL_AT_PBP_2027`",
+      "choices": "Prague Black Panthers (AFL_AT, 2027) — `!stats AFL_AT_PBP_2027`\nPrague Black Panthers (EFL, 2013) — `!stats EFL_PBP_2013`",
       "all_keys": [
         "AFL_AT_PBP_2027",
-        "AFL_AT_PBP_2026"
+        "AFL_AT_PBP_2026",
+        "EFL_PBP_2013"
       ]
     },
     "prague_black_panthers": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AFL_AT_PBP_2027"
+        "AFL_AT_PBP_2027",
+        "EFL_PBP_2013"
       ],
-      "choices": "Prague Black Panthers (AFL_AT, 2027) — `!stats AFL_AT_PBP_2027`",
+      "choices": "Prague Black Panthers (AFL_AT, 2027) — `!stats AFL_AT_PBP_2027`\nPrague Black Panthers (EFL, 2013) — `!stats EFL_PBP_2013`",
       "all_keys": [
         "AFL_AT_PBP_2027",
-        "AFL_AT_PBP_2026"
+        "AFL_AT_PBP_2026",
+        "EFL_PBP_2013"
       ]
     },
     "pbp": {
@@ -221762,15 +221815,20 @@
       "keys": [
         "AFLE_VIK_2026",
         "ELF_VIK_2025",
-        "EFL_WVI_2008"
+        "EFL_WVI_2013"
       ],
-      "choices": "Vienna Vikings (AFLE, 2026) — `!stats AFLE_VIK_2026`\nVienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`\nVienna Vikings (EFL, 2008) — `!stats EFL_WVI_2008`",
+      "choices": "Vienna Vikings (AFLE, 2026) — `!stats AFLE_VIK_2026`\nVienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`\nVienna Vikings (EFL, 2013) — `!stats EFL_WVI_2013`",
       "all_keys": [
         "AFLE_VIK_2026",
         "ELF_VIK_2025",
         "ELF_VIK_2024",
         "ELF_VIK_2023",
         "ELF_VIK_2022",
+        "EFL_WVI_2013",
+        "EFL_WVI_2012",
+        "EFL_WVI_2011",
+        "EFL_WVI_2010",
+        "EFL_WVI_2009",
         "EFL_WVI_2008",
         "EFL_WVI_2007",
         "EFL_WVI_2006",
@@ -297798,11 +297856,12 @@
     "helsinki roosters": {
       "count": 2,
       "keys": [
-        "EFL_HRO_1999",
+        "EFL_HRO_2013",
         "FLE_HRO_1994"
       ],
-      "choices": "Helsinki Roosters (EFL, 1999) — `!stats EFL_HRO_1999`\nHelsinki Roosters (FLE, 1994) — `!stats FLE_HRO_1994`",
+      "choices": "Helsinki Roosters (EFL, 2013) — `!stats EFL_HRO_2013`\nHelsinki Roosters (FLE, 1994) — `!stats FLE_HRO_1994`",
       "all_keys": [
+        "EFL_HRO_2013",
         "EFL_HRO_1999",
         "EFL_HRO_1998",
         "EFL_HRO_1997",
@@ -297816,11 +297875,12 @@
     "helsinki_roosters": {
       "count": 2,
       "keys": [
-        "EFL_HRO_1999",
+        "EFL_HRO_2013",
         "FLE_HRO_1994"
       ],
-      "choices": "Helsinki Roosters (EFL, 1999) — `!stats EFL_HRO_1999`\nHelsinki Roosters (FLE, 1994) — `!stats FLE_HRO_1994`",
+      "choices": "Helsinki Roosters (EFL, 2013) — `!stats EFL_HRO_2013`\nHelsinki Roosters (FLE, 1994) — `!stats FLE_HRO_1994`",
       "all_keys": [
+        "EFL_HRO_2013",
         "EFL_HRO_1999",
         "EFL_HRO_1998",
         "EFL_HRO_1997",
@@ -297918,12 +297978,14 @@
     "bergamo_lions": {
       "count": 3,
       "keys": [
-        "EFL_BER_2008",
+        "EFL_BER_2010",
         "AFLE_BLI_1995",
         "EFL_BLI_1994"
       ],
-      "choices": "Bergamo Lions (EFL, 2008) — `!stats EFL_BER_2008`\nBergamo Lions (AFLE, 1995) — `!stats AFLE_BLI_1995`\nBergamo Lions (EFL, 1994) — `!stats EFL_BLI_1994`",
+      "choices": "Bergamo Lions (EFL, 2010) — `!stats EFL_BER_2010`\nBergamo Lions (AFLE, 1995) — `!stats AFLE_BLI_1995`\nBergamo Lions (EFL, 1994) — `!stats EFL_BLI_1994`",
       "all_keys": [
+        "EFL_BER_2010",
+        "EFL_BER_2009",
         "EFL_BER_2008",
         "EFL_BER_2007",
         "EFL_BER_2006",
@@ -297941,12 +298003,14 @@
     "bergamo lions": {
       "count": 3,
       "keys": [
-        "EFL_BER_2008",
+        "EFL_BER_2010",
         "AFLE_BLI_1995",
         "EFL_BLI_1994"
       ],
-      "choices": "Bergamo Lions (EFL, 2008) — `!stats EFL_BER_2008`\nBergamo Lions (AFLE, 1995) — `!stats AFLE_BLI_1995`\nBergamo Lions (EFL, 1994) — `!stats EFL_BLI_1994`",
+      "choices": "Bergamo Lions (EFL, 2010) — `!stats EFL_BER_2010`\nBergamo Lions (AFLE, 1995) — `!stats AFLE_BLI_1995`\nBergamo Lions (EFL, 1994) — `!stats EFL_BLI_1994`",
       "all_keys": [
+        "EFL_BER_2010",
+        "EFL_BER_2009",
         "EFL_BER_2008",
         "EFL_BER_2007",
         "EFL_BER_2006",
@@ -298470,11 +298534,13 @@
     "efl_bol": {
       "count": 2,
       "keys": [
-        "EFL_BOL_2001",
+        "EFL_BOL_2010",
         "EFL_BOL_1986"
       ],
-      "choices": "Bolzano Giants (EFL, 2001) — `!stats EFL_BOL_2001`\nBologna Doves (EFL, 1986) — `!stats EFL_BOL_1986`",
+      "choices": "Bolzano Giants (EFL, 2010) — `!stats EFL_BOL_2010`\nBologna Doves (EFL, 1986) — `!stats EFL_BOL_1986`",
       "all_keys": [
+        "EFL_BOL_2010",
+        "EFL_BOL_2009",
         "EFL_BOL_2001",
         "EFL_BOL_2000",
         "EFL_BOL_1986"
@@ -298812,11 +298878,17 @@
       "choices": "Paris Jets (EFL, 1986) — `!stats EFL_PAR_1986`"
     },
     "efl_par": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "EFL_PAR_2012",
         "EFL_PAR_1986"
       ],
-      "choices": "Paris Jets (EFL, 1986) — `!stats EFL_PAR_1986`"
+      "choices": "Parma Panthers (EFL, 2012) — `!stats EFL_PAR_2012`\nParis Jets (EFL, 1986) — `!stats EFL_PAR_1986`",
+      "all_keys": [
+        "EFL_PAR_2012",
+        "EFL_PAR_2011",
+        "EFL_PAR_1986"
+      ]
     },
     "efl_par_1986": {
       "count": 1,
@@ -298898,10 +298970,11 @@
     "efl_hro": {
       "count": 1,
       "keys": [
-        "EFL_HRO_1999"
+        "EFL_HRO_2013"
       ],
-      "choices": "Helsinki Roosters (EFL, 1999) — `!stats EFL_HRO_1999`",
+      "choices": "Helsinki Roosters (EFL, 2013) — `!stats EFL_HRO_2013`",
       "all_keys": [
+        "EFL_HRO_2013",
         "EFL_HRO_1999",
         "EFL_HRO_1998",
         "EFL_HRO_1997",
@@ -299070,11 +299143,13 @@
     "efl_ber": {
       "count": 2,
       "keys": [
-        "EFL_BER_2008",
+        "EFL_BER_2010",
         "EFL_BER_1996"
       ],
-      "choices": "Bergamo Lions (EFL, 2008) — `!stats EFL_BER_2008`\nBerlin Adler (EFL, 1996) — `!stats EFL_BER_1996`",
+      "choices": "Bergamo Lions (EFL, 2010) — `!stats EFL_BER_2010`\nBerlin Adler (EFL, 1996) — `!stats EFL_BER_1996`",
       "all_keys": [
+        "EFL_BER_2010",
+        "EFL_BER_2009",
         "EFL_BER_2008",
         "EFL_BER_2007",
         "EFL_BER_2006",
@@ -299186,12 +299261,17 @@
     "efl_gra": {
       "count": 3,
       "keys": [
-        "EFL_GRA_2008",
+        "EFL_GRA_2013",
         "EFL_GRA_1998",
         "EFL_GRA_1993"
       ],
-      "choices": "Graz Giants (EFL, 2008) — `!stats EFL_GRA_2008`\nLevi's Giants Graz (EFL, 1998) — `!stats EFL_GRA_1998`\nGraz Levi's Giants (EFL, 1993) — `!stats EFL_GRA_1993`",
+      "choices": "Graz Giants (EFL, 2013) — `!stats EFL_GRA_2013`\nLevi's Giants Graz (EFL, 1998) — `!stats EFL_GRA_1998`\nGraz Levi's Giants (EFL, 1993) — `!stats EFL_GRA_1993`",
       "all_keys": [
+        "EFL_GRA_2013",
+        "EFL_GRA_2012",
+        "EFL_GRA_2011",
+        "EFL_GRA_2010",
+        "EFL_GRA_2009",
         "EFL_GRA_2008",
         "EFL_GRA_2004",
         "EFL_GRA_1999",
@@ -303048,10 +303128,15 @@
     "efl_wvi": {
       "count": 1,
       "keys": [
-        "EFL_WVI_2008"
+        "EFL_WVI_2013"
       ],
-      "choices": "Vienna Vikings (EFL, 2008) — `!stats EFL_WVI_2008`",
+      "choices": "Vienna Vikings (EFL, 2013) — `!stats EFL_WVI_2013`",
       "all_keys": [
+        "EFL_WVI_2013",
+        "EFL_WVI_2012",
+        "EFL_WVI_2011",
+        "EFL_WVI_2010",
+        "EFL_WVI_2009",
         "EFL_WVI_2008",
         "EFL_WVI_2007",
         "EFL_WVI_2006",
@@ -304362,10 +304447,11 @@
     "efl_bra": {
       "count": 1,
       "keys": [
-        "EFL_BRA_2006"
+        "EFL_BRA_2009"
       ],
-      "choices": "Braunschweig Lions (EFL, 2006) — `!stats EFL_BRA_2006`",
+      "choices": "Braunschweig Lions (EFL, 2009) — `!stats EFL_BRA_2009`",
       "all_keys": [
+        "EFL_BRA_2009",
         "EFL_BRA_2006",
         "EFL_BRA_2003",
         "EFL_BRA_2002",
@@ -304398,10 +304484,13 @@
     "la_courneuve_flash": {
       "count": 1,
       "keys": [
-        "EFL_LCF_2008"
+        "EFL_LCF_2012"
       ],
-      "choices": "La Courneuve Flash (EFL, 2008) — `!stats EFL_LCF_2008`",
+      "choices": "La Courneuve Flash (EFL, 2012) — `!stats EFL_LCF_2012`",
       "all_keys": [
+        "EFL_LCF_2012",
+        "EFL_LCF_2010",
+        "EFL_LCF_2009",
         "EFL_LCF_2008",
         "EFL_LCF_2007",
         "EFL_LCF_2006",
@@ -304415,10 +304504,13 @@
     "la courneuve flash": {
       "count": 1,
       "keys": [
-        "EFL_LCF_2008"
+        "EFL_LCF_2012"
       ],
-      "choices": "La Courneuve Flash (EFL, 2008) — `!stats EFL_LCF_2008`",
+      "choices": "La Courneuve Flash (EFL, 2012) — `!stats EFL_LCF_2012`",
       "all_keys": [
+        "EFL_LCF_2012",
+        "EFL_LCF_2010",
+        "EFL_LCF_2009",
         "EFL_LCF_2008",
         "EFL_LCF_2007",
         "EFL_LCF_2006",
@@ -304446,10 +304538,13 @@
     "efl_lcf": {
       "count": 1,
       "keys": [
-        "EFL_LCF_2008"
+        "EFL_LCF_2012"
       ],
-      "choices": "La Courneuve Flash (EFL, 2008) — `!stats EFL_LCF_2008`",
+      "choices": "La Courneuve Flash (EFL, 2012) — `!stats EFL_LCF_2012`",
       "all_keys": [
+        "EFL_LCF_2012",
+        "EFL_LCF_2010",
+        "EFL_LCF_2009",
         "EFL_LCF_2008",
         "EFL_LCF_2007",
         "EFL_LCF_2006",
@@ -304631,10 +304726,12 @@
     "stockholm_mean_machines": {
       "count": 1,
       "keys": [
-        "EFL_SMM_2006"
+        "EFL_SMM_2010"
       ],
-      "choices": "Stockholm Mean Machines (EFL, 2006) — `!stats EFL_SMM_2006`",
+      "choices": "Stockholm Mean Machines (EFL, 2010) — `!stats EFL_SMM_2010`",
       "all_keys": [
+        "EFL_SMM_2010",
+        "EFL_SMM_2009",
         "EFL_SMM_2006",
         "EFL_SMM_2005",
         "EFL_SMM_2003",
@@ -304647,10 +304744,12 @@
     "stockholm mean machines": {
       "count": 1,
       "keys": [
-        "EFL_SMM_2006"
+        "EFL_SMM_2010"
       ],
-      "choices": "Stockholm Mean Machines (EFL, 2006) — `!stats EFL_SMM_2006`",
+      "choices": "Stockholm Mean Machines (EFL, 2010) — `!stats EFL_SMM_2010`",
       "all_keys": [
+        "EFL_SMM_2010",
+        "EFL_SMM_2009",
         "EFL_SMM_2006",
         "EFL_SMM_2005",
         "EFL_SMM_2003",
@@ -304677,10 +304776,12 @@
     "efl_smm": {
       "count": 1,
       "keys": [
-        "EFL_SMM_2006"
+        "EFL_SMM_2010"
       ],
-      "choices": "Stockholm Mean Machines (EFL, 2006) — `!stats EFL_SMM_2006`",
+      "choices": "Stockholm Mean Machines (EFL, 2010) — `!stats EFL_SMM_2010`",
       "all_keys": [
+        "EFL_SMM_2010",
+        "EFL_SMM_2009",
         "EFL_SMM_2006",
         "EFL_SMM_2005",
         "EFL_SMM_2003",
@@ -304966,10 +305067,13 @@
     "prague_panthers": {
       "count": 1,
       "keys": [
-        "EFL_PRA_2002"
+        "EFL_PRA_2012"
       ],
-      "choices": "Prague Panthers (EFL, 2002) — `!stats EFL_PRA_2002`",
+      "choices": "Prague Panthers (EFL, 2012) — `!stats EFL_PRA_2012`",
       "all_keys": [
+        "EFL_PRA_2012",
+        "EFL_PRA_2011",
+        "EFL_PRA_2010",
         "EFL_PRA_2002",
         "EFL_PRA_2000",
         "EFL_PRA_1999"
@@ -304978,10 +305082,13 @@
     "prague panthers": {
       "count": 1,
       "keys": [
-        "EFL_PRA_2002"
+        "EFL_PRA_2012"
       ],
-      "choices": "Prague Panthers (EFL, 2002) — `!stats EFL_PRA_2002`",
+      "choices": "Prague Panthers (EFL, 2012) — `!stats EFL_PRA_2012`",
       "all_keys": [
+        "EFL_PRA_2012",
+        "EFL_PRA_2011",
+        "EFL_PRA_2010",
         "EFL_PRA_2002",
         "EFL_PRA_2000",
         "EFL_PRA_1999"
@@ -305004,10 +305111,13 @@
     "efl_pra": {
       "count": 1,
       "keys": [
-        "EFL_PRA_2002"
+        "EFL_PRA_2012"
       ],
-      "choices": "Prague Panthers (EFL, 2002) — `!stats EFL_PRA_2002`",
+      "choices": "Prague Panthers (EFL, 2012) — `!stats EFL_PRA_2012`",
       "all_keys": [
+        "EFL_PRA_2012",
+        "EFL_PRA_2011",
+        "EFL_PRA_2010",
         "EFL_PRA_2002",
         "EFL_PRA_2000",
         "EFL_PRA_1999"
@@ -305243,10 +305353,13 @@
     "badalona drags": {
       "count": 1,
       "keys": [
-        "EFL_BAD_2005"
+        "EFL_BAD_2012"
       ],
-      "choices": "Badalona Drags (EFL, 2005) — `!stats EFL_BAD_2005`",
+      "choices": "Badalona Drags (EFL, 2012) — `!stats EFL_BAD_2012`",
       "all_keys": [
+        "EFL_BAD_2012",
+        "EFL_BAD_2011",
+        "EFL_BAD_2010",
         "EFL_BAD_2005",
         "EFL_BAD_2004",
         "EFL_BAD_2003",
@@ -305258,10 +305371,13 @@
     "badalona_drags": {
       "count": 1,
       "keys": [
-        "EFL_BAD_2005"
+        "EFL_BAD_2012"
       ],
-      "choices": "Badalona Drags (EFL, 2005) — `!stats EFL_BAD_2005`",
+      "choices": "Badalona Drags (EFL, 2012) — `!stats EFL_BAD_2012`",
       "all_keys": [
+        "EFL_BAD_2012",
+        "EFL_BAD_2011",
+        "EFL_BAD_2010",
         "EFL_BAD_2005",
         "EFL_BAD_2004",
         "EFL_BAD_2003",
@@ -305287,10 +305403,13 @@
     "efl_bad": {
       "count": 1,
       "keys": [
-        "EFL_BAD_2005"
+        "EFL_BAD_2012"
       ],
-      "choices": "Badalona Drags (EFL, 2005) — `!stats EFL_BAD_2005`",
+      "choices": "Badalona Drags (EFL, 2012) — `!stats EFL_BAD_2012`",
       "all_keys": [
+        "EFL_BAD_2012",
+        "EFL_BAD_2011",
+        "EFL_BAD_2010",
         "EFL_BAD_2005",
         "EFL_BAD_2004",
         "EFL_BAD_2003",
@@ -305856,10 +305975,12 @@
     "bolzano giants": {
       "count": 1,
       "keys": [
-        "EFL_BOL_2001"
+        "EFL_BOL_2010"
       ],
-      "choices": "Bolzano Giants (EFL, 2001) — `!stats EFL_BOL_2001`",
+      "choices": "Bolzano Giants (EFL, 2010) — `!stats EFL_BOL_2010`",
       "all_keys": [
+        "EFL_BOL_2010",
+        "EFL_BOL_2009",
         "EFL_BOL_2001",
         "EFL_BOL_2000"
       ]
@@ -305867,10 +305988,12 @@
     "bolzano_giants": {
       "count": 1,
       "keys": [
-        "EFL_BOL_2001"
+        "EFL_BOL_2010"
       ],
-      "choices": "Bolzano Giants (EFL, 2001) — `!stats EFL_BOL_2001`",
+      "choices": "Bolzano Giants (EFL, 2010) — `!stats EFL_BOL_2010`",
       "all_keys": [
+        "EFL_BOL_2010",
+        "EFL_BOL_2009",
         "EFL_BOL_2001",
         "EFL_BOL_2000"
       ]
@@ -306335,10 +306458,15 @@
     "tyrolean raiders": {
       "count": 1,
       "keys": [
-        "EFL_TYR_2008"
+        "EFL_TYR_2013"
       ],
-      "choices": "Tyrolean Raiders (EFL, 2008) — `!stats EFL_TYR_2008`",
+      "choices": "Tyrolean Raiders (EFL, 2013) — `!stats EFL_TYR_2013`",
       "all_keys": [
+        "EFL_TYR_2013",
+        "EFL_TYR_2012",
+        "EFL_TYR_2011",
+        "EFL_TYR_2010",
+        "EFL_TYR_2009",
         "EFL_TYR_2008",
         "EFL_TYR_2007",
         "EFL_TYR_2006",
@@ -306350,10 +306478,15 @@
     "tyrolean_raiders": {
       "count": 1,
       "keys": [
-        "EFL_TYR_2008"
+        "EFL_TYR_2013"
       ],
-      "choices": "Tyrolean Raiders (EFL, 2008) — `!stats EFL_TYR_2008`",
+      "choices": "Tyrolean Raiders (EFL, 2013) — `!stats EFL_TYR_2013`",
       "all_keys": [
+        "EFL_TYR_2013",
+        "EFL_TYR_2012",
+        "EFL_TYR_2011",
+        "EFL_TYR_2010",
+        "EFL_TYR_2009",
         "EFL_TYR_2008",
         "EFL_TYR_2007",
         "EFL_TYR_2006",
@@ -306379,10 +306512,15 @@
     "efl_tyr": {
       "count": 1,
       "keys": [
-        "EFL_TYR_2008"
+        "EFL_TYR_2013"
       ],
-      "choices": "Tyrolean Raiders (EFL, 2008) — `!stats EFL_TYR_2008`",
+      "choices": "Tyrolean Raiders (EFL, 2013) — `!stats EFL_TYR_2013`",
       "all_keys": [
+        "EFL_TYR_2013",
+        "EFL_TYR_2012",
+        "EFL_TYR_2011",
+        "EFL_TYR_2010",
+        "EFL_TYR_2009",
         "EFL_TYR_2008",
         "EFL_TYR_2007",
         "EFL_TYR_2006",
@@ -306695,10 +306833,11 @@
     "seinäjoki_crocodiles": {
       "count": 1,
       "keys": [
-        "EFL_SEI_2008"
+        "EFL_SEI_2009"
       ],
-      "choices": "Seinäjoki Crocodiles (EFL, 2008) — `!stats EFL_SEI_2008`",
+      "choices": "Seinäjoki Crocodiles (EFL, 2009) — `!stats EFL_SEI_2009`",
       "all_keys": [
+        "EFL_SEI_2009",
         "EFL_SEI_2008",
         "EFL_SEI_2006",
         "EFL_SEI_2002"
@@ -306707,10 +306846,11 @@
     "seinäjoki crocodiles": {
       "count": 1,
       "keys": [
-        "EFL_SEI_2008"
+        "EFL_SEI_2009"
       ],
-      "choices": "Seinäjoki Crocodiles (EFL, 2008) — `!stats EFL_SEI_2008`",
+      "choices": "Seinäjoki Crocodiles (EFL, 2009) — `!stats EFL_SEI_2009`",
       "all_keys": [
+        "EFL_SEI_2009",
         "EFL_SEI_2008",
         "EFL_SEI_2006",
         "EFL_SEI_2002"
@@ -306733,10 +306873,11 @@
     "efl_sei": {
       "count": 1,
       "keys": [
-        "EFL_SEI_2008"
+        "EFL_SEI_2009"
       ],
-      "choices": "Seinäjoki Crocodiles (EFL, 2008) — `!stats EFL_SEI_2008`",
+      "choices": "Seinäjoki Crocodiles (EFL, 2009) — `!stats EFL_SEI_2009`",
       "all_keys": [
+        "EFL_SEI_2009",
         "EFL_SEI_2008",
         "EFL_SEI_2006",
         "EFL_SEI_2002"
@@ -306997,10 +307138,11 @@
     "moscow patriots": {
       "count": 1,
       "keys": [
-        "EFL_MOP_2008"
+        "EFL_MOP_2009"
       ],
-      "choices": "Moscow Patriots (EFL, 2008) — `!stats EFL_MOP_2008`",
+      "choices": "Moscow Patriots (EFL, 2009) — `!stats EFL_MOP_2009`",
       "all_keys": [
+        "EFL_MOP_2009",
         "EFL_MOP_2008",
         "EFL_MOP_2007",
         "EFL_MOP_2006",
@@ -307013,10 +307155,11 @@
     "moscow_patriots": {
       "count": 1,
       "keys": [
-        "EFL_MOP_2008"
+        "EFL_MOP_2009"
       ],
-      "choices": "Moscow Patriots (EFL, 2008) — `!stats EFL_MOP_2008`",
+      "choices": "Moscow Patriots (EFL, 2009) — `!stats EFL_MOP_2009`",
       "all_keys": [
+        "EFL_MOP_2009",
         "EFL_MOP_2008",
         "EFL_MOP_2007",
         "EFL_MOP_2006",
@@ -307043,10 +307186,11 @@
     "efl_mop": {
       "count": 1,
       "keys": [
-        "EFL_MOP_2008"
+        "EFL_MOP_2009"
       ],
-      "choices": "Moscow Patriots (EFL, 2008) — `!stats EFL_MOP_2008`",
+      "choices": "Moscow Patriots (EFL, 2009) — `!stats EFL_MOP_2009`",
       "all_keys": [
+        "EFL_MOP_2009",
         "EFL_MOP_2008",
         "EFL_MOP_2007",
         "EFL_MOP_2006",
@@ -307995,16 +308139,24 @@
     "carlstad crusaders": {
       "count": 1,
       "keys": [
-        "EFL_CAR_2004"
+        "EFL_CAR_2011"
       ],
-      "choices": "Carlstad Crusaders (EFL, 2004) — `!stats EFL_CAR_2004`"
+      "choices": "Carlstad Crusaders (EFL, 2011) — `!stats EFL_CAR_2011`",
+      "all_keys": [
+        "EFL_CAR_2011",
+        "EFL_CAR_2004"
+      ]
     },
     "carlstad_crusaders": {
       "count": 1,
       "keys": [
-        "EFL_CAR_2004"
+        "EFL_CAR_2011"
       ],
-      "choices": "Carlstad Crusaders (EFL, 2004) — `!stats EFL_CAR_2004`"
+      "choices": "Carlstad Crusaders (EFL, 2011) — `!stats EFL_CAR_2011`",
+      "all_keys": [
+        "EFL_CAR_2011",
+        "EFL_CAR_2004"
+      ]
     },
     "carlstad_crusaders_2004": {
       "count": 1,
@@ -308023,9 +308175,13 @@
     "efl_car": {
       "count": 1,
       "keys": [
-        "EFL_CAR_2004"
+        "EFL_CAR_2011"
       ],
-      "choices": "Carlstad Crusaders (EFL, 2004) — `!stats EFL_CAR_2004`"
+      "choices": "Carlstad Crusaders (EFL, 2011) — `!stats EFL_CAR_2011`",
+      "all_keys": [
+        "EFL_CAR_2011",
+        "EFL_CAR_2004"
+      ]
     },
     "efl_car_2004": {
       "count": 1,
@@ -308219,10 +308375,13 @@
     "l'hospitalet pioners": {
       "count": 1,
       "keys": [
-        "EFL_LHP_2008"
+        "EFL_LHP_2012"
       ],
-      "choices": "L'Hospitalet Pioners (EFL, 2008) — `!stats EFL_LHP_2008`",
+      "choices": "L'Hospitalet Pioners (EFL, 2012) — `!stats EFL_LHP_2012`",
       "all_keys": [
+        "EFL_LHP_2012",
+        "EFL_LHP_2011",
+        "EFL_LHP_2009",
         "EFL_LHP_2008",
         "EFL_LHP_2007",
         "EFL_LHP_2006",
@@ -308233,10 +308392,13 @@
     "l'hospitalet_pioners": {
       "count": 1,
       "keys": [
-        "EFL_LHP_2008"
+        "EFL_LHP_2012"
       ],
-      "choices": "L'Hospitalet Pioners (EFL, 2008) — `!stats EFL_LHP_2008`",
+      "choices": "L'Hospitalet Pioners (EFL, 2012) — `!stats EFL_LHP_2012`",
       "all_keys": [
+        "EFL_LHP_2012",
+        "EFL_LHP_2011",
+        "EFL_LHP_2009",
         "EFL_LHP_2008",
         "EFL_LHP_2007",
         "EFL_LHP_2006",
@@ -308261,10 +308423,13 @@
     "efl_lhp": {
       "count": 1,
       "keys": [
-        "EFL_LHP_2008"
+        "EFL_LHP_2012"
       ],
-      "choices": "L'Hospitalet Pioners (EFL, 2008) — `!stats EFL_LHP_2008`",
+      "choices": "L'Hospitalet Pioners (EFL, 2012) — `!stats EFL_LHP_2012`",
       "all_keys": [
+        "EFL_LHP_2012",
+        "EFL_LHP_2011",
+        "EFL_LHP_2009",
         "EFL_LHP_2008",
         "EFL_LHP_2007",
         "EFL_LHP_2006",
@@ -308492,16 +308657,26 @@
     "amiens_spartiates": {
       "count": 1,
       "keys": [
-        "EFL_AMI_2005"
+        "EFL_AMI_2013"
       ],
-      "choices": "Amiens Spartiates (EFL, 2005) — `!stats EFL_AMI_2005`"
+      "choices": "Amiens Spartiates (EFL, 2013) — `!stats EFL_AMI_2013`",
+      "all_keys": [
+        "EFL_AMI_2013",
+        "EFL_AMI_2011",
+        "EFL_AMI_2005"
+      ]
     },
     "amiens spartiates": {
       "count": 1,
       "keys": [
-        "EFL_AMI_2005"
+        "EFL_AMI_2013"
       ],
-      "choices": "Amiens Spartiates (EFL, 2005) — `!stats EFL_AMI_2005`"
+      "choices": "Amiens Spartiates (EFL, 2013) — `!stats EFL_AMI_2013`",
+      "all_keys": [
+        "EFL_AMI_2013",
+        "EFL_AMI_2011",
+        "EFL_AMI_2005"
+      ]
     },
     "amiens spartiates 2005": {
       "count": 1,
@@ -308520,9 +308695,14 @@
     "efl_ami": {
       "count": 1,
       "keys": [
-        "EFL_AMI_2005"
+        "EFL_AMI_2013"
       ],
-      "choices": "Amiens Spartiates (EFL, 2005) — `!stats EFL_AMI_2005`"
+      "choices": "Amiens Spartiates (EFL, 2013) — `!stats EFL_AMI_2013`",
+      "all_keys": [
+        "EFL_AMI_2013",
+        "EFL_AMI_2011",
+        "EFL_AMI_2005"
+      ]
     },
     "efl_ami_2005": {
       "count": 1,
@@ -309185,10 +309365,11 @@
     "eidsvoll 1814s": {
       "count": 1,
       "keys": [
-        "EFL_EID_2008"
+        "EFL_EID_2009"
       ],
-      "choices": "Eidsvoll 1814s (EFL, 2008) — `!stats EFL_EID_2008`",
+      "choices": "Eidsvoll 1814s (EFL, 2009) — `!stats EFL_EID_2009`",
       "all_keys": [
+        "EFL_EID_2009",
         "EFL_EID_2008",
         "EFL_EID_2007"
       ]
@@ -309196,10 +309377,11 @@
     "eidsvoll_1814s": {
       "count": 1,
       "keys": [
-        "EFL_EID_2008"
+        "EFL_EID_2009"
       ],
-      "choices": "Eidsvoll 1814s (EFL, 2008) — `!stats EFL_EID_2008`",
+      "choices": "Eidsvoll 1814s (EFL, 2009) — `!stats EFL_EID_2009`",
       "all_keys": [
+        "EFL_EID_2009",
         "EFL_EID_2008",
         "EFL_EID_2007"
       ]
@@ -309221,10 +309403,11 @@
     "efl_eid": {
       "count": 1,
       "keys": [
-        "EFL_EID_2008"
+        "EFL_EID_2009"
       ],
-      "choices": "Eidsvoll 1814s (EFL, 2008) — `!stats EFL_EID_2008`",
+      "choices": "Eidsvoll 1814s (EFL, 2009) — `!stats EFL_EID_2009`",
       "all_keys": [
+        "EFL_EID_2009",
         "EFL_EID_2008",
         "EFL_EID_2007"
       ]
@@ -309323,16 +309506,26 @@
     "porvoo butchers": {
       "count": 1,
       "keys": [
-        "EFL_POR_2007"
+        "EFL_POR_2010"
       ],
-      "choices": "Porvoo Butchers (EFL, 2007) — `!stats EFL_POR_2007`"
+      "choices": "Porvoo Butchers (EFL, 2010) — `!stats EFL_POR_2010`",
+      "all_keys": [
+        "EFL_POR_2010",
+        "EFL_POR_2009",
+        "EFL_POR_2007"
+      ]
     },
     "porvoo_butchers": {
       "count": 1,
       "keys": [
-        "EFL_POR_2007"
+        "EFL_POR_2010"
       ],
-      "choices": "Porvoo Butchers (EFL, 2007) — `!stats EFL_POR_2007`"
+      "choices": "Porvoo Butchers (EFL, 2010) — `!stats EFL_POR_2010`",
+      "all_keys": [
+        "EFL_POR_2010",
+        "EFL_POR_2009",
+        "EFL_POR_2007"
+      ]
     },
     "porvoo_butchers_2007": {
       "count": 1,
@@ -309351,9 +309544,14 @@
     "efl_por": {
       "count": 1,
       "keys": [
-        "EFL_POR_2007"
+        "EFL_POR_2010"
       ],
-      "choices": "Porvoo Butchers (EFL, 2007) — `!stats EFL_POR_2007`"
+      "choices": "Porvoo Butchers (EFL, 2010) — `!stats EFL_POR_2010`",
+      "all_keys": [
+        "EFL_POR_2010",
+        "EFL_POR_2009",
+        "EFL_POR_2007"
+      ]
     },
     "efl_por_2007": {
       "count": 1,
@@ -309414,16 +309612,26 @@
     "helsinki wolverines": {
       "count": 1,
       "keys": [
-        "EFL_HEW_2007"
+        "EFL_HEW_2013"
       ],
-      "choices": "Helsinki Wolverines (EFL, 2007) — `!stats EFL_HEW_2007`"
+      "choices": "Helsinki Wolverines (EFL, 2013) — `!stats EFL_HEW_2013`",
+      "all_keys": [
+        "EFL_HEW_2013",
+        "EFL_HEW_2012",
+        "EFL_HEW_2007"
+      ]
     },
     "helsinki_wolverines": {
       "count": 1,
       "keys": [
-        "EFL_HEW_2007"
+        "EFL_HEW_2013"
       ],
-      "choices": "Helsinki Wolverines (EFL, 2007) — `!stats EFL_HEW_2007`"
+      "choices": "Helsinki Wolverines (EFL, 2013) — `!stats EFL_HEW_2013`",
+      "all_keys": [
+        "EFL_HEW_2013",
+        "EFL_HEW_2012",
+        "EFL_HEW_2007"
+      ]
     },
     "helsinki wolverines 2007": {
       "count": 1,
@@ -309442,9 +309650,14 @@
     "efl_hew": {
       "count": 1,
       "keys": [
-        "EFL_HEW_2007"
+        "EFL_HEW_2013"
       ],
-      "choices": "Helsinki Wolverines (EFL, 2007) — `!stats EFL_HEW_2007`"
+      "choices": "Helsinki Wolverines (EFL, 2013) — `!stats EFL_HEW_2013`",
+      "all_keys": [
+        "EFL_HEW_2013",
+        "EFL_HEW_2012",
+        "EFL_HEW_2007"
+      ]
     },
     "efl_hew_2007": {
       "count": 1,
@@ -309470,10 +309683,12 @@
     "valencia_firebats": {
       "count": 1,
       "keys": [
-        "EFL_VAL_2008"
+        "EFL_VAL_2010"
       ],
-      "choices": "Valencia Firebats (EFL, 2008) — `!stats EFL_VAL_2008`",
+      "choices": "Valencia Firebats (EFL, 2010) — `!stats EFL_VAL_2010`",
       "all_keys": [
+        "EFL_VAL_2010",
+        "EFL_VAL_2009",
         "EFL_VAL_2008",
         "EFL_VAL_2007"
       ]
@@ -309481,10 +309696,12 @@
     "valencia firebats": {
       "count": 1,
       "keys": [
-        "EFL_VAL_2008"
+        "EFL_VAL_2010"
       ],
-      "choices": "Valencia Firebats (EFL, 2008) — `!stats EFL_VAL_2008`",
+      "choices": "Valencia Firebats (EFL, 2010) — `!stats EFL_VAL_2010`",
       "all_keys": [
+        "EFL_VAL_2010",
+        "EFL_VAL_2009",
         "EFL_VAL_2008",
         "EFL_VAL_2007"
       ]
@@ -309506,10 +309723,12 @@
     "efl_val": {
       "count": 1,
       "keys": [
-        "EFL_VAL_2008"
+        "EFL_VAL_2010"
       ],
-      "choices": "Valencia Firebats (EFL, 2008) — `!stats EFL_VAL_2008`",
+      "choices": "Valencia Firebats (EFL, 2010) — `!stats EFL_VAL_2010`",
       "all_keys": [
+        "EFL_VAL_2010",
+        "EFL_VAL_2009",
         "EFL_VAL_2008",
         "EFL_VAL_2007"
       ]
@@ -310056,16 +310275,24 @@
     "thonon_black_panthers": {
       "count": 1,
       "keys": [
-        "EFL_THO_2008"
+        "EFL_THO_2010"
       ],
-      "choices": "Thonon Black Panthers (EFL, 2008) — `!stats EFL_THO_2008`"
+      "choices": "Thonon Black Panthers (EFL, 2010) — `!stats EFL_THO_2010`",
+      "all_keys": [
+        "EFL_THO_2010",
+        "EFL_THO_2008"
+      ]
     },
     "thonon black panthers": {
       "count": 1,
       "keys": [
-        "EFL_THO_2008"
+        "EFL_THO_2010"
       ],
-      "choices": "Thonon Black Panthers (EFL, 2008) — `!stats EFL_THO_2008`"
+      "choices": "Thonon Black Panthers (EFL, 2010) — `!stats EFL_THO_2010`",
+      "all_keys": [
+        "EFL_THO_2010",
+        "EFL_THO_2008"
+      ]
     },
     "thonon black panthers 2008": {
       "count": 1,
@@ -310084,9 +310311,13 @@
     "efl_tho": {
       "count": 1,
       "keys": [
-        "EFL_THO_2008"
+        "EFL_THO_2010"
       ],
-      "choices": "Thonon Black Panthers (EFL, 2008) — `!stats EFL_THO_2008`"
+      "choices": "Thonon Black Panthers (EFL, 2010) — `!stats EFL_THO_2010`",
+      "all_keys": [
+        "EFL_THO_2010",
+        "EFL_THO_2008"
+      ]
     },
     "efl_tho_2008": {
       "count": 1,
@@ -310178,6 +310409,2647 @@
         "EFL_VAL_2008"
       ],
       "choices": "Valencia Firebats (EFL, 2008) — `!stats EFL_VAL_2008`"
+    },
+    "tyrolean raiders 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2009"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2009) — `!stats EFL_TYR_2009`"
+    },
+    "tyrolean_raiders_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2009"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2009) — `!stats EFL_TYR_2009`"
+    },
+    "efl_tyr_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2009"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2009) — `!stats EFL_TYR_2009`"
+    },
+    "efl tyrolean raiders 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2009"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2009) — `!stats EFL_TYR_2009`"
+    },
+    "efl_tyrolean_raiders_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2009"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2009) — `!stats EFL_TYR_2009`"
+    },
+    "la_courneuve_flash_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_LCF_2009"
+      ],
+      "choices": "La Courneuve Flash (EFL, 2009) — `!stats EFL_LCF_2009`"
+    },
+    "la courneuve flash 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_LCF_2009"
+      ],
+      "choices": "La Courneuve Flash (EFL, 2009) — `!stats EFL_LCF_2009`"
+    },
+    "efl_lcf_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_LCF_2009"
+      ],
+      "choices": "La Courneuve Flash (EFL, 2009) — `!stats EFL_LCF_2009`"
+    },
+    "efl la courneuve flash 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_LCF_2009"
+      ],
+      "choices": "La Courneuve Flash (EFL, 2009) — `!stats EFL_LCF_2009`"
+    },
+    "efl_la_courneuve_flash_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_LCF_2009"
+      ],
+      "choices": "La Courneuve Flash (EFL, 2009) — `!stats EFL_LCF_2009`"
+    },
+    "graz_giants_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2009"
+      ],
+      "choices": "Graz Giants (EFL, 2009) — `!stats EFL_GRA_2009`"
+    },
+    "graz giants 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2009"
+      ],
+      "choices": "Graz Giants (EFL, 2009) — `!stats EFL_GRA_2009`"
+    },
+    "efl_gra_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2009"
+      ],
+      "choices": "Graz Giants (EFL, 2009) — `!stats EFL_GRA_2009`"
+    },
+    "efl_graz_giants_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2009"
+      ],
+      "choices": "Graz Giants (EFL, 2009) — `!stats EFL_GRA_2009`"
+    },
+    "efl graz giants 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2009"
+      ],
+      "choices": "Graz Giants (EFL, 2009) — `!stats EFL_GRA_2009`"
+    },
+    "porvoo_butchers_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_POR_2009"
+      ],
+      "choices": "Porvoo Butchers (EFL, 2009) — `!stats EFL_POR_2009`"
+    },
+    "porvoo butchers 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_POR_2009"
+      ],
+      "choices": "Porvoo Butchers (EFL, 2009) — `!stats EFL_POR_2009`"
+    },
+    "efl_por_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_POR_2009"
+      ],
+      "choices": "Porvoo Butchers (EFL, 2009) — `!stats EFL_POR_2009`"
+    },
+    "efl porvoo butchers 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_POR_2009"
+      ],
+      "choices": "Porvoo Butchers (EFL, 2009) — `!stats EFL_POR_2009`"
+    },
+    "efl_porvoo_butchers_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_POR_2009"
+      ],
+      "choices": "Porvoo Butchers (EFL, 2009) — `!stats EFL_POR_2009`"
+    },
+    "braunschweig_lions_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BRA_2009"
+      ],
+      "choices": "Braunschweig Lions (EFL, 2009) — `!stats EFL_BRA_2009`"
+    },
+    "braunschweig lions 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BRA_2009"
+      ],
+      "choices": "Braunschweig Lions (EFL, 2009) — `!stats EFL_BRA_2009`"
+    },
+    "efl_bra_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BRA_2009"
+      ],
+      "choices": "Braunschweig Lions (EFL, 2009) — `!stats EFL_BRA_2009`"
+    },
+    "efl_braunschweig_lions_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BRA_2009"
+      ],
+      "choices": "Braunschweig Lions (EFL, 2009) — `!stats EFL_BRA_2009`"
+    },
+    "efl braunschweig lions 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BRA_2009"
+      ],
+      "choices": "Braunschweig Lions (EFL, 2009) — `!stats EFL_BRA_2009`"
+    },
+    "seinäjoki_crocodiles_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_SEI_2009"
+      ],
+      "choices": "Seinäjoki Crocodiles (EFL, 2009) — `!stats EFL_SEI_2009`"
+    },
+    "seinäjoki crocodiles 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_SEI_2009"
+      ],
+      "choices": "Seinäjoki Crocodiles (EFL, 2009) — `!stats EFL_SEI_2009`"
+    },
+    "efl_sei_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_SEI_2009"
+      ],
+      "choices": "Seinäjoki Crocodiles (EFL, 2009) — `!stats EFL_SEI_2009`"
+    },
+    "efl seinäjoki crocodiles 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_SEI_2009"
+      ],
+      "choices": "Seinäjoki Crocodiles (EFL, 2009) — `!stats EFL_SEI_2009`"
+    },
+    "efl_seinäjoki_crocodiles_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_SEI_2009"
+      ],
+      "choices": "Seinäjoki Crocodiles (EFL, 2009) — `!stats EFL_SEI_2009`"
+    },
+    "vienna vikings 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2009"
+      ],
+      "choices": "Vienna Vikings (EFL, 2009) — `!stats EFL_WVI_2009`"
+    },
+    "vienna_vikings_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2009"
+      ],
+      "choices": "Vienna Vikings (EFL, 2009) — `!stats EFL_WVI_2009`"
+    },
+    "efl_wvi_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2009"
+      ],
+      "choices": "Vienna Vikings (EFL, 2009) — `!stats EFL_WVI_2009`"
+    },
+    "efl_vienna_vikings_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2009"
+      ],
+      "choices": "Vienna Vikings (EFL, 2009) — `!stats EFL_WVI_2009`"
+    },
+    "efl vienna vikings 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2009"
+      ],
+      "choices": "Vienna Vikings (EFL, 2009) — `!stats EFL_WVI_2009`"
+    },
+    "élancourt_templiers": {
+      "count": 1,
+      "keys": [
+        "EFL_ELT_2010"
+      ],
+      "choices": "Élancourt Templiers (EFL, 2010) — `!stats EFL_ELT_2010`",
+      "all_keys": [
+        "EFL_ELT_2010",
+        "EFL_ELT_2009"
+      ]
+    },
+    "élancourt templiers": {
+      "count": 1,
+      "keys": [
+        "EFL_ELT_2010"
+      ],
+      "choices": "Élancourt Templiers (EFL, 2010) — `!stats EFL_ELT_2010`",
+      "all_keys": [
+        "EFL_ELT_2010",
+        "EFL_ELT_2009"
+      ]
+    },
+    "élancourt_templiers_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_ELT_2009"
+      ],
+      "choices": "Élancourt Templiers (EFL, 2009) — `!stats EFL_ELT_2009`"
+    },
+    "élancourt templiers 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_ELT_2009"
+      ],
+      "choices": "Élancourt Templiers (EFL, 2009) — `!stats EFL_ELT_2009`"
+    },
+    "efl_elt": {
+      "count": 1,
+      "keys": [
+        "EFL_ELT_2010"
+      ],
+      "choices": "Élancourt Templiers (EFL, 2010) — `!stats EFL_ELT_2010`",
+      "all_keys": [
+        "EFL_ELT_2010",
+        "EFL_ELT_2009"
+      ]
+    },
+    "efl_elt_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_ELT_2009"
+      ],
+      "choices": "Élancourt Templiers (EFL, 2009) — `!stats EFL_ELT_2009`"
+    },
+    "efl_élancourt_templiers_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_ELT_2009"
+      ],
+      "choices": "Élancourt Templiers (EFL, 2009) — `!stats EFL_ELT_2009`"
+    },
+    "efl élancourt templiers 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_ELT_2009"
+      ],
+      "choices": "Élancourt Templiers (EFL, 2009) — `!stats EFL_ELT_2009`"
+    },
+    "bergamo lions 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BER_2009"
+      ],
+      "choices": "Bergamo Lions (EFL, 2009) — `!stats EFL_BER_2009`"
+    },
+    "bergamo_lions_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BER_2009"
+      ],
+      "choices": "Bergamo Lions (EFL, 2009) — `!stats EFL_BER_2009`"
+    },
+    "efl_ber_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BER_2009"
+      ],
+      "choices": "Bergamo Lions (EFL, 2009) — `!stats EFL_BER_2009`"
+    },
+    "efl bergamo lions 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BER_2009"
+      ],
+      "choices": "Bergamo Lions (EFL, 2009) — `!stats EFL_BER_2009`"
+    },
+    "efl_bergamo_lions_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BER_2009"
+      ],
+      "choices": "Bergamo Lions (EFL, 2009) — `!stats EFL_BER_2009`"
+    },
+    "berlin adler 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2009"
+      ],
+      "choices": "Berlin Adler (EFL, 2009) — `!stats EFL_BLA_2009`"
+    },
+    "berlin_adler_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2009"
+      ],
+      "choices": "Berlin Adler (EFL, 2009) — `!stats EFL_BLA_2009`"
+    },
+    "efl_bla": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2013"
+      ],
+      "choices": "Berlin Adler (EFL, 2013) — `!stats EFL_BLA_2013`",
+      "all_keys": [
+        "EFL_BLA_2013",
+        "EFL_BLA_2012",
+        "EFL_BLA_2011",
+        "EFL_BLA_2010",
+        "EFL_BLA_2009"
+      ]
+    },
+    "efl_bla_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2009"
+      ],
+      "choices": "Berlin Adler (EFL, 2009) — `!stats EFL_BLA_2009`"
+    },
+    "efl_berlin_adler_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2009"
+      ],
+      "choices": "Berlin Adler (EFL, 2009) — `!stats EFL_BLA_2009`"
+    },
+    "efl berlin adler 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2009"
+      ],
+      "choices": "Berlin Adler (EFL, 2009) — `!stats EFL_BLA_2009`"
+    },
+    "bolzano_giants_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_2009"
+      ],
+      "choices": "Bolzano Giants (EFL, 2009) — `!stats EFL_BOL_2009`"
+    },
+    "bolzano giants 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_2009"
+      ],
+      "choices": "Bolzano Giants (EFL, 2009) — `!stats EFL_BOL_2009`"
+    },
+    "efl_bol_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_2009"
+      ],
+      "choices": "Bolzano Giants (EFL, 2009) — `!stats EFL_BOL_2009`"
+    },
+    "efl_bolzano_giants_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_2009"
+      ],
+      "choices": "Bolzano Giants (EFL, 2009) — `!stats EFL_BOL_2009`"
+    },
+    "efl bolzano giants 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_2009"
+      ],
+      "choices": "Bolzano Giants (EFL, 2009) — `!stats EFL_BOL_2009`"
+    },
+    "stockholm_mean_machines_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_SMM_2009"
+      ],
+      "choices": "Stockholm Mean Machines (EFL, 2009) — `!stats EFL_SMM_2009`"
+    },
+    "stockholm mean machines 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_SMM_2009"
+      ],
+      "choices": "Stockholm Mean Machines (EFL, 2009) — `!stats EFL_SMM_2009`"
+    },
+    "efl_smm_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_SMM_2009"
+      ],
+      "choices": "Stockholm Mean Machines (EFL, 2009) — `!stats EFL_SMM_2009`"
+    },
+    "efl_stockholm_mean_machines_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_SMM_2009"
+      ],
+      "choices": "Stockholm Mean Machines (EFL, 2009) — `!stats EFL_SMM_2009`"
+    },
+    "efl stockholm mean machines 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_SMM_2009"
+      ],
+      "choices": "Stockholm Mean Machines (EFL, 2009) — `!stats EFL_SMM_2009`"
+    },
+    "valencia_firebats_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_VAL_2009"
+      ],
+      "choices": "Valencia Firebats (EFL, 2009) — `!stats EFL_VAL_2009`"
+    },
+    "valencia firebats 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_VAL_2009"
+      ],
+      "choices": "Valencia Firebats (EFL, 2009) — `!stats EFL_VAL_2009`"
+    },
+    "efl_val_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_VAL_2009"
+      ],
+      "choices": "Valencia Firebats (EFL, 2009) — `!stats EFL_VAL_2009`"
+    },
+    "efl valencia firebats 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_VAL_2009"
+      ],
+      "choices": "Valencia Firebats (EFL, 2009) — `!stats EFL_VAL_2009`"
+    },
+    "efl_valencia_firebats_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_VAL_2009"
+      ],
+      "choices": "Valencia Firebats (EFL, 2009) — `!stats EFL_VAL_2009`"
+    },
+    "l'hospitalet_pioners_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_LHP_2009"
+      ],
+      "choices": "L'Hospitalet Pioners (EFL, 2009) — `!stats EFL_LHP_2009`"
+    },
+    "l'hospitalet pioners 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_LHP_2009"
+      ],
+      "choices": "L'Hospitalet Pioners (EFL, 2009) — `!stats EFL_LHP_2009`"
+    },
+    "efl_lhp_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_LHP_2009"
+      ],
+      "choices": "L'Hospitalet Pioners (EFL, 2009) — `!stats EFL_LHP_2009`"
+    },
+    "efl_l'hospitalet_pioners_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_LHP_2009"
+      ],
+      "choices": "L'Hospitalet Pioners (EFL, 2009) — `!stats EFL_LHP_2009`"
+    },
+    "efl l'hospitalet pioners 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_LHP_2009"
+      ],
+      "choices": "L'Hospitalet Pioners (EFL, 2009) — `!stats EFL_LHP_2009`"
+    },
+    "moscow patriots 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_MOP_2009"
+      ],
+      "choices": "Moscow Patriots (EFL, 2009) — `!stats EFL_MOP_2009`"
+    },
+    "moscow_patriots_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_MOP_2009"
+      ],
+      "choices": "Moscow Patriots (EFL, 2009) — `!stats EFL_MOP_2009`"
+    },
+    "efl_mop_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_MOP_2009"
+      ],
+      "choices": "Moscow Patriots (EFL, 2009) — `!stats EFL_MOP_2009`"
+    },
+    "efl moscow patriots 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_MOP_2009"
+      ],
+      "choices": "Moscow Patriots (EFL, 2009) — `!stats EFL_MOP_2009`"
+    },
+    "efl_moscow_patriots_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_MOP_2009"
+      ],
+      "choices": "Moscow Patriots (EFL, 2009) — `!stats EFL_MOP_2009`"
+    },
+    "eidsvoll_1814s_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_EID_2009"
+      ],
+      "choices": "Eidsvoll 1814s (EFL, 2009) — `!stats EFL_EID_2009`"
+    },
+    "eidsvoll 1814s 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_EID_2009"
+      ],
+      "choices": "Eidsvoll 1814s (EFL, 2009) — `!stats EFL_EID_2009`"
+    },
+    "efl_eid_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_EID_2009"
+      ],
+      "choices": "Eidsvoll 1814s (EFL, 2009) — `!stats EFL_EID_2009`"
+    },
+    "efl_eidsvoll_1814s_2009": {
+      "count": 1,
+      "keys": [
+        "EFL_EID_2009"
+      ],
+      "choices": "Eidsvoll 1814s (EFL, 2009) — `!stats EFL_EID_2009`"
+    },
+    "efl eidsvoll 1814s 2009": {
+      "count": 1,
+      "keys": [
+        "EFL_EID_2009"
+      ],
+      "choices": "Eidsvoll 1814s (EFL, 2009) — `!stats EFL_EID_2009`"
+    },
+    "berlin_adler_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2010"
+      ],
+      "choices": "Berlin Adler (EFL, 2010) — `!stats EFL_BLA_2010`"
+    },
+    "berlin adler 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2010"
+      ],
+      "choices": "Berlin Adler (EFL, 2010) — `!stats EFL_BLA_2010`"
+    },
+    "efl_bla_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2010"
+      ],
+      "choices": "Berlin Adler (EFL, 2010) — `!stats EFL_BLA_2010`"
+    },
+    "efl berlin adler 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2010"
+      ],
+      "choices": "Berlin Adler (EFL, 2010) — `!stats EFL_BLA_2010`"
+    },
+    "efl_berlin_adler_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2010"
+      ],
+      "choices": "Berlin Adler (EFL, 2010) — `!stats EFL_BLA_2010`"
+    },
+    "vienna_vikings_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2010"
+      ],
+      "choices": "Vienna Vikings (EFL, 2010) — `!stats EFL_WVI_2010`"
+    },
+    "vienna vikings 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2010"
+      ],
+      "choices": "Vienna Vikings (EFL, 2010) — `!stats EFL_WVI_2010`"
+    },
+    "efl_wvi_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2010"
+      ],
+      "choices": "Vienna Vikings (EFL, 2010) — `!stats EFL_WVI_2010`"
+    },
+    "efl_vienna_vikings_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2010"
+      ],
+      "choices": "Vienna Vikings (EFL, 2010) — `!stats EFL_WVI_2010`"
+    },
+    "efl vienna vikings 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2010"
+      ],
+      "choices": "Vienna Vikings (EFL, 2010) — `!stats EFL_WVI_2010`"
+    },
+    "tyrolean raiders 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2010"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2010) — `!stats EFL_TYR_2010`"
+    },
+    "tyrolean_raiders_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2010"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2010) — `!stats EFL_TYR_2010`"
+    },
+    "efl_tyr_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2010"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2010) — `!stats EFL_TYR_2010`"
+    },
+    "efl_tyrolean_raiders_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2010"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2010) — `!stats EFL_TYR_2010`"
+    },
+    "efl tyrolean raiders 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2010"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2010) — `!stats EFL_TYR_2010`"
+    },
+    "graz_giants_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2010"
+      ],
+      "choices": "Graz Giants (EFL, 2010) — `!stats EFL_GRA_2010`"
+    },
+    "graz giants 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2010"
+      ],
+      "choices": "Graz Giants (EFL, 2010) — `!stats EFL_GRA_2010`"
+    },
+    "efl_gra_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2010"
+      ],
+      "choices": "Graz Giants (EFL, 2010) — `!stats EFL_GRA_2010`"
+    },
+    "efl graz giants 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2010"
+      ],
+      "choices": "Graz Giants (EFL, 2010) — `!stats EFL_GRA_2010`"
+    },
+    "efl_graz_giants_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2010"
+      ],
+      "choices": "Graz Giants (EFL, 2010) — `!stats EFL_GRA_2010`"
+    },
+    "danube_dragons_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_DDR_2010"
+      ],
+      "choices": "Danube Dragons (EFL, 2010) — `!stats EFL_DDR_2010`"
+    },
+    "danube dragons 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_DDR_2010"
+      ],
+      "choices": "Danube Dragons (EFL, 2010) — `!stats EFL_DDR_2010`"
+    },
+    "efl_ddr": {
+      "count": 1,
+      "keys": [
+        "EFL_DDR_2012"
+      ],
+      "choices": "Danube Dragons (EFL, 2012) — `!stats EFL_DDR_2012`",
+      "all_keys": [
+        "EFL_DDR_2012",
+        "EFL_DDR_2011",
+        "EFL_DDR_2010"
+      ]
+    },
+    "efl_ddr_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_DDR_2010"
+      ],
+      "choices": "Danube Dragons (EFL, 2010) — `!stats EFL_DDR_2010`"
+    },
+    "efl_danube_dragons_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_DDR_2010"
+      ],
+      "choices": "Danube Dragons (EFL, 2010) — `!stats EFL_DDR_2010`"
+    },
+    "efl danube dragons 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_DDR_2010"
+      ],
+      "choices": "Danube Dragons (EFL, 2010) — `!stats EFL_DDR_2010`"
+    },
+    "porvoo butchers 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_POR_2010"
+      ],
+      "choices": "Porvoo Butchers (EFL, 2010) — `!stats EFL_POR_2010`"
+    },
+    "porvoo_butchers_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_POR_2010"
+      ],
+      "choices": "Porvoo Butchers (EFL, 2010) — `!stats EFL_POR_2010`"
+    },
+    "efl_por_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_POR_2010"
+      ],
+      "choices": "Porvoo Butchers (EFL, 2010) — `!stats EFL_POR_2010`"
+    },
+    "efl porvoo butchers 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_POR_2010"
+      ],
+      "choices": "Porvoo Butchers (EFL, 2010) — `!stats EFL_POR_2010`"
+    },
+    "efl_porvoo_butchers_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_POR_2010"
+      ],
+      "choices": "Porvoo Butchers (EFL, 2010) — `!stats EFL_POR_2010`"
+    },
+    "la_courneuve_flash_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_LCF_2010"
+      ],
+      "choices": "La Courneuve Flash (EFL, 2010) — `!stats EFL_LCF_2010`"
+    },
+    "la courneuve flash 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_LCF_2010"
+      ],
+      "choices": "La Courneuve Flash (EFL, 2010) — `!stats EFL_LCF_2010`"
+    },
+    "efl_lcf_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_LCF_2010"
+      ],
+      "choices": "La Courneuve Flash (EFL, 2010) — `!stats EFL_LCF_2010`"
+    },
+    "efl_la_courneuve_flash_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_LCF_2010"
+      ],
+      "choices": "La Courneuve Flash (EFL, 2010) — `!stats EFL_LCF_2010`"
+    },
+    "efl la courneuve flash 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_LCF_2010"
+      ],
+      "choices": "La Courneuve Flash (EFL, 2010) — `!stats EFL_LCF_2010`"
+    },
+    "valencia firebats 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_VAL_2010"
+      ],
+      "choices": "Valencia Firebats (EFL, 2010) — `!stats EFL_VAL_2010`"
+    },
+    "valencia_firebats_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_VAL_2010"
+      ],
+      "choices": "Valencia Firebats (EFL, 2010) — `!stats EFL_VAL_2010`"
+    },
+    "efl_val_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_VAL_2010"
+      ],
+      "choices": "Valencia Firebats (EFL, 2010) — `!stats EFL_VAL_2010`"
+    },
+    "efl_valencia_firebats_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_VAL_2010"
+      ],
+      "choices": "Valencia Firebats (EFL, 2010) — `!stats EFL_VAL_2010`"
+    },
+    "efl valencia firebats 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_VAL_2010"
+      ],
+      "choices": "Valencia Firebats (EFL, 2010) — `!stats EFL_VAL_2010`"
+    },
+    "élancourt templiers 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_ELT_2010"
+      ],
+      "choices": "Élancourt Templiers (EFL, 2010) — `!stats EFL_ELT_2010`"
+    },
+    "élancourt_templiers_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_ELT_2010"
+      ],
+      "choices": "Élancourt Templiers (EFL, 2010) — `!stats EFL_ELT_2010`"
+    },
+    "efl_elt_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_ELT_2010"
+      ],
+      "choices": "Élancourt Templiers (EFL, 2010) — `!stats EFL_ELT_2010`"
+    },
+    "efl_élancourt_templiers_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_ELT_2010"
+      ],
+      "choices": "Élancourt Templiers (EFL, 2010) — `!stats EFL_ELT_2010`"
+    },
+    "efl élancourt templiers 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_ELT_2010"
+      ],
+      "choices": "Élancourt Templiers (EFL, 2010) — `!stats EFL_ELT_2010`"
+    },
+    "bergamo lions 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BER_2010"
+      ],
+      "choices": "Bergamo Lions (EFL, 2010) — `!stats EFL_BER_2010`"
+    },
+    "bergamo_lions_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BER_2010"
+      ],
+      "choices": "Bergamo Lions (EFL, 2010) — `!stats EFL_BER_2010`"
+    },
+    "efl_ber_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BER_2010"
+      ],
+      "choices": "Bergamo Lions (EFL, 2010) — `!stats EFL_BER_2010`"
+    },
+    "efl bergamo lions 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BER_2010"
+      ],
+      "choices": "Bergamo Lions (EFL, 2010) — `!stats EFL_BER_2010`"
+    },
+    "efl_bergamo_lions_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BER_2010"
+      ],
+      "choices": "Bergamo Lions (EFL, 2010) — `!stats EFL_BER_2010`"
+    },
+    "prague_panthers_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_PRA_2010"
+      ],
+      "choices": "Prague Panthers (EFL, 2010) — `!stats EFL_PRA_2010`"
+    },
+    "prague panthers 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_PRA_2010"
+      ],
+      "choices": "Prague Panthers (EFL, 2010) — `!stats EFL_PRA_2010`"
+    },
+    "efl_pra_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_PRA_2010"
+      ],
+      "choices": "Prague Panthers (EFL, 2010) — `!stats EFL_PRA_2010`"
+    },
+    "efl_prague_panthers_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_PRA_2010"
+      ],
+      "choices": "Prague Panthers (EFL, 2010) — `!stats EFL_PRA_2010`"
+    },
+    "efl prague panthers 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_PRA_2010"
+      ],
+      "choices": "Prague Panthers (EFL, 2010) — `!stats EFL_PRA_2010`"
+    },
+    "stockholm mean machines 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_SMM_2010"
+      ],
+      "choices": "Stockholm Mean Machines (EFL, 2010) — `!stats EFL_SMM_2010`"
+    },
+    "stockholm_mean_machines_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_SMM_2010"
+      ],
+      "choices": "Stockholm Mean Machines (EFL, 2010) — `!stats EFL_SMM_2010`"
+    },
+    "efl_smm_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_SMM_2010"
+      ],
+      "choices": "Stockholm Mean Machines (EFL, 2010) — `!stats EFL_SMM_2010`"
+    },
+    "efl_stockholm_mean_machines_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_SMM_2010"
+      ],
+      "choices": "Stockholm Mean Machines (EFL, 2010) — `!stats EFL_SMM_2010`"
+    },
+    "efl stockholm mean machines 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_SMM_2010"
+      ],
+      "choices": "Stockholm Mean Machines (EFL, 2010) — `!stats EFL_SMM_2010`"
+    },
+    "thonon black panthers 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_THO_2010"
+      ],
+      "choices": "Thonon Black Panthers (EFL, 2010) — `!stats EFL_THO_2010`"
+    },
+    "thonon_black_panthers_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_THO_2010"
+      ],
+      "choices": "Thonon Black Panthers (EFL, 2010) — `!stats EFL_THO_2010`"
+    },
+    "efl_tho_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_THO_2010"
+      ],
+      "choices": "Thonon Black Panthers (EFL, 2010) — `!stats EFL_THO_2010`"
+    },
+    "efl thonon black panthers 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_THO_2010"
+      ],
+      "choices": "Thonon Black Panthers (EFL, 2010) — `!stats EFL_THO_2010`"
+    },
+    "efl_thonon_black_panthers_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_THO_2010"
+      ],
+      "choices": "Thonon Black Panthers (EFL, 2010) — `!stats EFL_THO_2010`"
+    },
+    "belgrade_blue_dragons_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BLD_2010"
+      ],
+      "choices": "Belgrade Blue Dragons (EFL, 2010) — `!stats EFL_BLD_2010`"
+    },
+    "belgrade blue dragons 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BLD_2010"
+      ],
+      "choices": "Belgrade Blue Dragons (EFL, 2010) — `!stats EFL_BLD_2010`"
+    },
+    "efl_bld": {
+      "count": 1,
+      "keys": [
+        "EFL_BLD_2010"
+      ],
+      "choices": "Belgrade Blue Dragons (EFL, 2010) — `!stats EFL_BLD_2010`"
+    },
+    "efl_bld_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BLD_2010"
+      ],
+      "choices": "Belgrade Blue Dragons (EFL, 2010) — `!stats EFL_BLD_2010`"
+    },
+    "efl belgrade blue dragons 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BLD_2010"
+      ],
+      "choices": "Belgrade Blue Dragons (EFL, 2010) — `!stats EFL_BLD_2010`"
+    },
+    "efl_belgrade_blue_dragons_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BLD_2010"
+      ],
+      "choices": "Belgrade Blue Dragons (EFL, 2010) — `!stats EFL_BLD_2010`"
+    },
+    "badalona_drags_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BAD_2010"
+      ],
+      "choices": "Badalona Drags (EFL, 2010) — `!stats EFL_BAD_2010`"
+    },
+    "badalona drags 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BAD_2010"
+      ],
+      "choices": "Badalona Drags (EFL, 2010) — `!stats EFL_BAD_2010`"
+    },
+    "efl_bad_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BAD_2010"
+      ],
+      "choices": "Badalona Drags (EFL, 2010) — `!stats EFL_BAD_2010`"
+    },
+    "efl_badalona_drags_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BAD_2010"
+      ],
+      "choices": "Badalona Drags (EFL, 2010) — `!stats EFL_BAD_2010`"
+    },
+    "efl badalona drags 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BAD_2010"
+      ],
+      "choices": "Badalona Drags (EFL, 2010) — `!stats EFL_BAD_2010`"
+    },
+    "bolzano_giants_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_2010"
+      ],
+      "choices": "Bolzano Giants (EFL, 2010) — `!stats EFL_BOL_2010`"
+    },
+    "bolzano giants 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_2010"
+      ],
+      "choices": "Bolzano Giants (EFL, 2010) — `!stats EFL_BOL_2010`"
+    },
+    "efl_bol_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_2010"
+      ],
+      "choices": "Bolzano Giants (EFL, 2010) — `!stats EFL_BOL_2010`"
+    },
+    "efl_bolzano_giants_2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_2010"
+      ],
+      "choices": "Bolzano Giants (EFL, 2010) — `!stats EFL_BOL_2010`"
+    },
+    "efl bolzano giants 2010": {
+      "count": 1,
+      "keys": [
+        "EFL_BOL_2010"
+      ],
+      "choices": "Bolzano Giants (EFL, 2010) — `!stats EFL_BOL_2010`"
+    },
+    "tyrolean_raiders_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2011"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2011) — `!stats EFL_TYR_2011`"
+    },
+    "tyrolean raiders 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2011"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2011) — `!stats EFL_TYR_2011`"
+    },
+    "efl_tyr_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2011"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2011) — `!stats EFL_TYR_2011`"
+    },
+    "efl_tyrolean_raiders_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2011"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2011) — `!stats EFL_TYR_2011`"
+    },
+    "efl tyrolean raiders 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2011"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2011) — `!stats EFL_TYR_2011`"
+    },
+    "berlin adler 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2011"
+      ],
+      "choices": "Berlin Adler (EFL, 2011) — `!stats EFL_BLA_2011`"
+    },
+    "berlin_adler_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2011"
+      ],
+      "choices": "Berlin Adler (EFL, 2011) — `!stats EFL_BLA_2011`"
+    },
+    "efl_bla_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2011"
+      ],
+      "choices": "Berlin Adler (EFL, 2011) — `!stats EFL_BLA_2011`"
+    },
+    "efl_berlin_adler_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2011"
+      ],
+      "choices": "Berlin Adler (EFL, 2011) — `!stats EFL_BLA_2011`"
+    },
+    "efl berlin adler 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2011"
+      ],
+      "choices": "Berlin Adler (EFL, 2011) — `!stats EFL_BLA_2011`"
+    },
+    "vienna vikings 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2011"
+      ],
+      "choices": "Vienna Vikings (EFL, 2011) — `!stats EFL_WVI_2011`"
+    },
+    "vienna_vikings_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2011"
+      ],
+      "choices": "Vienna Vikings (EFL, 2011) — `!stats EFL_WVI_2011`"
+    },
+    "efl_wvi_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2011"
+      ],
+      "choices": "Vienna Vikings (EFL, 2011) — `!stats EFL_WVI_2011`"
+    },
+    "efl_vienna_vikings_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2011"
+      ],
+      "choices": "Vienna Vikings (EFL, 2011) — `!stats EFL_WVI_2011`"
+    },
+    "efl vienna vikings 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2011"
+      ],
+      "choices": "Vienna Vikings (EFL, 2011) — `!stats EFL_WVI_2011`"
+    },
+    "graz giants 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2011"
+      ],
+      "choices": "Graz Giants (EFL, 2011) — `!stats EFL_GRA_2011`"
+    },
+    "graz_giants_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2011"
+      ],
+      "choices": "Graz Giants (EFL, 2011) — `!stats EFL_GRA_2011`"
+    },
+    "efl_gra_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2011"
+      ],
+      "choices": "Graz Giants (EFL, 2011) — `!stats EFL_GRA_2011`"
+    },
+    "efl graz giants 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2011"
+      ],
+      "choices": "Graz Giants (EFL, 2011) — `!stats EFL_GRA_2011`"
+    },
+    "efl_graz_giants_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2011"
+      ],
+      "choices": "Graz Giants (EFL, 2011) — `!stats EFL_GRA_2011`"
+    },
+    "calanda broncos": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2013"
+      ],
+      "choices": "Calanda Broncos (EFL, 2013) — `!stats EFL_CAL_2013`",
+      "all_keys": [
+        "EFL_CAL_2013",
+        "EFL_CAL_2012",
+        "EFL_CAL_2011"
+      ]
+    },
+    "calanda_broncos": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2013"
+      ],
+      "choices": "Calanda Broncos (EFL, 2013) — `!stats EFL_CAL_2013`",
+      "all_keys": [
+        "EFL_CAL_2013",
+        "EFL_CAL_2012",
+        "EFL_CAL_2011"
+      ]
+    },
+    "calanda_broncos_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2011"
+      ],
+      "choices": "Calanda Broncos (EFL, 2011) — `!stats EFL_CAL_2011`"
+    },
+    "calanda broncos 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2011"
+      ],
+      "choices": "Calanda Broncos (EFL, 2011) — `!stats EFL_CAL_2011`"
+    },
+    "efl_cal": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2013"
+      ],
+      "choices": "Calanda Broncos (EFL, 2013) — `!stats EFL_CAL_2013`",
+      "all_keys": [
+        "EFL_CAL_2013",
+        "EFL_CAL_2012",
+        "EFL_CAL_2011"
+      ]
+    },
+    "efl_cal_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2011"
+      ],
+      "choices": "Calanda Broncos (EFL, 2011) — `!stats EFL_CAL_2011`"
+    },
+    "efl_calanda_broncos_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2011"
+      ],
+      "choices": "Calanda Broncos (EFL, 2011) — `!stats EFL_CAL_2011`"
+    },
+    "efl calanda broncos 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2011"
+      ],
+      "choices": "Calanda Broncos (EFL, 2011) — `!stats EFL_CAL_2011`"
+    },
+    "danube dragons 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_DDR_2011"
+      ],
+      "choices": "Danube Dragons (EFL, 2011) — `!stats EFL_DDR_2011`"
+    },
+    "danube_dragons_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_DDR_2011"
+      ],
+      "choices": "Danube Dragons (EFL, 2011) — `!stats EFL_DDR_2011`"
+    },
+    "efl_ddr_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_DDR_2011"
+      ],
+      "choices": "Danube Dragons (EFL, 2011) — `!stats EFL_DDR_2011`"
+    },
+    "efl_danube_dragons_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_DDR_2011"
+      ],
+      "choices": "Danube Dragons (EFL, 2011) — `!stats EFL_DDR_2011`"
+    },
+    "efl danube dragons 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_DDR_2011"
+      ],
+      "choices": "Danube Dragons (EFL, 2011) — `!stats EFL_DDR_2011`"
+    },
+    "carlstad crusaders 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_CAR_2011"
+      ],
+      "choices": "Carlstad Crusaders (EFL, 2011) — `!stats EFL_CAR_2011`"
+    },
+    "carlstad_crusaders_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_CAR_2011"
+      ],
+      "choices": "Carlstad Crusaders (EFL, 2011) — `!stats EFL_CAR_2011`"
+    },
+    "efl_car_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_CAR_2011"
+      ],
+      "choices": "Carlstad Crusaders (EFL, 2011) — `!stats EFL_CAR_2011`"
+    },
+    "efl carlstad crusaders 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_CAR_2011"
+      ],
+      "choices": "Carlstad Crusaders (EFL, 2011) — `!stats EFL_CAR_2011`"
+    },
+    "efl_carlstad_crusaders_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_CAR_2011"
+      ],
+      "choices": "Carlstad Crusaders (EFL, 2011) — `!stats EFL_CAR_2011`"
+    },
+    "amiens_spartiates_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_AMI_2011"
+      ],
+      "choices": "Amiens Spartiates (EFL, 2011) — `!stats EFL_AMI_2011`"
+    },
+    "amiens spartiates 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_AMI_2011"
+      ],
+      "choices": "Amiens Spartiates (EFL, 2011) — `!stats EFL_AMI_2011`"
+    },
+    "efl_ami_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_AMI_2011"
+      ],
+      "choices": "Amiens Spartiates (EFL, 2011) — `!stats EFL_AMI_2011`"
+    },
+    "efl_amiens_spartiates_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_AMI_2011"
+      ],
+      "choices": "Amiens Spartiates (EFL, 2011) — `!stats EFL_AMI_2011`"
+    },
+    "efl amiens spartiates 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_AMI_2011"
+      ],
+      "choices": "Amiens Spartiates (EFL, 2011) — `!stats EFL_AMI_2011`"
+    },
+    "kiel_baltic_hurricanes_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_KBH_2011"
+      ],
+      "choices": "Kiel Baltic Hurricanes (EFL, 2011) — `!stats EFL_KBH_2011`"
+    },
+    "kiel baltic hurricanes 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_KBH_2011"
+      ],
+      "choices": "Kiel Baltic Hurricanes (EFL, 2011) — `!stats EFL_KBH_2011`"
+    },
+    "efl_kbh": {
+      "count": 1,
+      "keys": [
+        "EFL_KBH_2011"
+      ],
+      "choices": "Kiel Baltic Hurricanes (EFL, 2011) — `!stats EFL_KBH_2011`"
+    },
+    "efl_kbh_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_KBH_2011"
+      ],
+      "choices": "Kiel Baltic Hurricanes (EFL, 2011) — `!stats EFL_KBH_2011`"
+    },
+    "efl kiel baltic hurricanes 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_KBH_2011"
+      ],
+      "choices": "Kiel Baltic Hurricanes (EFL, 2011) — `!stats EFL_KBH_2011`"
+    },
+    "efl_kiel_baltic_hurricanes_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_KBH_2011"
+      ],
+      "choices": "Kiel Baltic Hurricanes (EFL, 2011) — `!stats EFL_KBH_2011`"
+    },
+    "prague panthers 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_PRA_2011"
+      ],
+      "choices": "Prague Panthers (EFL, 2011) — `!stats EFL_PRA_2011`"
+    },
+    "prague_panthers_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_PRA_2011"
+      ],
+      "choices": "Prague Panthers (EFL, 2011) — `!stats EFL_PRA_2011`"
+    },
+    "efl_pra_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_PRA_2011"
+      ],
+      "choices": "Prague Panthers (EFL, 2011) — `!stats EFL_PRA_2011`"
+    },
+    "efl prague panthers 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_PRA_2011"
+      ],
+      "choices": "Prague Panthers (EFL, 2011) — `!stats EFL_PRA_2011`"
+    },
+    "efl_prague_panthers_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_PRA_2011"
+      ],
+      "choices": "Prague Panthers (EFL, 2011) — `!stats EFL_PRA_2011`"
+    },
+    "parma_panthers": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_2012"
+      ],
+      "choices": "Parma Panthers (EFL, 2012) — `!stats EFL_PAR_2012`",
+      "all_keys": [
+        "EFL_PAR_2012",
+        "EFL_PAR_2011"
+      ]
+    },
+    "parma panthers": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_2012"
+      ],
+      "choices": "Parma Panthers (EFL, 2012) — `!stats EFL_PAR_2012`",
+      "all_keys": [
+        "EFL_PAR_2012",
+        "EFL_PAR_2011"
+      ]
+    },
+    "parma_panthers_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_2011"
+      ],
+      "choices": "Parma Panthers (EFL, 2011) — `!stats EFL_PAR_2011`"
+    },
+    "parma panthers 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_2011"
+      ],
+      "choices": "Parma Panthers (EFL, 2011) — `!stats EFL_PAR_2011`"
+    },
+    "efl_par_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_2011"
+      ],
+      "choices": "Parma Panthers (EFL, 2011) — `!stats EFL_PAR_2011`"
+    },
+    "efl_parma_panthers_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_2011"
+      ],
+      "choices": "Parma Panthers (EFL, 2011) — `!stats EFL_PAR_2011`"
+    },
+    "efl parma panthers 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_2011"
+      ],
+      "choices": "Parma Panthers (EFL, 2011) — `!stats EFL_PAR_2011`"
+    },
+    "l'hospitalet pioners 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_LHP_2011"
+      ],
+      "choices": "L'Hospitalet Pioners (EFL, 2011) — `!stats EFL_LHP_2011`"
+    },
+    "l'hospitalet_pioners_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_LHP_2011"
+      ],
+      "choices": "L'Hospitalet Pioners (EFL, 2011) — `!stats EFL_LHP_2011`"
+    },
+    "efl_lhp_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_LHP_2011"
+      ],
+      "choices": "L'Hospitalet Pioners (EFL, 2011) — `!stats EFL_LHP_2011`"
+    },
+    "efl l'hospitalet pioners 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_LHP_2011"
+      ],
+      "choices": "L'Hospitalet Pioners (EFL, 2011) — `!stats EFL_LHP_2011`"
+    },
+    "efl_l'hospitalet_pioners_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_LHP_2011"
+      ],
+      "choices": "L'Hospitalet Pioners (EFL, 2011) — `!stats EFL_LHP_2011`"
+    },
+    "badalona drags 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_BAD_2011"
+      ],
+      "choices": "Badalona Drags (EFL, 2011) — `!stats EFL_BAD_2011`"
+    },
+    "badalona_drags_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_BAD_2011"
+      ],
+      "choices": "Badalona Drags (EFL, 2011) — `!stats EFL_BAD_2011`"
+    },
+    "efl_bad_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_BAD_2011"
+      ],
+      "choices": "Badalona Drags (EFL, 2011) — `!stats EFL_BAD_2011`"
+    },
+    "efl_badalona_drags_2011": {
+      "count": 1,
+      "keys": [
+        "EFL_BAD_2011"
+      ],
+      "choices": "Badalona Drags (EFL, 2011) — `!stats EFL_BAD_2011`"
+    },
+    "efl badalona drags 2011": {
+      "count": 1,
+      "keys": [
+        "EFL_BAD_2011"
+      ],
+      "choices": "Badalona Drags (EFL, 2011) — `!stats EFL_BAD_2011`"
+    },
+    "calanda_broncos_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2012"
+      ],
+      "choices": "Calanda Broncos (EFL, 2012) — `!stats EFL_CAL_2012`"
+    },
+    "calanda broncos 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2012"
+      ],
+      "choices": "Calanda Broncos (EFL, 2012) — `!stats EFL_CAL_2012`"
+    },
+    "efl_cal_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2012"
+      ],
+      "choices": "Calanda Broncos (EFL, 2012) — `!stats EFL_CAL_2012`"
+    },
+    "efl calanda broncos 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2012"
+      ],
+      "choices": "Calanda Broncos (EFL, 2012) — `!stats EFL_CAL_2012`"
+    },
+    "efl_calanda_broncos_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2012"
+      ],
+      "choices": "Calanda Broncos (EFL, 2012) — `!stats EFL_CAL_2012`"
+    },
+    "vienna_vikings_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2012"
+      ],
+      "choices": "Vienna Vikings (EFL, 2012) — `!stats EFL_WVI_2012`"
+    },
+    "vienna vikings 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2012"
+      ],
+      "choices": "Vienna Vikings (EFL, 2012) — `!stats EFL_WVI_2012`"
+    },
+    "efl_wvi_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2012"
+      ],
+      "choices": "Vienna Vikings (EFL, 2012) — `!stats EFL_WVI_2012`"
+    },
+    "efl_vienna_vikings_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2012"
+      ],
+      "choices": "Vienna Vikings (EFL, 2012) — `!stats EFL_WVI_2012`"
+    },
+    "efl vienna vikings 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2012"
+      ],
+      "choices": "Vienna Vikings (EFL, 2012) — `!stats EFL_WVI_2012`"
+    },
+    "tyrolean raiders 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2012"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2012) — `!stats EFL_TYR_2012`"
+    },
+    "tyrolean_raiders_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2012"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2012) — `!stats EFL_TYR_2012`"
+    },
+    "efl_tyr_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2012"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2012) — `!stats EFL_TYR_2012`"
+    },
+    "efl_tyrolean_raiders_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2012"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2012) — `!stats EFL_TYR_2012`"
+    },
+    "efl tyrolean raiders 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2012"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2012) — `!stats EFL_TYR_2012`"
+    },
+    "berlin_adler_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2012"
+      ],
+      "choices": "Berlin Adler (EFL, 2012) — `!stats EFL_BLA_2012`"
+    },
+    "berlin adler 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2012"
+      ],
+      "choices": "Berlin Adler (EFL, 2012) — `!stats EFL_BLA_2012`"
+    },
+    "efl_bla_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2012"
+      ],
+      "choices": "Berlin Adler (EFL, 2012) — `!stats EFL_BLA_2012`"
+    },
+    "efl berlin adler 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2012"
+      ],
+      "choices": "Berlin Adler (EFL, 2012) — `!stats EFL_BLA_2012`"
+    },
+    "efl_berlin_adler_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2012"
+      ],
+      "choices": "Berlin Adler (EFL, 2012) — `!stats EFL_BLA_2012`"
+    },
+    "schwäbisch hall unicorns 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_SHU_2012"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (EFL, 2012) — `!stats EFL_SHU_2012`"
+    },
+    "schwäbisch_hall_unicorns_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_SHU_2012"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (EFL, 2012) — `!stats EFL_SHU_2012`"
+    },
+    "efl_shu": {
+      "count": 1,
+      "keys": [
+        "EFL_SHU_2013"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (EFL, 2013) — `!stats EFL_SHU_2013`",
+      "all_keys": [
+        "EFL_SHU_2013",
+        "EFL_SHU_2012"
+      ]
+    },
+    "efl_shu_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_SHU_2012"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (EFL, 2012) — `!stats EFL_SHU_2012`"
+    },
+    "efl_schwäbisch_hall_unicorns_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_SHU_2012"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (EFL, 2012) — `!stats EFL_SHU_2012`"
+    },
+    "efl schwäbisch hall unicorns 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_SHU_2012"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (EFL, 2012) — `!stats EFL_SHU_2012`"
+    },
+    "graz giants 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2012"
+      ],
+      "choices": "Graz Giants (EFL, 2012) — `!stats EFL_GRA_2012`"
+    },
+    "graz_giants_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2012"
+      ],
+      "choices": "Graz Giants (EFL, 2012) — `!stats EFL_GRA_2012`"
+    },
+    "efl_gra_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2012"
+      ],
+      "choices": "Graz Giants (EFL, 2012) — `!stats EFL_GRA_2012`"
+    },
+    "efl graz giants 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2012"
+      ],
+      "choices": "Graz Giants (EFL, 2012) — `!stats EFL_GRA_2012`"
+    },
+    "efl_graz_giants_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2012"
+      ],
+      "choices": "Graz Giants (EFL, 2012) — `!stats EFL_GRA_2012`"
+    },
+    "london_blitz": {
+      "count": 1,
+      "keys": [
+        "EFL_LBL_2012"
+      ],
+      "choices": "London Blitz (EFL, 2012) — `!stats EFL_LBL_2012`"
+    },
+    "london blitz": {
+      "count": 1,
+      "keys": [
+        "EFL_LBL_2012"
+      ],
+      "choices": "London Blitz (EFL, 2012) — `!stats EFL_LBL_2012`"
+    },
+    "london blitz 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_LBL_2012"
+      ],
+      "choices": "London Blitz (EFL, 2012) — `!stats EFL_LBL_2012`"
+    },
+    "london_blitz_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_LBL_2012"
+      ],
+      "choices": "London Blitz (EFL, 2012) — `!stats EFL_LBL_2012`"
+    },
+    "efl_lbl": {
+      "count": 1,
+      "keys": [
+        "EFL_LBL_2012"
+      ],
+      "choices": "London Blitz (EFL, 2012) — `!stats EFL_LBL_2012`"
+    },
+    "efl_lbl_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_LBL_2012"
+      ],
+      "choices": "London Blitz (EFL, 2012) — `!stats EFL_LBL_2012`"
+    },
+    "efl_london_blitz_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_LBL_2012"
+      ],
+      "choices": "London Blitz (EFL, 2012) — `!stats EFL_LBL_2012`"
+    },
+    "efl london blitz 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_LBL_2012"
+      ],
+      "choices": "London Blitz (EFL, 2012) — `!stats EFL_LBL_2012`"
+    },
+    "prague_panthers_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_PRA_2012"
+      ],
+      "choices": "Prague Panthers (EFL, 2012) — `!stats EFL_PRA_2012`"
+    },
+    "prague panthers 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_PRA_2012"
+      ],
+      "choices": "Prague Panthers (EFL, 2012) — `!stats EFL_PRA_2012`"
+    },
+    "efl_pra_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_PRA_2012"
+      ],
+      "choices": "Prague Panthers (EFL, 2012) — `!stats EFL_PRA_2012`"
+    },
+    "efl_prague_panthers_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_PRA_2012"
+      ],
+      "choices": "Prague Panthers (EFL, 2012) — `!stats EFL_PRA_2012`"
+    },
+    "efl prague panthers 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_PRA_2012"
+      ],
+      "choices": "Prague Panthers (EFL, 2012) — `!stats EFL_PRA_2012`"
+    },
+    "danube_dragons_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_DDR_2012"
+      ],
+      "choices": "Danube Dragons (EFL, 2012) — `!stats EFL_DDR_2012`"
+    },
+    "danube dragons 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_DDR_2012"
+      ],
+      "choices": "Danube Dragons (EFL, 2012) — `!stats EFL_DDR_2012`"
+    },
+    "efl_ddr_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_DDR_2012"
+      ],
+      "choices": "Danube Dragons (EFL, 2012) — `!stats EFL_DDR_2012`"
+    },
+    "efl_danube_dragons_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_DDR_2012"
+      ],
+      "choices": "Danube Dragons (EFL, 2012) — `!stats EFL_DDR_2012`"
+    },
+    "efl danube dragons 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_DDR_2012"
+      ],
+      "choices": "Danube Dragons (EFL, 2012) — `!stats EFL_DDR_2012`"
+    },
+    "parma_panthers_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_2012"
+      ],
+      "choices": "Parma Panthers (EFL, 2012) — `!stats EFL_PAR_2012`"
+    },
+    "parma panthers 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_2012"
+      ],
+      "choices": "Parma Panthers (EFL, 2012) — `!stats EFL_PAR_2012`"
+    },
+    "efl_par_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_2012"
+      ],
+      "choices": "Parma Panthers (EFL, 2012) — `!stats EFL_PAR_2012`"
+    },
+    "efl_parma_panthers_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_2012"
+      ],
+      "choices": "Parma Panthers (EFL, 2012) — `!stats EFL_PAR_2012`"
+    },
+    "efl parma panthers 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_PAR_2012"
+      ],
+      "choices": "Parma Panthers (EFL, 2012) — `!stats EFL_PAR_2012`"
+    },
+    "helsinki wolverines 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_HEW_2012"
+      ],
+      "choices": "Helsinki Wolverines (EFL, 2012) — `!stats EFL_HEW_2012`"
+    },
+    "helsinki_wolverines_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_HEW_2012"
+      ],
+      "choices": "Helsinki Wolverines (EFL, 2012) — `!stats EFL_HEW_2012`"
+    },
+    "efl_hew_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_HEW_2012"
+      ],
+      "choices": "Helsinki Wolverines (EFL, 2012) — `!stats EFL_HEW_2012`"
+    },
+    "efl helsinki wolverines 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_HEW_2012"
+      ],
+      "choices": "Helsinki Wolverines (EFL, 2012) — `!stats EFL_HEW_2012`"
+    },
+    "efl_helsinki_wolverines_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_HEW_2012"
+      ],
+      "choices": "Helsinki Wolverines (EFL, 2012) — `!stats EFL_HEW_2012`"
+    },
+    "la courneuve flash 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_LCF_2012"
+      ],
+      "choices": "La Courneuve Flash (EFL, 2012) — `!stats EFL_LCF_2012`"
+    },
+    "la_courneuve_flash_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_LCF_2012"
+      ],
+      "choices": "La Courneuve Flash (EFL, 2012) — `!stats EFL_LCF_2012`"
+    },
+    "efl_lcf_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_LCF_2012"
+      ],
+      "choices": "La Courneuve Flash (EFL, 2012) — `!stats EFL_LCF_2012`"
+    },
+    "efl la courneuve flash 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_LCF_2012"
+      ],
+      "choices": "La Courneuve Flash (EFL, 2012) — `!stats EFL_LCF_2012`"
+    },
+    "efl_la_courneuve_flash_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_LCF_2012"
+      ],
+      "choices": "La Courneuve Flash (EFL, 2012) — `!stats EFL_LCF_2012`"
+    },
+    "l'hospitalet pioners 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_LHP_2012"
+      ],
+      "choices": "L'Hospitalet Pioners (EFL, 2012) — `!stats EFL_LHP_2012`"
+    },
+    "l'hospitalet_pioners_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_LHP_2012"
+      ],
+      "choices": "L'Hospitalet Pioners (EFL, 2012) — `!stats EFL_LHP_2012`"
+    },
+    "efl_lhp_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_LHP_2012"
+      ],
+      "choices": "L'Hospitalet Pioners (EFL, 2012) — `!stats EFL_LHP_2012`"
+    },
+    "efl l'hospitalet pioners 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_LHP_2012"
+      ],
+      "choices": "L'Hospitalet Pioners (EFL, 2012) — `!stats EFL_LHP_2012`"
+    },
+    "efl_l'hospitalet_pioners_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_LHP_2012"
+      ],
+      "choices": "L'Hospitalet Pioners (EFL, 2012) — `!stats EFL_LHP_2012`"
+    },
+    "badalona drags 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_BAD_2012"
+      ],
+      "choices": "Badalona Drags (EFL, 2012) — `!stats EFL_BAD_2012`"
+    },
+    "badalona_drags_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_BAD_2012"
+      ],
+      "choices": "Badalona Drags (EFL, 2012) — `!stats EFL_BAD_2012`"
+    },
+    "efl_bad_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_BAD_2012"
+      ],
+      "choices": "Badalona Drags (EFL, 2012) — `!stats EFL_BAD_2012`"
+    },
+    "efl_badalona_drags_2012": {
+      "count": 1,
+      "keys": [
+        "EFL_BAD_2012"
+      ],
+      "choices": "Badalona Drags (EFL, 2012) — `!stats EFL_BAD_2012`"
+    },
+    "efl badalona drags 2012": {
+      "count": 1,
+      "keys": [
+        "EFL_BAD_2012"
+      ],
+      "choices": "Badalona Drags (EFL, 2012) — `!stats EFL_BAD_2012`"
+    },
+    "vienna_vikings_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2013"
+      ],
+      "choices": "Vienna Vikings (EFL, 2013) — `!stats EFL_WVI_2013`"
+    },
+    "vienna vikings 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2013"
+      ],
+      "choices": "Vienna Vikings (EFL, 2013) — `!stats EFL_WVI_2013`"
+    },
+    "efl_wvi_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2013"
+      ],
+      "choices": "Vienna Vikings (EFL, 2013) — `!stats EFL_WVI_2013`"
+    },
+    "efl_vienna_vikings_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2013"
+      ],
+      "choices": "Vienna Vikings (EFL, 2013) — `!stats EFL_WVI_2013`"
+    },
+    "efl vienna vikings 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_WVI_2013"
+      ],
+      "choices": "Vienna Vikings (EFL, 2013) — `!stats EFL_WVI_2013`"
+    },
+    "tyrolean raiders 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2013"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2013) — `!stats EFL_TYR_2013`"
+    },
+    "tyrolean_raiders_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2013"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2013) — `!stats EFL_TYR_2013`"
+    },
+    "efl_tyr_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2013"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2013) — `!stats EFL_TYR_2013`"
+    },
+    "efl tyrolean raiders 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2013"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2013) — `!stats EFL_TYR_2013`"
+    },
+    "efl_tyrolean_raiders_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_TYR_2013"
+      ],
+      "choices": "Tyrolean Raiders (EFL, 2013) — `!stats EFL_TYR_2013`"
+    },
+    "calanda_broncos_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2013"
+      ],
+      "choices": "Calanda Broncos (EFL, 2013) — `!stats EFL_CAL_2013`"
+    },
+    "calanda broncos 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2013"
+      ],
+      "choices": "Calanda Broncos (EFL, 2013) — `!stats EFL_CAL_2013`"
+    },
+    "efl_cal_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2013"
+      ],
+      "choices": "Calanda Broncos (EFL, 2013) — `!stats EFL_CAL_2013`"
+    },
+    "efl calanda broncos 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2013"
+      ],
+      "choices": "Calanda Broncos (EFL, 2013) — `!stats EFL_CAL_2013`"
+    },
+    "efl_calanda_broncos_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_CAL_2013"
+      ],
+      "choices": "Calanda Broncos (EFL, 2013) — `!stats EFL_CAL_2013`"
+    },
+    "berlin adler 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2013"
+      ],
+      "choices": "Berlin Adler (EFL, 2013) — `!stats EFL_BLA_2013`"
+    },
+    "berlin_adler_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2013"
+      ],
+      "choices": "Berlin Adler (EFL, 2013) — `!stats EFL_BLA_2013`"
+    },
+    "efl_bla_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2013"
+      ],
+      "choices": "Berlin Adler (EFL, 2013) — `!stats EFL_BLA_2013`"
+    },
+    "efl_berlin_adler_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2013"
+      ],
+      "choices": "Berlin Adler (EFL, 2013) — `!stats EFL_BLA_2013`"
+    },
+    "efl berlin adler 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_BLA_2013"
+      ],
+      "choices": "Berlin Adler (EFL, 2013) — `!stats EFL_BLA_2013`"
+    },
+    "schwäbisch hall unicorns 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_SHU_2013"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (EFL, 2013) — `!stats EFL_SHU_2013`"
+    },
+    "schwäbisch_hall_unicorns_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_SHU_2013"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (EFL, 2013) — `!stats EFL_SHU_2013`"
+    },
+    "efl_shu_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_SHU_2013"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (EFL, 2013) — `!stats EFL_SHU_2013`"
+    },
+    "efl_schwäbisch_hall_unicorns_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_SHU_2013"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (EFL, 2013) — `!stats EFL_SHU_2013`"
+    },
+    "efl schwäbisch hall unicorns 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_SHU_2013"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (EFL, 2013) — `!stats EFL_SHU_2013`"
+    },
+    "graz giants 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2013"
+      ],
+      "choices": "Graz Giants (EFL, 2013) — `!stats EFL_GRA_2013`"
+    },
+    "graz_giants_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2013"
+      ],
+      "choices": "Graz Giants (EFL, 2013) — `!stats EFL_GRA_2013`"
+    },
+    "efl_gra_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2013"
+      ],
+      "choices": "Graz Giants (EFL, 2013) — `!stats EFL_GRA_2013`"
+    },
+    "efl_graz_giants_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2013"
+      ],
+      "choices": "Graz Giants (EFL, 2013) — `!stats EFL_GRA_2013`"
+    },
+    "efl graz giants 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_GRA_2013"
+      ],
+      "choices": "Graz Giants (EFL, 2013) — `!stats EFL_GRA_2013`"
+    },
+    "helsinki roosters 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_HRO_2013"
+      ],
+      "choices": "Helsinki Roosters (EFL, 2013) — `!stats EFL_HRO_2013`"
+    },
+    "helsinki_roosters_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_HRO_2013"
+      ],
+      "choices": "Helsinki Roosters (EFL, 2013) — `!stats EFL_HRO_2013`"
+    },
+    "efl_hro_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_HRO_2013"
+      ],
+      "choices": "Helsinki Roosters (EFL, 2013) — `!stats EFL_HRO_2013`"
+    },
+    "efl helsinki roosters 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_HRO_2013"
+      ],
+      "choices": "Helsinki Roosters (EFL, 2013) — `!stats EFL_HRO_2013`"
+    },
+    "efl_helsinki_roosters_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_HRO_2013"
+      ],
+      "choices": "Helsinki Roosters (EFL, 2013) — `!stats EFL_HRO_2013`"
+    },
+    "søllerød gold diggers": {
+      "count": 1,
+      "keys": [
+        "EFL_SGD_2013"
+      ],
+      "choices": "Søllerød Gold Diggers (EFL, 2013) — `!stats EFL_SGD_2013`"
+    },
+    "søllerød_gold_diggers": {
+      "count": 1,
+      "keys": [
+        "EFL_SGD_2013"
+      ],
+      "choices": "Søllerød Gold Diggers (EFL, 2013) — `!stats EFL_SGD_2013`"
+    },
+    "søllerød gold diggers 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_SGD_2013"
+      ],
+      "choices": "Søllerød Gold Diggers (EFL, 2013) — `!stats EFL_SGD_2013`"
+    },
+    "søllerød_gold_diggers_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_SGD_2013"
+      ],
+      "choices": "Søllerød Gold Diggers (EFL, 2013) — `!stats EFL_SGD_2013`"
+    },
+    "efl_sgd": {
+      "count": 1,
+      "keys": [
+        "EFL_SGD_2013"
+      ],
+      "choices": "Søllerød Gold Diggers (EFL, 2013) — `!stats EFL_SGD_2013`"
+    },
+    "efl_sgd_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_SGD_2013"
+      ],
+      "choices": "Søllerød Gold Diggers (EFL, 2013) — `!stats EFL_SGD_2013`"
+    },
+    "efl_søllerød_gold_diggers_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_SGD_2013"
+      ],
+      "choices": "Søllerød Gold Diggers (EFL, 2013) — `!stats EFL_SGD_2013`"
+    },
+    "efl søllerød gold diggers 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_SGD_2013"
+      ],
+      "choices": "Søllerød Gold Diggers (EFL, 2013) — `!stats EFL_SGD_2013`"
+    },
+    "prague_black_panthers_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_PBP_2013"
+      ],
+      "choices": "Prague Black Panthers (EFL, 2013) — `!stats EFL_PBP_2013`"
+    },
+    "prague black panthers 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_PBP_2013"
+      ],
+      "choices": "Prague Black Panthers (EFL, 2013) — `!stats EFL_PBP_2013`"
+    },
+    "efl_pbp": {
+      "count": 1,
+      "keys": [
+        "EFL_PBP_2013"
+      ],
+      "choices": "Prague Black Panthers (EFL, 2013) — `!stats EFL_PBP_2013`"
+    },
+    "efl_pbp_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_PBP_2013"
+      ],
+      "choices": "Prague Black Panthers (EFL, 2013) — `!stats EFL_PBP_2013`"
+    },
+    "efl_prague_black_panthers_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_PBP_2013"
+      ],
+      "choices": "Prague Black Panthers (EFL, 2013) — `!stats EFL_PBP_2013`"
+    },
+    "efl prague black panthers 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_PBP_2013"
+      ],
+      "choices": "Prague Black Panthers (EFL, 2013) — `!stats EFL_PBP_2013`"
+    },
+    "helsinki_wolverines_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_HEW_2013"
+      ],
+      "choices": "Helsinki Wolverines (EFL, 2013) — `!stats EFL_HEW_2013`"
+    },
+    "helsinki wolverines 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_HEW_2013"
+      ],
+      "choices": "Helsinki Wolverines (EFL, 2013) — `!stats EFL_HEW_2013`"
+    },
+    "efl_hew_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_HEW_2013"
+      ],
+      "choices": "Helsinki Wolverines (EFL, 2013) — `!stats EFL_HEW_2013`"
+    },
+    "efl helsinki wolverines 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_HEW_2013"
+      ],
+      "choices": "Helsinki Wolverines (EFL, 2013) — `!stats EFL_HEW_2013`"
+    },
+    "efl_helsinki_wolverines_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_HEW_2013"
+      ],
+      "choices": "Helsinki Wolverines (EFL, 2013) — `!stats EFL_HEW_2013`"
+    },
+    "amiens spartiates 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_AMI_2013"
+      ],
+      "choices": "Amiens Spartiates (EFL, 2013) — `!stats EFL_AMI_2013`"
+    },
+    "amiens_spartiates_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_AMI_2013"
+      ],
+      "choices": "Amiens Spartiates (EFL, 2013) — `!stats EFL_AMI_2013`"
+    },
+    "efl_ami_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_AMI_2013"
+      ],
+      "choices": "Amiens Spartiates (EFL, 2013) — `!stats EFL_AMI_2013`"
+    },
+    "efl amiens spartiates 2013": {
+      "count": 1,
+      "keys": [
+        "EFL_AMI_2013"
+      ],
+      "choices": "Amiens Spartiates (EFL, 2013) — `!stats EFL_AMI_2013`"
+    },
+    "efl_amiens_spartiates_2013": {
+      "count": 1,
+      "keys": [
+        "EFL_AMI_2013"
+      ],
+      "choices": "Amiens Spartiates (EFL, 2013) — `!stats EFL_AMI_2013`"
     }
   },
   "teams": {
@@ -362131,6 +365003,706 @@
       "league": "EFL",
       "code": "VAL",
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/val_1999_2008.png"
+    },
+    "EFL_TYR_2009": {
+      "file": "teams/historical/efl_2009.json",
+      "position": 0,
+      "id": "EFL_TYR",
+      "season": 2009,
+      "name": "Tyrolean Raiders",
+      "league": "EFL",
+      "code": "TYR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/tyr_1999_2008.png"
+    },
+    "EFL_LCF_2009": {
+      "file": "teams/historical/efl_2009.json",
+      "position": 1,
+      "id": "EFL_LCF",
+      "season": 2009,
+      "name": "La Courneuve Flash",
+      "league": "EFL",
+      "code": "LCF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/lcf_1998.png"
+    },
+    "EFL_GRA_2009": {
+      "file": "teams/historical/efl_2009.json",
+      "position": 2,
+      "id": "EFL_GRA",
+      "season": 2009,
+      "name": "Graz Giants",
+      "league": "EFL",
+      "code": "GRA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/gra_1993.png"
+    },
+    "EFL_POR_2009": {
+      "file": "teams/historical/efl_2009.json",
+      "position": 3,
+      "id": "EFL_POR",
+      "season": 2009,
+      "name": "Porvoo Butchers",
+      "league": "EFL",
+      "code": "POR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/por_1999_2008.png"
+    },
+    "EFL_BRA_2009": {
+      "file": "teams/historical/efl_2009.json",
+      "position": 4,
+      "id": "EFL_BRA",
+      "season": 2009,
+      "name": "Braunschweig Lions",
+      "league": "EFL",
+      "code": "BRA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/bra_1998.png"
+    },
+    "EFL_SEI_2009": {
+      "file": "teams/historical/efl_2009.json",
+      "position": 5,
+      "id": "EFL_SEI",
+      "season": 2009,
+      "name": "Seinäjoki Crocodiles",
+      "league": "EFL",
+      "code": "SEI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/sei_1999_2008.png"
+    },
+    "EFL_WVI_2009": {
+      "file": "teams/historical/efl_2009.json",
+      "position": 6,
+      "id": "EFL_WVI",
+      "season": 2009,
+      "name": "Vienna Vikings",
+      "league": "EFL",
+      "code": "WVI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/wvi.png"
+    },
+    "EFL_ELT_2009": {
+      "file": "teams/historical/efl_2009.json",
+      "position": 7,
+      "id": "EFL_ELT",
+      "season": 2009,
+      "name": "Élancourt Templiers",
+      "league": "EFL",
+      "code": "ELT",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/elt.png"
+    },
+    "EFL_BER_2009": {
+      "file": "teams/historical/efl_2009.json",
+      "position": 8,
+      "id": "EFL_BER",
+      "season": 2009,
+      "name": "Bergamo Lions",
+      "league": "EFL",
+      "code": "BER",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/bgr.png"
+    },
+    "EFL_BLA_2009": {
+      "file": "teams/historical/efl_2009.json",
+      "position": 9,
+      "id": "EFL_BLA",
+      "season": 2009,
+      "name": "Berlin Adler",
+      "league": "EFL",
+      "code": "BLA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/berlin_adler_2009.png"
+    },
+    "EFL_BOL_2009": {
+      "file": "teams/historical/efl_2009.json",
+      "position": 10,
+      "id": "EFL_BOL",
+      "season": 2009,
+      "name": "Bolzano Giants",
+      "league": "EFL",
+      "code": "BOL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/bol_1999_2008.png"
+    },
+    "EFL_SMM_2009": {
+      "file": "teams/historical/efl_2009.json",
+      "position": 11,
+      "id": "EFL_SMM",
+      "season": 2009,
+      "name": "Stockholm Mean Machines",
+      "league": "EFL",
+      "code": "SMM",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/smm_1998.png"
+    },
+    "EFL_VAL_2009": {
+      "file": "teams/historical/efl_2009.json",
+      "position": 12,
+      "id": "EFL_VAL",
+      "season": 2009,
+      "name": "Valencia Firebats",
+      "league": "EFL",
+      "code": "VAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/val_1999_2008.png"
+    },
+    "EFL_LHP_2009": {
+      "file": "teams/historical/efl_2009.json",
+      "position": 13,
+      "id": "EFL_LHP",
+      "season": 2009,
+      "name": "L'Hospitalet Pioners",
+      "league": "EFL",
+      "code": "LHP",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/lhp_1999_2008.png"
+    },
+    "EFL_MOP_2009": {
+      "file": "teams/historical/efl_2009.json",
+      "position": 14,
+      "id": "EFL_MOP",
+      "season": 2009,
+      "name": "Moscow Patriots",
+      "league": "EFL",
+      "code": "MOP",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/mop_1999_2008.png"
+    },
+    "EFL_EID_2009": {
+      "file": "teams/historical/efl_2009.json",
+      "position": 15,
+      "id": "EFL_EID",
+      "season": 2009,
+      "name": "Eidsvoll 1814s",
+      "league": "EFL",
+      "code": "EID",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/eid_1999_2008.png"
+    },
+    "EFL_BLA_2010": {
+      "file": "teams/historical/efl_2010.json",
+      "position": 0,
+      "id": "EFL_BLA",
+      "season": 2010,
+      "name": "Berlin Adler",
+      "league": "EFL",
+      "code": "BLA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/berlin_adler_2009.png"
+    },
+    "EFL_WVI_2010": {
+      "file": "teams/historical/efl_2010.json",
+      "position": 1,
+      "id": "EFL_WVI",
+      "season": 2010,
+      "name": "Vienna Vikings",
+      "league": "EFL",
+      "code": "WVI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/wvi.png"
+    },
+    "EFL_TYR_2010": {
+      "file": "teams/historical/efl_2010.json",
+      "position": 2,
+      "id": "EFL_TYR",
+      "season": 2010,
+      "name": "Tyrolean Raiders",
+      "league": "EFL",
+      "code": "TYR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/tyr_1999_2008.png"
+    },
+    "EFL_GRA_2010": {
+      "file": "teams/historical/efl_2010.json",
+      "position": 3,
+      "id": "EFL_GRA",
+      "season": 2010,
+      "name": "Graz Giants",
+      "league": "EFL",
+      "code": "GRA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/gra_1993.png"
+    },
+    "EFL_DDR_2010": {
+      "file": "teams/historical/efl_2010.json",
+      "position": 4,
+      "id": "EFL_DDR",
+      "season": 2010,
+      "name": "Danube Dragons",
+      "league": "EFL",
+      "code": "DDR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_at/ddr.png"
+    },
+    "EFL_POR_2010": {
+      "file": "teams/historical/efl_2010.json",
+      "position": 5,
+      "id": "EFL_POR",
+      "season": 2010,
+      "name": "Porvoo Butchers",
+      "league": "EFL",
+      "code": "POR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/por_1999_2008.png"
+    },
+    "EFL_LCF_2010": {
+      "file": "teams/historical/efl_2010.json",
+      "position": 6,
+      "id": "EFL_LCF",
+      "season": 2010,
+      "name": "La Courneuve Flash",
+      "league": "EFL",
+      "code": "LCF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/lcf_1998.png"
+    },
+    "EFL_VAL_2010": {
+      "file": "teams/historical/efl_2010.json",
+      "position": 7,
+      "id": "EFL_VAL",
+      "season": 2010,
+      "name": "Valencia Firebats",
+      "league": "EFL",
+      "code": "VAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/val_1999_2008.png"
+    },
+    "EFL_ELT_2010": {
+      "file": "teams/historical/efl_2010.json",
+      "position": 8,
+      "id": "EFL_ELT",
+      "season": 2010,
+      "name": "Élancourt Templiers",
+      "league": "EFL",
+      "code": "ELT",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/elt.png"
+    },
+    "EFL_BER_2010": {
+      "file": "teams/historical/efl_2010.json",
+      "position": 9,
+      "id": "EFL_BER",
+      "season": 2010,
+      "name": "Bergamo Lions",
+      "league": "EFL",
+      "code": "BER",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/bgr.png"
+    },
+    "EFL_PRA_2010": {
+      "file": "teams/historical/efl_2010.json",
+      "position": 10,
+      "id": "EFL_PRA",
+      "season": 2010,
+      "name": "Prague Panthers",
+      "league": "EFL",
+      "code": "PRA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/pra_1999_2008.png"
+    },
+    "EFL_SMM_2010": {
+      "file": "teams/historical/efl_2010.json",
+      "position": 11,
+      "id": "EFL_SMM",
+      "season": 2010,
+      "name": "Stockholm Mean Machines",
+      "league": "EFL",
+      "code": "SMM",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/smm_1998.png"
+    },
+    "EFL_THO_2010": {
+      "file": "teams/historical/efl_2010.json",
+      "position": 12,
+      "id": "EFL_THO",
+      "season": 2010,
+      "name": "Thonon Black Panthers",
+      "league": "EFL",
+      "code": "THO",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/tho_1999_2008.png"
+    },
+    "EFL_BLD_2010": {
+      "file": "teams/historical/efl_2010.json",
+      "position": 13,
+      "id": "EFL_BLD",
+      "season": 2010,
+      "name": "Belgrade Blue Dragons",
+      "league": "EFL",
+      "code": "BLD",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/srb1/bld.png"
+    },
+    "EFL_BAD_2010": {
+      "file": "teams/historical/efl_2010.json",
+      "position": 14,
+      "id": "EFL_BAD",
+      "season": 2010,
+      "name": "Badalona Drags",
+      "league": "EFL",
+      "code": "BAD",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/bad_1999_2008.png"
+    },
+    "EFL_BOL_2010": {
+      "file": "teams/historical/efl_2010.json",
+      "position": 15,
+      "id": "EFL_BOL",
+      "season": 2010,
+      "name": "Bolzano Giants",
+      "league": "EFL",
+      "code": "BOL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/bol_1999_2008.png"
+    },
+    "EFL_TYR_2011": {
+      "file": "teams/historical/efl_2011.json",
+      "position": 0,
+      "id": "EFL_TYR",
+      "season": 2011,
+      "name": "Tyrolean Raiders",
+      "league": "EFL",
+      "code": "TYR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/tyr_1999_2008.png"
+    },
+    "EFL_BLA_2011": {
+      "file": "teams/historical/efl_2011.json",
+      "position": 1,
+      "id": "EFL_BLA",
+      "season": 2011,
+      "name": "Berlin Adler",
+      "league": "EFL",
+      "code": "BLA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/berlin_adler_2009.png"
+    },
+    "EFL_WVI_2011": {
+      "file": "teams/historical/efl_2011.json",
+      "position": 2,
+      "id": "EFL_WVI",
+      "season": 2011,
+      "name": "Vienna Vikings",
+      "league": "EFL",
+      "code": "WVI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/wvi.png"
+    },
+    "EFL_GRA_2011": {
+      "file": "teams/historical/efl_2011.json",
+      "position": 3,
+      "id": "EFL_GRA",
+      "season": 2011,
+      "name": "Graz Giants",
+      "league": "EFL",
+      "code": "GRA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/gra_1993.png"
+    },
+    "EFL_CAL_2011": {
+      "file": "teams/historical/efl_2011.json",
+      "position": 4,
+      "id": "EFL_CAL",
+      "season": 2011,
+      "name": "Calanda Broncos",
+      "league": "EFL",
+      "code": "CAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/cal.png"
+    },
+    "EFL_DDR_2011": {
+      "file": "teams/historical/efl_2011.json",
+      "position": 5,
+      "id": "EFL_DDR",
+      "season": 2011,
+      "name": "Danube Dragons",
+      "league": "EFL",
+      "code": "DDR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_at/ddr.png"
+    },
+    "EFL_CAR_2011": {
+      "file": "teams/historical/efl_2011.json",
+      "position": 6,
+      "id": "EFL_CAR",
+      "season": 2011,
+      "name": "Carlstad Crusaders",
+      "league": "EFL",
+      "code": "CAR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/car_1999_2008.png"
+    },
+    "EFL_AMI_2011": {
+      "file": "teams/historical/efl_2011.json",
+      "position": 7,
+      "id": "EFL_AMI",
+      "season": 2011,
+      "name": "Amiens Spartiates",
+      "league": "EFL",
+      "code": "AMI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/ami_1999_2008.png"
+    },
+    "EFL_KBH_2011": {
+      "file": "teams/historical/efl_2011.json",
+      "position": 8,
+      "id": "EFL_KBH",
+      "season": 2011,
+      "name": "Kiel Baltic Hurricanes",
+      "league": "EFL",
+      "code": "KBH",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfl/kbh.png"
+    },
+    "EFL_PRA_2011": {
+      "file": "teams/historical/efl_2011.json",
+      "position": 9,
+      "id": "EFL_PRA",
+      "season": 2011,
+      "name": "Prague Panthers",
+      "league": "EFL",
+      "code": "PRA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/pra_1999_2008.png"
+    },
+    "EFL_PAR_2011": {
+      "file": "teams/historical/efl_2011.json",
+      "position": 10,
+      "id": "EFL_PAR",
+      "season": 2011,
+      "name": "Parma Panthers",
+      "league": "EFL",
+      "code": "PAR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/par.png"
+    },
+    "EFL_LHP_2011": {
+      "file": "teams/historical/efl_2011.json",
+      "position": 11,
+      "id": "EFL_LHP",
+      "season": 2011,
+      "name": "L'Hospitalet Pioners",
+      "league": "EFL",
+      "code": "LHP",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/lhp_1999_2008.png"
+    },
+    "EFL_BAD_2011": {
+      "file": "teams/historical/efl_2011.json",
+      "position": 12,
+      "id": "EFL_BAD",
+      "season": 2011,
+      "name": "Badalona Drags",
+      "league": "EFL",
+      "code": "BAD",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/bad_1999_2008.png"
+    },
+    "EFL_CAL_2012": {
+      "file": "teams/historical/efl_2012.json",
+      "position": 0,
+      "id": "EFL_CAL",
+      "season": 2012,
+      "name": "Calanda Broncos",
+      "league": "EFL",
+      "code": "CAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/cal.png"
+    },
+    "EFL_WVI_2012": {
+      "file": "teams/historical/efl_2012.json",
+      "position": 1,
+      "id": "EFL_WVI",
+      "season": 2012,
+      "name": "Vienna Vikings",
+      "league": "EFL",
+      "code": "WVI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/wvi.png"
+    },
+    "EFL_TYR_2012": {
+      "file": "teams/historical/efl_2012.json",
+      "position": 2,
+      "id": "EFL_TYR",
+      "season": 2012,
+      "name": "Tyrolean Raiders",
+      "league": "EFL",
+      "code": "TYR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/tyr_1999_2008.png"
+    },
+    "EFL_BLA_2012": {
+      "file": "teams/historical/efl_2012.json",
+      "position": 3,
+      "id": "EFL_BLA",
+      "season": 2012,
+      "name": "Berlin Adler",
+      "league": "EFL",
+      "code": "BLA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/berlin_adler_2009.png"
+    },
+    "EFL_SHU_2012": {
+      "file": "teams/historical/efl_2012.json",
+      "position": 4,
+      "id": "EFL_SHU",
+      "season": 2012,
+      "name": "Schwäbisch Hall Unicorns",
+      "league": "EFL",
+      "code": "SHU",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfl/shu.png"
+    },
+    "EFL_GRA_2012": {
+      "file": "teams/historical/efl_2012.json",
+      "position": 5,
+      "id": "EFL_GRA",
+      "season": 2012,
+      "name": "Graz Giants",
+      "league": "EFL",
+      "code": "GRA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/gra_1993.png"
+    },
+    "EFL_LBL_2012": {
+      "file": "teams/historical/efl_2012.json",
+      "position": 6,
+      "id": "EFL_LBL",
+      "season": 2012,
+      "name": "London Blitz",
+      "league": "EFL",
+      "code": "LBL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/lbl.png"
+    },
+    "EFL_PRA_2012": {
+      "file": "teams/historical/efl_2012.json",
+      "position": 7,
+      "id": "EFL_PRA",
+      "season": 2012,
+      "name": "Prague Panthers",
+      "league": "EFL",
+      "code": "PRA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/pra_1999_2008.png"
+    },
+    "EFL_DDR_2012": {
+      "file": "teams/historical/efl_2012.json",
+      "position": 8,
+      "id": "EFL_DDR",
+      "season": 2012,
+      "name": "Danube Dragons",
+      "league": "EFL",
+      "code": "DDR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_at/ddr.png"
+    },
+    "EFL_PAR_2012": {
+      "file": "teams/historical/efl_2012.json",
+      "position": 9,
+      "id": "EFL_PAR",
+      "season": 2012,
+      "name": "Parma Panthers",
+      "league": "EFL",
+      "code": "PAR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/par.png"
+    },
+    "EFL_HEW_2012": {
+      "file": "teams/historical/efl_2012.json",
+      "position": 10,
+      "id": "EFL_HEW",
+      "season": 2012,
+      "name": "Helsinki Wolverines",
+      "league": "EFL",
+      "code": "HEW",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/hew_1999_2008.png"
+    },
+    "EFL_LCF_2012": {
+      "file": "teams/historical/efl_2012.json",
+      "position": 11,
+      "id": "EFL_LCF",
+      "season": 2012,
+      "name": "La Courneuve Flash",
+      "league": "EFL",
+      "code": "LCF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/lcf_1998.png"
+    },
+    "EFL_LHP_2012": {
+      "file": "teams/historical/efl_2012.json",
+      "position": 12,
+      "id": "EFL_LHP",
+      "season": 2012,
+      "name": "L'Hospitalet Pioners",
+      "league": "EFL",
+      "code": "LHP",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/lhp_1999_2008.png"
+    },
+    "EFL_BAD_2012": {
+      "file": "teams/historical/efl_2012.json",
+      "position": 13,
+      "id": "EFL_BAD",
+      "season": 2012,
+      "name": "Badalona Drags",
+      "league": "EFL",
+      "code": "BAD",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/bad_1999_2008.png"
+    },
+    "EFL_WVI_2013": {
+      "file": "teams/historical/efl_2013.json",
+      "position": 0,
+      "id": "EFL_WVI",
+      "season": 2013,
+      "name": "Vienna Vikings",
+      "league": "EFL",
+      "code": "WVI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/wvi.png"
+    },
+    "EFL_TYR_2013": {
+      "file": "teams/historical/efl_2013.json",
+      "position": 1,
+      "id": "EFL_TYR",
+      "season": 2013,
+      "name": "Tyrolean Raiders",
+      "league": "EFL",
+      "code": "TYR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/tyr_1999_2008.png"
+    },
+    "EFL_CAL_2013": {
+      "file": "teams/historical/efl_2013.json",
+      "position": 2,
+      "id": "EFL_CAL",
+      "season": 2013,
+      "name": "Calanda Broncos",
+      "league": "EFL",
+      "code": "CAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/cal.png"
+    },
+    "EFL_BLA_2013": {
+      "file": "teams/historical/efl_2013.json",
+      "position": 3,
+      "id": "EFL_BLA",
+      "season": 2013,
+      "name": "Berlin Adler",
+      "league": "EFL",
+      "code": "BLA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/berlin_adler_2009.png"
+    },
+    "EFL_SHU_2013": {
+      "file": "teams/historical/efl_2013.json",
+      "position": 4,
+      "id": "EFL_SHU",
+      "season": 2013,
+      "name": "Schwäbisch Hall Unicorns",
+      "league": "EFL",
+      "code": "SHU",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfl/shu.png"
+    },
+    "EFL_GRA_2013": {
+      "file": "teams/historical/efl_2013.json",
+      "position": 5,
+      "id": "EFL_GRA",
+      "season": 2013,
+      "name": "Graz Giants",
+      "league": "EFL",
+      "code": "GRA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/gra_1993.png"
+    },
+    "EFL_HRO_2013": {
+      "file": "teams/historical/efl_2013.json",
+      "position": 6,
+      "id": "EFL_HRO",
+      "season": 2013,
+      "name": "Helsinki Roosters",
+      "league": "EFL",
+      "code": "HRO",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/hro.png"
+    },
+    "EFL_SGD_2013": {
+      "file": "teams/historical/efl_2013.json",
+      "position": 7,
+      "id": "EFL_SGD",
+      "season": 2013,
+      "name": "Søllerød Gold Diggers",
+      "league": "EFL",
+      "code": "SGD",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/sgd.png"
+    },
+    "EFL_PBP_2013": {
+      "file": "teams/historical/efl_2013.json",
+      "position": 8,
+      "id": "EFL_PBP",
+      "season": 2013,
+      "name": "Prague Black Panthers",
+      "league": "EFL",
+      "code": "PBP",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_at/pbp.png"
+    },
+    "EFL_HEW_2013": {
+      "file": "teams/historical/efl_2013.json",
+      "position": 9,
+      "id": "EFL_HEW",
+      "season": 2013,
+      "name": "Helsinki Wolverines",
+      "league": "EFL",
+      "code": "HEW",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/hew_1999_2008.png"
+    },
+    "EFL_AMI_2013": {
+      "file": "teams/historical/efl_2013.json",
+      "position": 10,
+      "id": "EFL_AMI",
+      "season": 2013,
+      "name": "Amiens Spartiates",
+      "league": "EFL",
+      "code": "AMI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/ami_1999_2008.png"
     }
   }
 }
