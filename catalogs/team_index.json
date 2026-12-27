@@ -3921,14 +3921,15 @@
       ]
     },
     "chi": {
-      "count": 4,
+      "count": 5,
       "keys": [
         "NFL_CHI_2026",
         "NCAA_DIII_CHI_2026",
         "AFL_2024_CHI_2024",
+        "AAL_CHI_2021",
         "AAFC_CHI_1946"
       ],
-      "choices": "Chicago Bears (NFL, 2026) — `!stats NFL_CHI_2026`\nChicago Maroons (NCAA_DIII, 2026) — `!stats NCAA_DIII_CHI_2026`\nChicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`\nChicago Rockets (AAFC, 1946) — `!stats AAFC_CHI_1946`",
+      "choices": "Chicago Bears (NFL, 2026) — `!stats NFL_CHI_2026`\nChicago Maroons (NCAA_DIII, 2026) — `!stats NCAA_DIII_CHI_2026`\nChicago Rush (AFL_2024, 2024) — `!stats AFL_2024_CHI_2024`\nChicago Power (AAL, 2021) — `!stats AAL_CHI_2021`\nChicago Rockets (AAFC, 1946) — `!stats AAFC_CHI_1946`",
       "all_keys": [
         "NFL_CHI_2026",
         "NCAA_DIII_CHI_2026",
@@ -3938,6 +3939,7 @@
         "NFL_CHI_2023",
         "NFL_CHI_2022",
         "NFL_CHI_2021",
+        "AAL_CHI_2021",
         "NFL_CHI_2020",
         "NFL_CHI_2019",
         "NFL_CHI_2018",
@@ -6595,15 +6597,16 @@
       ]
     },
     "ind": {
-      "count": 5,
+      "count": 6,
       "keys": [
         "COFL_IND_2027",
         "INT_IND_2026",
         "NFL_IND_2026",
+        "AAL_IND_2021",
         "SRB1_IND_2019",
         "SRB2_IND_2013"
       ],
-      "choices": "Indianapolis Capitols (COFL, 2027) — `!stats COFL_IND_2027`\nIndia (INT, 2026) — `!stats INT_IND_2026`\nIndianapolis Colts (NFL, 2026) — `!stats NFL_IND_2026`\nInđija Indians (SRB1, 2019) — `!stats SRB1_IND_2019`\nInđija Indians (SRB2, 2013) — `!stats SRB2_IND_2013`",
+      "choices": "Indianapolis Capitols (COFL, 2027) — `!stats COFL_IND_2027`\nIndia (INT, 2026) — `!stats INT_IND_2026`\nIndianapolis Colts (NFL, 2026) — `!stats NFL_IND_2026`\nIndianapolis Enforcers (AAL, 2021) — `!stats AAL_IND_2021`\nInđija Indians (SRB1, 2019) — `!stats SRB1_IND_2019`\nInđija Indians (SRB2, 2013) — `!stats SRB2_IND_2013`",
       "all_keys": [
         "COFL_IND_2027",
         "INT_IND_2026",
@@ -6613,6 +6616,7 @@
         "NFL_IND_2023",
         "NFL_IND_2022",
         "NFL_IND_2021",
+        "AAL_IND_2021",
         "NFL_IND_2020",
         "NFL_IND_2019",
         "SRB1_IND_2019",
@@ -11821,11 +11825,12 @@
       ]
     },
     "stl": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "UFL_STL_2026"
+        "UFL_STL_2026",
+        "AAL_STL_2021"
       ],
-      "choices": "St. Louis Battlehawks (UFL, 2026) — `!stats UFL_STL_2026`"
+      "choices": "St. Louis Battlehawks (UFL, 2026) — `!stats UFL_STL_2026`\nSt. Louis Bandits (AAL, 2021) — `!stats AAL_STL_2021`"
     },
     "st. louis battlehawks": {
       "count": 2,
@@ -43413,18 +43418,20 @@
       "choices": "Huntsville Astros (IFA, 2025) — `!stats IFA_HUA_2025`"
     },
     "tampa bay tornadoes": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFA_TBT_2025"
+        "IFA_TBT_2025",
+        "AAL_TBT_2021"
       ],
-      "choices": "Tampa Bay Tornadoes (IFA, 2025) — `!stats IFA_TBT_2025`"
+      "choices": "Tampa Bay Tornadoes (IFA, 2025) — `!stats IFA_TBT_2025`\nTampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`"
     },
     "tbt": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFA_TBT_2025"
+        "IFA_TBT_2025",
+        "AAL_TBT_2021"
       ],
-      "choices": "Tampa Bay Tornadoes (IFA, 2025) — `!stats IFA_TBT_2025`"
+      "choices": "Tampa Bay Tornadoes (IFA, 2025) — `!stats IFA_TBT_2025`\nTampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`"
     },
     "tornadoes": {
       "count": 1,
@@ -56244,14 +56251,15 @@
       "choices": "Austin 'Roos (NCAA_DIII, 2026) — `!stats NCAA_DIII_AUS_2026`"
     },
     "aus": {
-      "count": 4,
+      "count": 5,
       "keys": [
         "NCAA_DIII_AUS_2026",
         "IND_AUS_2026",
         "INT_AUS_2026",
+        "AAL_AUS_2021",
         "IAFL_AUS_2019"
       ],
-      "choices": "Austin 'Roos (NCAA_DIII, 2026) — `!stats NCAA_DIII_AUS_2026`\nAustin Falcons (IND, 2026) — `!stats IND_AUS_2026`\nAustralia (INT, 2026) — `!stats INT_AUS_2026`\nAustin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
+      "choices": "Austin 'Roos (NCAA_DIII, 2026) — `!stats NCAA_DIII_AUS_2026`\nAustin Falcons (IND, 2026) — `!stats IND_AUS_2026`\nAustralia (INT, 2026) — `!stats INT_AUS_2026`\nAustin Wild (AAL, 2021) — `!stats AAL_AUS_2021`\nAustin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
     },
     "'roos": {
       "count": 1,
@@ -71833,7 +71841,8 @@
       "choices": "Jersey Bearcats (AAL, 2027) — `!stats AAL_JER_2027`",
       "all_keys": [
         "AAL_JER_2027",
-        "AAL_JER_2026"
+        "AAL_JER_2026",
+        "AAL_JER_2021"
       ]
     },
     "aal_jer": {
@@ -71844,7 +71853,8 @@
       "choices": "Jersey Bearcats (AAL, 2027) — `!stats AAL_JER_2027`",
       "all_keys": [
         "AAL_JER_2027",
-        "AAL_JER_2026"
+        "AAL_JER_2026",
+        "AAL_JER_2021"
       ]
     },
     "jer": {
@@ -71855,7 +71865,8 @@
       "choices": "Jersey Bearcats (AAL, 2027) — `!stats AAL_JER_2027`",
       "all_keys": [
         "AAL_JER_2027",
-        "AAL_JER_2026"
+        "AAL_JER_2026",
+        "AAL_JER_2021"
       ]
     },
     "aal jersey bearcats": {
@@ -72516,11 +72527,12 @@
       "choices": "Carolina Predators (AAL2, 2027) — `!stats AAL2_CPR_2027`"
     },
     "cpr": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AAL2_CPR_2027"
+        "AAL2_CPR_2027",
+        "AAL_CPR_2021"
       ],
-      "choices": "Carolina Predators (AAL2, 2027) — `!stats AAL2_CPR_2027`"
+      "choices": "Carolina Predators (AAL2, 2027) — `!stats AAL2_CPR_2027`\nCarolina Predators (AAL, 2021) — `!stats AAL_CPR_2021`"
     },
     "aal2 carolina predators": {
       "count": 1,
@@ -72530,11 +72542,12 @@
       "choices": "Carolina Predators (AAL2, 2027) — `!stats AAL2_CPR_2027`"
     },
     "carolina predators": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AAL2_CPR_2027"
+        "AAL2_CPR_2027",
+        "AAL_CPR_2021"
       ],
-      "choices": "Carolina Predators (AAL2, 2027) — `!stats AAL2_CPR_2027`"
+      "choices": "Carolina Predators (AAL2, 2027) — `!stats AAL2_CPR_2027`\nCarolina Predators (AAL, 2021) — `!stats AAL_CPR_2021`"
     },
     "aal2_ms29_2027": {
       "count": 1,
@@ -200930,25 +200943,28 @@
       "choices": "Arlington Longhorns (IND, 2022) — `!stats IND_ARL_2022`"
     },
     "north texas bulls": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IND_NTB_2022"
+        "IND_NTB_2022",
+        "AAL_NTB_2021"
       ],
-      "choices": "North Texas Bulls (IND, 2022) — `!stats IND_NTB_2022`"
+      "choices": "North Texas Bulls (IND, 2022) — `!stats IND_NTB_2022`\nNorth Texas Bulls (AAL, 2021) — `!stats AAL_NTB_2021`"
     },
     "north_texas_bulls": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IND_NTB_2022"
+        "IND_NTB_2022",
+        "AAL_NTB_2021"
       ],
-      "choices": "North Texas Bulls (IND, 2022) — `!stats IND_NTB_2022`"
+      "choices": "North Texas Bulls (IND, 2022) — `!stats IND_NTB_2022`\nNorth Texas Bulls (AAL, 2021) — `!stats AAL_NTB_2021`"
     },
     "ntb": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IND_NTB_2022"
+        "IND_NTB_2022",
+        "AAL_NTB_2021"
       ],
-      "choices": "North Texas Bulls (IND, 2022) — `!stats IND_NTB_2022`"
+      "choices": "North Texas Bulls (IND, 2022) — `!stats IND_NTB_2022`\nNorth Texas Bulls (AAL, 2021) — `!stats AAL_NTB_2021`"
     },
     "ind_ntb": {
       "count": 1,
@@ -201280,18 +201296,20 @@
       "choices": "Tamps-Mex Lagartos (IAFL, 2019) — `!stats IAFL_TML_2019`"
     },
     "austin wild": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AAL_AUS_2021",
         "IAFL_AUS_2019"
       ],
-      "choices": "Austin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
+      "choices": "Austin Wild (AAL, 2021) — `!stats AAL_AUS_2021`\nAustin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
     },
     "austin_wild": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AAL_AUS_2021",
         "IAFL_AUS_2019"
       ],
-      "choices": "Austin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
+      "choices": "Austin Wild (AAL, 2021) — `!stats AAL_AUS_2021`\nAustin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
     },
     "iafl_aus": {
       "count": 1,
@@ -226589,11 +226607,12 @@
       "choices": "Huntsville Astros (IFA, 2025) — `!stats IFA_HUA_2025`"
     },
     "tampa_bay_tornadoes": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFA_TBT_2025"
+        "IFA_TBT_2025",
+        "AAL_TBT_2021"
       ],
-      "choices": "Tampa Bay Tornadoes (IFA, 2025) — `!stats IFA_TBT_2025`"
+      "choices": "Tampa Bay Tornadoes (IFA, 2025) — `!stats IFA_TBT_2025`\nTampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`"
     },
     "ifa_tbt": {
       "count": 1,
@@ -232656,7 +232675,8 @@
       "choices": "Jersey Bearcats (AAL, 2027) — `!stats AAL_JER_2027`",
       "all_keys": [
         "AAL_JER_2027",
-        "AAL_JER_2026"
+        "AAL_JER_2026",
+        "AAL_JER_2021"
       ]
     },
     "jersey_bearcats_2027": {
@@ -232811,11 +232831,12 @@
       "choices": "Carolina Aviators (AAL2, 2027) — `!stats AAL2_CAV_2027`"
     },
     "carolina_predators": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AAL2_CPR_2027"
+        "AAL2_CPR_2027",
+        "AAL_CPR_2021"
       ],
-      "choices": "Carolina Predators (AAL2, 2027) — `!stats AAL2_CPR_2027`"
+      "choices": "Carolina Predators (AAL2, 2027) — `!stats AAL2_CPR_2027`\nCarolina Predators (AAL, 2021) — `!stats AAL_CPR_2021`"
     },
     "carolina_predators_2027": {
       "count": 1,
@@ -286439,23 +286460,27 @@
       "choices": "Michigan Panthers (USFL, 1984) — `!stats USFL_MCH_1984`"
     },
     "san antonio gunslingers": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AAL_SAG_2021",
         "USFL_SAG_1985"
       ],
-      "choices": "San Antonio Gunslingers (USFL, 1985) — `!stats USFL_SAG_1985`",
+      "choices": "San Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`\nSan Antonio Gunslingers (USFL, 1985) — `!stats USFL_SAG_1985`",
       "all_keys": [
+        "AAL_SAG_2021",
         "USFL_SAG_1985",
         "USFL_SAG_1984"
       ]
     },
     "san_antonio_gunslingers": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AAL_SAG_2021",
         "USFL_SAG_1985"
       ],
-      "choices": "San Antonio Gunslingers (USFL, 1985) — `!stats USFL_SAG_1985`",
+      "choices": "San Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`\nSan Antonio Gunslingers (USFL, 1985) — `!stats USFL_SAG_1985`",
       "all_keys": [
+        "AAL_SAG_2021",
         "USFL_SAG_1985",
         "USFL_SAG_1984"
       ]
@@ -316754,6 +316779,1119 @@
         "AAL_MIS_2026"
       ],
       "choices": "Mississippi Wolfpack (AAL, 2026) — `!stats AAL_MIS_2026`"
+    },
+    "north texas bulls 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_NTB_2021"
+      ],
+      "choices": "North Texas Bulls (AAL, 2021) — `!stats AAL_NTB_2021`"
+    },
+    "north_texas_bulls_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_NTB_2021"
+      ],
+      "choices": "North Texas Bulls (AAL, 2021) — `!stats AAL_NTB_2021`"
+    },
+    "aal_ntb": {
+      "count": 1,
+      "keys": [
+        "AAL_NTB_2021"
+      ],
+      "choices": "North Texas Bulls (AAL, 2021) — `!stats AAL_NTB_2021`"
+    },
+    "aal_ntb_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_NTB_2021"
+      ],
+      "choices": "North Texas Bulls (AAL, 2021) — `!stats AAL_NTB_2021`"
+    },
+    "aal_north_texas_bulls_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_NTB_2021"
+      ],
+      "choices": "North Texas Bulls (AAL, 2021) — `!stats AAL_NTB_2021`"
+    },
+    "aal north texas bulls 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_NTB_2021"
+      ],
+      "choices": "North Texas Bulls (AAL, 2021) — `!stats AAL_NTB_2021`"
+    },
+    "aal ntb 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_NTB_2021"
+      ],
+      "choices": "North Texas Bulls (AAL, 2021) — `!stats AAL_NTB_2021`"
+    },
+    "charlotte_thunder": {
+      "count": 1,
+      "keys": [
+        "AAL_CHA_2021"
+      ],
+      "choices": "Charlotte Thunder (AAL, 2021) — `!stats AAL_CHA_2021`"
+    },
+    "charlotte thunder": {
+      "count": 1,
+      "keys": [
+        "AAL_CHA_2021"
+      ],
+      "choices": "Charlotte Thunder (AAL, 2021) — `!stats AAL_CHA_2021`"
+    },
+    "charlotte_thunder_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CHA_2021"
+      ],
+      "choices": "Charlotte Thunder (AAL, 2021) — `!stats AAL_CHA_2021`"
+    },
+    "charlotte thunder 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CHA_2021"
+      ],
+      "choices": "Charlotte Thunder (AAL, 2021) — `!stats AAL_CHA_2021`"
+    },
+    "aal_cha": {
+      "count": 1,
+      "keys": [
+        "AAL_CHA_2021"
+      ],
+      "choices": "Charlotte Thunder (AAL, 2021) — `!stats AAL_CHA_2021`"
+    },
+    "aal_cha_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CHA_2021"
+      ],
+      "choices": "Charlotte Thunder (AAL, 2021) — `!stats AAL_CHA_2021`"
+    },
+    "aal charlotte thunder 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CHA_2021"
+      ],
+      "choices": "Charlotte Thunder (AAL, 2021) — `!stats AAL_CHA_2021`"
+    },
+    "aal_charlotte_thunder_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CHA_2021"
+      ],
+      "choices": "Charlotte Thunder (AAL, 2021) — `!stats AAL_CHA_2021`"
+    },
+    "aal cha 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CHA_2021"
+      ],
+      "choices": "Charlotte Thunder (AAL, 2021) — `!stats AAL_CHA_2021`"
+    },
+    "cha": {
+      "count": 1,
+      "keys": [
+        "AAL_CHA_2021"
+      ],
+      "choices": "Charlotte Thunder (AAL, 2021) — `!stats AAL_CHA_2021`"
+    },
+    "west_michigan_ironmen": {
+      "count": 1,
+      "keys": [
+        "AAL_WMI_2021"
+      ],
+      "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`"
+    },
+    "west michigan ironmen": {
+      "count": 1,
+      "keys": [
+        "AAL_WMI_2021"
+      ],
+      "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`"
+    },
+    "west michigan ironmen 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_WMI_2021"
+      ],
+      "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`"
+    },
+    "west_michigan_ironmen_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_WMI_2021"
+      ],
+      "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`"
+    },
+    "aal_wmi": {
+      "count": 1,
+      "keys": [
+        "AAL_WMI_2021"
+      ],
+      "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`"
+    },
+    "aal_wmi_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_WMI_2021"
+      ],
+      "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`"
+    },
+    "aal west michigan ironmen 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_WMI_2021"
+      ],
+      "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`"
+    },
+    "aal_west_michigan_ironmen_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_WMI_2021"
+      ],
+      "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`"
+    },
+    "aal wmi 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_WMI_2021"
+      ],
+      "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`"
+    },
+    "wmi": {
+      "count": 1,
+      "keys": [
+        "AAL_WMI_2021"
+      ],
+      "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`"
+    },
+    "san_antonio_gunslingers_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_SAG_2021"
+      ],
+      "choices": "San Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`"
+    },
+    "san antonio gunslingers 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_SAG_2021"
+      ],
+      "choices": "San Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`"
+    },
+    "aal_sag": {
+      "count": 1,
+      "keys": [
+        "AAL_SAG_2021"
+      ],
+      "choices": "San Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`"
+    },
+    "aal_sag_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_SAG_2021"
+      ],
+      "choices": "San Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`"
+    },
+    "aal_san_antonio_gunslingers_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_SAG_2021"
+      ],
+      "choices": "San Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`"
+    },
+    "aal san antonio gunslingers 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_SAG_2021"
+      ],
+      "choices": "San Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`"
+    },
+    "aal sag 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_SAG_2021"
+      ],
+      "choices": "San Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`"
+    },
+    "sag": {
+      "count": 1,
+      "keys": [
+        "AAL_SAG_2021"
+      ],
+      "choices": "San Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`"
+    },
+    "st. louis bandits": {
+      "count": 1,
+      "keys": [
+        "AAL_STL_2021"
+      ],
+      "choices": "St. Louis Bandits (AAL, 2021) — `!stats AAL_STL_2021`"
+    },
+    "st._louis_bandits": {
+      "count": 1,
+      "keys": [
+        "AAL_STL_2021"
+      ],
+      "choices": "St. Louis Bandits (AAL, 2021) — `!stats AAL_STL_2021`"
+    },
+    "st. louis bandits 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_STL_2021"
+      ],
+      "choices": "St. Louis Bandits (AAL, 2021) — `!stats AAL_STL_2021`"
+    },
+    "st._louis_bandits_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_STL_2021"
+      ],
+      "choices": "St. Louis Bandits (AAL, 2021) — `!stats AAL_STL_2021`"
+    },
+    "aal_stl": {
+      "count": 1,
+      "keys": [
+        "AAL_STL_2021"
+      ],
+      "choices": "St. Louis Bandits (AAL, 2021) — `!stats AAL_STL_2021`"
+    },
+    "aal_stl_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_STL_2021"
+      ],
+      "choices": "St. Louis Bandits (AAL, 2021) — `!stats AAL_STL_2021`"
+    },
+    "aal st. louis bandits 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_STL_2021"
+      ],
+      "choices": "St. Louis Bandits (AAL, 2021) — `!stats AAL_STL_2021`"
+    },
+    "aal_st._louis_bandits_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_STL_2021"
+      ],
+      "choices": "St. Louis Bandits (AAL, 2021) — `!stats AAL_STL_2021`"
+    },
+    "aal stl 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_STL_2021"
+      ],
+      "choices": "St. Louis Bandits (AAL, 2021) — `!stats AAL_STL_2021`"
+    },
+    "tampa_bay_tornadoes_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`"
+    },
+    "tampa bay tornadoes 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`"
+    },
+    "aal_tbt": {
+      "count": 1,
+      "keys": [
+        "AAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`"
+    },
+    "aal_tbt_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`"
+    },
+    "aal tampa bay tornadoes 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`"
+    },
+    "aal_tampa_bay_tornadoes_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`"
+    },
+    "aal tbt 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`"
+    },
+    "indianapolis_enforcers": {
+      "count": 1,
+      "keys": [
+        "AAL_IND_2021"
+      ],
+      "choices": "Indianapolis Enforcers (AAL, 2021) — `!stats AAL_IND_2021`"
+    },
+    "indianapolis enforcers": {
+      "count": 1,
+      "keys": [
+        "AAL_IND_2021"
+      ],
+      "choices": "Indianapolis Enforcers (AAL, 2021) — `!stats AAL_IND_2021`"
+    },
+    "indianapolis_enforcers_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_IND_2021"
+      ],
+      "choices": "Indianapolis Enforcers (AAL, 2021) — `!stats AAL_IND_2021`"
+    },
+    "indianapolis enforcers 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_IND_2021"
+      ],
+      "choices": "Indianapolis Enforcers (AAL, 2021) — `!stats AAL_IND_2021`"
+    },
+    "aal_ind": {
+      "count": 1,
+      "keys": [
+        "AAL_IND_2021"
+      ],
+      "choices": "Indianapolis Enforcers (AAL, 2021) — `!stats AAL_IND_2021`"
+    },
+    "aal_ind_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_IND_2021"
+      ],
+      "choices": "Indianapolis Enforcers (AAL, 2021) — `!stats AAL_IND_2021`"
+    },
+    "aal_indianapolis_enforcers_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_IND_2021"
+      ],
+      "choices": "Indianapolis Enforcers (AAL, 2021) — `!stats AAL_IND_2021`"
+    },
+    "aal indianapolis enforcers 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_IND_2021"
+      ],
+      "choices": "Indianapolis Enforcers (AAL, 2021) — `!stats AAL_IND_2021`"
+    },
+    "aal ind 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_IND_2021"
+      ],
+      "choices": "Indianapolis Enforcers (AAL, 2021) — `!stats AAL_IND_2021`"
+    },
+    "mississippi_raiders": {
+      "count": 1,
+      "keys": [
+        "AAL_MSR_2021"
+      ],
+      "choices": "Mississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
+    },
+    "mississippi raiders": {
+      "count": 1,
+      "keys": [
+        "AAL_MSR_2021"
+      ],
+      "choices": "Mississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
+    },
+    "mississippi raiders 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_MSR_2021"
+      ],
+      "choices": "Mississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
+    },
+    "mississippi_raiders_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_MSR_2021"
+      ],
+      "choices": "Mississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
+    },
+    "aal_msr": {
+      "count": 1,
+      "keys": [
+        "AAL_MSR_2021"
+      ],
+      "choices": "Mississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
+    },
+    "aal_msr_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_MSR_2021"
+      ],
+      "choices": "Mississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
+    },
+    "aal_mississippi_raiders_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_MSR_2021"
+      ],
+      "choices": "Mississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
+    },
+    "aal mississippi raiders 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_MSR_2021"
+      ],
+      "choices": "Mississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
+    },
+    "aal msr 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_MSR_2021"
+      ],
+      "choices": "Mississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
+    },
+    "msr": {
+      "count": 1,
+      "keys": [
+        "AAL_MSR_2021"
+      ],
+      "choices": "Mississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
+    },
+    "jersey bearcats 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_JER_2021"
+      ],
+      "choices": "Jersey Bearcats (AAL, 2021) — `!stats AAL_JER_2021`"
+    },
+    "jersey_bearcats_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_JER_2021"
+      ],
+      "choices": "Jersey Bearcats (AAL, 2021) — `!stats AAL_JER_2021`"
+    },
+    "aal_jer_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_JER_2021"
+      ],
+      "choices": "Jersey Bearcats (AAL, 2021) — `!stats AAL_JER_2021`"
+    },
+    "aal_jersey_bearcats_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_JER_2021"
+      ],
+      "choices": "Jersey Bearcats (AAL, 2021) — `!stats AAL_JER_2021`"
+    },
+    "aal jersey bearcats 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_JER_2021"
+      ],
+      "choices": "Jersey Bearcats (AAL, 2021) — `!stats AAL_JER_2021`"
+    },
+    "aal jer 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_JER_2021"
+      ],
+      "choices": "Jersey Bearcats (AAL, 2021) — `!stats AAL_JER_2021`"
+    },
+    "austin_wild_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_AUS_2021"
+      ],
+      "choices": "Austin Wild (AAL, 2021) — `!stats AAL_AUS_2021`"
+    },
+    "austin wild 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_AUS_2021"
+      ],
+      "choices": "Austin Wild (AAL, 2021) — `!stats AAL_AUS_2021`"
+    },
+    "aal_aus": {
+      "count": 1,
+      "keys": [
+        "AAL_AUS_2021"
+      ],
+      "choices": "Austin Wild (AAL, 2021) — `!stats AAL_AUS_2021`"
+    },
+    "aal_aus_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_AUS_2021"
+      ],
+      "choices": "Austin Wild (AAL, 2021) — `!stats AAL_AUS_2021`"
+    },
+    "aal_austin_wild_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_AUS_2021"
+      ],
+      "choices": "Austin Wild (AAL, 2021) — `!stats AAL_AUS_2021`"
+    },
+    "aal austin wild 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_AUS_2021"
+      ],
+      "choices": "Austin Wild (AAL, 2021) — `!stats AAL_AUS_2021`"
+    },
+    "aal aus 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_AUS_2021"
+      ],
+      "choices": "Austin Wild (AAL, 2021) — `!stats AAL_AUS_2021`"
+    },
+    "chicago power": {
+      "count": 1,
+      "keys": [
+        "AAL_CHI_2021"
+      ],
+      "choices": "Chicago Power (AAL, 2021) — `!stats AAL_CHI_2021`"
+    },
+    "chicago_power": {
+      "count": 1,
+      "keys": [
+        "AAL_CHI_2021"
+      ],
+      "choices": "Chicago Power (AAL, 2021) — `!stats AAL_CHI_2021`"
+    },
+    "chicago_power_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CHI_2021"
+      ],
+      "choices": "Chicago Power (AAL, 2021) — `!stats AAL_CHI_2021`"
+    },
+    "chicago power 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CHI_2021"
+      ],
+      "choices": "Chicago Power (AAL, 2021) — `!stats AAL_CHI_2021`"
+    },
+    "aal_chi": {
+      "count": 1,
+      "keys": [
+        "AAL_CHI_2021"
+      ],
+      "choices": "Chicago Power (AAL, 2021) — `!stats AAL_CHI_2021`"
+    },
+    "aal_chi_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CHI_2021"
+      ],
+      "choices": "Chicago Power (AAL, 2021) — `!stats AAL_CHI_2021`"
+    },
+    "aal_chicago_power_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CHI_2021"
+      ],
+      "choices": "Chicago Power (AAL, 2021) — `!stats AAL_CHI_2021`"
+    },
+    "aal chicago power 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CHI_2021"
+      ],
+      "choices": "Chicago Power (AAL, 2021) — `!stats AAL_CHI_2021`"
+    },
+    "aal chi 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CHI_2021"
+      ],
+      "choices": "Chicago Power (AAL, 2021) — `!stats AAL_CHI_2021`"
+    },
+    "carolina predators 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CPR_2021"
+      ],
+      "choices": "Carolina Predators (AAL, 2021) — `!stats AAL_CPR_2021`"
+    },
+    "carolina_predators_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CPR_2021"
+      ],
+      "choices": "Carolina Predators (AAL, 2021) — `!stats AAL_CPR_2021`"
+    },
+    "aal_cpr": {
+      "count": 1,
+      "keys": [
+        "AAL_CPR_2021"
+      ],
+      "choices": "Carolina Predators (AAL, 2021) — `!stats AAL_CPR_2021`"
+    },
+    "aal_cpr_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CPR_2021"
+      ],
+      "choices": "Carolina Predators (AAL, 2021) — `!stats AAL_CPR_2021`"
+    },
+    "aal_carolina_predators_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CPR_2021"
+      ],
+      "choices": "Carolina Predators (AAL, 2021) — `!stats AAL_CPR_2021`"
+    },
+    "aal carolina predators 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CPR_2021"
+      ],
+      "choices": "Carolina Predators (AAL, 2021) — `!stats AAL_CPR_2021`"
+    },
+    "aal cpr 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_CPR_2021"
+      ],
+      "choices": "Carolina Predators (AAL, 2021) — `!stats AAL_CPR_2021`"
+    },
+    "pennsylvania union": {
+      "count": 1,
+      "keys": [
+        "AAL_PAU_2021"
+      ],
+      "choices": "Pennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`"
+    },
+    "pennsylvania_union": {
+      "count": 1,
+      "keys": [
+        "AAL_PAU_2021"
+      ],
+      "choices": "Pennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`"
+    },
+    "pennsylvania_union_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_PAU_2021"
+      ],
+      "choices": "Pennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`"
+    },
+    "pennsylvania union 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_PAU_2021"
+      ],
+      "choices": "Pennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`"
+    },
+    "aal_pau": {
+      "count": 1,
+      "keys": [
+        "AAL_PAU_2021"
+      ],
+      "choices": "Pennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`"
+    },
+    "aal_pau_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_PAU_2021"
+      ],
+      "choices": "Pennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`"
+    },
+    "aal_pennsylvania_union_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_PAU_2021"
+      ],
+      "choices": "Pennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`"
+    },
+    "aal pennsylvania union 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_PAU_2021"
+      ],
+      "choices": "Pennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`"
+    },
+    "aal pau 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_PAU_2021"
+      ],
+      "choices": "Pennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`"
+    },
+    "pau": {
+      "count": 1,
+      "keys": [
+        "AAL_PAU_2021"
+      ],
+      "choices": "Pennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`"
+    },
+    "west texas buccaneers": {
+      "count": 1,
+      "keys": [
+        "AAL_WTB_2021"
+      ],
+      "choices": "West Texas Buccaneers (AAL, 2021) — `!stats AAL_WTB_2021`"
+    },
+    "west_texas_buccaneers": {
+      "count": 1,
+      "keys": [
+        "AAL_WTB_2021"
+      ],
+      "choices": "West Texas Buccaneers (AAL, 2021) — `!stats AAL_WTB_2021`"
+    },
+    "west texas buccaneers 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_WTB_2021"
+      ],
+      "choices": "West Texas Buccaneers (AAL, 2021) — `!stats AAL_WTB_2021`"
+    },
+    "west_texas_buccaneers_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_WTB_2021"
+      ],
+      "choices": "West Texas Buccaneers (AAL, 2021) — `!stats AAL_WTB_2021`"
+    },
+    "aal_wtb": {
+      "count": 1,
+      "keys": [
+        "AAL_WTB_2021"
+      ],
+      "choices": "West Texas Buccaneers (AAL, 2021) — `!stats AAL_WTB_2021`"
+    },
+    "aal_wtb_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_WTB_2021"
+      ],
+      "choices": "West Texas Buccaneers (AAL, 2021) — `!stats AAL_WTB_2021`"
+    },
+    "aal west texas buccaneers 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_WTB_2021"
+      ],
+      "choices": "West Texas Buccaneers (AAL, 2021) — `!stats AAL_WTB_2021`"
+    },
+    "aal_west_texas_buccaneers_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_WTB_2021"
+      ],
+      "choices": "West Texas Buccaneers (AAL, 2021) — `!stats AAL_WTB_2021`"
+    },
+    "aal wtb 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_WTB_2021"
+      ],
+      "choices": "West Texas Buccaneers (AAL, 2021) — `!stats AAL_WTB_2021`"
+    },
+    "wtb": {
+      "count": 1,
+      "keys": [
+        "AAL_WTB_2021"
+      ],
+      "choices": "West Texas Buccaneers (AAL, 2021) — `!stats AAL_WTB_2021`"
+    },
+    "reading_raptors": {
+      "count": 1,
+      "keys": [
+        "AAL_REA_2021"
+      ],
+      "choices": "Reading Raptors (AAL, 2021) — `!stats AAL_REA_2021`"
+    },
+    "reading raptors": {
+      "count": 1,
+      "keys": [
+        "AAL_REA_2021"
+      ],
+      "choices": "Reading Raptors (AAL, 2021) — `!stats AAL_REA_2021`"
+    },
+    "reading_raptors_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_REA_2021"
+      ],
+      "choices": "Reading Raptors (AAL, 2021) — `!stats AAL_REA_2021`"
+    },
+    "reading raptors 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_REA_2021"
+      ],
+      "choices": "Reading Raptors (AAL, 2021) — `!stats AAL_REA_2021`"
+    },
+    "aal_rea": {
+      "count": 1,
+      "keys": [
+        "AAL_REA_2021"
+      ],
+      "choices": "Reading Raptors (AAL, 2021) — `!stats AAL_REA_2021`"
+    },
+    "aal_rea_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_REA_2021"
+      ],
+      "choices": "Reading Raptors (AAL, 2021) — `!stats AAL_REA_2021`"
+    },
+    "aal_reading_raptors_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_REA_2021"
+      ],
+      "choices": "Reading Raptors (AAL, 2021) — `!stats AAL_REA_2021`"
+    },
+    "aal reading raptors 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_REA_2021"
+      ],
+      "choices": "Reading Raptors (AAL, 2021) — `!stats AAL_REA_2021`"
+    },
+    "aal rea 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_REA_2021"
+      ],
+      "choices": "Reading Raptors (AAL, 2021) — `!stats AAL_REA_2021`"
+    },
+    "rea": {
+      "count": 1,
+      "keys": [
+        "AAL_REA_2021"
+      ],
+      "choices": "Reading Raptors (AAL, 2021) — `!stats AAL_REA_2021`"
+    },
+    "music city fire": {
+      "count": 1,
+      "keys": [
+        "AAL_MCF_2021"
+      ],
+      "choices": "Music City Fire (AAL, 2021) — `!stats AAL_MCF_2021`"
+    },
+    "music_city_fire": {
+      "count": 1,
+      "keys": [
+        "AAL_MCF_2021"
+      ],
+      "choices": "Music City Fire (AAL, 2021) — `!stats AAL_MCF_2021`"
+    },
+    "music city fire 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_MCF_2021"
+      ],
+      "choices": "Music City Fire (AAL, 2021) — `!stats AAL_MCF_2021`"
+    },
+    "music_city_fire_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_MCF_2021"
+      ],
+      "choices": "Music City Fire (AAL, 2021) — `!stats AAL_MCF_2021`"
+    },
+    "aal_mcf": {
+      "count": 1,
+      "keys": [
+        "AAL_MCF_2021"
+      ],
+      "choices": "Music City Fire (AAL, 2021) — `!stats AAL_MCF_2021`"
+    },
+    "aal_mcf_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_MCF_2021"
+      ],
+      "choices": "Music City Fire (AAL, 2021) — `!stats AAL_MCF_2021`"
+    },
+    "aal music city fire 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_MCF_2021"
+      ],
+      "choices": "Music City Fire (AAL, 2021) — `!stats AAL_MCF_2021`"
+    },
+    "aal_music_city_fire_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_MCF_2021"
+      ],
+      "choices": "Music City Fire (AAL, 2021) — `!stats AAL_MCF_2021`"
+    },
+    "aal mcf 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_MCF_2021"
+      ],
+      "choices": "Music City Fire (AAL, 2021) — `!stats AAL_MCF_2021`"
+    },
+    "mcf": {
+      "count": 1,
+      "keys": [
+        "AAL_MCF_2021"
+      ],
+      "choices": "Music City Fire (AAL, 2021) — `!stats AAL_MCF_2021`"
+    },
+    "allen_tiger-cats": {
+      "count": 1,
+      "keys": [
+        "AAL_ATC_2021"
+      ],
+      "choices": "Allen Tiger-Cats (AAL, 2021) — `!stats AAL_ATC_2021`"
+    },
+    "allen tiger-cats": {
+      "count": 1,
+      "keys": [
+        "AAL_ATC_2021"
+      ],
+      "choices": "Allen Tiger-Cats (AAL, 2021) — `!stats AAL_ATC_2021`"
+    },
+    "allen_tiger-cats_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_ATC_2021"
+      ],
+      "choices": "Allen Tiger-Cats (AAL, 2021) — `!stats AAL_ATC_2021`"
+    },
+    "allen tiger-cats 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_ATC_2021"
+      ],
+      "choices": "Allen Tiger-Cats (AAL, 2021) — `!stats AAL_ATC_2021`"
+    },
+    "aal_atc": {
+      "count": 1,
+      "keys": [
+        "AAL_ATC_2021"
+      ],
+      "choices": "Allen Tiger-Cats (AAL, 2021) — `!stats AAL_ATC_2021`"
+    },
+    "aal_atc_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_ATC_2021"
+      ],
+      "choices": "Allen Tiger-Cats (AAL, 2021) — `!stats AAL_ATC_2021`"
+    },
+    "aal_allen_tiger-cats_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_ATC_2021"
+      ],
+      "choices": "Allen Tiger-Cats (AAL, 2021) — `!stats AAL_ATC_2021`"
+    },
+    "aal allen tiger-cats 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_ATC_2021"
+      ],
+      "choices": "Allen Tiger-Cats (AAL, 2021) — `!stats AAL_ATC_2021`"
+    },
+    "aal atc 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_ATC_2021"
+      ],
+      "choices": "Allen Tiger-Cats (AAL, 2021) — `!stats AAL_ATC_2021`"
+    },
+    "atc": {
+      "count": 1,
+      "keys": [
+        "AAL_ATC_2021"
+      ],
+      "choices": "Allen Tiger-Cats (AAL, 2021) — `!stats AAL_ATC_2021`"
+    },
+    "texas_takeover": {
+      "count": 1,
+      "keys": [
+        "AAL_TXT_2021"
+      ],
+      "choices": "Texas Takeover (AAL, 2021) — `!stats AAL_TXT_2021`"
+    },
+    "texas takeover": {
+      "count": 1,
+      "keys": [
+        "AAL_TXT_2021"
+      ],
+      "choices": "Texas Takeover (AAL, 2021) — `!stats AAL_TXT_2021`"
+    },
+    "texas_takeover_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_TXT_2021"
+      ],
+      "choices": "Texas Takeover (AAL, 2021) — `!stats AAL_TXT_2021`"
+    },
+    "texas takeover 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_TXT_2021"
+      ],
+      "choices": "Texas Takeover (AAL, 2021) — `!stats AAL_TXT_2021`"
+    },
+    "aal_txt": {
+      "count": 1,
+      "keys": [
+        "AAL_TXT_2021"
+      ],
+      "choices": "Texas Takeover (AAL, 2021) — `!stats AAL_TXT_2021`"
+    },
+    "aal_txt_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_TXT_2021"
+      ],
+      "choices": "Texas Takeover (AAL, 2021) — `!stats AAL_TXT_2021`"
+    },
+    "aal_texas_takeover_2021": {
+      "count": 1,
+      "keys": [
+        "AAL_TXT_2021"
+      ],
+      "choices": "Texas Takeover (AAL, 2021) — `!stats AAL_TXT_2021`"
+    },
+    "aal texas takeover 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_TXT_2021"
+      ],
+      "choices": "Texas Takeover (AAL, 2021) — `!stats AAL_TXT_2021`"
+    },
+    "aal txt 2021": {
+      "count": 1,
+      "keys": [
+        "AAL_TXT_2021"
+      ],
+      "choices": "Texas Takeover (AAL, 2021) — `!stats AAL_TXT_2021`"
+    },
+    "txt": {
+      "count": 1,
+      "keys": [
+        "AAL_TXT_2021"
+      ],
+      "choices": "Texas Takeover (AAL, 2021) — `!stats AAL_TXT_2021`"
     }
   },
   "teams": {
@@ -370187,6 +371325,186 @@
       "league": "AAL",
       "code": "MIS",
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/Untitled27_20261218235604.png"
+    },
+    "AAL_NTB_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 0,
+      "id": "AAL_NTB",
+      "season": 2021,
+      "name": "North Texas Bulls",
+      "league": "AAL",
+      "code": "NTB",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ind/1000226126.png"
+    },
+    "AAL_CHA_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 1,
+      "id": "AAL_CHA",
+      "season": 2021,
+      "name": "Charlotte Thunder",
+      "league": "AAL",
+      "code": "CHA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/cha_2021.png"
+    },
+    "AAL_WMI_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 2,
+      "id": "AAL_WMI",
+      "season": 2021,
+      "name": "West Michigan Ironmen",
+      "league": "AAL",
+      "code": "WMI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/wmi_2021.png"
+    },
+    "AAL_SAG_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 3,
+      "id": "AAL_SAG",
+      "season": 2021,
+      "name": "San Antonio Gunslingers",
+      "league": "AAL",
+      "code": "SAG",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/sag_2021.png"
+    },
+    "AAL_STL_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 4,
+      "id": "AAL_STL",
+      "season": 2021,
+      "name": "St. Louis Bandits",
+      "league": "AAL",
+      "code": "STL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/stl_2021.png"
+    },
+    "AAL_TBT_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 5,
+      "id": "AAL_TBT",
+      "season": 2021,
+      "name": "Tampa Bay Tornadoes",
+      "league": "AAL",
+      "code": "TBT",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifa/Untitled26_20261218192801.png"
+    },
+    "AAL_IND_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 6,
+      "id": "AAL_IND",
+      "season": 2021,
+      "name": "Indianapolis Enforcers",
+      "league": "AAL",
+      "code": "IND",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/ind_2021.png"
+    },
+    "AAL_MSR_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 7,
+      "id": "AAL_MSR",
+      "season": 2021,
+      "name": "Mississippi Raiders",
+      "league": "AAL",
+      "code": "MSR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/msr_2021.png"
+    },
+    "AAL_JER_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 8,
+      "id": "AAL_JER",
+      "season": 2021,
+      "name": "Jersey Bearcats",
+      "league": "AAL",
+      "code": "JER",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/Jersey_Bearcats%281%29.png"
+    },
+    "AAL_AUS_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 9,
+      "id": "AAL_AUS",
+      "season": 2021,
+      "name": "Austin Wild",
+      "league": "AAL",
+      "code": "AUS",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/iafl/aus.png"
+    },
+    "AAL_CHI_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 10,
+      "id": "AAL_CHI",
+      "season": 2021,
+      "name": "Chicago Power",
+      "league": "AAL",
+      "code": "CHI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/chi_2021.png"
+    },
+    "AAL_CPR_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 11,
+      "id": "AAL_CPR",
+      "season": 2021,
+      "name": "Carolina Predators",
+      "league": "AAL",
+      "code": "CPR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal2/1751920400-full.png"
+    },
+    "AAL_PAU_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 12,
+      "id": "AAL_PAU",
+      "season": 2021,
+      "name": "Pennsylvania Union",
+      "league": "AAL",
+      "code": "PAU",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/pau_2021.png"
+    },
+    "AAL_WTB_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 13,
+      "id": "AAL_WTB",
+      "season": 2021,
+      "name": "West Texas Buccaneers",
+      "league": "AAL",
+      "code": "WTB",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/wtb_2021.png"
+    },
+    "AAL_REA_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 14,
+      "id": "AAL_REA",
+      "season": 2021,
+      "name": "Reading Raptors",
+      "league": "AAL",
+      "code": "REA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/rea_2021.png"
+    },
+    "AAL_MCF_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 15,
+      "id": "AAL_MCF",
+      "season": 2021,
+      "name": "Music City Fire",
+      "league": "AAL",
+      "code": "MCF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/mcf_2021.png"
+    },
+    "AAL_ATC_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 16,
+      "id": "AAL_ATC",
+      "season": 2021,
+      "name": "Allen Tiger-Cats",
+      "league": "AAL",
+      "code": "ATC",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/atc_2021.png"
+    },
+    "AAL_TXT_2021": {
+      "file": "teams/historical/aal_2021.json",
+      "position": 17,
+      "id": "AAL_TXT",
+      "season": 2021,
+      "name": "Texas Takeover",
+      "league": "AAL",
+      "code": "TXT",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/txt_2021.png"
     }
   }
 }
