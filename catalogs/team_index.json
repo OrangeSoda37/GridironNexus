@@ -56273,7 +56273,15 @@
         "AAL_AUS_2021",
         "IAFL_AUS_2019"
       ],
-      "choices": "Austin 'Roos (NCAA_DIII, 2026) — `!stats NCAA_DIII_AUS_2026`\nAustin Falcons (IND, 2026) — `!stats IND_AUS_2026`\nAustralia (INT, 2026) — `!stats INT_AUS_2026`\nAustin Wild (AAL, 2021) — `!stats AAL_AUS_2021`\nAustin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
+      "choices": "Austin 'Roos (NCAA_DIII, 2026) — `!stats NCAA_DIII_AUS_2026`\nAustin Falcons (IND, 2026) — `!stats IND_AUS_2026`\nAustralia (INT, 2026) — `!stats INT_AUS_2026`\nAustin Wild (AAL, 2021) — `!stats AAL_AUS_2021`\nAustin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`",
+      "all_keys": [
+        "NCAA_DIII_AUS_2026",
+        "IND_AUS_2026",
+        "INT_AUS_2026",
+        "AAL_AUS_2021",
+        "IAFL_AUS_2019",
+        "AAL_AUS_2018"
+      ]
     },
     "'roos": {
       "count": 1,
@@ -65257,11 +65265,12 @@
       "choices": "New England College Pilgrims (NCAA_DIII, 2026) — `!stats NCAA_DIII_NEC_2026`"
     },
     "nec": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_DIII_NEC_2026"
+        "NCAA_DIII_NEC_2026",
+        "AAL_NEC_2018"
       ],
-      "choices": "New England College Pilgrims (NCAA_DIII, 2026) — `!stats NCAA_DIII_NEC_2026`"
+      "choices": "New England College Pilgrims (NCAA_DIII, 2026) — `!stats NCAA_DIII_NEC_2026`\nNew England Cavalry (AAL, 2018) — `!stats AAL_NEC_2018`"
     },
     "new england college": {
       "count": 1,
@@ -89475,7 +89484,13 @@
         "IND_PSC_2023",
         "AAL_PSC_2019"
       ],
-      "choices": "Peru State Bobcats (NAIA, 2026) — `!stats NAIA_PSC_2026`\nPeach State Cats (IND, 2023) — `!stats IND_PSC_2023`\nPeach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`"
+      "choices": "Peru State Bobcats (NAIA, 2026) — `!stats NAIA_PSC_2026`\nPeach State Cats (IND, 2023) — `!stats IND_PSC_2023`\nPeach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`",
+      "all_keys": [
+        "NAIA_PSC_2026",
+        "IND_PSC_2023",
+        "AAL_PSC_2019",
+        "AAL_PSC_2018"
+      ]
     },
     "naia_psc": {
       "count": 1,
@@ -200747,7 +200762,12 @@
         "IND_PSC_2023",
         "AAL_PSC_2019"
       ],
-      "choices": "Peach State Cats (IND, 2023) — `!stats IND_PSC_2023`\nPeach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`"
+      "choices": "Peach State Cats (IND, 2023) — `!stats IND_PSC_2023`\nPeach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`",
+      "all_keys": [
+        "IND_PSC_2023",
+        "AAL_PSC_2019",
+        "AAL_PSC_2018"
+      ]
     },
     "peach_state_cats": {
       "count": 2,
@@ -200755,7 +200775,12 @@
         "IND_PSC_2023",
         "AAL_PSC_2019"
       ],
-      "choices": "Peach State Cats (IND, 2023) — `!stats IND_PSC_2023`\nPeach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`"
+      "choices": "Peach State Cats (IND, 2023) — `!stats IND_PSC_2023`\nPeach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`",
+      "all_keys": [
+        "IND_PSC_2023",
+        "AAL_PSC_2019",
+        "AAL_PSC_2018"
+      ]
     },
     "ind_psc": {
       "count": 1,
@@ -201333,7 +201358,12 @@
         "AAL_AUS_2021",
         "IAFL_AUS_2019"
       ],
-      "choices": "Austin Wild (AAL, 2021) — `!stats AAL_AUS_2021`\nAustin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
+      "choices": "Austin Wild (AAL, 2021) — `!stats AAL_AUS_2021`\nAustin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`",
+      "all_keys": [
+        "AAL_AUS_2021",
+        "IAFL_AUS_2019",
+        "AAL_AUS_2018"
+      ]
     },
     "austin_wild": {
       "count": 2,
@@ -201341,7 +201371,12 @@
         "AAL_AUS_2021",
         "IAFL_AUS_2019"
       ],
-      "choices": "Austin Wild (AAL, 2021) — `!stats AAL_AUS_2021`\nAustin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`"
+      "choices": "Austin Wild (AAL, 2021) — `!stats AAL_AUS_2021`\nAustin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`",
+      "all_keys": [
+        "AAL_AUS_2021",
+        "IAFL_AUS_2019",
+        "AAL_AUS_2018"
+      ]
     },
     "iafl_aus": {
       "count": 1,
@@ -317430,7 +317465,11 @@
       "keys": [
         "AAL_AUS_2021"
       ],
-      "choices": "Austin Wild (AAL, 2021) — `!stats AAL_AUS_2021`"
+      "choices": "Austin Wild (AAL, 2021) — `!stats AAL_AUS_2021`",
+      "all_keys": [
+        "AAL_AUS_2021",
+        "AAL_AUS_2018"
+      ]
     },
     "aal_aus_2021": {
       "count": 1,
@@ -318134,14 +318173,22 @@
       "keys": [
         "AAL_CPC_2020"
       ],
-      "choices": "Central Penn Chargers (AAL, 2020) — `!stats AAL_CPC_2020`"
+      "choices": "Central Penn Chargers (AAL, 2020) — `!stats AAL_CPC_2020`",
+      "all_keys": [
+        "AAL_CPC_2020",
+        "AAL_CPC_2018"
+      ]
     },
     "central_penn_chargers": {
       "count": 1,
       "keys": [
         "AAL_CPC_2020"
       ],
-      "choices": "Central Penn Chargers (AAL, 2020) — `!stats AAL_CPC_2020`"
+      "choices": "Central Penn Chargers (AAL, 2020) — `!stats AAL_CPC_2020`",
+      "all_keys": [
+        "AAL_CPC_2020",
+        "AAL_CPC_2018"
+      ]
     },
     "central penn chargers 2020": {
       "count": 1,
@@ -318162,7 +318209,11 @@
       "keys": [
         "AAL_CPC_2020"
       ],
-      "choices": "Central Penn Chargers (AAL, 2020) — `!stats AAL_CPC_2020`"
+      "choices": "Central Penn Chargers (AAL, 2020) — `!stats AAL_CPC_2020`",
+      "all_keys": [
+        "AAL_CPC_2020",
+        "AAL_CPC_2018"
+      ]
     },
     "aal_cpc_2020": {
       "count": 1,
@@ -318197,7 +318248,11 @@
       "keys": [
         "AAL_CPC_2020"
       ],
-      "choices": "Central Penn Chargers (AAL, 2020) — `!stats AAL_CPC_2020`"
+      "choices": "Central Penn Chargers (AAL, 2020) — `!stats AAL_CPC_2020`",
+      "all_keys": [
+        "AAL_CPC_2020",
+        "AAL_CPC_2018"
+      ]
     },
     "maryland_eagles": {
       "count": 1,
@@ -318997,14 +319052,22 @@
       "keys": [
         "AAL_CEN_2019"
       ],
-      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`"
+      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`",
+      "all_keys": [
+        "AAL_CEN_2019",
+        "AAL_CEN_2018"
+      ]
     },
     "carolina energy": {
       "count": 1,
       "keys": [
         "AAL_CEN_2019"
       ],
-      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`"
+      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`",
+      "all_keys": [
+        "AAL_CEN_2019",
+        "AAL_CEN_2018"
+      ]
     },
     "carolina energy 2019": {
       "count": 1,
@@ -319025,7 +319088,11 @@
       "keys": [
         "AAL_CEN_2019"
       ],
-      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`"
+      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`",
+      "all_keys": [
+        "AAL_CEN_2019",
+        "AAL_CEN_2018"
+      ]
     },
     "aal_cen_2019": {
       "count": 1,
@@ -319060,7 +319127,11 @@
       "keys": [
         "AAL_CEN_2019"
       ],
-      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`"
+      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`",
+      "all_keys": [
+        "AAL_CEN_2019",
+        "AAL_CEN_2018"
+      ]
     },
     "carolina havoc": {
       "count": 1,
@@ -319179,14 +319250,22 @@
       "keys": [
         "AAL_CFH_2019"
       ],
-      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`"
+      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`",
+      "all_keys": [
+        "AAL_CFH_2019",
+        "AAL_CFH_2018"
+      ]
     },
     "cape fear heroes": {
       "count": 1,
       "keys": [
         "AAL_CFH_2019"
       ],
-      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`"
+      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`",
+      "all_keys": [
+        "AAL_CFH_2019",
+        "AAL_CFH_2018"
+      ]
     },
     "cape_fear_heroes_2019": {
       "count": 1,
@@ -319207,7 +319286,11 @@
       "keys": [
         "AAL_CFH_2019"
       ],
-      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`"
+      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`",
+      "all_keys": [
+        "AAL_CFH_2019",
+        "AAL_CFH_2018"
+      ]
     },
     "aal_cfh_2019": {
       "count": 1,
@@ -319242,7 +319325,11 @@
       "keys": [
         "AAL_CFH_2019"
       ],
-      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`"
+      "choices": "Cape Fear Heroes (AAL, 2019) — `!stats AAL_CFH_2019`",
+      "all_keys": [
+        "AAL_CFH_2019",
+        "AAL_CFH_2018"
+      ]
     },
     "peach state cats 2019": {
       "count": 1,
@@ -319263,7 +319350,11 @@
       "keys": [
         "AAL_PSC_2019"
       ],
-      "choices": "Peach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`"
+      "choices": "Peach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`",
+      "all_keys": [
+        "AAL_PSC_2019",
+        "AAL_PSC_2018"
+      ]
     },
     "aal_psc_2019": {
       "count": 1,
@@ -319298,14 +319389,22 @@
       "keys": [
         "AAL_JFL_2019"
       ],
-      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`"
+      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`",
+      "all_keys": [
+        "AAL_JFL_2019",
+        "AAL_JFL_2018"
+      ]
     },
     "jersey flight": {
       "count": 1,
       "keys": [
         "AAL_JFL_2019"
       ],
-      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`"
+      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`",
+      "all_keys": [
+        "AAL_JFL_2019",
+        "AAL_JFL_2018"
+      ]
     },
     "jersey flight 2019": {
       "count": 1,
@@ -319326,7 +319425,11 @@
       "keys": [
         "AAL_JFL_2019"
       ],
-      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`"
+      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`",
+      "all_keys": [
+        "AAL_JFL_2019",
+        "AAL_JFL_2018"
+      ]
     },
     "aal_jfl_2019": {
       "count": 1,
@@ -319361,21 +319464,33 @@
       "keys": [
         "AAL_JFL_2019"
       ],
-      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`"
+      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`",
+      "all_keys": [
+        "AAL_JFL_2019",
+        "AAL_JFL_2018"
+      ]
     },
     "georgia_doom": {
       "count": 1,
       "keys": [
         "AAL_GDO_2019"
       ],
-      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`"
+      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`",
+      "all_keys": [
+        "AAL_GDO_2019",
+        "AAL_GDO_2018"
+      ]
     },
     "georgia doom": {
       "count": 1,
       "keys": [
         "AAL_GDO_2019"
       ],
-      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`"
+      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`",
+      "all_keys": [
+        "AAL_GDO_2019",
+        "AAL_GDO_2018"
+      ]
     },
     "georgia_doom_2019": {
       "count": 1,
@@ -319396,7 +319511,11 @@
       "keys": [
         "AAL_GDO_2019"
       ],
-      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`"
+      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`",
+      "all_keys": [
+        "AAL_GDO_2019",
+        "AAL_GDO_2018"
+      ]
     },
     "aal_gdo_2019": {
       "count": 1,
@@ -319431,7 +319550,11 @@
       "keys": [
         "AAL_GDO_2019"
       ],
-      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`"
+      "choices": "Georgia Doom (AAL, 2019) — `!stats AAL_GDO_2019`",
+      "all_keys": [
+        "AAL_GDO_2019",
+        "AAL_GDO_2018"
+      ]
     },
     "indianapolis enforcers 2019": {
       "count": 1,
@@ -319543,14 +319666,22 @@
       "keys": [
         "AAL_HCG_2019"
       ],
-      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`"
+      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`",
+      "all_keys": [
+        "AAL_HCG_2019",
+        "AAL_HCG_2018"
+      ]
     },
     "high_country_grizzlies": {
       "count": 1,
       "keys": [
         "AAL_HCG_2019"
       ],
-      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`"
+      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`",
+      "all_keys": [
+        "AAL_HCG_2019",
+        "AAL_HCG_2018"
+      ]
     },
     "high_country_grizzlies_2019": {
       "count": 1,
@@ -319571,7 +319702,11 @@
       "keys": [
         "AAL_HCG_2019"
       ],
-      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`"
+      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`",
+      "all_keys": [
+        "AAL_HCG_2019",
+        "AAL_HCG_2018"
+      ]
     },
     "aal_hcg_2019": {
       "count": 1,
@@ -319606,7 +319741,11 @@
       "keys": [
         "AAL_HCG_2019"
       ],
-      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`"
+      "choices": "High Country Grizzlies (AAL, 2019) — `!stats AAL_HCG_2019`",
+      "all_keys": [
+        "AAL_HCG_2019",
+        "AAL_HCG_2018"
+      ]
     },
     "carolina_cowboyz_2019": {
       "count": 1,
@@ -319831,6 +319970,1035 @@
         "AAL_BD_2019"
       ],
       "choices": "Burgh Defenders (AAL, 2019) — `!stats AAL_BD_2019`"
+    },
+    "atlanta_havoc": {
+      "count": 1,
+      "keys": [
+        "AAL_AHV_2018"
+      ],
+      "choices": "Atlanta Havoc (AAL, 2018) — `!stats AAL_AHV_2018`"
+    },
+    "atlanta havoc": {
+      "count": 1,
+      "keys": [
+        "AAL_AHV_2018"
+      ],
+      "choices": "Atlanta Havoc (AAL, 2018) — `!stats AAL_AHV_2018`"
+    },
+    "atlanta_havoc_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_AHV_2018"
+      ],
+      "choices": "Atlanta Havoc (AAL, 2018) — `!stats AAL_AHV_2018`"
+    },
+    "atlanta havoc 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_AHV_2018"
+      ],
+      "choices": "Atlanta Havoc (AAL, 2018) — `!stats AAL_AHV_2018`"
+    },
+    "aal_ahv": {
+      "count": 1,
+      "keys": [
+        "AAL_AHV_2018"
+      ],
+      "choices": "Atlanta Havoc (AAL, 2018) — `!stats AAL_AHV_2018`"
+    },
+    "aal_ahv_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_AHV_2018"
+      ],
+      "choices": "Atlanta Havoc (AAL, 2018) — `!stats AAL_AHV_2018`"
+    },
+    "aal atlanta havoc 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_AHV_2018"
+      ],
+      "choices": "Atlanta Havoc (AAL, 2018) — `!stats AAL_AHV_2018`"
+    },
+    "aal_atlanta_havoc_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_AHV_2018"
+      ],
+      "choices": "Atlanta Havoc (AAL, 2018) — `!stats AAL_AHV_2018`"
+    },
+    "aal ahv 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_AHV_2018"
+      ],
+      "choices": "Atlanta Havoc (AAL, 2018) — `!stats AAL_AHV_2018`"
+    },
+    "ahv": {
+      "count": 1,
+      "keys": [
+        "AAL_AHV_2018"
+      ],
+      "choices": "Atlanta Havoc (AAL, 2018) — `!stats AAL_AHV_2018`"
+    },
+    "richmond roughriders": {
+      "count": 1,
+      "keys": [
+        "AAL_RRI_2018"
+      ],
+      "choices": "Richmond Roughriders (AAL, 2018) — `!stats AAL_RRI_2018`"
+    },
+    "richmond_roughriders": {
+      "count": 1,
+      "keys": [
+        "AAL_RRI_2018"
+      ],
+      "choices": "Richmond Roughriders (AAL, 2018) — `!stats AAL_RRI_2018`"
+    },
+    "richmond roughriders 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_RRI_2018"
+      ],
+      "choices": "Richmond Roughriders (AAL, 2018) — `!stats AAL_RRI_2018`"
+    },
+    "richmond_roughriders_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_RRI_2018"
+      ],
+      "choices": "Richmond Roughriders (AAL, 2018) — `!stats AAL_RRI_2018`"
+    },
+    "aal_rri": {
+      "count": 1,
+      "keys": [
+        "AAL_RRI_2018"
+      ],
+      "choices": "Richmond Roughriders (AAL, 2018) — `!stats AAL_RRI_2018`"
+    },
+    "aal_rri_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_RRI_2018"
+      ],
+      "choices": "Richmond Roughriders (AAL, 2018) — `!stats AAL_RRI_2018`"
+    },
+    "aal_richmond_roughriders_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_RRI_2018"
+      ],
+      "choices": "Richmond Roughriders (AAL, 2018) — `!stats AAL_RRI_2018`"
+    },
+    "aal richmond roughriders 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_RRI_2018"
+      ],
+      "choices": "Richmond Roughriders (AAL, 2018) — `!stats AAL_RRI_2018`"
+    },
+    "aal rri 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_RRI_2018"
+      ],
+      "choices": "Richmond Roughriders (AAL, 2018) — `!stats AAL_RRI_2018`"
+    },
+    "rri": {
+      "count": 1,
+      "keys": [
+        "AAL_RRI_2018"
+      ],
+      "choices": "Richmond Roughriders (AAL, 2018) — `!stats AAL_RRI_2018`"
+    },
+    "georgia doom 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_GDO_2018"
+      ],
+      "choices": "Georgia Doom (AAL, 2018) — `!stats AAL_GDO_2018`"
+    },
+    "georgia_doom_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_GDO_2018"
+      ],
+      "choices": "Georgia Doom (AAL, 2018) — `!stats AAL_GDO_2018`"
+    },
+    "aal_gdo_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_GDO_2018"
+      ],
+      "choices": "Georgia Doom (AAL, 2018) — `!stats AAL_GDO_2018`"
+    },
+    "aal_georgia_doom_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_GDO_2018"
+      ],
+      "choices": "Georgia Doom (AAL, 2018) — `!stats AAL_GDO_2018`"
+    },
+    "aal georgia doom 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_GDO_2018"
+      ],
+      "choices": "Georgia Doom (AAL, 2018) — `!stats AAL_GDO_2018`"
+    },
+    "aal gdo 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_GDO_2018"
+      ],
+      "choices": "Georgia Doom (AAL, 2018) — `!stats AAL_GDO_2018`"
+    },
+    "cape fear heroes 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CFH_2018"
+      ],
+      "choices": "Cape Fear Heroes (AAL, 2018) — `!stats AAL_CFH_2018`"
+    },
+    "cape_fear_heroes_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CFH_2018"
+      ],
+      "choices": "Cape Fear Heroes (AAL, 2018) — `!stats AAL_CFH_2018`"
+    },
+    "aal_cfh_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CFH_2018"
+      ],
+      "choices": "Cape Fear Heroes (AAL, 2018) — `!stats AAL_CFH_2018`"
+    },
+    "aal cape fear heroes 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CFH_2018"
+      ],
+      "choices": "Cape Fear Heroes (AAL, 2018) — `!stats AAL_CFH_2018`"
+    },
+    "aal_cape_fear_heroes_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CFH_2018"
+      ],
+      "choices": "Cape Fear Heroes (AAL, 2018) — `!stats AAL_CFH_2018`"
+    },
+    "aal cfh 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CFH_2018"
+      ],
+      "choices": "Cape Fear Heroes (AAL, 2018) — `!stats AAL_CFH_2018`"
+    },
+    "carolina energy 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CEN_2018"
+      ],
+      "choices": "Carolina Energy (AAL, 2018) — `!stats AAL_CEN_2018`"
+    },
+    "carolina_energy_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CEN_2018"
+      ],
+      "choices": "Carolina Energy (AAL, 2018) — `!stats AAL_CEN_2018`"
+    },
+    "aal_cen_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CEN_2018"
+      ],
+      "choices": "Carolina Energy (AAL, 2018) — `!stats AAL_CEN_2018`"
+    },
+    "aal_carolina_energy_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CEN_2018"
+      ],
+      "choices": "Carolina Energy (AAL, 2018) — `!stats AAL_CEN_2018`"
+    },
+    "aal carolina energy 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CEN_2018"
+      ],
+      "choices": "Carolina Energy (AAL, 2018) — `!stats AAL_CEN_2018`"
+    },
+    "aal cen 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CEN_2018"
+      ],
+      "choices": "Carolina Energy (AAL, 2018) — `!stats AAL_CEN_2018`"
+    },
+    "jersey flight 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_JFL_2018"
+      ],
+      "choices": "Jersey Flight (AAL, 2018) — `!stats AAL_JFL_2018`"
+    },
+    "jersey_flight_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_JFL_2018"
+      ],
+      "choices": "Jersey Flight (AAL, 2018) — `!stats AAL_JFL_2018`"
+    },
+    "aal_jfl_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_JFL_2018"
+      ],
+      "choices": "Jersey Flight (AAL, 2018) — `!stats AAL_JFL_2018`"
+    },
+    "aal jersey flight 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_JFL_2018"
+      ],
+      "choices": "Jersey Flight (AAL, 2018) — `!stats AAL_JFL_2018`"
+    },
+    "aal_jersey_flight_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_JFL_2018"
+      ],
+      "choices": "Jersey Flight (AAL, 2018) — `!stats AAL_JFL_2018`"
+    },
+    "aal jfl 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_JFL_2018"
+      ],
+      "choices": "Jersey Flight (AAL, 2018) — `!stats AAL_JFL_2018`"
+    },
+    "vermont_bucks": {
+      "count": 1,
+      "keys": [
+        "AAL_VTB_2018"
+      ],
+      "choices": "Vermont Bucks (AAL, 2018) — `!stats AAL_VTB_2018`"
+    },
+    "vermont bucks": {
+      "count": 1,
+      "keys": [
+        "AAL_VTB_2018"
+      ],
+      "choices": "Vermont Bucks (AAL, 2018) — `!stats AAL_VTB_2018`"
+    },
+    "vermont_bucks_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_VTB_2018"
+      ],
+      "choices": "Vermont Bucks (AAL, 2018) — `!stats AAL_VTB_2018`"
+    },
+    "vermont bucks 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_VTB_2018"
+      ],
+      "choices": "Vermont Bucks (AAL, 2018) — `!stats AAL_VTB_2018`"
+    },
+    "aal_vtb": {
+      "count": 1,
+      "keys": [
+        "AAL_VTB_2018"
+      ],
+      "choices": "Vermont Bucks (AAL, 2018) — `!stats AAL_VTB_2018`"
+    },
+    "aal_vtb_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_VTB_2018"
+      ],
+      "choices": "Vermont Bucks (AAL, 2018) — `!stats AAL_VTB_2018`"
+    },
+    "aal_vermont_bucks_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_VTB_2018"
+      ],
+      "choices": "Vermont Bucks (AAL, 2018) — `!stats AAL_VTB_2018`"
+    },
+    "aal vermont bucks 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_VTB_2018"
+      ],
+      "choices": "Vermont Bucks (AAL, 2018) — `!stats AAL_VTB_2018`"
+    },
+    "aal vtb 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_VTB_2018"
+      ],
+      "choices": "Vermont Bucks (AAL, 2018) — `!stats AAL_VTB_2018`"
+    },
+    "vtb": {
+      "count": 1,
+      "keys": [
+        "AAL_VTB_2018"
+      ],
+      "choices": "Vermont Bucks (AAL, 2018) — `!stats AAL_VTB_2018`"
+    },
+    "high_country_grizzlies_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_HCG_2018"
+      ],
+      "choices": "High Country Grizzlies (AAL, 2018) — `!stats AAL_HCG_2018`"
+    },
+    "high country grizzlies 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_HCG_2018"
+      ],
+      "choices": "High Country Grizzlies (AAL, 2018) — `!stats AAL_HCG_2018`"
+    },
+    "aal_hcg_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_HCG_2018"
+      ],
+      "choices": "High Country Grizzlies (AAL, 2018) — `!stats AAL_HCG_2018`"
+    },
+    "aal_high_country_grizzlies_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_HCG_2018"
+      ],
+      "choices": "High Country Grizzlies (AAL, 2018) — `!stats AAL_HCG_2018`"
+    },
+    "aal high country grizzlies 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_HCG_2018"
+      ],
+      "choices": "High Country Grizzlies (AAL, 2018) — `!stats AAL_HCG_2018`"
+    },
+    "aal hcg 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_HCG_2018"
+      ],
+      "choices": "High Country Grizzlies (AAL, 2018) — `!stats AAL_HCG_2018`"
+    },
+    "florida_tarpons": {
+      "count": 1,
+      "keys": [
+        "AAL_FLT_2018"
+      ],
+      "choices": "Florida Tarpons (AAL, 2018) — `!stats AAL_FLT_2018`"
+    },
+    "florida tarpons": {
+      "count": 1,
+      "keys": [
+        "AAL_FLT_2018"
+      ],
+      "choices": "Florida Tarpons (AAL, 2018) — `!stats AAL_FLT_2018`"
+    },
+    "florida_tarpons_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_FLT_2018"
+      ],
+      "choices": "Florida Tarpons (AAL, 2018) — `!stats AAL_FLT_2018`"
+    },
+    "florida tarpons 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_FLT_2018"
+      ],
+      "choices": "Florida Tarpons (AAL, 2018) — `!stats AAL_FLT_2018`"
+    },
+    "aal_flt": {
+      "count": 1,
+      "keys": [
+        "AAL_FLT_2018"
+      ],
+      "choices": "Florida Tarpons (AAL, 2018) — `!stats AAL_FLT_2018`"
+    },
+    "aal_flt_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_FLT_2018"
+      ],
+      "choices": "Florida Tarpons (AAL, 2018) — `!stats AAL_FLT_2018`"
+    },
+    "aal_florida_tarpons_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_FLT_2018"
+      ],
+      "choices": "Florida Tarpons (AAL, 2018) — `!stats AAL_FLT_2018`"
+    },
+    "aal florida tarpons 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_FLT_2018"
+      ],
+      "choices": "Florida Tarpons (AAL, 2018) — `!stats AAL_FLT_2018`"
+    },
+    "aal flt 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_FLT_2018"
+      ],
+      "choices": "Florida Tarpons (AAL, 2018) — `!stats AAL_FLT_2018`"
+    },
+    "flt": {
+      "count": 1,
+      "keys": [
+        "AAL_FLT_2018"
+      ],
+      "choices": "Florida Tarpons (AAL, 2018) — `!stats AAL_FLT_2018`"
+    },
+    "triangle torch": {
+      "count": 1,
+      "keys": [
+        "AAL_TRT_2018"
+      ],
+      "choices": "Triangle Torch (AAL, 2018) — `!stats AAL_TRT_2018`"
+    },
+    "triangle_torch": {
+      "count": 1,
+      "keys": [
+        "AAL_TRT_2018"
+      ],
+      "choices": "Triangle Torch (AAL, 2018) — `!stats AAL_TRT_2018`"
+    },
+    "triangle_torch_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_TRT_2018"
+      ],
+      "choices": "Triangle Torch (AAL, 2018) — `!stats AAL_TRT_2018`"
+    },
+    "triangle torch 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_TRT_2018"
+      ],
+      "choices": "Triangle Torch (AAL, 2018) — `!stats AAL_TRT_2018`"
+    },
+    "aal_trt": {
+      "count": 1,
+      "keys": [
+        "AAL_TRT_2018"
+      ],
+      "choices": "Triangle Torch (AAL, 2018) — `!stats AAL_TRT_2018`"
+    },
+    "aal_trt_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_TRT_2018"
+      ],
+      "choices": "Triangle Torch (AAL, 2018) — `!stats AAL_TRT_2018`"
+    },
+    "aal_triangle_torch_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_TRT_2018"
+      ],
+      "choices": "Triangle Torch (AAL, 2018) — `!stats AAL_TRT_2018`"
+    },
+    "aal triangle torch 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_TRT_2018"
+      ],
+      "choices": "Triangle Torch (AAL, 2018) — `!stats AAL_TRT_2018`"
+    },
+    "aal trt 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_TRT_2018"
+      ],
+      "choices": "Triangle Torch (AAL, 2018) — `!stats AAL_TRT_2018`"
+    },
+    "trt": {
+      "count": 1,
+      "keys": [
+        "AAL_TRT_2018"
+      ],
+      "choices": "Triangle Torch (AAL, 2018) — `!stats AAL_TRT_2018`"
+    },
+    "rochester kings": {
+      "count": 1,
+      "keys": [
+        "AAL_ROK_2018"
+      ],
+      "choices": "Rochester Kings (AAL, 2018) — `!stats AAL_ROK_2018`"
+    },
+    "rochester_kings": {
+      "count": 1,
+      "keys": [
+        "AAL_ROK_2018"
+      ],
+      "choices": "Rochester Kings (AAL, 2018) — `!stats AAL_ROK_2018`"
+    },
+    "rochester kings 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_ROK_2018"
+      ],
+      "choices": "Rochester Kings (AAL, 2018) — `!stats AAL_ROK_2018`"
+    },
+    "rochester_kings_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_ROK_2018"
+      ],
+      "choices": "Rochester Kings (AAL, 2018) — `!stats AAL_ROK_2018`"
+    },
+    "aal_rok": {
+      "count": 1,
+      "keys": [
+        "AAL_ROK_2018"
+      ],
+      "choices": "Rochester Kings (AAL, 2018) — `!stats AAL_ROK_2018`"
+    },
+    "aal_rok_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_ROK_2018"
+      ],
+      "choices": "Rochester Kings (AAL, 2018) — `!stats AAL_ROK_2018`"
+    },
+    "aal rochester kings 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_ROK_2018"
+      ],
+      "choices": "Rochester Kings (AAL, 2018) — `!stats AAL_ROK_2018`"
+    },
+    "aal_rochester_kings_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_ROK_2018"
+      ],
+      "choices": "Rochester Kings (AAL, 2018) — `!stats AAL_ROK_2018`"
+    },
+    "aal rok 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_ROK_2018"
+      ],
+      "choices": "Rochester Kings (AAL, 2018) — `!stats AAL_ROK_2018`"
+    },
+    "rok": {
+      "count": 1,
+      "keys": [
+        "AAL_ROK_2018"
+      ],
+      "choices": "Rochester Kings (AAL, 2018) — `!stats AAL_ROK_2018`"
+    },
+    "austin_wild_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_AUS_2018"
+      ],
+      "choices": "Austin Wild (AAL, 2018) — `!stats AAL_AUS_2018`"
+    },
+    "austin wild 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_AUS_2018"
+      ],
+      "choices": "Austin Wild (AAL, 2018) — `!stats AAL_AUS_2018`"
+    },
+    "aal_aus_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_AUS_2018"
+      ],
+      "choices": "Austin Wild (AAL, 2018) — `!stats AAL_AUS_2018`"
+    },
+    "aal austin wild 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_AUS_2018"
+      ],
+      "choices": "Austin Wild (AAL, 2018) — `!stats AAL_AUS_2018`"
+    },
+    "aal_austin_wild_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_AUS_2018"
+      ],
+      "choices": "Austin Wild (AAL, 2018) — `!stats AAL_AUS_2018`"
+    },
+    "aal aus 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_AUS_2018"
+      ],
+      "choices": "Austin Wild (AAL, 2018) — `!stats AAL_AUS_2018`"
+    },
+    "peach_state_cats_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_PSC_2018"
+      ],
+      "choices": "Peach State Cats (AAL, 2018) — `!stats AAL_PSC_2018`"
+    },
+    "peach state cats 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_PSC_2018"
+      ],
+      "choices": "Peach State Cats (AAL, 2018) — `!stats AAL_PSC_2018`"
+    },
+    "aal_psc_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_PSC_2018"
+      ],
+      "choices": "Peach State Cats (AAL, 2018) — `!stats AAL_PSC_2018`"
+    },
+    "aal peach state cats 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_PSC_2018"
+      ],
+      "choices": "Peach State Cats (AAL, 2018) — `!stats AAL_PSC_2018`"
+    },
+    "aal_peach_state_cats_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_PSC_2018"
+      ],
+      "choices": "Peach State Cats (AAL, 2018) — `!stats AAL_PSC_2018`"
+    },
+    "aal psc 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_PSC_2018"
+      ],
+      "choices": "Peach State Cats (AAL, 2018) — `!stats AAL_PSC_2018`"
+    },
+    "glens_falls_gladiators": {
+      "count": 1,
+      "keys": [
+        "AAL_GFG_2018"
+      ],
+      "choices": "Glens Falls Gladiators (AAL, 2018) — `!stats AAL_GFG_2018`"
+    },
+    "glens falls gladiators": {
+      "count": 1,
+      "keys": [
+        "AAL_GFG_2018"
+      ],
+      "choices": "Glens Falls Gladiators (AAL, 2018) — `!stats AAL_GFG_2018`"
+    },
+    "glens falls gladiators 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_GFG_2018"
+      ],
+      "choices": "Glens Falls Gladiators (AAL, 2018) — `!stats AAL_GFG_2018`"
+    },
+    "glens_falls_gladiators_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_GFG_2018"
+      ],
+      "choices": "Glens Falls Gladiators (AAL, 2018) — `!stats AAL_GFG_2018`"
+    },
+    "aal_gfg": {
+      "count": 1,
+      "keys": [
+        "AAL_GFG_2018"
+      ],
+      "choices": "Glens Falls Gladiators (AAL, 2018) — `!stats AAL_GFG_2018`"
+    },
+    "aal_gfg_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_GFG_2018"
+      ],
+      "choices": "Glens Falls Gladiators (AAL, 2018) — `!stats AAL_GFG_2018`"
+    },
+    "aal_glens_falls_gladiators_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_GFG_2018"
+      ],
+      "choices": "Glens Falls Gladiators (AAL, 2018) — `!stats AAL_GFG_2018`"
+    },
+    "aal glens falls gladiators 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_GFG_2018"
+      ],
+      "choices": "Glens Falls Gladiators (AAL, 2018) — `!stats AAL_GFG_2018`"
+    },
+    "aal gfg 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_GFG_2018"
+      ],
+      "choices": "Glens Falls Gladiators (AAL, 2018) — `!stats AAL_GFG_2018`"
+    },
+    "gfg": {
+      "count": 1,
+      "keys": [
+        "AAL_GFG_2018"
+      ],
+      "choices": "Glens Falls Gladiators (AAL, 2018) — `!stats AAL_GFG_2018`"
+    },
+    "central penn chargers 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CPC_2018"
+      ],
+      "choices": "Central Penn Chargers (AAL, 2018) — `!stats AAL_CPC_2018`"
+    },
+    "central_penn_chargers_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CPC_2018"
+      ],
+      "choices": "Central Penn Chargers (AAL, 2018) — `!stats AAL_CPC_2018`"
+    },
+    "aal_cpc_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CPC_2018"
+      ],
+      "choices": "Central Penn Chargers (AAL, 2018) — `!stats AAL_CPC_2018`"
+    },
+    "aal central penn chargers 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CPC_2018"
+      ],
+      "choices": "Central Penn Chargers (AAL, 2018) — `!stats AAL_CPC_2018`"
+    },
+    "aal_central_penn_chargers_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CPC_2018"
+      ],
+      "choices": "Central Penn Chargers (AAL, 2018) — `!stats AAL_CPC_2018`"
+    },
+    "aal cpc 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_CPC_2018"
+      ],
+      "choices": "Central Penn Chargers (AAL, 2018) — `!stats AAL_CPC_2018`"
+    },
+    "upstate dragons": {
+      "count": 1,
+      "keys": [
+        "AAL_UPD_2018"
+      ],
+      "choices": "Upstate Dragons (AAL, 2018) — `!stats AAL_UPD_2018`"
+    },
+    "upstate_dragons": {
+      "count": 1,
+      "keys": [
+        "AAL_UPD_2018"
+      ],
+      "choices": "Upstate Dragons (AAL, 2018) — `!stats AAL_UPD_2018`"
+    },
+    "upstate dragons 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_UPD_2018"
+      ],
+      "choices": "Upstate Dragons (AAL, 2018) — `!stats AAL_UPD_2018`"
+    },
+    "upstate_dragons_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_UPD_2018"
+      ],
+      "choices": "Upstate Dragons (AAL, 2018) — `!stats AAL_UPD_2018`"
+    },
+    "aal_upd": {
+      "count": 1,
+      "keys": [
+        "AAL_UPD_2018"
+      ],
+      "choices": "Upstate Dragons (AAL, 2018) — `!stats AAL_UPD_2018`"
+    },
+    "aal_upd_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_UPD_2018"
+      ],
+      "choices": "Upstate Dragons (AAL, 2018) — `!stats AAL_UPD_2018`"
+    },
+    "aal upstate dragons 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_UPD_2018"
+      ],
+      "choices": "Upstate Dragons (AAL, 2018) — `!stats AAL_UPD_2018`"
+    },
+    "aal_upstate_dragons_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_UPD_2018"
+      ],
+      "choices": "Upstate Dragons (AAL, 2018) — `!stats AAL_UPD_2018`"
+    },
+    "aal upd 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_UPD_2018"
+      ],
+      "choices": "Upstate Dragons (AAL, 2018) — `!stats AAL_UPD_2018`"
+    },
+    "upd": {
+      "count": 1,
+      "keys": [
+        "AAL_UPD_2018"
+      ],
+      "choices": "Upstate Dragons (AAL, 2018) — `!stats AAL_UPD_2018`"
+    },
+    "new_england_cavalry": {
+      "count": 1,
+      "keys": [
+        "AAL_NEC_2018"
+      ],
+      "choices": "New England Cavalry (AAL, 2018) — `!stats AAL_NEC_2018`"
+    },
+    "new england cavalry": {
+      "count": 1,
+      "keys": [
+        "AAL_NEC_2018"
+      ],
+      "choices": "New England Cavalry (AAL, 2018) — `!stats AAL_NEC_2018`"
+    },
+    "new england cavalry 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_NEC_2018"
+      ],
+      "choices": "New England Cavalry (AAL, 2018) — `!stats AAL_NEC_2018`"
+    },
+    "new_england_cavalry_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_NEC_2018"
+      ],
+      "choices": "New England Cavalry (AAL, 2018) — `!stats AAL_NEC_2018`"
+    },
+    "aal_nec": {
+      "count": 1,
+      "keys": [
+        "AAL_NEC_2018"
+      ],
+      "choices": "New England Cavalry (AAL, 2018) — `!stats AAL_NEC_2018`"
+    },
+    "aal_nec_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_NEC_2018"
+      ],
+      "choices": "New England Cavalry (AAL, 2018) — `!stats AAL_NEC_2018`"
+    },
+    "aal new england cavalry 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_NEC_2018"
+      ],
+      "choices": "New England Cavalry (AAL, 2018) — `!stats AAL_NEC_2018`"
+    },
+    "aal_new_england_cavalry_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_NEC_2018"
+      ],
+      "choices": "New England Cavalry (AAL, 2018) — `!stats AAL_NEC_2018`"
+    },
+    "aal nec 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_NEC_2018"
+      ],
+      "choices": "New England Cavalry (AAL, 2018) — `!stats AAL_NEC_2018`"
+    },
+    "savannah coastal outlaws": {
+      "count": 1,
+      "keys": [
+        "AAL_SCO_2018"
+      ],
+      "choices": "Savannah Coastal Outlaws (AAL, 2018) — `!stats AAL_SCO_2018`"
+    },
+    "savannah_coastal_outlaws": {
+      "count": 1,
+      "keys": [
+        "AAL_SCO_2018"
+      ],
+      "choices": "Savannah Coastal Outlaws (AAL, 2018) — `!stats AAL_SCO_2018`"
+    },
+    "savannah_coastal_outlaws_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_SCO_2018"
+      ],
+      "choices": "Savannah Coastal Outlaws (AAL, 2018) — `!stats AAL_SCO_2018`"
+    },
+    "savannah coastal outlaws 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_SCO_2018"
+      ],
+      "choices": "Savannah Coastal Outlaws (AAL, 2018) — `!stats AAL_SCO_2018`"
+    },
+    "aal_sco": {
+      "count": 1,
+      "keys": [
+        "AAL_SCO_2018"
+      ],
+      "choices": "Savannah Coastal Outlaws (AAL, 2018) — `!stats AAL_SCO_2018`"
+    },
+    "aal_sco_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_SCO_2018"
+      ],
+      "choices": "Savannah Coastal Outlaws (AAL, 2018) — `!stats AAL_SCO_2018`"
+    },
+    "aal_savannah_coastal_outlaws_2018": {
+      "count": 1,
+      "keys": [
+        "AAL_SCO_2018"
+      ],
+      "choices": "Savannah Coastal Outlaws (AAL, 2018) — `!stats AAL_SCO_2018`"
+    },
+    "aal savannah coastal outlaws 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_SCO_2018"
+      ],
+      "choices": "Savannah Coastal Outlaws (AAL, 2018) — `!stats AAL_SCO_2018`"
+    },
+    "aal sco 2018": {
+      "count": 1,
+      "keys": [
+        "AAL_SCO_2018"
+      ],
+      "choices": "Savannah Coastal Outlaws (AAL, 2018) — `!stats AAL_SCO_2018`"
+    },
+    "sco": {
+      "count": 1,
+      "keys": [
+        "AAL_SCO_2018"
+      ],
+      "choices": "Savannah Coastal Outlaws (AAL, 2018) — `!stats AAL_SCO_2018`"
     }
   },
   "teams": {
@@ -373633,7 +374801,7 @@
       "name": "Carolina Havoc",
       "league": "AAL",
       "code": "CHV",
-      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/chv_2019.png"
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/chv_correct_2019.png"
     },
     "AAL_WMI_2019": {
       "file": "teams/historical/aal_2019.json",
@@ -373754,6 +374922,186 @@
       "league": "AAL",
       "code": "BD",
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/bd_2019.png"
+    },
+    "AAL_AHV_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 0,
+      "id": "AAL_AHV",
+      "season": 2018,
+      "name": "Atlanta Havoc",
+      "league": "AAL",
+      "code": "AHV",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/chv_2019.png"
+    },
+    "AAL_RRI_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 1,
+      "id": "AAL_RRI",
+      "season": 2018,
+      "name": "Richmond Roughriders",
+      "league": "AAL",
+      "code": "RRI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/rri_2018.png"
+    },
+    "AAL_GDO_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 2,
+      "id": "AAL_GDO",
+      "season": 2018,
+      "name": "Georgia Doom",
+      "league": "AAL",
+      "code": "GDO",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/gdo_2019.png"
+    },
+    "AAL_CFH_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 3,
+      "id": "AAL_CFH",
+      "season": 2018,
+      "name": "Cape Fear Heroes",
+      "league": "AAL",
+      "code": "CFH",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/cfh_2019.png"
+    },
+    "AAL_CEN_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 4,
+      "id": "AAL_CEN",
+      "season": 2018,
+      "name": "Carolina Energy",
+      "league": "AAL",
+      "code": "CEN",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/cen_2019.png"
+    },
+    "AAL_JFL_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 5,
+      "id": "AAL_JFL",
+      "season": 2018,
+      "name": "Jersey Flight",
+      "league": "AAL",
+      "code": "JFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/jfl_2019.png"
+    },
+    "AAL_VTB_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 6,
+      "id": "AAL_VTB",
+      "season": 2018,
+      "name": "Vermont Bucks",
+      "league": "AAL",
+      "code": "VTB",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/vtb_2018.png"
+    },
+    "AAL_HCG_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 7,
+      "id": "AAL_HCG",
+      "season": 2018,
+      "name": "High Country Grizzlies",
+      "league": "AAL",
+      "code": "HCG",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/hcg_2019.png"
+    },
+    "AAL_FLT_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 8,
+      "id": "AAL_FLT",
+      "season": 2018,
+      "name": "Florida Tarpons",
+      "league": "AAL",
+      "code": "FLT",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/flt_2018.png"
+    },
+    "AAL_TRT_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 9,
+      "id": "AAL_TRT",
+      "season": 2018,
+      "name": "Triangle Torch",
+      "league": "AAL",
+      "code": "TRT",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/trt_2018.png"
+    },
+    "AAL_ROK_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 10,
+      "id": "AAL_ROK",
+      "season": 2018,
+      "name": "Rochester Kings",
+      "league": "AAL",
+      "code": "ROK",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/rok_2018.png"
+    },
+    "AAL_AUS_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 11,
+      "id": "AAL_AUS",
+      "season": 2018,
+      "name": "Austin Wild",
+      "league": "AAL",
+      "code": "AUS",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/iafl/aus.png"
+    },
+    "AAL_PSC_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 12,
+      "id": "AAL_PSC",
+      "season": 2018,
+      "name": "Peach State Cats",
+      "league": "AAL",
+      "code": "PSC",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ind/1000226121.png"
+    },
+    "AAL_GFG_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 13,
+      "id": "AAL_GFG",
+      "season": 2018,
+      "name": "Glens Falls Gladiators",
+      "league": "AAL",
+      "code": "GFG",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/gfg_2018.png"
+    },
+    "AAL_CPC_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 14,
+      "id": "AAL_CPC",
+      "season": 2018,
+      "name": "Central Penn Chargers",
+      "league": "AAL",
+      "code": "CPC",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/cpc_2020.png"
+    },
+    "AAL_UPD_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 15,
+      "id": "AAL_UPD",
+      "season": 2018,
+      "name": "Upstate Dragons",
+      "league": "AAL",
+      "code": "UPD",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/upd_2018.png"
+    },
+    "AAL_NEC_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 16,
+      "id": "AAL_NEC",
+      "season": 2018,
+      "name": "New England Cavalry",
+      "league": "AAL",
+      "code": "NEC",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/nec_2018.png"
+    },
+    "AAL_SCO_2018": {
+      "file": "teams/historical/aal_2018.json",
+      "position": 17,
+      "id": "AAL_SCO",
+      "season": 2018,
+      "name": "Savannah Coastal Outlaws",
+      "league": "AAL",
+      "code": "SCO",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/sco_2018.png"
     }
   }
 }
