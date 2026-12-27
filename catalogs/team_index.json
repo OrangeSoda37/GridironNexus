@@ -23797,20 +23797,24 @@
       "choices": "Raiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`"
     },
     "raiders tirol": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "EFA_RAI_2026",
         "AFL_AT_SRT_2026",
-        "ELF_RAI_2025"
+        "ELF_RAI_2025",
+        "BIG6_TYR_2016"
       ],
-      "choices": "Raiders Tirol (EFA, 2026) — `!stats EFA_RAI_2026`\nSwarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`\nRaiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`",
+      "choices": "Raiders Tirol (EFA, 2026) — `!stats EFA_RAI_2026`\nSwarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`\nRaiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`\nRaiders Tirol (BIG6, 2016) — `!stats BIG6_TYR_2016`",
       "all_keys": [
         "EFA_RAI_2026",
         "AFL_AT_SRT_2026",
         "ELF_RAI_2025",
         "ELF_RAI_2024",
         "ELF_RAI_2023",
-        "ELF_RAI_2022"
+        "ELF_RAI_2022",
+        "BIG6_TYR_2016",
+        "BIG6_TYR_2015",
+        "BIG6_TYR_2014"
       ]
     },
     "elf_vik": {
@@ -23874,14 +23878,15 @@
       ]
     },
     "vienna vikings": {
-      "count": 4,
+      "count": 5,
       "keys": [
         "AFL_AT_AVV_2027",
         "AFLE_VIK_2026",
         "ELF_VIK_2025",
+        "BIG6_WVI_2016",
         "EFL_WVI_2013"
       ],
-      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`\nVienna Vikings (AFLE, 2026) — `!stats AFLE_VIK_2026`\nVienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`\nVienna Vikings (EFL, 2013) — `!stats EFL_WVI_2013`",
+      "choices": "AFC Vienna Vikings (Domestic) (AFL_AT, 2027) — `!stats AFL_AT_AVV_2027`\nVienna Vikings (AFLE, 2026) — `!stats AFLE_VIK_2026`\nVienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`\nVienna Vikings (BIG6, 2016) — `!stats BIG6_WVI_2016`\nVienna Vikings (EFL, 2013) — `!stats EFL_WVI_2013`",
       "all_keys": [
         "AFL_AT_AVV_2027",
         "AFLE_VIK_2026",
@@ -23889,6 +23894,9 @@
         "ELF_VIK_2024",
         "ELF_VIK_2023",
         "ELF_VIK_2022",
+        "BIG6_WVI_2016",
+        "BIG6_WVI_2015",
+        "BIG6_WVI_2014",
         "EFL_WVI_2013",
         "EFL_WVI_2012",
         "EFL_WVI_2011",
@@ -24342,14 +24350,16 @@
       "choices": "Istanbul Rams (ELF, 2022) — `!stats ELF_IST_2022`"
     },
     "milano seamen": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "ELF_MIL_2024"
+        "ELF_MIL_2024",
+        "BIG6_MIL_2017"
       ],
-      "choices": "Milano Seamen (ELF, 2024) — `!stats ELF_MIL_2024`",
+      "choices": "Milano Seamen (ELF, 2024) — `!stats ELF_MIL_2024`\nMilano Seamen (BIG6, 2017) — `!stats BIG6_MIL_2017`",
       "all_keys": [
         "ELF_MIL_2024",
-        "ELF_MIL_2023"
+        "ELF_MIL_2023",
+        "BIG6_MIL_2017"
       ]
     },
     "seamen": {
@@ -72826,25 +72836,29 @@
       ]
     },
     "berlin rebels": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "GFL_BER_2027"
+        "GFL_BER_2027",
+        "BIG6_BRE_2017"
       ],
-      "choices": "Berlin Rebels (GFL, 2027) — `!stats GFL_BER_2027`",
+      "choices": "Berlin Rebels (GFL, 2027) — `!stats GFL_BER_2027`\nBerlin Rebels (BIG6, 2017) — `!stats BIG6_BRE_2017`",
       "all_keys": [
         "GFL_BER_2027",
-        "GFL_BER_2026"
+        "GFL_BER_2026",
+        "BIG6_BRE_2017"
       ]
     },
     "berlin_rebels": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "GFL_BER_2027"
+        "GFL_BER_2027",
+        "BIG6_BRE_2017"
       ],
-      "choices": "Berlin Rebels (GFL, 2027) — `!stats GFL_BER_2027`",
+      "choices": "Berlin Rebels (GFL, 2027) — `!stats GFL_BER_2027`\nBerlin Rebels (BIG6, 2017) — `!stats BIG6_BRE_2017`",
       "all_keys": [
         "GFL_BER_2027",
-        "GFL_BER_2026"
+        "GFL_BER_2026",
+        "BIG6_BRE_2017"
       ]
     },
     "gfl ber": {
@@ -72922,15 +72936,21 @@
       "choices": "Braunschweig Lions (GFL, 2027) — `!stats GFL_BSL_2027`"
     },
     "braunschweig lions": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "GFL_BSL_2027",
+        "BIG6_NYL_2018",
         "EFL_BRA_2009"
       ],
-      "choices": "Braunschweig Lions (GFL, 2027) — `!stats GFL_BSL_2027`\nBraunschweig Lions (EFL, 2009) — `!stats EFL_BRA_2009`",
+      "choices": "Braunschweig Lions (GFL, 2027) — `!stats GFL_BSL_2027`\nNew Yorker Lions (BIG6, 2018) — `!stats BIG6_NYL_2018`\nBraunschweig Lions (EFL, 2009) — `!stats EFL_BRA_2009`",
       "all_keys": [
         "GFL_BSL_2027",
         "GFL_BSL_2026",
+        "BIG6_NYL_2018",
+        "BIG6_NYL_2017",
+        "BIG6_NYL_2016",
+        "BIG6_NYL_2015",
+        "BIG6_NYL_2014",
         "EFL_BRA_2009",
         "EFL_BRA_2006",
         "EFL_BRA_2003",
@@ -72941,15 +72961,21 @@
       ]
     },
     "braunschweig_lions": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "GFL_BSL_2027",
+        "BIG6_NYL_2018",
         "EFL_BRA_2009"
       ],
-      "choices": "Braunschweig Lions (GFL, 2027) — `!stats GFL_BSL_2027`\nBraunschweig Lions (EFL, 2009) — `!stats EFL_BRA_2009`",
+      "choices": "Braunschweig Lions (GFL, 2027) — `!stats GFL_BSL_2027`\nNew Yorker Lions (BIG6, 2018) — `!stats BIG6_NYL_2018`\nBraunschweig Lions (EFL, 2009) — `!stats EFL_BRA_2009`",
       "all_keys": [
         "GFL_BSL_2027",
         "GFL_BSL_2026",
+        "BIG6_NYL_2018",
+        "BIG6_NYL_2017",
+        "BIG6_NYL_2016",
+        "BIG6_NYL_2015",
+        "BIG6_NYL_2014",
         "EFL_BRA_2009",
         "EFL_BRA_2006",
         "EFL_BRA_2003",
@@ -73048,25 +73074,29 @@
       "choices": "Dresden Monarchs (GFL, 2027) — `!stats GFL_DRM_2027`"
     },
     "dresden monarchs": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "GFL_DRM_2027"
+        "GFL_DRM_2027",
+        "BIG6_DRM_2014"
       ],
-      "choices": "Dresden Monarchs (GFL, 2027) — `!stats GFL_DRM_2027`",
+      "choices": "Dresden Monarchs (GFL, 2027) — `!stats GFL_DRM_2027`\nDresden Monarchs (BIG6, 2014) — `!stats BIG6_DRM_2014`",
       "all_keys": [
         "GFL_DRM_2027",
-        "GFL_DRM_2026"
+        "GFL_DRM_2026",
+        "BIG6_DRM_2014"
       ]
     },
     "dresden_monarchs": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "GFL_DRM_2027"
+        "GFL_DRM_2027",
+        "BIG6_DRM_2014"
       ],
-      "choices": "Dresden Monarchs (GFL, 2027) — `!stats GFL_DRM_2027`",
+      "choices": "Dresden Monarchs (GFL, 2027) — `!stats GFL_DRM_2027`\nDresden Monarchs (BIG6, 2014) — `!stats BIG6_DRM_2014`",
       "all_keys": [
         "GFL_DRM_2027",
-        "GFL_DRM_2026"
+        "GFL_DRM_2026",
+        "BIG6_DRM_2014"
       ]
     },
     "gfl drm": {
@@ -73923,29 +73953,35 @@
       ]
     },
     "schwäbisch hall unicorns": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "GFL_SHU_2027",
+        "BIG6_SHU_2016",
         "EFL_SHU_2013"
       ],
-      "choices": "Schwäbisch Hall Unicorns (GFL, 2027) — `!stats GFL_SHU_2027`\nSchwäbisch Hall Unicorns (EFL, 2013) — `!stats EFL_SHU_2013`",
+      "choices": "Schwäbisch Hall Unicorns (GFL, 2027) — `!stats GFL_SHU_2027`\nSchwäbisch Hall Unicorns (BIG6, 2016) — `!stats BIG6_SHU_2016`\nSchwäbisch Hall Unicorns (EFL, 2013) — `!stats EFL_SHU_2013`",
       "all_keys": [
         "GFL_SHU_2027",
         "GFL_SHU_2026",
+        "BIG6_SHU_2016",
+        "BIG6_SHU_2015",
         "EFL_SHU_2013",
         "EFL_SHU_2012"
       ]
     },
     "schwäbisch_hall_unicorns": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "GFL_SHU_2027",
+        "BIG6_SHU_2016",
         "EFL_SHU_2013"
       ],
-      "choices": "Schwäbisch Hall Unicorns (GFL, 2027) — `!stats GFL_SHU_2027`\nSchwäbisch Hall Unicorns (EFL, 2013) — `!stats EFL_SHU_2013`",
+      "choices": "Schwäbisch Hall Unicorns (GFL, 2027) — `!stats GFL_SHU_2027`\nSchwäbisch Hall Unicorns (BIG6, 2016) — `!stats BIG6_SHU_2016`\nSchwäbisch Hall Unicorns (EFL, 2013) — `!stats EFL_SHU_2013`",
       "all_keys": [
         "GFL_SHU_2027",
         "GFL_SHU_2026",
+        "BIG6_SHU_2016",
+        "BIG6_SHU_2015",
         "EFL_SHU_2013",
         "EFL_SHU_2012"
       ]
@@ -75007,20 +75043,40 @@
       "choices": "New Yorker Lions (GFL, 2025) — `!stats GFL_NYL_2025`"
     },
     "new yorker lions": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "GFL_NYL_2025",
+        "BIG6_NYL_2018",
         "EFL_BRA_1998"
       ],
-      "choices": "New Yorker Lions (GFL, 2025) — `!stats GFL_NYL_2025`\nBraunschweig Lions (EFL, 1998) — `!stats EFL_BRA_1998`"
+      "choices": "New Yorker Lions (GFL, 2025) — `!stats GFL_NYL_2025`\nNew Yorker Lions (BIG6, 2018) — `!stats BIG6_NYL_2018`\nBraunschweig Lions (EFL, 1998) — `!stats EFL_BRA_1998`",
+      "all_keys": [
+        "GFL_NYL_2025",
+        "BIG6_NYL_2018",
+        "BIG6_NYL_2017",
+        "BIG6_NYL_2016",
+        "BIG6_NYL_2015",
+        "BIG6_NYL_2014",
+        "EFL_BRA_1998"
+      ]
     },
     "new_yorker_lions": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "GFL_NYL_2025",
+        "BIG6_NYL_2018",
         "EFL_BRA_1998"
       ],
-      "choices": "New Yorker Lions (GFL, 2025) — `!stats GFL_NYL_2025`\nBraunschweig Lions (EFL, 1998) — `!stats EFL_BRA_1998`"
+      "choices": "New Yorker Lions (GFL, 2025) — `!stats GFL_NYL_2025`\nNew Yorker Lions (BIG6, 2018) — `!stats BIG6_NYL_2018`\nBraunschweig Lions (EFL, 1998) — `!stats EFL_BRA_1998`",
+      "all_keys": [
+        "GFL_NYL_2025",
+        "BIG6_NYL_2018",
+        "BIG6_NYL_2017",
+        "BIG6_NYL_2016",
+        "BIG6_NYL_2015",
+        "BIG6_NYL_2014",
+        "EFL_BRA_1998"
+      ]
     },
     "new yorker lions braunschweig": {
       "count": 1,
@@ -75283,17 +75339,21 @@
       "choices": "Berlin Adler (GFL2, 2027) — `!stats GFL2_BAD_2027`\nBerlin Adler (GFL, 2024) — `!stats GFL_BAD_2024`"
     },
     "berlin adler": {
-      "count": 4,
+      "count": 5,
       "keys": [
         "GFL2_BAD_2027",
         "GFL_BAD_2024",
+        "BIG6_BLA_2016",
         "EFL_BLA_2013",
         "EFL_BER_1996"
       ],
-      "choices": "Berlin Adler (GFL2, 2027) — `!stats GFL2_BAD_2027`\nBerlin Adler (GFL, 2024) — `!stats GFL_BAD_2024`\nBerlin Adler (EFL, 2013) — `!stats EFL_BLA_2013`\nBerlin Adler (EFL, 1996) — `!stats EFL_BER_1996`",
+      "choices": "Berlin Adler (GFL2, 2027) — `!stats GFL2_BAD_2027`\nBerlin Adler (GFL, 2024) — `!stats GFL_BAD_2024`\nBerlin Adler (BIG6, 2016) — `!stats BIG6_BLA_2016`\nBerlin Adler (EFL, 2013) — `!stats EFL_BLA_2013`\nBerlin Adler (EFL, 1996) — `!stats EFL_BER_1996`",
       "all_keys": [
         "GFL2_BAD_2027",
         "GFL_BAD_2024",
+        "BIG6_BLA_2016",
+        "BIG6_BLA_2015",
+        "BIG6_BLA_2014",
         "EFL_BLA_2013",
         "EFL_BLA_2012",
         "EFL_BLA_2011",
@@ -75307,17 +75367,21 @@
       ]
     },
     "berlin_adler": {
-      "count": 4,
+      "count": 5,
       "keys": [
         "GFL2_BAD_2027",
         "GFL_BAD_2024",
+        "BIG6_BLA_2016",
         "EFL_BLA_2013",
         "EFL_BER_1996"
       ],
-      "choices": "Berlin Adler (GFL2, 2027) — `!stats GFL2_BAD_2027`\nBerlin Adler (GFL, 2024) — `!stats GFL_BAD_2024`\nBerlin Adler (EFL, 2013) — `!stats EFL_BLA_2013`\nBerlin Adler (EFL, 1996) — `!stats EFL_BER_1996`",
+      "choices": "Berlin Adler (GFL2, 2027) — `!stats GFL2_BAD_2027`\nBerlin Adler (GFL, 2024) — `!stats GFL_BAD_2024`\nBerlin Adler (BIG6, 2016) — `!stats BIG6_BLA_2016`\nBerlin Adler (EFL, 2013) — `!stats EFL_BLA_2013`\nBerlin Adler (EFL, 1996) — `!stats EFL_BER_1996`",
       "all_keys": [
         "GFL2_BAD_2027",
         "GFL_BAD_2024",
+        "BIG6_BLA_2016",
+        "BIG6_BLA_2015",
+        "BIG6_BLA_2014",
         "EFL_BLA_2013",
         "EFL_BLA_2012",
         "EFL_BLA_2011",
@@ -75366,18 +75430,20 @@
       "choices": "Frankfurt Universe (GFL, 2018) — `!stats GFL_FUV_2018`"
     },
     "frankfurt universe 2018": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BIG6_FUV_2018",
         "GFL_FUV_2018"
       ],
-      "choices": "Frankfurt Universe (GFL, 2018) — `!stats GFL_FUV_2018`"
+      "choices": "Frankfurt Universe (BIG6, 2018) — `!stats BIG6_FUV_2018`\nFrankfurt Universe (GFL, 2018) — `!stats GFL_FUV_2018`"
     },
     "frankfurt_universe_2018": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BIG6_FUV_2018",
         "GFL_FUV_2018"
       ],
-      "choices": "Frankfurt Universe (GFL, 2018) — `!stats GFL_FUV_2018`"
+      "choices": "Frankfurt Universe (BIG6, 2018) — `!stats BIG6_FUV_2018`\nFrankfurt Universe (GFL, 2018) — `!stats GFL_FUV_2018`"
     },
     "gfl frankfurt universe 2018": {
       "count": 1,
@@ -75401,18 +75467,30 @@
       "choices": "Frankfurt Universe (GFL, 2018) — `!stats GFL_FUV_2018`"
     },
     "frankfurt universe": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BIG6_FUV_2018",
         "GFL_FUV_2018"
       ],
-      "choices": "Frankfurt Universe (GFL, 2018) — `!stats GFL_FUV_2018`"
+      "choices": "Frankfurt Universe (BIG6, 2018) — `!stats BIG6_FUV_2018`\nFrankfurt Universe (GFL, 2018) — `!stats GFL_FUV_2018`",
+      "all_keys": [
+        "BIG6_FUV_2018",
+        "GFL_FUV_2018",
+        "BIG6_FUV_2017"
+      ]
     },
     "frankfurt_universe": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BIG6_FUV_2018",
         "GFL_FUV_2018"
       ],
-      "choices": "Frankfurt Universe (GFL, 2018) — `!stats GFL_FUV_2018`"
+      "choices": "Frankfurt Universe (BIG6, 2018) — `!stats BIG6_FUV_2018`\nFrankfurt Universe (GFL, 2018) — `!stats GFL_FUV_2018`",
+      "all_keys": [
+        "BIG6_FUV_2018",
+        "GFL_FUV_2018",
+        "BIG6_FUV_2017"
+      ]
     },
     "gfl fuv": {
       "count": 1,
@@ -78424,12 +78502,20 @@
       "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT_D1, 2027) — `!stats AFL_AT_D1_SRT_2027`\nSwarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
     },
     "swarco raiders tirol": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "AFL_AT_D1_SRT_2027",
-        "AFL_AT_SRT_2026"
+        "AFL_AT_SRT_2026",
+        "BIG6_TYR_2016"
       ],
-      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT_D1, 2027) — `!stats AFL_AT_D1_SRT_2027`\nSwarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`"
+      "choices": "Swarco Raiders Tirol (Domestic) (AFL_AT_D1, 2027) — `!stats AFL_AT_D1_SRT_2027`\nSwarco Raiders Tirol (Domestic) (AFL_AT, 2026) — `!stats AFL_AT_SRT_2026`\nRaiders Tirol (BIG6, 2016) — `!stats BIG6_TYR_2016`",
+      "all_keys": [
+        "AFL_AT_D1_SRT_2027",
+        "AFL_AT_SRT_2026",
+        "BIG6_TYR_2016",
+        "BIG6_TYR_2015",
+        "BIG6_TYR_2014"
+      ]
     },
     "raiders tirol domestic": {
       "count": 2,
@@ -221803,18 +221889,22 @@
       "choices": "Stuttgart Surge (ELF, 2025) — `!stats ELF_STU_2025`"
     },
     "raiders_tirol": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "EFA_RAI_2026",
-        "ELF_RAI_2025"
+        "ELF_RAI_2025",
+        "BIG6_TYR_2016"
       ],
-      "choices": "Raiders Tirol (EFA, 2026) — `!stats EFA_RAI_2026`\nRaiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`",
+      "choices": "Raiders Tirol (EFA, 2026) — `!stats EFA_RAI_2026`\nRaiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`\nRaiders Tirol (BIG6, 2016) — `!stats BIG6_TYR_2016`",
       "all_keys": [
         "EFA_RAI_2026",
         "ELF_RAI_2025",
         "ELF_RAI_2024",
         "ELF_RAI_2023",
-        "ELF_RAI_2022"
+        "ELF_RAI_2022",
+        "BIG6_TYR_2016",
+        "BIG6_TYR_2015",
+        "BIG6_TYR_2014"
       ]
     },
     "raiders_tirol_2025": {
@@ -221825,19 +221915,23 @@
       "choices": "Raiders Tirol (ELF, 2025) — `!stats ELF_RAI_2025`"
     },
     "vienna_vikings": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "AFLE_VIK_2026",
         "ELF_VIK_2025",
+        "BIG6_WVI_2016",
         "EFL_WVI_2013"
       ],
-      "choices": "Vienna Vikings (AFLE, 2026) — `!stats AFLE_VIK_2026`\nVienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`\nVienna Vikings (EFL, 2013) — `!stats EFL_WVI_2013`",
+      "choices": "Vienna Vikings (AFLE, 2026) — `!stats AFLE_VIK_2026`\nVienna Vikings (ELF, 2025) — `!stats ELF_VIK_2025`\nVienna Vikings (BIG6, 2016) — `!stats BIG6_WVI_2016`\nVienna Vikings (EFL, 2013) — `!stats EFL_WVI_2013`",
       "all_keys": [
         "AFLE_VIK_2026",
         "ELF_VIK_2025",
         "ELF_VIK_2024",
         "ELF_VIK_2023",
         "ELF_VIK_2022",
+        "BIG6_WVI_2016",
+        "BIG6_WVI_2015",
+        "BIG6_WVI_2014",
         "EFL_WVI_2013",
         "EFL_WVI_2012",
         "EFL_WVI_2011",
@@ -221949,14 +222043,16 @@
       "choices": "Istanbul Rams (ELF, 2022) — `!stats ELF_IST_2022`"
     },
     "milano_seamen": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "ELF_MIL_2024"
+        "ELF_MIL_2024",
+        "BIG6_MIL_2017"
       ],
-      "choices": "Milano Seamen (ELF, 2024) — `!stats ELF_MIL_2024`",
+      "choices": "Milano Seamen (ELF, 2024) — `!stats ELF_MIL_2024`\nMilano Seamen (BIG6, 2017) — `!stats BIG6_MIL_2017`",
       "all_keys": [
         "ELF_MIL_2024",
-        "ELF_MIL_2023"
+        "ELF_MIL_2023",
+        "BIG6_MIL_2017"
       ]
     },
     "milano_seamen_2024": {
@@ -288678,21 +288774,24 @@
       "choices": "Luxembourg (INT, 1999) — `!stats INT_LUX_1999`"
     },
     "amsterdam crusaders": {
-      "count": 5,
+      "count": 6,
       "keys": [
         "NED1_AMC_2026",
+        "BIG6_AMC_2018",
         "EFL_AMC_1996",
         "AFLE_AMC_1995",
         "FLE_AMC_1994",
         "VB_AMC_1985"
       ],
-      "choices": "Amsterdam Crusaders (NED1, 2026) — `!stats NED1_AMC_2026`\nAmsterdam Crusaders (EFL, 1996) — `!stats EFL_AMC_1996`\nAmsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`\nAmsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`\nAmsterdam Crusaders (VB, 1985) — `!stats VB_AMC_1985`",
+      "choices": "Amsterdam Crusaders (NED1, 2026) — `!stats NED1_AMC_2026`\nAmsterdam Crusaders (BIG6, 2018) — `!stats BIG6_AMC_2018`\nAmsterdam Crusaders (EFL, 1996) — `!stats EFL_AMC_1996`\nAmsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`\nAmsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`\nAmsterdam Crusaders (VB, 1985) — `!stats VB_AMC_1985`",
       "all_keys": [
         "NED1_AMC_2026",
         "NED1_AMC_2025",
         "NED1_AMC_2022",
         "NED1_AMC_2020",
         "NED1_AMC_2019",
+        "BIG6_AMC_2018",
+        "BIG6_AMC_2017",
         "NED1_AMC_2017",
         "NED1_AMC_2016",
         "NED1_AMC_2015",
@@ -288734,21 +288833,24 @@
       ]
     },
     "amsterdam_crusaders": {
-      "count": 5,
+      "count": 6,
       "keys": [
         "NED1_AMC_2026",
+        "BIG6_AMC_2018",
         "EFL_AMC_1996",
         "AFLE_AMC_1995",
         "FLE_AMC_1994",
         "VB_AMC_1985"
       ],
-      "choices": "Amsterdam Crusaders (NED1, 2026) — `!stats NED1_AMC_2026`\nAmsterdam Crusaders (EFL, 1996) — `!stats EFL_AMC_1996`\nAmsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`\nAmsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`\nAmsterdam Crusaders (VB, 1985) — `!stats VB_AMC_1985`",
+      "choices": "Amsterdam Crusaders (NED1, 2026) — `!stats NED1_AMC_2026`\nAmsterdam Crusaders (BIG6, 2018) — `!stats BIG6_AMC_2018`\nAmsterdam Crusaders (EFL, 1996) — `!stats EFL_AMC_1996`\nAmsterdam Crusaders (AFLE, 1995) — `!stats AFLE_AMC_1995`\nAmsterdam Crusaders (FLE, 1994) — `!stats FLE_AMC_1994`\nAmsterdam Crusaders (VB, 1985) — `!stats VB_AMC_1985`",
       "all_keys": [
         "NED1_AMC_2026",
         "NED1_AMC_2025",
         "NED1_AMC_2022",
         "NED1_AMC_2020",
         "NED1_AMC_2019",
+        "BIG6_AMC_2018",
+        "BIG6_AMC_2017",
         "NED1_AMC_2017",
         "NED1_AMC_2016",
         "NED1_AMC_2015",
@@ -291794,18 +291896,20 @@
       "choices": "Groningen Giants (NED1, 2016) — `!stats NED1_GRO_2016`"
     },
     "amsterdam crusaders 2017": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BIG6_AMC_2017",
         "NED1_AMC_2017"
       ],
-      "choices": "Amsterdam Crusaders (NED1, 2017) — `!stats NED1_AMC_2017`"
+      "choices": "Amsterdam Crusaders (BIG6, 2017) — `!stats BIG6_AMC_2017`\nAmsterdam Crusaders (NED1, 2017) — `!stats NED1_AMC_2017`"
     },
     "amsterdam_crusaders_2017": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BIG6_AMC_2017",
         "NED1_AMC_2017"
       ],
-      "choices": "Amsterdam Crusaders (NED1, 2017) — `!stats NED1_AMC_2017`"
+      "choices": "Amsterdam Crusaders (BIG6, 2017) — `!stats BIG6_AMC_2017`\nAmsterdam Crusaders (NED1, 2017) — `!stats NED1_AMC_2017`"
     },
     "ned1_amc_2017": {
       "count": 1,
@@ -300633,12 +300737,14 @@
       "choices": "Legnano Frogs (EFL, 1991) — `!stats EFL_FRO_1991`"
     },
     "aix-en-provence_argonautes": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BIG6_AIX_2016",
         "EFL_AIX_2003"
       ],
-      "choices": "Aix-en-Provence Argonautes (EFL, 2003) — `!stats EFL_AIX_2003`",
+      "choices": "Aix-en-Provence Argonautes (BIG6, 2016) — `!stats BIG6_AIX_2016`\nAix-en-Provence Argonautes (EFL, 2003) — `!stats EFL_AIX_2003`",
       "all_keys": [
+        "BIG6_AIX_2016",
         "EFL_AIX_2003",
         "EFL_AIX_2002",
         "EFL_AIX_2001",
@@ -300651,12 +300757,14 @@
       ]
     },
     "aix-en-provence argonautes": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BIG6_AIX_2016",
         "EFL_AIX_2003"
       ],
-      "choices": "Aix-en-Provence Argonautes (EFL, 2003) — `!stats EFL_AIX_2003`",
+      "choices": "Aix-en-Provence Argonautes (BIG6, 2016) — `!stats BIG6_AIX_2016`\nAix-en-Provence Argonautes (EFL, 2003) — `!stats EFL_AIX_2003`",
       "all_keys": [
+        "BIG6_AIX_2016",
         "EFL_AIX_2003",
         "EFL_AIX_2002",
         "EFL_AIX_2001",
@@ -304516,12 +304624,15 @@
       "choices": "Braunschweig Lions (EFL, 1998) — `!stats EFL_BRA_1998`"
     },
     "la_courneuve_flash": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BIG6_LCF_2018",
         "EFL_LCF_2012"
       ],
-      "choices": "La Courneuve Flash (EFL, 2012) — `!stats EFL_LCF_2012`",
+      "choices": "La Courneuve Flash (BIG6, 2018) — `!stats BIG6_LCF_2018`\nLa Courneuve Flash (EFL, 2012) — `!stats EFL_LCF_2012`",
       "all_keys": [
+        "BIG6_LCF_2018",
+        "BIG6_LCF_2015",
         "EFL_LCF_2012",
         "EFL_LCF_2010",
         "EFL_LCF_2009",
@@ -304536,12 +304647,15 @@
       ]
     },
     "la courneuve flash": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BIG6_LCF_2018",
         "EFL_LCF_2012"
       ],
-      "choices": "La Courneuve Flash (EFL, 2012) — `!stats EFL_LCF_2012`",
+      "choices": "La Courneuve Flash (BIG6, 2018) — `!stats BIG6_LCF_2018`\nLa Courneuve Flash (EFL, 2012) — `!stats EFL_LCF_2012`",
       "all_keys": [
+        "BIG6_LCF_2018",
+        "BIG6_LCF_2015",
         "EFL_LCF_2012",
         "EFL_LCF_2010",
         "EFL_LCF_2009",
@@ -305385,12 +305499,14 @@
       "choices": "Graz Giants (EFL, 1999) — `!stats EFL_GRA_1999`"
     },
     "badalona drags": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BIG6_BAD_2017",
         "EFL_BAD_2012"
       ],
-      "choices": "Badalona Drags (EFL, 2012) — `!stats EFL_BAD_2012`",
+      "choices": "Badalona Dracs (BIG6, 2017) — `!stats BIG6_BAD_2017`\nBadalona Drags (EFL, 2012) — `!stats EFL_BAD_2012`",
       "all_keys": [
+        "BIG6_BAD_2017",
         "EFL_BAD_2012",
         "EFL_BAD_2011",
         "EFL_BAD_2010",
@@ -305403,12 +305519,14 @@
       ]
     },
     "badalona_drags": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BIG6_BAD_2017",
         "EFL_BAD_2012"
       ],
-      "choices": "Badalona Drags (EFL, 2012) — `!stats EFL_BAD_2012`",
+      "choices": "Badalona Dracs (BIG6, 2017) — `!stats BIG6_BAD_2017`\nBadalona Drags (EFL, 2012) — `!stats EFL_BAD_2012`",
       "all_keys": [
+        "BIG6_BAD_2017",
         "EFL_BAD_2012",
         "EFL_BAD_2011",
         "EFL_BAD_2010",
@@ -306490,12 +306608,16 @@
       "choices": "Stockholm Mean Machines (EFL, 2001) — `!stats EFL_SMM_2001`"
     },
     "tyrolean raiders": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BIG6_TYR_2016",
         "EFL_TYR_2013"
       ],
-      "choices": "Tyrolean Raiders (EFL, 2013) — `!stats EFL_TYR_2013`",
+      "choices": "Raiders Tirol (BIG6, 2016) — `!stats BIG6_TYR_2016`\nTyrolean Raiders (EFL, 2013) — `!stats EFL_TYR_2013`",
       "all_keys": [
+        "BIG6_TYR_2016",
+        "BIG6_TYR_2015",
+        "BIG6_TYR_2014",
         "EFL_TYR_2013",
         "EFL_TYR_2012",
         "EFL_TYR_2011",
@@ -306510,12 +306632,16 @@
       ]
     },
     "tyrolean_raiders": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BIG6_TYR_2016",
         "EFL_TYR_2013"
       ],
-      "choices": "Tyrolean Raiders (EFL, 2013) — `!stats EFL_TYR_2013`",
+      "choices": "Raiders Tirol (BIG6, 2016) — `!stats BIG6_TYR_2016`\nTyrolean Raiders (EFL, 2013) — `!stats EFL_TYR_2013`",
       "all_keys": [
+        "BIG6_TYR_2016",
+        "BIG6_TYR_2015",
+        "BIG6_TYR_2014",
         "EFL_TYR_2013",
         "EFL_TYR_2012",
         "EFL_TYR_2011",
@@ -311771,24 +311897,28 @@
       "choices": "Graz Giants (EFL, 2011) — `!stats EFL_GRA_2011`"
     },
     "calanda broncos": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BIG6_CAL_2014",
         "EFL_CAL_2013"
       ],
-      "choices": "Calanda Broncos (EFL, 2013) — `!stats EFL_CAL_2013`",
+      "choices": "Calanda Broncos (BIG6, 2014) — `!stats BIG6_CAL_2014`\nCalanda Broncos (EFL, 2013) — `!stats EFL_CAL_2013`",
       "all_keys": [
+        "BIG6_CAL_2014",
         "EFL_CAL_2013",
         "EFL_CAL_2012",
         "EFL_CAL_2011"
       ]
     },
     "calanda_broncos": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BIG6_CAL_2014",
         "EFL_CAL_2013"
       ],
-      "choices": "Calanda Broncos (EFL, 2013) — `!stats EFL_CAL_2013`",
+      "choices": "Calanda Broncos (BIG6, 2014) — `!stats BIG6_CAL_2014`\nCalanda Broncos (EFL, 2013) — `!stats EFL_CAL_2013`",
       "all_keys": [
+        "BIG6_CAL_2014",
         "EFL_CAL_2013",
         "EFL_CAL_2012",
         "EFL_CAL_2011"
@@ -313806,6 +313936,1190 @@
         "GFLIAC_DUB_2018"
       ],
       "choices": "Dublin Rebels (GFLIAC, 2018) — `!stats GFLIAC_DUB_2018`"
+    },
+    "berlin_adler_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_BLA_2014"
+      ],
+      "choices": "Berlin Adler (BIG6, 2014) — `!stats BIG6_BLA_2014`"
+    },
+    "berlin adler 2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_BLA_2014"
+      ],
+      "choices": "Berlin Adler (BIG6, 2014) — `!stats BIG6_BLA_2014`"
+    },
+    "big6_bla": {
+      "count": 1,
+      "keys": [
+        "BIG6_BLA_2016"
+      ],
+      "choices": "Berlin Adler (BIG6, 2016) — `!stats BIG6_BLA_2016`",
+      "all_keys": [
+        "BIG6_BLA_2016",
+        "BIG6_BLA_2015",
+        "BIG6_BLA_2014"
+      ]
+    },
+    "big6_bla_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_BLA_2014"
+      ],
+      "choices": "Berlin Adler (BIG6, 2014) — `!stats BIG6_BLA_2014`"
+    },
+    "big6_berlin_adler_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_BLA_2014"
+      ],
+      "choices": "Berlin Adler (BIG6, 2014) — `!stats BIG6_BLA_2014`"
+    },
+    "big6 berlin adler 2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_BLA_2014"
+      ],
+      "choices": "Berlin Adler (BIG6, 2014) — `!stats BIG6_BLA_2014`"
+    },
+    "new_yorker_lions_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2014"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2014) — `!stats BIG6_NYL_2014`"
+    },
+    "new yorker lions 2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2014"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2014) — `!stats BIG6_NYL_2014`"
+    },
+    "big6_nyl": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2018"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2018) — `!stats BIG6_NYL_2018`",
+      "all_keys": [
+        "BIG6_NYL_2018",
+        "BIG6_NYL_2017",
+        "BIG6_NYL_2016",
+        "BIG6_NYL_2015",
+        "BIG6_NYL_2014"
+      ]
+    },
+    "big6_nyl_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2014"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2014) — `!stats BIG6_NYL_2014`"
+    },
+    "big6_new_yorker_lions_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2014"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2014) — `!stats BIG6_NYL_2014`"
+    },
+    "big6 new yorker lions 2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2014"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2014) — `!stats BIG6_NYL_2014`"
+    },
+    "braunschweig_lions_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2014"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2014) — `!stats BIG6_NYL_2014`"
+    },
+    "braunschweig lions 2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2014"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2014) — `!stats BIG6_NYL_2014`"
+    },
+    "raiders tirol 2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2014"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2014) — `!stats BIG6_TYR_2014`"
+    },
+    "raiders_tirol_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2014"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2014) — `!stats BIG6_TYR_2014`"
+    },
+    "big6_tyr": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2016"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2016) — `!stats BIG6_TYR_2016`",
+      "all_keys": [
+        "BIG6_TYR_2016",
+        "BIG6_TYR_2015",
+        "BIG6_TYR_2014"
+      ]
+    },
+    "big6_tyr_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2014"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2014) — `!stats BIG6_TYR_2014`"
+    },
+    "big6_raiders_tirol_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2014"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2014) — `!stats BIG6_TYR_2014`"
+    },
+    "big6 raiders tirol 2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2014"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2014) — `!stats BIG6_TYR_2014`"
+    },
+    "swarco_raiders_tirol": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2016"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2016) — `!stats BIG6_TYR_2016`",
+      "all_keys": [
+        "BIG6_TYR_2016",
+        "BIG6_TYR_2015",
+        "BIG6_TYR_2014"
+      ]
+    },
+    "dresden monarchs 2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_DRM_2014"
+      ],
+      "choices": "Dresden Monarchs (BIG6, 2014) — `!stats BIG6_DRM_2014`"
+    },
+    "dresden_monarchs_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_DRM_2014"
+      ],
+      "choices": "Dresden Monarchs (BIG6, 2014) — `!stats BIG6_DRM_2014`"
+    },
+    "big6_drm": {
+      "count": 1,
+      "keys": [
+        "BIG6_DRM_2014"
+      ],
+      "choices": "Dresden Monarchs (BIG6, 2014) — `!stats BIG6_DRM_2014`"
+    },
+    "big6_drm_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_DRM_2014"
+      ],
+      "choices": "Dresden Monarchs (BIG6, 2014) — `!stats BIG6_DRM_2014`"
+    },
+    "big6 dresden monarchs 2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_DRM_2014"
+      ],
+      "choices": "Dresden Monarchs (BIG6, 2014) — `!stats BIG6_DRM_2014`"
+    },
+    "big6_dresden_monarchs_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_DRM_2014"
+      ],
+      "choices": "Dresden Monarchs (BIG6, 2014) — `!stats BIG6_DRM_2014`"
+    },
+    "vienna vikings 2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_WVI_2014"
+      ],
+      "choices": "Vienna Vikings (BIG6, 2014) — `!stats BIG6_WVI_2014`"
+    },
+    "vienna_vikings_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_WVI_2014"
+      ],
+      "choices": "Vienna Vikings (BIG6, 2014) — `!stats BIG6_WVI_2014`"
+    },
+    "big6_wvi": {
+      "count": 1,
+      "keys": [
+        "BIG6_WVI_2016"
+      ],
+      "choices": "Vienna Vikings (BIG6, 2016) — `!stats BIG6_WVI_2016`",
+      "all_keys": [
+        "BIG6_WVI_2016",
+        "BIG6_WVI_2015",
+        "BIG6_WVI_2014"
+      ]
+    },
+    "big6_wvi_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_WVI_2014"
+      ],
+      "choices": "Vienna Vikings (BIG6, 2014) — `!stats BIG6_WVI_2014`"
+    },
+    "big6_vienna_vikings_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_WVI_2014"
+      ],
+      "choices": "Vienna Vikings (BIG6, 2014) — `!stats BIG6_WVI_2014`"
+    },
+    "big6 vienna vikings 2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_WVI_2014"
+      ],
+      "choices": "Vienna Vikings (BIG6, 2014) — `!stats BIG6_WVI_2014`"
+    },
+    "calanda broncos 2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_CAL_2014"
+      ],
+      "choices": "Calanda Broncos (BIG6, 2014) — `!stats BIG6_CAL_2014`"
+    },
+    "calanda_broncos_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_CAL_2014"
+      ],
+      "choices": "Calanda Broncos (BIG6, 2014) — `!stats BIG6_CAL_2014`"
+    },
+    "big6_cal": {
+      "count": 1,
+      "keys": [
+        "BIG6_CAL_2014"
+      ],
+      "choices": "Calanda Broncos (BIG6, 2014) — `!stats BIG6_CAL_2014`"
+    },
+    "big6_cal_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_CAL_2014"
+      ],
+      "choices": "Calanda Broncos (BIG6, 2014) — `!stats BIG6_CAL_2014`"
+    },
+    "big6_calanda_broncos_2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_CAL_2014"
+      ],
+      "choices": "Calanda Broncos (BIG6, 2014) — `!stats BIG6_CAL_2014`"
+    },
+    "big6 calanda broncos 2014": {
+      "count": 1,
+      "keys": [
+        "BIG6_CAL_2014"
+      ],
+      "choices": "Calanda Broncos (BIG6, 2014) — `!stats BIG6_CAL_2014`"
+    },
+    "new_yorker_lions_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2015"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2015) — `!stats BIG6_NYL_2015`"
+    },
+    "new yorker lions 2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2015"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2015) — `!stats BIG6_NYL_2015`"
+    },
+    "big6_nyl_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2015"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2015) — `!stats BIG6_NYL_2015`"
+    },
+    "big6 new yorker lions 2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2015"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2015) — `!stats BIG6_NYL_2015`"
+    },
+    "big6_new_yorker_lions_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2015"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2015) — `!stats BIG6_NYL_2015`"
+    },
+    "braunschweig_lions_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2015"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2015) — `!stats BIG6_NYL_2015`"
+    },
+    "braunschweig lions 2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2015"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2015) — `!stats BIG6_NYL_2015`"
+    },
+    "schwäbisch_hall_unicorns_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_SHU_2015"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (BIG6, 2015) — `!stats BIG6_SHU_2015`"
+    },
+    "schwäbisch hall unicorns 2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_SHU_2015"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (BIG6, 2015) — `!stats BIG6_SHU_2015`"
+    },
+    "big6_shu": {
+      "count": 1,
+      "keys": [
+        "BIG6_SHU_2016"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (BIG6, 2016) — `!stats BIG6_SHU_2016`",
+      "all_keys": [
+        "BIG6_SHU_2016",
+        "BIG6_SHU_2015"
+      ]
+    },
+    "big6_shu_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_SHU_2015"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (BIG6, 2015) — `!stats BIG6_SHU_2015`"
+    },
+    "big6 schwäbisch hall unicorns 2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_SHU_2015"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (BIG6, 2015) — `!stats BIG6_SHU_2015`"
+    },
+    "big6_schwäbisch_hall_unicorns_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_SHU_2015"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (BIG6, 2015) — `!stats BIG6_SHU_2015`"
+    },
+    "raiders_tirol_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2015"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2015) — `!stats BIG6_TYR_2015`"
+    },
+    "raiders tirol 2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2015"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2015) — `!stats BIG6_TYR_2015`"
+    },
+    "big6_tyr_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2015"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2015) — `!stats BIG6_TYR_2015`"
+    },
+    "big6 raiders tirol 2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2015"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2015) — `!stats BIG6_TYR_2015`"
+    },
+    "big6_raiders_tirol_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2015"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2015) — `!stats BIG6_TYR_2015`"
+    },
+    "vienna vikings 2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_WVI_2015"
+      ],
+      "choices": "Vienna Vikings (BIG6, 2015) — `!stats BIG6_WVI_2015`"
+    },
+    "vienna_vikings_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_WVI_2015"
+      ],
+      "choices": "Vienna Vikings (BIG6, 2015) — `!stats BIG6_WVI_2015`"
+    },
+    "big6_wvi_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_WVI_2015"
+      ],
+      "choices": "Vienna Vikings (BIG6, 2015) — `!stats BIG6_WVI_2015`"
+    },
+    "big6_vienna_vikings_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_WVI_2015"
+      ],
+      "choices": "Vienna Vikings (BIG6, 2015) — `!stats BIG6_WVI_2015`"
+    },
+    "big6 vienna vikings 2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_WVI_2015"
+      ],
+      "choices": "Vienna Vikings (BIG6, 2015) — `!stats BIG6_WVI_2015`"
+    },
+    "la_courneuve_flash_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_LCF_2015"
+      ],
+      "choices": "La Courneuve Flash (BIG6, 2015) — `!stats BIG6_LCF_2015`"
+    },
+    "la courneuve flash 2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_LCF_2015"
+      ],
+      "choices": "La Courneuve Flash (BIG6, 2015) — `!stats BIG6_LCF_2015`"
+    },
+    "big6_lcf": {
+      "count": 1,
+      "keys": [
+        "BIG6_LCF_2018"
+      ],
+      "choices": "La Courneuve Flash (BIG6, 2018) — `!stats BIG6_LCF_2018`",
+      "all_keys": [
+        "BIG6_LCF_2018",
+        "BIG6_LCF_2015"
+      ]
+    },
+    "big6_lcf_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_LCF_2015"
+      ],
+      "choices": "La Courneuve Flash (BIG6, 2015) — `!stats BIG6_LCF_2015`"
+    },
+    "big6_la_courneuve_flash_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_LCF_2015"
+      ],
+      "choices": "La Courneuve Flash (BIG6, 2015) — `!stats BIG6_LCF_2015`"
+    },
+    "big6 la courneuve flash 2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_LCF_2015"
+      ],
+      "choices": "La Courneuve Flash (BIG6, 2015) — `!stats BIG6_LCF_2015`"
+    },
+    "berlin_adler_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_BLA_2015"
+      ],
+      "choices": "Berlin Adler (BIG6, 2015) — `!stats BIG6_BLA_2015`"
+    },
+    "berlin adler 2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_BLA_2015"
+      ],
+      "choices": "Berlin Adler (BIG6, 2015) — `!stats BIG6_BLA_2015`"
+    },
+    "big6_bla_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_BLA_2015"
+      ],
+      "choices": "Berlin Adler (BIG6, 2015) — `!stats BIG6_BLA_2015`"
+    },
+    "big6 berlin adler 2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_BLA_2015"
+      ],
+      "choices": "Berlin Adler (BIG6, 2015) — `!stats BIG6_BLA_2015`"
+    },
+    "big6_berlin_adler_2015": {
+      "count": 1,
+      "keys": [
+        "BIG6_BLA_2015"
+      ],
+      "choices": "Berlin Adler (BIG6, 2015) — `!stats BIG6_BLA_2015`"
+    },
+    "new yorker lions 2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2016"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2016) — `!stats BIG6_NYL_2016`"
+    },
+    "new_yorker_lions_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2016"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2016) — `!stats BIG6_NYL_2016`"
+    },
+    "big6_nyl_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2016"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2016) — `!stats BIG6_NYL_2016`"
+    },
+    "big6 new yorker lions 2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2016"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2016) — `!stats BIG6_NYL_2016`"
+    },
+    "big6_new_yorker_lions_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2016"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2016) — `!stats BIG6_NYL_2016`"
+    },
+    "braunschweig_lions_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2016"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2016) — `!stats BIG6_NYL_2016`"
+    },
+    "braunschweig lions 2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2016"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2016) — `!stats BIG6_NYL_2016`"
+    },
+    "raiders_tirol_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2016"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2016) — `!stats BIG6_TYR_2016`"
+    },
+    "raiders tirol 2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2016"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2016) — `!stats BIG6_TYR_2016`"
+    },
+    "big6_tyr_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2016"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2016) — `!stats BIG6_TYR_2016`"
+    },
+    "big6 raiders tirol 2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2016"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2016) — `!stats BIG6_TYR_2016`"
+    },
+    "big6_raiders_tirol_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_TYR_2016"
+      ],
+      "choices": "Raiders Tirol (BIG6, 2016) — `!stats BIG6_TYR_2016`"
+    },
+    "vienna_vikings_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_WVI_2016"
+      ],
+      "choices": "Vienna Vikings (BIG6, 2016) — `!stats BIG6_WVI_2016`"
+    },
+    "vienna vikings 2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_WVI_2016"
+      ],
+      "choices": "Vienna Vikings (BIG6, 2016) — `!stats BIG6_WVI_2016`"
+    },
+    "big6_wvi_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_WVI_2016"
+      ],
+      "choices": "Vienna Vikings (BIG6, 2016) — `!stats BIG6_WVI_2016`"
+    },
+    "big6_vienna_vikings_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_WVI_2016"
+      ],
+      "choices": "Vienna Vikings (BIG6, 2016) — `!stats BIG6_WVI_2016`"
+    },
+    "big6 vienna vikings 2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_WVI_2016"
+      ],
+      "choices": "Vienna Vikings (BIG6, 2016) — `!stats BIG6_WVI_2016`"
+    },
+    "schwäbisch hall unicorns 2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_SHU_2016"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (BIG6, 2016) — `!stats BIG6_SHU_2016`"
+    },
+    "schwäbisch_hall_unicorns_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_SHU_2016"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (BIG6, 2016) — `!stats BIG6_SHU_2016`"
+    },
+    "big6_shu_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_SHU_2016"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (BIG6, 2016) — `!stats BIG6_SHU_2016`"
+    },
+    "big6_schwäbisch_hall_unicorns_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_SHU_2016"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (BIG6, 2016) — `!stats BIG6_SHU_2016`"
+    },
+    "big6 schwäbisch hall unicorns 2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_SHU_2016"
+      ],
+      "choices": "Schwäbisch Hall Unicorns (BIG6, 2016) — `!stats BIG6_SHU_2016`"
+    },
+    "berlin adler 2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_BLA_2016"
+      ],
+      "choices": "Berlin Adler (BIG6, 2016) — `!stats BIG6_BLA_2016`"
+    },
+    "berlin_adler_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_BLA_2016"
+      ],
+      "choices": "Berlin Adler (BIG6, 2016) — `!stats BIG6_BLA_2016`"
+    },
+    "big6_bla_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_BLA_2016"
+      ],
+      "choices": "Berlin Adler (BIG6, 2016) — `!stats BIG6_BLA_2016`"
+    },
+    "big6_berlin_adler_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_BLA_2016"
+      ],
+      "choices": "Berlin Adler (BIG6, 2016) — `!stats BIG6_BLA_2016`"
+    },
+    "big6 berlin adler 2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_BLA_2016"
+      ],
+      "choices": "Berlin Adler (BIG6, 2016) — `!stats BIG6_BLA_2016`"
+    },
+    "aix-en-provence_argonautes_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_AIX_2016"
+      ],
+      "choices": "Aix-en-Provence Argonautes (BIG6, 2016) — `!stats BIG6_AIX_2016`"
+    },
+    "aix-en-provence argonautes 2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_AIX_2016"
+      ],
+      "choices": "Aix-en-Provence Argonautes (BIG6, 2016) — `!stats BIG6_AIX_2016`"
+    },
+    "big6_aix": {
+      "count": 1,
+      "keys": [
+        "BIG6_AIX_2016"
+      ],
+      "choices": "Aix-en-Provence Argonautes (BIG6, 2016) — `!stats BIG6_AIX_2016`"
+    },
+    "big6_aix_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_AIX_2016"
+      ],
+      "choices": "Aix-en-Provence Argonautes (BIG6, 2016) — `!stats BIG6_AIX_2016`"
+    },
+    "big6 aix-en-provence argonautes 2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_AIX_2016"
+      ],
+      "choices": "Aix-en-Provence Argonautes (BIG6, 2016) — `!stats BIG6_AIX_2016`"
+    },
+    "big6_aix-en-provence_argonautes_2016": {
+      "count": 1,
+      "keys": [
+        "BIG6_AIX_2016"
+      ],
+      "choices": "Aix-en-Provence Argonautes (BIG6, 2016) — `!stats BIG6_AIX_2016`"
+    },
+    "new_yorker_lions_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2017"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2017) — `!stats BIG6_NYL_2017`"
+    },
+    "new yorker lions 2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2017"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2017) — `!stats BIG6_NYL_2017`"
+    },
+    "big6_nyl_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2017"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2017) — `!stats BIG6_NYL_2017`"
+    },
+    "big6_new_yorker_lions_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2017"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2017) — `!stats BIG6_NYL_2017`"
+    },
+    "big6 new yorker lions 2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2017"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2017) — `!stats BIG6_NYL_2017`"
+    },
+    "braunschweig_lions_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2017"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2017) — `!stats BIG6_NYL_2017`"
+    },
+    "braunschweig lions 2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2017"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2017) — `!stats BIG6_NYL_2017`"
+    },
+    "frankfurt_universe_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_FUV_2017"
+      ],
+      "choices": "Frankfurt Universe (BIG6, 2017) — `!stats BIG6_FUV_2017`"
+    },
+    "frankfurt universe 2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_FUV_2017"
+      ],
+      "choices": "Frankfurt Universe (BIG6, 2017) — `!stats BIG6_FUV_2017`"
+    },
+    "big6_fuv": {
+      "count": 1,
+      "keys": [
+        "BIG6_FUV_2018"
+      ],
+      "choices": "Frankfurt Universe (BIG6, 2018) — `!stats BIG6_FUV_2018`",
+      "all_keys": [
+        "BIG6_FUV_2018",
+        "BIG6_FUV_2017"
+      ]
+    },
+    "big6_fuv_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_FUV_2017"
+      ],
+      "choices": "Frankfurt Universe (BIG6, 2017) — `!stats BIG6_FUV_2017`"
+    },
+    "big6 frankfurt universe 2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_FUV_2017"
+      ],
+      "choices": "Frankfurt Universe (BIG6, 2017) — `!stats BIG6_FUV_2017`"
+    },
+    "big6_frankfurt_universe_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_FUV_2017"
+      ],
+      "choices": "Frankfurt Universe (BIG6, 2017) — `!stats BIG6_FUV_2017`"
+    },
+    "berlin_rebels_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_BRE_2017"
+      ],
+      "choices": "Berlin Rebels (BIG6, 2017) — `!stats BIG6_BRE_2017`"
+    },
+    "berlin rebels 2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_BRE_2017"
+      ],
+      "choices": "Berlin Rebels (BIG6, 2017) — `!stats BIG6_BRE_2017`"
+    },
+    "big6_bre": {
+      "count": 1,
+      "keys": [
+        "BIG6_BRE_2017"
+      ],
+      "choices": "Berlin Rebels (BIG6, 2017) — `!stats BIG6_BRE_2017`"
+    },
+    "big6_bre_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_BRE_2017"
+      ],
+      "choices": "Berlin Rebels (BIG6, 2017) — `!stats BIG6_BRE_2017`"
+    },
+    "big6_berlin_rebels_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_BRE_2017"
+      ],
+      "choices": "Berlin Rebels (BIG6, 2017) — `!stats BIG6_BRE_2017`"
+    },
+    "big6 berlin rebels 2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_BRE_2017"
+      ],
+      "choices": "Berlin Rebels (BIG6, 2017) — `!stats BIG6_BRE_2017`"
+    },
+    "big6_amc": {
+      "count": 1,
+      "keys": [
+        "BIG6_AMC_2018"
+      ],
+      "choices": "Amsterdam Crusaders (BIG6, 2018) — `!stats BIG6_AMC_2018`",
+      "all_keys": [
+        "BIG6_AMC_2018",
+        "BIG6_AMC_2017"
+      ]
+    },
+    "big6_amc_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_AMC_2017"
+      ],
+      "choices": "Amsterdam Crusaders (BIG6, 2017) — `!stats BIG6_AMC_2017`"
+    },
+    "big6_amsterdam_crusaders_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_AMC_2017"
+      ],
+      "choices": "Amsterdam Crusaders (BIG6, 2017) — `!stats BIG6_AMC_2017`"
+    },
+    "big6 amsterdam crusaders 2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_AMC_2017"
+      ],
+      "choices": "Amsterdam Crusaders (BIG6, 2017) — `!stats BIG6_AMC_2017`"
+    },
+    "milano seamen 2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_MIL_2017"
+      ],
+      "choices": "Milano Seamen (BIG6, 2017) — `!stats BIG6_MIL_2017`"
+    },
+    "milano_seamen_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_MIL_2017"
+      ],
+      "choices": "Milano Seamen (BIG6, 2017) — `!stats BIG6_MIL_2017`"
+    },
+    "big6_mil": {
+      "count": 1,
+      "keys": [
+        "BIG6_MIL_2017"
+      ],
+      "choices": "Milano Seamen (BIG6, 2017) — `!stats BIG6_MIL_2017`"
+    },
+    "big6_mil_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_MIL_2017"
+      ],
+      "choices": "Milano Seamen (BIG6, 2017) — `!stats BIG6_MIL_2017`"
+    },
+    "big6_milano_seamen_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_MIL_2017"
+      ],
+      "choices": "Milano Seamen (BIG6, 2017) — `!stats BIG6_MIL_2017`"
+    },
+    "big6 milano seamen 2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_MIL_2017"
+      ],
+      "choices": "Milano Seamen (BIG6, 2017) — `!stats BIG6_MIL_2017`"
+    },
+    "badalona dracs": {
+      "count": 1,
+      "keys": [
+        "BIG6_BAD_2017"
+      ],
+      "choices": "Badalona Dracs (BIG6, 2017) — `!stats BIG6_BAD_2017`"
+    },
+    "badalona_dracs": {
+      "count": 1,
+      "keys": [
+        "BIG6_BAD_2017"
+      ],
+      "choices": "Badalona Dracs (BIG6, 2017) — `!stats BIG6_BAD_2017`"
+    },
+    "badalona dracs 2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_BAD_2017"
+      ],
+      "choices": "Badalona Dracs (BIG6, 2017) — `!stats BIG6_BAD_2017`"
+    },
+    "badalona_dracs_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_BAD_2017"
+      ],
+      "choices": "Badalona Dracs (BIG6, 2017) — `!stats BIG6_BAD_2017`"
+    },
+    "big6_bad": {
+      "count": 1,
+      "keys": [
+        "BIG6_BAD_2017"
+      ],
+      "choices": "Badalona Dracs (BIG6, 2017) — `!stats BIG6_BAD_2017`"
+    },
+    "big6_bad_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_BAD_2017"
+      ],
+      "choices": "Badalona Dracs (BIG6, 2017) — `!stats BIG6_BAD_2017`"
+    },
+    "big6 badalona dracs 2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_BAD_2017"
+      ],
+      "choices": "Badalona Dracs (BIG6, 2017) — `!stats BIG6_BAD_2017`"
+    },
+    "big6_badalona_dracs_2017": {
+      "count": 1,
+      "keys": [
+        "BIG6_BAD_2017"
+      ],
+      "choices": "Badalona Dracs (BIG6, 2017) — `!stats BIG6_BAD_2017`"
+    },
+    "new yorker lions 2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2018"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2018) — `!stats BIG6_NYL_2018`"
+    },
+    "new_yorker_lions_2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2018"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2018) — `!stats BIG6_NYL_2018`"
+    },
+    "big6_nyl_2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2018"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2018) — `!stats BIG6_NYL_2018`"
+    },
+    "big6_new_yorker_lions_2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2018"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2018) — `!stats BIG6_NYL_2018`"
+    },
+    "big6 new yorker lions 2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2018"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2018) — `!stats BIG6_NYL_2018`"
+    },
+    "braunschweig lions 2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2018"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2018) — `!stats BIG6_NYL_2018`"
+    },
+    "braunschweig_lions_2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_NYL_2018"
+      ],
+      "choices": "New Yorker Lions (BIG6, 2018) — `!stats BIG6_NYL_2018`"
+    },
+    "big6_fuv_2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_FUV_2018"
+      ],
+      "choices": "Frankfurt Universe (BIG6, 2018) — `!stats BIG6_FUV_2018`"
+    },
+    "big6 frankfurt universe 2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_FUV_2018"
+      ],
+      "choices": "Frankfurt Universe (BIG6, 2018) — `!stats BIG6_FUV_2018`"
+    },
+    "big6_frankfurt_universe_2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_FUV_2018"
+      ],
+      "choices": "Frankfurt Universe (BIG6, 2018) — `!stats BIG6_FUV_2018`"
+    },
+    "la_courneuve_flash_2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_LCF_2018"
+      ],
+      "choices": "La Courneuve Flash (BIG6, 2018) — `!stats BIG6_LCF_2018`"
+    },
+    "la courneuve flash 2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_LCF_2018"
+      ],
+      "choices": "La Courneuve Flash (BIG6, 2018) — `!stats BIG6_LCF_2018`"
+    },
+    "big6_lcf_2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_LCF_2018"
+      ],
+      "choices": "La Courneuve Flash (BIG6, 2018) — `!stats BIG6_LCF_2018`"
+    },
+    "big6 la courneuve flash 2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_LCF_2018"
+      ],
+      "choices": "La Courneuve Flash (BIG6, 2018) — `!stats BIG6_LCF_2018`"
+    },
+    "big6_la_courneuve_flash_2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_LCF_2018"
+      ],
+      "choices": "La Courneuve Flash (BIG6, 2018) — `!stats BIG6_LCF_2018`"
+    },
+    "amsterdam crusaders 2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_AMC_2018"
+      ],
+      "choices": "Amsterdam Crusaders (BIG6, 2018) — `!stats BIG6_AMC_2018`"
+    },
+    "amsterdam_crusaders_2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_AMC_2018"
+      ],
+      "choices": "Amsterdam Crusaders (BIG6, 2018) — `!stats BIG6_AMC_2018`"
+    },
+    "big6_amc_2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_AMC_2018"
+      ],
+      "choices": "Amsterdam Crusaders (BIG6, 2018) — `!stats BIG6_AMC_2018`"
+    },
+    "big6_amsterdam_crusaders_2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_AMC_2018"
+      ],
+      "choices": "Amsterdam Crusaders (BIG6, 2018) — `!stats BIG6_AMC_2018`"
+    },
+    "big6 amsterdam crusaders 2018": {
+      "count": 1,
+      "keys": [
+        "BIG6_AMC_2018"
+      ],
+      "choices": "Amsterdam Crusaders (BIG6, 2018) — `!stats BIG6_AMC_2018`"
     }
   },
   "teams": {
@@ -366609,6 +367923,286 @@
       "league": "GFLIAC",
       "code": "DUB",
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfliac/dub.png"
+    },
+    "BIG6_BLA_2014": {
+      "file": "teams/historical/big6_2014.json",
+      "position": 0,
+      "id": "BIG6_BLA",
+      "season": 2014,
+      "name": "Berlin Adler",
+      "league": "BIG6",
+      "code": "BLA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/berlin_adler_2009.png"
+    },
+    "BIG6_NYL_2014": {
+      "file": "teams/historical/big6_2014.json",
+      "position": 1,
+      "id": "BIG6_NYL",
+      "season": 2014,
+      "name": "New Yorker Lions",
+      "league": "BIG6",
+      "code": "NYL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/big6/nyl.png"
+    },
+    "BIG6_TYR_2014": {
+      "file": "teams/historical/big6_2014.json",
+      "position": 2,
+      "id": "BIG6_TYR",
+      "season": 2014,
+      "name": "Raiders Tirol",
+      "league": "BIG6",
+      "code": "TYR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/tyr_1999_2008.png"
+    },
+    "BIG6_DRM_2014": {
+      "file": "teams/historical/big6_2014.json",
+      "position": 3,
+      "id": "BIG6_DRM",
+      "season": 2014,
+      "name": "Dresden Monarchs",
+      "league": "BIG6",
+      "code": "DRM",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfl/drm.png"
+    },
+    "BIG6_WVI_2014": {
+      "file": "teams/historical/big6_2014.json",
+      "position": 4,
+      "id": "BIG6_WVI",
+      "season": 2014,
+      "name": "Vienna Vikings",
+      "league": "BIG6",
+      "code": "WVI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/wvi.png"
+    },
+    "BIG6_CAL_2014": {
+      "file": "teams/historical/big6_2014.json",
+      "position": 5,
+      "id": "BIG6_CAL",
+      "season": 2014,
+      "name": "Calanda Broncos",
+      "league": "BIG6",
+      "code": "CAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/cal.png"
+    },
+    "BIG6_NYL_2015": {
+      "file": "teams/historical/big6_2015.json",
+      "position": 0,
+      "id": "BIG6_NYL",
+      "season": 2015,
+      "name": "New Yorker Lions",
+      "league": "BIG6",
+      "code": "NYL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/big6/nyl.png"
+    },
+    "BIG6_SHU_2015": {
+      "file": "teams/historical/big6_2015.json",
+      "position": 1,
+      "id": "BIG6_SHU",
+      "season": 2015,
+      "name": "Schwäbisch Hall Unicorns",
+      "league": "BIG6",
+      "code": "SHU",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfl/shu.png"
+    },
+    "BIG6_TYR_2015": {
+      "file": "teams/historical/big6_2015.json",
+      "position": 2,
+      "id": "BIG6_TYR",
+      "season": 2015,
+      "name": "Raiders Tirol",
+      "league": "BIG6",
+      "code": "TYR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/tyr_1999_2008.png"
+    },
+    "BIG6_WVI_2015": {
+      "file": "teams/historical/big6_2015.json",
+      "position": 3,
+      "id": "BIG6_WVI",
+      "season": 2015,
+      "name": "Vienna Vikings",
+      "league": "BIG6",
+      "code": "WVI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/wvi.png"
+    },
+    "BIG6_LCF_2015": {
+      "file": "teams/historical/big6_2015.json",
+      "position": 4,
+      "id": "BIG6_LCF",
+      "season": 2015,
+      "name": "La Courneuve Flash",
+      "league": "BIG6",
+      "code": "LCF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/lcf_1998.png"
+    },
+    "BIG6_BLA_2015": {
+      "file": "teams/historical/big6_2015.json",
+      "position": 5,
+      "id": "BIG6_BLA",
+      "season": 2015,
+      "name": "Berlin Adler",
+      "league": "BIG6",
+      "code": "BLA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/berlin_adler_2009.png"
+    },
+    "BIG6_NYL_2016": {
+      "file": "teams/historical/big6_2016.json",
+      "position": 0,
+      "id": "BIG6_NYL",
+      "season": 2016,
+      "name": "New Yorker Lions",
+      "league": "BIG6",
+      "code": "NYL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/big6/nyl.png"
+    },
+    "BIG6_TYR_2016": {
+      "file": "teams/historical/big6_2016.json",
+      "position": 1,
+      "id": "BIG6_TYR",
+      "season": 2016,
+      "name": "Raiders Tirol",
+      "league": "BIG6",
+      "code": "TYR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/tyr_1999_2008.png"
+    },
+    "BIG6_WVI_2016": {
+      "file": "teams/historical/big6_2016.json",
+      "position": 2,
+      "id": "BIG6_WVI",
+      "season": 2016,
+      "name": "Vienna Vikings",
+      "league": "BIG6",
+      "code": "WVI",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/vb/wvi.png"
+    },
+    "BIG6_SHU_2016": {
+      "file": "teams/historical/big6_2016.json",
+      "position": 3,
+      "id": "BIG6_SHU",
+      "season": 2016,
+      "name": "Schwäbisch Hall Unicorns",
+      "league": "BIG6",
+      "code": "SHU",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfl/shu.png"
+    },
+    "BIG6_BLA_2016": {
+      "file": "teams/historical/big6_2016.json",
+      "position": 4,
+      "id": "BIG6_BLA",
+      "season": 2016,
+      "name": "Berlin Adler",
+      "league": "BIG6",
+      "code": "BLA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/berlin_adler_2009.png"
+    },
+    "BIG6_AIX_2016": {
+      "file": "teams/historical/big6_2016.json",
+      "position": 5,
+      "id": "BIG6_AIX",
+      "season": 2016,
+      "name": "Aix-en-Provence Argonautes",
+      "league": "BIG6",
+      "code": "AIX",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/aix.png"
+    },
+    "BIG6_NYL_2017": {
+      "file": "teams/historical/big6_2017.json",
+      "position": 0,
+      "id": "BIG6_NYL",
+      "season": 2017,
+      "name": "New Yorker Lions",
+      "league": "BIG6",
+      "code": "NYL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/big6/nyl.png"
+    },
+    "BIG6_FUV_2017": {
+      "file": "teams/historical/big6_2017.json",
+      "position": 1,
+      "id": "BIG6_FUV",
+      "season": 2017,
+      "name": "Frankfurt Universe",
+      "league": "BIG6",
+      "code": "FUV",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfl/fuv.png"
+    },
+    "BIG6_BRE_2017": {
+      "file": "teams/historical/big6_2017.json",
+      "position": 2,
+      "id": "BIG6_BRE",
+      "season": 2017,
+      "name": "Berlin Rebels",
+      "league": "BIG6",
+      "code": "BRE",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfl/ber.png"
+    },
+    "BIG6_AMC_2017": {
+      "file": "teams/historical/big6_2017.json",
+      "position": 3,
+      "id": "BIG6_AMC",
+      "season": 2017,
+      "name": "Amsterdam Crusaders",
+      "league": "BIG6",
+      "code": "AMC",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/amc.png"
+    },
+    "BIG6_MIL_2017": {
+      "file": "teams/historical/big6_2017.json",
+      "position": 4,
+      "id": "BIG6_MIL",
+      "season": 2017,
+      "name": "Milano Seamen",
+      "league": "BIG6",
+      "code": "MIL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/elf/Milano_Seamen_Logo%281%29.png"
+    },
+    "BIG6_BAD_2017": {
+      "file": "teams/historical/big6_2017.json",
+      "position": 5,
+      "id": "BIG6_BAD",
+      "season": 2017,
+      "name": "Badalona Dracs",
+      "league": "BIG6",
+      "code": "BAD",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/bad_1999_2008.png"
+    },
+    "BIG6_NYL_2018": {
+      "file": "teams/historical/big6_2018.json",
+      "position": 0,
+      "id": "BIG6_NYL",
+      "season": 2018,
+      "name": "New Yorker Lions",
+      "league": "BIG6",
+      "code": "NYL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/big6/nyl.png"
+    },
+    "BIG6_FUV_2018": {
+      "file": "teams/historical/big6_2018.json",
+      "position": 1,
+      "id": "BIG6_FUV",
+      "season": 2018,
+      "name": "Frankfurt Universe",
+      "league": "BIG6",
+      "code": "FUV",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/gfl/fuv.png"
+    },
+    "BIG6_LCF_2018": {
+      "file": "teams/historical/big6_2018.json",
+      "position": 2,
+      "id": "BIG6_LCF",
+      "season": 2018,
+      "name": "La Courneuve Flash",
+      "league": "BIG6",
+      "code": "LCF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efl/lcf_1998.png"
+    },
+    "BIG6_AMC_2018": {
+      "file": "teams/historical/big6_2018.json",
+      "position": 3,
+      "id": "BIG6_AMC",
+      "season": 2018,
+      "name": "Amsterdam Crusaders",
+      "league": "BIG6",
+      "code": "AMC",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fle/amc.png"
     }
   }
 }
