@@ -1,0 +1,200 @@
+name: Add archive logos
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: archive-add-logos
+  cancel-in-progress: false
+jobs:
+  install:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --upgrade Pillow
+      - name: Check and install missing logos
+        run: |
+          python - <<'PY'
+          import io, json, os, re, hashlib, urllib.request, warnings
+          from pathlib import Path
+          from PIL import Image
+          from concurrent.futures import ThreadPoolExecutor
+          warnings.simplefilter('error', Image.DecompressionBombWarning)
+          Image.MAX_IMAGE_PIXELS = 25000000
+          # Each row identifies the exact game, side, image URL and source page.
+          rows = [
+              [1923, "Staunton", "Gillespie", "winner", "https://cmsv2-assets.apptegy.net/uploads/1359/logo/5573/bulldog_staunton.png", "https://www.stauntonschools.org/o/high-school/news"],
+              [1923, "Staunton", "Gillespie", "loser", "https://s.hdnux.com/photos/01/41/51/65/25599300/5/rawImage.jpg", "https://www.thetelegraph.com/sports/article/gillespie-high-school-football-schedule-2024-19657287.php"],
+              [1924, "Stigler", "Fort Gibson", "winner", "https://cmsv2-assets.apptegy.net/uploads/9198/file/782135/27e49a64-1332-417f-9cee-7c728e89815c.png", "https://www.stiglerps.com/o/shs"],
+              [1924, "Stigler", "Fort Gibson", "loser", "https://assets.scorebooklive.com/uploads/production/school/22495/image/20181010204854_557_mascotOrig.png", "https://www.si.com/high-school/stats/oklahoma/football/teams/247138-fort-gibson-tigers/games"],
+              [1912, "Muskegon", "Hastings", "winner", "https://muskegonpublicschools.org/downloads/logos_and_assets/mps-symbol-rgb-8nov18.png", "https://muskegonpublicschools.org/about-us/"],
+              [1912, "Muskegon", "Hastings", "loser", "https://cache.bsnsports.com/comp/sls/get/43/4221?f=jpg&sid=4221&ts=1638206562", "https://sideline.bsnsports.com/schools/michigan/hastings/hastings-high-school"],
+              [1922, "Marion", "Hillsboro", "winner", "https://cmsv2-assets.apptegy.net/uploads/3403/file/2384716/155f8870-8e21-4da7-9a5a-153279d8917c.png", "https://www.usd408.com/"],
+              [1922, "Marion", "Hillsboro", "loser", "https://cmsv2-assets.apptegy.net/uploads/2846/logo/1534/district_logo.png", "https://www.usd410.net/live-feed"],
+              [1915, "Tamaqua", "St. Clair", "winner", "https://cache.bsnsports.com/comp/sls/get/43/9174?f=jpg&sid=9174&ts=1638206562", "https://sideline.bsnsports.com/schools/pennsylvania/tamaqua/tamaqua-area-high-school"],
+              [1921, "Cozad", "Overton", "winner", "https://cache.bsnsports.com/comp/sls/get/43/640?f=jpg&sid=640&ts=1638206562", "https://sideline.bsnsports.com/schools/nebraska/cozad/cozad-high-school"],
+              [1943, "Salem", "Fairfield", "winner", "https://resources.finalsite.net/images/f_auto%2Cq_auto%2Ct_image_size_2/v1711393483/salemhighcom/lummt1x19n3ubisvlhos/cathead-red1.png", "https://www.salemhigh.com/athletics"],
+              [1943, "Salem", "Fairfield", "loser", "https://cache.bsnsports.com/comp/sls/get/43/4634?f=jpg&sid=4634&ts=1638206562", "https://sideline.bsnsports.com/schools/illinois/fairfield/fairfield-high-school"],
+              [1917, "Taylorville", "Tuscola", "winner", "https://5starassets.blob.core.windows.net/athleticsites/2532784/615/images/4135dc5b-d992-48f1-a1e8-ac69d69370c2.png", "https://www.taylorvilletornadoes.org/"],
+              [1917, "Taylorville", "Tuscola", "loser", "https://cmsv2-assets.apptegy.net/uploads/16707/logo/17848/logo_template_300.png", "https://www.cusd301.org/o/tchs/news"],
+              [1921, "North Platte", "Cozad", "winner", "https://cache.bsnsports.com/comp/sls/get/43/17433?f=jpg&sid=17433&ts=1638206562", "https://sideline.bsnsports.com/schools/nebraska/northplatte/north-platte-high-school"],
+              [1921, "North Platte", "Cozad", "loser", "https://cache.bsnsports.com/comp/sls/get/43/640?f=jpg&sid=640&ts=1638206562", "https://sideline.bsnsports.com/schools/nebraska/cozad/cozad-high-school"],
+              [1919, "Little Rock", "Russellville", "loser", "https://cmsv2-assets.apptegy.net/uploads/458/file/1458673/dcbbdc1e-e8f5-456b-be10-1eeaa2517e7d.jpeg", "https://www.russellvilleschools.net/o/athletics/page/athletic-facilities"],
+              [1921, "Cozad", "Farnam", "winner", "https://cache.bsnsports.com/comp/sls/get/43/640?f=jpg&sid=640&ts=1638206562", "https://sideline.bsnsports.com/schools/nebraska/cozad/cozad-high-school"],
+              [1902, "Moline", "Galva", "winner", "https://static.hudl.com/users/temp/17634660_9cdb251631d64f4b9503f35b1d36e252.jpg", "https://fan.hudl.com/usa/il/moline/organization/4224/moline-high-school"],
+              [1902, "Moline", "Galva", "loser", "https://cmsv2-assets.apptegy.net/uploads/16832/file/1985531/8aec2b8e-6758-4cf6-be25-0056546209b2.png", "https://www.galva224.org/live-feed?page_no=114"],
+              [1928, "Nash", "Medford", "loser", "https://cmsv2-assets.apptegy.net/uploads/8076/logo/9438/header_logo.png", "https://www.medford.k12.ok.us/article/514423"],
+              [1921, "Mandan", "Ashley", "winner", "https://www.msaunitedway.org/sites/msaunitedway/files/mandan%20public%20schools%20logo.png", "https://www.msaunitedway.org/MPS"],
+              [1885, "Stevens", "CCNY", "winner", "https://web.stevens.edu/news/newspoints/brand-logos/Stevens-ducks-mascott-Attila.png", "https://web.stevens.edu/news/newspoints/brand-logos/"],
+              [1885, "Stevens", "CCNY", "loser", "https://pbs.twimg.com/profile_images/1698001004757684224/0EW9MCLh_400x400.jpg", "https://x.com/CCNYSports"],
+              [1915, "Estacada", "Milwaukie", "loser", "https://static.hudl.com/users/prod/10951179_f80a591be4094794ac06a1669afa5296.jpg", "https://fan.hudl.com/usa/or/milwaukie/organization/10274/milwaukie-high-school/team/23484/boys-varsity-football/"],
+              [1916, "Worthington", "Fairmont", "loser", "https://assets.scorebooklive.com/uploads/production/school/18298/image/Fairmont__MN__Cardinals_Logos.png", "https://www.si.com/high-school/stats/minnesota/football/teams/242114-fairmont-cardinals"],
+              [1921, "Toledo Waite", "Ada", "winner", "https://s3-us-west-2.amazonaws.com/scorestream-team-profile-pictures/13536/20240118182350_342_mascot720.png", "https://scorestream.com/team/waite-high-school-indians-13536"],
+              [1921, "Toledo Waite", "Ada", "loser", "https://cmsv2-assets.apptegy.net/uploads/14576/file/1952357/dfeaba6a-677a-4ced-8454-a049f5c01a20.png", "https://www.ada.k12.oh.us/page/adaathletics/"],
+              [1923, "Idaho Falls", "Shelley", "winner", "https://resources.finalsite.net/images/f_auto%2Cq_auto/v1737974104/ifschoolsorg/mqj78iryiayggd1qqluj/idahofallslogo.png", "https://ifhs.ifschools.org/"],
+              [1923, "Idaho Falls", "Shelley", "loser", "https://cache.bsnsports.com/comp/sls/get/43/13568?f=jpg&sid=13568&ts=1762806575", "https://sideline.bsnsports.com/schools/idaho/shelley/shelley-high-school"],
+              [1931, "Clarinda", "Sidney", "loser", "https://d2uxtb165k2tu5.cloudfront.net/attachments/c866d9d8-e3f8-4dd5-b60d-5e0cf5c45e67sidney.png", "https://www.gobound.com/ia/schools/sidney/"],
+              [1931, "Tooele", "Father Judge Memorial", "winner", "https://resources.finalsite.net/images/f_auto%2Cq_auto%2Ct_image_size_2/v1756144794/tooeleschoolsorg/j9cvzfkajwarnc9exp00/THS1.png", "https://tooelehigh.tooeleschools.org/"],
+              [1918, "Toledo Scott", "Stryker", "winner", "https://cache.bsnsports.com/comp/sls/get/43/9180?f=jpg&sid=9180&ts=1638206562", "https://sideline.bsnsports.com/schools/ohio/toledo/scott-high-school"],
+              [1918, "Toledo Scott", "Stryker", "loser", "https://cmsv2-assets.apptegy.net/uploads/6835/file/1803717/cab19baa-b810-4bed-8f38-8e7b4ae8f850.png", "https://www.strykerpanthers.net/page/kindergarten-registration"],
+              [1920, "Sapulpa", "Guthrie", "winner", "https://5starassets.blob.core.windows.net/athleticsites/2482392/185/images/4051f1eb-5f4f-45fc-902e-e1bf1ac25aa2.png", "https://www.sapulpaathletics.com/"],
+              [1923, "Medina", "Spencer", "winner", "https://assets.hometownticketing.com/clients/medinabees/BoxOfficeLogo_fde26200.png", "https://events.hometownticketing.com/boxoffice/medinabees/entity/schools/5"],
+              [1923, "Tulsa Central", "Skiatook", "winner", "https://cache.bsnsports.com/comp/sls/get/43/6408?f=jpg&sid=6408&ts=1638206562", "https://sideline.bsnsports.com/schools/oklahoma/tulsa/central-high-school"],
+              [1923, "Tulsa Central", "Skiatook", "loser", "https://5starassets.blob.core.windows.net/article-photos/2497761/9B23051A33BE496F5F4E0D8B14D2B1B9.png", "https://www.skiatookbulldogmedia.org/news/11728"],
+              [1912, "Coshocton", "Dresden", "winner", "https://cache.bsnsports.com/comp/sls/get/43/17816?f=jpg&sid=17816&ts=1638206562", "https://sideline.bsnsports.com/schools/ohio/coshocton/coshocton-high-school"],
+              [1926, "Eufaula", "Durant", "winner", "https://s3-us-west-2.amazonaws.com/scorestream-team-profile-pictures/13759/20181010204842_598_mascot1280Near.png", "https://scorestream.com/team/eufaula-high-school-ironheads-13759"],
+              [1926, "Eufaula", "Durant", "loser", "https://assets.scorebooklive.com/uploads/production/school/22244/image/20181010204825_509_mascotOrig.png", "https://www.si.com/high-school/stats/oklahoma/football/teams/246836-durant-lions/games"],
+              [1929, "Menominee", "Kingsford", "winner", "https://cmsv2-assets.apptegy.net/uploads/3647/file/3762148/f5603dca-2ca3-4d3d-b78c-b8a2172b4847.png", "https://www.gomaroons.org/staff"],
+              [1929, "Menominee", "Kingsford", "loser", "https://s3-us-west-2.amazonaws.com/scorestream-team-profile-pictures/8163/20231118020049_219_mascot1280Near.png", "https://scorestream.com/team/kingsford-high-school-flivvers-8163"],
+              [1913, "Louisville Male", "Tharp University School", "winner", "https://cmsv2-assets.apptegy.net/uploads/21386/file/3342676/11f5f52c-7555-48e3-9383-ace29b7cb9ef.png", "https://www.jefferson.kyschools.us/o/male/page/school-information"],
+              [1913, "Carrollton", "Marceline", "winner", "https://cmsv2-assets.apptegy.net/uploads/14594/file/4840807/51d66e7f-cd96-4691-b6e9-e548f4fc52f9.png", "https://www.trojans.k12.mo.us/"],
+              [1913, "Carrollton", "Marceline", "loser", "https://core-docs.s3.amazonaws.com/marceline_r-v_schools_ar/article/image/large_776d4762-3cbd-4b01-8182-db882630b664.png", "https://www.marcelineschools.org/article/1101852"],
+              [1914, "Union-Endicott", "Candor", "winner", "https://cmsv2-assets.apptegy.net/uploads/13309/file/3598294/f3a0e9f8-7d91-42e2-a1a4-f89a6d495689.png", "https://www.uek12.org/o/uehs/staff/"],
+              [1919, "Sikeston", "Caruthersville", "winner", "https://www.mshsaa.org/Resources/UploadedFiles/Logos/Sikeston_High_SchoolBoys638508529724250494.jpg", "https://www.mshsaa.org/myschool/SchoolInfo.aspx?s=191"],
+              [1919, "Sikeston", "Caruthersville", "loser", "https://cache.bsnsports.com/comp/sls/get/43/12490?f=png", "https://sideline.bsnsports.com/schools/missouri/caruthersville"],
+              [1923, "Moberly", "Montgomery City", "winner", "https://core-docs.s3.amazonaws.com/moberly_school_district_ar/live_feed_image/image/14151205/large_Spartan_logo_no_background.png", "https://www.moberly.k12.mo.us/live-feed/"],
+              [1923, "Stigler", "Wilburton", "winner", "https://cmsv2-assets.apptegy.net/uploads/9198/file/782135/27e49a64-1332-417f-9cee-7c728e89815c.png", "https://www.stiglerps.com/o/shs"],
+              [1915, "Sikeston", "Kennett", "winner", "https://www.mshsaa.org/Resources/UploadedFiles/Logos/Sikeston_High_SchoolBoys638508529724250494.jpg", "https://www.mshsaa.org/myschool/SchoolInfo.aspx?s=191"],
+              [1902, "Stoughton", "Kewanee (IL)", "loser", "https://cache.bsnsports.com/comp/sls/get/43/6525?f=jpg&sid=6525&ts=1638206562", "https://sideline.bsnsports.com/schools/illinois/kewanee/kewanee-high-school"],
+              [1902, "Marshalltown", "Hampton", "winner", "https://cmsv2-assets.apptegy.net/uploads/21022/logo/23836/Marshalltown_Community_School_District_IA_Logo.png", "https://athletics.marshalltown.k12.ia.us/"],
+              [1904, "Syracuse", "Manhattan", "loser", "https://static.wixstatic.com/media/7383ad_ea2778a742ec4dadab76d395790120c3~mv2.png/v1/fill/w_1500%2Ch_1500%2Cal_c/Manhattan%20College.png", "https://www.collegebaseballhub.com/school/manhattan-college"],
+              [1913, "Lorain", "Vermilion", "loser", "https://sportshub2-uploads.vnn-prod.zone/files/sites/217/2019/04/11181217/logo_stroke.png", "https://www.vermilionathletics.org/"],
+              [1921, "Ada", "Wapanuka", "winner", "https://adaathletics.org/wp-content/uploads/sites/6/2025/08/Ada.png", "https://adaathletics.org/2025/12/12/2025-ada-boys-basketball-preview-presented-by-casey-fowler-shelter-insurance/"],
+              [1920, "Wagoner", "Sallisaw", "loser", "https://static.hudl.com/users/temp/19446633_ecfc1f204b6b400da023b540e9ad71b9.png", "https://fan.hudl.com/usa/ok/sallisaw/organization/7145/sallisaw-high-school"],
+              [1914, "Burlington City", "Bordentown Military Institute", "winner", "https://cache.bsnsports.com/comp/sls/get/43/8969?f=jpg&sid=8969&ts=1638206562", "https://sideline.bsnsports.com/schools/new_jersey/burlington/burlington-city-high-school"],
+              [1924, "Santa Rosa", "St. Helena", "winner", "https://resources.finalsite.net/images/f_auto%2Cq_auto%2Ct_image_size_2/v1759954644/srcschoolsorg/nsj8ytwrwzdbo4njblhy/PANTHERS__Logo_Emblem_Multi_300dpi.png", "https://srhs.srcschools.org/athletics/athletics-home"],
+              [1924, "Santa Rosa", "St. Helena", "loser", "https://cache.bsnsports.com/comp/sls/get/43/15265?f=jpg&sid=15265&ts=1638206562", "https://sideline.bsnsports.com/schools/california/sainthelena/st-helena-high-school"],
+              [1922, "Alva", "Amorita", "winner", "https://cmsv2-assets.apptegy.net/uploads/25142/logo/27955/Goldbug__1_.png", "https://www.alvaschools.com/staff?page_no=10"],
+              [1917, "Atoka", "Caddo", "winner", "https://cmsv2-assets.apptegy.net/uploads/18257/file/2294560/74c9973a-ba8c-4c94-b194-22789d4ee188.png", "https://www.atoka.org/"],
+              [1917, "Atoka", "Caddo", "loser", "https://static.hudl.com/users/prod/274977_3de21cac1257454981d340464a576538.jpg", "https://fan.hudl.com/usa/ok/caddo/organization/16978/caddo-high-school/team/33585/boys-varsity-football"],
+              [1920, "Purcell", "Sulphur", "winner", "https://cmsv2-assets.apptegy.net/uploads/1290/logo/3131/district_logo.png", "https://www.purcellps.org/o/phs/page/football"],
+              [1921, "Waco", "Mexia", "loser", "https://s3-us-west-2.amazonaws.com/scorestream-team-profile-pictures/16560/20230207210823_604_mascotOrig.png", "https://scorestream.com/team/mexia-high-school-black-cats-16560"],
+              [1914, "Norman", "Guthrie", "winner", "https://cmsv2-assets.apptegy.net/uploads/22004/file/2945308/c235b3b5-cf80-49d7-ad55-72a22ae3233d.png", "https://www.normanpublicschools.org/o/nhs"],
+              [1926, "Afton", "Galena, KS", "winner", "https://cmsv2-assets.apptegy.net/uploads/23557/logo/26370/Afton_Public_Schools_OK_Logo.png", "https://www.aftonschools.net/live-feed?page_no=3"],
+              [1926, "Afton", "Galena, KS", "loser", "https://www.usd499.org/vimages/shared/vnews/stories/661539bd254e2/1_bulldog.png", "https://www.usd499.org/vnews/display.v/ART/661539bd254e2"],
+              [1932, "West Liberty State", "Cedarville", "loser", "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2109.png", "https://www.espn.com/womens-college-basketball/team/_/id/2109"],
+              [1922, "Lindsay", "Blanchard", "winner", "https://cmsv2-assets.apptegy.net/uploads/3466/file/3569854/7e49c7d6-da43-407c-961d-36577aab8236.png", "https://www.lindsay.k12.ok.us/staff"],
+              [1922, "Lindsay", "Blanchard", "loser", "https://sportshub2-uploads.vnn-prod.zone/files/sites/535/2019/08/29154024/Lion_Decal-New_Dark_Maroon_Clear_Background.png", "https://www.blanchardathletics.com/"],
+              [1924, "Morris", "Fort Gibson", "loser", "https://assets.scorebooklive.com/uploads/production/school/22495/image/20181010204854_557_mascotOrig.png", "https://www.si.com/high-school/stats/oklahoma/football/teams/247138-fort-gibson-tigers/games"],
+              [1919, "Dayton Steele", "Greenville", "loser", "https://5starassets.blob.core.windows.net/athleticsites/2568439/1214/images/8b94f7df-111a-4a10-b194-b6d83cf8860d.png", "https://www.greenvillegreenwavesports.com/calendar"],
+              [1927, "Xavier", "Lees College", "winner", "https://a.espncdn.com/guid/8d8b7bf1-76b6-2bcd-1035-6c7a2b192a82/logos/primary_logo_on_white_color.png", "https://www.espn.com.au/mens-college-basketball/team/_/id/2752/xavier-musketeers"],
+              [1927, "Stilwell", "Salina", "winner", "https://cmsv2-assets.apptegy.net/uploads/2184/file/5453698/8bfd4a91-8b4b-4bf2-a99f-fc0578aa811c.png", "https://www.stilwellk12.org/page/stilwell-high-school-athletics"],
+              [1988, "Granite City Oilers", "East Kilbride Pirates", "loser", "https://s3-us-west-2.amazonaws.com/scorestream-team-profile-pictures/287094/20181011001133_313_mascot720Near.jpg", "https://scorestream.com/team/east-kilbride-pirates-287094"],
+              [1916, "Worthington", "Fairmont", "winner", "https://cdn3.sportngin.com/attachments/logo_graphic/4924-194279927/WorthingtonSchools_Mascot_TROJAN_HEAD_large.jpg", "https://www.worthingtonhockey.com/game/show/40804556"],
+              [1920, "Wagoner", "Sallisaw", "winner", "https://i.vimeocdn.com/video/834672680-b0b700dff64f4a5d0337b192d60c232bb60aadfb962fb20fd922354d0f5fc830-d?mh=1080&mw=1920&q=70", "https://vimeo.com/375785300"],
+              [1923, "Logan", "Chattaroy", "winner", "https://assets.scorebooklive.com/uploads/production/school/29623/image/20181010220111_315_mascotOrig.png", "https://www.si.com/high-school/stats/west-virginia/football/teams/255897-logan-wildcats/games"],
+              [1931, "Tooele", "Father Judge Memorial", "loser", "https://images.squarespace-cdn.com/content/v1/616848c08590a6214021d98a/6bc3dd17-2a6e-4fab-9a8f-9b903c1e656f/JM_gold-red-01.png", "https://www.judgememorial.org/uniforms"],
+              [1920, "Purcell", "Sulphur", "loser", "https://pbs.twimg.com/profile_images/1103442461010132992/moS8PPwM_400x400.jpg", "https://x.com/BulldogSulphur"],
+          ]
+          archive = Path('archives/biggest_wins.json')
+          data = json.loads(archive.read_text())
+          games = [g for p in data['pages'] for g in p['games']]
+          folder = Path('assets/archive_logos')
+          folder.mkdir(parents=True, exist_ok=True)
+          sources = folder / 'sources.json'
+          refs = json.loads(sources.read_text()) if sources.exists() else {}
+          base = 'https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          pending = {}
+          unknown = []
+          for year, winner, loser, side, url, source in rows:
+              matches = [g for g in games if (g['year'],g['winner'],g['loser']) == (year,winner,loser)]
+              if len(matches) != 1:
+                  unknown.append(f'{year} {winner} vs {loser}')
+                  continue
+              game = matches[0]
+              if game.get(side+'_logo'):
+                  continue
+              pending.setdefault(url, []).append((game, side, source))
+
+          def fetch(url):
+              try:
+                  team = pending[url][0][0][pending[url][0][1]]
+                  slug = re.sub('[^a-z0-9]+','-',team.lower()).strip('-')
+                  dest = folder / (slug+'-'+hashlib.sha256(url.encode()).hexdigest()[:12]+'.png')
+                  if dest.exists():
+                      if refs.get(dest.name,{}).get('image') != url:
+                          raise ValueError('existing file has different provenance')
+                      with Image.open(dest) as im:
+                          im.verify()
+                      return dest, None
+                  assert url.startswith('https://')
+                  req = urllib.request.Request(url, headers={'User-Agent':'GridironNexus/1.0 (archive logo import)'})
+                  with urllib.request.urlopen(req, timeout=16) as response:
+                      if not response.geturl().startswith('https://'):
+                          raise ValueError('insecure redirect')
+                      raw = response.read(12000001)
+                  if len(raw)>12000000:
+                      raise ValueError('over 12 MB')
+                  with Image.open(io.BytesIO(raw),formats=['PNG','JPEG','WEBP','GIF']) as im:
+                      if min(im.size)<32 or max(im.size)>4*min(im.size):
+                          raise ValueError('unexpected dimensions')
+                      logo = im.convert('RGBA')
+                      if not logo.getbbox() or all(a==b for a,b in logo.getextrema()):
+                          raise ValueError('blank image')
+                      logo.thumbnail((768,768),Image.Resampling.LANCZOS)
+                      buf = io.BytesIO()
+                      logo.save(buf,format='PNG')
+                      dest.write_bytes(buf.getvalue())
+                  return dest, None
+              except Exception as exc:
+                  return None, str(exc)[:150]
+
+          added = 0
+          failed = []
+          with ThreadPoolExecutor(max_workers=5) as pool:
+              for url,(dest,error) in zip(pending,pool.map(fetch,pending)):
+                  for g,side,src in pending[url]:
+                      if error:
+                          failed.append(f"#{g['rank']} {g[side]} ({error})")
+                          continue
+                      refs[dest.name] = dict(team=g[side], image=url, source=src)
+                      g[side+'_logo'] = base+dest.as_posix()
+                      added += 1
+          if added:
+              sources.write_text(json.dumps(refs,indent=2,ensure_ascii=False,sort_keys=True)+'\n')
+              archive.write_text(json.dumps(data,indent=2,ensure_ascii=False)+'\n')
+          missing = [f"#{g['rank']} {g[side]} ({g['year']})" for g in games for side in ['winner','loser'] if not g.get(side+'_logo')]
+          report = [f'## Archive logos added in this run — {added}',f'{2*len(games)-len(missing)} of {2*len(games)} logo slots filled.']
+          for title,items in [('Downloads skipped',failed),('Unmatched games',unknown),('Still missing',missing)]:
+              if items:
+                  report.extend(['',f'### {title} ({len(items)})','']+['- '+s for s in items])
+          summary = '\n'.join(report)
+          print(summary)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as out:
+              print(summary,file=out)
+          if not added and (failed or unknown):
+              raise SystemExit('No new matches installed. See the run summary.')
+          PY
+      - name: Save archive and images
+        run: |
+          git add -- archives/biggest_wins.json assets/archive_logos/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Add sourced logos to historical games'
+          git push origin HEAD:main
