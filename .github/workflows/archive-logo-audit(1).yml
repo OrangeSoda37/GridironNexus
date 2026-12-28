@@ -1,0 +1,99 @@
+name: Archive logo audit
+# Read-only replacement for the original oversized one-time logo installer.
+# Existing helmets are valid placeholders, not failures.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Audit existing archive images
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from urllib.parse import unquote, urlsplit
+
+          root = 'https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          helmet = root + 'assets/archive_logos/unknown-helmet.png'
+          archive = json.loads(Path('archives/biggest_wins.json').read_text(encoding='utf-8'))
+          sources = json.loads(Path('assets/archive_logos/sources.json').read_text(encoding='utf-8'))
+          games = [g for p in archive['pages'] for g in p['games']]
+          errors = []
+          placeholders = []
+          local = set()
+          external = set()
+          logo_slots = 0
+          matchup_count = 0
+
+          def check(url, label, is_logo=True):
+              if not isinstance(url, str) or not url:
+                  errors.append(f'{label}: missing image reference.')
+                  return
+              if url.startswith(root):
+                  path = unquote(url[len(root):])
+                  local.add(path)
+                  if not Path(path).is_file():
+                      errors.append(f'{label}: missing repository file {path}.')
+                  if is_logo and path.startswith('assets/archive_logos/') and url != helmet:
+                      if Path(path).name not in sources:
+                          errors.append(f'{label}: missing archive logo source record.')
+              else:
+                  if urlsplit(url).scheme != 'https' or not urlsplit(url).netloc:
+                      errors.append(f'{label}: invalid external image URL.')
+                  else:
+                      external.add(url)
+
+          if archive.get('total_games') != len(games):
+              errors.append('Declared archive game count does not match pages.')
+          if archive.get('total_pages') != len(archive['pages']):
+              errors.append('Declared archive page count does not match pages.')
+          if len({g['rank'] for g in games}) != len(games):
+              errors.append('Duplicate archive game ranks.')
+          for game in games:
+              for side in ('winner', 'loser'):
+                  logo_slots += 1
+                  label = f"#{game['rank']} {game[side]} ({game['year']})"
+                  url = game.get(side + '_logo')
+                  check(url, label)
+                  if url == helmet:
+                      placeholders.append(label)
+              matchup = game.get('matchup_image')
+              if matchup:
+                  matchup_count += 1
+                  check(matchup, f"#{game['rank']} matchup", is_logo=False)
+
+          lines = [
+              '## Archive image integrity audit',
+              f'- Games: {len(games)}',
+              f'- Team-logo slots: {logo_slots}',
+              f'- Non-placeholder slots: {logo_slots - len(placeholders)}',
+              f'- Valid unknown-helmet placeholders: {len(placeholders)}',
+              f'- Matchup images: {matchup_count}',
+              f'- Unique repository image paths checked: {len(local)}',
+              f'- Unique external URLs (syntax only, not fetched): {len(external)}',
+              f'- Errors: {len(errors)}',
+              '- This workflow does not download, regenerate, replace, or commit any images.',
+              '',
+              '### Remaining placeholders (informational only)',
+              *['- ' + label for label in placeholders],
+          ]
+          if errors:
+              lines.extend(['', '### Integrity errors', *['- ' + e for e in errors]])
+          summary = '\n'.join(lines)
+          print(summary)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as out:
+              print(summary, file=out)
+          if errors:
+              raise SystemExit(1)
+          PY
+      - name: Confirm clean checkout
+        run: git diff --exit-code && test -z "$(git status --porcelain)"
