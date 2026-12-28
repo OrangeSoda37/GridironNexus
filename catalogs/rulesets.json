@@ -305,6 +305,49 @@
       "conversion_mode": "kick_or_two",
       "overtime": "paired_drives",
       "mercy_rule": false
+    },
+    {
+      "id": "ARENA6",
+      "name": "Six-Man Arena Football",
+      "emoji": "🏟️",
+      "quarters": 4,
+      "quarter_minutes": 15,
+      "players_per_side": 6,
+      "field_yards": 50,
+      "field_width_feet": 85,
+      "play_clock_seconds": 20,
+      "drives_min": 12,
+      "drives_max": 16,
+      "td_chance": 5600,
+      "fg_chance": 0,
+      "fg_accuracy": 0,
+      "turnover_chance": 1400,
+      "safety_chance": 80,
+      "rouge_chance": 0,
+      "pat_accuracy": 6800,
+      "two_point_accuracy": 4600,
+      "three_point_accuracy": 0,
+      "passing_weight": 25,
+      "rushing_weight": 12,
+      "two_attempt_pct": 30,
+      "touchdown_points": 6,
+      "field_goal_points": 0,
+      "kick_pat_points": 0,
+      "play_pat_points": 1,
+      "play_two_points": 2,
+      "safety_points": 2,
+      "kicking_allowed": false,
+      "conversion_mode": "play_one_two",
+      "overtime": "paired_drives",
+      "mercy_rule": false,
+      "historical_league": "TAL",
+      "historical_season": 2024,
+      "simulation_notes": "2024 six-on-six format only. No kicks, field goals or rouges; one- and two-point play conversions. Drive count, chance weights, conversion rates, quarter length and bounded paired-drive overtime are simulator parameters, not verified official timing/overtime regulations. Uses aggregate drive outcomes, not play-by-play throwoffs, surrenders or onside conversions.",
+      "sources": [
+        "https://www.kcrg.com/2024/05/21/kcrg-air-arena-league-football/",
+        "https://en.wikipedia.org/wiki/2024_The_Arena_League_season",
+        "https://www.ksnblocal4.com/2026/05/23/arena-football-vs-outdoor-football-rule-differences/"
+      ]
     }
   ],
   "league_defaults": {
@@ -327,6 +370,12 @@
     "X1": "NCAA",
     "IND": "ARENA",
     "IAFL": "ARENA",
-    "WIFL": "ARENA"
+    "WIFL": "ARENA",
+    "TAL": "ARENA6"
+  },
+  "league_season_defaults": {
+    "TAL": {
+      "2024": "ARENA6"
+    }
   }
 }
