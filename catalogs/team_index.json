@@ -11845,11 +11845,17 @@
       "choices": "Rhode Island Breakers (UFL, 2027) — `!stats UFL_RIB_2027`"
     },
     "rib": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "UFL_RIB_2027"
+        "UFL_RIB_2027",
+        "AIFL_RIB_2006"
       ],
-      "choices": "Rhode Island Breakers (UFL, 2027) — `!stats UFL_RIB_2027`"
+      "choices": "Rhode Island Breakers (UFL, 2027) — `!stats UFL_RIB_2027`\nRichmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`",
+      "all_keys": [
+        "UFL_RIB_2027",
+        "AIFL_RIB_2006",
+        "AIFL_RIB_2005"
+      ]
     },
     "rhode island breakers": {
       "count": 1,
@@ -21539,12 +21545,13 @@
       "choices": "Buffalo Bills (AAFC, 1947) — `!stats AAFC_BIB_1947`"
     },
     "bib": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "GFL2_BIB_2026",
+        "AIFL_BIB_2006",
         "AAFC_BIB_1947"
       ],
-      "choices": "Biberach Beavers (GFL2, 2026) — `!stats GFL2_BIB_2026`\nBuffalo Bills (AAFC, 1947) — `!stats AAFC_BIB_1947`"
+      "choices": "Biberach Beavers (GFL2, 2026) — `!stats GFL2_BIB_2026`\nBinghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`\nBuffalo Bills (AAFC, 1947) — `!stats AAFC_BIB_1947`"
     },
     "aafc buffalo bills": {
       "count": 1,
@@ -56379,22 +56386,24 @@
       "choices": "Austin 'Roos (NCAA_DIII, 2026) — `!stats NCAA_DIII_AUS_2026`"
     },
     "aus": {
-      "count": 5,
+      "count": 6,
       "keys": [
         "NCAA_DIII_AUS_2026",
         "IND_AUS_2026",
         "INT_AUS_2026",
         "AAL_AUS_2021",
-        "IAFL_AUS_2019"
+        "IAFL_AUS_2019",
+        "AIFL_AUS_2006"
       ],
-      "choices": "Austin 'Roos (NCAA_DIII, 2026) — `!stats NCAA_DIII_AUS_2026`\nAustin Falcons (IND, 2026) — `!stats IND_AUS_2026`\nAustralia (INT, 2026) — `!stats INT_AUS_2026`\nAustin Wild (AAL, 2021) — `!stats AAL_AUS_2021`\nAustin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`",
+      "choices": "Austin 'Roos (NCAA_DIII, 2026) — `!stats NCAA_DIII_AUS_2026`\nAustin Falcons (IND, 2026) — `!stats IND_AUS_2026`\nAustralia (INT, 2026) — `!stats INT_AUS_2026`\nAustin Wild (AAL, 2021) — `!stats AAL_AUS_2021`\nAustin Wild (IAFL, 2019) — `!stats IAFL_AUS_2019`\nAugusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`",
       "all_keys": [
         "NCAA_DIII_AUS_2026",
         "IND_AUS_2026",
         "INT_AUS_2026",
         "AAL_AUS_2021",
         "IAFL_AUS_2019",
-        "AAL_AUS_2018"
+        "AAL_AUS_2018",
+        "AIFL_AUS_2006"
       ]
     },
     "'roos": {
@@ -75218,12 +75227,13 @@
       "choices": "Straubing Spiders (GFL, 2026) — `!stats GFL_STS_2026`"
     },
     "sts": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "GFL2_STS_2027",
-        "GFL_STS_2026"
+        "GFL_STS_2026",
+        "AIFL_STS_2006"
       ],
-      "choices": "Straubing Spiders (GFL2, 2027) — `!stats GFL2_STS_2027`\nStraubing Spiders (GFL, 2026) — `!stats GFL_STS_2026`"
+      "choices": "Straubing Spiders (GFL2, 2027) — `!stats GFL2_STS_2027`\nStraubing Spiders (GFL, 2026) — `!stats GFL_STS_2026`\nSteubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
     },
     "straubing spiders": {
       "count": 2,
@@ -181399,18 +181409,20 @@
       "choices": "Austin Wranglers (AFL_US, 2006) — `!stats AFL_US_AUS_2006`"
     },
     "aus 2006": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIFL_AUS_2006",
         "AFL_US_AUS_2006"
       ],
-      "choices": "Austin Wranglers (AFL_US, 2006) — `!stats AFL_US_AUS_2006`"
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`\nAustin Wranglers (AFL_US, 2006) — `!stats AFL_US_AUS_2006`"
     },
     "aus_2006": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIFL_AUS_2006",
         "AFL_US_AUS_2006"
       ],
-      "choices": "Austin Wranglers (AFL_US, 2006) — `!stats AFL_US_AUS_2006`"
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`\nAustin Wranglers (AFL_US, 2006) — `!stats AFL_US_AUS_2006`"
     },
     "austin wranglers 2006": {
       "count": 1,
@@ -341572,35 +341584,39 @@
       "choices": "New Mexico Stars (IFL, 2012) — `!stats IFL_NMS_2012`"
     },
     "reading_express": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFL_RDE_2012",
-        "AIFA_RDE_2010"
+        "AIFA_RDE_2010",
+        "AIFL_RDE_2006"
       ],
-      "choices": "Reading Express (IFL, 2012) — `!stats IFL_RDE_2012`\nReading Express (AIFA, 2010) — `!stats AIFA_RDE_2010`",
+      "choices": "Reading Express (IFL, 2012) — `!stats IFL_RDE_2012`\nReading Express (AIFA, 2010) — `!stats AIFA_RDE_2010`\nReading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`",
       "all_keys": [
         "IFL_RDE_2012",
         "IFL_RDE_2011",
         "AIFA_RDE_2010",
         "AIFA_RDE_2009",
         "AIFA_RDE_2008",
-        "AIFA_RDE_2007"
+        "AIFA_RDE_2007",
+        "AIFL_RDE_2006"
       ]
     },
     "reading express": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFL_RDE_2012",
-        "AIFA_RDE_2010"
+        "AIFA_RDE_2010",
+        "AIFL_RDE_2006"
       ],
-      "choices": "Reading Express (IFL, 2012) — `!stats IFL_RDE_2012`\nReading Express (AIFA, 2010) — `!stats AIFA_RDE_2010`",
+      "choices": "Reading Express (IFL, 2012) — `!stats IFL_RDE_2012`\nReading Express (AIFA, 2010) — `!stats AIFA_RDE_2010`\nReading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`",
       "all_keys": [
         "IFL_RDE_2012",
         "IFL_RDE_2011",
         "AIFA_RDE_2010",
         "AIFA_RDE_2009",
         "AIFA_RDE_2008",
-        "AIFA_RDE_2007"
+        "AIFA_RDE_2007",
+        "AIFL_RDE_2006"
       ]
     },
     "reading_express_2012": {
@@ -341650,19 +341666,21 @@
       "choices": "Reading Express (IFL, 2012) — `!stats IFL_RDE_2012`"
     },
     "rde": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFL_RDE_2012",
-        "AIFA_RDE_2010"
+        "AIFA_RDE_2010",
+        "AIFL_RDE_2006"
       ],
-      "choices": "Reading Express (IFL, 2012) — `!stats IFL_RDE_2012`\nReading Express (AIFA, 2010) — `!stats AIFA_RDE_2010`",
+      "choices": "Reading Express (IFL, 2012) — `!stats IFL_RDE_2012`\nReading Express (AIFA, 2010) — `!stats AIFA_RDE_2010`\nReading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`",
       "all_keys": [
         "IFL_RDE_2012",
         "IFL_RDE_2011",
         "AIFA_RDE_2010",
         "AIFA_RDE_2009",
         "AIFA_RDE_2008",
-        "AIFA_RDE_2007"
+        "AIFA_RDE_2007",
+        "AIFL_RDE_2006"
       ]
     },
     "rde 2012": {
@@ -365957,12 +365975,13 @@
       "choices": "Cape Fear Heroes (AIF, 2014) — `!stats AIF_CFH_2014`"
     },
     "ror": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "AIF_ROR_2014",
-        "AIFA_ROR_2009"
+        "AIFA_ROR_2009",
+        "AIFL_ROR_2006"
       ],
-      "choices": "Rochester Raiders (AIF, 2014) — `!stats AIF_ROR_2014`\nRochester Raiders (AIFA, 2009) — `!stats AIFA_ROR_2009`"
+      "choices": "Rochester Raiders (AIF, 2014) — `!stats AIF_ROR_2014`\nRochester Raiders (AIFA, 2009) — `!stats AIFA_ROR_2009`\nRome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
     },
     "aif_ror": {
       "count": 1,
@@ -368348,14 +368367,16 @@
       "choices": "Cleveland Saints (AIF, 2015) — `!stats AIF_CLS_2015`"
     },
     "csh": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AIF_CSH_2016"
+        "AIF_CSH_2016",
+        "AIFL_CSH_2005"
       ],
-      "choices": "Carolina Silverhawks (AIF, 2016) — `!stats AIF_CSH_2016`",
+      "choices": "Carolina Silverhawks (AIF, 2016) — `!stats AIF_CSH_2016`\nCarolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`",
       "all_keys": [
         "AIF_CSH_2016",
-        "AIF_CSH_2015"
+        "AIF_CSH_2015",
+        "AIFL_CSH_2005"
       ]
     },
     "aif_csh": {
@@ -374276,14 +374297,17 @@
       ]
     },
     "clg": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AIFA_CLG_2008"
+        "AIFA_CLG_2008",
+        "AIFL_CLG_2006"
       ],
-      "choices": "Canton Legends (AIFA, 2008) — `!stats AIFA_CLG_2008`",
+      "choices": "Canton Legends (AIFA, 2008) — `!stats AIFA_CLG_2008`\nCanton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`",
       "all_keys": [
         "AIFA_CLG_2008",
-        "AIFA_CLG_2007"
+        "AIFA_CLG_2007",
+        "AIFL_CLG_2006",
+        "AIFL_CLG_2005"
       ]
     },
     "aifa_clg": {
@@ -374351,25 +374375,31 @@
       "choices": "Canton Legends (AIFA, 2007) — `!stats AIFA_CLG_2007`"
     },
     "canton legends": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AIFA_CLG_2008"
+        "AIFA_CLG_2008",
+        "AIFL_CLG_2006"
       ],
-      "choices": "Canton Legends (AIFA, 2008) — `!stats AIFA_CLG_2008`",
+      "choices": "Canton Legends (AIFA, 2008) — `!stats AIFA_CLG_2008`\nCanton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`",
       "all_keys": [
         "AIFA_CLG_2008",
-        "AIFA_CLG_2007"
+        "AIFA_CLG_2007",
+        "AIFL_CLG_2006",
+        "AIFL_CLG_2005"
       ]
     },
     "canton_legends": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AIFA_CLG_2008"
+        "AIFA_CLG_2008",
+        "AIFL_CLG_2006"
       ],
-      "choices": "Canton Legends (AIFA, 2008) — `!stats AIFA_CLG_2008`",
+      "choices": "Canton Legends (AIFA, 2008) — `!stats AIFA_CLG_2008`\nCanton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`",
       "all_keys": [
         "AIFA_CLG_2008",
-        "AIFA_CLG_2007"
+        "AIFA_CLG_2007",
+        "AIFL_CLG_2006",
+        "AIFL_CLG_2005"
       ]
     },
     "canton legends 2007": {
@@ -374606,14 +374636,16 @@
       "choices": "Tallahassee Titans (AIFA, 2007) — `!stats AIFA_TAT_2007`"
     },
     "hnh": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AIFA_HNH_2008"
+        "AIFA_HNH_2008",
+        "AIFL_HNH_2006"
       ],
-      "choices": "Huntington Heroes (AIFA, 2008) — `!stats AIFA_HNH_2008`",
+      "choices": "Huntington Heroes (AIFA, 2008) — `!stats AIFA_HNH_2008`\nHuntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`",
       "all_keys": [
         "AIFA_HNH_2008",
-        "AIFA_HNH_2007"
+        "AIFA_HNH_2007",
+        "AIFL_HNH_2006"
       ]
     },
     "aifa_hnh": {
@@ -374681,25 +374713,29 @@
       "choices": "Huntington Heroes (AIFA, 2007) — `!stats AIFA_HNH_2007`"
     },
     "huntington heroes": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AIFA_HNH_2008"
+        "AIFA_HNH_2008",
+        "AIFL_HNH_2006"
       ],
-      "choices": "Huntington Heroes (AIFA, 2008) — `!stats AIFA_HNH_2008`",
+      "choices": "Huntington Heroes (AIFA, 2008) — `!stats AIFA_HNH_2008`\nHuntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`",
       "all_keys": [
         "AIFA_HNH_2008",
-        "AIFA_HNH_2007"
+        "AIFA_HNH_2007",
+        "AIFL_HNH_2006"
       ]
     },
     "huntington_heroes": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AIFA_HNH_2008"
+        "AIFA_HNH_2008",
+        "AIFL_HNH_2006"
       ],
-      "choices": "Huntington Heroes (AIFA, 2008) — `!stats AIFA_HNH_2008`",
+      "choices": "Huntington Heroes (AIFA, 2008) — `!stats AIFA_HNH_2008`\nHuntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`",
       "all_keys": [
         "AIFA_HNH_2008",
-        "AIFA_HNH_2007"
+        "AIFA_HNH_2007",
+        "AIFL_HNH_2006"
       ]
     },
     "huntington heroes 2007": {
@@ -375200,11 +375236,17 @@
       "choices": "Pittsburgh RiverRats (AIFA, 2007) — `!stats AIFA_PRR_2007`"
     },
     "jrh": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AIFA_JRH_2007"
+        "AIFA_JRH_2007",
+        "AIFL_JRH_2006"
       ],
-      "choices": "Johnstown Riverhawks (AIFA, 2007) — `!stats AIFA_JRH_2007`"
+      "choices": "Johnstown Riverhawks (AIFA, 2007) — `!stats AIFA_JRH_2007`\nJohnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`",
+      "all_keys": [
+        "AIFA_JRH_2007",
+        "AIFL_JRH_2006",
+        "AIFL_JRH_2005"
+      ]
     },
     "aifa_jrh": {
       "count": 1,
@@ -375263,18 +375305,30 @@
       "choices": "Johnstown Riverhawks (AIFA, 2007) — `!stats AIFA_JRH_2007`"
     },
     "johnstown riverhawks": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AIFA_JRH_2007"
+        "AIFA_JRH_2007",
+        "AIFL_JRH_2006"
       ],
-      "choices": "Johnstown Riverhawks (AIFA, 2007) — `!stats AIFA_JRH_2007`"
+      "choices": "Johnstown Riverhawks (AIFA, 2007) — `!stats AIFA_JRH_2007`\nJohnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`",
+      "all_keys": [
+        "AIFA_JRH_2007",
+        "AIFL_JRH_2006",
+        "AIFL_JRH_2005"
+      ]
     },
     "johnstown_riverhawks": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AIFA_JRH_2007"
+        "AIFA_JRH_2007",
+        "AIFL_JRH_2006"
       ],
-      "choices": "Johnstown Riverhawks (AIFA, 2007) — `!stats AIFA_JRH_2007`"
+      "choices": "Johnstown Riverhawks (AIFA, 2007) — `!stats AIFA_JRH_2007`\nJohnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`",
+      "all_keys": [
+        "AIFA_JRH_2007",
+        "AIFL_JRH_2006",
+        "AIFL_JRH_2005"
+      ]
     },
     "johnstown riverhawks 2007": {
       "count": 1,
@@ -375494,15 +375548,17 @@
       "choices": "Montgomery Bears (AIFA, 2007) — `!stats AIFA_MGB_2007`"
     },
     "flp": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AIFA_FLP_2009"
+        "AIFA_FLP_2009",
+        "AIFL_FLP_2006"
       ],
-      "choices": "Florence Phantoms (AIFA, 2009) — `!stats AIFA_FLP_2009`",
+      "choices": "Florence Phantoms (AIFA, 2009) — `!stats AIFA_FLP_2009`\nFlorence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`",
       "all_keys": [
         "AIFA_FLP_2009",
         "AIFA_FLP_2008",
-        "AIFA_FLP_2007"
+        "AIFA_FLP_2007",
+        "AIFL_FLP_2006"
       ]
     },
     "aifa_flp": {
@@ -375572,27 +375628,31 @@
       "choices": "Florence Phantoms (AIFA, 2007) — `!stats AIFA_FLP_2007`"
     },
     "florence phantoms": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AIFA_FLP_2009"
+        "AIFA_FLP_2009",
+        "AIFL_FLP_2006"
       ],
-      "choices": "Florence Phantoms (AIFA, 2009) — `!stats AIFA_FLP_2009`",
+      "choices": "Florence Phantoms (AIFA, 2009) — `!stats AIFA_FLP_2009`\nFlorence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`",
       "all_keys": [
         "AIFA_FLP_2009",
         "AIFA_FLP_2008",
-        "AIFA_FLP_2007"
+        "AIFA_FLP_2007",
+        "AIFL_FLP_2006"
       ]
     },
     "florence_phantoms": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AIFA_FLP_2009"
+        "AIFA_FLP_2009",
+        "AIFL_FLP_2006"
       ],
-      "choices": "Florence Phantoms (AIFA, 2009) — `!stats AIFA_FLP_2009`",
+      "choices": "Florence Phantoms (AIFA, 2009) — `!stats AIFA_FLP_2009`\nFlorence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`",
       "all_keys": [
         "AIFA_FLP_2009",
         "AIFA_FLP_2008",
-        "AIFA_FLP_2007"
+        "AIFA_FLP_2007",
+        "AIFL_FLP_2006"
       ]
     },
     "florence phantoms 2007": {
@@ -375686,11 +375746,17 @@
       ]
     },
     "erf": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AIFA_ERF_2007"
+        "AIFA_ERF_2007",
+        "AIFL_ERF_2006"
       ],
-      "choices": "Erie Freeze (AIFA, 2007) — `!stats AIFA_ERF_2007`"
+      "choices": "Erie Freeze (AIFA, 2007) — `!stats AIFA_ERF_2007`\nErie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`",
+      "all_keys": [
+        "AIFA_ERF_2007",
+        "AIFL_ERF_2006",
+        "AIFL_ERF_2005"
+      ]
     },
     "aifa_erf": {
       "count": 1,
@@ -375749,18 +375815,30 @@
       "choices": "Erie Freeze (AIFA, 2007) — `!stats AIFA_ERF_2007`"
     },
     "erie freeze": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AIFA_ERF_2007"
+        "AIFA_ERF_2007",
+        "AIFL_ERF_2006"
       ],
-      "choices": "Erie Freeze (AIFA, 2007) — `!stats AIFA_ERF_2007`"
+      "choices": "Erie Freeze (AIFA, 2007) — `!stats AIFA_ERF_2007`\nErie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`",
+      "all_keys": [
+        "AIFA_ERF_2007",
+        "AIFL_ERF_2006",
+        "AIFL_ERF_2005"
+      ]
     },
     "erie_freeze": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AIFA_ERF_2007"
+        "AIFA_ERF_2007",
+        "AIFL_ERF_2006"
       ],
-      "choices": "Erie Freeze (AIFA, 2007) — `!stats AIFA_ERF_2007`"
+      "choices": "Erie Freeze (AIFA, 2007) — `!stats AIFA_ERF_2007`\nErie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`",
+      "all_keys": [
+        "AIFA_ERF_2007",
+        "AIFL_ERF_2006",
+        "AIFL_ERF_2005"
+      ]
     },
     "erie freeze 2007": {
       "count": 1,
@@ -382542,6 +382620,4255 @@
         "AIFA_NJK_2010"
       ],
       "choices": "New Jersey Kings (AIFA, 2010) — `!stats AIFA_NJK_2010`"
+    },
+    "aifl_rib": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`",
+      "all_keys": [
+        "AIFL_RIB_2006",
+        "AIFL_RIB_2005"
+      ]
+    },
+    "aifl_rib_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2005"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2005) — `!stats AIFL_RIB_2005`"
+    },
+    "rib 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2005"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2005) — `!stats AIFL_RIB_2005`"
+    },
+    "rib_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2005"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2005) — `!stats AIFL_RIB_2005`"
+    },
+    "aifl rib": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`",
+      "all_keys": [
+        "AIFL_RIB_2006",
+        "AIFL_RIB_2005"
+      ]
+    },
+    "aifl rib 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2005"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2005) — `!stats AIFL_RIB_2005`"
+    },
+    "aifl aifl_rib 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2005"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2005) — `!stats AIFL_RIB_2005`"
+    },
+    "aifl_aifl_rib_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2005"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2005) — `!stats AIFL_RIB_2005`"
+    },
+    "richmond bandits": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`",
+      "all_keys": [
+        "AIFL_RIB_2006",
+        "AIFL_RIB_2005"
+      ]
+    },
+    "richmond_bandits": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`",
+      "all_keys": [
+        "AIFL_RIB_2006",
+        "AIFL_RIB_2005"
+      ]
+    },
+    "richmond bandits 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2005"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2005) — `!stats AIFL_RIB_2005`"
+    },
+    "richmond_bandits_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2005"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2005) — `!stats AIFL_RIB_2005`"
+    },
+    "aifl richmond bandits": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`",
+      "all_keys": [
+        "AIFL_RIB_2006",
+        "AIFL_RIB_2005"
+      ]
+    },
+    "aifl_richmond_bandits": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`",
+      "all_keys": [
+        "AIFL_RIB_2006",
+        "AIFL_RIB_2005"
+      ]
+    },
+    "aifl richmond bandits 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2005"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2005) — `!stats AIFL_RIB_2005`"
+    },
+    "aifl_richmond_bandits_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2005"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2005) — `!stats AIFL_RIB_2005`"
+    },
+    "richmond bandits aifl 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2005"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2005) — `!stats AIFL_RIB_2005`"
+    },
+    "richmond_bandits_aifl_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2005"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2005) — `!stats AIFL_RIB_2005`"
+    },
+    "richmond bandits aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`",
+      "all_keys": [
+        "AIFL_RIB_2006",
+        "AIFL_RIB_2005"
+      ]
+    },
+    "richmond_bandits_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`",
+      "all_keys": [
+        "AIFL_RIB_2006",
+        "AIFL_RIB_2005"
+      ]
+    },
+    "aifl_erf": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`",
+      "all_keys": [
+        "AIFL_ERF_2006",
+        "AIFL_ERF_2005"
+      ]
+    },
+    "aifl_erf_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2005"
+      ],
+      "choices": "Erie Freeze (AIFL, 2005) — `!stats AIFL_ERF_2005`"
+    },
+    "erf 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2005"
+      ],
+      "choices": "Erie Freeze (AIFL, 2005) — `!stats AIFL_ERF_2005`"
+    },
+    "erf_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2005"
+      ],
+      "choices": "Erie Freeze (AIFL, 2005) — `!stats AIFL_ERF_2005`"
+    },
+    "aifl erf": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`",
+      "all_keys": [
+        "AIFL_ERF_2006",
+        "AIFL_ERF_2005"
+      ]
+    },
+    "aifl erf 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2005"
+      ],
+      "choices": "Erie Freeze (AIFL, 2005) — `!stats AIFL_ERF_2005`"
+    },
+    "aifl aifl_erf 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2005"
+      ],
+      "choices": "Erie Freeze (AIFL, 2005) — `!stats AIFL_ERF_2005`"
+    },
+    "aifl_aifl_erf_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2005"
+      ],
+      "choices": "Erie Freeze (AIFL, 2005) — `!stats AIFL_ERF_2005`"
+    },
+    "erie freeze 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2005"
+      ],
+      "choices": "Erie Freeze (AIFL, 2005) — `!stats AIFL_ERF_2005`"
+    },
+    "erie_freeze_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2005"
+      ],
+      "choices": "Erie Freeze (AIFL, 2005) — `!stats AIFL_ERF_2005`"
+    },
+    "aifl erie freeze": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`",
+      "all_keys": [
+        "AIFL_ERF_2006",
+        "AIFL_ERF_2005"
+      ]
+    },
+    "aifl_erie_freeze": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`",
+      "all_keys": [
+        "AIFL_ERF_2006",
+        "AIFL_ERF_2005"
+      ]
+    },
+    "aifl erie freeze 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2005"
+      ],
+      "choices": "Erie Freeze (AIFL, 2005) — `!stats AIFL_ERF_2005`"
+    },
+    "aifl_erie_freeze_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2005"
+      ],
+      "choices": "Erie Freeze (AIFL, 2005) — `!stats AIFL_ERF_2005`"
+    },
+    "erie freeze aifl 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2005"
+      ],
+      "choices": "Erie Freeze (AIFL, 2005) — `!stats AIFL_ERF_2005`"
+    },
+    "erie_freeze_aifl_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2005"
+      ],
+      "choices": "Erie Freeze (AIFL, 2005) — `!stats AIFL_ERF_2005`"
+    },
+    "erie freeze aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`",
+      "all_keys": [
+        "AIFL_ERF_2006",
+        "AIFL_ERF_2005"
+      ]
+    },
+    "erie_freeze_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`",
+      "all_keys": [
+        "AIFL_ERF_2006",
+        "AIFL_ERF_2005"
+      ]
+    },
+    "aifl_clg": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`",
+      "all_keys": [
+        "AIFL_CLG_2006",
+        "AIFL_CLG_2005"
+      ]
+    },
+    "aifl_clg_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2005"
+      ],
+      "choices": "Canton Legends (AIFL, 2005) — `!stats AIFL_CLG_2005`"
+    },
+    "clg 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2005"
+      ],
+      "choices": "Canton Legends (AIFL, 2005) — `!stats AIFL_CLG_2005`"
+    },
+    "clg_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2005"
+      ],
+      "choices": "Canton Legends (AIFL, 2005) — `!stats AIFL_CLG_2005`"
+    },
+    "aifl clg": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`",
+      "all_keys": [
+        "AIFL_CLG_2006",
+        "AIFL_CLG_2005"
+      ]
+    },
+    "aifl clg 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2005"
+      ],
+      "choices": "Canton Legends (AIFL, 2005) — `!stats AIFL_CLG_2005`"
+    },
+    "aifl aifl_clg 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2005"
+      ],
+      "choices": "Canton Legends (AIFL, 2005) — `!stats AIFL_CLG_2005`"
+    },
+    "aifl_aifl_clg_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2005"
+      ],
+      "choices": "Canton Legends (AIFL, 2005) — `!stats AIFL_CLG_2005`"
+    },
+    "canton legends 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2005"
+      ],
+      "choices": "Canton Legends (AIFL, 2005) — `!stats AIFL_CLG_2005`"
+    },
+    "canton_legends_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2005"
+      ],
+      "choices": "Canton Legends (AIFL, 2005) — `!stats AIFL_CLG_2005`"
+    },
+    "aifl canton legends": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`",
+      "all_keys": [
+        "AIFL_CLG_2006",
+        "AIFL_CLG_2005"
+      ]
+    },
+    "aifl_canton_legends": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`",
+      "all_keys": [
+        "AIFL_CLG_2006",
+        "AIFL_CLG_2005"
+      ]
+    },
+    "aifl canton legends 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2005"
+      ],
+      "choices": "Canton Legends (AIFL, 2005) — `!stats AIFL_CLG_2005`"
+    },
+    "aifl_canton_legends_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2005"
+      ],
+      "choices": "Canton Legends (AIFL, 2005) — `!stats AIFL_CLG_2005`"
+    },
+    "canton legends aifl 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2005"
+      ],
+      "choices": "Canton Legends (AIFL, 2005) — `!stats AIFL_CLG_2005`"
+    },
+    "canton_legends_aifl_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2005"
+      ],
+      "choices": "Canton Legends (AIFL, 2005) — `!stats AIFL_CLG_2005`"
+    },
+    "canton legends aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`",
+      "all_keys": [
+        "AIFL_CLG_2006",
+        "AIFL_CLG_2005"
+      ]
+    },
+    "canton_legends_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`",
+      "all_keys": [
+        "AIFL_CLG_2006",
+        "AIFL_CLG_2005"
+      ]
+    },
+    "aifl_jrh": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`",
+      "all_keys": [
+        "AIFL_JRH_2006",
+        "AIFL_JRH_2005"
+      ]
+    },
+    "aifl_jrh_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2005"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2005) — `!stats AIFL_JRH_2005`"
+    },
+    "jrh 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2005"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2005) — `!stats AIFL_JRH_2005`"
+    },
+    "jrh_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2005"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2005) — `!stats AIFL_JRH_2005`"
+    },
+    "aifl jrh": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`",
+      "all_keys": [
+        "AIFL_JRH_2006",
+        "AIFL_JRH_2005"
+      ]
+    },
+    "aifl jrh 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2005"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2005) — `!stats AIFL_JRH_2005`"
+    },
+    "aifl aifl_jrh 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2005"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2005) — `!stats AIFL_JRH_2005`"
+    },
+    "aifl_aifl_jrh_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2005"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2005) — `!stats AIFL_JRH_2005`"
+    },
+    "johnstown riverhawks 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2005"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2005) — `!stats AIFL_JRH_2005`"
+    },
+    "johnstown_riverhawks_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2005"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2005) — `!stats AIFL_JRH_2005`"
+    },
+    "aifl johnstown riverhawks": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`",
+      "all_keys": [
+        "AIFL_JRH_2006",
+        "AIFL_JRH_2005"
+      ]
+    },
+    "aifl_johnstown_riverhawks": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`",
+      "all_keys": [
+        "AIFL_JRH_2006",
+        "AIFL_JRH_2005"
+      ]
+    },
+    "aifl johnstown riverhawks 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2005"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2005) — `!stats AIFL_JRH_2005`"
+    },
+    "aifl_johnstown_riverhawks_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2005"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2005) — `!stats AIFL_JRH_2005`"
+    },
+    "johnstown riverhawks aifl 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2005"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2005) — `!stats AIFL_JRH_2005`"
+    },
+    "johnstown_riverhawks_aifl_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2005"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2005) — `!stats AIFL_JRH_2005`"
+    },
+    "johnstown riverhawks aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`",
+      "all_keys": [
+        "AIFL_JRH_2006",
+        "AIFL_JRH_2005"
+      ]
+    },
+    "johnstown_riverhawks_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`",
+      "all_keys": [
+        "AIFL_JRH_2006",
+        "AIFL_JRH_2005"
+      ]
+    },
+    "rar": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`",
+      "all_keys": [
+        "AIFL_RAR_2006",
+        "AIFL_RAR_2005"
+      ]
+    },
+    "aifl_rar": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`",
+      "all_keys": [
+        "AIFL_RAR_2006",
+        "AIFL_RAR_2005"
+      ]
+    },
+    "aifl_rar_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2005"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2005) — `!stats AIFL_RAR_2005`"
+    },
+    "rar 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2005"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2005) — `!stats AIFL_RAR_2005`"
+    },
+    "rar_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2005"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2005) — `!stats AIFL_RAR_2005`"
+    },
+    "aifl rar": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`",
+      "all_keys": [
+        "AIFL_RAR_2006",
+        "AIFL_RAR_2005"
+      ]
+    },
+    "aifl rar 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2005"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2005) — `!stats AIFL_RAR_2005`"
+    },
+    "aifl aifl_rar 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2005"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2005) — `!stats AIFL_RAR_2005`"
+    },
+    "aifl_aifl_rar_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2005"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2005) — `!stats AIFL_RAR_2005`"
+    },
+    "raleigh rebels": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`",
+      "all_keys": [
+        "AIFL_RAR_2006",
+        "AIFL_RAR_2005"
+      ]
+    },
+    "raleigh_rebels": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`",
+      "all_keys": [
+        "AIFL_RAR_2006",
+        "AIFL_RAR_2005"
+      ]
+    },
+    "raleigh rebels 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2005"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2005) — `!stats AIFL_RAR_2005`"
+    },
+    "raleigh_rebels_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2005"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2005) — `!stats AIFL_RAR_2005`"
+    },
+    "aifl raleigh rebels": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`",
+      "all_keys": [
+        "AIFL_RAR_2006",
+        "AIFL_RAR_2005"
+      ]
+    },
+    "aifl_raleigh_rebels": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`",
+      "all_keys": [
+        "AIFL_RAR_2006",
+        "AIFL_RAR_2005"
+      ]
+    },
+    "aifl raleigh rebels 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2005"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2005) — `!stats AIFL_RAR_2005`"
+    },
+    "aifl_raleigh_rebels_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2005"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2005) — `!stats AIFL_RAR_2005`"
+    },
+    "raleigh rebels aifl 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2005"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2005) — `!stats AIFL_RAR_2005`"
+    },
+    "raleigh_rebels_aifl_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2005"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2005) — `!stats AIFL_RAR_2005`"
+    },
+    "raleigh rebels aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`",
+      "all_keys": [
+        "AIFL_RAR_2006",
+        "AIFL_RAR_2005"
+      ]
+    },
+    "raleigh_rebels_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`",
+      "all_keys": [
+        "AIFL_RAR_2006",
+        "AIFL_RAR_2005"
+      ]
+    },
+    "cgr": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "aifl_cgr": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "aifl_cgr_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "cgr 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "cgr_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "aifl cgr": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "aifl cgr 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "aifl aifl_cgr 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "aifl_aifl_cgr_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "carolina ghostriders": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "carolina_ghostriders": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "carolina ghostriders 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "carolina_ghostriders_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "aifl carolina ghostriders": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "aifl_carolina_ghostriders": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "aifl carolina ghostriders 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "aifl_carolina_ghostriders_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "carolina ghostriders aifl 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "carolina_ghostriders_aifl_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "carolina ghostriders aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "carolina_ghostriders_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "aifl ghostriders": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "aifl_ghostriders": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "aifl ghostriders 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "aifl_ghostriders_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "aifl aifl ghostriders": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "aifl_aifl_ghostriders": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "aifl aifl ghostriders 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "aifl_aifl_ghostriders_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "aifl ghostriders aifl 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "aifl_ghostriders_aifl_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "aifl ghostriders aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "aifl_ghostriders_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "greensboro ghostriders": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "greensboro_ghostriders": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "greensboro ghostriders 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "greensboro_ghostriders_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "aifl greensboro ghostriders": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "aifl_greensboro_ghostriders": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "aifl greensboro ghostriders 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "aifl_greensboro_ghostriders_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "greensboro ghostriders aifl 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "greensboro_ghostriders_aifl_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2005"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2005) — `!stats AIFL_CGR_2005`"
+    },
+    "greensboro ghostriders aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "greensboro_ghostriders_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`",
+      "all_keys": [
+        "AIFL_CGR_2006",
+        "AIFL_CGR_2005"
+      ]
+    },
+    "aifl_csh": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "aifl_csh_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "csh 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "csh_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "aifl csh": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "aifl csh 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "aifl aifl_csh 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "aifl_aifl_csh_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "carolina sharks": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "carolina_sharks": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "carolina sharks 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "carolina_sharks_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "aifl carolina sharks": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "aifl_carolina_sharks": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "aifl carolina sharks 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "aifl_carolina_sharks_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "carolina sharks aifl 2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "carolina_sharks_aifl_2005": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "carolina sharks aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "carolina_sharks_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CSH_2005"
+      ],
+      "choices": "Carolina Sharks (AIFL, 2005) — `!stats AIFL_CSH_2005`"
+    },
+    "aifl_clg_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`"
+    },
+    "clg 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`"
+    },
+    "clg_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`"
+    },
+    "aifl clg 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`"
+    },
+    "aifl aifl_clg 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`"
+    },
+    "aifl_aifl_clg_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`"
+    },
+    "canton legends 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`"
+    },
+    "canton_legends_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`"
+    },
+    "aifl canton legends 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`"
+    },
+    "aifl_canton_legends_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`"
+    },
+    "canton legends aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`"
+    },
+    "canton_legends_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CLG_2006"
+      ],
+      "choices": "Canton Legends (AIFL, 2006) — `!stats AIFL_CLG_2006`"
+    },
+    "aifl_ror": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "aifl_ror_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "ror 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "ror_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "aifl ror": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "aifl ror 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "aifl aifl_ror 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "aifl_aifl_ror_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "rome renegades": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "rome_renegades": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "rome renegades 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "rome_renegades_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "aifl rome renegades": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "aifl_rome_renegades": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "aifl rome renegades 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "aifl_rome_renegades_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "rome renegades aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "rome_renegades_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "rome renegades aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "rome_renegades_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_ROR_2006"
+      ],
+      "choices": "Rome Renegades (AIFL, 2006) — `!stats AIFL_ROR_2006`"
+    },
+    "aifl_rde": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "aifl_rde_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "rde 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "rde_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "aifl rde": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "aifl rde 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "aifl aifl_rde 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "aifl_aifl_rde_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "reading express 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "reading_express_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "aifl reading express": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "aifl_reading_express": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "aifl reading express 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "aifl_reading_express_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "reading express aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "reading_express_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "reading express aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "reading_express_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_RDE_2006"
+      ],
+      "choices": "Reading Express (AIFL, 2006) — `!stats AIFL_RDE_2006`"
+    },
+    "aifl_rib_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`"
+    },
+    "rib 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`"
+    },
+    "rib_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`"
+    },
+    "aifl rib 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`"
+    },
+    "aifl aifl_rib 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`"
+    },
+    "aifl_aifl_rib_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`"
+    },
+    "richmond bandits 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`"
+    },
+    "richmond_bandits_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`"
+    },
+    "aifl richmond bandits 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`"
+    },
+    "aifl_richmond_bandits_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`"
+    },
+    "richmond bandits aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`"
+    },
+    "richmond_bandits_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RIB_2006"
+      ],
+      "choices": "Richmond Bandits (AIFL, 2006) — `!stats AIFL_RIB_2006`"
+    },
+    "aifl_erf_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`"
+    },
+    "erf 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`"
+    },
+    "erf_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`"
+    },
+    "aifl erf 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`"
+    },
+    "aifl aifl_erf 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`"
+    },
+    "aifl_aifl_erf_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`"
+    },
+    "erie freeze 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`"
+    },
+    "erie_freeze_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`"
+    },
+    "aifl erie freeze 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`"
+    },
+    "aifl_erie_freeze_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`"
+    },
+    "erie freeze aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`"
+    },
+    "erie_freeze_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_ERF_2006"
+      ],
+      "choices": "Erie Freeze (AIFL, 2006) — `!stats AIFL_ERF_2006`"
+    },
+    "aifl_hnh": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "aifl_hnh_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "hnh 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "hnh_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "aifl hnh": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "aifl hnh 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "aifl aifl_hnh 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "aifl_aifl_hnh_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "huntington heroes 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "huntington_heroes_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "aifl huntington heroes": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "aifl_huntington_heroes": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "aifl huntington heroes 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "aifl_huntington_heroes_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "huntington heroes aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "huntington_heroes_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "huntington heroes aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "huntington_heroes_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_HNH_2006"
+      ],
+      "choices": "Huntington Heroes (AIFL, 2006) — `!stats AIFL_HNH_2006`"
+    },
+    "aifl_rar_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`"
+    },
+    "rar 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`"
+    },
+    "rar_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`"
+    },
+    "aifl rar 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`"
+    },
+    "aifl aifl_rar 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`"
+    },
+    "aifl_aifl_rar_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`"
+    },
+    "raleigh rebels 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`"
+    },
+    "raleigh_rebels_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`"
+    },
+    "aifl raleigh rebels 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`"
+    },
+    "aifl_raleigh_rebels_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`"
+    },
+    "raleigh rebels aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`"
+    },
+    "raleigh_rebels_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_RAR_2006"
+      ],
+      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`"
+    },
+    "aifl_jrh_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`"
+    },
+    "jrh 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`"
+    },
+    "jrh_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`"
+    },
+    "aifl jrh 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`"
+    },
+    "aifl aifl_jrh 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`"
+    },
+    "aifl_aifl_jrh_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`"
+    },
+    "johnstown riverhawks 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`"
+    },
+    "johnstown_riverhawks_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`"
+    },
+    "aifl johnstown riverhawks 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`"
+    },
+    "aifl_johnstown_riverhawks_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`"
+    },
+    "johnstown riverhawks aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`"
+    },
+    "johnstown_riverhawks_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_JRH_2006"
+      ],
+      "choices": "Johnstown Riverhawks (AIFL, 2006) — `!stats AIFL_JRH_2006`"
+    },
+    "cvv": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "aifl_cvv": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "aifl_cvv_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "cvv 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "cvv_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "aifl cvv": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "aifl cvv 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "aifl aifl_cvv 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "aifl_aifl_cvv_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "chattahoochee valley vipers": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "chattahoochee_valley_vipers": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "chattahoochee valley vipers 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "chattahoochee_valley_vipers_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "aifl chattahoochee valley vipers": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "aifl_chattahoochee_valley_vipers": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "aifl chattahoochee valley vipers 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "aifl_chattahoochee_valley_vipers_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "chattahoochee valley vipers aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "chattahoochee_valley_vipers_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "chattahoochee valley vipers aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "chattahoochee_valley_vipers_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVV_2006"
+      ],
+      "choices": "Chattahoochee Valley Vipers (AIFL, 2006) — `!stats AIFL_CVV_2006`"
+    },
+    "dbt": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "aifl_dbt": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "aifl_dbt_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "dbt 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "dbt_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "aifl dbt": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "aifl dbt 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "aifl aifl_dbt 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "aifl_aifl_dbt_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "daytona beach thunder": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "daytona_beach_thunder": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "daytona beach thunder 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "daytona_beach_thunder_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "aifl daytona beach thunder": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "aifl_daytona_beach_thunder": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "aifl daytona beach thunder 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "aifl_daytona_beach_thunder_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "daytona beach thunder aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "daytona_beach_thunder_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "daytona beach thunder aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "daytona_beach_thunder_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_DBT_2006"
+      ],
+      "choices": "Daytona Beach Thunder (AIFL, 2006) — `!stats AIFL_DBT_2006`"
+    },
+    "aifl_aus": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "aifl_aus_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "aifl aus": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "aifl aus 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "aifl aifl_aus 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "aifl_aifl_aus_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "augusta spartans": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "augusta_spartans": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "augusta spartans 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "augusta_spartans_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "aifl augusta spartans": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "aifl_augusta_spartans": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "aifl augusta spartans 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "aifl_augusta_spartans_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "augusta spartans aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "augusta_spartans_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "augusta spartans aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "augusta_spartans_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_AUS_2006"
+      ],
+      "choices": "Augusta Spartans (AIFL, 2006) — `!stats AIFL_AUS_2006`"
+    },
+    "mvs": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "aifl_mvs": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "aifl_mvs_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "mvs 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "mvs_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "aifl mvs": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "aifl mvs 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "aifl aifl_mvs 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "aifl_aifl_mvs_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "miami valley silverbacks": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "miami_valley_silverbacks": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "miami valley silverbacks 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "miami_valley_silverbacks_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "aifl miami valley silverbacks": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "aifl_miami_valley_silverbacks": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "aifl miami valley silverbacks 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "aifl_miami_valley_silverbacks_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "miami valley silverbacks aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "miami_valley_silverbacks_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "miami valley silverbacks aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "miami_valley_silverbacks_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_MVS_2006"
+      ],
+      "choices": "Miami Valley Silverbacks (AIFL, 2006) — `!stats AIFL_MVS_2006`"
+    },
+    "aifl_flp": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "aifl_flp_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "flp 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "flp_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "aifl flp": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "aifl flp 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "aifl aifl_flp 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "aifl_aifl_flp_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "florence phantoms 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "florence_phantoms_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "aifl florence phantoms": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "aifl_florence_phantoms": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "aifl florence phantoms 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "aifl_florence_phantoms_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "florence phantoms aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "florence_phantoms_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "florence phantoms aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "florence_phantoms_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_FLP_2006"
+      ],
+      "choices": "Florence Phantoms (AIFL, 2006) — `!stats AIFL_FLP_2006`"
+    },
+    "aifl_cgr_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "cgr 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "cgr_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "aifl cgr 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "aifl aifl_cgr 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "aifl_aifl_cgr_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "carolina ghostriders 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "carolina_ghostriders_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "aifl carolina ghostriders 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "aifl_carolina_ghostriders_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "carolina ghostriders aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "carolina_ghostriders_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "aifl ghostriders 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "aifl_ghostriders_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "aifl aifl ghostriders 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "aifl_aifl_ghostriders_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "aifl ghostriders aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "aifl_ghostriders_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "greensboro ghostriders 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "greensboro_ghostriders_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "aifl greensboro ghostriders 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "aifl_greensboro_ghostriders_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "greensboro ghostriders aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "greensboro_ghostriders_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CGR_2006"
+      ],
+      "choices": "Carolina Ghostriders (AIFL, 2006) — `!stats AIFL_CGR_2006`"
+    },
+    "aifl_sts": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "aifl_sts_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "sts 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "sts_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "aifl sts": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "aifl sts 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "aifl aifl_sts 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "aifl_aifl_sts_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "steubenville stampede": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "steubenville_stampede": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "steubenville stampede 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "steubenville_stampede_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "aifl steubenville stampede": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "aifl_steubenville_stampede": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "aifl steubenville stampede 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "aifl_steubenville_stampede_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "steubenville stampede aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "steubenville_stampede_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "steubenville stampede aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "steubenville_stampede_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_STS_2006"
+      ],
+      "choices": "Steubenville Stampede (AIFL, 2006) — `!stats AIFL_STS_2006`"
+    },
+    "sys": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "aifl_sys": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "aifl_sys_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "sys 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "sys_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "aifl sys": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "aifl sys 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "aifl aifl_sys 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "aifl_aifl_sys_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "syracuse soldiers": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "syracuse_soldiers": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "syracuse soldiers 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "syracuse_soldiers_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "aifl syracuse soldiers": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "aifl_syracuse_soldiers": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "aifl syracuse soldiers 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "aifl_syracuse_soldiers_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "syracuse soldiers aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "syracuse_soldiers_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "syracuse soldiers aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "syracuse_soldiers_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_SYS_2006"
+      ],
+      "choices": "Syracuse Soldiers (AIFL, 2006) — `!stats AIFL_SYS_2006`"
+    },
+    "cbh": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "aifl_cbh": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "aifl_cbh_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "cbh 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "cbh_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "aifl cbh": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "aifl cbh 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "aifl aifl_cbh 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "aifl_aifl_cbh_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "columbus blackhawks": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "columbus_blackhawks": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "columbus blackhawks 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "columbus_blackhawks_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "aifl columbus blackhawks": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "aifl_columbus_blackhawks": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "aifl columbus blackhawks 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "aifl_columbus_blackhawks_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "columbus blackhawks aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "columbus_blackhawks_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "columbus blackhawks aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "columbus_blackhawks_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CBH_2006"
+      ],
+      "choices": "Columbus Blackhawks (AIFL, 2006) — `!stats AIFL_CBH_2006`"
+    },
+    "phs": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "aifl_phs": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "aifl_phs_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "phs 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "phs_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "aifl phs": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "aifl phs 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "aifl aifl_phs 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "aifl_aifl_phs_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "philadelphia scorpions": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "philadelphia_scorpions": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "philadelphia scorpions 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "philadelphia_scorpions_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "aifl philadelphia scorpions": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "aifl_philadelphia_scorpions": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "aifl philadelphia scorpions 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "aifl_philadelphia_scorpions_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "philadelphia scorpions aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "philadelphia_scorpions_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "philadelphia scorpions aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "philadelphia_scorpions_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_PHS_2006"
+      ],
+      "choices": "Philadelphia Scorpions (AIFL, 2006) — `!stats AIFL_PHS_2006`"
+    },
+    "agc": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl_agc": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl_agc_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "agc 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "agc_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl agc": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl agc 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl aifl_agc 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl_aifl_agc_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl ghostchasers": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl_ghostchasers": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl ghostchasers 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl_ghostchasers_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl aifl ghostchasers": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl_aifl_ghostchasers": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl aifl ghostchasers 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl_aifl_ghostchasers_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl ghostchasers aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl_ghostchasers_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl ghostchasers aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "aifl_ghostchasers_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "ghostchasers": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "ghostchasers 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "ghostchasers_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "ghostchasers aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "ghostchasers_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "ghostchasers aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "ghostchasers_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_AGC_2006"
+      ],
+      "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
+    },
+    "cvc": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "aifl_cvc": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "aifl_cvc_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "cvc 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "cvc_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "aifl cvc": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "aifl cvc 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "aifl aifl_cvc 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "aifl_aifl_cvc_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "cumberland valley cardinals": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "cumberland_valley_cardinals": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "cumberland valley cardinals 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "cumberland_valley_cardinals_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "aifl cumberland valley cardinals": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "aifl_cumberland_valley_cardinals": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "aifl cumberland valley cardinals 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "aifl_cumberland_valley_cardinals_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "cumberland valley cardinals aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "cumberland_valley_cardinals_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "cumberland valley cardinals aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "cumberland_valley_cardinals_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "pennsylvania cardinals": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "pennsylvania_cardinals": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "pennsylvania cardinals 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "pennsylvania_cardinals_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "aifl pennsylvania cardinals": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "aifl_pennsylvania_cardinals": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "aifl pennsylvania cardinals 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "aifl_pennsylvania_cardinals_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "pennsylvania cardinals aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "pennsylvania_cardinals_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "pennsylvania cardinals aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "pennsylvania_cardinals_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_CVC_2006"
+      ],
+      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+    },
+    "aifl_bib": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "aifl_bib_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "bib 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "bib_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "aifl bib": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "aifl bib 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "aifl aifl_bib 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "aifl_aifl_bib_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "binghamton brigadiers": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "binghamton_brigadiers": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "binghamton brigadiers 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "binghamton_brigadiers_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "aifl binghamton brigadiers": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "aifl_binghamton_brigadiers": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "aifl binghamton brigadiers 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "aifl_binghamton_brigadiers_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "binghamton brigadiers aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "binghamton_brigadiers_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "binghamton brigadiers aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "binghamton_brigadiers_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "binghamton brigade": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "binghamton_brigade": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "binghamton brigade 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "binghamton_brigade_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "aifl binghamton brigade": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "aifl_binghamton_brigade": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "aifl binghamton brigade 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "aifl_binghamton_brigade_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "binghamton brigade aifl 2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "binghamton_brigade_aifl_2006": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "binghamton brigade aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
+    },
+    "binghamton_brigade_aifl": {
+      "count": 1,
+      "keys": [
+        "AIFL_BIB_2006"
+      ],
+      "choices": "Binghamton Brigadiers (AIFL, 2006) — `!stats AIFL_BIB_2006`"
     }
   },
   "teams": {
@@ -441895,6 +446222,286 @@
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifa_historical/njk.png",
       "file": "teams/historical/aifa_2010.json",
       "position": 15
+    },
+    "AIFL_RIB_2005": {
+      "id": "AIFL_RIB",
+      "name": "Richmond Bandits",
+      "code": "RIB",
+      "season": 2005,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/rib.png",
+      "file": "teams/historical/aifl_2005.json",
+      "position": 0
+    },
+    "AIFL_ERF_2005": {
+      "id": "AIFL_ERF",
+      "name": "Erie Freeze",
+      "code": "ERF",
+      "season": 2005,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifa_historical/erf.png",
+      "file": "teams/historical/aifl_2005.json",
+      "position": 1
+    },
+    "AIFL_CLG_2005": {
+      "id": "AIFL_CLG",
+      "name": "Canton Legends",
+      "code": "CLG",
+      "season": 2005,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifa_historical/clg.png",
+      "file": "teams/historical/aifl_2005.json",
+      "position": 2
+    },
+    "AIFL_JRH_2005": {
+      "id": "AIFL_JRH",
+      "name": "Johnstown Riverhawks",
+      "code": "JRH",
+      "season": 2005,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifa_historical/jrh.png",
+      "file": "teams/historical/aifl_2005.json",
+      "position": 3
+    },
+    "AIFL_RAR_2005": {
+      "id": "AIFL_RAR",
+      "name": "Raleigh Rebels",
+      "code": "RAR",
+      "season": 2005,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/rar.png",
+      "file": "teams/historical/aifl_2005.json",
+      "position": 4
+    },
+    "AIFL_CGR_2005": {
+      "id": "AIFL_CGR",
+      "name": "Carolina Ghostriders",
+      "code": "CGR",
+      "season": 2005,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/cgr.png",
+      "file": "teams/historical/aifl_2005.json",
+      "position": 5
+    },
+    "AIFL_CSH_2005": {
+      "id": "AIFL_CSH",
+      "name": "Carolina Sharks",
+      "code": "CSH",
+      "season": 2005,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/csh.png",
+      "file": "teams/historical/aifl_2005.json",
+      "position": 6
+    },
+    "AIFL_CLG_2006": {
+      "id": "AIFL_CLG",
+      "name": "Canton Legends",
+      "code": "CLG",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifa_historical/clg.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 0
+    },
+    "AIFL_ROR_2006": {
+      "id": "AIFL_ROR",
+      "name": "Rome Renegades",
+      "code": "ROR",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/ror.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 1
+    },
+    "AIFL_RDE_2006": {
+      "id": "AIFL_RDE",
+      "name": "Reading Express",
+      "code": "RDE",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/rde.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 2
+    },
+    "AIFL_RIB_2006": {
+      "id": "AIFL_RIB",
+      "name": "Richmond Bandits",
+      "code": "RIB",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/rib.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 3
+    },
+    "AIFL_ERF_2006": {
+      "id": "AIFL_ERF",
+      "name": "Erie Freeze",
+      "code": "ERF",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifa_historical/erf.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 4
+    },
+    "AIFL_HNH_2006": {
+      "id": "AIFL_HNH",
+      "name": "Huntington Heroes",
+      "code": "HNH",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifa_historical/hnh.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 5
+    },
+    "AIFL_RAR_2006": {
+      "id": "AIFL_RAR",
+      "name": "Raleigh Rebels",
+      "code": "RAR",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/rar.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 6
+    },
+    "AIFL_JRH_2006": {
+      "id": "AIFL_JRH",
+      "name": "Johnstown Riverhawks",
+      "code": "JRH",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifa_historical/jrh.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 7
+    },
+    "AIFL_CVV_2006": {
+      "id": "AIFL_CVV",
+      "name": "Chattahoochee Valley Vipers",
+      "code": "CVV",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/cvv.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 8
+    },
+    "AIFL_DBT_2006": {
+      "id": "AIFL_DBT",
+      "name": "Daytona Beach Thunder",
+      "code": "DBT",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/dbt.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 9
+    },
+    "AIFL_AUS_2006": {
+      "id": "AIFL_AUS",
+      "name": "Augusta Spartans",
+      "code": "AUS",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/aus.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 10
+    },
+    "AIFL_MVS_2006": {
+      "id": "AIFL_MVS",
+      "name": "Miami Valley Silverbacks",
+      "code": "MVS",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/mvs.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 11
+    },
+    "AIFL_FLP_2006": {
+      "id": "AIFL_FLP",
+      "name": "Florence Phantoms",
+      "code": "FLP",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifa_historical/flp.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 12
+    },
+    "AIFL_CGR_2006": {
+      "id": "AIFL_CGR",
+      "name": "Carolina Ghostriders",
+      "code": "CGR",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/cgr.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 13
+    },
+    "AIFL_STS_2006": {
+      "id": "AIFL_STS",
+      "name": "Steubenville Stampede",
+      "code": "STS",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/sts.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 14
+    },
+    "AIFL_SYS_2006": {
+      "id": "AIFL_SYS",
+      "name": "Syracuse Soldiers",
+      "code": "SYS",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/sys.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 15
+    },
+    "AIFL_CBH_2006": {
+      "id": "AIFL_CBH",
+      "name": "Columbus Blackhawks",
+      "code": "CBH",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/cbh.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 16
+    },
+    "AIFL_PHS_2006": {
+      "id": "AIFL_PHS",
+      "name": "Philadelphia Scorpions",
+      "code": "PHS",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/phs.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 17
+    },
+    "AIFL_AGC_2006": {
+      "id": "AIFL_AGC",
+      "name": "AIFL Ghostchasers",
+      "code": "AGC",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/agc.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 18
+    },
+    "AIFL_CVC_2006": {
+      "id": "AIFL_CVC",
+      "name": "Cumberland Valley Cardinals",
+      "code": "CVC",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/cvc.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 19
+    },
+    "AIFL_BIB_2006": {
+      "id": "AIFL_BIB",
+      "name": "Binghamton Brigadiers",
+      "code": "BIB",
+      "season": 2006,
+      "league": "AIFL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aifl_historical/bib.png",
+      "file": "teams/historical/aifl_2006.json",
+      "position": 20
     }
   }
 }
