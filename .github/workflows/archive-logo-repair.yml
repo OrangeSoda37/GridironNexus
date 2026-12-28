@@ -1,0 +1,172 @@
+name: Repair archive logos
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: archive-add-logos
+jobs:
+  install:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read original artwork from the verified upload
+        run: |
+          original=e182a494f2819aa125e6b7de33db968234a5b064
+          blob=ddade1ad83c24d3053ea80956bfe90745afb48fd
+          if ! git cat-file -e "$blob" 2>/dev/null; then
+            git fetch --no-tags --depth=1 origin "$original"
+          fi
+          git cat-file blob "$blob" > "$RUNNER_TEMP/artwork.txt"
+          test "$(git hash-object "$RUNNER_TEMP/artwork.txt")" = "$blob"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - name: Replace matched helmets
+        run: |
+          python - <<'PY'
+          import json, io, re, hashlib, base64, os, urllib.request, warnings
+          from urllib.parse import urlsplit, urljoin
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from PIL import Image
+          from concurrent.futures import ThreadPoolExecutor
+          warnings.simplefilter("error", Image.DecompressionBombWarning)
+          Image.MAX_IMAGE_PIXELS = 12000000
+          manifest = [
+              [1927, "Haven", "Sylvia", "winner", "team", "f3c99dfce9e18e9463c59cb49913f4193e2458e677389f408902acd6d8394a19", "https://www.maxpreps.com/ks/haven/haven-wildcats/", "Haven artwork supplied by project owner", ""],
+              [1916, "Georgia Tech", "Cumberland (TN)", "loser", "school", "479f8f26399c7050aa0f6192115f4832a7d6235528431cbc078a56731e12e02a", "https://www.commonapp.org/explore/cumberland-university/", "https://www.commonapp.org/static/23dbfce5cf0f37340703d6824fb6902a/cumberland-university_1285.png", ""],
+              [1920, "Holton", "Seneca", "winner", "", "", "", "", "https://www.maxpreps.com/ks/holton/holton-wildcats/"],
+              [1921, "Mandan", "Ashley", "loser", "", "", "", "", "https://www.maxpreps.com/nd/ashley/ashley-aces/"],
+              [1931, "Clarinda", "Sidney", "winner", "", "", "", "", "https://www.maxpreps.com/ia/clarinda/clarinda-cardinals/"],
+              [1920, "Sapulpa", "Guthrie", "loser", "team", "0d8842f8eb44862de909673845423bcd29aeb4c29be9ed3fe51eba2c5b68bd5d", "https://onenet.net/guthrie-public-schools-and-onenet-enable-technology-initiatives-for-in-person-and-remote-teaching/", "https://onenet.net/wp-content/uploads/2020/12/guthrie_fighting_jay.jpg", ""],
+              [1924, "Mooreland", "Supply", "loser", "", "", "", "", "https://www.maxpreps.com/ok/fort-supply/fort-supply-bulldogs/"],
+              [1924, "Mooreland", "Supply", "winner", "", "", "", "", "https://www.maxpreps.com/ok/mooreland/mooreland-bearcats/"],
+              [1914, "Missouri Mines", "Kirksville Osteopaths", "loser", "school", "a33720d6e9d3cf9f6a279d3377232d8c4b1c6f8248260e54b285248d84502cf3", "https://campusguide.com/colleges/a-t-still-university-of-health-sciences/", "https://campusguide.com/images/logos/a-t-still-university-of-health-sciences.webp", ""],
+              [1921, "Painesville Harvey", "Fairport Harding", "winner", "team", "d55e5a74ff7ad8c50895457be9a954b63a15981ba6ecb70a8009230b61b68989", "https://harveyboosters.org/hall-of-fame/", "https://i0.wp.com/harveyboosters.org/wp-content/uploads/2024/11/logo.png?fit=1268%2C947&ssl=1", ""],
+              [1917, "Asheville School", "Lenoir College", "winner", "team", "8f3a9d33401bcfec9af4ea3b978b6e42bdc5e338af65be3aa3cee189ae307298", "https://www.highschoolot.com/story/asheville-school-repeats-ncisaa-d2-girls-track-field-championship/22010603/", "https://wwwcache.highschoolot.com/asset/content/volleyball/2023/01/16/20674717/Asheville-School-DMID1-621avkspo-1280x720.jpg?h=720&w=1280", ""],
+              [1923, "Stigler", "Wilburton", "loser", "", "", "", "", "https://www.maxpreps.com/ok/wilburton/wilburton-diggers/"],
+              [1915, "Sikeston", "Kennett", "loser", "", "", "", "", "https://www.maxpreps.com/mo/kennett/kennett-indians/"],
+              [1917, "Detroit", "Toledo", "winner", "school", "065dd7ee4544108da682daf7e0fc9fd71e79c3d311fad99b81d12e70a873e0a6", "https://seeklogo.com/vector-logo/329120/university-of-detroit-mercy", "https://images.seeklogo.com/logo-png/32/1/university-of-detroit-mercy-logo-png_seeklogo-329120.png", ""],
+              [1913, "Florida", "Southern College", "loser", "school", "eabfe11b11d57c54e4740652b5c84b6501d8ef0940fe49e70ba89910b7d2f297", "https://www.flsouthern.edu/library/archives/fsc-history/history-of-fsc-seals", "https://www.flsouthern.edu/getattachment/a49700c6-9456-4865-b32c-315db2740e4f/1st-seal.png", ""],
+              [1915, "Carlisle Military", "Beaufort", "loser", "school", "e29b649e6d826bd3cba24053d2ae4c20fd27d638689ac69ba82e10ad64b42721", "https://bhs.beaufortschools.net/", "https://resources.finalsite.net/images/f_auto%2Cq_auto/v1663360934/beaufortk12scus/p3e4vdpgt2ot2fjj1noz/Beaufort-High-School_bird.png", "https://www.maxpreps.com/sc/beaufort/beaufort-eagles/"],
+              [1921, "Ada", "Wapanuka", "loser", "", "", "", "", "https://www.maxpreps.com/ok/wapanucka/wapanucka-indians/"],
+              [1927, "Roff", "Lehigh", "winner", "", "", "", "", "https://www.maxpreps.com/ok/roff/roff-tigers/"],
+              [1930, "Aulander", "Creswell", "loser", "", "", "", "", "https://www.maxpreps.com/nc/creswell/creswell-tigers/"],
+              [1914, "Norman", "Guthrie", "loser", "team", "0d8842f8eb44862de909673845423bcd29aeb4c29be9ed3fe51eba2c5b68bd5d", "https://onenet.net/guthrie-public-schools-and-onenet-enable-technology-initiatives-for-in-person-and-remote-teaching/", "https://onenet.net/wp-content/uploads/2020/12/guthrie_fighting_jay.jpg", ""],
+              [1924, "Morris", "Fort Gibson", "winner", "team", "69ccee1f3c55c07a5ea455bd88c4966df6d29def4325ed0884f24ed4c4608861", "https://touchdownfridaynight.com/story/4697/morris-adds-former-eagle-standouts-as-assistants", "https://www.touchdownfridaynight.com/images/7c5ae0df-f898-48a5-b9a2-381c00eed6ec.jpg", ""],
+              [1927, "Kirksville Osteopaths", "Jackson Univ. of Business (MO)", "winner", "school", "a33720d6e9d3cf9f6a279d3377232d8c4b1c6f8248260e54b285248d84502cf3", "https://campusguide.com/colleges/a-t-still-university-of-health-sciences/", "https://campusguide.com/images/logos/a-t-still-university-of-health-sciences.webp", ""],
+          ]
+          workflow = Path(os.environ['RUNNER_TEMP']) / 'artwork.txt'
+          blocks = {}
+          for line in workflow.read_text().splitlines():
+              if line.startswith('# PIC '):
+                  _,_,key,chunk = line.split()
+                  blocks.setdefault(key,[]).append(chunk)
+          pictures = {key:base64.b64decode(''.join(lines),validate=True) for key,lines in blocks.items()}
+          if len(pictures)!=10: raise ValueError('Expected ten source images')
+          for key,raw in pictures.items():
+              if hashlib.sha256(raw).hexdigest()!=key:
+                  raise ValueError('Image data changed')
+          root='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          helmet=root+'assets/archive_logos/unknown-helmet.png'
+          archive=Path('archives/biggest_wins.json')
+          data=json.loads(archive.read_text())
+          games=[g for p in data['pages'] for g in p['games']]
+          folder=Path('assets/archive_logos')
+          refs_path=folder/'sources.json'
+          refs=json.loads(refs_path.read_text())
+          class ExactURL(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args):
+                  return None
+          def read(url,limit):
+              req=urllib.request.Request(url,headers={'User-Agent':'GridironNexus/1.0 (+https://github.com/OrangeSoda37/GridironNexus)'})
+              with urllib.request.build_opener(ExactURL()).open(req,timeout=12) as resp:
+                  raw=resp.read(limit+1)
+                  if len(raw)>limit: raise ValueError('too large')
+                  return raw
+          class Mascot(HTMLParser):
+              def __init__(self,profile):
+                  super().__init__()
+                  self.names=profile.strip('/').split('/')[-1].split('-')
+                  self.images={}
+              def handle_starttag(self,tag,attrs):
+                  if tag!='img':return
+                  p=dict(attrs)
+                  alt=(p.get('alt') or '').lower()
+                  if not any(re.search(r'\b'+re.escape(n)+r'\b',alt) for n in self.names if len(n)>3):return
+                  url=urljoin('https://www.maxpreps.com/',p.get('src') or '')
+                  u=urlsplit(url)
+                  if u.scheme=='https' and u.netloc=='image.maxpreps.io' and re.fullmatch(r'/school-mascot/[0-9a-fA-F/\-]+\.(?:gif|png|jpe?g|webp)',u.path):
+                      self.images[u.path]=url
+          def validate(raw):
+              with Image.open(io.BytesIO(raw),formats=['JPEG','GIF','PNG','WEBP']) as im:
+                  if min(im.size)<40 or max(im.size)>4*min(im.size):raise ValueError('size')
+                  im.load()
+                  pic=im.convert('RGBA')
+                  if not pic.getbbox() or all(a==b for a,b in pic.getextrema()):raise ValueError('blank')
+                  out=io.BytesIO()
+                  pic.save(out,format='PNG')
+                  return out.getvalue()
+          def try_profile(page):
+              try:
+                  parser=Mascot(page)
+                  parser.feed(read(page,4500000).decode('utf8','replace'))
+                  if len(parser.images)!=1:return None
+                  url=next(iter(parser.images.values()))
+                  return validate(read(url,4000000)),url
+              except Exception:
+                  return None
+          def eligible(g,side):
+              return g[side+'_logo']==helmet
+          jobs=[]
+          for y,w,l,side,kind,key,source,img,profile in manifest:
+              match=[g for g in games if (g['year'],g['winner'],g['loser'])==(y,w,l)]
+              if len(match)!=1 or not eligible(match[0],side):continue
+              g=match[0]
+              if g['category'] not in ['School','College']:raise ValueError('Unexpected category')
+              jobs.append((g,side,kind,key,source,img,profile))
+          pages=sorted({r[-1] for r in jobs if r[-1]})
+          with ThreadPoolExecutor(max_workers=2) as pool:
+              results=dict(zip(pages,pool.map(try_profile,pages)))
+          # A shared default image cannot identify two different schools.
+          seen=[x[0] for x in results.values() if x]
+          added=[]
+          skipped=[]
+          for g,side,kind,key,source,img,page in jobs:
+              label=f"#{g['rank']} {g[side]}"
+              result=results.get(page)
+              if result and seen.count(result[0])==1:
+                  raw,img=result
+                  kind,source='team',page
+              elif key:
+                  raw=validate(pictures[key])
+              else:
+                  skipped.append(label)
+                  continue
+              name='audit-'+hashlib.sha256(raw).hexdigest()[:18]+'.png'
+              target=folder/name
+              if target.exists() and target.read_bytes()!=raw:raise ValueError('file collision')
+              target.write_bytes(raw)
+              refs[name]=dict(team=g[side],kind=kind,source=source,image=img)
+              g[side+'_logo']=root+target.as_posix()
+              added.append(label+' — '+kind)
+          if added:
+              for file,obj in [(archive,data),(refs_path,refs)]:
+                  file.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
+          left=sum(eligible(g,s) for g in games for s in ['winner','loser'])
+          lines=[f'## Replaced {len(added)} helmets. {left} remain.',*['- '+s for s in added],'','### No unique mascot image returned',*['- '+s for s in skipped]]
+          summary='\n'.join(lines)
+          print(summary)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as out:print(summary,file=out)
+          PY
+      - name: Commit archive updates
+        run: |
+          git add -- archives/biggest_wins.json assets/archive_logos/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Replace matched historical archive helmets'
+          git push origin HEAD:main
