@@ -1,0 +1,789 @@
+{
+  "schema": 1,
+  "league": "TAL",
+  "name": "The Arena League",
+  "country": "United States",
+  "continent": "NA",
+  "season": 2026,
+  "rating_version": "TAL_HIST_V2",
+  "season_status": "historical",
+  "source": "https://sites.google.com/view/indoor-football-database/2026/tal",
+  "sources": [
+    "https://sites.google.com/view/indoor-football-database/2026/tal",
+    "https://www.statscrew.com/indoorfootball/standings/l-TAL/y-2026",
+    "https://www.ksnblocal4.com/2026/05/23/arena-football-vs-outdoor-football-rule-differences/",
+    "https://shadysportsnetwork.com/2025/07/12/tal-the-arena-league/",
+    "https://www.oursportscentral.com/services/schedule/the-arena-league/l-281",
+    "https://www.oursportscentral.com/services/schedule/iowa-woo/t-4682",
+    "https://www.oursportscentral.com/services/schedule/eau-claire-axemen/t-4693",
+    "https://www.kq2.com/sports/2026/08/08/st-joseph-goats-win-arena-league-championship-first-in-team-history/"
+  ],
+  "teams": [
+    {
+      "id": "TAL_SJG",
+      "name": "St. Joseph Goats",
+      "code": "SJG",
+      "season": 2026,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/sjg.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "SJG",
+        "TAL_SJG",
+        "TAL_SJG_2026",
+        "SJG 2026",
+        "TAL SJG",
+        "TAL SJG 2026",
+        "TAL TAL_SJG 2026",
+        "St. Joseph Goats",
+        "St. Joseph Goats 2026",
+        "TAL St. Joseph Goats",
+        "TAL St. Joseph Goats 2026",
+        "St. Joseph Goats TAL 2026",
+        "St. Joseph Goats TAL",
+        "Saint Joseph Goats",
+        "Saint Joseph Goats 2026",
+        "TAL Saint Joseph Goats",
+        "TAL Saint Joseph Goats 2026",
+        "Saint Joseph Goats TAL 2026",
+        "Saint Joseph Goats TAL",
+        "St Joseph Goats",
+        "St Joseph Goats 2026",
+        "TAL St Joseph Goats",
+        "TAL St Joseph Goats 2026",
+        "St Joseph Goats TAL 2026",
+        "St Joseph Goats TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA7",
+      "rating_version": "TAL_HIST_V2",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. Schedule results determine regular-season totals; category ratings are estimated, not official statistics. ArenaMania III champion; beat Nebraska 57–55 and Arkansas 52–30.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": true,
+      "runner_up": false,
+      "postseason": "champion",
+      "regular_season_record": {
+        "wins": 6,
+        "losses": 2,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 447,
+        "points_against": 315,
+        "wins": 6
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "ArenaMania III champion; beat Nebraska 57–55 and Arkansas 52–30.",
+      "overall": 81,
+      "stats": {
+        "passing_offense": 86,
+        "rushing_offense": 79,
+        "passing_defense": 81,
+        "rushing_defense": 78,
+        "special_teams": 80,
+        "discipline": 79
+      },
+      "logo_status": "provided",
+      "emoji_name": "tal_sjg",
+      "emoji_id": null,
+      "division": "North",
+      "prior_identity": "TAL_KCG_2024"
+    },
+    {
+      "id": "TAL_NES",
+      "name": "Nebraska Siege",
+      "code": "NES",
+      "season": 2026,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/nes.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "NES",
+        "TAL_NES",
+        "TAL_NES_2026",
+        "NES 2026",
+        "TAL NES",
+        "TAL NES 2026",
+        "TAL TAL_NES 2026",
+        "Nebraska Siege",
+        "Nebraska Siege 2026",
+        "TAL Nebraska Siege",
+        "TAL Nebraska Siege 2026",
+        "Nebraska Siege TAL 2026",
+        "Nebraska Siege TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA7",
+      "rating_version": "TAL_HIST_V2",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. Schedule results determine regular-season totals; category ratings are estimated, not official statistics. North division winner, 7–1; lost division final 55–57.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": false,
+      "runner_up": false,
+      "postseason": "semifinal",
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 1,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 438,
+        "points_against": 272,
+        "wins": 7
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "North division winner, 7–1; lost division final 55–57.",
+      "overall": 78,
+      "stats": {
+        "passing_offense": 82,
+        "rushing_offense": 75,
+        "passing_defense": 79,
+        "rushing_defense": 76,
+        "special_teams": 77,
+        "discipline": 76
+      },
+      "logo_status": "provided",
+      "emoji_name": "tal_nes",
+      "emoji_id": null,
+      "division": "North"
+    },
+    {
+      "id": "TAL_ARD",
+      "name": "Arkansas Diamonds",
+      "code": "ARD",
+      "season": 2026,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl/ard.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "ARD",
+        "TAL_ARD",
+        "TAL_ARD_2026",
+        "ARD 2026",
+        "TAL ARD",
+        "TAL ARD 2026",
+        "TAL TAL_ARD 2026",
+        "Arkansas Diamonds",
+        "Arkansas Diamonds 2026",
+        "TAL Arkansas Diamonds",
+        "TAL Arkansas Diamonds 2026",
+        "Arkansas Diamonds TAL 2026",
+        "Arkansas Diamonds TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA7",
+      "rating_version": "TAL_HIST_V2",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. Schedule results determine regular-season totals; category ratings are estimated, not official statistics. Rebranded from Hot Springs Wiseguys (TAL_HSW_2025); 6–2, South winner and runner-up; distinct from 2010 Arkansas Diamonds. Same franchise as IFL_ARD_2027.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": false,
+      "runner_up": true,
+      "postseason": "runner_up",
+      "regular_season_record": {
+        "wins": 6,
+        "losses": 2,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 330,
+        "points_against": 323,
+        "wins": 6
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "Rebranded from Hot Springs Wiseguys (TAL_HSW_2025); 6–2, South winner and runner-up; distinct from 2010 Arkansas Diamonds. Same franchise as IFL_ARD_2027.",
+      "overall": 75,
+      "stats": {
+        "passing_offense": 78,
+        "rushing_offense": 71,
+        "passing_defense": 77,
+        "rushing_defense": 74,
+        "special_teams": 74,
+        "discipline": 73
+      },
+      "logo_status": "reused",
+      "emoji_name": "tal_ard",
+      "emoji_id": null,
+      "division": "South",
+      "prior_identity": "TAL_HSW_2025",
+      "subsequent_identity": "IFL_ARD_2027"
+    },
+    {
+      "id": "TAL_MOG",
+      "name": "Monroe Greenheads",
+      "code": "MOG",
+      "season": 2026,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/mog.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "MOG",
+        "TAL_MOG",
+        "TAL_MOG_2026",
+        "MOG 2026",
+        "TAL MOG",
+        "TAL MOG 2026",
+        "TAL TAL_MOG 2026",
+        "Monroe Greenheads",
+        "Monroe Greenheads 2026",
+        "TAL Monroe Greenheads",
+        "TAL Monroe Greenheads 2026",
+        "Monroe Greenheads TAL 2026",
+        "Monroe Greenheads TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA7",
+      "rating_version": "TAL_HIST_V2",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. Schedule results determine regular-season totals; category ratings are estimated, not official statistics. South second seed; lost division final 43–59.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": false,
+      "runner_up": false,
+      "postseason": "semifinal",
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 4,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 346,
+        "points_against": 359,
+        "wins": 4
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "South second seed; lost division final 43–59.",
+      "overall": 70,
+      "stats": {
+        "passing_offense": 74,
+        "rushing_offense": 67,
+        "passing_defense": 71,
+        "rushing_defense": 68,
+        "special_teams": 69,
+        "discipline": 68
+      },
+      "logo_status": "provided",
+      "emoji_name": "tal_mog",
+      "emoji_id": null,
+      "division": "South"
+    },
+    {
+      "id": "TAL_MHD",
+      "name": "Memphis Hound Dogs",
+      "code": "MHD",
+      "season": 2026,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/mhd.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "MHD",
+        "TAL_MHD",
+        "TAL_MHD_2026",
+        "MHD 2026",
+        "TAL MHD",
+        "TAL MHD 2026",
+        "TAL TAL_MHD 2026",
+        "Memphis Hound Dogs",
+        "Memphis Hound Dogs 2026",
+        "TAL Memphis Hound Dogs",
+        "TAL Memphis Hound Dogs 2026",
+        "Memphis Hound Dogs TAL 2026",
+        "Memphis Hound Dogs TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA7",
+      "rating_version": "TAL_HIST_V2",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. Schedule results determine regular-season totals; category ratings are estimated, not official statistics. Inaugural season, 3–5.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 5,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 282,
+        "points_against": 305,
+        "wins": 3
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "Inaugural season, 3–5.",
+      "overall": 67,
+      "stats": {
+        "passing_offense": 69,
+        "rushing_offense": 62,
+        "passing_defense": 72,
+        "rushing_defense": 69,
+        "special_teams": 66,
+        "discipline": 65
+      },
+      "logo_status": "provided",
+      "emoji_name": "tal_mhd",
+      "emoji_id": null,
+      "division": "South"
+    },
+    {
+      "id": "TAL_OZL",
+      "name": "Ozarks Lunkers",
+      "code": "OZL",
+      "season": 2026,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/ozl.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "OZL",
+        "TAL_OZL",
+        "TAL_OZL_2026",
+        "OZL 2026",
+        "TAL OZL",
+        "TAL OZL 2026",
+        "TAL TAL_OZL 2026",
+        "Ozarks Lunkers",
+        "Ozarks Lunkers 2026",
+        "TAL Ozarks Lunkers",
+        "TAL Ozarks Lunkers 2026",
+        "Ozarks Lunkers TAL 2026",
+        "Ozarks Lunkers TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA7",
+      "rating_version": "TAL_HIST_V2",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. Schedule results determine regular-season totals; category ratings are estimated, not official statistics. 3–5; missed playoffs.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 5,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 349,
+        "points_against": 373,
+        "wins": 3
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "3–5; missed playoffs.",
+      "overall": 67,
+      "stats": {
+        "passing_offense": 72,
+        "rushing_offense": 65,
+        "passing_defense": 68,
+        "rushing_defense": 65,
+        "special_teams": 66,
+        "discipline": 65
+      },
+      "logo_status": "reused",
+      "emoji_name": "tal_ozl",
+      "emoji_id": null,
+      "division": "South"
+    },
+    {
+      "id": "TAL_IOW",
+      "name": "Iowa Woo",
+      "code": "IOW",
+      "season": 2026,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/iow.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "IOW",
+        "TAL_IOW",
+        "TAL_IOW_2026",
+        "IOW 2026",
+        "TAL IOW",
+        "TAL IOW 2026",
+        "TAL TAL_IOW 2026",
+        "Iowa Woo",
+        "Iowa Woo 2026",
+        "TAL Iowa Woo",
+        "TAL Iowa Woo 2026",
+        "Iowa Woo TAL 2026",
+        "Iowa Woo TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA7",
+      "rating_version": "TAL_HIST_V2",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. Schedule results determine regular-season totals; category ratings are estimated, not official statistics. 3–5, including 62–24 win over Eau Claire on July 18.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 5,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 300,
+        "points_against": 377,
+        "wins": 3
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "3–5, including 62–24 win over Eau Claire on July 18.",
+      "overall": 66,
+      "stats": {
+        "passing_offense": 70,
+        "rushing_offense": 63,
+        "passing_defense": 68,
+        "rushing_defense": 65,
+        "special_teams": 65,
+        "discipline": 64
+      },
+      "logo_status": "reused",
+      "emoji_name": "tal_iow",
+      "emoji_id": null,
+      "division": "North"
+    },
+    {
+      "id": "TAL_ECA",
+      "name": "Eau Claire Axemen",
+      "code": "ECA",
+      "season": 2026,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/eca.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "ECA",
+        "TAL_ECA",
+        "TAL_ECA_2026",
+        "ECA 2026",
+        "TAL ECA",
+        "TAL ECA 2026",
+        "TAL TAL_ECA 2026",
+        "Eau Claire Axemen",
+        "Eau Claire Axemen 2026",
+        "TAL Eau Claire Axemen",
+        "TAL Eau Claire Axemen 2026",
+        "Eau Claire Axemen TAL 2026",
+        "Eau Claire Axemen TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA7",
+      "rating_version": "TAL_HIST_V2",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. Schedule results determine regular-season totals; category ratings are estimated, not official statistics. 0–8; July 18 loss to Iowa 24–62 confirmed by both teams’ schedules.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 0,
+        "losses": 8,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 243,
+        "points_against": 411,
+        "wins": 0
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "0–8; July 18 loss to Iowa 24–62 confirmed by both teams’ schedules.",
+      "overall": 60,
+      "stats": {
+        "passing_offense": 64,
+        "rushing_offense": 57,
+        "passing_defense": 63,
+        "rushing_defense": 60,
+        "special_teams": 59,
+        "discipline": 58
+      },
+      "logo_status": "provided",
+      "emoji_name": "tal_eca",
+      "emoji_id": null,
+      "division": "North"
+    }
+  ],
+  "default_ruleset": "ARENA7",
+  "regular_season_games": [
+    {
+      "date": "2026-05-29",
+      "away": "TAL_SJG",
+      "away_score": 40,
+      "home": "TAL_ARD",
+      "home_score": 14
+    },
+    {
+      "date": "2026-05-30",
+      "away": "TAL_ECA",
+      "away_score": 32,
+      "home": "TAL_OZL",
+      "home_score": 48
+    },
+    {
+      "date": "2026-05-30",
+      "away": "TAL_MOG",
+      "away_score": 44,
+      "home": "TAL_IOW",
+      "home_score": 34
+    },
+    {
+      "date": "2026-05-30",
+      "away": "TAL_MHD",
+      "away_score": 18,
+      "home": "TAL_NES",
+      "home_score": 52
+    },
+    {
+      "date": "2026-06-06",
+      "away": "TAL_ARD",
+      "away_score": 32,
+      "home": "TAL_ECA",
+      "home_score": 30
+    },
+    {
+      "date": "2026-06-06",
+      "away": "TAL_NES",
+      "away_score": 44,
+      "home": "TAL_MOG",
+      "home_score": 30
+    },
+    {
+      "date": "2026-06-06",
+      "away": "TAL_IOW",
+      "away_score": 18,
+      "home": "TAL_MHD",
+      "home_score": 50
+    },
+    {
+      "date": "2026-06-06",
+      "away": "TAL_OZL",
+      "away_score": 38,
+      "home": "TAL_SJG",
+      "home_score": 77
+    },
+    {
+      "date": "2026-06-13",
+      "away": "TAL_SJG",
+      "away_score": 74,
+      "home": "TAL_IOW",
+      "home_score": 22
+    },
+    {
+      "date": "2026-06-13",
+      "away": "TAL_ECA",
+      "away_score": 25,
+      "home": "TAL_NES",
+      "home_score": 68
+    },
+    {
+      "date": "2026-06-13",
+      "away": "TAL_MHD",
+      "away_score": 46,
+      "home": "TAL_OZL",
+      "home_score": 43
+    },
+    {
+      "date": "2026-06-13",
+      "away": "TAL_ARD",
+      "away_score": 45,
+      "home": "TAL_MOG",
+      "home_score": 43
+    },
+    {
+      "date": "2026-06-19",
+      "away": "TAL_MOG",
+      "away_score": 20,
+      "home": "TAL_MHD",
+      "home_score": 65
+    },
+    {
+      "date": "2026-06-20",
+      "away": "TAL_OZL",
+      "away_score": 36,
+      "home": "TAL_ARD",
+      "home_score": 51
+    },
+    {
+      "date": "2026-06-20",
+      "away": "TAL_NES",
+      "away_score": 56,
+      "home": "TAL_SJG",
+      "home_score": 47
+    },
+    {
+      "date": "2026-06-20",
+      "away": "TAL_IOW",
+      "away_score": 45,
+      "home": "TAL_ECA",
+      "home_score": 38
+    },
+    {
+      "date": "2026-06-27",
+      "away": "TAL_ECA",
+      "away_score": 27,
+      "home": "TAL_SJG",
+      "home_score": 60
+    },
+    {
+      "date": "2026-06-27",
+      "away": "TAL_IOW",
+      "away_score": 44,
+      "home": "TAL_NES",
+      "home_score": 47
+    },
+    {
+      "date": "2026-06-27",
+      "away": "TAL_MHD",
+      "away_score": 61,
+      "home": "TAL_ARD",
+      "home_score": 68
+    },
+    {
+      "date": "2026-06-27",
+      "away": "TAL_OZL",
+      "away_score": 45,
+      "home": "TAL_MOG",
+      "home_score": 63
+    },
+    {
+      "date": "2026-07-10",
+      "away": "TAL_ARD",
+      "away_score": 32,
+      "home": "TAL_MHD",
+      "home_score": 6
+    },
+    {
+      "date": "2026-07-10",
+      "away": "TAL_IOW",
+      "away_score": 61,
+      "home": "TAL_SJG",
+      "home_score": 39
+    },
+    {
+      "date": "2026-07-11",
+      "away": "TAL_NES",
+      "away_score": 52,
+      "home": "TAL_ECA",
+      "home_score": 28
+    },
+    {
+      "date": "2026-07-11",
+      "away": "TAL_MOG",
+      "away_score": 56,
+      "home": "TAL_OZL",
+      "home_score": 50
+    },
+    {
+      "date": "2026-07-18",
+      "away": "TAL_ARD",
+      "away_score": 30,
+      "home": "TAL_OZL",
+      "home_score": 63
+    },
+    {
+      "date": "2026-07-18",
+      "away": "TAL_MHD",
+      "away_score": 18,
+      "home": "TAL_MOG",
+      "home_score": 46
+    },
+    {
+      "date": "2026-07-18",
+      "away": "TAL_ECA",
+      "away_score": 24,
+      "home": "TAL_IOW",
+      "home_score": 62
+    },
+    {
+      "date": "2026-07-18",
+      "away": "TAL_SJG",
+      "away_score": 66,
+      "home": "TAL_NES",
+      "home_score": 58
+    },
+    {
+      "date": "2026-07-25",
+      "away": "TAL_SJG",
+      "away_score": 44,
+      "home": "TAL_ECA",
+      "home_score": 39
+    },
+    {
+      "date": "2026-07-25",
+      "away": "TAL_MOG",
+      "away_score": 44,
+      "home": "TAL_ARD",
+      "home_score": 58
+    },
+    {
+      "date": "2026-07-25",
+      "away": "TAL_OZL",
+      "away_score": 26,
+      "home": "TAL_MHD",
+      "home_score": 18
+    },
+    {
+      "date": "2026-07-26",
+      "away": "TAL_NES",
+      "away_score": 61,
+      "home": "TAL_IOW",
+      "home_score": 14
+    }
+  ],
+  "playoff_games": [
+    {
+      "date": "2026-08-01",
+      "away": "TAL_SJG",
+      "away_score": 57,
+      "home": "TAL_NES",
+      "home_score": 55,
+      "round": "division final"
+    },
+    {
+      "date": "2026-08-01",
+      "away": "TAL_MOG",
+      "away_score": 43,
+      "home": "TAL_ARD",
+      "home_score": 59,
+      "round": "division final"
+    },
+    {
+      "date": "2026-08-08",
+      "away": "TAL_ARD",
+      "away_score": 30,
+      "home": "TAL_SJG",
+      "home_score": 52,
+      "round": "ArenaMania III"
+    }
+  ],
+  "historical_note": "July 18 Iowa 62–24 Eau Claire is confirmed by OurSports Central team schedules and StatsCrew standings; Indoor Football Database reverses that result. Iowa 3–5, Eau Claire 0–8. St. Joseph finished 6–2 regular season and 2–0 playoffs.",
+  "rating_method": "Base 69; season scoring average 42.7344, win percentage, sample shrinkage 8/10; championship +6, runner-up +3, other playoff teams +1. Category splits are estimated; special teams represents field position and throwoffs, not kicking."
+}

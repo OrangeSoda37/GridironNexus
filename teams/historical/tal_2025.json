@@ -1,0 +1,602 @@
+{
+  "schema": 1,
+  "league": "TAL",
+  "name": "The Arena League",
+  "country": "United States",
+  "continent": "NA",
+  "season": 2025,
+  "rating_version": "TAL_HIST_V2",
+  "season_status": "historical",
+  "source": "https://sites.google.com/view/indoor-football-database/2025/tal",
+  "sources": [
+    "https://sites.google.com/view/indoor-football-database/2025/tal",
+    "https://www.statscrew.com/indoorfootball/standings/l-TAL/y-2025",
+    "https://www.ksnblocal4.com/2026/05/23/arena-football-vs-outdoor-football-rule-differences/",
+    "https://shadysportsnetwork.com/2025/07/12/tal-the-arena-league/",
+    "https://www.northernnewsnow.com/2025/08/10/duluth-harbor-monsters-repeat-arena-league-champions-with-56-27-win-arenamania-ii/",
+    "https://en.wikipedia.org/wiki/2025_The_Arena_League_season",
+    "https://www.northernnewsnow.com/2025/07/27/harbor-monsters-secure-no-1-seed-postseason-with-72-38-win-over-ozarks/",
+    "https://www.yahoo.com/news/lunkers-whip-woo-move-4-031924207.html",
+    "https://ozarkslunkers.com/news/lunkers-get-revenge-against-woo"
+  ],
+  "teams": [
+    {
+      "id": "TAL_DHM",
+      "name": "Duluth Harbor Monsters",
+      "code": "DHM",
+      "season": 2025,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/dhm.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "DHM",
+        "TAL_DHM",
+        "TAL_DHM_2025",
+        "DHM 2025",
+        "TAL DHM",
+        "TAL DHM 2025",
+        "TAL TAL_DHM 2025",
+        "Duluth Harbor Monsters",
+        "Duluth Harbor Monsters 2025",
+        "TAL Duluth Harbor Monsters",
+        "TAL Duluth Harbor Monsters 2025",
+        "Duluth Harbor Monsters TAL 2025",
+        "Duluth Harbor Monsters TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA7",
+      "rating_version": "TAL_HIST_V2",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. Schedule results determine regular-season totals; category ratings are estimated, not official statistics. ArenaMania II champion; beat Ozarks 69–26 and Hot Springs 56–27.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": true,
+      "runner_up": false,
+      "postseason": "champion",
+      "regular_season_record": {
+        "wins": 6,
+        "losses": 2,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 426,
+        "points_against": 348,
+        "wins": 6
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "ArenaMania II champion; beat Ozarks 69–26 and Hot Springs 56–27.",
+      "overall": 79,
+      "stats": {
+        "passing_offense": 84,
+        "rushing_offense": 77,
+        "passing_defense": 81,
+        "rushing_defense": 78,
+        "special_teams": 78,
+        "discipline": 77
+      },
+      "logo_status": "reused",
+      "emoji_name": "tal_dhm",
+      "emoji_id": null
+    },
+    {
+      "id": "TAL_HSW",
+      "name": "Hot Springs Wiseguys",
+      "code": "HSW",
+      "season": 2025,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/hsw.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "HSW",
+        "TAL_HSW",
+        "TAL_HSW_2025",
+        "HSW 2025",
+        "TAL HSW",
+        "TAL HSW 2025",
+        "TAL TAL_HSW 2025",
+        "Hot Springs Wiseguys",
+        "Hot Springs Wiseguys 2025",
+        "TAL Hot Springs Wiseguys",
+        "TAL Hot Springs Wiseguys 2025",
+        "Hot Springs Wiseguys TAL 2025",
+        "Hot Springs Wiseguys TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA7",
+      "rating_version": "TAL_HIST_V2",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. Schedule results determine regular-season totals; category ratings are estimated, not official statistics. Runner-up in inaugural season; beat Iowa 57–36, then lost final 27–56.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": false,
+      "runner_up": true,
+      "postseason": "runner_up",
+      "regular_season_record": {
+        "wins": 5,
+        "losses": 3,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 305,
+        "points_against": 328,
+        "wins": 5
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "Runner-up in inaugural season; beat Iowa 57–36, then lost final 27–56.",
+      "overall": 73,
+      "stats": {
+        "passing_offense": 74,
+        "rushing_offense": 67,
+        "passing_defense": 77,
+        "rushing_defense": 74,
+        "special_teams": 72,
+        "discipline": 71
+      },
+      "logo_status": "provided",
+      "emoji_name": "tal_hsw",
+      "emoji_id": null
+    },
+    {
+      "id": "TAL_SJG",
+      "name": "St. Joseph Goats",
+      "code": "SJG",
+      "season": 2025,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/sjg.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "SJG",
+        "TAL_SJG",
+        "TAL_SJG_2025",
+        "SJG 2025",
+        "TAL SJG",
+        "TAL SJG 2025",
+        "TAL TAL_SJG 2025",
+        "St. Joseph Goats",
+        "St. Joseph Goats 2025",
+        "TAL St. Joseph Goats",
+        "TAL St. Joseph Goats 2025",
+        "St. Joseph Goats TAL 2025",
+        "St. Joseph Goats TAL",
+        "Saint Joseph Goats",
+        "Saint Joseph Goats 2025",
+        "TAL Saint Joseph Goats",
+        "TAL Saint Joseph Goats 2025",
+        "Saint Joseph Goats TAL 2025",
+        "Saint Joseph Goats TAL",
+        "St Joseph Goats",
+        "St Joseph Goats 2025",
+        "TAL St Joseph Goats",
+        "TAL St Joseph Goats 2025",
+        "St Joseph Goats TAL 2025",
+        "St Joseph Goats TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA7",
+      "rating_version": "TAL_HIST_V2",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. Schedule results determine regular-season totals; category ratings are estimated, not official statistics. Relocated from Kansas City Goats (TAL_KCG_2024); 4–4, missed playoffs.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 4,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 438,
+        "points_against": 340,
+        "wins": 4
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "Relocated from Kansas City Goats (TAL_KCG_2024); 4–4, missed playoffs.",
+      "overall": 71,
+      "stats": {
+        "passing_offense": 76,
+        "rushing_offense": 69,
+        "passing_defense": 73,
+        "rushing_defense": 70,
+        "special_teams": 70,
+        "discipline": 69
+      },
+      "logo_status": "provided",
+      "emoji_name": "tal_sjg",
+      "emoji_id": null,
+      "prior_identity": "TAL_KCG_2024"
+    },
+    {
+      "id": "TAL_IOW",
+      "name": "Iowa Woo",
+      "code": "IOW",
+      "season": 2025,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/iow.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "IOW",
+        "TAL_IOW",
+        "TAL_IOW_2025",
+        "IOW 2025",
+        "TAL IOW",
+        "TAL IOW 2025",
+        "TAL TAL_IOW 2025",
+        "Iowa Woo",
+        "Iowa Woo 2025",
+        "TAL Iowa Woo",
+        "TAL Iowa Woo 2025",
+        "Iowa Woo TAL 2025",
+        "Iowa Woo TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA7",
+      "rating_version": "TAL_HIST_V2",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. Schedule results determine regular-season totals; category ratings are estimated, not official statistics. Qualified as third seed and lost semifinal 36–57.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": false,
+      "runner_up": false,
+      "postseason": "semifinal",
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 4,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 409,
+        "points_against": 401,
+        "wins": 4
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "Qualified as third seed and lost semifinal 36–57.",
+      "overall": 70,
+      "stats": {
+        "passing_offense": 76,
+        "rushing_offense": 69,
+        "passing_defense": 71,
+        "rushing_defense": 68,
+        "special_teams": 69,
+        "discipline": 68
+      },
+      "logo_status": "reused",
+      "emoji_name": "tal_iow",
+      "emoji_id": null
+    },
+    {
+      "id": "TAL_OZL",
+      "name": "Ozarks Lunkers",
+      "code": "OZL",
+      "season": 2025,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/ozl.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "OZL",
+        "TAL_OZL",
+        "TAL_OZL_2025",
+        "OZL 2025",
+        "TAL OZL",
+        "TAL OZL 2025",
+        "TAL TAL_OZL 2025",
+        "Ozarks Lunkers",
+        "Ozarks Lunkers 2025",
+        "TAL Ozarks Lunkers",
+        "TAL Ozarks Lunkers 2025",
+        "Ozarks Lunkers TAL 2025",
+        "Ozarks Lunkers TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA7",
+      "rating_version": "TAL_HIST_V2",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. Schedule results determine regular-season totals; category ratings are estimated, not official statistics. Fourth seed; lost semifinal 26–69.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": false,
+      "runner_up": false,
+      "postseason": "semifinal",
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 4,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 381,
+        "points_against": 409,
+        "wins": 4
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "Fourth seed; lost semifinal 26–69.",
+      "overall": 69,
+      "stats": {
+        "passing_offense": 74,
+        "rushing_offense": 67,
+        "passing_defense": 70,
+        "rushing_defense": 67,
+        "special_teams": 68,
+        "discipline": 67
+      },
+      "logo_status": "reused",
+      "emoji_name": "tal_ozl",
+      "emoji_id": null
+    },
+    {
+      "id": "TAL_ECA",
+      "name": "Eau Claire Axemen",
+      "code": "ECA",
+      "season": 2025,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/eca.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "ECA",
+        "TAL_ECA",
+        "TAL_ECA_2025",
+        "ECA 2025",
+        "TAL ECA",
+        "TAL ECA 2025",
+        "TAL TAL_ECA 2025",
+        "Eau Claire Axemen",
+        "Eau Claire Axemen 2025",
+        "TAL Eau Claire Axemen",
+        "TAL Eau Claire Axemen 2025",
+        "Eau Claire Axemen TAL 2025",
+        "Eau Claire Axemen TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA7",
+      "rating_version": "TAL_HIST_V2",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. Schedule results determine regular-season totals; category ratings are estimated, not official statistics. First season, one regular-season win.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 1,
+        "losses": 7,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 286,
+        "points_against": 419,
+        "wins": 1
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "First season, one regular-season win.",
+      "overall": 62,
+      "stats": {
+        "passing_offense": 65,
+        "rushing_offense": 58,
+        "passing_defense": 65,
+        "rushing_defense": 62,
+        "special_teams": 61,
+        "discipline": 60
+      },
+      "logo_status": "provided",
+      "emoji_name": "tal_eca",
+      "emoji_id": null
+    }
+  ],
+  "default_ruleset": "ARENA7",
+  "regular_season_games": [
+    {
+      "date": "2025-05-30",
+      "away": "TAL_DHM",
+      "away_score": 71,
+      "home": "TAL_IOW",
+      "home_score": 56
+    },
+    {
+      "date": "2025-05-31",
+      "away": "TAL_ECA",
+      "away_score": 24,
+      "home": "TAL_HSW",
+      "home_score": 38
+    },
+    {
+      "date": "2025-05-31",
+      "away": "TAL_SJG",
+      "away_score": 50,
+      "home": "TAL_OZL",
+      "home_score": 54
+    },
+    {
+      "date": "2025-06-07",
+      "away": "TAL_OZL",
+      "away_score": 44,
+      "home": "TAL_ECA",
+      "home_score": 49
+    },
+    {
+      "date": "2025-06-07",
+      "away": "TAL_DHM",
+      "away_score": 46,
+      "home": "TAL_SJG",
+      "home_score": 45
+    },
+    {
+      "date": "2025-06-08",
+      "away": "TAL_HSW",
+      "away_score": 26,
+      "home": "TAL_IOW",
+      "home_score": 44
+    },
+    {
+      "date": "2025-06-14",
+      "away": "TAL_HSW",
+      "away_score": 43,
+      "home": "TAL_DHM",
+      "home_score": 31
+    },
+    {
+      "date": "2025-06-14",
+      "away": "TAL_SJG",
+      "away_score": 55,
+      "home": "TAL_ECA",
+      "home_score": 46
+    },
+    {
+      "date": "2025-06-14",
+      "away": "TAL_OZL",
+      "away_score": 42,
+      "home": "TAL_IOW",
+      "home_score": 61
+    },
+    {
+      "date": "2025-06-21",
+      "away": "TAL_DHM",
+      "away_score": 47,
+      "home": "TAL_ECA",
+      "home_score": 40
+    },
+    {
+      "date": "2025-06-21",
+      "away": "TAL_IOW",
+      "away_score": 74,
+      "home": "TAL_SJG",
+      "home_score": 73
+    },
+    {
+      "date": "2025-06-21",
+      "away": "TAL_OZL",
+      "away_score": 45,
+      "home": "TAL_HSW",
+      "home_score": 41
+    },
+    {
+      "date": "2025-06-28",
+      "away": "TAL_ECA",
+      "away_score": 26,
+      "home": "TAL_SJG",
+      "home_score": 64
+    },
+    {
+      "date": "2025-06-28",
+      "away": "TAL_IOW",
+      "away_score": 38,
+      "home": "TAL_DHM",
+      "home_score": 60
+    },
+    {
+      "date": "2025-06-28",
+      "away": "TAL_HSW",
+      "away_score": 57,
+      "home": "TAL_OZL",
+      "home_score": 48
+    },
+    {
+      "date": "2025-07-05",
+      "away": "TAL_DHM",
+      "away_score": 45,
+      "home": "TAL_OZL",
+      "home_score": 62
+    },
+    {
+      "date": "2025-07-12",
+      "away": "TAL_IOW",
+      "away_score": 34,
+      "home": "TAL_OZL",
+      "home_score": 48
+    },
+    {
+      "date": "2025-07-12",
+      "away": "TAL_HSW",
+      "away_score": 13,
+      "home": "TAL_SJG",
+      "home_score": 57
+    },
+    {
+      "date": "2025-07-12",
+      "away": "TAL_ECA",
+      "away_score": 26,
+      "home": "TAL_DHM",
+      "home_score": 54
+    },
+    {
+      "date": "2025-07-18",
+      "away": "TAL_ECA",
+      "away_score": 35,
+      "home": "TAL_IOW",
+      "home_score": 60
+    },
+    {
+      "date": "2025-07-19",
+      "away": "TAL_SJG",
+      "away_score": 37,
+      "home": "TAL_HSW",
+      "home_score": 41
+    },
+    {
+      "date": "2025-07-26",
+      "away": "TAL_SJG",
+      "away_score": 57,
+      "home": "TAL_ECA",
+      "home_score": 40
+    },
+    {
+      "date": "2025-07-26",
+      "away": "TAL_IOW",
+      "away_score": 42,
+      "home": "TAL_HSW",
+      "home_score": 46
+    },
+    {
+      "date": "2025-07-26",
+      "away": "TAL_OZL",
+      "away_score": 38,
+      "home": "TAL_DHM",
+      "home_score": 72
+    }
+  ],
+  "playoff_games": [
+    {
+      "date": "2025-08-02",
+      "away": "TAL_OZL",
+      "away_score": 26,
+      "home": "TAL_DHM",
+      "home_score": 69,
+      "round": "semifinal"
+    },
+    {
+      "date": "2025-08-02",
+      "away": "TAL_IOW",
+      "away_score": 36,
+      "home": "TAL_HSW",
+      "home_score": 57,
+      "round": "semifinal"
+    },
+    {
+      "date": "2025-08-09",
+      "away": "TAL_HSW",
+      "away_score": 27,
+      "home": "TAL_DHM",
+      "home_score": 56,
+      "round": "ArenaMania II"
+    }
+  ],
+  "historical_note": "Ratings use regular-season game totals; playoffs are separate. 2025 playoff seeds 1 Duluth, 2 Hot Springs, 3 Iowa, 4 Ozarks. July 26 Duluth 72–38 Ozarks is confirmed by Northern News Now; published standings use 30 for Ozarks, understating Ozarks PF and Duluth PA by eight. July 12 Ozarks 48–34 Iowa is corroborated by local reporting and published standings; the Ozarks team recap reports 48–33.",
+  "rating_method": "Base 69; season scoring average 46.7708, win percentage, sample shrinkage 8/10; championship +6, runner-up +3, other playoff teams +1. Category splits are estimated; special teams represents field position and throwoffs, not kicking."
+}
