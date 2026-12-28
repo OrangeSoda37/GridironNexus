@@ -1,0 +1,82 @@
+name: AAL 2021 Expansion
+# The original expansion is already installed. Keep this workflow as a read-only
+# verification of the installed season instead of embedding/reinstalling logos.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify installed AAL 2021 catalog
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from urllib.parse import unquote
+
+          root = 'https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          catalog = 'teams/historical/aal_2021.json'
+          data = json.loads(Path(catalog).read_text(encoding='utf-8'))
+          index = json.loads(Path('catalogs/team_index.json').read_text(encoding='utf-8'))
+          browse = json.loads(Path('catalogs/browse.json').read_text(encoding='utf-8'))
+          expected = set('NTB CHA WMI SAG STL TBT IND MSR JER AUS CHI CPR PAU WTB REA MCF ATC TXT'.split())
+          attributes = 'passing_offense rushing_offense passing_defense rushing_defense special_teams discipline'.split()
+          errors = []
+          teams = data['teams']
+          if data.get('league') != 'AAL' or data.get('season') != 2021:
+              errors.append('Wrong league or season in AAL 2021 catalog.')
+          if len({t['id'] for t in teams}) != len(teams):
+              errors.append('Duplicate team IDs.')
+          missing = expected - {t.get('code') for t in teams}
+          if missing:
+              errors.append('Missing originally installed teams: ' + ', '.join(sorted(missing)))
+          page = browse.get('pages', {}).get('AAL_2021', {}).get('body', '')
+          if not page:
+              errors.append('AAL 2021 browse page missing.')
+          for pos, team in enumerate(teams):
+              key = f"{team['id']}_2021"
+              fields = team.get('stats', {})
+              if team.get('season') != 2021 or team.get('league') != 'AAL':
+                  errors.append(f'{key}: wrong season or league.')
+              if any(type(fields.get(a)) is not int or not 10 <= fields[a] <= 200 for a in attributes):
+                  errors.append(f'{key}: invalid rating attribute.')
+              overall = team.get('overall')
+              if type(overall) is not int or not 10 <= overall <= 200:
+                  errors.append(f'{key}: invalid overall rating.')
+              logo = team.get('logo', '')
+              if not logo:
+                  errors.append(f'{key}: no logo reference.')
+              elif logo.startswith(root) and not Path(unquote(logo[len(root):])).is_file():
+                  errors.append(f'{key}: missing repository logo.')
+              entry = index.get('teams', {}).get(key, {})
+              if entry.get('file') != catalog or entry.get('position') != pos or entry.get('logo') != logo:
+                  errors.append(f'{key}: team index does not match its catalog entry.')
+              if key not in index.get('lookup', {}).get(key.lower(), {}).get('keys', []):
+                  errors.append(f'{key}: exact smart-search key missing.')
+              if key not in page:
+                  errors.append(f'{key}: missing from season browse page.')
+          lines = [
+              '## AAL 2021 integrity check',
+              f'- Team entries: {len(teams)}',
+              f'- Original identities expected: {len(expected)}',
+              f'- Errors: {len(errors)}',
+              '- No files rewritten, ratings changed, images replaced, or commits made.',
+          ]
+          lines.extend('- ' + e for e in errors)
+          summary = '\n'.join(lines)
+          print(summary)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as out:
+              print(summary, file=out)
+          if errors:
+              raise SystemExit(1)
+          PY
+      - name: Confirm clean checkout
+        run: git diff --exit-code && test -z "$(git status --porcelain)"
