@@ -1,0 +1,409 @@
+{
+  "schema": 1,
+  "league": "TAL",
+  "name": "The Arena League",
+  "country": "United States",
+  "continent": "NA",
+  "season": 2024,
+  "rating_version": "TAL_HIST_V1",
+  "season_status": "historical",
+  "source": "https://sites.google.com/view/indoor-football-database/2024/tal",
+  "sources": [
+    "https://sites.google.com/view/indoor-football-database/2024/tal",
+    "https://en.wikipedia.org/wiki/2024_The_Arena_League_season",
+    "https://www.statscrew.com/indoorfootball/standings/l-TAL/y-2024",
+    "https://www.northernnewsnow.com/2024/08/11/duluth-harbor-monsters-win-arenamania-46-44-take-home-leagues-inaugural-championship/",
+    "https://b105country.com/ixp/164/p/duluth-host-inaugural-arenamania/",
+    "https://www.northernnewsnow.com/2024/06/30/harbor-monsters-drop-second-straight-home-44-21-loss-against-iowa-woo/"
+  ],
+  "teams": [
+    {
+      "id": "TAL_DHM",
+      "name": "Duluth Harbor Monsters",
+      "code": "DHM",
+      "season": 2024,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/dhm.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "DHM",
+        "TAL_DHM",
+        "TAL_DHM_2024",
+        "DHM 2024",
+        "TAL DHM",
+        "TAL DHM 2024",
+        "TAL TAL_DHM 2024",
+        "Duluth Harbor Monsters",
+        "Duluth Harbor Monsters 2024",
+        "TAL Duluth Harbor Monsters",
+        "TAL Duluth Harbor Monsters 2024",
+        "Duluth Harbor Monsters TAL 2024",
+        "Duluth Harbor Monsters TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA6",
+      "rating_version": "TAL_HIST_V1",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. All 16 schedule results reconcile to regular-season totals; category ratings are estimated, not official statistics. ArenaMania I champion, 46–44 over Iowa; won six straight to end the season.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": true,
+      "runner_up": false,
+      "postseason": "champion",
+      "regular_season_record": {
+        "wins": 5,
+        "losses": 3,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 390,
+        "points_against": 354,
+        "wins": 5
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "ArenaMania I champion, 46–44 over Iowa; won six straight to end the season.",
+      "overall": 77,
+      "stats": {
+        "passing_offense": 79,
+        "rushing_offense": 72,
+        "passing_defense": 82,
+        "rushing_defense": 79,
+        "special_teams": 76,
+        "discipline": 75
+      },
+      "logo_status": "provided",
+      "emoji_name": "tal_dhm",
+      "emoji_id": null
+    },
+    {
+      "id": "TAL_KCG",
+      "name": "Kansas City Goats",
+      "code": "KCG",
+      "season": 2024,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/kcg.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "KCG",
+        "TAL_KCG",
+        "TAL_KCG_2024",
+        "KCG 2024",
+        "TAL KCG",
+        "TAL KCG 2024",
+        "TAL TAL_KCG 2024",
+        "Kansas City Goats",
+        "Kansas City Goats 2024",
+        "TAL Kansas City Goats",
+        "TAL Kansas City Goats 2024",
+        "Kansas City Goats TAL 2024",
+        "Kansas City Goats TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA6",
+      "rating_version": "TAL_HIST_V1",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. All 16 schedule results reconcile to regular-season totals; category ratings are estimated, not official statistics. Best regular-season record and scoring offense; lost semifinal 58–59 to Iowa.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": false,
+      "runner_up": false,
+      "postseason": "semifinal",
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 1,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 581,
+        "points_against": 405,
+        "wins": 7
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "Best regular-season record and scoring offense; lost semifinal 58–59 to Iowa.",
+      "overall": 77,
+      "stats": {
+        "passing_offense": 84,
+        "rushing_offense": 77,
+        "passing_defense": 75,
+        "rushing_defense": 72,
+        "special_teams": 76,
+        "discipline": 75
+      },
+      "logo_status": "provided",
+      "emoji_name": "tal_kcg",
+      "emoji_id": null
+    },
+    {
+      "id": "TAL_OZL",
+      "name": "Ozarks Lunkers",
+      "code": "OZL",
+      "season": 2024,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/ozl.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "OZL",
+        "TAL_OZL",
+        "TAL_OZL_2024",
+        "OZL 2024",
+        "TAL OZL",
+        "TAL OZL 2024",
+        "TAL TAL_OZL 2024",
+        "Ozarks Lunkers",
+        "Ozarks Lunkers 2024",
+        "TAL Ozarks Lunkers",
+        "TAL Ozarks Lunkers 2024",
+        "Ozarks Lunkers TAL 2024",
+        "Ozarks Lunkers TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA6",
+      "rating_version": "TAL_HIST_V1",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. All 16 schedule results reconcile to regular-season totals; category ratings are estimated, not official statistics. Lost semifinal 18–50 to Duluth.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": false,
+      "runner_up": false,
+      "postseason": "semifinal",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 5,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 379,
+        "points_against": 446,
+        "wins": 3
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "Lost semifinal 18–50 to Duluth.",
+      "overall": 66,
+      "stats": {
+        "passing_offense": 70,
+        "rushing_offense": 63,
+        "passing_defense": 69,
+        "rushing_defense": 66,
+        "special_teams": 65,
+        "discipline": 64
+      },
+      "logo_status": "provided",
+      "emoji_name": "tal_ozl",
+      "emoji_id": null
+    },
+    {
+      "id": "TAL_IOW",
+      "name": "Iowa Woo",
+      "code": "IOW",
+      "season": 2024,
+      "league": "TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tal/iow.png",
+      "country": "United States",
+      "continent": "NA",
+      "aliases": [
+        "IOW",
+        "TAL_IOW",
+        "TAL_IOW_2024",
+        "IOW 2024",
+        "TAL IOW",
+        "TAL IOW 2024",
+        "TAL TAL_IOW 2024",
+        "Iowa Woo",
+        "Iowa Woo 2024",
+        "TAL Iowa Woo",
+        "TAL Iowa Woo 2024",
+        "Iowa Woo TAL 2024",
+        "Iowa Woo TAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "ARENA6",
+      "rating_version": "TAL_HIST_V1",
+      "rating_status": "estimated",
+      "rating_basis": "Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. All 16 schedule results reconcile to regular-season totals; category ratings are estimated, not official statistics. Finished 1–7 in regular season; upset top seed Kansas City 59–58 before losing the final 44–46.",
+      "participation_status": "played",
+      "hypothetical": false,
+      "champion": false,
+      "runner_up": true,
+      "postseason": "runner_up",
+      "regular_season_record": {
+        "wins": 1,
+        "losses": 7,
+        "ties": 0
+      },
+      "scoring_sample": {
+        "games": 8,
+        "points_for": 343,
+        "points_against": 488,
+        "wins": 1
+      },
+      "record_source": "schedule_reconciled_standings",
+      "historical_note": "Finished 1–7 in regular season; upset top seed Kansas City 59–58 before losing the final 44–46.",
+      "overall": 64,
+      "stats": {
+        "passing_offense": 68,
+        "rushing_offense": 61,
+        "passing_defense": 66,
+        "rushing_defense": 63,
+        "special_teams": 63,
+        "discipline": 62
+      },
+      "logo_status": "provided",
+      "emoji_name": "tal_iow",
+      "emoji_id": null
+    }
+  ],
+  "default_ruleset": "ARENA6",
+  "regular_season_games": [
+    {
+      "date": "2024-06-01",
+      "away": "TAL_IOW",
+      "away_score": 40,
+      "home": "TAL_OZL",
+      "home_score": 69
+    },
+    {
+      "date": "2024-06-01",
+      "away": "TAL_DHM",
+      "away_score": 52,
+      "home": "TAL_KCG",
+      "home_score": 77
+    },
+    {
+      "date": "2024-06-08",
+      "away": "TAL_KCG",
+      "away_score": 91,
+      "home": "TAL_IOW",
+      "home_score": 56
+    },
+    {
+      "date": "2024-06-15",
+      "away": "TAL_IOW",
+      "away_score": 38,
+      "home": "TAL_KCG",
+      "home_score": 58
+    },
+    {
+      "date": "2024-06-15",
+      "away": "TAL_DHM",
+      "away_score": 44,
+      "home": "TAL_OZL",
+      "home_score": 38
+    },
+    {
+      "date": "2024-06-22",
+      "away": "TAL_OZL",
+      "away_score": 52,
+      "home": "TAL_IOW",
+      "home_score": 46,
+      "overtime": "2OT"
+    },
+    {
+      "date": "2024-06-23",
+      "away": "TAL_KCG",
+      "away_score": 58,
+      "home": "TAL_DHM",
+      "home_score": 57
+    },
+    {
+      "date": "2024-06-29",
+      "away": "TAL_IOW",
+      "away_score": 41,
+      "home": "TAL_DHM",
+      "home_score": 22
+    },
+    {
+      "date": "2024-06-29",
+      "away": "TAL_KCG",
+      "away_score": 59,
+      "home": "TAL_OZL",
+      "home_score": 69
+    },
+    {
+      "date": "2024-07-06",
+      "away": "TAL_DHM",
+      "away_score": 67,
+      "home": "TAL_OZL",
+      "home_score": 60
+    },
+    {
+      "date": "2024-07-13",
+      "away": "TAL_IOW",
+      "away_score": 41,
+      "home": "TAL_DHM",
+      "home_score": 52
+    },
+    {
+      "date": "2024-07-13",
+      "away": "TAL_KCG",
+      "away_score": 78,
+      "home": "TAL_OZL",
+      "home_score": 45
+    },
+    {
+      "date": "2024-07-20",
+      "away": "TAL_OZL",
+      "away_score": 18,
+      "home": "TAL_DHM",
+      "home_score": 51
+    },
+    {
+      "date": "2024-07-20",
+      "away": "TAL_KCG",
+      "away_score": 99,
+      "home": "TAL_IOW",
+      "home_score": 60
+    },
+    {
+      "date": "2024-07-27",
+      "away": "TAL_DHM",
+      "away_score": 45,
+      "home": "TAL_IOW",
+      "home_score": 21
+    },
+    {
+      "date": "2024-07-27",
+      "away": "TAL_OZL",
+      "away_score": 28,
+      "home": "TAL_KCG",
+      "home_score": 61
+    }
+  ],
+  "playoff_games": [
+    {
+      "date": "2024-08-03",
+      "away": "TAL_IOW",
+      "away_score": 59,
+      "home": "TAL_KCG",
+      "home_score": 58,
+      "round": "semifinal"
+    },
+    {
+      "date": "2024-08-03",
+      "away": "TAL_OZL",
+      "away_score": 18,
+      "home": "TAL_DHM",
+      "home_score": 50,
+      "round": "semifinal"
+    },
+    {
+      "date": "2024-08-10",
+      "away": "TAL_IOW",
+      "away_score": 44,
+      "home": "TAL_DHM",
+      "home_score": 46,
+      "round": "ArenaMania I"
+    }
+  ],
+  "historical_note": "Schedule-derived standings reconcile all 16 games. StatsCrew transposes Iowa and Ozarks PF. June 29 Iowa 41–22 Duluth is the published schedule score consistent with season totals; Northern News Now reported 44–21. Semifinal Duluth 50–18 Ozarks is corroborated by B105 and schedule sources. Ratings use schedule totals.",
+  "rating_method": "Base 69; regular-season scoring and prevention relative to league scoring average (52.90625), win percentage, sample shrinkage 8/10, modest playoff adjustments (Duluth +6, Iowa +2). Six category splits are estimates; special teams covers field position and throwoffs, not kicking."
+}
