@@ -1,0 +1,152 @@
+name: Generate archive matchup cards
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: archive-matchups
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install image tools
+        run: python -m pip install Pillow
+      - name: Make matchup images
+        run: |
+          python - <<'PY'
+          import io, json, os, hashlib, time, urllib.request
+          from pathlib import Path
+          from urllib.parse import unquote, urlsplit
+          from concurrent.futures import ThreadPoolExecutor
+          from PIL import Image, ImageOps, ImageDraw, ImageFont
+
+          ROOT='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          ARCHIVE=Path('archives/biggest_wins.json')
+          OUT=Path('assets/archive_matchups')
+          HELMET=ROOT+'assets/archive_logos/unknown-helmet.png'
+          FONT_DIR=Path('/usr/share/fonts/truetype/dejavu')
+          Image.MAX_IMAGE_PIXELS=25000000
+          def font(size,bold=False):
+              return ImageFont.truetype(str(FONT_DIR/('DejaVuSans-Bold.ttf' if bold else 'DejaVuSans.ttf')),size)
+
+          def source_image(url):
+              if url.startswith(ROOT):
+                  path=Path(unquote(url[len(ROOT):]))
+                  if path.is_absolute() or '..' in path.parts or not path.parts or path.parts[0]!='assets':
+                      raise ValueError('Invalid repository logo path')
+                  raw=path.read_bytes()
+              elif urlsplit(url).scheme=='https' and urlsplit(url).netloc=='a.espncdn.com':
+                  for attempt in range(3):
+                      try:
+                          req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 GridironNexus'})
+                          with urllib.request.urlopen(req,timeout=15) as res:
+                              if urlsplit(res.geturl()).netloc!='a.espncdn.com':
+                                  raise ValueError('Unexpected image host')
+                              raw=res.read(8000001)
+                          if len(raw)>8000000:raise ValueError('Oversized logo')
+                          break
+                      except Exception:
+                          if attempt==2:raise
+                          time.sleep(attempt+1)
+              else:
+                  raise ValueError('Logo host is not supported')
+              with Image.open(io.BytesIO(raw)) as im:
+                  im.load()
+                  pic=im.convert('RGBA')
+                  bbox=pic.getchannel('A').getbbox()
+                  if not bbox:raise ValueError('Empty image')
+                  return ImageOps.contain(pic.crop(bbox),(196,138),Image.Resampling.LANCZOS)
+
+          def fit_text(draw,value,size,max_width,bold=False):
+              # Reduce long team names to fit within their columns.
+              while size>13:
+                  f=font(size,bold)
+                  if draw.textlength(value,font=f)<=max_width:return f,value
+                  size-=1
+              f=font(13,bold)
+              while draw.textlength(value,font=f)>max_width and len(value)>2:
+                  value=value[:-2]+'…'
+              return f,value
+
+          def centered(draw,x,y,value,size,color,max_width,bold=False):
+              f,value=fit_text(draw,str(value),size,max_width,bold)
+              draw.text((x,y),value,font=f,fill=color,anchor='mm')
+
+          def render(g,images):
+              canvas=Image.new('RGBA',(760,310),'#142842')
+              draw=ImageDraw.Draw(canvas)
+              draw.rounded_rectangle((0,0,759,309),radius=18,fill='#142842')
+              for side,x in [('winner',184),('loser',576)]:
+                  # Same light tile and same maximum logo size for both teams.
+                  draw.rounded_rectangle((x-130,16,x+130,176),radius=14,fill='#F8FAFC')
+                  pic=images[g[side+'_logo']]
+                  canvas.alpha_composite(pic,(x-pic.width//2,96-pic.height//2))
+                  centered(draw,x,205,g[side],27,'#FFFFFF',330,True)
+                  centered(draw,x,258,g['win_score' if side=='winner' else 'loss_score'],52,'#FFFFFF',320,True)
+              centered(draw,380,96,'VS',23,'#A6BDD5',80,True)
+              centered(draw,380,258,'FINAL',20,'#A6BDD5',96,True)
+              buf=io.BytesIO()
+              canvas.save(buf,format='PNG',optimize=True)
+              return buf.getvalue()
+
+          def main():
+              data=json.loads(ARCHIVE.read_text())
+              games=[g for p in data['pages'] for g in p['games']]
+              # Use the national-team catalog's own images for the U20 match.
+              national={t['name']:t['logo'] for t in json.loads(Path('teams/international/int.json').read_text())['teams']}
+              u20=[g for g in games if g['year']==2024 and g['winner']=='Canada U20' and g['loser']=='Brazil U20']
+              if len(u20)!=1:raise ValueError('Canada vs Brazil record missing or duplicated')
+              for side,country in [('winner','Canada'),('loser','Brazil')]:
+                  url=national[country]
+                  source_image(url)  # Require both national logo assets to be valid.
+                  u20[0][side+'_logo']=url
+              helmet=source_image(HELMET)
+              urls=sorted({g[s+'_logo'] for g in games for s in ('winner','loser') if g.get(s+'_logo')})
+              failures={}
+              def cached(url):
+                  try:return url,source_image(url),None
+                  except Exception as e:return url,helmet,str(e)[:140]
+              images={None:helmet}
+              with ThreadPoolExecutor(max_workers=5) as pool:
+                  for url,pic,error in pool.map(cached,urls):
+                      images[url]=pic
+                      if error:failures[url]=error
+              OUT.mkdir(parents=True,exist_ok=True)
+              used_fallback=[]
+              for g in games:
+                  if any(g.get(s+'_logo') in failures or not g.get(s+'_logo') for s in ('winner','loser')):
+                      used_fallback.append(str(g['rank']))
+                  # A missing reference gets the existing helmet without changing the record.
+                  copy=dict(g)
+                  for s in ['winner','loser']:copy[s+'_logo']=g.get(s+'_logo')
+                  png=render(copy,images)
+                  filename=f"game-{g['rank']:03d}-{hashlib.sha256(png).hexdigest()[:12]}.png"
+                  (OUT/filename).write_bytes(png)
+                  g['matchup_image']=ROOT+(OUT/filename).as_posix()
+              ARCHIVE.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+              report=[f'## Generated {len(games)} matchup cards',
+                      'Canada and Brazil U20 now use the national team logos.',
+                      f'Cards with a temporary helmet because an image could not load: {len(used_fallback)}',
+                      'Ranks: '+(', '.join(used_fallback) if used_fallback else 'None')]
+              for url,error in failures.items():report.append('- '+url+' — '+error)
+              summary='\n'.join(report)
+              print(summary)
+              with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:f.write(summary+'\n')
+
+          if __name__=='__main__':main()
+          PY
+      - name: Save matchup cards
+        run: |
+          git add -- archives/biggest_wins.json assets/archive_matchups/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Generate historical matchup cards'
+          git push origin HEAD:main
