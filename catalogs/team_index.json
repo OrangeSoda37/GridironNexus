@@ -11543,20 +11543,22 @@
       "choices": "Columbus Aviators (UFL, 2026) — `!stats UFL_COL_2026`"
     },
     "col": {
-      "count": 4,
+      "count": 5,
       "keys": [
         "AAL_COL_2027",
         "INT_COL_2026",
         "UFL_COL_2026",
-        "NCFA_COL_2026"
+        "NCFA_COL_2026",
+        "NAL_COL_2025"
       ],
-      "choices": "Columbus Lions (AAL, 2027) — `!stats AAL_COL_2027`\nColombia (INT, 2026) — `!stats INT_COL_2026`\nColumbus Aviators (UFL, 2026) — `!stats UFL_COL_2026`\nColumbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`",
+      "choices": "Columbus Lions (AAL, 2027) — `!stats AAL_COL_2027`\nColombia (INT, 2026) — `!stats INT_COL_2026`\nColumbus Aviators (UFL, 2026) — `!stats UFL_COL_2026`\nColumbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`\nColumbus Lions (NAL, 2025) — `!stats NAL_COL_2025`",
       "all_keys": [
         "AAL_COL_2027",
         "INT_COL_2026",
         "UFL_COL_2026",
         "AAL_COL_2026",
-        "NCFA_COL_2026"
+        "NCFA_COL_2026",
+        "NAL_COL_2025"
       ]
     },
     "columbus aviators": {
@@ -15894,12 +15896,13 @@
       ]
     },
     "cct": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "AF1_CCT_2025",
+        "NAL_CCT_2025",
         "NFL_CCT_1921"
       ],
-      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`\nCincinnati Celts (NFL, 1921) — `!stats NFL_CCT_1921`"
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`\nCorpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`\nCincinnati Celts (NFL, 1921) — `!stats NFL_CCT_1921`"
     },
     "nfl_cct_1921": {
       "count": 1,
@@ -46787,11 +46790,19 @@
       "choices": "Concordia St. Paul Golden Bears (NCAA_DII, 2026) — `!stats NCAA_DII_CSP_2026`"
     },
     "csp": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_CSP_2027",
         "NCAA_DII_CSP_2026"
       ],
-      "choices": "Concordia St. Paul Golden Bears (NCAA_DII, 2026) — `!stats NCAA_DII_CSP_2026`"
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`\nConcordia St. Paul Golden Bears (NCAA_DII, 2026) — `!stats NCAA_DII_CSP_2026`",
+      "all_keys": [
+        "NAL_CSP_2027",
+        "NAL_CSP_2026",
+        "NCAA_DII_CSP_2026",
+        "NAL_CSP_2025",
+        "NAL_CSP_2024"
+      ]
     },
     "ncaa_dii_csp": {
       "count": 1,
@@ -58294,11 +58305,17 @@
       "choices": "Centre Colonels (NCAA_DIII, 2026) — `!stats NCAA_DIII_CCO_2026`"
     },
     "cco": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_DIII_CCO_2026"
+        "NCAA_DIII_CCO_2026",
+        "NAL_CCO_2025"
       ],
-      "choices": "Centre Colonels (NCAA_DIII, 2026) — `!stats NCAA_DIII_CCO_2026`"
+      "choices": "Centre Colonels (NCAA_DIII, 2026) — `!stats NCAA_DIII_CCO_2026`\nCarolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`",
+      "all_keys": [
+        "NCAA_DIII_CCO_2026",
+        "NAL_CCO_2025",
+        "NAL_CCO_2024"
+      ]
     },
     "ncaa_diii_cco": {
       "count": 1,
@@ -67354,14 +67371,23 @@
       "choices": "Saint Vincent Bearcats (NCAA_DIII, 2026) — `!stats NCAA_DIII_SVC_2026`"
     },
     "sal": {
-      "count": 4,
+      "count": 5,
       "keys": [
+        "NAL_SAL_2027",
         "NCAA_DIII_SAL_2026",
         "AF1_SAL_2025",
         "AFL_2024_SAL_2024",
         "BHFL_SAL_2021"
       ],
-      "choices": "Salisbury Sea Gulls (NCAA_DIII, 2026) — `!stats NCAA_DIII_SAL_2026`\nSalina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`\nSalina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`\nTuzla Saltminers (BHFL, 2021) — `!stats BHFL_SAL_2021`"
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`\nSalisbury Sea Gulls (NCAA_DIII, 2026) — `!stats NCAA_DIII_SAL_2026`\nSalina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`\nSalina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`\nTuzla Saltminers (BHFL, 2021) — `!stats BHFL_SAL_2021`",
+      "all_keys": [
+        "NAL_SAL_2027",
+        "NAL_SAL_2026",
+        "NCAA_DIII_SAL_2026",
+        "AF1_SAL_2025",
+        "AFL_2024_SAL_2024",
+        "BHFL_SAL_2021"
+      ]
     },
     "diii sal": {
       "count": 1,
@@ -71839,14 +71865,16 @@
       "choices": "Columbus Lions (AAL, 2027) — `!stats AAL_COL_2027`"
     },
     "columbus lions": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AAL_COL_2027"
+        "AAL_COL_2027",
+        "NAL_COL_2025"
       ],
-      "choices": "Columbus Lions (AAL, 2027) — `!stats AAL_COL_2027`",
+      "choices": "Columbus Lions (AAL, 2027) — `!stats AAL_COL_2027`\nColumbus Lions (NAL, 2025) — `!stats NAL_COL_2025`",
       "all_keys": [
         "AAL_COL_2027",
-        "AAL_COL_2026"
+        "AAL_COL_2026",
+        "NAL_COL_2025"
       ]
     },
     "aal columbus lions": {
@@ -142804,14 +142832,19 @@
       "choices": "Shinagawa CC Bullseyes (X1, 2026) — `!stats X1_SCB_2026`"
     },
     "scb": {
-      "count": 2,
+      "count": 3,
       "keys": [
+        "NAL_SCB_2027",
         "X1_SCB_2026",
         "IFL_SCB_2010"
       ],
-      "choices": "Shinagawa CC Bullseyes (X1, 2026) — `!stats X1_SCB_2026`\nSioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`",
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`\nShinagawa CC Bullseyes (X1, 2026) — `!stats X1_SCB_2026`\nSioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`",
       "all_keys": [
+        "NAL_SCB_2027",
         "X1_SCB_2026",
+        "NAL_SCB_2026",
+        "NAL_SCB_2025",
+        "NAL_SCB_2024",
         "IFL_SCB_2010",
         "IFL_SCB_2009"
       ]
@@ -151043,18 +151076,20 @@
       "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
     },
     "bea": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AF1_BEA_2027"
+        "AF1_BEA_2027",
+        "NAL_BEA_2025"
       ],
-      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`\nBeaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
     },
     "beaumont renegades": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AF1_BEA_2027"
+        "AF1_BEA_2027",
+        "NAL_BEA_2025"
       ],
-      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`\nBeaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
     },
     "beaumont renegades 2027": {
       "count": 1,
@@ -151064,11 +151099,12 @@
       "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
     },
     "beaumont_renegades": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AF1_BEA_2027"
+        "AF1_BEA_2027",
+        "NAL_BEA_2025"
       ],
-      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`\nBeaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
     },
     "beaumont_renegades_2027": {
       "count": 1,
@@ -151291,32 +151327,36 @@
       "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
     },
     "corpus christi tritons": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AF1_CCT_2025"
+        "AF1_CCT_2025",
+        "NAL_CCT_2025"
       ],
-      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`\nCorpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
     },
     "corpus christi tritons 2025": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AF1_CCT_2025"
+        "AF1_CCT_2025",
+        "NAL_CCT_2025"
       ],
-      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`\nCorpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
     },
     "corpus_christi_tritons": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AF1_CCT_2025"
+        "AF1_CCT_2025",
+        "NAL_CCT_2025"
       ],
-      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`\nCorpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
     },
     "corpus_christi_tritons_2025": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AF1_CCT_2025"
+        "AF1_CCT_2025",
+        "NAL_CCT_2025"
       ],
-      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`\nCorpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
     },
     "af1 ken": {
       "count": 1,
@@ -152117,12 +152157,19 @@
       "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`"
     },
     "salina liberty": {
-      "count": 2,
+      "count": 3,
       "keys": [
+        "NAL_SAL_2027",
         "AF1_SAL_2025",
         "AFL_2024_SAL_2024"
       ],
-      "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`\nSalina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`"
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`\nSalina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`\nSalina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`",
+      "all_keys": [
+        "NAL_SAL_2027",
+        "NAL_SAL_2026",
+        "AF1_SAL_2025",
+        "AFL_2024_SAL_2024"
+      ]
     },
     "salina liberty 2025": {
       "count": 1,
@@ -152132,12 +152179,19 @@
       "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`"
     },
     "salina_liberty": {
-      "count": 2,
+      "count": 3,
       "keys": [
+        "NAL_SAL_2027",
         "AF1_SAL_2025",
         "AFL_2024_SAL_2024"
       ],
-      "choices": "Salina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`\nSalina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`"
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`\nSalina Liberty (AF1, 2025) — `!stats AF1_SAL_2025`\nSalina Liberty (AFL_2024, 2024) — `!stats AFL_2024_SAL_2024`",
+      "all_keys": [
+        "NAL_SAL_2027",
+        "NAL_SAL_2026",
+        "AF1_SAL_2025",
+        "AFL_2024_SAL_2024"
+      ]
     },
     "salina_liberty_2025": {
       "count": 1,
@@ -152278,20 +152332,34 @@
       "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
     },
     "sks": {
-      "count": 2,
+      "count": 3,
       "keys": [
+        "NAL_SKS_2027",
         "AF1_SKS_2025",
         "AFL_2024_SKS_2024"
       ],
-      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`\nSouthwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`\nSouthwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`\nSouthwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`",
+      "all_keys": [
+        "NAL_SKS_2027",
+        "NAL_SKS_2026",
+        "AF1_SKS_2025",
+        "AFL_2024_SKS_2024"
+      ]
     },
     "southwest kansas storm": {
-      "count": 2,
+      "count": 3,
       "keys": [
+        "NAL_SKS_2027",
         "AF1_SKS_2025",
         "AFL_2024_SKS_2024"
       ],
-      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`\nSouthwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`\nSouthwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`\nSouthwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`",
+      "all_keys": [
+        "NAL_SKS_2027",
+        "NAL_SKS_2026",
+        "AF1_SKS_2025",
+        "AFL_2024_SKS_2024"
+      ]
     },
     "southwest kansas storm 2025": {
       "count": 1,
@@ -152301,12 +152369,19 @@
       "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`"
     },
     "southwest_kansas_storm": {
-      "count": 2,
+      "count": 3,
       "keys": [
+        "NAL_SKS_2027",
         "AF1_SKS_2025",
         "AFL_2024_SKS_2024"
       ],
-      "choices": "Southwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`\nSouthwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`"
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`\nSouthwest Kansas Storm (AF1, 2025) — `!stats AF1_SKS_2025`\nSouthwest Kansas Storm (AFL_2024, 2024) — `!stats AFL_2024_SKS_2024`",
+      "all_keys": [
+        "NAL_SKS_2027",
+        "NAL_SKS_2026",
+        "AF1_SKS_2025",
+        "AFL_2024_SKS_2024"
+      ]
     },
     "southwest_kansas_storm_2025": {
       "count": 1,
@@ -170092,12 +170167,15 @@
       "choices": "Carolina Cobras (AFL_US, 2000) — `!stats AFL_US_CAR_2000`"
     },
     "carolina cobras": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_CCO_2025",
         "AFL_US_CAR_2004"
       ],
-      "choices": "Carolina Cobras (AFL_US, 2004) — `!stats AFL_US_CAR_2004`",
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`\nCarolina Cobras (AFL_US, 2004) — `!stats AFL_US_CAR_2004`",
       "all_keys": [
+        "NAL_CCO_2025",
+        "NAL_CCO_2024",
         "AFL_US_CAR_2004",
         "AFL_US_CAR_2003",
         "AFL_US_CAR_2002",
@@ -170113,12 +170191,15 @@
       "choices": "Carolina Cobras (AFL_US, 2000) — `!stats AFL_US_CAR_2000`"
     },
     "carolina_cobras": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_CCO_2025",
         "AFL_US_CAR_2004"
       ],
-      "choices": "Carolina Cobras (AFL_US, 2004) — `!stats AFL_US_CAR_2004`",
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`\nCarolina Cobras (AFL_US, 2004) — `!stats AFL_US_CAR_2004`",
       "all_keys": [
+        "NAL_CCO_2025",
+        "NAL_CCO_2024",
         "AFL_US_CAR_2004",
         "AFL_US_CAR_2003",
         "AFL_US_CAR_2002",
@@ -201169,28 +201250,31 @@
       "choices": "Arlington Longhorns (IND, 2022) — `!stats IND_ARL_2022`"
     },
     "north texas bulls": {
-      "count": 2,
+      "count": 3,
       "keys": [
+        "NAL_NTB_2024",
         "IND_NTB_2022",
         "AAL_NTB_2021"
       ],
-      "choices": "North Texas Bulls (IND, 2022) — `!stats IND_NTB_2022`\nNorth Texas Bulls (AAL, 2021) — `!stats AAL_NTB_2021`"
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`\nNorth Texas Bulls (IND, 2022) — `!stats IND_NTB_2022`\nNorth Texas Bulls (AAL, 2021) — `!stats AAL_NTB_2021`"
     },
     "north_texas_bulls": {
-      "count": 2,
+      "count": 3,
       "keys": [
+        "NAL_NTB_2024",
         "IND_NTB_2022",
         "AAL_NTB_2021"
       ],
-      "choices": "North Texas Bulls (IND, 2022) — `!stats IND_NTB_2022`\nNorth Texas Bulls (AAL, 2021) — `!stats AAL_NTB_2021`"
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`\nNorth Texas Bulls (IND, 2022) — `!stats IND_NTB_2022`\nNorth Texas Bulls (AAL, 2021) — `!stats AAL_NTB_2021`"
     },
     "ntb": {
-      "count": 2,
+      "count": 3,
       "keys": [
+        "NAL_NTB_2024",
         "IND_NTB_2022",
         "AAL_NTB_2021"
       ],
-      "choices": "North Texas Bulls (IND, 2022) — `!stats IND_NTB_2022`\nNorth Texas Bulls (AAL, 2021) — `!stats AAL_NTB_2021`"
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`\nNorth Texas Bulls (IND, 2022) — `!stats IND_NTB_2022`\nNorth Texas Bulls (AAL, 2021) — `!stats AAL_NTB_2021`"
     },
     "ind_ntb": {
       "count": 1,
@@ -232891,14 +232975,16 @@
       "choices": "WPI Engineers (NCAA_DIII, 2026) — `!stats NCAA_DIII_WPI_2026`"
     },
     "columbus_lions": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AAL_COL_2027"
+        "AAL_COL_2027",
+        "NAL_COL_2025"
       ],
-      "choices": "Columbus Lions (AAL, 2027) — `!stats AAL_COL_2027`",
+      "choices": "Columbus Lions (AAL, 2027) — `!stats AAL_COL_2027`\nColumbus Lions (NAL, 2025) — `!stats NAL_COL_2025`",
       "all_keys": [
         "AAL_COL_2027",
-        "AAL_COL_2026"
+        "AAL_COL_2026",
+        "NAL_COL_2025"
       ]
     },
     "columbus_lions_2027": {
@@ -316885,18 +316971,30 @@
       "choices": "Columbus Lions (AAL, 2026) — `!stats AAL_COL_2026`"
     },
     "wheeling_miners": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_WHM_2027",
         "AAL_WHE_2026"
       ],
-      "choices": "Wheeling Miners (AAL, 2026) — `!stats AAL_WHE_2026`"
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`\nWheeling Miners (AAL, 2026) — `!stats AAL_WHE_2026`",
+      "all_keys": [
+        "NAL_WHM_2027",
+        "AAL_WHE_2026",
+        "NAL_WHM_2025"
+      ]
     },
     "wheeling miners": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_WHM_2027",
         "AAL_WHE_2026"
       ],
-      "choices": "Wheeling Miners (AAL, 2026) — `!stats AAL_WHE_2026`"
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`\nWheeling Miners (AAL, 2026) — `!stats AAL_WHE_2026`",
+      "all_keys": [
+        "NAL_WHM_2027",
+        "AAL_WHE_2026",
+        "NAL_WHM_2025"
+      ]
     },
     "wheeling miners 2026": {
       "count": 1,
@@ -340409,12 +340507,17 @@
       "choices": "Chicago Slaughter (IFL, 2012) — `!stats IFL_CHS_2012`"
     },
     "omaha_beef": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_OMB_2027",
         "IFL_OMB_2012"
       ],
-      "choices": "Omaha Beef (IFL, 2012) — `!stats IFL_OMB_2012`",
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`\nOmaha Beef (IFL, 2012) — `!stats IFL_OMB_2012`",
       "all_keys": [
+        "NAL_OMB_2027",
+        "NAL_OMB_2026",
+        "NAL_OMB_2025",
+        "NAL_OMB_2024",
         "IFL_OMB_2012",
         "IFL_OMB_2011",
         "IFL_OMB_2010",
@@ -340422,12 +340525,17 @@
       ]
     },
     "omaha beef": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_OMB_2027",
         "IFL_OMB_2012"
       ],
-      "choices": "Omaha Beef (IFL, 2012) — `!stats IFL_OMB_2012`",
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`\nOmaha Beef (IFL, 2012) — `!stats IFL_OMB_2012`",
       "all_keys": [
+        "NAL_OMB_2027",
+        "NAL_OMB_2026",
+        "NAL_OMB_2025",
+        "NAL_OMB_2024",
         "IFL_OMB_2012",
         "IFL_OMB_2011",
         "IFL_OMB_2010",
@@ -340483,12 +340591,17 @@
       "choices": "Omaha Beef (IFL, 2012) — `!stats IFL_OMB_2012`"
     },
     "omb": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_OMB_2027",
         "IFL_OMB_2012"
       ],
-      "choices": "Omaha Beef (IFL, 2012) — `!stats IFL_OMB_2012`",
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`\nOmaha Beef (IFL, 2012) — `!stats IFL_OMB_2012`",
       "all_keys": [
+        "NAL_OMB_2027",
+        "NAL_OMB_2026",
+        "NAL_OMB_2025",
+        "NAL_OMB_2024",
         "IFL_OMB_2012",
         "IFL_OMB_2011",
         "IFL_OMB_2010",
@@ -345752,23 +345865,33 @@
       "choices": "Kent Predators (IFL, 2010) — `!stats IFL_KPR_2010`"
     },
     "sioux_city_bandits": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_SCB_2027",
         "IFL_SCB_2010"
       ],
-      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`",
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`\nSioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`",
       "all_keys": [
+        "NAL_SCB_2027",
+        "NAL_SCB_2026",
+        "NAL_SCB_2025",
+        "NAL_SCB_2024",
         "IFL_SCB_2010",
         "IFL_SCB_2009"
       ]
     },
     "sioux city bandits": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_SCB_2027",
         "IFL_SCB_2010"
       ],
-      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`",
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`\nSioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`",
       "all_keys": [
+        "NAL_SCB_2027",
+        "NAL_SCB_2026",
+        "NAL_SCB_2025",
+        "NAL_SCB_2024",
         "IFL_SCB_2010",
         "IFL_SCB_2009"
       ]
@@ -348438,6 +348561,4262 @@
         "IFL_MUT_2009"
       ],
       "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "nal_omb": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2027"
+      ],
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`",
+      "all_keys": [
+        "NAL_OMB_2027",
+        "NAL_OMB_2026",
+        "NAL_OMB_2025",
+        "NAL_OMB_2024"
+      ]
+    },
+    "nal_omb_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2024"
+      ],
+      "choices": "Omaha Beef (NAL, 2024) — `!stats NAL_OMB_2024`"
+    },
+    "omaha beef 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2024"
+      ],
+      "choices": "Omaha Beef (NAL, 2024) — `!stats NAL_OMB_2024`"
+    },
+    "omaha_beef_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2024"
+      ],
+      "choices": "Omaha Beef (NAL, 2024) — `!stats NAL_OMB_2024`"
+    },
+    "omb 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2024"
+      ],
+      "choices": "Omaha Beef (NAL, 2024) — `!stats NAL_OMB_2024`"
+    },
+    "omb_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2024"
+      ],
+      "choices": "Omaha Beef (NAL, 2024) — `!stats NAL_OMB_2024`"
+    },
+    "nal omb": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2027"
+      ],
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`",
+      "all_keys": [
+        "NAL_OMB_2027",
+        "NAL_OMB_2026",
+        "NAL_OMB_2025",
+        "NAL_OMB_2024"
+      ]
+    },
+    "nal omb 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2024"
+      ],
+      "choices": "Omaha Beef (NAL, 2024) — `!stats NAL_OMB_2024`"
+    },
+    "nal omaha beef": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2027"
+      ],
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`",
+      "all_keys": [
+        "NAL_OMB_2027",
+        "NAL_OMB_2026",
+        "NAL_OMB_2025",
+        "NAL_OMB_2024"
+      ]
+    },
+    "nal_omaha_beef": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2027"
+      ],
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`",
+      "all_keys": [
+        "NAL_OMB_2027",
+        "NAL_OMB_2026",
+        "NAL_OMB_2025",
+        "NAL_OMB_2024"
+      ]
+    },
+    "nal omaha beef 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2024"
+      ],
+      "choices": "Omaha Beef (NAL, 2024) — `!stats NAL_OMB_2024`"
+    },
+    "nal_omaha_beef_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2024"
+      ],
+      "choices": "Omaha Beef (NAL, 2024) — `!stats NAL_OMB_2024`"
+    },
+    "omaha beef nal 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2024"
+      ],
+      "choices": "Omaha Beef (NAL, 2024) — `!stats NAL_OMB_2024`"
+    },
+    "omaha_beef_nal_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2024"
+      ],
+      "choices": "Omaha Beef (NAL, 2024) — `!stats NAL_OMB_2024`"
+    },
+    "omaha beef nal": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2027"
+      ],
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`",
+      "all_keys": [
+        "NAL_OMB_2027",
+        "NAL_OMB_2026",
+        "NAL_OMB_2025",
+        "NAL_OMB_2024"
+      ]
+    },
+    "omaha_beef_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2027"
+      ],
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`",
+      "all_keys": [
+        "NAL_OMB_2027",
+        "NAL_OMB_2026",
+        "NAL_OMB_2025",
+        "NAL_OMB_2024"
+      ]
+    },
+    "nal_scb": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2027"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`",
+      "all_keys": [
+        "NAL_SCB_2027",
+        "NAL_SCB_2026",
+        "NAL_SCB_2025",
+        "NAL_SCB_2024"
+      ]
+    },
+    "nal_scb_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2024"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2024) — `!stats NAL_SCB_2024`"
+    },
+    "sioux city bandits 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2024"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2024) — `!stats NAL_SCB_2024`"
+    },
+    "sioux_city_bandits_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2024"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2024) — `!stats NAL_SCB_2024`"
+    },
+    "scb 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2024"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2024) — `!stats NAL_SCB_2024`"
+    },
+    "scb_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2024"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2024) — `!stats NAL_SCB_2024`"
+    },
+    "nal scb": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2027"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`",
+      "all_keys": [
+        "NAL_SCB_2027",
+        "NAL_SCB_2026",
+        "NAL_SCB_2025",
+        "NAL_SCB_2024"
+      ]
+    },
+    "nal scb 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2024"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2024) — `!stats NAL_SCB_2024`"
+    },
+    "nal sioux city bandits": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2027"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`",
+      "all_keys": [
+        "NAL_SCB_2027",
+        "NAL_SCB_2026",
+        "NAL_SCB_2025",
+        "NAL_SCB_2024"
+      ]
+    },
+    "nal_sioux_city_bandits": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2027"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`",
+      "all_keys": [
+        "NAL_SCB_2027",
+        "NAL_SCB_2026",
+        "NAL_SCB_2025",
+        "NAL_SCB_2024"
+      ]
+    },
+    "nal sioux city bandits 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2024"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2024) — `!stats NAL_SCB_2024`"
+    },
+    "nal_sioux_city_bandits_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2024"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2024) — `!stats NAL_SCB_2024`"
+    },
+    "sioux city bandits nal 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2024"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2024) — `!stats NAL_SCB_2024`"
+    },
+    "sioux_city_bandits_nal_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2024"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2024) — `!stats NAL_SCB_2024`"
+    },
+    "sioux city bandits nal": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2027"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`",
+      "all_keys": [
+        "NAL_SCB_2027",
+        "NAL_SCB_2026",
+        "NAL_SCB_2025",
+        "NAL_SCB_2024"
+      ]
+    },
+    "sioux_city_bandits_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2027"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`",
+      "all_keys": [
+        "NAL_SCB_2027",
+        "NAL_SCB_2026",
+        "NAL_SCB_2025",
+        "NAL_SCB_2024"
+      ]
+    },
+    "nal_cco": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2025"
+      ],
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`",
+      "all_keys": [
+        "NAL_CCO_2025",
+        "NAL_CCO_2024"
+      ]
+    },
+    "nal_cco_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2024"
+      ],
+      "choices": "Carolina Cobras (NAL, 2024) — `!stats NAL_CCO_2024`"
+    },
+    "carolina cobras 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2024"
+      ],
+      "choices": "Carolina Cobras (NAL, 2024) — `!stats NAL_CCO_2024`"
+    },
+    "carolina_cobras_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2024"
+      ],
+      "choices": "Carolina Cobras (NAL, 2024) — `!stats NAL_CCO_2024`"
+    },
+    "cco 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2024"
+      ],
+      "choices": "Carolina Cobras (NAL, 2024) — `!stats NAL_CCO_2024`"
+    },
+    "cco_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2024"
+      ],
+      "choices": "Carolina Cobras (NAL, 2024) — `!stats NAL_CCO_2024`"
+    },
+    "nal cco": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2025"
+      ],
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`",
+      "all_keys": [
+        "NAL_CCO_2025",
+        "NAL_CCO_2024"
+      ]
+    },
+    "nal cco 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2024"
+      ],
+      "choices": "Carolina Cobras (NAL, 2024) — `!stats NAL_CCO_2024`"
+    },
+    "nal carolina cobras": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2025"
+      ],
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`",
+      "all_keys": [
+        "NAL_CCO_2025",
+        "NAL_CCO_2024"
+      ]
+    },
+    "nal_carolina_cobras": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2025"
+      ],
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`",
+      "all_keys": [
+        "NAL_CCO_2025",
+        "NAL_CCO_2024"
+      ]
+    },
+    "nal carolina cobras 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2024"
+      ],
+      "choices": "Carolina Cobras (NAL, 2024) — `!stats NAL_CCO_2024`"
+    },
+    "nal_carolina_cobras_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2024"
+      ],
+      "choices": "Carolina Cobras (NAL, 2024) — `!stats NAL_CCO_2024`"
+    },
+    "carolina cobras nal 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2024"
+      ],
+      "choices": "Carolina Cobras (NAL, 2024) — `!stats NAL_CCO_2024`"
+    },
+    "carolina_cobras_nal_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2024"
+      ],
+      "choices": "Carolina Cobras (NAL, 2024) — `!stats NAL_CCO_2024`"
+    },
+    "carolina cobras nal": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2025"
+      ],
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`",
+      "all_keys": [
+        "NAL_CCO_2025",
+        "NAL_CCO_2024"
+      ]
+    },
+    "carolina_cobras_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2025"
+      ],
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`",
+      "all_keys": [
+        "NAL_CCO_2025",
+        "NAL_CCO_2024"
+      ]
+    },
+    "colorado spartans": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`",
+      "all_keys": [
+        "NAL_CSP_2027",
+        "NAL_CSP_2026",
+        "NAL_CSP_2025",
+        "NAL_CSP_2024"
+      ]
+    },
+    "colorado_spartans": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`",
+      "all_keys": [
+        "NAL_CSP_2027",
+        "NAL_CSP_2026",
+        "NAL_CSP_2025",
+        "NAL_CSP_2024"
+      ]
+    },
+    "nal_csp": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`",
+      "all_keys": [
+        "NAL_CSP_2027",
+        "NAL_CSP_2026",
+        "NAL_CSP_2025",
+        "NAL_CSP_2024"
+      ]
+    },
+    "nal_csp_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2024"
+      ],
+      "choices": "Colorado Spartans (NAL, 2024) — `!stats NAL_CSP_2024`"
+    },
+    "colorado spartans 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2024"
+      ],
+      "choices": "Colorado Spartans (NAL, 2024) — `!stats NAL_CSP_2024`"
+    },
+    "colorado_spartans_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2024"
+      ],
+      "choices": "Colorado Spartans (NAL, 2024) — `!stats NAL_CSP_2024`"
+    },
+    "csp 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2024"
+      ],
+      "choices": "Colorado Spartans (NAL, 2024) — `!stats NAL_CSP_2024`"
+    },
+    "csp_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2024"
+      ],
+      "choices": "Colorado Spartans (NAL, 2024) — `!stats NAL_CSP_2024`"
+    },
+    "nal csp": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`",
+      "all_keys": [
+        "NAL_CSP_2027",
+        "NAL_CSP_2026",
+        "NAL_CSP_2025",
+        "NAL_CSP_2024"
+      ]
+    },
+    "nal csp 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2024"
+      ],
+      "choices": "Colorado Spartans (NAL, 2024) — `!stats NAL_CSP_2024`"
+    },
+    "nal colorado spartans": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`",
+      "all_keys": [
+        "NAL_CSP_2027",
+        "NAL_CSP_2026",
+        "NAL_CSP_2025",
+        "NAL_CSP_2024"
+      ]
+    },
+    "nal_colorado_spartans": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`",
+      "all_keys": [
+        "NAL_CSP_2027",
+        "NAL_CSP_2026",
+        "NAL_CSP_2025",
+        "NAL_CSP_2024"
+      ]
+    },
+    "nal colorado spartans 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2024"
+      ],
+      "choices": "Colorado Spartans (NAL, 2024) — `!stats NAL_CSP_2024`"
+    },
+    "nal_colorado_spartans_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2024"
+      ],
+      "choices": "Colorado Spartans (NAL, 2024) — `!stats NAL_CSP_2024`"
+    },
+    "colorado spartans nal 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2024"
+      ],
+      "choices": "Colorado Spartans (NAL, 2024) — `!stats NAL_CSP_2024`"
+    },
+    "colorado_spartans_nal_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2024"
+      ],
+      "choices": "Colorado Spartans (NAL, 2024) — `!stats NAL_CSP_2024`"
+    },
+    "colorado spartans nal": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`",
+      "all_keys": [
+        "NAL_CSP_2027",
+        "NAL_CSP_2026",
+        "NAL_CSP_2025",
+        "NAL_CSP_2024"
+      ]
+    },
+    "colorado_spartans_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`",
+      "all_keys": [
+        "NAL_CSP_2027",
+        "NAL_CSP_2026",
+        "NAL_CSP_2025",
+        "NAL_CSP_2024"
+      ]
+    },
+    "idaho horsemen": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`",
+      "all_keys": [
+        "NAL_IDH_2025",
+        "NAL_IDH_2024"
+      ]
+    },
+    "idaho_horsemen": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`",
+      "all_keys": [
+        "NAL_IDH_2025",
+        "NAL_IDH_2024"
+      ]
+    },
+    "idh": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`",
+      "all_keys": [
+        "NAL_IDH_2025",
+        "NAL_IDH_2024"
+      ]
+    },
+    "nal_idh": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`",
+      "all_keys": [
+        "NAL_IDH_2025",
+        "NAL_IDH_2024"
+      ]
+    },
+    "nal_idh_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2024"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2024) — `!stats NAL_IDH_2024`"
+    },
+    "idaho horsemen 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2024"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2024) — `!stats NAL_IDH_2024`"
+    },
+    "idaho_horsemen_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2024"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2024) — `!stats NAL_IDH_2024`"
+    },
+    "idh 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2024"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2024) — `!stats NAL_IDH_2024`"
+    },
+    "idh_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2024"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2024) — `!stats NAL_IDH_2024`"
+    },
+    "nal idh": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`",
+      "all_keys": [
+        "NAL_IDH_2025",
+        "NAL_IDH_2024"
+      ]
+    },
+    "nal idh 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2024"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2024) — `!stats NAL_IDH_2024`"
+    },
+    "nal idaho horsemen": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`",
+      "all_keys": [
+        "NAL_IDH_2025",
+        "NAL_IDH_2024"
+      ]
+    },
+    "nal_idaho_horsemen": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`",
+      "all_keys": [
+        "NAL_IDH_2025",
+        "NAL_IDH_2024"
+      ]
+    },
+    "nal idaho horsemen 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2024"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2024) — `!stats NAL_IDH_2024`"
+    },
+    "nal_idaho_horsemen_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2024"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2024) — `!stats NAL_IDH_2024`"
+    },
+    "idaho horsemen nal 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2024"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2024) — `!stats NAL_IDH_2024`"
+    },
+    "idaho_horsemen_nal_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2024"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2024) — `!stats NAL_IDH_2024`"
+    },
+    "idaho horsemen nal": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`",
+      "all_keys": [
+        "NAL_IDH_2025",
+        "NAL_IDH_2024"
+      ]
+    },
+    "idaho_horsemen_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`",
+      "all_keys": [
+        "NAL_IDH_2025",
+        "NAL_IDH_2024"
+      ]
+    },
+    "oklahoma flying aces": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "oklahoma_flying_aces": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "ofa": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "nal_ofa": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "nal_ofa_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "oklahoma flying aces 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "oklahoma_flying_aces_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "ofa 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "ofa_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "nal ofa": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "nal ofa 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "nal oklahoma flying aces": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "nal_oklahoma_flying_aces": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "nal oklahoma flying aces 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "nal_oklahoma_flying_aces_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "oklahoma flying aces nal 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "oklahoma_flying_aces_nal_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "oklahoma flying aces nal": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "oklahoma_flying_aces_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_OFA_2024"
+      ],
+      "choices": "Oklahoma Flying Aces (NAL, 2024) — `!stats NAL_OFA_2024`"
+    },
+    "nal_ntb": {
+      "count": 1,
+      "keys": [
+        "NAL_NTB_2024"
+      ],
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`"
+    },
+    "nal_ntb_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_NTB_2024"
+      ],
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`"
+    },
+    "north texas bulls 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_NTB_2024"
+      ],
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`"
+    },
+    "north_texas_bulls_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_NTB_2024"
+      ],
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`"
+    },
+    "ntb 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_NTB_2024"
+      ],
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`"
+    },
+    "ntb_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_NTB_2024"
+      ],
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`"
+    },
+    "nal ntb": {
+      "count": 1,
+      "keys": [
+        "NAL_NTB_2024"
+      ],
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`"
+    },
+    "nal ntb 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_NTB_2024"
+      ],
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`"
+    },
+    "nal north texas bulls": {
+      "count": 1,
+      "keys": [
+        "NAL_NTB_2024"
+      ],
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`"
+    },
+    "nal_north_texas_bulls": {
+      "count": 1,
+      "keys": [
+        "NAL_NTB_2024"
+      ],
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`"
+    },
+    "nal north texas bulls 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_NTB_2024"
+      ],
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`"
+    },
+    "nal_north_texas_bulls_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_NTB_2024"
+      ],
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`"
+    },
+    "north texas bulls nal 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_NTB_2024"
+      ],
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`"
+    },
+    "north_texas_bulls_nal_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_NTB_2024"
+      ],
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`"
+    },
+    "north texas bulls nal": {
+      "count": 1,
+      "keys": [
+        "NAL_NTB_2024"
+      ],
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`"
+    },
+    "north_texas_bulls_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_NTB_2024"
+      ],
+      "choices": "North Texas Bulls (NAL, 2024) — `!stats NAL_NTB_2024`"
+    },
+    "topeka tropics": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "topeka_tropics": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "ttp": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "nal_ttp": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "nal_ttp_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "topeka tropics 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "topeka_tropics_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "ttp 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "ttp_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "nal ttp": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "nal ttp 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "nal topeka tropics": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "nal_topeka_tropics": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "nal topeka tropics 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "nal_topeka_tropics_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "topeka tropics nal 2024": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "topeka_tropics_nal_2024": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "topeka tropics nal": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "topeka_tropics_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_TTP_2024"
+      ],
+      "choices": "Topeka Tropics (NAL, 2024) — `!stats NAL_TTP_2024`"
+    },
+    "nal_bea": {
+      "count": 1,
+      "keys": [
+        "NAL_BEA_2025"
+      ],
+      "choices": "Beaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+    },
+    "nal_bea_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_BEA_2025"
+      ],
+      "choices": "Beaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+    },
+    "beaumont renegades 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_BEA_2025"
+      ],
+      "choices": "Beaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+    },
+    "beaumont_renegades_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_BEA_2025"
+      ],
+      "choices": "Beaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+    },
+    "bea 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_BEA_2025"
+      ],
+      "choices": "Beaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+    },
+    "bea_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_BEA_2025"
+      ],
+      "choices": "Beaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+    },
+    "nal bea": {
+      "count": 1,
+      "keys": [
+        "NAL_BEA_2025"
+      ],
+      "choices": "Beaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+    },
+    "nal bea 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_BEA_2025"
+      ],
+      "choices": "Beaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+    },
+    "nal beaumont renegades": {
+      "count": 1,
+      "keys": [
+        "NAL_BEA_2025"
+      ],
+      "choices": "Beaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+    },
+    "nal_beaumont_renegades": {
+      "count": 1,
+      "keys": [
+        "NAL_BEA_2025"
+      ],
+      "choices": "Beaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+    },
+    "nal beaumont renegades 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_BEA_2025"
+      ],
+      "choices": "Beaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+    },
+    "nal_beaumont_renegades_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_BEA_2025"
+      ],
+      "choices": "Beaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+    },
+    "beaumont renegades nal 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_BEA_2025"
+      ],
+      "choices": "Beaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+    },
+    "beaumont_renegades_nal_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_BEA_2025"
+      ],
+      "choices": "Beaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+    },
+    "beaumont renegades nal": {
+      "count": 1,
+      "keys": [
+        "NAL_BEA_2025"
+      ],
+      "choices": "Beaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+    },
+    "beaumont_renegades_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_BEA_2025"
+      ],
+      "choices": "Beaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+    },
+    "nal_omb_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2025"
+      ],
+      "choices": "Omaha Beef (NAL, 2025) — `!stats NAL_OMB_2025`"
+    },
+    "omaha beef 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2025"
+      ],
+      "choices": "Omaha Beef (NAL, 2025) — `!stats NAL_OMB_2025`"
+    },
+    "omaha_beef_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2025"
+      ],
+      "choices": "Omaha Beef (NAL, 2025) — `!stats NAL_OMB_2025`"
+    },
+    "omb 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2025"
+      ],
+      "choices": "Omaha Beef (NAL, 2025) — `!stats NAL_OMB_2025`"
+    },
+    "omb_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2025"
+      ],
+      "choices": "Omaha Beef (NAL, 2025) — `!stats NAL_OMB_2025`"
+    },
+    "nal omb 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2025"
+      ],
+      "choices": "Omaha Beef (NAL, 2025) — `!stats NAL_OMB_2025`"
+    },
+    "nal omaha beef 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2025"
+      ],
+      "choices": "Omaha Beef (NAL, 2025) — `!stats NAL_OMB_2025`"
+    },
+    "nal_omaha_beef_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2025"
+      ],
+      "choices": "Omaha Beef (NAL, 2025) — `!stats NAL_OMB_2025`"
+    },
+    "omaha beef nal 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2025"
+      ],
+      "choices": "Omaha Beef (NAL, 2025) — `!stats NAL_OMB_2025`"
+    },
+    "omaha_beef_nal_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2025"
+      ],
+      "choices": "Omaha Beef (NAL, 2025) — `!stats NAL_OMB_2025`"
+    },
+    "nal_csp_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2025"
+      ],
+      "choices": "Colorado Spartans (NAL, 2025) — `!stats NAL_CSP_2025`"
+    },
+    "colorado spartans 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2025"
+      ],
+      "choices": "Colorado Spartans (NAL, 2025) — `!stats NAL_CSP_2025`"
+    },
+    "colorado_spartans_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2025"
+      ],
+      "choices": "Colorado Spartans (NAL, 2025) — `!stats NAL_CSP_2025`"
+    },
+    "csp 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2025"
+      ],
+      "choices": "Colorado Spartans (NAL, 2025) — `!stats NAL_CSP_2025`"
+    },
+    "csp_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2025"
+      ],
+      "choices": "Colorado Spartans (NAL, 2025) — `!stats NAL_CSP_2025`"
+    },
+    "nal csp 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2025"
+      ],
+      "choices": "Colorado Spartans (NAL, 2025) — `!stats NAL_CSP_2025`"
+    },
+    "nal colorado spartans 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2025"
+      ],
+      "choices": "Colorado Spartans (NAL, 2025) — `!stats NAL_CSP_2025`"
+    },
+    "nal_colorado_spartans_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2025"
+      ],
+      "choices": "Colorado Spartans (NAL, 2025) — `!stats NAL_CSP_2025`"
+    },
+    "colorado spartans nal 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2025"
+      ],
+      "choices": "Colorado Spartans (NAL, 2025) — `!stats NAL_CSP_2025`"
+    },
+    "colorado_spartans_nal_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2025"
+      ],
+      "choices": "Colorado Spartans (NAL, 2025) — `!stats NAL_CSP_2025`"
+    },
+    "nal_cco_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2025"
+      ],
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`"
+    },
+    "carolina cobras 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2025"
+      ],
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`"
+    },
+    "carolina_cobras_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2025"
+      ],
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`"
+    },
+    "cco 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2025"
+      ],
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`"
+    },
+    "cco_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2025"
+      ],
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`"
+    },
+    "nal cco 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2025"
+      ],
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`"
+    },
+    "nal carolina cobras 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2025"
+      ],
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`"
+    },
+    "nal_carolina_cobras_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2025"
+      ],
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`"
+    },
+    "carolina cobras nal 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2025"
+      ],
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`"
+    },
+    "carolina_cobras_nal_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2025"
+      ],
+      "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`"
+    },
+    "nal_col": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2025"
+      ],
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+    },
+    "nal_col_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2025"
+      ],
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+    },
+    "columbus lions 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2025"
+      ],
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+    },
+    "columbus_lions_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2025"
+      ],
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+    },
+    "col 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2025"
+      ],
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+    },
+    "col_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2025"
+      ],
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+    },
+    "nal col": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2025"
+      ],
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+    },
+    "nal col 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2025"
+      ],
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+    },
+    "nal columbus lions": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2025"
+      ],
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+    },
+    "nal_columbus_lions": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2025"
+      ],
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+    },
+    "nal columbus lions 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2025"
+      ],
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+    },
+    "nal_columbus_lions_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2025"
+      ],
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+    },
+    "columbus lions nal 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2025"
+      ],
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+    },
+    "columbus_lions_nal_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2025"
+      ],
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+    },
+    "columbus lions nal": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2025"
+      ],
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+    },
+    "columbus_lions_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2025"
+      ],
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+    },
+    "nal_scb_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2025"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2025) — `!stats NAL_SCB_2025`"
+    },
+    "sioux city bandits 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2025"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2025) — `!stats NAL_SCB_2025`"
+    },
+    "sioux_city_bandits_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2025"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2025) — `!stats NAL_SCB_2025`"
+    },
+    "scb 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2025"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2025) — `!stats NAL_SCB_2025`"
+    },
+    "scb_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2025"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2025) — `!stats NAL_SCB_2025`"
+    },
+    "nal scb 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2025"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2025) — `!stats NAL_SCB_2025`"
+    },
+    "nal sioux city bandits 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2025"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2025) — `!stats NAL_SCB_2025`"
+    },
+    "nal_sioux_city_bandits_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2025"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2025) — `!stats NAL_SCB_2025`"
+    },
+    "sioux city bandits nal 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2025"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2025) — `!stats NAL_SCB_2025`"
+    },
+    "sioux_city_bandits_nal_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2025"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2025) — `!stats NAL_SCB_2025`"
+    },
+    "whm": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`",
+      "all_keys": [
+        "NAL_WHM_2027",
+        "NAL_WHM_2025"
+      ]
+    },
+    "nal_whm": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`",
+      "all_keys": [
+        "NAL_WHM_2027",
+        "NAL_WHM_2025"
+      ]
+    },
+    "nal_whm_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2025"
+      ],
+      "choices": "Wheeling Miners (NAL, 2025) — `!stats NAL_WHM_2025`"
+    },
+    "wheeling miners 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2025"
+      ],
+      "choices": "Wheeling Miners (NAL, 2025) — `!stats NAL_WHM_2025`"
+    },
+    "wheeling_miners_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2025"
+      ],
+      "choices": "Wheeling Miners (NAL, 2025) — `!stats NAL_WHM_2025`"
+    },
+    "whm 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2025"
+      ],
+      "choices": "Wheeling Miners (NAL, 2025) — `!stats NAL_WHM_2025`"
+    },
+    "whm_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2025"
+      ],
+      "choices": "Wheeling Miners (NAL, 2025) — `!stats NAL_WHM_2025`"
+    },
+    "nal whm": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`",
+      "all_keys": [
+        "NAL_WHM_2027",
+        "NAL_WHM_2025"
+      ]
+    },
+    "nal whm 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2025"
+      ],
+      "choices": "Wheeling Miners (NAL, 2025) — `!stats NAL_WHM_2025`"
+    },
+    "nal wheeling miners": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`",
+      "all_keys": [
+        "NAL_WHM_2027",
+        "NAL_WHM_2025"
+      ]
+    },
+    "nal_wheeling_miners": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`",
+      "all_keys": [
+        "NAL_WHM_2027",
+        "NAL_WHM_2025"
+      ]
+    },
+    "nal wheeling miners 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2025"
+      ],
+      "choices": "Wheeling Miners (NAL, 2025) — `!stats NAL_WHM_2025`"
+    },
+    "nal_wheeling_miners_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2025"
+      ],
+      "choices": "Wheeling Miners (NAL, 2025) — `!stats NAL_WHM_2025`"
+    },
+    "wheeling miners nal 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2025"
+      ],
+      "choices": "Wheeling Miners (NAL, 2025) — `!stats NAL_WHM_2025`"
+    },
+    "wheeling_miners_nal_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2025"
+      ],
+      "choices": "Wheeling Miners (NAL, 2025) — `!stats NAL_WHM_2025`"
+    },
+    "wheeling miners nal": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`",
+      "all_keys": [
+        "NAL_WHM_2027",
+        "NAL_WHM_2025"
+      ]
+    },
+    "wheeling_miners_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`",
+      "all_keys": [
+        "NAL_WHM_2027",
+        "NAL_WHM_2025"
+      ]
+    },
+    "nal_idh_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`"
+    },
+    "idaho horsemen 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`"
+    },
+    "idaho_horsemen_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`"
+    },
+    "idh 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`"
+    },
+    "idh_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`"
+    },
+    "nal idh 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`"
+    },
+    "nal idaho horsemen 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`"
+    },
+    "nal_idaho_horsemen_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`"
+    },
+    "idaho horsemen nal 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`"
+    },
+    "idaho_horsemen_nal_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_IDH_2025"
+      ],
+      "choices": "Idaho Horsemen (NAL, 2025) — `!stats NAL_IDH_2025`"
+    },
+    "shreveport rouxgaroux": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "shreveport_rouxgaroux": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "srx": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "nal_srx": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "nal_srx_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "shreveport rouxgaroux 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "shreveport_rouxgaroux_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "srx 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "srx_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "nal srx": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "nal srx 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "nal shreveport rouxgaroux": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "nal_shreveport_rouxgaroux": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "nal shreveport rouxgaroux 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "nal_shreveport_rouxgaroux_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "shreveport rouxgaroux nal 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "shreveport_rouxgaroux_nal_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "shreveport rouxgaroux nal": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "shreveport_rouxgaroux_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_SRX_2025"
+      ],
+      "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
+    },
+    "harrisburg stampede": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "harrisburg_stampede": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "hst": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "nal_hst": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "nal_hst_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "harrisburg stampede 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "harrisburg_stampede_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "hst 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "hst_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "nal hst": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "nal hst 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "nal harrisburg stampede": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "nal_harrisburg_stampede": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "nal harrisburg stampede 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "nal_harrisburg_stampede_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "harrisburg stampede nal 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "harrisburg_stampede_nal_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "harrisburg stampede nal": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "harrisburg_stampede_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_HST_2025"
+      ],
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+    },
+    "nal_cct": {
+      "count": 1,
+      "keys": [
+        "NAL_CCT_2025"
+      ],
+      "choices": "Corpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
+    },
+    "nal_cct_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCT_2025"
+      ],
+      "choices": "Corpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
+    },
+    "cct 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCT_2025"
+      ],
+      "choices": "Corpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
+    },
+    "cct_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCT_2025"
+      ],
+      "choices": "Corpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
+    },
+    "nal cct": {
+      "count": 1,
+      "keys": [
+        "NAL_CCT_2025"
+      ],
+      "choices": "Corpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
+    },
+    "nal cct 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCT_2025"
+      ],
+      "choices": "Corpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
+    },
+    "nal corpus christi tritons": {
+      "count": 1,
+      "keys": [
+        "NAL_CCT_2025"
+      ],
+      "choices": "Corpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
+    },
+    "nal_corpus_christi_tritons": {
+      "count": 1,
+      "keys": [
+        "NAL_CCT_2025"
+      ],
+      "choices": "Corpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
+    },
+    "nal corpus christi tritons 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCT_2025"
+      ],
+      "choices": "Corpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
+    },
+    "nal_corpus_christi_tritons_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCT_2025"
+      ],
+      "choices": "Corpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
+    },
+    "corpus christi tritons nal 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCT_2025"
+      ],
+      "choices": "Corpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
+    },
+    "corpus_christi_tritons_nal_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_CCT_2025"
+      ],
+      "choices": "Corpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
+    },
+    "corpus christi tritons nal": {
+      "count": 1,
+      "keys": [
+        "NAL_CCT_2025"
+      ],
+      "choices": "Corpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
+    },
+    "corpus_christi_tritons_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_CCT_2025"
+      ],
+      "choices": "Corpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
+    },
+    "amarillo dusters": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "amarillo_dusters": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "adu": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "nal_adu": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "nal_adu_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "amarillo dusters 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "amarillo_dusters_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "adu 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "adu_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "nal adu": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "nal adu 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "nal amarillo dusters": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "nal_amarillo_dusters": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "nal amarillo dusters 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "nal_amarillo_dusters_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "amarillo dusters nal 2025": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "amarillo_dusters_nal_2025": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "amarillo dusters nal": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "amarillo_dusters_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_ADU_2025"
+      ],
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+    },
+    "nal_sks": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2027"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`",
+      "all_keys": [
+        "NAL_SKS_2027",
+        "NAL_SKS_2026"
+      ]
+    },
+    "nal_sks_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2026"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2026) — `!stats NAL_SKS_2026`"
+    },
+    "southwest kansas storm 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2026"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2026) — `!stats NAL_SKS_2026`"
+    },
+    "southwest_kansas_storm_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2026"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2026) — `!stats NAL_SKS_2026`"
+    },
+    "sks 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2026"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2026) — `!stats NAL_SKS_2026`"
+    },
+    "sks_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2026"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2026) — `!stats NAL_SKS_2026`"
+    },
+    "nal sks": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2027"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`",
+      "all_keys": [
+        "NAL_SKS_2027",
+        "NAL_SKS_2026"
+      ]
+    },
+    "nal sks 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2026"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2026) — `!stats NAL_SKS_2026`"
+    },
+    "nal southwest kansas storm": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2027"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`",
+      "all_keys": [
+        "NAL_SKS_2027",
+        "NAL_SKS_2026"
+      ]
+    },
+    "nal_southwest_kansas_storm": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2027"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`",
+      "all_keys": [
+        "NAL_SKS_2027",
+        "NAL_SKS_2026"
+      ]
+    },
+    "nal southwest kansas storm 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2026"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2026) — `!stats NAL_SKS_2026`"
+    },
+    "nal_southwest_kansas_storm_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2026"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2026) — `!stats NAL_SKS_2026`"
+    },
+    "southwest kansas storm nal 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2026"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2026) — `!stats NAL_SKS_2026`"
+    },
+    "southwest_kansas_storm_nal_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2026"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2026) — `!stats NAL_SKS_2026`"
+    },
+    "southwest kansas storm nal": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2027"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`",
+      "all_keys": [
+        "NAL_SKS_2027",
+        "NAL_SKS_2026"
+      ]
+    },
+    "southwest_kansas_storm_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2027"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`",
+      "all_keys": [
+        "NAL_SKS_2027",
+        "NAL_SKS_2026"
+      ]
+    },
+    "nal_sal": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2027"
+      ],
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`",
+      "all_keys": [
+        "NAL_SAL_2027",
+        "NAL_SAL_2026"
+      ]
+    },
+    "nal_sal_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2026"
+      ],
+      "choices": "Salina Liberty (NAL, 2026) — `!stats NAL_SAL_2026`"
+    },
+    "salina liberty 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2026"
+      ],
+      "choices": "Salina Liberty (NAL, 2026) — `!stats NAL_SAL_2026`"
+    },
+    "salina_liberty_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2026"
+      ],
+      "choices": "Salina Liberty (NAL, 2026) — `!stats NAL_SAL_2026`"
+    },
+    "sal 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2026"
+      ],
+      "choices": "Salina Liberty (NAL, 2026) — `!stats NAL_SAL_2026`"
+    },
+    "sal_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2026"
+      ],
+      "choices": "Salina Liberty (NAL, 2026) — `!stats NAL_SAL_2026`"
+    },
+    "nal sal": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2027"
+      ],
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`",
+      "all_keys": [
+        "NAL_SAL_2027",
+        "NAL_SAL_2026"
+      ]
+    },
+    "nal sal 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2026"
+      ],
+      "choices": "Salina Liberty (NAL, 2026) — `!stats NAL_SAL_2026`"
+    },
+    "nal salina liberty": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2027"
+      ],
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`",
+      "all_keys": [
+        "NAL_SAL_2027",
+        "NAL_SAL_2026"
+      ]
+    },
+    "nal_salina_liberty": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2027"
+      ],
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`",
+      "all_keys": [
+        "NAL_SAL_2027",
+        "NAL_SAL_2026"
+      ]
+    },
+    "nal salina liberty 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2026"
+      ],
+      "choices": "Salina Liberty (NAL, 2026) — `!stats NAL_SAL_2026`"
+    },
+    "nal_salina_liberty_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2026"
+      ],
+      "choices": "Salina Liberty (NAL, 2026) — `!stats NAL_SAL_2026`"
+    },
+    "salina liberty nal 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2026"
+      ],
+      "choices": "Salina Liberty (NAL, 2026) — `!stats NAL_SAL_2026`"
+    },
+    "salina_liberty_nal_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2026"
+      ],
+      "choices": "Salina Liberty (NAL, 2026) — `!stats NAL_SAL_2026`"
+    },
+    "salina liberty nal": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2027"
+      ],
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`",
+      "all_keys": [
+        "NAL_SAL_2027",
+        "NAL_SAL_2026"
+      ]
+    },
+    "salina_liberty_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2027"
+      ],
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`",
+      "all_keys": [
+        "NAL_SAL_2027",
+        "NAL_SAL_2026"
+      ]
+    },
+    "pueblo punishers": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`",
+      "all_keys": [
+        "NAL_PPU_2027",
+        "NAL_PPU_2026"
+      ]
+    },
+    "pueblo_punishers": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`",
+      "all_keys": [
+        "NAL_PPU_2027",
+        "NAL_PPU_2026"
+      ]
+    },
+    "ppu": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`",
+      "all_keys": [
+        "NAL_PPU_2027",
+        "NAL_PPU_2026"
+      ]
+    },
+    "nal_ppu": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`",
+      "all_keys": [
+        "NAL_PPU_2027",
+        "NAL_PPU_2026"
+      ]
+    },
+    "nal_ppu_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2026"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2026) — `!stats NAL_PPU_2026`"
+    },
+    "pueblo punishers 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2026"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2026) — `!stats NAL_PPU_2026`"
+    },
+    "pueblo_punishers_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2026"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2026) — `!stats NAL_PPU_2026`"
+    },
+    "ppu 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2026"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2026) — `!stats NAL_PPU_2026`"
+    },
+    "ppu_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2026"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2026) — `!stats NAL_PPU_2026`"
+    },
+    "nal ppu": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`",
+      "all_keys": [
+        "NAL_PPU_2027",
+        "NAL_PPU_2026"
+      ]
+    },
+    "nal ppu 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2026"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2026) — `!stats NAL_PPU_2026`"
+    },
+    "nal pueblo punishers": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`",
+      "all_keys": [
+        "NAL_PPU_2027",
+        "NAL_PPU_2026"
+      ]
+    },
+    "nal_pueblo_punishers": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`",
+      "all_keys": [
+        "NAL_PPU_2027",
+        "NAL_PPU_2026"
+      ]
+    },
+    "nal pueblo punishers 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2026"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2026) — `!stats NAL_PPU_2026`"
+    },
+    "nal_pueblo_punishers_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2026"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2026) — `!stats NAL_PPU_2026`"
+    },
+    "pueblo punishers nal 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2026"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2026) — `!stats NAL_PPU_2026`"
+    },
+    "pueblo_punishers_nal_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2026"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2026) — `!stats NAL_PPU_2026`"
+    },
+    "pueblo punishers nal": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`",
+      "all_keys": [
+        "NAL_PPU_2027",
+        "NAL_PPU_2026"
+      ]
+    },
+    "pueblo_punishers_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`",
+      "all_keys": [
+        "NAL_PPU_2027",
+        "NAL_PPU_2026"
+      ]
+    },
+    "nal_scb_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2026"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2026) — `!stats NAL_SCB_2026`"
+    },
+    "sioux city bandits 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2026"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2026) — `!stats NAL_SCB_2026`"
+    },
+    "sioux_city_bandits_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2026"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2026) — `!stats NAL_SCB_2026`"
+    },
+    "scb 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2026"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2026) — `!stats NAL_SCB_2026`"
+    },
+    "scb_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2026"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2026) — `!stats NAL_SCB_2026`"
+    },
+    "nal scb 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2026"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2026) — `!stats NAL_SCB_2026`"
+    },
+    "nal sioux city bandits 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2026"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2026) — `!stats NAL_SCB_2026`"
+    },
+    "nal_sioux_city_bandits_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2026"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2026) — `!stats NAL_SCB_2026`"
+    },
+    "sioux city bandits nal 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2026"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2026) — `!stats NAL_SCB_2026`"
+    },
+    "sioux_city_bandits_nal_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2026"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2026) — `!stats NAL_SCB_2026`"
+    },
+    "nal_csp_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2026"
+      ],
+      "choices": "Colorado Spartans (NAL, 2026) — `!stats NAL_CSP_2026`"
+    },
+    "colorado spartans 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2026"
+      ],
+      "choices": "Colorado Spartans (NAL, 2026) — `!stats NAL_CSP_2026`"
+    },
+    "colorado_spartans_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2026"
+      ],
+      "choices": "Colorado Spartans (NAL, 2026) — `!stats NAL_CSP_2026`"
+    },
+    "csp 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2026"
+      ],
+      "choices": "Colorado Spartans (NAL, 2026) — `!stats NAL_CSP_2026`"
+    },
+    "csp_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2026"
+      ],
+      "choices": "Colorado Spartans (NAL, 2026) — `!stats NAL_CSP_2026`"
+    },
+    "nal csp 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2026"
+      ],
+      "choices": "Colorado Spartans (NAL, 2026) — `!stats NAL_CSP_2026`"
+    },
+    "nal colorado spartans 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2026"
+      ],
+      "choices": "Colorado Spartans (NAL, 2026) — `!stats NAL_CSP_2026`"
+    },
+    "nal_colorado_spartans_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2026"
+      ],
+      "choices": "Colorado Spartans (NAL, 2026) — `!stats NAL_CSP_2026`"
+    },
+    "colorado spartans nal 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2026"
+      ],
+      "choices": "Colorado Spartans (NAL, 2026) — `!stats NAL_CSP_2026`"
+    },
+    "colorado_spartans_nal_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2026"
+      ],
+      "choices": "Colorado Spartans (NAL, 2026) — `!stats NAL_CSP_2026`"
+    },
+    "nal_omb_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2026"
+      ],
+      "choices": "Omaha Beef (NAL, 2026) — `!stats NAL_OMB_2026`"
+    },
+    "omaha beef 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2026"
+      ],
+      "choices": "Omaha Beef (NAL, 2026) — `!stats NAL_OMB_2026`"
+    },
+    "omaha_beef_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2026"
+      ],
+      "choices": "Omaha Beef (NAL, 2026) — `!stats NAL_OMB_2026`"
+    },
+    "omb 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2026"
+      ],
+      "choices": "Omaha Beef (NAL, 2026) — `!stats NAL_OMB_2026`"
+    },
+    "omb_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2026"
+      ],
+      "choices": "Omaha Beef (NAL, 2026) — `!stats NAL_OMB_2026`"
+    },
+    "nal omb 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2026"
+      ],
+      "choices": "Omaha Beef (NAL, 2026) — `!stats NAL_OMB_2026`"
+    },
+    "nal omaha beef 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2026"
+      ],
+      "choices": "Omaha Beef (NAL, 2026) — `!stats NAL_OMB_2026`"
+    },
+    "nal_omaha_beef_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2026"
+      ],
+      "choices": "Omaha Beef (NAL, 2026) — `!stats NAL_OMB_2026`"
+    },
+    "omaha beef nal 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2026"
+      ],
+      "choices": "Omaha Beef (NAL, 2026) — `!stats NAL_OMB_2026`"
+    },
+    "omaha_beef_nal_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2026"
+      ],
+      "choices": "Omaha Beef (NAL, 2026) — `!stats NAL_OMB_2026`"
+    },
+    "amarillo warbirds": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`",
+      "all_keys": [
+        "NAL_AWB_2027",
+        "NAL_AWB_2026"
+      ]
+    },
+    "amarillo_warbirds": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`",
+      "all_keys": [
+        "NAL_AWB_2027",
+        "NAL_AWB_2026"
+      ]
+    },
+    "awb": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`",
+      "all_keys": [
+        "NAL_AWB_2027",
+        "NAL_AWB_2026"
+      ]
+    },
+    "nal_awb": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`",
+      "all_keys": [
+        "NAL_AWB_2027",
+        "NAL_AWB_2026"
+      ]
+    },
+    "nal_awb_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2026"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2026) — `!stats NAL_AWB_2026`"
+    },
+    "amarillo warbirds 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2026"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2026) — `!stats NAL_AWB_2026`"
+    },
+    "amarillo_warbirds_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2026"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2026) — `!stats NAL_AWB_2026`"
+    },
+    "awb 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2026"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2026) — `!stats NAL_AWB_2026`"
+    },
+    "awb_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2026"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2026) — `!stats NAL_AWB_2026`"
+    },
+    "nal awb": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`",
+      "all_keys": [
+        "NAL_AWB_2027",
+        "NAL_AWB_2026"
+      ]
+    },
+    "nal awb 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2026"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2026) — `!stats NAL_AWB_2026`"
+    },
+    "nal amarillo warbirds": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`",
+      "all_keys": [
+        "NAL_AWB_2027",
+        "NAL_AWB_2026"
+      ]
+    },
+    "nal_amarillo_warbirds": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`",
+      "all_keys": [
+        "NAL_AWB_2027",
+        "NAL_AWB_2026"
+      ]
+    },
+    "nal amarillo warbirds 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2026"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2026) — `!stats NAL_AWB_2026`"
+    },
+    "nal_amarillo_warbirds_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2026"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2026) — `!stats NAL_AWB_2026`"
+    },
+    "amarillo warbirds nal 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2026"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2026) — `!stats NAL_AWB_2026`"
+    },
+    "amarillo_warbirds_nal_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2026"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2026) — `!stats NAL_AWB_2026`"
+    },
+    "amarillo warbirds nal": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`",
+      "all_keys": [
+        "NAL_AWB_2027",
+        "NAL_AWB_2026"
+      ]
+    },
+    "amarillo_warbirds_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`",
+      "all_keys": [
+        "NAL_AWB_2027",
+        "NAL_AWB_2026"
+      ]
+    },
+    "louisiana rouxgaroux": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`",
+      "all_keys": [
+        "NAL_LRX_2027",
+        "NAL_LRX_2026"
+      ]
+    },
+    "louisiana_rouxgaroux": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`",
+      "all_keys": [
+        "NAL_LRX_2027",
+        "NAL_LRX_2026"
+      ]
+    },
+    "lrx": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`",
+      "all_keys": [
+        "NAL_LRX_2027",
+        "NAL_LRX_2026"
+      ]
+    },
+    "nal_lrx": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`",
+      "all_keys": [
+        "NAL_LRX_2027",
+        "NAL_LRX_2026"
+      ]
+    },
+    "nal_lrx_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2026"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2026) — `!stats NAL_LRX_2026`"
+    },
+    "louisiana rouxgaroux 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2026"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2026) — `!stats NAL_LRX_2026`"
+    },
+    "louisiana_rouxgaroux_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2026"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2026) — `!stats NAL_LRX_2026`"
+    },
+    "lrx 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2026"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2026) — `!stats NAL_LRX_2026`"
+    },
+    "lrx_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2026"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2026) — `!stats NAL_LRX_2026`"
+    },
+    "nal lrx": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`",
+      "all_keys": [
+        "NAL_LRX_2027",
+        "NAL_LRX_2026"
+      ]
+    },
+    "nal lrx 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2026"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2026) — `!stats NAL_LRX_2026`"
+    },
+    "nal louisiana rouxgaroux": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`",
+      "all_keys": [
+        "NAL_LRX_2027",
+        "NAL_LRX_2026"
+      ]
+    },
+    "nal_louisiana_rouxgaroux": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`",
+      "all_keys": [
+        "NAL_LRX_2027",
+        "NAL_LRX_2026"
+      ]
+    },
+    "nal louisiana rouxgaroux 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2026"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2026) — `!stats NAL_LRX_2026`"
+    },
+    "nal_louisiana_rouxgaroux_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2026"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2026) — `!stats NAL_LRX_2026`"
+    },
+    "louisiana rouxgaroux nal 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2026"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2026) — `!stats NAL_LRX_2026`"
+    },
+    "louisiana_rouxgaroux_nal_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2026"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2026) — `!stats NAL_LRX_2026`"
+    },
+    "louisiana rouxgaroux nal": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`",
+      "all_keys": [
+        "NAL_LRX_2027",
+        "NAL_LRX_2026"
+      ]
+    },
+    "louisiana_rouxgaroux_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`",
+      "all_keys": [
+        "NAL_LRX_2027",
+        "NAL_LRX_2026"
+      ]
+    },
+    "dallas bulls": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "dallas_bulls": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "dbu": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "nal_dbu": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "nal_dbu_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "dallas bulls 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "dallas_bulls_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "dbu 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "dbu_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "nal dbu": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "nal dbu 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "nal dallas bulls": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "nal_dallas_bulls": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "nal dallas bulls 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "nal_dallas_bulls_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "dallas bulls nal 2026": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "dallas_bulls_nal_2026": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "dallas bulls nal": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "dallas_bulls_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_DBU_2026"
+      ],
+      "choices": "Dallas Bulls (NAL, 2026) — `!stats NAL_DBU_2026`"
+    },
+    "nal_sks_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2027"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`"
+    },
+    "southwest kansas storm 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2027"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`"
+    },
+    "southwest_kansas_storm_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2027"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`"
+    },
+    "sks 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2027"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`"
+    },
+    "sks_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2027"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`"
+    },
+    "nal sks 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2027"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`"
+    },
+    "nal southwest kansas storm 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2027"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`"
+    },
+    "nal_southwest_kansas_storm_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2027"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`"
+    },
+    "southwest kansas storm nal 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2027"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`"
+    },
+    "southwest_kansas_storm_nal_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SKS_2027"
+      ],
+      "choices": "Southwest Kansas Storm (NAL, 2027) — `!stats NAL_SKS_2027`"
+    },
+    "nal_sal_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2027"
+      ],
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`"
+    },
+    "salina liberty 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2027"
+      ],
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`"
+    },
+    "salina_liberty_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2027"
+      ],
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`"
+    },
+    "sal 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2027"
+      ],
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`"
+    },
+    "sal_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2027"
+      ],
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`"
+    },
+    "nal sal 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2027"
+      ],
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`"
+    },
+    "nal salina liberty 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2027"
+      ],
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`"
+    },
+    "nal_salina_liberty_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2027"
+      ],
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`"
+    },
+    "salina liberty nal 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2027"
+      ],
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`"
+    },
+    "salina_liberty_nal_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SAL_2027"
+      ],
+      "choices": "Salina Liberty (NAL, 2027) — `!stats NAL_SAL_2027`"
+    },
+    "nal_ppu_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`"
+    },
+    "pueblo punishers 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`"
+    },
+    "pueblo_punishers_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`"
+    },
+    "ppu 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`"
+    },
+    "ppu_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`"
+    },
+    "nal ppu 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`"
+    },
+    "nal pueblo punishers 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`"
+    },
+    "nal_pueblo_punishers_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`"
+    },
+    "pueblo punishers nal 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`"
+    },
+    "pueblo_punishers_nal_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_PPU_2027"
+      ],
+      "choices": "Pueblo Punishers (NAL, 2027) — `!stats NAL_PPU_2027`"
+    },
+    "nal_scb_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2027"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`"
+    },
+    "sioux city bandits 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2027"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`"
+    },
+    "sioux_city_bandits_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2027"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`"
+    },
+    "scb 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2027"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`"
+    },
+    "scb_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2027"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`"
+    },
+    "nal scb 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2027"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`"
+    },
+    "nal sioux city bandits 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2027"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`"
+    },
+    "nal_sioux_city_bandits_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2027"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`"
+    },
+    "sioux city bandits nal 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2027"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`"
+    },
+    "sioux_city_bandits_nal_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_SCB_2027"
+      ],
+      "choices": "Sioux City Bandits (NAL, 2027) — `!stats NAL_SCB_2027`"
+    },
+    "nal_csp_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`"
+    },
+    "colorado spartans 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`"
+    },
+    "colorado_spartans_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`"
+    },
+    "csp 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`"
+    },
+    "csp_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`"
+    },
+    "nal csp 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`"
+    },
+    "nal colorado spartans 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`"
+    },
+    "nal_colorado_spartans_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`"
+    },
+    "colorado spartans nal 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`"
+    },
+    "colorado_spartans_nal_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_CSP_2027"
+      ],
+      "choices": "Colorado Spartans (NAL, 2027) — `!stats NAL_CSP_2027`"
+    },
+    "nal_omb_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2027"
+      ],
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`"
+    },
+    "omaha beef 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2027"
+      ],
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`"
+    },
+    "omaha_beef_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2027"
+      ],
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`"
+    },
+    "omb 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2027"
+      ],
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`"
+    },
+    "omb_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2027"
+      ],
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`"
+    },
+    "nal omb 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2027"
+      ],
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`"
+    },
+    "nal omaha beef 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2027"
+      ],
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`"
+    },
+    "nal_omaha_beef_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2027"
+      ],
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`"
+    },
+    "omaha beef nal 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2027"
+      ],
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`"
+    },
+    "omaha_beef_nal_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_OMB_2027"
+      ],
+      "choices": "Omaha Beef (NAL, 2027) — `!stats NAL_OMB_2027`"
+    },
+    "nal_whm_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`"
+    },
+    "wheeling miners 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`"
+    },
+    "wheeling_miners_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`"
+    },
+    "whm 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`"
+    },
+    "whm_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`"
+    },
+    "nal whm 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`"
+    },
+    "nal wheeling miners 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`"
+    },
+    "nal_wheeling_miners_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`"
+    },
+    "wheeling miners nal 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`"
+    },
+    "wheeling_miners_nal_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_WHM_2027"
+      ],
+      "choices": "Wheeling Miners (NAL, 2027) — `!stats NAL_WHM_2027`"
+    },
+    "dallas apex": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "dallas_apex": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "dax": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "nal_dax": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "nal_dax_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "dallas apex 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "dallas_apex_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "dax 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "dax_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "nal dax": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "nal dax 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "nal dallas apex": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "nal_dallas_apex": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "nal dallas apex 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "nal_dallas_apex_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "dallas apex nal 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "dallas_apex_nal_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "dallas apex nal": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "dallas_apex_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_DAX_2027"
+      ],
+      "choices": "Dallas Apex (NAL, 2027) — `!stats NAL_DAX_2027`"
+    },
+    "nal_awb_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`"
+    },
+    "amarillo warbirds 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`"
+    },
+    "amarillo_warbirds_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`"
+    },
+    "awb 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`"
+    },
+    "awb_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`"
+    },
+    "nal awb 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`"
+    },
+    "nal amarillo warbirds 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`"
+    },
+    "nal_amarillo_warbirds_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`"
+    },
+    "amarillo warbirds nal 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`"
+    },
+    "amarillo_warbirds_nal_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_AWB_2027"
+      ],
+      "choices": "Amarillo Warbirds (NAL, 2027) — `!stats NAL_AWB_2027`"
+    },
+    "nal_lrx_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`"
+    },
+    "louisiana rouxgaroux 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`"
+    },
+    "louisiana_rouxgaroux_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`"
+    },
+    "lrx 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`"
+    },
+    "lrx_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`"
+    },
+    "nal lrx 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`"
+    },
+    "nal louisiana rouxgaroux 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`"
+    },
+    "nal_louisiana_rouxgaroux_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`"
+    },
+    "louisiana rouxgaroux nal 2027": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`"
+    },
+    "louisiana_rouxgaroux_nal_2027": {
+      "count": 1,
+      "keys": [
+        "NAL_LRX_2027"
+      ],
+      "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`"
     }
   },
   "teams": {
@@ -405251,6 +409630,396 @@
       "league": "IFL",
       "code": "MUT",
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/mut.png"
+    },
+    "NAL_OMB_2024": {
+      "id": "NAL_OMB",
+      "name": "Omaha Beef",
+      "code": "OMB",
+      "season": 2024,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/omb.png",
+      "file": "teams/historical/nal_2024.json",
+      "position": 0
+    },
+    "NAL_SCB_2024": {
+      "id": "NAL_SCB",
+      "name": "Sioux City Bandits",
+      "code": "SCB",
+      "season": 2024,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/scb.png",
+      "file": "teams/historical/nal_2024.json",
+      "position": 1
+    },
+    "NAL_CCO_2024": {
+      "id": "NAL_CCO",
+      "name": "Carolina Cobras",
+      "code": "CCO",
+      "season": 2024,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/cco.png",
+      "file": "teams/historical/nal_2024.json",
+      "position": 2
+    },
+    "NAL_CSP_2024": {
+      "id": "NAL_CSP",
+      "name": "Colorado Spartans",
+      "code": "CSP",
+      "season": 2024,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/csp.png",
+      "file": "teams/historical/nal_2024.json",
+      "position": 3
+    },
+    "NAL_IDH_2024": {
+      "id": "NAL_IDH",
+      "name": "Idaho Horsemen",
+      "code": "IDH",
+      "season": 2024,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/idh.png",
+      "file": "teams/historical/nal_2024.json",
+      "position": 4
+    },
+    "NAL_OFA_2024": {
+      "id": "NAL_OFA",
+      "name": "Oklahoma Flying Aces",
+      "code": "OFA",
+      "season": 2024,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/ofa.png",
+      "file": "teams/historical/nal_2024.json",
+      "position": 5
+    },
+    "NAL_NTB_2024": {
+      "id": "NAL_NTB",
+      "name": "North Texas Bulls",
+      "code": "NTB",
+      "season": 2024,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ind/1000226126.png",
+      "file": "teams/historical/nal_2024.json",
+      "position": 6
+    },
+    "NAL_TTP_2024": {
+      "id": "NAL_TTP",
+      "name": "Topeka Tropics",
+      "code": "TTP",
+      "season": 2024,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/ttp.png",
+      "file": "teams/historical/nal_2024.json",
+      "position": 7
+    },
+    "NAL_BEA_2025": {
+      "id": "NAL_BEA",
+      "name": "Beaumont Renegades",
+      "code": "BEA",
+      "season": 2025,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/bea.png",
+      "file": "teams/historical/nal_2025.json",
+      "position": 0
+    },
+    "NAL_OMB_2025": {
+      "id": "NAL_OMB",
+      "name": "Omaha Beef",
+      "code": "OMB",
+      "season": 2025,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/omb.png",
+      "file": "teams/historical/nal_2025.json",
+      "position": 1
+    },
+    "NAL_CSP_2025": {
+      "id": "NAL_CSP",
+      "name": "Colorado Spartans",
+      "code": "CSP",
+      "season": 2025,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/csp.png",
+      "file": "teams/historical/nal_2025.json",
+      "position": 2
+    },
+    "NAL_CCO_2025": {
+      "id": "NAL_CCO",
+      "name": "Carolina Cobras",
+      "code": "CCO",
+      "season": 2025,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/cco.png",
+      "file": "teams/historical/nal_2025.json",
+      "position": 3
+    },
+    "NAL_COL_2025": {
+      "id": "NAL_COL",
+      "name": "Columbus Lions",
+      "code": "COL",
+      "season": 2025,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/Columbus_Lions_2022%281%29.png",
+      "file": "teams/historical/nal_2025.json",
+      "position": 4
+    },
+    "NAL_SCB_2025": {
+      "id": "NAL_SCB",
+      "name": "Sioux City Bandits",
+      "code": "SCB",
+      "season": 2025,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/scb.png",
+      "file": "teams/historical/nal_2025.json",
+      "position": 5
+    },
+    "NAL_WHM_2025": {
+      "id": "NAL_WHM",
+      "name": "Wheeling Miners",
+      "code": "WHM",
+      "season": 2025,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/wheeling_miners.png",
+      "file": "teams/historical/nal_2025.json",
+      "position": 6
+    },
+    "NAL_IDH_2025": {
+      "id": "NAL_IDH",
+      "name": "Idaho Horsemen",
+      "code": "IDH",
+      "season": 2025,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/idh.png",
+      "file": "teams/historical/nal_2025.json",
+      "position": 7
+    },
+    "NAL_SRX_2025": {
+      "id": "NAL_SRX",
+      "name": "Shreveport Rouxgaroux",
+      "code": "SRX",
+      "season": 2025,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/srx.png",
+      "file": "teams/historical/nal_2025.json",
+      "position": 8
+    },
+    "NAL_HST_2025": {
+      "id": "NAL_HST",
+      "name": "Harrisburg Stampede",
+      "code": "HST",
+      "season": 2025,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/hst.png",
+      "file": "teams/historical/nal_2025.json",
+      "position": 9
+    },
+    "NAL_CCT_2025": {
+      "id": "NAL_CCT",
+      "name": "Corpus Christi Tritons",
+      "code": "CCT",
+      "season": 2025,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/cct.png",
+      "file": "teams/historical/nal_2025.json",
+      "position": 10
+    },
+    "NAL_ADU_2025": {
+      "id": "NAL_ADU",
+      "name": "Amarillo Dusters",
+      "code": "ADU",
+      "season": 2025,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/adu.png",
+      "file": "teams/historical/nal_2025.json",
+      "position": 11
+    },
+    "NAL_SKS_2026": {
+      "id": "NAL_SKS",
+      "name": "Southwest Kansas Storm",
+      "code": "SKS",
+      "season": 2026,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/sks.png",
+      "file": "teams/historical/nal_2026.json",
+      "position": 0
+    },
+    "NAL_SAL_2026": {
+      "id": "NAL_SAL",
+      "name": "Salina Liberty",
+      "code": "SAL",
+      "season": 2026,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/sal.png",
+      "file": "teams/historical/nal_2026.json",
+      "position": 1
+    },
+    "NAL_PPU_2026": {
+      "id": "NAL_PPU",
+      "name": "Pueblo Punishers",
+      "code": "PPU",
+      "season": 2026,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/ppu.png",
+      "file": "teams/historical/nal_2026.json",
+      "position": 2
+    },
+    "NAL_SCB_2026": {
+      "id": "NAL_SCB",
+      "name": "Sioux City Bandits",
+      "code": "SCB",
+      "season": 2026,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/scb.png",
+      "file": "teams/historical/nal_2026.json",
+      "position": 3
+    },
+    "NAL_CSP_2026": {
+      "id": "NAL_CSP",
+      "name": "Colorado Spartans",
+      "code": "CSP",
+      "season": 2026,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/csp.png",
+      "file": "teams/historical/nal_2026.json",
+      "position": 4
+    },
+    "NAL_OMB_2026": {
+      "id": "NAL_OMB",
+      "name": "Omaha Beef",
+      "code": "OMB",
+      "season": 2026,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/omb.png",
+      "file": "teams/historical/nal_2026.json",
+      "position": 5
+    },
+    "NAL_AWB_2026": {
+      "id": "NAL_AWB",
+      "name": "Amarillo Warbirds",
+      "code": "AWB",
+      "season": 2026,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/awb.png",
+      "file": "teams/historical/nal_2026.json",
+      "position": 6
+    },
+    "NAL_LRX_2026": {
+      "id": "NAL_LRX",
+      "name": "Louisiana Rouxgaroux",
+      "code": "LRX",
+      "season": 2026,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/lrx.png",
+      "file": "teams/historical/nal_2026.json",
+      "position": 7
+    },
+    "NAL_DBU_2026": {
+      "id": "NAL_DBU",
+      "name": "Dallas Bulls",
+      "code": "DBU",
+      "season": 2026,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/dbu.png",
+      "file": "teams/historical/nal_2026.json",
+      "position": 8
+    },
+    "NAL_SKS_2027": {
+      "id": "NAL_SKS",
+      "name": "Southwest Kansas Storm",
+      "code": "SKS",
+      "season": 2027,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/sks.png",
+      "file": "teams/historical/nal_2027.json",
+      "position": 0
+    },
+    "NAL_SAL_2027": {
+      "id": "NAL_SAL",
+      "name": "Salina Liberty",
+      "code": "SAL",
+      "season": 2027,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/sal.png",
+      "file": "teams/historical/nal_2027.json",
+      "position": 1
+    },
+    "NAL_PPU_2027": {
+      "id": "NAL_PPU",
+      "name": "Pueblo Punishers",
+      "code": "PPU",
+      "season": 2027,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/ppu.png",
+      "file": "teams/historical/nal_2027.json",
+      "position": 2
+    },
+    "NAL_SCB_2027": {
+      "id": "NAL_SCB",
+      "name": "Sioux City Bandits",
+      "code": "SCB",
+      "season": 2027,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/scb.png",
+      "file": "teams/historical/nal_2027.json",
+      "position": 3
+    },
+    "NAL_CSP_2027": {
+      "id": "NAL_CSP",
+      "name": "Colorado Spartans",
+      "code": "CSP",
+      "season": 2027,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/csp.png",
+      "file": "teams/historical/nal_2027.json",
+      "position": 4
+    },
+    "NAL_OMB_2027": {
+      "id": "NAL_OMB",
+      "name": "Omaha Beef",
+      "code": "OMB",
+      "season": 2027,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/omb.png",
+      "file": "teams/historical/nal_2027.json",
+      "position": 5
+    },
+    "NAL_WHM_2027": {
+      "id": "NAL_WHM",
+      "name": "Wheeling Miners",
+      "code": "WHM",
+      "season": 2027,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/wheeling_miners.png",
+      "file": "teams/historical/nal_2027.json",
+      "position": 6
+    },
+    "NAL_DAX_2027": {
+      "id": "NAL_DAX",
+      "name": "Dallas Apex",
+      "code": "DAX",
+      "season": 2027,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/dax.png",
+      "file": "teams/historical/nal_2027.json",
+      "position": 7
+    },
+    "NAL_AWB_2027": {
+      "id": "NAL_AWB",
+      "name": "Amarillo Warbirds",
+      "code": "AWB",
+      "season": 2027,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/awb.png",
+      "file": "teams/historical/nal_2027.json",
+      "position": 8
+    },
+    "NAL_LRX_2027": {
+      "id": "NAL_LRX",
+      "name": "Louisiana Rouxgaroux",
+      "code": "LRX",
+      "season": 2027,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/lrx.png",
+      "file": "teams/historical/nal_2027.json",
+      "position": 9
     }
   }
 }
