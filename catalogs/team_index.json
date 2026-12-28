@@ -6611,18 +6611,20 @@
       ]
     },
     "ind": {
-      "count": 6,
+      "count": 7,
       "keys": [
         "COFL_IND_2027",
+        "AIF_IND_2027",
         "INT_IND_2026",
         "NFL_IND_2026",
         "AAL_IND_2021",
         "SRB1_IND_2019",
         "SRB2_IND_2013"
       ],
-      "choices": "Indianapolis Capitols (COFL, 2027) — `!stats COFL_IND_2027`\nIndia (INT, 2026) — `!stats INT_IND_2026`\nIndianapolis Colts (NFL, 2026) — `!stats NFL_IND_2026`\nIndianapolis Enforcers (AAL, 2021) — `!stats AAL_IND_2021`\nInđija Indians (SRB1, 2019) — `!stats SRB1_IND_2019`\nInđija Indians (SRB2, 2013) — `!stats SRB2_IND_2013`",
+      "choices": "Indianapolis Capitols (COFL, 2027) — `!stats COFL_IND_2027`\nIndy Bison (AIF, 2027) — `!stats AIF_IND_2027`\nIndia (INT, 2026) — `!stats INT_IND_2026`\nIndianapolis Colts (NFL, 2026) — `!stats NFL_IND_2026`\nIndianapolis Enforcers (AAL, 2021) — `!stats AAL_IND_2021`\nInđija Indians (SRB1, 2019) — `!stats SRB1_IND_2019`\nInđija Indians (SRB2, 2013) — `!stats SRB2_IND_2013`",
       "all_keys": [
         "COFL_IND_2027",
+        "AIF_IND_2027",
         "INT_IND_2026",
         "NFL_IND_2026",
         "NFL_IND_2025",
@@ -10111,13 +10113,15 @@
       ]
     },
     "pit": {
-      "count": 2,
+      "count": 3,
       "keys": [
+        "AIF_PIT_2027",
         "NCFA_PIT_2026",
         "NFL_PIT_2026"
       ],
-      "choices": "Pittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`\nPittsburgh Steelers (NFL, 2026) — `!stats NFL_PIT_2026`",
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`\nPittsburgh Panthers (Club) (NCFA, 2026) — `!stats NCFA_PIT_2026`\nPittsburgh Steelers (NFL, 2026) — `!stats NFL_PIT_2026`",
       "all_keys": [
+        "AIF_PIT_2027",
         "NCFA_PIT_2026",
         "NFL_PIT_2026",
         "NFL_PIT_2025",
@@ -11552,15 +11556,16 @@
       "choices": "Columbus Aviators (UFL, 2026) — `!stats UFL_COL_2026`"
     },
     "col": {
-      "count": 5,
+      "count": 6,
       "keys": [
         "AAL_COL_2027",
         "INT_COL_2026",
         "UFL_COL_2026",
         "NCFA_COL_2026",
-        "NAL_COL_2025"
+        "NAL_COL_2025",
+        "AIF_COL_2024"
       ],
-      "choices": "Columbus Lions (AAL, 2027) — `!stats AAL_COL_2027`\nColombia (INT, 2026) — `!stats INT_COL_2026`\nColumbus Aviators (UFL, 2026) — `!stats UFL_COL_2026`\nColumbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`\nColumbus Lions (NAL, 2025) — `!stats NAL_COL_2025`",
+      "choices": "Columbus Lions (AAL, 2027) — `!stats AAL_COL_2027`\nColombia (INT, 2026) — `!stats INT_COL_2026`\nColumbus Aviators (UFL, 2026) — `!stats UFL_COL_2026`\nColumbus State Cougars (Club) (NCFA, 2026) — `!stats NCFA_COL_2026`\nColumbus Lions (NAL, 2025) — `!stats NAL_COL_2025`\nColumbus Lions (AIF, 2024) — `!stats AIF_COL_2024`",
       "all_keys": [
         "AAL_COL_2027",
         "INT_COL_2026",
@@ -11568,6 +11573,7 @@
         "AAL_COL_2026",
         "NCFA_COL_2026",
         "NAL_COL_2025",
+        "AIF_COL_2024",
         "NAL_COL_2023",
         "NAL_COL_2022",
         "NAL_COL_2021",
@@ -15929,13 +15935,14 @@
       ]
     },
     "cct": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "AF1_CCT_2025",
         "NAL_CCT_2025",
+        "AIF_CCT_2024",
         "NFL_CCT_1921"
       ],
-      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`\nCorpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`\nCincinnati Celts (NFL, 1921) — `!stats NFL_CCT_1921`"
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`\nCorpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`\nCorpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`\nCincinnati Celts (NFL, 1921) — `!stats NFL_CCT_1921`"
     },
     "nfl_cct_1921": {
       "count": 1,
@@ -26642,11 +26649,12 @@
       "choices": "Delaware Blue Hens (NCAA_FBS, 2026) — `!stats NCAA_FBS_DEL_2026`"
     },
     "del": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_DEL_2027",
         "NCAA_FBS_DEL_2026"
       ],
-      "choices": "Delaware Blue Hens (NCAA_FBS, 2026) — `!stats NCAA_FBS_DEL_2026`"
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`\nDelaware Blue Hens (NCAA_FBS, 2026) — `!stats NCAA_FBS_DEL_2026`"
     },
     "blue devils": {
       "count": 5,
@@ -71919,16 +71927,18 @@
       "choices": "Columbus Lions (AAL, 2027) — `!stats AAL_COL_2027`"
     },
     "columbus lions": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "AAL_COL_2027",
-        "NAL_COL_2025"
+        "NAL_COL_2025",
+        "AIF_COL_2024"
       ],
-      "choices": "Columbus Lions (AAL, 2027) — `!stats AAL_COL_2027`\nColumbus Lions (NAL, 2025) — `!stats NAL_COL_2025`",
+      "choices": "Columbus Lions (AAL, 2027) — `!stats AAL_COL_2027`\nColumbus Lions (NAL, 2025) — `!stats NAL_COL_2025`\nColumbus Lions (AIF, 2024) — `!stats AIF_COL_2024`",
       "all_keys": [
         "AAL_COL_2027",
         "AAL_COL_2026",
         "NAL_COL_2025",
+        "AIF_COL_2024",
         "NAL_COL_2023",
         "NAL_COL_2022",
         "NAL_COL_2021",
@@ -151136,20 +151146,22 @@
       "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
     },
     "bea": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "AF1_BEA_2027",
-        "NAL_BEA_2025"
+        "NAL_BEA_2025",
+        "AIF_BEA_2024"
       ],
-      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`\nBeaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`\nBeaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`\nBeaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
     },
     "beaumont renegades": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "AF1_BEA_2027",
-        "NAL_BEA_2025"
+        "NAL_BEA_2025",
+        "AIF_BEA_2024"
       ],
-      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`\nBeaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`\nBeaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`\nBeaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
     },
     "beaumont renegades 2027": {
       "count": 1,
@@ -151159,12 +151171,13 @@
       "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`"
     },
     "beaumont_renegades": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "AF1_BEA_2027",
-        "NAL_BEA_2025"
+        "NAL_BEA_2025",
+        "AIF_BEA_2024"
       ],
-      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`\nBeaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`"
+      "choices": "Beaumont Renegades (AF1, 2027) — `!stats AF1_BEA_2027`\nBeaumont Renegades (NAL, 2025) — `!stats NAL_BEA_2025`\nBeaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
     },
     "beaumont_renegades_2027": {
       "count": 1,
@@ -151387,12 +151400,13 @@
       "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`"
     },
     "corpus christi tritons": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "AF1_CCT_2025",
-        "NAL_CCT_2025"
+        "NAL_CCT_2025",
+        "AIF_CCT_2024"
       ],
-      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`\nCorpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`\nCorpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`\nCorpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
     },
     "corpus christi tritons 2025": {
       "count": 2,
@@ -151403,12 +151417,13 @@
       "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`\nCorpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
     },
     "corpus_christi_tritons": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "AF1_CCT_2025",
-        "NAL_CCT_2025"
+        "NAL_CCT_2025",
+        "AIF_CCT_2024"
       ],
-      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`\nCorpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
+      "choices": "Corpus Christi Tritons (AF1, 2025) — `!stats AF1_CCT_2025`\nCorpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`\nCorpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
     },
     "corpus_christi_tritons_2025": {
       "count": 2,
@@ -199440,25 +199455,28 @@
       "choices": "Austin Falcons (IND, 2026) — `!stats IND_AUS_2026`"
     },
     "cny blue devils": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_CNY_2026",
         "IND_CNY_2026"
       ],
-      "choices": "CNY Blue Devils (IND, 2026) — `!stats IND_CNY_2026`"
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`\nCNY Blue Devils (IND, 2026) — `!stats IND_CNY_2026`"
     },
     "cny_blue_devils": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_CNY_2026",
         "IND_CNY_2026"
       ],
-      "choices": "CNY Blue Devils (IND, 2026) — `!stats IND_CNY_2026`"
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`\nCNY Blue Devils (IND, 2026) — `!stats IND_CNY_2026`"
     },
     "cny": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_CNY_2026",
         "IND_CNY_2026"
       ],
-      "choices": "CNY Blue Devils (IND, 2026) — `!stats IND_CNY_2026`"
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`\nCNY Blue Devils (IND, 2026) — `!stats IND_CNY_2026`"
     },
     "ind_cny": {
       "count": 1,
@@ -199489,18 +199507,20 @@
       "choices": "CNY Blue Devils (IND, 2026) — `!stats IND_CNY_2026`"
     },
     "cny blue devils 2026": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_CNY_2026",
         "IND_CNY_2026"
       ],
-      "choices": "CNY Blue Devils (IND, 2026) — `!stats IND_CNY_2026`"
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`\nCNY Blue Devils (IND, 2026) — `!stats IND_CNY_2026`"
     },
     "cny_blue_devils_2026": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_CNY_2026",
         "IND_CNY_2026"
       ],
-      "choices": "CNY Blue Devils (IND, 2026) — `!stats IND_CNY_2026`"
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`\nCNY Blue Devils (IND, 2026) — `!stats IND_CNY_2026`"
     },
     "ind cny blue devils": {
       "count": 1,
@@ -199517,39 +199537,59 @@
       "choices": "CNY Blue Devils (IND, 2026) — `!stats IND_CNY_2026`"
     },
     "central new york blue devils": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_CNY_2026",
         "IND_CNY_2026"
       ],
-      "choices": "CNY Blue Devils (IND, 2026) — `!stats IND_CNY_2026`"
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`\nCNY Blue Devils (IND, 2026) — `!stats IND_CNY_2026`"
     },
     "central_new_york_blue_devils": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_CNY_2026",
         "IND_CNY_2026"
       ],
-      "choices": "CNY Blue Devils (IND, 2026) — `!stats IND_CNY_2026`"
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`\nCNY Blue Devils (IND, 2026) — `!stats IND_CNY_2026`"
     },
     "odessa drillers": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_ODE_2027",
         "IND_ODE_2026"
       ],
-      "choices": "Odessa Drillers (IND, 2026) — `!stats IND_ODE_2026`"
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`\nOdessa Drillers (IND, 2026) — `!stats IND_ODE_2026`",
+      "all_keys": [
+        "AIF_ODE_2027",
+        "AIF_ODE_2026",
+        "IND_ODE_2026"
+      ]
     },
     "odessa_drillers": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_ODE_2027",
         "IND_ODE_2026"
       ],
-      "choices": "Odessa Drillers (IND, 2026) — `!stats IND_ODE_2026`"
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`\nOdessa Drillers (IND, 2026) — `!stats IND_ODE_2026`",
+      "all_keys": [
+        "AIF_ODE_2027",
+        "AIF_ODE_2026",
+        "IND_ODE_2026"
+      ]
     },
     "ode": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_ODE_2027",
         "IND_ODE_2026"
       ],
-      "choices": "Odessa Drillers (IND, 2026) — `!stats IND_ODE_2026`"
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`\nOdessa Drillers (IND, 2026) — `!stats IND_ODE_2026`",
+      "all_keys": [
+        "AIF_ODE_2027",
+        "AIF_ODE_2026",
+        "IND_ODE_2026"
+      ]
     },
     "ind_ode": {
       "count": 1,
@@ -199580,18 +199620,20 @@
       "choices": "Odessa Drillers (IND, 2026) — `!stats IND_ODE_2026`"
     },
     "odessa drillers 2026": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_ODE_2026",
         "IND_ODE_2026"
       ],
-      "choices": "Odessa Drillers (IND, 2026) — `!stats IND_ODE_2026`"
+      "choices": "Odessa Drillers (AIF, 2026) — `!stats AIF_ODE_2026`\nOdessa Drillers (IND, 2026) — `!stats IND_ODE_2026`"
     },
     "odessa_drillers_2026": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_ODE_2026",
         "IND_ODE_2026"
       ],
-      "choices": "Odessa Drillers (IND, 2026) — `!stats IND_ODE_2026`"
+      "choices": "Odessa Drillers (AIF, 2026) — `!stats AIF_ODE_2026`\nOdessa Drillers (IND, 2026) — `!stats IND_ODE_2026`"
     },
     "ind odessa drillers": {
       "count": 1,
@@ -200357,23 +200399,27 @@
       "choices": "Hidden Gemz Phenoms (IND, 2025) — `!stats IND_HGP_2025`"
     },
     "knoxville bandits": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_KNX_2027",
         "IND_KNB_2025"
       ],
-      "choices": "Knoxville Bandits (IND, 2025) — `!stats IND_KNB_2025`",
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`\nKnoxville Bandits (IND, 2025) — `!stats IND_KNB_2025`",
       "all_keys": [
+        "AIF_KNX_2027",
         "IND_KNB_2025",
         "IND_KNB_2024"
       ]
     },
     "knoxville_bandits": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_KNX_2027",
         "IND_KNB_2025"
       ],
-      "choices": "Knoxville Bandits (IND, 2025) — `!stats IND_KNB_2025`",
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`\nKnoxville Bandits (IND, 2025) — `!stats IND_KNB_2025`",
       "all_keys": [
+        "AIF_KNX_2027",
         "IND_KNB_2025",
         "IND_KNB_2024"
       ]
@@ -200833,18 +200879,20 @@
       "choices": "Knoxville Bandits (IND, 2024) — `!stats IND_KNB_2024`"
     },
     "pittsburgh outlaws": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_PIT_2027",
         "IND_PIO_2024"
       ],
-      "choices": "Pittsburgh Outlaws (IND, 2024) — `!stats IND_PIO_2024`"
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`\nPittsburgh Outlaws (IND, 2024) — `!stats IND_PIO_2024`"
     },
     "pittsburgh_outlaws": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_PIT_2027",
         "IND_PIO_2024"
       ],
-      "choices": "Pittsburgh Outlaws (IND, 2024) — `!stats IND_PIO_2024`"
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`\nPittsburgh Outlaws (IND, 2024) — `!stats IND_PIO_2024`"
     },
     "pio": {
       "count": 1,
@@ -233080,16 +233128,18 @@
       "choices": "WPI Engineers (NCAA_DIII, 2026) — `!stats NCAA_DIII_WPI_2026`"
     },
     "columbus_lions": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "AAL_COL_2027",
-        "NAL_COL_2025"
+        "NAL_COL_2025",
+        "AIF_COL_2024"
       ],
-      "choices": "Columbus Lions (AAL, 2027) — `!stats AAL_COL_2027`\nColumbus Lions (NAL, 2025) — `!stats NAL_COL_2025`",
+      "choices": "Columbus Lions (AAL, 2027) — `!stats AAL_COL_2027`\nColumbus Lions (NAL, 2025) — `!stats NAL_COL_2025`\nColumbus Lions (AIF, 2024) — `!stats AIF_COL_2024`",
       "all_keys": [
         "AAL_COL_2027",
         "AAL_COL_2026",
         "NAL_COL_2025",
+        "AIF_COL_2024",
         "NAL_COL_2023",
         "NAL_COL_2022",
         "NAL_COL_2021",
@@ -317389,13 +317439,17 @@
       ]
     },
     "west_michigan_ironmen": {
-      "count": 2,
+      "count": 3,
       "keys": [
+        "AIF_WMI_2027",
         "AAL_WMI_2021",
         "IFL_WMI_2018"
       ],
-      "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`\nWest Michigan Ironmen (IFL, 2018) — `!stats IFL_WMI_2018`",
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`\nWest Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`\nWest Michigan Ironmen (IFL, 2018) — `!stats IFL_WMI_2018`",
       "all_keys": [
+        "AIF_WMI_2027",
+        "AIF_WMI_2026",
+        "AIF_WMI_2025",
         "AAL_WMI_2021",
         "AAL_WMI_2020",
         "AAL_WMI_2019",
@@ -317403,13 +317457,17 @@
       ]
     },
     "west michigan ironmen": {
-      "count": 2,
+      "count": 3,
       "keys": [
+        "AIF_WMI_2027",
         "AAL_WMI_2021",
         "IFL_WMI_2018"
       ],
-      "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`\nWest Michigan Ironmen (IFL, 2018) — `!stats IFL_WMI_2018`",
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`\nWest Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`\nWest Michigan Ironmen (IFL, 2018) — `!stats IFL_WMI_2018`",
       "all_keys": [
+        "AIF_WMI_2027",
+        "AIF_WMI_2026",
+        "AIF_WMI_2025",
         "AAL_WMI_2021",
         "AAL_WMI_2020",
         "AAL_WMI_2019",
@@ -317471,13 +317529,17 @@
       "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`"
     },
     "wmi": {
-      "count": 2,
+      "count": 3,
       "keys": [
+        "AIF_WMI_2027",
         "AAL_WMI_2021",
         "IFL_WMI_2018"
       ],
-      "choices": "West Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`\nWest Michigan Ironmen (IFL, 2018) — `!stats IFL_WMI_2018`",
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`\nWest Michigan Ironmen (AAL, 2021) — `!stats AAL_WMI_2021`\nWest Michigan Ironmen (IFL, 2018) — `!stats IFL_WMI_2018`",
       "all_keys": [
+        "AIF_WMI_2027",
+        "AIF_WMI_2026",
+        "AIF_WMI_2025",
         "AAL_WMI_2021",
         "AAL_WMI_2020",
         "AAL_WMI_2019",
@@ -317750,18 +317812,20 @@
       "choices": "Indianapolis Enforcers (AAL, 2021) — `!stats AAL_IND_2021`"
     },
     "mississippi_raiders": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_MSR_2024",
         "AAL_MSR_2021"
       ],
-      "choices": "Mississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`\nMississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
     },
     "mississippi raiders": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_MSR_2024",
         "AAL_MSR_2021"
       ],
-      "choices": "Mississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`\nMississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
     },
     "mississippi raiders 2021": {
       "count": 1,
@@ -317813,11 +317877,12 @@
       "choices": "Mississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
     },
     "msr": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_MSR_2024",
         "AAL_MSR_2021"
       ],
-      "choices": "Mississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`\nMississippi Raiders (AAL, 2021) — `!stats AAL_MSR_2021`"
     },
     "jersey bearcats 2021": {
       "count": 1,
@@ -318032,23 +318097,29 @@
       "choices": "Carolina Predators (AAL, 2021) — `!stats AAL_CPR_2021`"
     },
     "pennsylvania union": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_PAU_2027",
         "AAL_PAU_2021"
       ],
-      "choices": "Pennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`",
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`\nPennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`",
       "all_keys": [
+        "AIF_PAU_2027",
+        "AIF_PAU_2026",
         "AAL_PAU_2021",
         "AAL_PAU_2020"
       ]
     },
     "pennsylvania_union": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_PAU_2027",
         "AAL_PAU_2021"
       ],
-      "choices": "Pennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`",
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`\nPennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`",
       "all_keys": [
+        "AIF_PAU_2027",
+        "AIF_PAU_2026",
         "AAL_PAU_2021",
         "AAL_PAU_2020"
       ]
@@ -318107,12 +318178,15 @@
       "choices": "Pennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`"
     },
     "pau": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_PAU_2027",
         "AAL_PAU_2021"
       ],
-      "choices": "Pennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`",
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`\nPennsylvania Union (AAL, 2021) — `!stats AAL_PAU_2021`",
       "all_keys": [
+        "AIF_PAU_2027",
+        "AIF_PAU_2026",
         "AAL_PAU_2021",
         "AAL_PAU_2020"
       ]
@@ -332659,23 +332733,29 @@
       "choices": "Bismarck Bucks (IFL, 2020) — `!stats IFL_BIS_2020`"
     },
     "cedar_rapids_river_kings": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_CRK_2025",
         "IFL_CRK_2020"
       ],
-      "choices": "Cedar Rapids River Kings (IFL, 2020) — `!stats IFL_CRK_2020`",
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`\nCedar Rapids River Kings (IFL, 2020) — `!stats IFL_CRK_2020`",
       "all_keys": [
+        "AIF_CRK_2025",
+        "AIF_CRK_2024",
         "IFL_CRK_2020",
         "IFL_CRK_2019"
       ]
     },
     "cedar rapids river kings": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_CRK_2025",
         "IFL_CRK_2020"
       ],
-      "choices": "Cedar Rapids River Kings (IFL, 2020) — `!stats IFL_CRK_2020`",
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`\nCedar Rapids River Kings (IFL, 2020) — `!stats IFL_CRK_2020`",
       "all_keys": [
+        "AIF_CRK_2025",
+        "AIF_CRK_2024",
         "IFL_CRK_2020",
         "IFL_CRK_2019"
       ]
@@ -332727,12 +332807,15 @@
       "choices": "Cedar Rapids River Kings (IFL, 2020) — `!stats IFL_CRK_2020`"
     },
     "crk": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_CRK_2025",
         "IFL_CRK_2020"
       ],
-      "choices": "Cedar Rapids River Kings (IFL, 2020) — `!stats IFL_CRK_2020`",
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`\nCedar Rapids River Kings (IFL, 2020) — `!stats IFL_CRK_2020`",
       "all_keys": [
+        "AIF_CRK_2025",
+        "AIF_CRK_2024",
         "IFL_CRK_2020",
         "IFL_CRK_2019"
       ]
@@ -333970,12 +334053,15 @@
       "choices": "Nebraska Danger (IFL, 2018) — `!stats IFL_NBD_2018`"
     },
     "cedar_rapids_titans": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_CRT_2027",
         "IFL_CRT_2018"
       ],
-      "choices": "Cedar Rapids Titans (IFL, 2018) — `!stats IFL_CRT_2018`",
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`\nCedar Rapids Titans (IFL, 2018) — `!stats IFL_CRT_2018`",
       "all_keys": [
+        "AIF_CRT_2027",
+        "AIF_CRT_2026",
         "IFL_CRT_2018",
         "IFL_CRT_2017",
         "IFL_CRT_2016",
@@ -333986,12 +334072,15 @@
       ]
     },
     "cedar rapids titans": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_CRT_2027",
         "IFL_CRT_2018"
       ],
-      "choices": "Cedar Rapids Titans (IFL, 2018) — `!stats IFL_CRT_2018`",
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`\nCedar Rapids Titans (IFL, 2018) — `!stats IFL_CRT_2018`",
       "all_keys": [
+        "AIF_CRT_2027",
+        "AIF_CRT_2026",
         "IFL_CRT_2018",
         "IFL_CRT_2017",
         "IFL_CRT_2016",
@@ -334053,12 +334142,15 @@
       "choices": "Cedar Rapids Titans (IFL, 2018) — `!stats IFL_CRT_2018`"
     },
     "crt": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_CRT_2027",
         "IFL_CRT_2018"
       ],
-      "choices": "Cedar Rapids Titans (IFL, 2018) — `!stats IFL_CRT_2018`",
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`\nCedar Rapids Titans (IFL, 2018) — `!stats IFL_CRT_2018`",
       "all_keys": [
+        "AIF_CRT_2027",
+        "AIF_CRT_2026",
         "IFL_CRT_2018",
         "IFL_CRT_2017",
         "IFL_CRT_2016",
@@ -338495,12 +338587,14 @@
       "choices": "Green Bay Blizzard (IFL, 2014) — `!stats IFL_GBB_2014`"
     },
     "wyoming cavalry": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_WYC_2026",
         "IFL_WYC_2014"
       ],
-      "choices": "Wyoming Cavalry (IFL, 2014) — `!stats IFL_WYC_2014`",
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`\nWyoming Cavalry (IFL, 2014) — `!stats IFL_WYC_2014`",
       "all_keys": [
+        "AIF_WYC_2026",
         "IFL_WYC_2014",
         "IFL_WYC_2013",
         "IFL_WYC_2012",
@@ -338508,12 +338602,14 @@
       ]
     },
     "wyoming_cavalry": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_WYC_2026",
         "IFL_WYC_2014"
       ],
-      "choices": "Wyoming Cavalry (IFL, 2014) — `!stats IFL_WYC_2014`",
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`\nWyoming Cavalry (IFL, 2014) — `!stats IFL_WYC_2014`",
       "all_keys": [
+        "AIF_WYC_2026",
         "IFL_WYC_2014",
         "IFL_WYC_2013",
         "IFL_WYC_2012",
@@ -338569,12 +338665,14 @@
       "choices": "Wyoming Cavalry (IFL, 2014) — `!stats IFL_WYC_2014`"
     },
     "wyc": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_WYC_2026",
         "IFL_WYC_2014"
       ],
-      "choices": "Wyoming Cavalry (IFL, 2014) — `!stats IFL_WYC_2014`",
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`\nWyoming Cavalry (IFL, 2014) — `!stats IFL_WYC_2014`",
       "all_keys": [
+        "AIF_WYC_2026",
         "IFL_WYC_2014",
         "IFL_WYC_2013",
         "IFL_WYC_2012",
@@ -342766,23 +342864,27 @@
       "choices": "Wichita Wild (IFL, 2011) — `!stats IFL_WIW_2011`"
     },
     "amarillo venom": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_AMV_2024",
         "IFL_AMV_2011"
       ],
-      "choices": "Amarillo Venom (IFL, 2011) — `!stats IFL_AMV_2011`",
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`\nAmarillo Venom (IFL, 2011) — `!stats IFL_AMV_2011`",
       "all_keys": [
+        "AIF_AMV_2024",
         "IFL_AMV_2011",
         "IFL_AMV_2010"
       ]
     },
     "amarillo_venom": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_AMV_2024",
         "IFL_AMV_2011"
       ],
-      "choices": "Amarillo Venom (IFL, 2011) — `!stats IFL_AMV_2011`",
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`\nAmarillo Venom (IFL, 2011) — `!stats IFL_AMV_2011`",
       "all_keys": [
+        "AIF_AMV_2024",
         "IFL_AMV_2011",
         "IFL_AMV_2010"
       ]
@@ -342834,12 +342936,14 @@
       "choices": "Amarillo Venom (IFL, 2011) — `!stats IFL_AMV_2011`"
     },
     "amv": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_AMV_2024",
         "IFL_AMV_2011"
       ],
-      "choices": "Amarillo Venom (IFL, 2011) — `!stats IFL_AMV_2011`",
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`\nAmarillo Venom (IFL, 2011) — `!stats IFL_AMV_2011`",
       "all_keys": [
+        "AIF_AMV_2024",
         "IFL_AMV_2011",
         "IFL_AMV_2010"
       ]
@@ -345720,12 +345824,14 @@
       "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`"
     },
     "cch": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AIF_CCH_2025",
         "IFL_CCH_2010"
       ],
-      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`",
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`\nCorpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`",
       "all_keys": [
+        "AIF_CCH_2025",
         "IFL_CCH_2010",
         "IFL_CCH_2009"
       ]
@@ -350827,25 +350933,28 @@
       "choices": "Shreveport Rouxgaroux (NAL, 2025) — `!stats NAL_SRX_2025`"
     },
     "harrisburg stampede": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NAL_HST_2025"
+        "NAL_HST_2025",
+        "AIF_HST_2024"
       ],
-      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`\nHarrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
     },
     "harrisburg_stampede": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NAL_HST_2025"
+        "NAL_HST_2025",
+        "AIF_HST_2024"
       ],
-      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`\nHarrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
     },
     "hst": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NAL_HST_2025"
+        "NAL_HST_2025",
+        "AIF_HST_2024"
       ],
-      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`"
+      "choices": "Harrisburg Stampede (NAL, 2025) — `!stats NAL_HST_2025`\nHarrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
     },
     "nal_hst": {
       "count": 1,
@@ -358263,6 +358372,4116 @@
         "NAL_LVS_2019"
       ],
       "choices": "Lehigh Valley Steelhawks (NAL, 2019) — `!stats NAL_LVS_2019`"
+    },
+    "aif_col": {
+      "count": 1,
+      "keys": [
+        "AIF_COL_2024"
+      ],
+      "choices": "Columbus Lions (AIF, 2024) — `!stats AIF_COL_2024`"
+    },
+    "aif_col_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_COL_2024"
+      ],
+      "choices": "Columbus Lions (AIF, 2024) — `!stats AIF_COL_2024`"
+    },
+    "columbus lions 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_COL_2024"
+      ],
+      "choices": "Columbus Lions (AIF, 2024) — `!stats AIF_COL_2024`"
+    },
+    "columbus_lions_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_COL_2024"
+      ],
+      "choices": "Columbus Lions (AIF, 2024) — `!stats AIF_COL_2024`"
+    },
+    "col 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_COL_2024"
+      ],
+      "choices": "Columbus Lions (AIF, 2024) — `!stats AIF_COL_2024`"
+    },
+    "col_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_COL_2024"
+      ],
+      "choices": "Columbus Lions (AIF, 2024) — `!stats AIF_COL_2024`"
+    },
+    "aif col": {
+      "count": 1,
+      "keys": [
+        "AIF_COL_2024"
+      ],
+      "choices": "Columbus Lions (AIF, 2024) — `!stats AIF_COL_2024`"
+    },
+    "aif col 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_COL_2024"
+      ],
+      "choices": "Columbus Lions (AIF, 2024) — `!stats AIF_COL_2024`"
+    },
+    "aif columbus lions": {
+      "count": 1,
+      "keys": [
+        "AIF_COL_2024"
+      ],
+      "choices": "Columbus Lions (AIF, 2024) — `!stats AIF_COL_2024`"
+    },
+    "aif_columbus_lions": {
+      "count": 1,
+      "keys": [
+        "AIF_COL_2024"
+      ],
+      "choices": "Columbus Lions (AIF, 2024) — `!stats AIF_COL_2024`"
+    },
+    "aif columbus lions 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_COL_2024"
+      ],
+      "choices": "Columbus Lions (AIF, 2024) — `!stats AIF_COL_2024`"
+    },
+    "aif_columbus_lions_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_COL_2024"
+      ],
+      "choices": "Columbus Lions (AIF, 2024) — `!stats AIF_COL_2024`"
+    },
+    "columbus lions aif 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_COL_2024"
+      ],
+      "choices": "Columbus Lions (AIF, 2024) — `!stats AIF_COL_2024`"
+    },
+    "columbus_lions_aif_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_COL_2024"
+      ],
+      "choices": "Columbus Lions (AIF, 2024) — `!stats AIF_COL_2024`"
+    },
+    "columbus lions aif": {
+      "count": 1,
+      "keys": [
+        "AIF_COL_2024"
+      ],
+      "choices": "Columbus Lions (AIF, 2024) — `!stats AIF_COL_2024`"
+    },
+    "columbus_lions_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_COL_2024"
+      ],
+      "choices": "Columbus Lions (AIF, 2024) — `!stats AIF_COL_2024`"
+    },
+    "aif_cct": {
+      "count": 1,
+      "keys": [
+        "AIF_CCT_2024"
+      ],
+      "choices": "Corpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
+    },
+    "aif_cct_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CCT_2024"
+      ],
+      "choices": "Corpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
+    },
+    "corpus christi tritons 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CCT_2024"
+      ],
+      "choices": "Corpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
+    },
+    "corpus_christi_tritons_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CCT_2024"
+      ],
+      "choices": "Corpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
+    },
+    "cct 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CCT_2024"
+      ],
+      "choices": "Corpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
+    },
+    "cct_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CCT_2024"
+      ],
+      "choices": "Corpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
+    },
+    "aif cct": {
+      "count": 1,
+      "keys": [
+        "AIF_CCT_2024"
+      ],
+      "choices": "Corpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
+    },
+    "aif cct 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CCT_2024"
+      ],
+      "choices": "Corpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
+    },
+    "aif corpus christi tritons": {
+      "count": 1,
+      "keys": [
+        "AIF_CCT_2024"
+      ],
+      "choices": "Corpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
+    },
+    "aif_corpus_christi_tritons": {
+      "count": 1,
+      "keys": [
+        "AIF_CCT_2024"
+      ],
+      "choices": "Corpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
+    },
+    "aif corpus christi tritons 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CCT_2024"
+      ],
+      "choices": "Corpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
+    },
+    "aif_corpus_christi_tritons_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CCT_2024"
+      ],
+      "choices": "Corpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
+    },
+    "corpus christi tritons aif 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CCT_2024"
+      ],
+      "choices": "Corpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
+    },
+    "corpus_christi_tritons_aif_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CCT_2024"
+      ],
+      "choices": "Corpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
+    },
+    "corpus christi tritons aif": {
+      "count": 1,
+      "keys": [
+        "AIF_CCT_2024"
+      ],
+      "choices": "Corpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
+    },
+    "corpus_christi_tritons_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_CCT_2024"
+      ],
+      "choices": "Corpus Christi Tritons (AIF, 2024) — `!stats AIF_CCT_2024`"
+    },
+    "aif_hst": {
+      "count": 1,
+      "keys": [
+        "AIF_HST_2024"
+      ],
+      "choices": "Harrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
+    },
+    "aif_hst_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_HST_2024"
+      ],
+      "choices": "Harrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
+    },
+    "harrisburg stampede 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_HST_2024"
+      ],
+      "choices": "Harrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
+    },
+    "harrisburg_stampede_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_HST_2024"
+      ],
+      "choices": "Harrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
+    },
+    "hst 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_HST_2024"
+      ],
+      "choices": "Harrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
+    },
+    "hst_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_HST_2024"
+      ],
+      "choices": "Harrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
+    },
+    "aif hst": {
+      "count": 1,
+      "keys": [
+        "AIF_HST_2024"
+      ],
+      "choices": "Harrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
+    },
+    "aif hst 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_HST_2024"
+      ],
+      "choices": "Harrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
+    },
+    "aif harrisburg stampede": {
+      "count": 1,
+      "keys": [
+        "AIF_HST_2024"
+      ],
+      "choices": "Harrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
+    },
+    "aif_harrisburg_stampede": {
+      "count": 1,
+      "keys": [
+        "AIF_HST_2024"
+      ],
+      "choices": "Harrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
+    },
+    "aif harrisburg stampede 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_HST_2024"
+      ],
+      "choices": "Harrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
+    },
+    "aif_harrisburg_stampede_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_HST_2024"
+      ],
+      "choices": "Harrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
+    },
+    "harrisburg stampede aif 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_HST_2024"
+      ],
+      "choices": "Harrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
+    },
+    "harrisburg_stampede_aif_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_HST_2024"
+      ],
+      "choices": "Harrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
+    },
+    "harrisburg stampede aif": {
+      "count": 1,
+      "keys": [
+        "AIF_HST_2024"
+      ],
+      "choices": "Harrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
+    },
+    "harrisburg_stampede_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_HST_2024"
+      ],
+      "choices": "Harrisburg Stampede (AIF, 2024) — `!stats AIF_HST_2024`"
+    },
+    "aif_amv": {
+      "count": 1,
+      "keys": [
+        "AIF_AMV_2024"
+      ],
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`"
+    },
+    "aif_amv_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AMV_2024"
+      ],
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`"
+    },
+    "amarillo venom 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AMV_2024"
+      ],
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`"
+    },
+    "amarillo_venom_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AMV_2024"
+      ],
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`"
+    },
+    "amv 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AMV_2024"
+      ],
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`"
+    },
+    "amv_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AMV_2024"
+      ],
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`"
+    },
+    "aif amv": {
+      "count": 1,
+      "keys": [
+        "AIF_AMV_2024"
+      ],
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`"
+    },
+    "aif amv 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AMV_2024"
+      ],
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`"
+    },
+    "aif amarillo venom": {
+      "count": 1,
+      "keys": [
+        "AIF_AMV_2024"
+      ],
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`"
+    },
+    "aif_amarillo_venom": {
+      "count": 1,
+      "keys": [
+        "AIF_AMV_2024"
+      ],
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`"
+    },
+    "aif amarillo venom 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AMV_2024"
+      ],
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`"
+    },
+    "aif_amarillo_venom_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AMV_2024"
+      ],
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`"
+    },
+    "amarillo venom aif 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AMV_2024"
+      ],
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`"
+    },
+    "amarillo_venom_aif_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AMV_2024"
+      ],
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`"
+    },
+    "amarillo venom aif": {
+      "count": 1,
+      "keys": [
+        "AIF_AMV_2024"
+      ],
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`"
+    },
+    "amarillo_venom_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_AMV_2024"
+      ],
+      "choices": "Amarillo Venom (AIF, 2024) — `!stats AIF_AMV_2024`"
+    },
+    "river city rage": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`",
+      "all_keys": [
+        "AIF_CRK_2025",
+        "AIF_CRK_2024"
+      ]
+    },
+    "river_city_rage": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`",
+      "all_keys": [
+        "AIF_CRK_2025",
+        "AIF_CRK_2024"
+      ]
+    },
+    "river city rage 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2024"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2024) — `!stats AIF_CRK_2024`"
+    },
+    "river_city_rage_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2024"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2024) — `!stats AIF_CRK_2024`"
+    },
+    "aif_crk": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`",
+      "all_keys": [
+        "AIF_CRK_2025",
+        "AIF_CRK_2024"
+      ]
+    },
+    "aif_crk_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2024"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2024) — `!stats AIF_CRK_2024`"
+    },
+    "cedar rapids river kings 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2024"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2024) — `!stats AIF_CRK_2024`"
+    },
+    "cedar_rapids_river_kings_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2024"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2024) — `!stats AIF_CRK_2024`"
+    },
+    "crk 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2024"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2024) — `!stats AIF_CRK_2024`"
+    },
+    "crk_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2024"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2024) — `!stats AIF_CRK_2024`"
+    },
+    "aif crk": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`",
+      "all_keys": [
+        "AIF_CRK_2025",
+        "AIF_CRK_2024"
+      ]
+    },
+    "aif crk 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2024"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2024) — `!stats AIF_CRK_2024`"
+    },
+    "aif cedar rapids river kings": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`",
+      "all_keys": [
+        "AIF_CRK_2025",
+        "AIF_CRK_2024"
+      ]
+    },
+    "aif_cedar_rapids_river_kings": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`",
+      "all_keys": [
+        "AIF_CRK_2025",
+        "AIF_CRK_2024"
+      ]
+    },
+    "aif cedar rapids river kings 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2024"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2024) — `!stats AIF_CRK_2024`"
+    },
+    "aif_cedar_rapids_river_kings_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2024"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2024) — `!stats AIF_CRK_2024`"
+    },
+    "cedar rapids river kings aif 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2024"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2024) — `!stats AIF_CRK_2024`"
+    },
+    "cedar_rapids_river_kings_aif_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2024"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2024) — `!stats AIF_CRK_2024`"
+    },
+    "cedar rapids river kings aif": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`",
+      "all_keys": [
+        "AIF_CRK_2025",
+        "AIF_CRK_2024"
+      ]
+    },
+    "cedar_rapids_river_kings_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`",
+      "all_keys": [
+        "AIF_CRK_2025",
+        "AIF_CRK_2024"
+      ]
+    },
+    "aif_msr": {
+      "count": 1,
+      "keys": [
+        "AIF_MSR_2024"
+      ],
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`"
+    },
+    "aif_msr_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_MSR_2024"
+      ],
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`"
+    },
+    "mississippi raiders 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_MSR_2024"
+      ],
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`"
+    },
+    "mississippi_raiders_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_MSR_2024"
+      ],
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`"
+    },
+    "msr 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_MSR_2024"
+      ],
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`"
+    },
+    "msr_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_MSR_2024"
+      ],
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`"
+    },
+    "aif msr": {
+      "count": 1,
+      "keys": [
+        "AIF_MSR_2024"
+      ],
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`"
+    },
+    "aif msr 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_MSR_2024"
+      ],
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`"
+    },
+    "aif mississippi raiders": {
+      "count": 1,
+      "keys": [
+        "AIF_MSR_2024"
+      ],
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`"
+    },
+    "aif_mississippi_raiders": {
+      "count": 1,
+      "keys": [
+        "AIF_MSR_2024"
+      ],
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`"
+    },
+    "aif mississippi raiders 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_MSR_2024"
+      ],
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`"
+    },
+    "aif_mississippi_raiders_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_MSR_2024"
+      ],
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`"
+    },
+    "mississippi raiders aif 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_MSR_2024"
+      ],
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`"
+    },
+    "mississippi_raiders_aif_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_MSR_2024"
+      ],
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`"
+    },
+    "mississippi raiders aif": {
+      "count": 1,
+      "keys": [
+        "AIF_MSR_2024"
+      ],
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`"
+    },
+    "mississippi_raiders_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_MSR_2024"
+      ],
+      "choices": "Mississippi Raiders (AIF, 2024) — `!stats AIF_MSR_2024`"
+    },
+    "aif_bea": {
+      "count": 1,
+      "keys": [
+        "AIF_BEA_2024"
+      ],
+      "choices": "Beaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
+    },
+    "aif_bea_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_BEA_2024"
+      ],
+      "choices": "Beaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
+    },
+    "beaumont renegades 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_BEA_2024"
+      ],
+      "choices": "Beaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
+    },
+    "beaumont_renegades_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_BEA_2024"
+      ],
+      "choices": "Beaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
+    },
+    "bea 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_BEA_2024"
+      ],
+      "choices": "Beaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
+    },
+    "bea_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_BEA_2024"
+      ],
+      "choices": "Beaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
+    },
+    "aif bea": {
+      "count": 1,
+      "keys": [
+        "AIF_BEA_2024"
+      ],
+      "choices": "Beaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
+    },
+    "aif bea 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_BEA_2024"
+      ],
+      "choices": "Beaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
+    },
+    "aif beaumont renegades": {
+      "count": 1,
+      "keys": [
+        "AIF_BEA_2024"
+      ],
+      "choices": "Beaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
+    },
+    "aif_beaumont_renegades": {
+      "count": 1,
+      "keys": [
+        "AIF_BEA_2024"
+      ],
+      "choices": "Beaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
+    },
+    "aif beaumont renegades 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_BEA_2024"
+      ],
+      "choices": "Beaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
+    },
+    "aif_beaumont_renegades_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_BEA_2024"
+      ],
+      "choices": "Beaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
+    },
+    "beaumont renegades aif 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_BEA_2024"
+      ],
+      "choices": "Beaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
+    },
+    "beaumont_renegades_aif_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_BEA_2024"
+      ],
+      "choices": "Beaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
+    },
+    "beaumont renegades aif": {
+      "count": 1,
+      "keys": [
+        "AIF_BEA_2024"
+      ],
+      "choices": "Beaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
+    },
+    "beaumont_renegades_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_BEA_2024"
+      ],
+      "choices": "Beaumont Renegades (AIF, 2024) — `!stats AIF_BEA_2024`"
+    },
+    "west virginia miners": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "west_virginia_miners": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "wvm": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "aif_wvm": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "aif_wvm_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "west virginia miners 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "west_virginia_miners_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "wvm 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "wvm_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "aif wvm": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "aif wvm 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "aif west virginia miners": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "aif_west_virginia_miners": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "aif west virginia miners 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "aif_west_virginia_miners_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "west virginia miners aif 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "west_virginia_miners_aif_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "west virginia miners aif": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "west_virginia_miners_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_WVM_2024"
+      ],
+      "choices": "West Virginia Miners (AIF, 2024) — `!stats AIF_WVM_2024`"
+    },
+    "albany flint rivergators": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "albany_flint_rivergators": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "afr": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "aif_afr": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "aif_afr_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "albany flint rivergators 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "albany_flint_rivergators_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "afr 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "afr_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "aif afr": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "aif afr 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "aif albany flint rivergators": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "aif_albany_flint_rivergators": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "aif albany flint rivergators 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "aif_albany_flint_rivergators_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "albany flint rivergators aif 2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "albany_flint_rivergators_aif_2024": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "albany flint rivergators aif": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "albany_flint_rivergators_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_AFR_2024"
+      ],
+      "choices": "Albany Flint Rivergators (AIF, 2024) — `!stats AIF_AFR_2024`"
+    },
+    "aif_wmi": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2027"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`",
+      "all_keys": [
+        "AIF_WMI_2027",
+        "AIF_WMI_2026",
+        "AIF_WMI_2025"
+      ]
+    },
+    "aif_wmi_2025": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2025"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2025) — `!stats AIF_WMI_2025`"
+    },
+    "west michigan ironmen 2025": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2025"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2025) — `!stats AIF_WMI_2025`"
+    },
+    "west_michigan_ironmen_2025": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2025"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2025) — `!stats AIF_WMI_2025`"
+    },
+    "wmi 2025": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2025"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2025) — `!stats AIF_WMI_2025`"
+    },
+    "wmi_2025": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2025"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2025) — `!stats AIF_WMI_2025`"
+    },
+    "aif wmi": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2027"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`",
+      "all_keys": [
+        "AIF_WMI_2027",
+        "AIF_WMI_2026",
+        "AIF_WMI_2025"
+      ]
+    },
+    "aif wmi 2025": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2025"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2025) — `!stats AIF_WMI_2025`"
+    },
+    "aif west michigan ironmen": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2027"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`",
+      "all_keys": [
+        "AIF_WMI_2027",
+        "AIF_WMI_2026",
+        "AIF_WMI_2025"
+      ]
+    },
+    "aif_west_michigan_ironmen": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2027"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`",
+      "all_keys": [
+        "AIF_WMI_2027",
+        "AIF_WMI_2026",
+        "AIF_WMI_2025"
+      ]
+    },
+    "aif west michigan ironmen 2025": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2025"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2025) — `!stats AIF_WMI_2025`"
+    },
+    "aif_west_michigan_ironmen_2025": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2025"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2025) — `!stats AIF_WMI_2025`"
+    },
+    "west michigan ironmen aif 2025": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2025"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2025) — `!stats AIF_WMI_2025`"
+    },
+    "west_michigan_ironmen_aif_2025": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2025"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2025) — `!stats AIF_WMI_2025`"
+    },
+    "west michigan ironmen aif": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2027"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`",
+      "all_keys": [
+        "AIF_WMI_2027",
+        "AIF_WMI_2026",
+        "AIF_WMI_2025"
+      ]
+    },
+    "west_michigan_ironmen_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2027"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`",
+      "all_keys": [
+        "AIF_WMI_2027",
+        "AIF_WMI_2026",
+        "AIF_WMI_2025"
+      ]
+    },
+    "river city rage 2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`"
+    },
+    "river_city_rage_2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`"
+    },
+    "aif_crk_2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`"
+    },
+    "cedar rapids river kings 2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`"
+    },
+    "cedar_rapids_river_kings_2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`"
+    },
+    "crk 2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`"
+    },
+    "crk_2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`"
+    },
+    "aif crk 2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`"
+    },
+    "aif cedar rapids river kings 2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`"
+    },
+    "aif_cedar_rapids_river_kings_2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`"
+    },
+    "cedar rapids river kings aif 2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`"
+    },
+    "cedar_rapids_river_kings_aif_2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CRK_2025"
+      ],
+      "choices": "Cedar Rapids River Kings (AIF, 2025) — `!stats AIF_CRK_2025`"
+    },
+    "coralville chaos": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "coralville_chaos": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "aif_cch": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "aif_cch_2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "coralville chaos 2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "coralville_chaos_2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "cch 2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "cch_2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "aif cch": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "aif cch 2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "aif coralville chaos": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "aif_coralville_chaos": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "aif coralville chaos 2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "aif_coralville_chaos_2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "coralville chaos aif 2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "coralville_chaos_aif_2025": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "coralville chaos aif": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "coralville_chaos_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_CCH_2025"
+      ],
+      "choices": "Coralville Chaos (AIF, 2025) — `!stats AIF_CCH_2025`"
+    },
+    "aif_wmi_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2026"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2026) — `!stats AIF_WMI_2026`"
+    },
+    "west michigan ironmen 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2026"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2026) — `!stats AIF_WMI_2026`"
+    },
+    "west_michigan_ironmen_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2026"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2026) — `!stats AIF_WMI_2026`"
+    },
+    "wmi 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2026"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2026) — `!stats AIF_WMI_2026`"
+    },
+    "wmi_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2026"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2026) — `!stats AIF_WMI_2026`"
+    },
+    "aif wmi 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2026"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2026) — `!stats AIF_WMI_2026`"
+    },
+    "aif west michigan ironmen 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2026"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2026) — `!stats AIF_WMI_2026`"
+    },
+    "aif_west_michigan_ironmen_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2026"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2026) — `!stats AIF_WMI_2026`"
+    },
+    "west michigan ironmen aif 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2026"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2026) — `!stats AIF_WMI_2026`"
+    },
+    "west_michigan_ironmen_aif_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2026"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2026) — `!stats AIF_WMI_2026`"
+    },
+    "aif_crt": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2027"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`",
+      "all_keys": [
+        "AIF_CRT_2027",
+        "AIF_CRT_2026"
+      ]
+    },
+    "aif_crt_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2026"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2026) — `!stats AIF_CRT_2026`"
+    },
+    "cedar rapids titans 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2026"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2026) — `!stats AIF_CRT_2026`"
+    },
+    "cedar_rapids_titans_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2026"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2026) — `!stats AIF_CRT_2026`"
+    },
+    "crt 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2026"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2026) — `!stats AIF_CRT_2026`"
+    },
+    "crt_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2026"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2026) — `!stats AIF_CRT_2026`"
+    },
+    "aif crt": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2027"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`",
+      "all_keys": [
+        "AIF_CRT_2027",
+        "AIF_CRT_2026"
+      ]
+    },
+    "aif crt 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2026"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2026) — `!stats AIF_CRT_2026`"
+    },
+    "aif cedar rapids titans": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2027"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`",
+      "all_keys": [
+        "AIF_CRT_2027",
+        "AIF_CRT_2026"
+      ]
+    },
+    "aif_cedar_rapids_titans": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2027"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`",
+      "all_keys": [
+        "AIF_CRT_2027",
+        "AIF_CRT_2026"
+      ]
+    },
+    "aif cedar rapids titans 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2026"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2026) — `!stats AIF_CRT_2026`"
+    },
+    "aif_cedar_rapids_titans_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2026"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2026) — `!stats AIF_CRT_2026`"
+    },
+    "cedar rapids titans aif 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2026"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2026) — `!stats AIF_CRT_2026`"
+    },
+    "cedar_rapids_titans_aif_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2026"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2026) — `!stats AIF_CRT_2026`"
+    },
+    "cedar rapids titans aif": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2027"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`",
+      "all_keys": [
+        "AIF_CRT_2027",
+        "AIF_CRT_2026"
+      ]
+    },
+    "cedar_rapids_titans_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2027"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`",
+      "all_keys": [
+        "AIF_CRT_2027",
+        "AIF_CRT_2026"
+      ]
+    },
+    "aif_pau": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2027"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`",
+      "all_keys": [
+        "AIF_PAU_2027",
+        "AIF_PAU_2026"
+      ]
+    },
+    "aif_pau_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2026"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2026) — `!stats AIF_PAU_2026`"
+    },
+    "pennsylvania union 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2026"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2026) — `!stats AIF_PAU_2026`"
+    },
+    "pennsylvania_union_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2026"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2026) — `!stats AIF_PAU_2026`"
+    },
+    "pau 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2026"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2026) — `!stats AIF_PAU_2026`"
+    },
+    "pau_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2026"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2026) — `!stats AIF_PAU_2026`"
+    },
+    "aif pau": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2027"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`",
+      "all_keys": [
+        "AIF_PAU_2027",
+        "AIF_PAU_2026"
+      ]
+    },
+    "aif pau 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2026"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2026) — `!stats AIF_PAU_2026`"
+    },
+    "aif pennsylvania union": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2027"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`",
+      "all_keys": [
+        "AIF_PAU_2027",
+        "AIF_PAU_2026"
+      ]
+    },
+    "aif_pennsylvania_union": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2027"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`",
+      "all_keys": [
+        "AIF_PAU_2027",
+        "AIF_PAU_2026"
+      ]
+    },
+    "aif pennsylvania union 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2026"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2026) — `!stats AIF_PAU_2026`"
+    },
+    "aif_pennsylvania_union_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2026"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2026) — `!stats AIF_PAU_2026`"
+    },
+    "pennsylvania union aif 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2026"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2026) — `!stats AIF_PAU_2026`"
+    },
+    "pennsylvania_union_aif_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2026"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2026) — `!stats AIF_PAU_2026`"
+    },
+    "pennsylvania union aif": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2027"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`",
+      "all_keys": [
+        "AIF_PAU_2027",
+        "AIF_PAU_2026"
+      ]
+    },
+    "pennsylvania_union_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2027"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`",
+      "all_keys": [
+        "AIF_PAU_2027",
+        "AIF_PAU_2026"
+      ]
+    },
+    "aif_cny": {
+      "count": 1,
+      "keys": [
+        "AIF_CNY_2026"
+      ],
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`"
+    },
+    "aif_cny_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CNY_2026"
+      ],
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`"
+    },
+    "central new york blue devils 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CNY_2026"
+      ],
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`"
+    },
+    "central_new_york_blue_devils_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CNY_2026"
+      ],
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`"
+    },
+    "cny 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CNY_2026"
+      ],
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`"
+    },
+    "cny_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CNY_2026"
+      ],
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`"
+    },
+    "aif cny": {
+      "count": 1,
+      "keys": [
+        "AIF_CNY_2026"
+      ],
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`"
+    },
+    "aif cny 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CNY_2026"
+      ],
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`"
+    },
+    "aif central new york blue devils": {
+      "count": 1,
+      "keys": [
+        "AIF_CNY_2026"
+      ],
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`"
+    },
+    "aif_central_new_york_blue_devils": {
+      "count": 1,
+      "keys": [
+        "AIF_CNY_2026"
+      ],
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`"
+    },
+    "aif central new york blue devils 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CNY_2026"
+      ],
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`"
+    },
+    "aif_central_new_york_blue_devils_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CNY_2026"
+      ],
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`"
+    },
+    "central new york blue devils aif 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CNY_2026"
+      ],
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`"
+    },
+    "central_new_york_blue_devils_aif_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_CNY_2026"
+      ],
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`"
+    },
+    "central new york blue devils aif": {
+      "count": 1,
+      "keys": [
+        "AIF_CNY_2026"
+      ],
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`"
+    },
+    "central_new_york_blue_devils_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_CNY_2026"
+      ],
+      "choices": "Central New York Blue Devils (AIF, 2026) — `!stats AIF_CNY_2026`"
+    },
+    "aif_wyc": {
+      "count": 1,
+      "keys": [
+        "AIF_WYC_2026"
+      ],
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`"
+    },
+    "aif_wyc_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WYC_2026"
+      ],
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`"
+    },
+    "wyoming cavalry 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WYC_2026"
+      ],
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`"
+    },
+    "wyoming_cavalry_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WYC_2026"
+      ],
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`"
+    },
+    "wyc 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WYC_2026"
+      ],
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`"
+    },
+    "wyc_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WYC_2026"
+      ],
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`"
+    },
+    "aif wyc": {
+      "count": 1,
+      "keys": [
+        "AIF_WYC_2026"
+      ],
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`"
+    },
+    "aif wyc 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WYC_2026"
+      ],
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`"
+    },
+    "aif wyoming cavalry": {
+      "count": 1,
+      "keys": [
+        "AIF_WYC_2026"
+      ],
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`"
+    },
+    "aif_wyoming_cavalry": {
+      "count": 1,
+      "keys": [
+        "AIF_WYC_2026"
+      ],
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`"
+    },
+    "aif wyoming cavalry 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WYC_2026"
+      ],
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`"
+    },
+    "aif_wyoming_cavalry_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WYC_2026"
+      ],
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`"
+    },
+    "wyoming cavalry aif 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WYC_2026"
+      ],
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`"
+    },
+    "wyoming_cavalry_aif_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_WYC_2026"
+      ],
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`"
+    },
+    "wyoming cavalry aif": {
+      "count": 1,
+      "keys": [
+        "AIF_WYC_2026"
+      ],
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`"
+    },
+    "wyoming_cavalry_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_WYC_2026"
+      ],
+      "choices": "Wyoming Cavalry (AIF, 2026) — `!stats AIF_WYC_2026`"
+    },
+    "north michigan muskies": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "north_michigan_muskies": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "nmm": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "aif_nmm": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "aif_nmm_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "north michigan muskies 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "north_michigan_muskies_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "nmm 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "nmm_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "aif nmm": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "aif nmm 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "aif north michigan muskies": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "aif_north_michigan_muskies": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "aif north michigan muskies 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "aif_north_michigan_muskies_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "north michigan muskies aif 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "north_michigan_muskies_aif_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "north michigan muskies aif": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "north_michigan_muskies_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_NMM_2026"
+      ],
+      "choices": "North Michigan Muskies (AIF, 2026) — `!stats AIF_NMM_2026`"
+    },
+    "aif_ode": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2027"
+      ],
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`",
+      "all_keys": [
+        "AIF_ODE_2027",
+        "AIF_ODE_2026"
+      ]
+    },
+    "aif_ode_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2026"
+      ],
+      "choices": "Odessa Drillers (AIF, 2026) — `!stats AIF_ODE_2026`"
+    },
+    "ode 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2026"
+      ],
+      "choices": "Odessa Drillers (AIF, 2026) — `!stats AIF_ODE_2026`"
+    },
+    "ode_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2026"
+      ],
+      "choices": "Odessa Drillers (AIF, 2026) — `!stats AIF_ODE_2026`"
+    },
+    "aif ode": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2027"
+      ],
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`",
+      "all_keys": [
+        "AIF_ODE_2027",
+        "AIF_ODE_2026"
+      ]
+    },
+    "aif ode 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2026"
+      ],
+      "choices": "Odessa Drillers (AIF, 2026) — `!stats AIF_ODE_2026`"
+    },
+    "aif odessa drillers": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2027"
+      ],
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`",
+      "all_keys": [
+        "AIF_ODE_2027",
+        "AIF_ODE_2026"
+      ]
+    },
+    "aif_odessa_drillers": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2027"
+      ],
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`",
+      "all_keys": [
+        "AIF_ODE_2027",
+        "AIF_ODE_2026"
+      ]
+    },
+    "aif odessa drillers 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2026"
+      ],
+      "choices": "Odessa Drillers (AIF, 2026) — `!stats AIF_ODE_2026`"
+    },
+    "aif_odessa_drillers_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2026"
+      ],
+      "choices": "Odessa Drillers (AIF, 2026) — `!stats AIF_ODE_2026`"
+    },
+    "odessa drillers aif 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2026"
+      ],
+      "choices": "Odessa Drillers (AIF, 2026) — `!stats AIF_ODE_2026`"
+    },
+    "odessa_drillers_aif_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2026"
+      ],
+      "choices": "Odessa Drillers (AIF, 2026) — `!stats AIF_ODE_2026`"
+    },
+    "odessa drillers aif": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2027"
+      ],
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`",
+      "all_keys": [
+        "AIF_ODE_2027",
+        "AIF_ODE_2026"
+      ]
+    },
+    "odessa_drillers_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2027"
+      ],
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`",
+      "all_keys": [
+        "AIF_ODE_2027",
+        "AIF_ODE_2026"
+      ]
+    },
+    "midland frac-attack": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "midland_frac-attack": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "mfa": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "aif_mfa": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "aif_mfa_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "midland frac-attack 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "midland_frac-attack_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "mfa 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "mfa_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "aif mfa": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "aif mfa 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "aif midland frac-attack": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "aif_midland_frac-attack": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "aif midland frac-attack 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "aif_midland_frac-attack_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "midland frac-attack aif 2026": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "midland_frac-attack_aif_2026": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "midland frac-attack aif": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "midland_frac-attack_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_MFA_2026"
+      ],
+      "choices": "Midland Frac-Attack (AIF, 2026) — `!stats AIF_MFA_2026`"
+    },
+    "aif_crt_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2027"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`"
+    },
+    "cedar rapids titans 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2027"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`"
+    },
+    "cedar_rapids_titans_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2027"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`"
+    },
+    "crt 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2027"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`"
+    },
+    "crt_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2027"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`"
+    },
+    "aif crt 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2027"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`"
+    },
+    "aif cedar rapids titans 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2027"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`"
+    },
+    "aif_cedar_rapids_titans_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2027"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`"
+    },
+    "cedar rapids titans aif 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2027"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`"
+    },
+    "cedar_rapids_titans_aif_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_CRT_2027"
+      ],
+      "choices": "Cedar Rapids Titans (AIF, 2027) — `!stats AIF_CRT_2027`"
+    },
+    "aif_wmi_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2027"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`"
+    },
+    "west michigan ironmen 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2027"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`"
+    },
+    "west_michigan_ironmen_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2027"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`"
+    },
+    "wmi 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2027"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`"
+    },
+    "wmi_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2027"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`"
+    },
+    "aif wmi 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2027"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`"
+    },
+    "aif west michigan ironmen 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2027"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`"
+    },
+    "aif_west_michigan_ironmen_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2027"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`"
+    },
+    "west michigan ironmen aif 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2027"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`"
+    },
+    "west_michigan_ironmen_aif_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WMI_2027"
+      ],
+      "choices": "West Michigan Ironmen (AIF, 2027) — `!stats AIF_WMI_2027`"
+    },
+    "aif_pau_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2027"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`"
+    },
+    "pennsylvania union 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2027"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`"
+    },
+    "pennsylvania_union_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2027"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`"
+    },
+    "pau 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2027"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`"
+    },
+    "pau_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2027"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`"
+    },
+    "aif pau 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2027"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`"
+    },
+    "aif pennsylvania union 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2027"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`"
+    },
+    "aif_pennsylvania_union_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2027"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`"
+    },
+    "pennsylvania union aif 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2027"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`"
+    },
+    "pennsylvania_union_aif_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PAU_2027"
+      ],
+      "choices": "Pennsylvania Union (AIF, 2027) — `!stats AIF_PAU_2027`"
+    },
+    "aif_ode_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2027"
+      ],
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`"
+    },
+    "odessa drillers 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2027"
+      ],
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`"
+    },
+    "odessa_drillers_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2027"
+      ],
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`"
+    },
+    "ode 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2027"
+      ],
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`"
+    },
+    "ode_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2027"
+      ],
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`"
+    },
+    "aif ode 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2027"
+      ],
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`"
+    },
+    "aif odessa drillers 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2027"
+      ],
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`"
+    },
+    "aif_odessa_drillers_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2027"
+      ],
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`"
+    },
+    "odessa drillers aif 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2027"
+      ],
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`"
+    },
+    "odessa_drillers_aif_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_ODE_2027"
+      ],
+      "choices": "Odessa Drillers (AIF, 2027) — `!stats AIF_ODE_2027`"
+    },
+    "delaware legacy": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "delaware_legacy": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "aif_del": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "aif_del_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "delaware legacy 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "delaware_legacy_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "del 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "del_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "aif del": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "aif del 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "aif delaware legacy": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "aif_delaware_legacy": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "aif delaware legacy 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "aif_delaware_legacy_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "delaware legacy aif 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "delaware_legacy_aif_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "delaware legacy aif": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "delaware_legacy_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_DEL_2027"
+      ],
+      "choices": "Delaware Legacy (AIF, 2027) — `!stats AIF_DEL_2027`"
+    },
+    "southwest michigan woodsmen": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "southwest_michigan_woodsmen": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "sww": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "aif_sww": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "aif_sww_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "southwest michigan woodsmen 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "southwest_michigan_woodsmen_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "sww 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "sww_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "aif sww": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "aif sww 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "aif southwest michigan woodsmen": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "aif_southwest_michigan_woodsmen": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "aif southwest michigan woodsmen 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "aif_southwest_michigan_woodsmen_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "southwest michigan woodsmen aif 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "southwest_michigan_woodsmen_aif_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "southwest michigan woodsmen aif": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "southwest_michigan_woodsmen_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_SWW_2027"
+      ],
+      "choices": "Southwest Michigan Woodsmen (AIF, 2027) — `!stats AIF_SWW_2027`"
+    },
+    "michigan grizzlies": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "michigan_grizzlies": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "mgr": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "aif_mgr": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "aif_mgr_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "michigan grizzlies 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "michigan_grizzlies_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "mgr 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "mgr_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "aif mgr": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "aif mgr 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "aif michigan grizzlies": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "aif_michigan_grizzlies": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "aif michigan grizzlies 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "aif_michigan_grizzlies_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "michigan grizzlies aif 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "michigan_grizzlies_aif_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "michigan grizzlies aif": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "michigan_grizzlies_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_MGR_2027"
+      ],
+      "choices": "Michigan Grizzlies (AIF, 2027) — `!stats AIF_MGR_2027`"
+    },
+    "michigan raptors": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "michigan_raptors": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "mra": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "aif_mra": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "aif_mra_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "michigan raptors 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "michigan_raptors_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "mra 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "mra_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "aif mra": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "aif mra 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "aif michigan raptors": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "aif_michigan_raptors": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "aif michigan raptors 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "aif_michigan_raptors_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "michigan raptors aif 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "michigan_raptors_aif_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "michigan raptors aif": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "michigan_raptors_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_MRA_2027"
+      ],
+      "choices": "Michigan Raptors (AIF, 2027) — `!stats AIF_MRA_2027`"
+    },
+    "wisconsin aviators": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "wisconsin_aviators": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "wav": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "aif_wav": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "aif_wav_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "wisconsin aviators 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "wisconsin_aviators_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "wav 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "wav_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "aif wav": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "aif wav 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "aif wisconsin aviators": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "aif_wisconsin_aviators": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "aif wisconsin aviators 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "aif_wisconsin_aviators_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "wisconsin aviators aif 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "wisconsin_aviators_aif_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "wisconsin aviators aif": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "wisconsin_aviators_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_WAV_2027"
+      ],
+      "choices": "Wisconsin Aviators (AIF, 2027) — `!stats AIF_WAV_2027`"
+    },
+    "michigan avengerz": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "michigan_avengerz": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "mav": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "aif_mav": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "aif_mav_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "michigan avengerz 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "michigan_avengerz_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "mav 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "mav_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "aif mav": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "aif mav 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "aif michigan avengerz": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "aif_michigan_avengerz": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "aif michigan avengerz 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "aif_michigan_avengerz_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "michigan avengerz aif 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "michigan_avengerz_aif_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "michigan avengerz aif": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "michigan_avengerz_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_MAV_2027"
+      ],
+      "choices": "Michigan Avengerz (AIF, 2027) — `!stats AIF_MAV_2027`"
+    },
+    "knx": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "aif_knx": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "aif_knx_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "knoxville bandits 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "knoxville_bandits_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "knx 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "knx_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "aif knx": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "aif knx 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "aif knoxville bandits": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "aif_knoxville_bandits": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "aif knoxville bandits 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "aif_knoxville_bandits_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "knoxville bandits aif 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "knoxville_bandits_aif_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "knoxville bandits aif": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "knoxville_bandits_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_KNX_2027"
+      ],
+      "choices": "Knoxville Bandits (AIF, 2027) — `!stats AIF_KNX_2027`"
+    },
+    "aif_pit": {
+      "count": 1,
+      "keys": [
+        "AIF_PIT_2027"
+      ],
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`"
+    },
+    "aif_pit_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PIT_2027"
+      ],
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`"
+    },
+    "pittsburgh outlaws 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PIT_2027"
+      ],
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`"
+    },
+    "pittsburgh_outlaws_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PIT_2027"
+      ],
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`"
+    },
+    "pit 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PIT_2027"
+      ],
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`"
+    },
+    "pit_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PIT_2027"
+      ],
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`"
+    },
+    "aif pit": {
+      "count": 1,
+      "keys": [
+        "AIF_PIT_2027"
+      ],
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`"
+    },
+    "aif pit 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PIT_2027"
+      ],
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`"
+    },
+    "aif pittsburgh outlaws": {
+      "count": 1,
+      "keys": [
+        "AIF_PIT_2027"
+      ],
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`"
+    },
+    "aif_pittsburgh_outlaws": {
+      "count": 1,
+      "keys": [
+        "AIF_PIT_2027"
+      ],
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`"
+    },
+    "aif pittsburgh outlaws 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PIT_2027"
+      ],
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`"
+    },
+    "aif_pittsburgh_outlaws_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PIT_2027"
+      ],
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`"
+    },
+    "pittsburgh outlaws aif 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PIT_2027"
+      ],
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`"
+    },
+    "pittsburgh_outlaws_aif_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_PIT_2027"
+      ],
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`"
+    },
+    "pittsburgh outlaws aif": {
+      "count": 1,
+      "keys": [
+        "AIF_PIT_2027"
+      ],
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`"
+    },
+    "pittsburgh_outlaws_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_PIT_2027"
+      ],
+      "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`"
+    },
+    "indy bison": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "indy_bison": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "aif_ind": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "aif_ind_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "indy bison 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "indy_bison_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "ind 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "ind_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "aif ind": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "aif ind 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "aif indy bison": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "aif_indy_bison": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "aif indy bison 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "aif_indy_bison_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "indy bison aif 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "indy_bison_aif_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "indy bison aif": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "indy_bison_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_IND_2027"
+      ],
+      "choices": "Indy Bison (AIF, 2027) — `!stats AIF_IND_2027`"
+    },
+    "upstate timberwolves": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "upstate_timberwolves": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "upt": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "aif_upt": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "aif_upt_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "upstate timberwolves 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "upstate_timberwolves_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "upt 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "upt_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "aif upt": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "aif upt 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "aif upstate timberwolves": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "aif_upstate_timberwolves": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "aif upstate timberwolves 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "aif_upstate_timberwolves_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "upstate timberwolves aif 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "upstate_timberwolves_aif_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "upstate timberwolves aif": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "upstate_timberwolves_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_UPT_2027"
+      ],
+      "choices": "Upstate Timberwolves (AIF, 2027) — `!stats AIF_UPT_2027`"
+    },
+    "dickinson dragons": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "dickinson_dragons": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "dic": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "aif_dic": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "aif_dic_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "dickinson dragons 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "dickinson_dragons_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "dic 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "dic_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "aif dic": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "aif dic 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "aif dickinson dragons": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "aif_dickinson_dragons": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "aif dickinson dragons 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "aif_dickinson_dragons_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "dickinson dragons aif 2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "dickinson_dragons_aif_2027": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "dickinson dragons aif": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
+    },
+    "dickinson_dragons_aif": {
+      "count": 1,
+      "keys": [
+        "AIF_DIC_2027"
+      ],
+      "choices": "Dickinson Dragons (AIF, 2027) — `!stats AIF_DIC_2027`"
     }
   },
   "teams": {
@@ -415996,6 +420215,356 @@
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/lvs.png",
       "file": "teams/historical/nal_2019.json",
       "position": 7
+    },
+    "AIF_COL_2024": {
+      "id": "AIF_COL",
+      "name": "Columbus Lions",
+      "code": "COL",
+      "season": 2024,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/Columbus_Lions_2022%281%29.png",
+      "file": "teams/historical/aif_2024.json",
+      "position": 0
+    },
+    "AIF_CCT_2024": {
+      "id": "AIF_CCT",
+      "name": "Corpus Christi Tritons",
+      "code": "CCT",
+      "season": 2024,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/cct.png",
+      "file": "teams/historical/aif_2024.json",
+      "position": 1
+    },
+    "AIF_HST_2024": {
+      "id": "AIF_HST",
+      "name": "Harrisburg Stampede",
+      "code": "HST",
+      "season": 2024,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/hst.png",
+      "file": "teams/historical/aif_2024.json",
+      "position": 2
+    },
+    "AIF_AMV_2024": {
+      "id": "AIF_AMV",
+      "name": "Amarillo Venom",
+      "code": "AMV",
+      "season": 2024,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/amv.png",
+      "file": "teams/historical/aif_2024.json",
+      "position": 3
+    },
+    "AIF_CRK_2024": {
+      "id": "AIF_CRK",
+      "name": "Cedar Rapids River Kings",
+      "code": "CRK",
+      "season": 2024,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aif/crk.png",
+      "file": "teams/historical/aif_2024.json",
+      "position": 4
+    },
+    "AIF_MSR_2024": {
+      "id": "AIF_MSR",
+      "name": "Mississippi Raiders",
+      "code": "MSR",
+      "season": 2024,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/msr_2021.png",
+      "file": "teams/historical/aif_2024.json",
+      "position": 5
+    },
+    "AIF_BEA_2024": {
+      "id": "AIF_BEA",
+      "name": "Beaumont Renegades",
+      "code": "BEA",
+      "season": 2024,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/bea.png",
+      "file": "teams/historical/aif_2024.json",
+      "position": 6
+    },
+    "AIF_WVM_2024": {
+      "id": "AIF_WVM",
+      "name": "West Virginia Miners",
+      "code": "WVM",
+      "season": 2024,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/wheeling_miners.png",
+      "file": "teams/historical/aif_2024.json",
+      "position": 7
+    },
+    "AIF_AFR_2024": {
+      "id": "AIF_AFR",
+      "name": "Albany Flint Rivergators",
+      "code": "AFR",
+      "season": 2024,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aif/afr.png",
+      "file": "teams/historical/aif_2024.json",
+      "position": 8
+    },
+    "AIF_WMI_2025": {
+      "id": "AIF_WMI",
+      "name": "West Michigan Ironmen",
+      "code": "WMI",
+      "season": 2025,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/wmi_2021.png",
+      "file": "teams/historical/aif_2025.json",
+      "position": 0
+    },
+    "AIF_CRK_2025": {
+      "id": "AIF_CRK",
+      "name": "Cedar Rapids River Kings",
+      "code": "CRK",
+      "season": 2025,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aif/crk.png",
+      "file": "teams/historical/aif_2025.json",
+      "position": 1
+    },
+    "AIF_CCH_2025": {
+      "id": "AIF_CCH",
+      "name": "Coralville Chaos",
+      "code": "CCH",
+      "season": 2025,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aif/cch.png",
+      "file": "teams/historical/aif_2025.json",
+      "position": 2
+    },
+    "AIF_WMI_2026": {
+      "id": "AIF_WMI",
+      "name": "West Michigan Ironmen",
+      "code": "WMI",
+      "season": 2026,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/wmi_2021.png",
+      "file": "teams/historical/aif_2026.json",
+      "position": 0
+    },
+    "AIF_CRT_2026": {
+      "id": "AIF_CRT",
+      "name": "Cedar Rapids Titans",
+      "code": "CRT",
+      "season": 2026,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/crt.png",
+      "file": "teams/historical/aif_2026.json",
+      "position": 1
+    },
+    "AIF_PAU_2026": {
+      "id": "AIF_PAU",
+      "name": "Pennsylvania Union",
+      "code": "PAU",
+      "season": 2026,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/pau_2021.png",
+      "file": "teams/historical/aif_2026.json",
+      "position": 2
+    },
+    "AIF_CNY_2026": {
+      "id": "AIF_CNY",
+      "name": "Central New York Blue Devils",
+      "code": "CNY",
+      "season": 2026,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ind/1000226094.png",
+      "file": "teams/historical/aif_2026.json",
+      "position": 3
+    },
+    "AIF_WYC_2026": {
+      "id": "AIF_WYC",
+      "name": "Wyoming Cavalry",
+      "code": "WYC",
+      "season": 2026,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aif/wyc.png",
+      "file": "teams/historical/aif_2026.json",
+      "position": 4
+    },
+    "AIF_NMM_2026": {
+      "id": "AIF_NMM",
+      "name": "North Michigan Muskies",
+      "code": "NMM",
+      "season": 2026,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aif/nmm.png",
+      "file": "teams/historical/aif_2026.json",
+      "position": 5
+    },
+    "AIF_ODE_2026": {
+      "id": "AIF_ODE",
+      "name": "Odessa Drillers",
+      "code": "ODE",
+      "season": 2026,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ind/1000226087.png",
+      "file": "teams/historical/aif_2026.json",
+      "position": 6
+    },
+    "AIF_MFA_2026": {
+      "id": "AIF_MFA",
+      "name": "Midland Frac-Attack",
+      "code": "MFA",
+      "season": 2026,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aif/mfa.png",
+      "file": "teams/historical/aif_2026.json",
+      "position": 7
+    },
+    "AIF_CRT_2027": {
+      "id": "AIF_CRT",
+      "name": "Cedar Rapids Titans",
+      "code": "CRT",
+      "season": 2027,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/crt.png",
+      "file": "teams/historical/aif_2027.json",
+      "position": 0
+    },
+    "AIF_WMI_2027": {
+      "id": "AIF_WMI",
+      "name": "West Michigan Ironmen",
+      "code": "WMI",
+      "season": 2027,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/wmi_2021.png",
+      "file": "teams/historical/aif_2027.json",
+      "position": 1
+    },
+    "AIF_PAU_2027": {
+      "id": "AIF_PAU",
+      "name": "Pennsylvania Union",
+      "code": "PAU",
+      "season": 2027,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/pau_2021.png",
+      "file": "teams/historical/aif_2027.json",
+      "position": 2
+    },
+    "AIF_ODE_2027": {
+      "id": "AIF_ODE",
+      "name": "Odessa Drillers",
+      "code": "ODE",
+      "season": 2027,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ind/1000226087.png",
+      "file": "teams/historical/aif_2027.json",
+      "position": 3
+    },
+    "AIF_DEL_2027": {
+      "id": "AIF_DEL",
+      "name": "Delaware Legacy",
+      "code": "DEL",
+      "season": 2027,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aif/del.png",
+      "file": "teams/historical/aif_2027.json",
+      "position": 4
+    },
+    "AIF_SWW_2027": {
+      "id": "AIF_SWW",
+      "name": "Southwest Michigan Woodsmen",
+      "code": "SWW",
+      "season": 2027,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aif/sww.png",
+      "file": "teams/historical/aif_2027.json",
+      "position": 5
+    },
+    "AIF_MGR_2027": {
+      "id": "AIF_MGR",
+      "name": "Michigan Grizzlies",
+      "code": "MGR",
+      "season": 2027,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aif/mgr.png",
+      "file": "teams/historical/aif_2027.json",
+      "position": 6
+    },
+    "AIF_MRA_2027": {
+      "id": "AIF_MRA",
+      "name": "Michigan Raptors",
+      "code": "MRA",
+      "season": 2027,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aif/mra.png",
+      "file": "teams/historical/aif_2027.json",
+      "position": 7
+    },
+    "AIF_WAV_2027": {
+      "id": "AIF_WAV",
+      "name": "Wisconsin Aviators",
+      "code": "WAV",
+      "season": 2027,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aif/wav.png",
+      "file": "teams/historical/aif_2027.json",
+      "position": 8
+    },
+    "AIF_MAV_2027": {
+      "id": "AIF_MAV",
+      "name": "Michigan Avengerz",
+      "code": "MAV",
+      "season": 2027,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aif/mav.png",
+      "file": "teams/historical/aif_2027.json",
+      "position": 9
+    },
+    "AIF_KNX_2027": {
+      "id": "AIF_KNX",
+      "name": "Knoxville Bandits",
+      "code": "KNX",
+      "season": 2027,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ind/1000226104.png",
+      "file": "teams/historical/aif_2027.json",
+      "position": 10
+    },
+    "AIF_PIT_2027": {
+      "id": "AIF_PIT",
+      "name": "Pittsburgh Outlaws",
+      "code": "PIT",
+      "season": 2027,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ind/1000226116.png",
+      "file": "teams/historical/aif_2027.json",
+      "position": 11
+    },
+    "AIF_IND_2027": {
+      "id": "AIF_IND",
+      "name": "Indy Bison",
+      "code": "IND",
+      "season": 2027,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aif/ind.png",
+      "file": "teams/historical/aif_2027.json",
+      "position": 12
+    },
+    "AIF_UPT_2027": {
+      "id": "AIF_UPT",
+      "name": "Upstate Timberwolves",
+      "code": "UPT",
+      "season": 2027,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aif/upt.png",
+      "file": "teams/historical/aif_2027.json",
+      "position": 13
+    },
+    "AIF_DIC_2027": {
+      "id": "AIF_DIC",
+      "name": "Dickinson Dragons",
+      "code": "DIC",
+      "season": 2027,
+      "league": "AIF",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aif/dic.png",
+      "file": "teams/historical/aif_2027.json",
+      "position": 14
     }
   }
 }
