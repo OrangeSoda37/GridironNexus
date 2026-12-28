@@ -1,0 +1,193 @@
+name: AF1 2025-2026 Historical Expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-af1-historical
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install completed AF1 seasons using registered logos
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          from collections import defaultdict
+          from copy import deepcopy
+          import json, re, math
+          def read(p): return json.loads(Path(p).read_text(encoding='utf-8'))
+          def save(p,d): Path(p).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          GAMES = {'2025': [{'date': '2025-03-08', 'away': 'NAS', 'home': 'SKS', 'away_score': 26, 'home_score': 40, 'phase': 'regular'}, {'date': '2025-03-15', 'away': 'BIL', 'home': 'ORE', 'away_score': 78, 'home_score': 36, 'phase': 'regular'}, {'date': '2025-03-16', 'away': 'SAL', 'home': 'CCT', 'away_score': 12, 'home_score': 40, 'phase': 'regular'}, {'date': '2025-03-16', 'away': 'SKS', 'home': 'WAS', 'away_score': 63, 'home_score': 33, 'phase': 'regular'}, {'date': '2025-03-21', 'away': 'SKS', 'home': 'ALB', 'away_score': 20, 'home_score': 78, 'phase': 'regular'}, {'date': '2025-03-22', 'away': 'ORE', 'home': 'WAS', 'away_score': 28, 'home_score': 35, 'phase': 'regular'}, {'date': '2025-03-28', 'away': 'SAL', 'home': 'CCT', 'away_score': 37, 'home_score': 51, 'phase': 'regular'}, {'date': '2025-03-29', 'away': 'ALB', 'home': 'NAS', 'away_score': 42, 'home_score': 34, 'phase': 'regular'}, {'date': '2025-03-30', 'away': 'ORE', 'home': 'SKS', 'away_score': 41, 'home_score': 40, 'phase': 'regular'}, {'date': '2025-04-03', 'away': 'BIL', 'home': 'WAS', 'away_score': 61, 'home_score': 23, 'phase': 'regular'}, {'date': '2025-04-04', 'away': 'ORE', 'home': 'NAS', 'away_score': 32, 'home_score': 40, 'phase': 'regular'}, {'date': '2025-04-06', 'away': 'ALB', 'home': 'SAL', 'away_score': 57, 'home_score': 27, 'phase': 'regular'}, {'date': '2025-04-12', 'away': 'SKS', 'home': 'SAL', 'away_score': 22, 'home_score': 20, 'phase': 'regular'}, {'date': '2025-04-13', 'away': 'CCT', 'home': 'WAS', 'away_score': 61, 'home_score': 21, 'phase': 'regular'}, {'date': '2025-04-13', 'away': 'BIL', 'home': 'ALB', 'away_score': 24, 'home_score': 62, 'phase': 'regular'}, {'date': '2025-04-17', 'away': 'NAS', 'home': 'WAS', 'away_score': 68, 'home_score': 20, 'phase': 'regular'}, {'date': '2025-04-19', 'away': 'ORE', 'home': 'SAL', 'away_score': 32, 'home_score': 47, 'phase': 'regular'}, {'date': '2025-04-19', 'away': 'SKS', 'home': 'CCT', 'away_score': 47, 'home_score': 40, 'phase': 'regular'}, {'date': '2025-04-20', 'away': 'ALB', 'home': 'BIL', 'away_score': 39, 'home_score': 7, 'phase': 'regular'}, {'date': '2025-04-25', 'away': 'SAL', 'home': 'BIL', 'away_score': 43, 'home_score': 37, 'phase': 'regular'}, {'date': '2025-04-25', 'away': 'ALB', 'home': 'CCT', 'away_score': 100, 'home_score': 12, 'phase': 'regular'}, {'date': '2025-04-25', 'away': 'WAS', 'home': 'ORE', 'away_score': 41, 'home_score': 30, 'phase': 'regular'}, {'date': '2025-04-26', 'away': 'NAS', 'home': 'SKS', 'away_score': 41, 'home_score': 37, 'phase': 'regular'}, {'date': '2025-05-03', 'away': 'BIL', 'home': 'SKS', 'away_score': 31, 'home_score': 49, 'phase': 'regular'}, {'date': '2025-05-04', 'away': 'SAL', 'home': 'ALB', 'away_score': 58, 'home_score': 64, 'phase': 'regular'}, {'date': '2025-05-04', 'away': 'ORE', 'home': 'WAS', 'away_score': 37, 'home_score': 9, 'phase': 'regular'}, {'date': '2025-05-10', 'away': 'NAS', 'home': 'ALB', 'away_score': 55, 'home_score': 71, 'phase': 'regular'}, {'date': '2025-05-10', 'away': 'WAS', 'home': 'BIL', 'away_score': 10, 'home_score': 69, 'phase': 'regular'}, {'date': '2025-05-12', 'away': 'CCT', 'home': 'ORE', 'away_score': 20, 'home_score': 52, 'phase': 'regular'}, {'date': '2025-05-17', 'away': 'SKS', 'home': 'BIL', 'away_score': 65, 'home_score': 56, 'phase': 'regular'}, {'date': '2025-05-18', 'away': 'WAS', 'home': 'ORE', 'away_score': 20, 'home_score': 52, 'phase': 'regular'}, {'date': '2025-05-24', 'away': 'ORE', 'home': 'NAS', 'away_score': 36, 'home_score': 50, 'phase': 'regular'}, {'date': '2025-05-24', 'away': 'BIL', 'home': 'SAL', 'away_score': 41, 'home_score': 60, 'phase': 'regular'}, {'date': '2025-05-24', 'away': 'CCT', 'home': 'ALB', 'away_score': 27, 'home_score': 64, 'phase': 'regular'}, {'date': '2025-05-25', 'away': 'WAS', 'home': 'SKS', 'away_score': 7, 'home_score': 63, 'phase': 'regular'}, {'date': '2025-05-31', 'away': 'WAS', 'home': 'SAL', 'away_score': 4, 'home_score': 71, 'phase': 'regular'}, {'date': '2025-06-01', 'away': 'ORE', 'home': 'BIL', 'away_score': 7, 'home_score': 58, 'phase': 'regular'}, {'date': '2025-06-01', 'away': 'NAS', 'home': 'CCT', 'away_score': 44, 'home_score': 39, 'phase': 'regular'}, {'date': '2025-06-07', 'away': 'SAL', 'home': 'SKS', 'away_score': 65, 'home_score': 63, 'phase': 'regular'}, {'date': '2025-06-08', 'away': 'CCT', 'home': 'ORE', 'away_score': 24, 'home_score': 40, 'phase': 'regular'}, {'date': '2025-06-09', 'away': 'NAS', 'home': 'BIL', 'away_score': 34, 'home_score': 51, 'phase': 'regular'}, {'date': '2025-06-14', 'away': 'CCT', 'home': 'NAS', 'away_score': 18, 'home_score': 80, 'phase': 'regular'}, {'date': '2025-06-14', 'away': 'WAS', 'home': 'ALB', 'away_score': 12, 'home_score': 98, 'phase': 'regular'}, {'date': '2025-06-14', 'away': 'BIL', 'home': 'ORE', 'away_score': 40, 'home_score': 38, 'phase': 'regular'}, {'date': '2025-06-15', 'away': 'SKS', 'home': 'SAL', 'away_score': 52, 'home_score': 53, 'phase': 'regular'}, {'date': '2025-06-21', 'away': 'SAL', 'home': 'ALB', 'away_score': 44, 'home_score': 75, 'phase': 'playoffs'}, {'date': '2025-06-22', 'away': 'SKS', 'home': 'NAS', 'away_score': 43, 'home_score': 48, 'phase': 'playoffs'}, {'date': '2025-06-28', 'away': 'NAS', 'home': 'ALB', 'away_score': 57, 'home_score': 60, 'phase': 'playoffs'}], '2026': [{'date': '2026-04-11', 'away': 'MIN', 'home': 'ALB', 'away_score': 23, 'home_score': 50, 'phase': 'regular'}, {'date': '2026-04-12', 'away': 'MIA', 'home': 'KEN', 'away_score': 26, 'home_score': 34, 'phase': 'regular'}, {'date': '2026-04-12', 'away': 'ORE', 'home': 'WAS', 'away_score': 33, 'home_score': 16, 'phase': 'regular'}, {'date': '2026-04-12', 'away': 'BEA', 'home': 'OCB', 'away_score': 32, 'home_score': 41, 'phase': 'regular'}, {'date': '2026-04-17', 'away': 'MIA', 'home': 'NAS', 'away_score': 40, 'home_score': 78, 'phase': 'regular'}, {'date': '2026-04-18', 'away': 'ALB', 'home': 'BEA', 'away_score': 55, 'home_score': 27, 'phase': 'regular'}, {'date': '2026-04-19', 'away': 'OCB', 'home': 'KEN', 'away_score': 42, 'home_score': 80, 'phase': 'regular'}, {'date': '2026-04-25', 'away': 'WAS', 'home': 'NAS', 'away_score': 3, 'home_score': 45, 'phase': 'regular'}, {'date': '2026-04-25', 'away': 'MIN', 'home': 'MIA', 'away_score': 45, 'home_score': 25, 'phase': 'regular'}, {'date': '2026-04-25', 'away': 'ALB', 'home': 'ORE', 'away_score': 48, 'home_score': 24, 'phase': 'regular'}, {'date': '2026-04-26', 'away': 'OCB', 'home': 'BEA', 'away_score': 55, 'home_score': 64, 'phase': 'regular'}, {'date': '2026-05-02', 'away': 'ORE', 'home': 'MIA', 'away_score': 36, 'home_score': 46, 'phase': 'regular'}, {'date': '2026-05-02', 'away': 'ALB', 'home': 'WAS', 'away_score': 42, 'home_score': 34, 'phase': 'regular'}, {'date': '2026-05-03', 'away': 'NAS', 'home': 'KEN', 'away_score': 36, 'home_score': 37, 'phase': 'regular'}, {'date': '2026-05-03', 'away': 'MIN', 'home': 'OCB', 'away_score': 40, 'home_score': 36, 'phase': 'regular'}, {'date': '2026-05-09', 'away': 'WAS', 'home': 'BEA', 'away_score': 33, 'home_score': 32, 'phase': 'regular'}, {'date': '2026-05-09', 'away': 'ORE', 'home': 'NAS', 'away_score': 21, 'home_score': 64, 'phase': 'regular'}, {'date': '2026-05-09', 'away': 'MIN', 'home': 'MIA', 'away_score': 31, 'home_score': 28, 'phase': 'regular'}, {'date': '2026-05-09', 'away': 'KEN', 'home': 'ALB', 'away_score': 37, 'home_score': 55, 'phase': 'regular'}, {'date': '2026-05-16', 'away': 'OCB', 'home': 'NAS', 'away_score': 49, 'home_score': 63, 'phase': 'regular'}, {'date': '2026-05-16', 'away': 'ALB', 'home': 'MIA', 'away_score': 60, 'home_score': 57, 'phase': 'regular'}, {'date': '2026-05-16', 'away': 'WAS', 'home': 'ORE', 'away_score': 79, 'home_score': 19, 'phase': 'regular'}, {'date': '2026-05-17', 'away': 'BEA', 'home': 'KEN', 'away_score': 36, 'home_score': 55, 'phase': 'regular'}, {'date': '2026-05-22', 'away': 'NAS', 'home': 'MIN', 'away_score': 58, 'home_score': 28, 'phase': 'regular'}, {'date': '2026-05-23', 'away': 'BEA', 'home': 'WAS', 'away_score': 42, 'home_score': 35, 'phase': 'regular'}, {'date': '2026-05-23', 'away': 'MIA', 'home': 'ORE', 'away_score': 54, 'home_score': 33, 'phase': 'regular'}, {'date': '2026-05-24', 'away': 'KEN', 'home': 'OCB', 'away_score': 63, 'home_score': 43, 'phase': 'regular'}, {'date': '2026-05-30', 'away': 'KEN', 'home': 'MIN', 'away_score': 32, 'home_score': 69, 'phase': 'regular'}, {'date': '2026-05-30', 'away': 'OCB', 'home': 'ALB', 'away_score': 33, 'home_score': 69, 'phase': 'regular'}, {'date': '2026-05-30', 'away': 'WAS', 'home': 'ORE', 'away_score': 26, 'home_score': 23, 'phase': 'regular'}, {'date': '2026-06-05', 'away': 'BEA', 'home': 'ALB', 'away_score': 12, 'home_score': 45, 'phase': 'regular'}, {'date': '2026-06-06', 'away': 'NAS', 'home': 'MIA', 'away_score': 68, 'home_score': 51, 'phase': 'regular'}, {'date': '2026-06-07', 'away': 'KEN', 'home': 'ORE', 'away_score': 40, 'home_score': 17, 'phase': 'regular'}, {'date': '2026-06-07', 'away': 'MIN', 'home': 'OCB', 'away_score': 40, 'home_score': 37, 'phase': 'regular'}, {'date': '2026-06-12', 'away': 'MIA', 'home': 'ALB', 'away_score': 57, 'home_score': 39, 'phase': 'regular'}, {'date': '2026-06-13', 'away': 'MIN', 'home': 'NAS', 'away_score': 32, 'home_score': 48, 'phase': 'regular'}, {'date': '2026-06-13', 'away': 'ORE', 'home': 'KEN', 'away_score': None, 'home_score': None, 'phase': 'regular', 'status': 'forfeit', 'winner': 'KEN'}, {'date': '2026-06-14', 'away': 'WAS', 'home': 'OCB', 'away_score': 43, 'home_score': 30, 'phase': 'regular'}, {'date': '2026-06-20', 'away': 'OCB', 'home': 'BEA', 'away_score': 26, 'home_score': 30, 'phase': 'regular'}, {'date': '2026-06-20', 'away': 'ALB', 'home': 'NAS', 'away_score': 69, 'home_score': 78, 'phase': 'regular'}, {'date': '2026-06-20', 'away': 'KEN', 'home': 'WAS', 'away_score': 42, 'home_score': 47, 'phase': 'regular'}, {'date': '2026-06-22', 'away': 'MIA', 'home': 'MIN', 'away_score': 41, 'home_score': 34, 'phase': 'regular'}, {'date': '2026-06-27', 'away': 'BEA', 'home': 'NAS', 'away_score': 20, 'home_score': 72, 'phase': 'regular'}, {'date': '2026-06-27', 'away': 'MIA', 'home': 'WAS', 'away_score': 64, 'home_score': 36, 'phase': 'regular'}, {'date': '2026-07-03', 'away': 'NAS', 'home': 'WAS', 'away_score': 68, 'home_score': 30, 'phase': 'regular'}, {'date': '2026-07-05', 'away': 'ALB', 'home': 'BEA', 'away_score': 66, 'home_score': 48, 'phase': 'regular'}, {'date': '2026-07-05', 'away': 'KEN', 'home': 'MIN', 'away_score': 8, 'home_score': 60, 'phase': 'regular'}, {'date': '2026-07-10', 'away': 'MIA', 'home': 'OCS', 'away_score': 86, 'home_score': 74, 'phase': 'regular'}, {'date': '2026-07-11', 'away': 'NAS', 'home': 'ALB', 'away_score': 57, 'home_score': 54, 'phase': 'regular'}, {'date': '2026-07-11', 'away': 'WAS', 'home': 'MIN', 'away_score': 42, 'home_score': 56, 'phase': 'regular'}, {'date': '2026-07-11', 'away': 'KEN', 'home': 'BEA', 'away_score': 20, 'home_score': 50, 'phase': 'regular'}, {'date': '2026-07-18', 'away': 'BEA', 'home': 'MIN', 'away_score': 40, 'home_score': 42, 'phase': 'regular'}, {'date': '2026-07-18', 'away': 'OCS', 'home': 'MIA', 'away_score': 27, 'home_score': 41, 'phase': 'regular'}, {'date': '2026-07-25', 'away': 'KEN', 'home': 'MIA', 'away_score': 36, 'home_score': 70, 'phase': 'playoffs'}, {'date': '2026-07-26', 'away': 'WAS', 'home': 'MIN', 'away_score': 32, 'home_score': 48, 'phase': 'playoffs'}, {'date': '2026-08-01', 'away': 'MIN', 'home': 'ALB', 'away_score': 56, 'home_score': 69, 'phase': 'playoffs'}, {'date': '2026-08-02', 'away': 'MIA', 'home': 'NAS', 'away_score': 76, 'home_score': 92, 'phase': 'playoffs'}, {'date': '2026-08-08', 'away': 'ALB', 'home': 'NAS', 'away_score': 53, 'home_score': 59, 'phase': 'playoffs'}]}
+          # The 48-3 result is corroborated by two independent archives and season PF totals.
+          for g in GAMES['2026']:
+              if g['date']=='2026-04-25' and g['home']=='NAS': g['home_score']=48
+          p='teams/north_america/af1.json'
+          cat=read(p); index=read('catalogs/team_index.json'); browse=read('catalogs/browse.json'); cb=read('catalogs/country_browse.json')
+          assert cat['league']=='AF1' and cat['schema']==1
+          assert any(r['id']=='ARENA' for r in read('catalogs/rulesets.json')['rulesets'])
+          original=deepcopy(cat['teams'])
+          teams=cat['teams']; by_code={t['code']:t for t in teams}; by_key={(t['code'],t['season']):t for t in teams}
+          assert len(by_key)==len(teams)
+          assert all(t['default_ruleset']=='ARENA' for t in teams)
+          expected={'2025':{'ALB','NAS','SKS','SAL','BIL','ORE','CCT','WAS'},'2026':{'ALB','NAS','MIN','KEN','MIA','WAS','BEA','OCB','OCS','ORE'}}
+          champ={'2025':'ALB','2026':'NAS'}; runner={'2025':'NAS','2026':'ALB'}
+          sources={
+           '2025':['https://sites.google.com/view/indoor-football-database/2025/af1','https://www.statscrew.com/indoorfootball/standings/l-AF1/y-2025'],
+           '2026':['https://sites.google.com/view/indoor-football-database/2026/af1','https://www.statscrew.com/indoorfootball/standings/l-AF1/y-2026','https://www.oursportscentral.com/services/schedule/arena-football-one/l-278','https://indoorfootballindex.com/league?league=arena-football-one','https://www.oursportscentral.com/services/releases/introducing-the-oceanside-stealth/n-6387724','https://www.oursportscentral.com/services/releases/arena-football-one-af1-implements-strategic-schedule-update-to-ensure-strong-finish-to-2026-season/n-6379148']
+          }
+          for y,codes in expected.items():
+              assert codes <= set(by_code), f'Missing registered identities: {codes-set(by_code)}'
+              for c in codes:
+                  logo=by_code[c]['logo']
+                  assert logo.startswith('https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/')
+                  local=Path(logo.split('/main/',1)[1]); assert local.is_file() and local.read_bytes().startswith(b'\x89PNG\r\n\x1a\n'),f'Missing or invalid existing PNG {local}'
+          def calc(games, c):
+              r=dict(wins=0,losses=0,ties=0,points_for=0,points_against=0,scored_games=0,forfeits=0)
+              for g in games:
+                  if c not in (g['home'],g['away']):continue
+                  s='home' if g['home']==c else 'away'; o='away' if s=='home' else 'home'
+                  a,b=g[s+'_score'],g[o+'_score']
+                  if a is None:
+                      r['forfeits']+=1;r['wins' if g['winner']==c else 'losses']+=1;continue
+                  r['wins' if a>b else 'losses' if a<b else 'ties']+=1
+                  r['points_for']+=a;r['points_against']+=b;r['scored_games']+=1
+              return r
+          def total(a,b):return {k:a[k]+b[k] for k in a}
+          def bound(x):return max(10,min(200,round(x)))
+          def ratings(r, postseason):
+              n=r['scored_games']; confidence=n/(n+2); games=r['wins']+r['losses']+r['ties']
+              wp=(r['wins']+.5*r['ties'])/games
+              # Broad AF1 calibration, not measured passing, rushing or special-teams statistics.
+              attack=confidence*(r['points_for']/n-45)
+              defense=confidence*(45-r['points_against']/n)
+              balance=16*(wp-.5)*confidence+postseason
+              off=94+0.65*attack+balance
+              de=94+0.55*defense+balance
+              mid=(off+de)/2
+              vals=[off+2,off-2,de+2,de-2,mid-1,mid+1]
+              return dict(zip(('passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline'),map(bound,vals)))
+          def key(t):return f"{t['id']}_{t['season']}"
+          def add_alias(alias,k):
+              for a in {alias.strip().lower(),alias.strip().lower().replace(' ','_')}:
+                  e=index['lookup'].setdefault(a,{'count':0,'keys':[],'choices':''})
+                  pool=set(e['keys']+e.get('all_keys',[]));pool.add(k)
+                  e['all_keys']=sorted(pool)
+          def recordstr(r):return f"{r['wins']}-{r['losses']}"+(f"-{r['ties']}" if r['ties'] else '')
+          cat.setdefault('historical_seasons',{})
+          for ys, codes in expected.items():
+              y=int(ys); reg=[g for g in GAMES[ys] if g['phase']=='regular']; post=[g for g in GAMES[ys] if g['phase']=='playoffs']
+              assert len(reg)==(45 if y==2025 else 53) and len(post)==(3 if y==2025 else 5)
+              records={c:calc(reg,c) for c in codes}
+              playoff={c:calc(post,c) for c in codes}
+              franchise=total(records['OCB'],records['OCS']) if y==2026 else None
+              expected_wl={'ALB':(10,0),'NAS':(6,4),'SKS':(7,5),'SAL':(6,5),'BIL':(6,6),'ORE':(5,8),'CCT':(3,7),'WAS':(2,10)} if y==2025 else {'NAS':(11,1),'ALB':(9,3),'MIN':(8,4),'KEN':(7,5),'MIA':(7,6),'WAS':(5,7),'BEA':(4,8),'ORE':(1,8),'OCB':(1,9),'OCS':(0,2)}
+              assert all((r['wins'],r['losses'])==expected_wl[c] for c,r in records.items())
+              standings=list(['ALB','NAS','SKS','SAL','BIL','ORE','CCT','WAS'] if y==2025 else ['NAS','ALB','MIN','KEN','MIA','WAS','BEA','OCB','ORE'])
+              for c in standings+(['OCS'] if y==2026 else []):
+                  template=by_code[c]; old=by_key.get((c,y)); t=old if old is not None else deepcopy(template)
+                  if old is None:
+                      t['season']=y;t['aliases']=[];teams.append(t);by_key[(c,y)]=t
+                  t['aliases']=list(dict.fromkeys(t['aliases']+[t['name'],c,t['id'],key(t),f"{t['name']} {y}",f"AF1 {t['name']}",f"AF1 {c}",f"AF1 {t['name']} {y}",f"AF1 {c} {y}",f"{c} {y}"]))
+                  if old is None: assert not any('2027' in a for a in t['aliases'])
+                  r=records[c]; rp=playoff[c]; rank=standings.index('OCB' if c=='OCS' else c)+1
+                  basis=franchise if c in ('OCB','OCS') else r
+                  stage='champion' if c==champ[ys] else 'runner-up' if c==runner[ys] else 'semifinal' if rp['wins']+rp['losses'] and (y==2025 or c=='MIN' or c=='MIA') else 'quarterfinal' if rp['wins']+rp['losses'] else 'none'
+                  note=f"{y} regular season {recordstr(r)}; postseason: {stage}."
+                  if c in ('OCB','OCS'): note+=f" Same Oceanside franchise; combined regular season {recordstr(franchise)}. Identity split follows schedule archive; ratings shared."
+                  if y==2026 and c=='ORE': note+=' Expelled midseason; Kentucky forfeit counted in W/L, not scoring sample.'
+                  if y==2026 and c=='KEN': note+=' Official awarded forfeit counted in W/L; rating excludes its nominal point.'
+                  stats=ratings(basis,4 if stage=='champion' else 2 if stage=='runner-up' else 0)
+                  t.update(status='historical',af1_category='former',af1_played=True,roster_status='former',rating_status='estimated',rating_version='AF1_HIST_V1',rating_basis='Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.',season_note=note,stats=stats,overall=round(sum(stats.values())/6),category_rank=rank,regular_season_record=r,playoff_record=rp,postseason_finish=stage,champion=c==champ[ys],runner_up=c==runner[ys])
+                  if c in ('OCB','OCS'):t['franchise_regular_season_record']=franchise;t['historical_franchise_id']='AF1_OCEANSIDE_2026'
+                  k=key(t); pos=teams.index(t)
+                  e=dict(code=c,file=p,id=t['id'],league='AF1',name=t['name'],position=pos,season=y)
+                  if k in index['teams']: assert all(index['teams'][k].get(a)==v for a,v in e.items()),k
+                  else:index['teams'][k]=e
+                  for a in t['aliases']:add_alias(a,k)
+              sr=[]
+              for c in standings:
+                  rec=deepcopy(franchise if c=='OCB' else records[c])
+                  if y==2026 and c=='KEN': rec['published_points_for']=449
+                  sr.append(dict(team_key=key(by_key[(c,y)]),**rec,**({'combined_identity_keys':[key(by_key[('OCB',y)]),key(by_key[('OCS',y)])]} if c=='OCB' else {})))
+              cat['historical_seasons'][ys]=dict(sources=sources[ys],standings=sr,regular_season_games=reg,playoff_games=post,champion=key(by_key[(champ[ys],y)]),runner_up=key(by_key[(runner[ys],y)]),notes=('Published standings and scores reconcile.' if y==2025 else 'Oceanside Bombers and Stealth are one franchise; archive labels July 10 and July 18 as Stealth. Oregon expelled; Kentucky forfeit has no played score (published PF includes nominal 1). April 25 Nashville 48–3 corroborated by Indoor Football Index and published points totals.'))
+              assert sum(t['champion'] for t in teams if t.get('rating_version')=='AF1_HIST_V1' and t['season']==y)==1
+          for pos,t in enumerate(original):
+              if not (t['season'] in (2025,2026) and t['af1_played']):assert teams[pos]==t, key(t)
+              assert key(teams[pos])==key(t)
+          assert len(teams)==len({key(t) for t in teams})==34
+          for i,t in enumerate(teams):
+              k=key(t);e=index['teams'][k];assert (e['position'],e['file'],e['season'])==(i,p,t['season'])
+          cat['rating_method']=cat['rating_method'].split(' Historical 2025')[0]+' Historical 2025 and 2026 entries use AF1_HIST_V1; other estimates preserved.'
+          cat['sources']=list(dict.fromkeys(cat['sources']+sum(sources.values(),[])))
+          def page(k,title,body,aliases=()):
+              assert len(body.encode('utf-16-le'))//2<4000
+              browse['pages'][k]=dict(title=title,body=body)
+              for a in aliases:
+                  for s in (a.lower(),a.lower().replace(' ','_')):
+                      assert browse['aliases'].get(s,k)==k
+                      browse['aliases'][s]=k
+          def line(t,rec=False):
+              return f"`{key(t)}` — {t['name']} ({t['overall']} OVR"+(f", {recordstr(t['regular_season_record'])}" if rec else '')+")"+(' 🏆' if t.get('champion') else '')
+          def ordered(tt):return sorted(tt,key=lambda t:(-t['overall'],t['name'],t['season']))
+          hist=[t for t in teams if t.get('rating_version')=='AF1_HIST_V1']
+          page('AF1','Arena Football One','**34 playable season entries — 2025–2027**\n\n`!leagues AF1 2025` — 8 played teams\n`!leagues AF1 2026` — 9 franchises, 10 identities\n`!leagues AF1 2027` — 9 current/provisional\n`!leagues AF1 historical` — 18 played season entries\n`!leagues AF1 never played` — 7 hypothetical entries\n`!leagues AF1 all` — Full list')
+          page('AF1_ALL','AF1 — All 34 season entries','\n'.join(line(t) for t in ordered(teams)))
+          page('AF1_HISTORICAL','AF1 — Historical played seasons','\n'.join(line(t,True) for t in sorted(hist,key=lambda t:(t['season'],t['category_rank'],t['code']))))
+          for y in (2025,2026):
+              tt=sorted([t for t in hist if t['season']==y],key=lambda t:(t['category_rank'],t['code']))
+              body='\n'.join(line(t,True) for t in tt)
+              if y==2026:body+='\n\nOceanside identities represent one franchise (1–11 combined); Oregon expelled midseason.'
+              page(f'AF1_{y}',f'AF1 — {y} historical season',body,[f'AF1 {y}',f'Arena Football One {y}',f'Arena Football 1 {y}'])
+          cb['pages']['USA']['body']=cb['pages']['USA']['body'].replace('24 playable identities','34 playable season entries')
+          save(p,cat);save('catalogs/team_index.json',index);save('catalogs/browse.json',browse);save('catalogs/country_browse.json',cb)
+          print('Installed 18 actually played historical team-season identities; preserved 16 projected/unplayed rows; 106 game results; reused existing logos.')
+          PY
+          python3 scripts/normalize_team_search.py
+          python3 scripts/build_team_search_shards.py
+          python3 - <<'PY'
+          from pathlib import Path
+          import json, hashlib
+          def read(p):return json.loads(Path(p).read_text(encoding='utf-8'))
+          p='teams/north_america/af1.json'
+          d=read(p);i=read('catalogs/team_index.json');b=read('catalogs/browse.json');m=read('catalogs/team_search_v1/manifest.json')
+          assert m['source_sha256']==hashlib.sha256(Path('catalogs/team_index.json').read_bytes()).hexdigest()
+          for y,n,c,ru,score in [(2025,8,'ALB','NAS',(60,57)),(2026,10,'NAS','ALB',(59,53))]:
+              teams=[t for t in d['teams'] if t.get('rating_version')=='AF1_HIST_V1' and t['season']==y]
+              assert len(teams)==n
+              hist=d['historical_seasons'][str(y)]
+              assert hist['champion']==f'AF1_{c}_{y}' and hist['runner_up']==f'AF1_{ru}_{y}'
+              f=hist['playoff_games'][-1];assert (f['home'],f['away'],f['home_score'],f['away_score'])==(c,ru,*score)
+              assert b['aliases'][f'af1 {y}']==f'AF1_{y}'
+              for t in teams:
+                  k=f"{t['id']}_{y}";e=i['teams'][k]
+                  assert d['teams'][e['position']]==t and e['file']==p and e['season']==y
+                  assert t['default_ruleset']=='ARENA' and len(t['stats'])==6 and all(10<=v<=200 for v in t['stats'].values())
+                  assert i['lookup'][k.lower()]['keys']==[k]
+                  for a in (k.lower(),f"{t['name'].lower()} {y}",f"af1 {t['code'].lower()} {y}",f"af1 {t['name'].lower()} {y}"):
+                      item=i['lookup'][a];assert k in item['keys']+item.get('all_keys',[])
+                      prefix=a[:2] if all(c in 'abcdefghijklmnopqrstuvwxyz0123456789' for c in a[:2]) else 'other'
+                      shard=read(f'catalogs/team_search_v1/{prefix}.json')
+                      assert shard['teams'][k]==e and shard['lookup'][a]==item
+          for y in (2025,2026,2027):
+              k=f'AF1_ALB_{y}';assert i['lookup'][k.lower()]['keys']==[k]
+          assert len(d['teams'])==34
+          print('Verified season-specific IDs, name/year lookups, all 18 played records, championship scores and smart-search manifest.')
+          PY
+      - name: Commit validated expansion
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add teams/north_america/af1.json catalogs/team_index.json catalogs/browse.json catalogs/country_browse.json catalogs/team_search_v1
+          if ! git diff --cached --quiet; then
+            git commit -m "Add AF1 2025 and 2026 results and smart search"
+            git push origin HEAD:main
+          fi
