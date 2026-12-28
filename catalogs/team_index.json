@@ -142809,7 +142809,12 @@
         "X1_SCB_2026",
         "IFL_SCB_2010"
       ],
-      "choices": "Shinagawa CC Bullseyes (X1, 2026) — `!stats X1_SCB_2026`\nSioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`"
+      "choices": "Shinagawa CC Bullseyes (X1, 2026) — `!stats X1_SCB_2026`\nSioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`",
+      "all_keys": [
+        "X1_SCB_2026",
+        "IFL_SCB_2010",
+        "IFL_SCB_2009"
+      ]
     },
     "x1_scb": {
       "count": 1,
@@ -151121,7 +151126,13 @@
         "AFL_2024_BIL_2024",
         "IFL_BIL_2010"
       ],
-      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`\nBillings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`\nBillings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`"
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`\nBillings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`\nBillings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`",
+      "all_keys": [
+        "AF1_BIL_2025",
+        "AFL_2024_BIL_2024",
+        "IFL_BIL_2010",
+        "IFL_BIL_2009"
+      ]
     },
     "billings outlaws": {
       "count": 3,
@@ -151130,7 +151141,13 @@
         "AFL_2024_BIL_2024",
         "IFL_BIL_2010"
       ],
-      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`\nBillings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`\nBillings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`"
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`\nBillings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`\nBillings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`",
+      "all_keys": [
+        "AF1_BIL_2025",
+        "AFL_2024_BIL_2024",
+        "IFL_BIL_2010",
+        "IFL_BIL_2009"
+      ]
     },
     "billings outlaws 2025": {
       "count": 1,
@@ -151146,7 +151163,13 @@
         "AFL_2024_BIL_2024",
         "IFL_BIL_2010"
       ],
-      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`\nBillings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`\nBillings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`"
+      "choices": "Billings Outlaws (AF1, 2025) — `!stats AF1_BIL_2025`\nBillings Outlaws (AFL_2024, 2024) — `!stats AFL_2024_BIL_2024`\nBillings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`",
+      "all_keys": [
+        "AF1_BIL_2025",
+        "AFL_2024_BIL_2024",
+        "IFL_BIL_2010",
+        "IFL_BIL_2009"
+      ]
     },
     "billings_outlaws_2025": {
       "count": 1,
@@ -317296,18 +317319,20 @@
       "choices": "San Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`"
     },
     "sag": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFL_SAG_2027",
-        "AAL_SAG_2021"
+        "AAL_SAG_2021",
+        "IFL_SAG_2009"
       ],
-      "choices": "San Antonio Gunslingers (IFL, 2027) — `!stats IFL_SAG_2027`\nSan Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`",
+      "choices": "San Antonio Gunslingers (IFL, 2027) — `!stats IFL_SAG_2027`\nSan Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`\nSaginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`",
       "all_keys": [
         "IFL_SAG_2027",
         "IFL_SAG_2026",
         "IFL_SAG_2025",
         "IFL_SAG_2024",
-        "AAL_SAG_2021"
+        "AAL_SAG_2021",
+        "IFL_SAG_2009"
       ]
     },
     "st. louis bandits": {
@@ -323262,16 +323287,18 @@
       "choices": "San Antonio Gunslingers (IFL, 2027) — `!stats IFL_SAG_2027`"
     },
     "ifl_sag": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_SAG_2027"
+        "IFL_SAG_2027",
+        "IFL_SAG_2009"
       ],
-      "choices": "San Antonio Gunslingers (IFL, 2027) — `!stats IFL_SAG_2027`",
+      "choices": "San Antonio Gunslingers (IFL, 2027) — `!stats IFL_SAG_2027`\nSaginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`",
       "all_keys": [
         "IFL_SAG_2027",
         "IFL_SAG_2026",
         "IFL_SAG_2025",
-        "IFL_SAG_2024"
+        "IFL_SAG_2024",
+        "IFL_SAG_2009"
       ]
     },
     "ifl_sag_2027": {
@@ -323336,16 +323363,18 @@
       "choices": "San Antonio Gunslingers (IFL, 2027) — `!stats IFL_SAG_2027`"
     },
     "ifl sag": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_SAG_2027"
+        "IFL_SAG_2027",
+        "IFL_SAG_2009"
       ],
-      "choices": "San Antonio Gunslingers (IFL, 2027) — `!stats IFL_SAG_2027`",
+      "choices": "San Antonio Gunslingers (IFL, 2027) — `!stats IFL_SAG_2027`\nSaginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`",
       "all_keys": [
         "IFL_SAG_2027",
         "IFL_SAG_2026",
         "IFL_SAG_2025",
-        "IFL_SAG_2024"
+        "IFL_SAG_2024",
+        "IFL_SAG_2009"
       ]
     },
     "ifl sag 2027": {
@@ -327960,7 +327989,8 @@
         "IFL_SFS_2013",
         "IFL_SFS_2012",
         "IFL_SFS_2011",
-        "IFL_SFS_2010"
+        "IFL_SFS_2010",
+        "IFL_SFS_2009"
       ]
     },
     "sioux falls storm": {
@@ -327984,7 +328014,8 @@
         "IFL_SFS_2013",
         "IFL_SFS_2012",
         "IFL_SFS_2011",
-        "IFL_SFS_2010"
+        "IFL_SFS_2010",
+        "IFL_SFS_2009"
       ]
     },
     "sioux_falls_storm_2024": {
@@ -328036,7 +328067,8 @@
         "IFL_SFS_2013",
         "IFL_SFS_2012",
         "IFL_SFS_2011",
-        "IFL_SFS_2010"
+        "IFL_SFS_2010",
+        "IFL_SFS_2009"
       ]
     },
     "ifl_sfs_2024": {
@@ -328067,7 +328099,8 @@
         "IFL_SFS_2013",
         "IFL_SFS_2012",
         "IFL_SFS_2011",
-        "IFL_SFS_2010"
+        "IFL_SFS_2010",
+        "IFL_SFS_2009"
       ]
     },
     "sfs 2024": {
@@ -328105,7 +328138,8 @@
         "IFL_SFS_2013",
         "IFL_SFS_2012",
         "IFL_SFS_2011",
-        "IFL_SFS_2010"
+        "IFL_SFS_2010",
+        "IFL_SFS_2009"
       ]
     },
     "ifl sioux falls storm": {
@@ -328129,7 +328163,8 @@
         "IFL_SFS_2013",
         "IFL_SFS_2012",
         "IFL_SFS_2011",
-        "IFL_SFS_2010"
+        "IFL_SFS_2010",
+        "IFL_SFS_2009"
       ]
     },
     "ifl sioux falls storm 2024": {
@@ -328167,7 +328202,8 @@
         "IFL_SFS_2013",
         "IFL_SFS_2012",
         "IFL_SFS_2011",
-        "IFL_SFS_2010"
+        "IFL_SFS_2010",
+        "IFL_SFS_2009"
       ]
     },
     "ifl sfs 2024": {
@@ -328198,7 +328234,8 @@
         "IFL_SFS_2013",
         "IFL_SFS_2012",
         "IFL_SFS_2011",
-        "IFL_SFS_2010"
+        "IFL_SFS_2010",
+        "IFL_SFS_2009"
       ]
     },
     "sioux_falls_storm_ifl": {
@@ -328222,7 +328259,8 @@
         "IFL_SFS_2013",
         "IFL_SFS_2012",
         "IFL_SFS_2011",
-        "IFL_SFS_2010"
+        "IFL_SFS_2010",
+        "IFL_SFS_2009"
       ]
     },
     "tucson sugar skulls 2024": {
@@ -336873,7 +336911,8 @@
         "IFL_CIC_2013",
         "IFL_CIC_2012",
         "IFL_CIC_2011",
-        "IFL_CIC_2010"
+        "IFL_CIC_2010",
+        "IFL_CIC_2009"
       ]
     },
     "colorado_ice": {
@@ -336888,7 +336927,8 @@
         "IFL_CIC_2013",
         "IFL_CIC_2012",
         "IFL_CIC_2011",
-        "IFL_CIC_2010"
+        "IFL_CIC_2010",
+        "IFL_CIC_2009"
       ]
     },
     "colorado_ice_2015": {
@@ -336931,7 +336971,8 @@
         "IFL_CIC_2013",
         "IFL_CIC_2012",
         "IFL_CIC_2011",
-        "IFL_CIC_2010"
+        "IFL_CIC_2010",
+        "IFL_CIC_2009"
       ]
     },
     "ifl_cic_2015": {
@@ -336953,7 +336994,8 @@
         "IFL_CIC_2013",
         "IFL_CIC_2012",
         "IFL_CIC_2011",
-        "IFL_CIC_2010"
+        "IFL_CIC_2010",
+        "IFL_CIC_2009"
       ]
     },
     "cic 2015": {
@@ -336982,7 +337024,8 @@
         "IFL_CIC_2013",
         "IFL_CIC_2012",
         "IFL_CIC_2011",
-        "IFL_CIC_2010"
+        "IFL_CIC_2010",
+        "IFL_CIC_2009"
       ]
     },
     "ifl_colorado_ice": {
@@ -336997,7 +337040,8 @@
         "IFL_CIC_2013",
         "IFL_CIC_2012",
         "IFL_CIC_2011",
-        "IFL_CIC_2010"
+        "IFL_CIC_2010",
+        "IFL_CIC_2009"
       ]
     },
     "ifl_colorado_ice_2015": {
@@ -337026,7 +337070,8 @@
         "IFL_CIC_2013",
         "IFL_CIC_2012",
         "IFL_CIC_2011",
-        "IFL_CIC_2010"
+        "IFL_CIC_2010",
+        "IFL_CIC_2009"
       ]
     },
     "ifl cic 2015": {
@@ -337048,7 +337093,8 @@
         "IFL_CIC_2013",
         "IFL_CIC_2012",
         "IFL_CIC_2011",
-        "IFL_CIC_2010"
+        "IFL_CIC_2010",
+        "IFL_CIC_2009"
       ]
     },
     "colorado ice ifl": {
@@ -337063,7 +337109,8 @@
         "IFL_CIC_2013",
         "IFL_CIC_2012",
         "IFL_CIC_2011",
-        "IFL_CIC_2010"
+        "IFL_CIC_2010",
+        "IFL_CIC_2009"
       ]
     },
     "green_bay_blizzard_2015": {
@@ -339944,7 +339991,8 @@
       "all_keys": [
         "IFL_WIW_2012",
         "IFL_WIW_2011",
-        "IFL_WIW_2010"
+        "IFL_WIW_2010",
+        "IFL_WIW_2009"
       ]
     },
     "wichita_wild": {
@@ -339956,7 +340004,8 @@
       "all_keys": [
         "IFL_WIW_2012",
         "IFL_WIW_2011",
-        "IFL_WIW_2010"
+        "IFL_WIW_2010",
+        "IFL_WIW_2009"
       ]
     },
     "wichita wild 2012": {
@@ -339996,7 +340045,8 @@
       "all_keys": [
         "IFL_WIW_2012",
         "IFL_WIW_2011",
-        "IFL_WIW_2010"
+        "IFL_WIW_2010",
+        "IFL_WIW_2009"
       ]
     },
     "ifl_wiw_2012": {
@@ -340015,7 +340065,8 @@
       "all_keys": [
         "IFL_WIW_2012",
         "IFL_WIW_2011",
-        "IFL_WIW_2010"
+        "IFL_WIW_2010",
+        "IFL_WIW_2009"
       ]
     },
     "wiw_2012": {
@@ -340041,7 +340092,8 @@
       "all_keys": [
         "IFL_WIW_2012",
         "IFL_WIW_2011",
-        "IFL_WIW_2010"
+        "IFL_WIW_2010",
+        "IFL_WIW_2009"
       ]
     },
     "ifl_wichita_wild": {
@@ -340053,7 +340105,8 @@
       "all_keys": [
         "IFL_WIW_2012",
         "IFL_WIW_2011",
-        "IFL_WIW_2010"
+        "IFL_WIW_2010",
+        "IFL_WIW_2009"
       ]
     },
     "ifl_wichita_wild_2012": {
@@ -340079,7 +340132,8 @@
       "all_keys": [
         "IFL_WIW_2012",
         "IFL_WIW_2011",
-        "IFL_WIW_2010"
+        "IFL_WIW_2010",
+        "IFL_WIW_2009"
       ]
     },
     "ifl wiw 2012": {
@@ -340098,7 +340152,8 @@
       "all_keys": [
         "IFL_WIW_2012",
         "IFL_WIW_2011",
-        "IFL_WIW_2010"
+        "IFL_WIW_2010",
+        "IFL_WIW_2009"
       ]
     },
     "wichita wild ifl": {
@@ -340110,7 +340165,8 @@
       "all_keys": [
         "IFL_WIW_2012",
         "IFL_WIW_2011",
-        "IFL_WIW_2010"
+        "IFL_WIW_2010",
+        "IFL_WIW_2009"
       ]
     },
     "lehigh_valley_steelhawks": {
@@ -340361,7 +340417,8 @@
       "all_keys": [
         "IFL_OMB_2012",
         "IFL_OMB_2011",
-        "IFL_OMB_2010"
+        "IFL_OMB_2010",
+        "IFL_OMB_2009"
       ]
     },
     "omaha beef": {
@@ -340373,7 +340430,8 @@
       "all_keys": [
         "IFL_OMB_2012",
         "IFL_OMB_2011",
-        "IFL_OMB_2010"
+        "IFL_OMB_2010",
+        "IFL_OMB_2009"
       ]
     },
     "omaha beef 2012": {
@@ -340413,7 +340471,8 @@
       "all_keys": [
         "IFL_OMB_2012",
         "IFL_OMB_2011",
-        "IFL_OMB_2010"
+        "IFL_OMB_2010",
+        "IFL_OMB_2009"
       ]
     },
     "ifl_omb_2012": {
@@ -340432,7 +340491,8 @@
       "all_keys": [
         "IFL_OMB_2012",
         "IFL_OMB_2011",
-        "IFL_OMB_2010"
+        "IFL_OMB_2010",
+        "IFL_OMB_2009"
       ]
     },
     "omb_2012": {
@@ -340458,7 +340518,8 @@
       "all_keys": [
         "IFL_OMB_2012",
         "IFL_OMB_2011",
-        "IFL_OMB_2010"
+        "IFL_OMB_2010",
+        "IFL_OMB_2009"
       ]
     },
     "ifl_omaha_beef": {
@@ -340470,7 +340531,8 @@
       "all_keys": [
         "IFL_OMB_2012",
         "IFL_OMB_2011",
-        "IFL_OMB_2010"
+        "IFL_OMB_2010",
+        "IFL_OMB_2009"
       ]
     },
     "ifl omaha beef 2012": {
@@ -340496,7 +340558,8 @@
       "all_keys": [
         "IFL_OMB_2012",
         "IFL_OMB_2011",
-        "IFL_OMB_2010"
+        "IFL_OMB_2010",
+        "IFL_OMB_2009"
       ]
     },
     "ifl omb 2012": {
@@ -340515,7 +340578,8 @@
       "all_keys": [
         "IFL_OMB_2012",
         "IFL_OMB_2011",
-        "IFL_OMB_2010"
+        "IFL_OMB_2010",
+        "IFL_OMB_2009"
       ]
     },
     "omaha_beef_ifl": {
@@ -340527,7 +340591,8 @@
       "all_keys": [
         "IFL_OMB_2012",
         "IFL_OMB_2011",
-        "IFL_OMB_2010"
+        "IFL_OMB_2010",
+        "IFL_OMB_2009"
       ]
     },
     "nebraska_danger_2012": {
@@ -341716,7 +341781,8 @@
       "choices": "Fairbanks Grizzlies (IFL, 2011) — `!stats IFL_FGR_2011`",
       "all_keys": [
         "IFL_FGR_2011",
-        "IFL_FGR_2010"
+        "IFL_FGR_2010",
+        "IFL_FGR_2009"
       ]
     },
     "fairbanks_grizzlies": {
@@ -341727,7 +341793,8 @@
       "choices": "Fairbanks Grizzlies (IFL, 2011) — `!stats IFL_FGR_2011`",
       "all_keys": [
         "IFL_FGR_2011",
-        "IFL_FGR_2010"
+        "IFL_FGR_2010",
+        "IFL_FGR_2009"
       ]
     },
     "fairbanks grizzlies 2011": {
@@ -341766,7 +341833,8 @@
       "choices": "Fairbanks Grizzlies (IFL, 2011) — `!stats IFL_FGR_2011`",
       "all_keys": [
         "IFL_FGR_2011",
-        "IFL_FGR_2010"
+        "IFL_FGR_2010",
+        "IFL_FGR_2009"
       ]
     },
     "ifl_fgr_2011": {
@@ -341784,7 +341852,8 @@
       "choices": "Fairbanks Grizzlies (IFL, 2011) — `!stats IFL_FGR_2011`",
       "all_keys": [
         "IFL_FGR_2011",
-        "IFL_FGR_2010"
+        "IFL_FGR_2010",
+        "IFL_FGR_2009"
       ]
     },
     "fgr 2011": {
@@ -341809,7 +341878,8 @@
       "choices": "Fairbanks Grizzlies (IFL, 2011) — `!stats IFL_FGR_2011`",
       "all_keys": [
         "IFL_FGR_2011",
-        "IFL_FGR_2010"
+        "IFL_FGR_2010",
+        "IFL_FGR_2009"
       ]
     },
     "ifl_fairbanks_grizzlies": {
@@ -341820,7 +341890,8 @@
       "choices": "Fairbanks Grizzlies (IFL, 2011) — `!stats IFL_FGR_2011`",
       "all_keys": [
         "IFL_FGR_2011",
-        "IFL_FGR_2010"
+        "IFL_FGR_2010",
+        "IFL_FGR_2009"
       ]
     },
     "ifl fairbanks grizzlies 2011": {
@@ -341845,7 +341916,8 @@
       "choices": "Fairbanks Grizzlies (IFL, 2011) — `!stats IFL_FGR_2011`",
       "all_keys": [
         "IFL_FGR_2011",
-        "IFL_FGR_2010"
+        "IFL_FGR_2010",
+        "IFL_FGR_2009"
       ]
     },
     "ifl fgr 2011": {
@@ -341863,7 +341935,8 @@
       "choices": "Fairbanks Grizzlies (IFL, 2011) — `!stats IFL_FGR_2011`",
       "all_keys": [
         "IFL_FGR_2011",
-        "IFL_FGR_2010"
+        "IFL_FGR_2010",
+        "IFL_FGR_2009"
       ]
     },
     "fairbanks_grizzlies_ifl": {
@@ -341874,7 +341947,8 @@
       "choices": "Fairbanks Grizzlies (IFL, 2011) — `!stats IFL_FGR_2011`",
       "all_keys": [
         "IFL_FGR_2011",
-        "IFL_FGR_2010"
+        "IFL_FGR_2010",
+        "IFL_FGR_2009"
       ]
     },
     "wyoming_cavalry_2011": {
@@ -341955,7 +342029,8 @@
       "choices": "Bloomington Extreme (IFL, 2011) — `!stats IFL_BLX_2011`",
       "all_keys": [
         "IFL_BLX_2011",
-        "IFL_BLX_2010"
+        "IFL_BLX_2010",
+        "IFL_BLX_2009"
       ]
     },
     "bloomington_extreme": {
@@ -341966,7 +342041,8 @@
       "choices": "Bloomington Extreme (IFL, 2011) — `!stats IFL_BLX_2011`",
       "all_keys": [
         "IFL_BLX_2011",
-        "IFL_BLX_2010"
+        "IFL_BLX_2010",
+        "IFL_BLX_2009"
       ]
     },
     "bloomington_extreme_2011": {
@@ -342005,7 +342081,8 @@
       "choices": "Bloomington Extreme (IFL, 2011) — `!stats IFL_BLX_2011`",
       "all_keys": [
         "IFL_BLX_2011",
-        "IFL_BLX_2010"
+        "IFL_BLX_2010",
+        "IFL_BLX_2009"
       ]
     },
     "ifl_blx_2011": {
@@ -342023,7 +342100,8 @@
       "choices": "Bloomington Extreme (IFL, 2011) — `!stats IFL_BLX_2011`",
       "all_keys": [
         "IFL_BLX_2011",
-        "IFL_BLX_2010"
+        "IFL_BLX_2010",
+        "IFL_BLX_2009"
       ]
     },
     "blx_2011": {
@@ -342048,7 +342126,8 @@
       "choices": "Bloomington Extreme (IFL, 2011) — `!stats IFL_BLX_2011`",
       "all_keys": [
         "IFL_BLX_2011",
-        "IFL_BLX_2010"
+        "IFL_BLX_2010",
+        "IFL_BLX_2009"
       ]
     },
     "ifl_bloomington_extreme": {
@@ -342059,7 +342138,8 @@
       "choices": "Bloomington Extreme (IFL, 2011) — `!stats IFL_BLX_2011`",
       "all_keys": [
         "IFL_BLX_2011",
-        "IFL_BLX_2010"
+        "IFL_BLX_2010",
+        "IFL_BLX_2009"
       ]
     },
     "ifl bloomington extreme 2011": {
@@ -342084,7 +342164,8 @@
       "choices": "Bloomington Extreme (IFL, 2011) — `!stats IFL_BLX_2011`",
       "all_keys": [
         "IFL_BLX_2011",
-        "IFL_BLX_2010"
+        "IFL_BLX_2010",
+        "IFL_BLX_2009"
       ]
     },
     "ifl blx 2011": {
@@ -342102,7 +342183,8 @@
       "choices": "Bloomington Extreme (IFL, 2011) — `!stats IFL_BLX_2011`",
       "all_keys": [
         "IFL_BLX_2011",
-        "IFL_BLX_2010"
+        "IFL_BLX_2010",
+        "IFL_BLX_2009"
       ]
     },
     "bloomington_extreme_ifl": {
@@ -342113,7 +342195,8 @@
       "choices": "Bloomington Extreme (IFL, 2011) — `!stats IFL_BLX_2011`",
       "all_keys": [
         "IFL_BLX_2011",
-        "IFL_BLX_2010"
+        "IFL_BLX_2010",
+        "IFL_BLX_2009"
       ]
     },
     "omaha beef 2011": {
@@ -343924,7 +344007,11 @@
       "keys": [
         "IFL_BIL_2010"
       ],
-      "choices": "Billings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`"
+      "choices": "Billings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`",
+      "all_keys": [
+        "IFL_BIL_2010",
+        "IFL_BIL_2009"
+      ]
     },
     "ifl_bil_2010": {
       "count": 1,
@@ -343952,14 +344039,22 @@
       "keys": [
         "IFL_BIL_2010"
       ],
-      "choices": "Billings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`"
+      "choices": "Billings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`",
+      "all_keys": [
+        "IFL_BIL_2010",
+        "IFL_BIL_2009"
+      ]
     },
     "ifl billings outlaws": {
       "count": 1,
       "keys": [
         "IFL_BIL_2010"
       ],
-      "choices": "Billings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`"
+      "choices": "Billings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`",
+      "all_keys": [
+        "IFL_BIL_2010",
+        "IFL_BIL_2009"
+      ]
     },
     "ifl_billings_outlaws_2010": {
       "count": 1,
@@ -343980,7 +344075,11 @@
       "keys": [
         "IFL_BIL_2010"
       ],
-      "choices": "Billings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`"
+      "choices": "Billings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`",
+      "all_keys": [
+        "IFL_BIL_2010",
+        "IFL_BIL_2009"
+      ]
     },
     "ifl bil 2010": {
       "count": 1,
@@ -343994,14 +344093,22 @@
       "keys": [
         "IFL_BIL_2010"
       ],
-      "choices": "Billings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`"
+      "choices": "Billings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`",
+      "all_keys": [
+        "IFL_BIL_2010",
+        "IFL_BIL_2009"
+      ]
     },
     "billings outlaws ifl": {
       "count": 1,
       "keys": [
         "IFL_BIL_2010"
       ],
-      "choices": "Billings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`"
+      "choices": "Billings Outlaws (IFL, 2010) — `!stats IFL_BIL_2010`",
+      "all_keys": [
+        "IFL_BIL_2010",
+        "IFL_BIL_2009"
+      ]
     },
     "richmond_revolution_2010": {
       "count": 1,
@@ -344421,14 +344528,22 @@
       "keys": [
         "IFL_SAE_2010"
       ],
-      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`"
+      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`",
+      "all_keys": [
+        "IFL_SAE_2010",
+        "IFL_SAE_2009"
+      ]
     },
     "san angelo stampede express": {
       "count": 1,
       "keys": [
         "IFL_SAE_2010"
       ],
-      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`"
+      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`",
+      "all_keys": [
+        "IFL_SAE_2010",
+        "IFL_SAE_2009"
+      ]
     },
     "san_angelo_stampede_express_2010": {
       "count": 1,
@@ -344463,7 +344578,11 @@
       "keys": [
         "IFL_SAE_2010"
       ],
-      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`"
+      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`",
+      "all_keys": [
+        "IFL_SAE_2010",
+        "IFL_SAE_2009"
+      ]
     },
     "ifl_sae_2010": {
       "count": 1,
@@ -344477,7 +344596,11 @@
       "keys": [
         "IFL_SAE_2010"
       ],
-      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`"
+      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`",
+      "all_keys": [
+        "IFL_SAE_2010",
+        "IFL_SAE_2009"
+      ]
     },
     "sae 2010": {
       "count": 1,
@@ -344498,14 +344621,22 @@
       "keys": [
         "IFL_SAE_2010"
       ],
-      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`"
+      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`",
+      "all_keys": [
+        "IFL_SAE_2010",
+        "IFL_SAE_2009"
+      ]
     },
     "ifl_san_angelo_stampede_express": {
       "count": 1,
       "keys": [
         "IFL_SAE_2010"
       ],
-      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`"
+      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`",
+      "all_keys": [
+        "IFL_SAE_2010",
+        "IFL_SAE_2009"
+      ]
     },
     "ifl_san_angelo_stampede_express_2010": {
       "count": 1,
@@ -344526,7 +344657,11 @@
       "keys": [
         "IFL_SAE_2010"
       ],
-      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`"
+      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`",
+      "all_keys": [
+        "IFL_SAE_2010",
+        "IFL_SAE_2009"
+      ]
     },
     "ifl sae 2010": {
       "count": 1,
@@ -344540,14 +344675,22 @@
       "keys": [
         "IFL_SAE_2010"
       ],
-      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`"
+      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`",
+      "all_keys": [
+        "IFL_SAE_2010",
+        "IFL_SAE_2009"
+      ]
     },
     "san_angelo_stampede_express_ifl": {
       "count": 1,
       "keys": [
         "IFL_SAE_2010"
       ],
-      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`"
+      "choices": "San Angelo Stampede Express (IFL, 2010) — `!stats IFL_SAE_2010`",
+      "all_keys": [
+        "IFL_SAE_2010",
+        "IFL_SAE_2009"
+      ]
     },
     "omaha_beef_2010": {
       "count": 1,
@@ -344694,14 +344837,22 @@
       "keys": [
         "IFL_RCR_2010"
       ],
-      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`"
+      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`",
+      "all_keys": [
+        "IFL_RCR_2010",
+        "IFL_RCR_2009"
+      ]
     },
     "rochester raiders": {
       "count": 1,
       "keys": [
         "IFL_RCR_2010"
       ],
-      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`"
+      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`",
+      "all_keys": [
+        "IFL_RCR_2010",
+        "IFL_RCR_2009"
+      ]
     },
     "rochester raiders 2010": {
       "count": 1,
@@ -344736,7 +344887,11 @@
       "keys": [
         "IFL_RCR_2010"
       ],
-      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`"
+      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`",
+      "all_keys": [
+        "IFL_RCR_2010",
+        "IFL_RCR_2009"
+      ]
     },
     "ifl_rcr_2010": {
       "count": 1,
@@ -344750,7 +344905,11 @@
       "keys": [
         "IFL_RCR_2010"
       ],
-      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`"
+      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`",
+      "all_keys": [
+        "IFL_RCR_2010",
+        "IFL_RCR_2009"
+      ]
     },
     "rcr 2010": {
       "count": 1,
@@ -344771,14 +344930,22 @@
       "keys": [
         "IFL_RCR_2010"
       ],
-      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`"
+      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`",
+      "all_keys": [
+        "IFL_RCR_2010",
+        "IFL_RCR_2009"
+      ]
     },
     "ifl_rochester_raiders": {
       "count": 1,
       "keys": [
         "IFL_RCR_2010"
       ],
-      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`"
+      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`",
+      "all_keys": [
+        "IFL_RCR_2010",
+        "IFL_RCR_2009"
+      ]
     },
     "ifl_rochester_raiders_2010": {
       "count": 1,
@@ -344799,7 +344966,11 @@
       "keys": [
         "IFL_RCR_2010"
       ],
-      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`"
+      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`",
+      "all_keys": [
+        "IFL_RCR_2010",
+        "IFL_RCR_2009"
+      ]
     },
     "ifl rcr 2010": {
       "count": 1,
@@ -344813,14 +344984,22 @@
       "keys": [
         "IFL_RCR_2010"
       ],
-      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`"
+      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`",
+      "all_keys": [
+        "IFL_RCR_2010",
+        "IFL_RCR_2009"
+      ]
     },
     "rochester_raiders_ifl": {
       "count": 1,
       "keys": [
         "IFL_RCR_2010"
       ],
-      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`"
+      "choices": "Rochester Raiders (IFL, 2010) — `!stats IFL_RCR_2010`",
+      "all_keys": [
+        "IFL_RCR_2010",
+        "IFL_RCR_2009"
+      ]
     },
     "bloomington extreme 2010": {
       "count": 1,
@@ -345191,14 +345370,22 @@
       "keys": [
         "IFL_CCH_2010"
       ],
-      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`"
+      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`",
+      "all_keys": [
+        "IFL_CCH_2010",
+        "IFL_CCH_2009"
+      ]
     },
     "corpus_christi_hammerheads": {
       "count": 1,
       "keys": [
         "IFL_CCH_2010"
       ],
-      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`"
+      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`",
+      "all_keys": [
+        "IFL_CCH_2010",
+        "IFL_CCH_2009"
+      ]
     },
     "corpus christi hammerheads 2010": {
       "count": 1,
@@ -345233,7 +345420,11 @@
       "keys": [
         "IFL_CCH_2010"
       ],
-      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`"
+      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`",
+      "all_keys": [
+        "IFL_CCH_2010",
+        "IFL_CCH_2009"
+      ]
     },
     "ifl_cch_2010": {
       "count": 1,
@@ -345247,7 +345438,11 @@
       "keys": [
         "IFL_CCH_2010"
       ],
-      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`"
+      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`",
+      "all_keys": [
+        "IFL_CCH_2010",
+        "IFL_CCH_2009"
+      ]
     },
     "cch_2010": {
       "count": 1,
@@ -345268,14 +345463,22 @@
       "keys": [
         "IFL_CCH_2010"
       ],
-      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`"
+      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`",
+      "all_keys": [
+        "IFL_CCH_2010",
+        "IFL_CCH_2009"
+      ]
     },
     "ifl corpus christi hammerheads": {
       "count": 1,
       "keys": [
         "IFL_CCH_2010"
       ],
-      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`"
+      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`",
+      "all_keys": [
+        "IFL_CCH_2010",
+        "IFL_CCH_2009"
+      ]
     },
     "ifl corpus christi hammerheads 2010": {
       "count": 1,
@@ -345296,7 +345499,11 @@
       "keys": [
         "IFL_CCH_2010"
       ],
-      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`"
+      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`",
+      "all_keys": [
+        "IFL_CCH_2010",
+        "IFL_CCH_2009"
+      ]
     },
     "ifl cch 2010": {
       "count": 1,
@@ -345310,14 +345517,22 @@
       "keys": [
         "IFL_CCH_2010"
       ],
-      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`"
+      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`",
+      "all_keys": [
+        "IFL_CCH_2010",
+        "IFL_CCH_2009"
+      ]
     },
     "corpus christi hammerheads ifl": {
       "count": 1,
       "keys": [
         "IFL_CCH_2010"
       ],
-      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`"
+      "choices": "Corpus Christi Hammerheads (IFL, 2010) — `!stats IFL_CCH_2010`",
+      "all_keys": [
+        "IFL_CCH_2010",
+        "IFL_CCH_2009"
+      ]
     },
     "west michigan thunderhawks": {
       "count": 1,
@@ -345541,14 +345756,22 @@
       "keys": [
         "IFL_SCB_2010"
       ],
-      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`"
+      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`",
+      "all_keys": [
+        "IFL_SCB_2010",
+        "IFL_SCB_2009"
+      ]
     },
     "sioux city bandits": {
       "count": 1,
       "keys": [
         "IFL_SCB_2010"
       ],
-      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`"
+      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`",
+      "all_keys": [
+        "IFL_SCB_2010",
+        "IFL_SCB_2009"
+      ]
     },
     "sioux city bandits 2010": {
       "count": 1,
@@ -345583,7 +345806,11 @@
       "keys": [
         "IFL_SCB_2010"
       ],
-      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`"
+      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`",
+      "all_keys": [
+        "IFL_SCB_2010",
+        "IFL_SCB_2009"
+      ]
     },
     "ifl_scb_2010": {
       "count": 1,
@@ -345611,14 +345838,22 @@
       "keys": [
         "IFL_SCB_2010"
       ],
-      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`"
+      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`",
+      "all_keys": [
+        "IFL_SCB_2010",
+        "IFL_SCB_2009"
+      ]
     },
     "ifl sioux city bandits": {
       "count": 1,
       "keys": [
         "IFL_SCB_2010"
       ],
-      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`"
+      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`",
+      "all_keys": [
+        "IFL_SCB_2010",
+        "IFL_SCB_2009"
+      ]
     },
     "ifl sioux city bandits 2010": {
       "count": 1,
@@ -345639,7 +345874,11 @@
       "keys": [
         "IFL_SCB_2010"
       ],
-      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`"
+      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`",
+      "all_keys": [
+        "IFL_SCB_2010",
+        "IFL_SCB_2009"
+      ]
     },
     "ifl scb 2010": {
       "count": 1,
@@ -345653,28 +345892,44 @@
       "keys": [
         "IFL_SCB_2010"
       ],
-      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`"
+      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`",
+      "all_keys": [
+        "IFL_SCB_2010",
+        "IFL_SCB_2009"
+      ]
     },
     "sioux city bandits ifl": {
       "count": 1,
       "keys": [
         "IFL_SCB_2010"
       ],
-      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`"
+      "choices": "Sioux City Bandits (IFL, 2010) — `!stats IFL_SCB_2010`",
+      "all_keys": [
+        "IFL_SCB_2010",
+        "IFL_SCB_2009"
+      ]
     },
     "alaska wild": {
       "count": 1,
       "keys": [
         "IFL_ALW_2010"
       ],
-      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`"
+      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`",
+      "all_keys": [
+        "IFL_ALW_2010",
+        "IFL_ALW_2009"
+      ]
     },
     "alaska_wild": {
       "count": 1,
       "keys": [
         "IFL_ALW_2010"
       ],
-      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`"
+      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`",
+      "all_keys": [
+        "IFL_ALW_2010",
+        "IFL_ALW_2009"
+      ]
     },
     "alaska wild 2010": {
       "count": 1,
@@ -345709,7 +345964,11 @@
       "keys": [
         "IFL_ALW_2010"
       ],
-      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`"
+      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`",
+      "all_keys": [
+        "IFL_ALW_2010",
+        "IFL_ALW_2009"
+      ]
     },
     "ifl_alw_2010": {
       "count": 1,
@@ -345723,7 +345982,11 @@
       "keys": [
         "IFL_ALW_2010"
       ],
-      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`"
+      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`",
+      "all_keys": [
+        "IFL_ALW_2010",
+        "IFL_ALW_2009"
+      ]
     },
     "alw 2010": {
       "count": 1,
@@ -345744,14 +346007,22 @@
       "keys": [
         "IFL_ALW_2010"
       ],
-      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`"
+      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`",
+      "all_keys": [
+        "IFL_ALW_2010",
+        "IFL_ALW_2009"
+      ]
     },
     "ifl_alaska_wild": {
       "count": 1,
       "keys": [
         "IFL_ALW_2010"
       ],
-      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`"
+      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`",
+      "all_keys": [
+        "IFL_ALW_2010",
+        "IFL_ALW_2009"
+      ]
     },
     "ifl alaska wild 2010": {
       "count": 1,
@@ -345772,7 +346043,11 @@
       "keys": [
         "IFL_ALW_2010"
       ],
-      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`"
+      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`",
+      "all_keys": [
+        "IFL_ALW_2010",
+        "IFL_ALW_2009"
+      ]
     },
     "ifl alw 2010": {
       "count": 1,
@@ -345786,28 +346061,44 @@
       "keys": [
         "IFL_ALW_2010"
       ],
-      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`"
+      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`",
+      "all_keys": [
+        "IFL_ALW_2010",
+        "IFL_ALW_2009"
+      ]
     },
     "alaska_wild_ifl": {
       "count": 1,
       "keys": [
         "IFL_ALW_2010"
       ],
-      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`"
+      "choices": "Alaska Wild (IFL, 2010) — `!stats IFL_ALW_2010`",
+      "all_keys": [
+        "IFL_ALW_2010",
+        "IFL_ALW_2009"
+      ]
     },
     "abilene ruff riders": {
       "count": 1,
       "keys": [
         "IFL_ARR_2010"
       ],
-      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`"
+      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`",
+      "all_keys": [
+        "IFL_ARR_2010",
+        "IFL_ARR_2009"
+      ]
     },
     "abilene_ruff_riders": {
       "count": 1,
       "keys": [
         "IFL_ARR_2010"
       ],
-      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`"
+      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`",
+      "all_keys": [
+        "IFL_ARR_2010",
+        "IFL_ARR_2009"
+      ]
     },
     "abilene_ruff_riders_2010": {
       "count": 1,
@@ -345842,7 +346133,11 @@
       "keys": [
         "IFL_ARR_2010"
       ],
-      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`"
+      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`",
+      "all_keys": [
+        "IFL_ARR_2010",
+        "IFL_ARR_2009"
+      ]
     },
     "ifl_arr_2010": {
       "count": 1,
@@ -345856,7 +346151,11 @@
       "keys": [
         "IFL_ARR_2010"
       ],
-      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`"
+      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`",
+      "all_keys": [
+        "IFL_ARR_2010",
+        "IFL_ARR_2009"
+      ]
     },
     "arr 2010": {
       "count": 1,
@@ -345877,14 +346176,22 @@
       "keys": [
         "IFL_ARR_2010"
       ],
-      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`"
+      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`",
+      "all_keys": [
+        "IFL_ARR_2010",
+        "IFL_ARR_2009"
+      ]
     },
     "ifl_abilene_ruff_riders": {
       "count": 1,
       "keys": [
         "IFL_ARR_2010"
       ],
-      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`"
+      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`",
+      "all_keys": [
+        "IFL_ARR_2010",
+        "IFL_ARR_2009"
+      ]
     },
     "ifl_abilene_ruff_riders_2010": {
       "count": 1,
@@ -345905,7 +346212,11 @@
       "keys": [
         "IFL_ARR_2010"
       ],
-      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`"
+      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`",
+      "all_keys": [
+        "IFL_ARR_2010",
+        "IFL_ARR_2009"
+      ]
     },
     "ifl arr 2010": {
       "count": 1,
@@ -345919,14 +346230,22 @@
       "keys": [
         "IFL_ARR_2010"
       ],
-      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`"
+      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`",
+      "all_keys": [
+        "IFL_ARR_2010",
+        "IFL_ARR_2009"
+      ]
     },
     "abilene_ruff_riders_ifl": {
       "count": 1,
       "keys": [
         "IFL_ARR_2010"
       ],
-      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`"
+      "choices": "Abilene Ruff Riders (IFL, 2010) — `!stats IFL_ARR_2010`",
+      "all_keys": [
+        "IFL_ARR_2010",
+        "IFL_ARR_2009"
+      ]
     },
     "colorado_ice_2010": {
       "count": 1,
@@ -346199,14 +346518,22 @@
       "keys": [
         "IFL_MDM_2010"
       ],
-      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`"
+      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`",
+      "all_keys": [
+        "IFL_MDM_2010",
+        "IFL_MDM_2009"
+      ]
     },
     "maryland_maniacs": {
       "count": 1,
       "keys": [
         "IFL_MDM_2010"
       ],
-      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`"
+      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`",
+      "all_keys": [
+        "IFL_MDM_2010",
+        "IFL_MDM_2009"
+      ]
     },
     "maryland maniacs 2010": {
       "count": 1,
@@ -346241,7 +346568,11 @@
       "keys": [
         "IFL_MDM_2010"
       ],
-      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`"
+      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`",
+      "all_keys": [
+        "IFL_MDM_2010",
+        "IFL_MDM_2009"
+      ]
     },
     "ifl_mdm_2010": {
       "count": 1,
@@ -346255,7 +346586,11 @@
       "keys": [
         "IFL_MDM_2010"
       ],
-      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`"
+      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`",
+      "all_keys": [
+        "IFL_MDM_2010",
+        "IFL_MDM_2009"
+      ]
     },
     "mdm_2010": {
       "count": 1,
@@ -346276,14 +346611,22 @@
       "keys": [
         "IFL_MDM_2010"
       ],
-      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`"
+      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`",
+      "all_keys": [
+        "IFL_MDM_2010",
+        "IFL_MDM_2009"
+      ]
     },
     "ifl_maryland_maniacs": {
       "count": 1,
       "keys": [
         "IFL_MDM_2010"
       ],
-      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`"
+      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`",
+      "all_keys": [
+        "IFL_MDM_2010",
+        "IFL_MDM_2009"
+      ]
     },
     "ifl maryland maniacs 2010": {
       "count": 1,
@@ -346304,7 +346647,11 @@
       "keys": [
         "IFL_MDM_2010"
       ],
-      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`"
+      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`",
+      "all_keys": [
+        "IFL_MDM_2010",
+        "IFL_MDM_2009"
+      ]
     },
     "ifl mdm 2010": {
       "count": 1,
@@ -346318,14 +346665,22 @@
       "keys": [
         "IFL_MDM_2010"
       ],
-      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`"
+      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`",
+      "all_keys": [
+        "IFL_MDM_2010",
+        "IFL_MDM_2009"
+      ]
     },
     "maryland_maniacs_ifl": {
       "count": 1,
       "keys": [
         "IFL_MDM_2010"
       ],
-      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`"
+      "choices": "Maryland Maniacs (IFL, 2010) — `!stats IFL_MDM_2010`",
+      "all_keys": [
+        "IFL_MDM_2010",
+        "IFL_MDM_2009"
+      ]
     },
     "arctic predators": {
       "count": 1,
@@ -346459,6 +346814,1630 @@
         "IFL_ACP_2010"
       ],
       "choices": "Arctic Predators (IFL, 2010) — `!stats IFL_ACP_2010`"
+    },
+    "billings_outlaws_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BIL_2009"
+      ],
+      "choices": "Billings Outlaws (IFL, 2009) — `!stats IFL_BIL_2009`"
+    },
+    "billings outlaws 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BIL_2009"
+      ],
+      "choices": "Billings Outlaws (IFL, 2009) — `!stats IFL_BIL_2009`"
+    },
+    "billings outlaws ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BIL_2009"
+      ],
+      "choices": "Billings Outlaws (IFL, 2009) — `!stats IFL_BIL_2009`"
+    },
+    "billings_outlaws_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BIL_2009"
+      ],
+      "choices": "Billings Outlaws (IFL, 2009) — `!stats IFL_BIL_2009`"
+    },
+    "ifl_bil_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BIL_2009"
+      ],
+      "choices": "Billings Outlaws (IFL, 2009) — `!stats IFL_BIL_2009`"
+    },
+    "bil 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BIL_2009"
+      ],
+      "choices": "Billings Outlaws (IFL, 2009) — `!stats IFL_BIL_2009`"
+    },
+    "bil_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BIL_2009"
+      ],
+      "choices": "Billings Outlaws (IFL, 2009) — `!stats IFL_BIL_2009`"
+    },
+    "ifl_billings_outlaws_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BIL_2009"
+      ],
+      "choices": "Billings Outlaws (IFL, 2009) — `!stats IFL_BIL_2009`"
+    },
+    "ifl billings outlaws 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BIL_2009"
+      ],
+      "choices": "Billings Outlaws (IFL, 2009) — `!stats IFL_BIL_2009`"
+    },
+    "ifl bil 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BIL_2009"
+      ],
+      "choices": "Billings Outlaws (IFL, 2009) — `!stats IFL_BIL_2009`"
+    },
+    "el paso generals": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "el_paso_generals": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "el paso generals 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "el_paso_generals_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "el paso generals ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "el_paso_generals_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "ifl_epg": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "ifl_epg_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "epg": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "epg_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "epg 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "ifl_el_paso_generals": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "ifl el paso generals": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "ifl el paso generals 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "ifl_el_paso_generals_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "ifl epg": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "ifl epg 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "el_paso_generals_ifl": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "el paso generals ifl": {
+      "count": 1,
+      "keys": [
+        "IFL_EPG_2009"
+      ],
+      "choices": "El Paso Generals (IFL, 2009) — `!stats IFL_EPG_2009`"
+    },
+    "sioux falls storm 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SFS_2009"
+      ],
+      "choices": "Sioux Falls Storm (IFL, 2009) — `!stats IFL_SFS_2009`"
+    },
+    "sioux_falls_storm_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SFS_2009"
+      ],
+      "choices": "Sioux Falls Storm (IFL, 2009) — `!stats IFL_SFS_2009`"
+    },
+    "sioux falls storm ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SFS_2009"
+      ],
+      "choices": "Sioux Falls Storm (IFL, 2009) — `!stats IFL_SFS_2009`"
+    },
+    "sioux_falls_storm_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SFS_2009"
+      ],
+      "choices": "Sioux Falls Storm (IFL, 2009) — `!stats IFL_SFS_2009`"
+    },
+    "ifl_sfs_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SFS_2009"
+      ],
+      "choices": "Sioux Falls Storm (IFL, 2009) — `!stats IFL_SFS_2009`"
+    },
+    "sfs_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SFS_2009"
+      ],
+      "choices": "Sioux Falls Storm (IFL, 2009) — `!stats IFL_SFS_2009`"
+    },
+    "sfs 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SFS_2009"
+      ],
+      "choices": "Sioux Falls Storm (IFL, 2009) — `!stats IFL_SFS_2009`"
+    },
+    "ifl sioux falls storm 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SFS_2009"
+      ],
+      "choices": "Sioux Falls Storm (IFL, 2009) — `!stats IFL_SFS_2009`"
+    },
+    "ifl_sioux_falls_storm_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SFS_2009"
+      ],
+      "choices": "Sioux Falls Storm (IFL, 2009) — `!stats IFL_SFS_2009`"
+    },
+    "ifl sfs 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SFS_2009"
+      ],
+      "choices": "Sioux Falls Storm (IFL, 2009) — `!stats IFL_SFS_2009`"
+    },
+    "rivercity_rage": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "rivercity rage": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "rivercity_rage_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "rivercity rage 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "rivercity_rage_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "rivercity rage ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "ifl_rrg": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "ifl_rrg_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "rrg": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "rrg 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "rrg_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "ifl rivercity rage": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "ifl_rivercity_rage": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "ifl_rivercity_rage_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "ifl rivercity rage 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "ifl rrg": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "ifl rrg 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "rivercity rage ifl": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "rivercity_rage_ifl": {
+      "count": 1,
+      "keys": [
+        "IFL_RRG_2009"
+      ],
+      "choices": "RiverCity Rage (IFL, 2009) — `!stats IFL_RRG_2009`"
+    },
+    "bloomington extreme 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BLX_2009"
+      ],
+      "choices": "Bloomington Extreme (IFL, 2009) — `!stats IFL_BLX_2009`"
+    },
+    "bloomington_extreme_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BLX_2009"
+      ],
+      "choices": "Bloomington Extreme (IFL, 2009) — `!stats IFL_BLX_2009`"
+    },
+    "bloomington_extreme_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BLX_2009"
+      ],
+      "choices": "Bloomington Extreme (IFL, 2009) — `!stats IFL_BLX_2009`"
+    },
+    "bloomington extreme ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BLX_2009"
+      ],
+      "choices": "Bloomington Extreme (IFL, 2009) — `!stats IFL_BLX_2009`"
+    },
+    "ifl_blx_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BLX_2009"
+      ],
+      "choices": "Bloomington Extreme (IFL, 2009) — `!stats IFL_BLX_2009`"
+    },
+    "blx_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BLX_2009"
+      ],
+      "choices": "Bloomington Extreme (IFL, 2009) — `!stats IFL_BLX_2009`"
+    },
+    "blx 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BLX_2009"
+      ],
+      "choices": "Bloomington Extreme (IFL, 2009) — `!stats IFL_BLX_2009`"
+    },
+    "ifl_bloomington_extreme_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BLX_2009"
+      ],
+      "choices": "Bloomington Extreme (IFL, 2009) — `!stats IFL_BLX_2009`"
+    },
+    "ifl bloomington extreme 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BLX_2009"
+      ],
+      "choices": "Bloomington Extreme (IFL, 2009) — `!stats IFL_BLX_2009`"
+    },
+    "ifl blx 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_BLX_2009"
+      ],
+      "choices": "Bloomington Extreme (IFL, 2009) — `!stats IFL_BLX_2009`"
+    },
+    "rochester_raiders_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RCR_2009"
+      ],
+      "choices": "Rochester Raiders (IFL, 2009) — `!stats IFL_RCR_2009`"
+    },
+    "rochester raiders 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RCR_2009"
+      ],
+      "choices": "Rochester Raiders (IFL, 2009) — `!stats IFL_RCR_2009`"
+    },
+    "rochester_raiders_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RCR_2009"
+      ],
+      "choices": "Rochester Raiders (IFL, 2009) — `!stats IFL_RCR_2009`"
+    },
+    "rochester raiders ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RCR_2009"
+      ],
+      "choices": "Rochester Raiders (IFL, 2009) — `!stats IFL_RCR_2009`"
+    },
+    "ifl_rcr_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RCR_2009"
+      ],
+      "choices": "Rochester Raiders (IFL, 2009) — `!stats IFL_RCR_2009`"
+    },
+    "rcr_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RCR_2009"
+      ],
+      "choices": "Rochester Raiders (IFL, 2009) — `!stats IFL_RCR_2009`"
+    },
+    "rcr 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RCR_2009"
+      ],
+      "choices": "Rochester Raiders (IFL, 2009) — `!stats IFL_RCR_2009`"
+    },
+    "ifl rochester raiders 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RCR_2009"
+      ],
+      "choices": "Rochester Raiders (IFL, 2009) — `!stats IFL_RCR_2009`"
+    },
+    "ifl_rochester_raiders_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RCR_2009"
+      ],
+      "choices": "Rochester Raiders (IFL, 2009) — `!stats IFL_RCR_2009`"
+    },
+    "ifl rcr 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_RCR_2009"
+      ],
+      "choices": "Rochester Raiders (IFL, 2009) — `!stats IFL_RCR_2009`"
+    },
+    "omaha beef 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_OMB_2009"
+      ],
+      "choices": "Omaha Beef (IFL, 2009) — `!stats IFL_OMB_2009`"
+    },
+    "omaha_beef_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_OMB_2009"
+      ],
+      "choices": "Omaha Beef (IFL, 2009) — `!stats IFL_OMB_2009`"
+    },
+    "omaha_beef_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_OMB_2009"
+      ],
+      "choices": "Omaha Beef (IFL, 2009) — `!stats IFL_OMB_2009`"
+    },
+    "omaha beef ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_OMB_2009"
+      ],
+      "choices": "Omaha Beef (IFL, 2009) — `!stats IFL_OMB_2009`"
+    },
+    "ifl_omb_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_OMB_2009"
+      ],
+      "choices": "Omaha Beef (IFL, 2009) — `!stats IFL_OMB_2009`"
+    },
+    "omb_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_OMB_2009"
+      ],
+      "choices": "Omaha Beef (IFL, 2009) — `!stats IFL_OMB_2009`"
+    },
+    "omb 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_OMB_2009"
+      ],
+      "choices": "Omaha Beef (IFL, 2009) — `!stats IFL_OMB_2009`"
+    },
+    "ifl_omaha_beef_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_OMB_2009"
+      ],
+      "choices": "Omaha Beef (IFL, 2009) — `!stats IFL_OMB_2009`"
+    },
+    "ifl omaha beef 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_OMB_2009"
+      ],
+      "choices": "Omaha Beef (IFL, 2009) — `!stats IFL_OMB_2009`"
+    },
+    "ifl omb 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_OMB_2009"
+      ],
+      "choices": "Omaha Beef (IFL, 2009) — `!stats IFL_OMB_2009`"
+    },
+    "wichita wild 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_WIW_2009"
+      ],
+      "choices": "Wichita Wild (IFL, 2009) — `!stats IFL_WIW_2009`"
+    },
+    "wichita_wild_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_WIW_2009"
+      ],
+      "choices": "Wichita Wild (IFL, 2009) — `!stats IFL_WIW_2009`"
+    },
+    "wichita wild ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_WIW_2009"
+      ],
+      "choices": "Wichita Wild (IFL, 2009) — `!stats IFL_WIW_2009`"
+    },
+    "wichita_wild_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_WIW_2009"
+      ],
+      "choices": "Wichita Wild (IFL, 2009) — `!stats IFL_WIW_2009`"
+    },
+    "ifl_wiw_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_WIW_2009"
+      ],
+      "choices": "Wichita Wild (IFL, 2009) — `!stats IFL_WIW_2009`"
+    },
+    "wiw_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_WIW_2009"
+      ],
+      "choices": "Wichita Wild (IFL, 2009) — `!stats IFL_WIW_2009`"
+    },
+    "wiw 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_WIW_2009"
+      ],
+      "choices": "Wichita Wild (IFL, 2009) — `!stats IFL_WIW_2009`"
+    },
+    "ifl_wichita_wild_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_WIW_2009"
+      ],
+      "choices": "Wichita Wild (IFL, 2009) — `!stats IFL_WIW_2009`"
+    },
+    "ifl wichita wild 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_WIW_2009"
+      ],
+      "choices": "Wichita Wild (IFL, 2009) — `!stats IFL_WIW_2009`"
+    },
+    "ifl wiw 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_WIW_2009"
+      ],
+      "choices": "Wichita Wild (IFL, 2009) — `!stats IFL_WIW_2009`"
+    },
+    "maryland maniacs 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MDM_2009"
+      ],
+      "choices": "Maryland Maniacs (IFL, 2009) — `!stats IFL_MDM_2009`"
+    },
+    "maryland_maniacs_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MDM_2009"
+      ],
+      "choices": "Maryland Maniacs (IFL, 2009) — `!stats IFL_MDM_2009`"
+    },
+    "maryland_maniacs_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MDM_2009"
+      ],
+      "choices": "Maryland Maniacs (IFL, 2009) — `!stats IFL_MDM_2009`"
+    },
+    "maryland maniacs ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MDM_2009"
+      ],
+      "choices": "Maryland Maniacs (IFL, 2009) — `!stats IFL_MDM_2009`"
+    },
+    "ifl_mdm_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MDM_2009"
+      ],
+      "choices": "Maryland Maniacs (IFL, 2009) — `!stats IFL_MDM_2009`"
+    },
+    "mdm_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MDM_2009"
+      ],
+      "choices": "Maryland Maniacs (IFL, 2009) — `!stats IFL_MDM_2009`"
+    },
+    "mdm 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MDM_2009"
+      ],
+      "choices": "Maryland Maniacs (IFL, 2009) — `!stats IFL_MDM_2009`"
+    },
+    "ifl_maryland_maniacs_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MDM_2009"
+      ],
+      "choices": "Maryland Maniacs (IFL, 2009) — `!stats IFL_MDM_2009`"
+    },
+    "ifl maryland maniacs 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MDM_2009"
+      ],
+      "choices": "Maryland Maniacs (IFL, 2009) — `!stats IFL_MDM_2009`"
+    },
+    "ifl mdm 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MDM_2009"
+      ],
+      "choices": "Maryland Maniacs (IFL, 2009) — `!stats IFL_MDM_2009`"
+    },
+    "abilene ruff riders 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ARR_2009"
+      ],
+      "choices": "Abilene Ruff Riders (IFL, 2009) — `!stats IFL_ARR_2009`"
+    },
+    "abilene_ruff_riders_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ARR_2009"
+      ],
+      "choices": "Abilene Ruff Riders (IFL, 2009) — `!stats IFL_ARR_2009`"
+    },
+    "abilene ruff riders ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ARR_2009"
+      ],
+      "choices": "Abilene Ruff Riders (IFL, 2009) — `!stats IFL_ARR_2009`"
+    },
+    "abilene_ruff_riders_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ARR_2009"
+      ],
+      "choices": "Abilene Ruff Riders (IFL, 2009) — `!stats IFL_ARR_2009`"
+    },
+    "ifl_arr_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ARR_2009"
+      ],
+      "choices": "Abilene Ruff Riders (IFL, 2009) — `!stats IFL_ARR_2009`"
+    },
+    "arr 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ARR_2009"
+      ],
+      "choices": "Abilene Ruff Riders (IFL, 2009) — `!stats IFL_ARR_2009`"
+    },
+    "arr_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ARR_2009"
+      ],
+      "choices": "Abilene Ruff Riders (IFL, 2009) — `!stats IFL_ARR_2009`"
+    },
+    "ifl abilene ruff riders 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ARR_2009"
+      ],
+      "choices": "Abilene Ruff Riders (IFL, 2009) — `!stats IFL_ARR_2009`"
+    },
+    "ifl_abilene_ruff_riders_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ARR_2009"
+      ],
+      "choices": "Abilene Ruff Riders (IFL, 2009) — `!stats IFL_ARR_2009`"
+    },
+    "ifl arr 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ARR_2009"
+      ],
+      "choices": "Abilene Ruff Riders (IFL, 2009) — `!stats IFL_ARR_2009`"
+    },
+    "fairbanks grizzlies 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_FGR_2009"
+      ],
+      "choices": "Fairbanks Grizzlies (IFL, 2009) — `!stats IFL_FGR_2009`"
+    },
+    "fairbanks_grizzlies_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_FGR_2009"
+      ],
+      "choices": "Fairbanks Grizzlies (IFL, 2009) — `!stats IFL_FGR_2009`"
+    },
+    "fairbanks_grizzlies_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_FGR_2009"
+      ],
+      "choices": "Fairbanks Grizzlies (IFL, 2009) — `!stats IFL_FGR_2009`"
+    },
+    "fairbanks grizzlies ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_FGR_2009"
+      ],
+      "choices": "Fairbanks Grizzlies (IFL, 2009) — `!stats IFL_FGR_2009`"
+    },
+    "ifl_fgr_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_FGR_2009"
+      ],
+      "choices": "Fairbanks Grizzlies (IFL, 2009) — `!stats IFL_FGR_2009`"
+    },
+    "fgr_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_FGR_2009"
+      ],
+      "choices": "Fairbanks Grizzlies (IFL, 2009) — `!stats IFL_FGR_2009`"
+    },
+    "fgr 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_FGR_2009"
+      ],
+      "choices": "Fairbanks Grizzlies (IFL, 2009) — `!stats IFL_FGR_2009`"
+    },
+    "ifl_fairbanks_grizzlies_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_FGR_2009"
+      ],
+      "choices": "Fairbanks Grizzlies (IFL, 2009) — `!stats IFL_FGR_2009`"
+    },
+    "ifl fairbanks grizzlies 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_FGR_2009"
+      ],
+      "choices": "Fairbanks Grizzlies (IFL, 2009) — `!stats IFL_FGR_2009`"
+    },
+    "ifl fgr 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_FGR_2009"
+      ],
+      "choices": "Fairbanks Grizzlies (IFL, 2009) — `!stats IFL_FGR_2009`"
+    },
+    "san angelo stampede express 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAE_2009"
+      ],
+      "choices": "San Angelo Stampede Express (IFL, 2009) — `!stats IFL_SAE_2009`"
+    },
+    "san_angelo_stampede_express_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAE_2009"
+      ],
+      "choices": "San Angelo Stampede Express (IFL, 2009) — `!stats IFL_SAE_2009`"
+    },
+    "san_angelo_stampede_express_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAE_2009"
+      ],
+      "choices": "San Angelo Stampede Express (IFL, 2009) — `!stats IFL_SAE_2009`"
+    },
+    "san angelo stampede express ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAE_2009"
+      ],
+      "choices": "San Angelo Stampede Express (IFL, 2009) — `!stats IFL_SAE_2009`"
+    },
+    "ifl_sae_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAE_2009"
+      ],
+      "choices": "San Angelo Stampede Express (IFL, 2009) — `!stats IFL_SAE_2009`"
+    },
+    "sae_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAE_2009"
+      ],
+      "choices": "San Angelo Stampede Express (IFL, 2009) — `!stats IFL_SAE_2009`"
+    },
+    "sae 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAE_2009"
+      ],
+      "choices": "San Angelo Stampede Express (IFL, 2009) — `!stats IFL_SAE_2009`"
+    },
+    "ifl_san_angelo_stampede_express_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAE_2009"
+      ],
+      "choices": "San Angelo Stampede Express (IFL, 2009) — `!stats IFL_SAE_2009`"
+    },
+    "ifl san angelo stampede express 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAE_2009"
+      ],
+      "choices": "San Angelo Stampede Express (IFL, 2009) — `!stats IFL_SAE_2009`"
+    },
+    "ifl sae 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAE_2009"
+      ],
+      "choices": "San Angelo Stampede Express (IFL, 2009) — `!stats IFL_SAE_2009`"
+    },
+    "colorado_ice_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CIC_2009"
+      ],
+      "choices": "Colorado Ice (IFL, 2009) — `!stats IFL_CIC_2009`"
+    },
+    "colorado ice 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CIC_2009"
+      ],
+      "choices": "Colorado Ice (IFL, 2009) — `!stats IFL_CIC_2009`"
+    },
+    "colorado ice ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CIC_2009"
+      ],
+      "choices": "Colorado Ice (IFL, 2009) — `!stats IFL_CIC_2009`"
+    },
+    "colorado_ice_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CIC_2009"
+      ],
+      "choices": "Colorado Ice (IFL, 2009) — `!stats IFL_CIC_2009`"
+    },
+    "ifl_cic_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CIC_2009"
+      ],
+      "choices": "Colorado Ice (IFL, 2009) — `!stats IFL_CIC_2009`"
+    },
+    "cic_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CIC_2009"
+      ],
+      "choices": "Colorado Ice (IFL, 2009) — `!stats IFL_CIC_2009`"
+    },
+    "cic 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CIC_2009"
+      ],
+      "choices": "Colorado Ice (IFL, 2009) — `!stats IFL_CIC_2009`"
+    },
+    "ifl colorado ice 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CIC_2009"
+      ],
+      "choices": "Colorado Ice (IFL, 2009) — `!stats IFL_CIC_2009`"
+    },
+    "ifl_colorado_ice_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CIC_2009"
+      ],
+      "choices": "Colorado Ice (IFL, 2009) — `!stats IFL_CIC_2009`"
+    },
+    "ifl cic 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CIC_2009"
+      ],
+      "choices": "Colorado Ice (IFL, 2009) — `!stats IFL_CIC_2009`"
+    },
+    "corpus christi hammerheads 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CCH_2009"
+      ],
+      "choices": "Corpus Christi Hammerheads (IFL, 2009) — `!stats IFL_CCH_2009`"
+    },
+    "corpus_christi_hammerheads_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CCH_2009"
+      ],
+      "choices": "Corpus Christi Hammerheads (IFL, 2009) — `!stats IFL_CCH_2009`"
+    },
+    "corpus_christi_hammerheads_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CCH_2009"
+      ],
+      "choices": "Corpus Christi Hammerheads (IFL, 2009) — `!stats IFL_CCH_2009`"
+    },
+    "corpus christi hammerheads ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CCH_2009"
+      ],
+      "choices": "Corpus Christi Hammerheads (IFL, 2009) — `!stats IFL_CCH_2009`"
+    },
+    "ifl_cch_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CCH_2009"
+      ],
+      "choices": "Corpus Christi Hammerheads (IFL, 2009) — `!stats IFL_CCH_2009`"
+    },
+    "cch 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CCH_2009"
+      ],
+      "choices": "Corpus Christi Hammerheads (IFL, 2009) — `!stats IFL_CCH_2009`"
+    },
+    "cch_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CCH_2009"
+      ],
+      "choices": "Corpus Christi Hammerheads (IFL, 2009) — `!stats IFL_CCH_2009`"
+    },
+    "ifl corpus christi hammerheads 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CCH_2009"
+      ],
+      "choices": "Corpus Christi Hammerheads (IFL, 2009) — `!stats IFL_CCH_2009`"
+    },
+    "ifl_corpus_christi_hammerheads_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CCH_2009"
+      ],
+      "choices": "Corpus Christi Hammerheads (IFL, 2009) — `!stats IFL_CCH_2009`"
+    },
+    "ifl cch 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_CCH_2009"
+      ],
+      "choices": "Corpus Christi Hammerheads (IFL, 2009) — `!stats IFL_CCH_2009`"
+    },
+    "odessa roughnecks": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "odessa_roughnecks": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "odessa_roughnecks_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "odessa roughnecks 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "odessa_roughnecks_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "odessa roughnecks ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "ifl_odr": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "ifl_odr_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "odr": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "odr_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "odr 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "ifl_odessa_roughnecks": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "ifl odessa roughnecks": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "ifl odessa roughnecks 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "ifl_odessa_roughnecks_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "ifl odr": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "ifl odr 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "odessa_roughnecks_ifl": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "odessa roughnecks ifl": {
+      "count": 1,
+      "keys": [
+        "IFL_ODR_2009"
+      ],
+      "choices": "Odessa Roughnecks (IFL, 2009) — `!stats IFL_ODR_2009`"
+    },
+    "sioux city bandits 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SCB_2009"
+      ],
+      "choices": "Sioux City Bandits (IFL, 2009) — `!stats IFL_SCB_2009`"
+    },
+    "sioux_city_bandits_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SCB_2009"
+      ],
+      "choices": "Sioux City Bandits (IFL, 2009) — `!stats IFL_SCB_2009`"
+    },
+    "sioux city bandits ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SCB_2009"
+      ],
+      "choices": "Sioux City Bandits (IFL, 2009) — `!stats IFL_SCB_2009`"
+    },
+    "sioux_city_bandits_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SCB_2009"
+      ],
+      "choices": "Sioux City Bandits (IFL, 2009) — `!stats IFL_SCB_2009`"
+    },
+    "ifl_scb_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SCB_2009"
+      ],
+      "choices": "Sioux City Bandits (IFL, 2009) — `!stats IFL_SCB_2009`"
+    },
+    "scb_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SCB_2009"
+      ],
+      "choices": "Sioux City Bandits (IFL, 2009) — `!stats IFL_SCB_2009`"
+    },
+    "scb 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SCB_2009"
+      ],
+      "choices": "Sioux City Bandits (IFL, 2009) — `!stats IFL_SCB_2009`"
+    },
+    "ifl_sioux_city_bandits_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SCB_2009"
+      ],
+      "choices": "Sioux City Bandits (IFL, 2009) — `!stats IFL_SCB_2009`"
+    },
+    "ifl sioux city bandits 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SCB_2009"
+      ],
+      "choices": "Sioux City Bandits (IFL, 2009) — `!stats IFL_SCB_2009`"
+    },
+    "ifl scb 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SCB_2009"
+      ],
+      "choices": "Sioux City Bandits (IFL, 2009) — `!stats IFL_SCB_2009`"
+    },
+    "saginaw_sting": {
+      "count": 1,
+      "keys": [
+        "IFL_SAG_2009"
+      ],
+      "choices": "Saginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`"
+    },
+    "saginaw sting": {
+      "count": 1,
+      "keys": [
+        "IFL_SAG_2009"
+      ],
+      "choices": "Saginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`"
+    },
+    "saginaw sting 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAG_2009"
+      ],
+      "choices": "Saginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`"
+    },
+    "saginaw_sting_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAG_2009"
+      ],
+      "choices": "Saginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`"
+    },
+    "saginaw_sting_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAG_2009"
+      ],
+      "choices": "Saginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`"
+    },
+    "saginaw sting ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAG_2009"
+      ],
+      "choices": "Saginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`"
+    },
+    "ifl_sag_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAG_2009"
+      ],
+      "choices": "Saginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`"
+    },
+    "sag 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAG_2009"
+      ],
+      "choices": "Saginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`"
+    },
+    "sag_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAG_2009"
+      ],
+      "choices": "Saginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`"
+    },
+    "ifl_saginaw_sting": {
+      "count": 1,
+      "keys": [
+        "IFL_SAG_2009"
+      ],
+      "choices": "Saginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`"
+    },
+    "ifl saginaw sting": {
+      "count": 1,
+      "keys": [
+        "IFL_SAG_2009"
+      ],
+      "choices": "Saginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`"
+    },
+    "ifl saginaw sting 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAG_2009"
+      ],
+      "choices": "Saginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`"
+    },
+    "ifl_saginaw_sting_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAG_2009"
+      ],
+      "choices": "Saginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`"
+    },
+    "ifl sag 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_SAG_2009"
+      ],
+      "choices": "Saginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`"
+    },
+    "saginaw_sting_ifl": {
+      "count": 1,
+      "keys": [
+        "IFL_SAG_2009"
+      ],
+      "choices": "Saginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`"
+    },
+    "saginaw sting ifl": {
+      "count": 1,
+      "keys": [
+        "IFL_SAG_2009"
+      ],
+      "choices": "Saginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`"
+    },
+    "alaska_wild_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ALW_2009"
+      ],
+      "choices": "Alaska Wild (IFL, 2009) — `!stats IFL_ALW_2009`"
+    },
+    "alaska wild 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ALW_2009"
+      ],
+      "choices": "Alaska Wild (IFL, 2009) — `!stats IFL_ALW_2009`"
+    },
+    "alaska_wild_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ALW_2009"
+      ],
+      "choices": "Alaska Wild (IFL, 2009) — `!stats IFL_ALW_2009`"
+    },
+    "alaska wild ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ALW_2009"
+      ],
+      "choices": "Alaska Wild (IFL, 2009) — `!stats IFL_ALW_2009`"
+    },
+    "ifl_alw_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ALW_2009"
+      ],
+      "choices": "Alaska Wild (IFL, 2009) — `!stats IFL_ALW_2009`"
+    },
+    "alw 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ALW_2009"
+      ],
+      "choices": "Alaska Wild (IFL, 2009) — `!stats IFL_ALW_2009`"
+    },
+    "alw_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ALW_2009"
+      ],
+      "choices": "Alaska Wild (IFL, 2009) — `!stats IFL_ALW_2009`"
+    },
+    "ifl alaska wild 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ALW_2009"
+      ],
+      "choices": "Alaska Wild (IFL, 2009) — `!stats IFL_ALW_2009`"
+    },
+    "ifl_alaska_wild_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ALW_2009"
+      ],
+      "choices": "Alaska Wild (IFL, 2009) — `!stats IFL_ALW_2009`"
+    },
+    "ifl alw 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_ALW_2009"
+      ],
+      "choices": "Alaska Wild (IFL, 2009) — `!stats IFL_ALW_2009`"
+    },
+    "muskegon_thunder": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "muskegon thunder": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "muskegon thunder 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "muskegon_thunder_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "muskegon thunder ifl 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "muskegon_thunder_ifl_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "ifl_mut": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "ifl_mut_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "mut": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "mut_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "mut 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "ifl_muskegon_thunder": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "ifl muskegon thunder": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "ifl muskegon thunder 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "ifl_muskegon_thunder_2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "ifl mut": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "ifl mut 2009": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "muskegon_thunder_ifl": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
+    },
+    "muskegon thunder ifl": {
+      "count": 1,
+      "keys": [
+        "IFL_MUT_2009"
+      ],
+      "choices": "Muskegon Thunder (IFL, 2009) — `!stats IFL_MUT_2009`"
     }
   },
   "teams": {
@@ -403082,6 +405061,196 @@
       "league": "IFL",
       "code": "ACP",
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/acp.png"
+    },
+    "IFL_BIL_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 0,
+      "id": "IFL_BIL",
+      "season": 2009,
+      "name": "Billings Outlaws",
+      "league": "IFL",
+      "code": "BIL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/bil.png"
+    },
+    "IFL_EPG_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 1,
+      "id": "IFL_EPG",
+      "season": 2009,
+      "name": "El Paso Generals",
+      "league": "IFL",
+      "code": "EPG",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/epg.png"
+    },
+    "IFL_SFS_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 2,
+      "id": "IFL_SFS",
+      "season": 2009,
+      "name": "Sioux Falls Storm",
+      "league": "IFL",
+      "code": "SFS",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl/sfs.png"
+    },
+    "IFL_RRG_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 3,
+      "id": "IFL_RRG",
+      "season": 2009,
+      "name": "RiverCity Rage",
+      "league": "IFL",
+      "code": "RRG",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/rrg.png"
+    },
+    "IFL_BLX_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 4,
+      "id": "IFL_BLX",
+      "season": 2009,
+      "name": "Bloomington Extreme",
+      "league": "IFL",
+      "code": "BLX",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/blx.png"
+    },
+    "IFL_RCR_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 5,
+      "id": "IFL_RCR",
+      "season": 2009,
+      "name": "Rochester Raiders",
+      "league": "IFL",
+      "code": "RCR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/rcr.png"
+    },
+    "IFL_OMB_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 6,
+      "id": "IFL_OMB",
+      "season": 2009,
+      "name": "Omaha Beef",
+      "league": "IFL",
+      "code": "OMB",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/omb.png"
+    },
+    "IFL_WIW_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 7,
+      "id": "IFL_WIW",
+      "season": 2009,
+      "name": "Wichita Wild",
+      "league": "IFL",
+      "code": "WIW",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/wiw.png"
+    },
+    "IFL_MDM_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 8,
+      "id": "IFL_MDM",
+      "season": 2009,
+      "name": "Maryland Maniacs",
+      "league": "IFL",
+      "code": "MDM",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/mdm.png"
+    },
+    "IFL_ARR_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 9,
+      "id": "IFL_ARR",
+      "season": 2009,
+      "name": "Abilene Ruff Riders",
+      "league": "IFL",
+      "code": "ARR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/arr.png"
+    },
+    "IFL_FGR_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 10,
+      "id": "IFL_FGR",
+      "season": 2009,
+      "name": "Fairbanks Grizzlies",
+      "league": "IFL",
+      "code": "FGR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/fgr.png"
+    },
+    "IFL_SAE_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 11,
+      "id": "IFL_SAE",
+      "season": 2009,
+      "name": "San Angelo Stampede Express",
+      "league": "IFL",
+      "code": "SAE",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/sae.png"
+    },
+    "IFL_CIC_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 12,
+      "id": "IFL_CIC",
+      "season": 2009,
+      "name": "Colorado Ice",
+      "league": "IFL",
+      "code": "CIC",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/cic.png"
+    },
+    "IFL_CCH_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 13,
+      "id": "IFL_CCH",
+      "season": 2009,
+      "name": "Corpus Christi Hammerheads",
+      "league": "IFL",
+      "code": "CCH",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/cch.png"
+    },
+    "IFL_ODR_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 14,
+      "id": "IFL_ODR",
+      "season": 2009,
+      "name": "Odessa Roughnecks",
+      "league": "IFL",
+      "code": "ODR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/odr.png"
+    },
+    "IFL_SCB_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 15,
+      "id": "IFL_SCB",
+      "season": 2009,
+      "name": "Sioux City Bandits",
+      "league": "IFL",
+      "code": "SCB",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/scb.png"
+    },
+    "IFL_SAG_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 16,
+      "id": "IFL_SAG",
+      "season": 2009,
+      "name": "Saginaw Sting",
+      "league": "IFL",
+      "code": "SAG",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/sag.png"
+    },
+    "IFL_ALW_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 17,
+      "id": "IFL_ALW",
+      "season": 2009,
+      "name": "Alaska Wild",
+      "league": "IFL",
+      "code": "ALW",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/alw.png"
+    },
+    "IFL_MUT_2009": {
+      "file": "teams/historical/ifl_2009.json",
+      "position": 18,
+      "id": "IFL_MUT",
+      "season": 2009,
+      "name": "Muskegon Thunder",
+      "league": "IFL",
+      "code": "MUT",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/mut.png"
     }
   }
 }
