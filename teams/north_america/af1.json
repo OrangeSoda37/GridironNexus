@@ -4,13 +4,20 @@
   "season": 2027,
   "rating_version": "AF1_V1",
   "rating_status": "estimated",
-  "rating_method": "Approved simulation estimates; mixed historical, hypothetical and projected 2027 entries.",
+  "rating_method": "Approved simulation estimates; mixed historical, hypothetical and projected 2027 entries. Historical 2025 and 2026 entries use AF1_HIST_V1; other estimates preserved.",
   "sources": [
     "https://www.theaf1.com/",
     "https://en.wikipedia.org/wiki/Arena_Football_One",
     "https://www.theaf1.com/news/monterrey-and-stockton-delay-entry-to-2026",
     "https://www.oursportscentral.com/services/releases/introducing-the-oceanside-stealth/n-6387724",
-    "https://arenainsider.com/2025/01/wichita-regulators-to-go-dormant-for-upcoming-2025-season/"
+    "https://arenainsider.com/2025/01/wichita-regulators-to-go-dormant-for-upcoming-2025-season/",
+    "https://sites.google.com/view/indoor-football-database/2025/af1",
+    "https://www.statscrew.com/indoorfootball/standings/l-AF1/y-2025",
+    "https://sites.google.com/view/indoor-football-database/2026/af1",
+    "https://www.statscrew.com/indoorfootball/standings/l-AF1/y-2026",
+    "https://www.oursportscentral.com/services/schedule/arena-football-one/l-278",
+    "https://indoorfootballindex.com/league?league=arena-football-one",
+    "https://www.oursportscentral.com/services/releases/arena-football-one-af1-implements-strategic-schedule-update-to-ensure-strong-finish-to-2026-season/n-6379148"
   ],
   "teams": [
     {
@@ -189,7 +196,10 @@
         "AF1_BIL_2025",
         "Billings Outlaws 2025",
         "AF1 Billings Outlaws",
-        "AF1 BIL"
+        "AF1 BIL",
+        "AF1 Billings Outlaws 2025",
+        "AF1 BIL 2025",
+        "BIL 2025"
       ],
       "league": "AF1",
       "country": "United States",
@@ -205,19 +215,40 @@
       "roster_status": "former",
       "default_ruleset": "ARENA",
       "rating_status": "estimated",
-      "rating_version": "AF1_V1",
-      "rating_basis": "User-approved overall; unit splits are simulation estimates, not measured statistics.",
-      "season_note": "Historical 2025 AF1 entry.",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2025 regular season 6-6; postseason: none.",
       "stats": {
-        "passing_offense": 94,
-        "rushing_offense": 88,
-        "passing_defense": 93,
-        "rushing_defense": 89,
-        "special_teams": 91,
-        "discipline": 91
+        "passing_offense": 97,
+        "rushing_offense": 93,
+        "passing_defense": 99,
+        "rushing_defense": 95,
+        "special_teams": 95,
+        "discipline": 97
       },
-      "overall": 91,
-      "category_rank": 4
+      "overall": 96,
+      "category_rank": 5,
+      "regular_season_record": {
+        "wins": 6,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 553,
+        "points_against": 466,
+        "scored_games": 12,
+        "forfeits": 0
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0,
+        "scored_games": 0,
+        "forfeits": 0
+      },
+      "postseason_finish": "none",
+      "champion": false,
+      "runner_up": false
     },
     {
       "id": "AF1_CIN",
@@ -271,7 +302,10 @@
         "AF1_CCT_2025",
         "Corpus Christi Tritons 2025",
         "AF1 Corpus Christi Tritons",
-        "AF1 CCT"
+        "AF1 CCT",
+        "AF1 Corpus Christi Tritons 2025",
+        "AF1 CCT 2025",
+        "CCT 2025"
       ],
       "league": "AF1",
       "country": "United States",
@@ -287,19 +321,40 @@
       "roster_status": "former",
       "default_ruleset": "ARENA",
       "rating_status": "estimated",
-      "rating_version": "AF1_V1",
-      "rating_basis": "User-approved overall; unit splits are simulation estimates, not measured statistics.",
-      "season_note": "Historical 2025 AF1 entry.",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2025 regular season 3-7; postseason: none.",
       "stats": {
-        "passing_offense": 80,
-        "rushing_offense": 74,
-        "passing_defense": 79,
-        "rushing_defense": 75,
-        "special_teams": 77,
-        "discipline": 77
+        "passing_offense": 87,
+        "rushing_offense": 83,
+        "passing_defense": 91,
+        "rushing_defense": 87,
+        "special_teams": 86,
+        "discipline": 88
       },
-      "overall": 77,
-      "category_rank": 6
+      "overall": 87,
+      "category_rank": 7,
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 332,
+        "points_against": 497,
+        "scored_games": 10,
+        "forfeits": 0
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0,
+        "scored_games": 0,
+        "forfeits": 0
+      },
+      "postseason_finish": "none",
+      "champion": false,
+      "runner_up": false
     },
     {
       "id": "AF1_KEN",
@@ -312,7 +367,10 @@
         "AF1_KEN_2026",
         "Kentucky Barrels 2026",
         "AF1 Kentucky Barrels",
-        "AF1 KEN"
+        "AF1 KEN",
+        "AF1 Kentucky Barrels 2026",
+        "AF1 KEN 2026",
+        "KEN 2026"
       ],
       "league": "AF1",
       "country": "United States",
@@ -328,19 +386,40 @@
       "roster_status": "former",
       "default_ruleset": "ARENA",
       "rating_status": "estimated",
-      "rating_version": "AF1_V1",
-      "rating_basis": "User-approved overall; unit splits are simulation estimates, not measured statistics.",
-      "season_note": "2026 playoff qualifier; excluded from working 2027 roster pending confirmation.",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2026 regular season 7-5; postseason: quarterfinal. Official awarded forfeit counted in W/L; rating excludes its nominal point.",
       "stats": {
         "passing_offense": 95,
-        "rushing_offense": 89,
-        "passing_defense": 94,
-        "rushing_defense": 90,
-        "special_teams": 92,
-        "discipline": 92
+        "rushing_offense": 91,
+        "passing_defense": 98,
+        "rushing_defense": 94,
+        "special_teams": 93,
+        "discipline": 95
       },
-      "overall": 92,
-      "category_rank": 3
+      "overall": 94,
+      "category_rank": 4,
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 448,
+        "points_against": 481,
+        "scored_games": 11,
+        "forfeits": 1
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 36,
+        "points_against": 70,
+        "scored_games": 1,
+        "forfeits": 0
+      },
+      "postseason_finish": "quarterfinal",
+      "champion": false,
+      "runner_up": false
     },
     {
       "id": "AF1_MIA",
@@ -518,7 +597,10 @@
         "AF1_OCB_2026",
         "Oceanside Bombers 2026",
         "AF1 Oceanside Bombers",
-        "AF1 OCB"
+        "AF1 OCB",
+        "AF1 Oceanside Bombers 2026",
+        "AF1 OCB 2026",
+        "OCB 2026"
       ],
       "league": "AF1",
       "country": "United States",
@@ -534,20 +616,51 @@
       "roster_status": "former",
       "default_ruleset": "ARENA",
       "rating_status": "estimated",
-      "rating_version": "AF1_V1",
-      "rating_basis": "User-approved overall; unit splits are simulation estimates, not measured statistics.",
-      "season_note": "Pre-July 2026 identity; separate playable snapshot.",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2026 regular season 1-9; postseason: none. Same Oceanside franchise; combined regular season 1-11. Identity split follows schedule archive; ratings shared.",
       "stats": {
-        "passing_offense": 78,
-        "rushing_offense": 72,
-        "passing_defense": 77,
-        "rushing_defense": 73,
-        "special_teams": 75,
-        "discipline": 75
+        "passing_offense": 88,
+        "rushing_offense": 84,
+        "passing_defense": 86,
+        "rushing_defense": 82,
+        "special_teams": 84,
+        "discipline": 86
       },
-      "overall": 75,
+      "overall": 85,
       "franchise_id": "AF1_STEALTH",
-      "category_rank": 8
+      "category_rank": 8,
+      "regular_season_record": {
+        "wins": 1,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 392,
+        "points_against": 524,
+        "scored_games": 10,
+        "forfeits": 0
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0,
+        "scored_games": 0,
+        "forfeits": 0
+      },
+      "postseason_finish": "none",
+      "champion": false,
+      "runner_up": false,
+      "franchise_regular_season_record": {
+        "wins": 1,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 493,
+        "points_against": 651,
+        "scored_games": 12,
+        "forfeits": 0
+      },
+      "historical_franchise_id": "AF1_OCEANSIDE_2026"
     },
     {
       "id": "AF1_OCS",
@@ -560,7 +673,10 @@
         "AF1_OCS_2026",
         "Oceanside Stealth 2026",
         "AF1 Oceanside Stealth",
-        "AF1 OCS"
+        "AF1 OCS",
+        "AF1 Oceanside Stealth 2026",
+        "AF1 OCS 2026",
+        "OCS 2026"
       ],
       "league": "AF1",
       "country": "United States",
@@ -576,20 +692,51 @@
       "roster_status": "former",
       "default_ruleset": "ARENA",
       "rating_status": "estimated",
-      "rating_version": "AF1_V1",
-      "rating_basis": "User-approved overall; unit splits are simulation estimates, not measured statistics.",
-      "season_note": "July 2026 rebrand of Oceanside Bombers; separate playable snapshot.",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2026 regular season 0-2; postseason: none. Same Oceanside franchise; combined regular season 1-11. Identity split follows schedule archive; ratings shared.",
       "stats": {
-        "passing_offense": 79,
-        "rushing_offense": 73,
-        "passing_defense": 78,
-        "rushing_defense": 74,
-        "special_teams": 76,
-        "discipline": 76
+        "passing_offense": 88,
+        "rushing_offense": 84,
+        "passing_defense": 86,
+        "rushing_defense": 82,
+        "special_teams": 84,
+        "discipline": 86
       },
-      "overall": 76,
+      "overall": 85,
       "franchise_id": "AF1_STEALTH",
-      "category_rank": 7
+      "category_rank": 8,
+      "regular_season_record": {
+        "wins": 0,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 101,
+        "points_against": 127,
+        "scored_games": 2,
+        "forfeits": 0
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0,
+        "scored_games": 0,
+        "forfeits": 0
+      },
+      "postseason_finish": "none",
+      "champion": false,
+      "runner_up": false,
+      "franchise_regular_season_record": {
+        "wins": 1,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 493,
+        "points_against": 651,
+        "scored_games": 12,
+        "forfeits": 0
+      },
+      "historical_franchise_id": "AF1_OCEANSIDE_2026"
     },
     {
       "id": "AF1_ORE",
@@ -602,7 +749,10 @@
         "AF1_ORE_2026",
         "Oregon Lightning 2026",
         "AF1 Oregon Lightning",
-        "AF1 ORE"
+        "AF1 ORE",
+        "AF1 Oregon Lightning 2026",
+        "AF1 ORE 2026",
+        "ORE 2026"
       ],
       "league": "AF1",
       "country": "United States",
@@ -618,19 +768,40 @@
       "roster_status": "former",
       "default_ruleset": "ARENA",
       "rating_status": "estimated",
-      "rating_version": "AF1_V1",
-      "rating_basis": "User-approved overall; unit splits are simulation estimates, not measured statistics.",
-      "season_note": "Historical 2026 AF1 entry.",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2026 regular season 1-8; postseason: none. Expelled midseason; Kentucky forfeit counted in W/L, not scoring sample.",
       "stats": {
-        "passing_offense": 82,
-        "rushing_offense": 76,
-        "passing_defense": 81,
-        "rushing_defense": 77,
-        "special_teams": 79,
-        "discipline": 79
+        "passing_offense": 81,
+        "rushing_offense": 77,
+        "passing_defense": 90,
+        "rushing_defense": 86,
+        "special_teams": 83,
+        "discipline": 85
       },
-      "overall": 79,
-      "category_rank": 5
+      "overall": 84,
+      "category_rank": 9,
+      "regular_season_record": {
+        "wins": 1,
+        "losses": 8,
+        "ties": 0,
+        "points_for": 206,
+        "points_against": 373,
+        "scored_games": 8,
+        "forfeits": 1
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0,
+        "scored_games": 0,
+        "forfeits": 0
+      },
+      "postseason_finish": "none",
+      "champion": false,
+      "runner_up": false
     },
     {
       "id": "AF1_ORL",
@@ -684,7 +855,10 @@
         "AF1_SAL_2025",
         "Salina Liberty 2025",
         "AF1 Salina Liberty",
-        "AF1 SAL"
+        "AF1 SAL",
+        "AF1 Salina Liberty 2025",
+        "AF1 SAL 2025",
+        "SAL 2025"
       ],
       "league": "AF1",
       "country": "United States",
@@ -700,19 +874,40 @@
       "roster_status": "former",
       "default_ruleset": "ARENA",
       "rating_status": "estimated",
-      "rating_version": "AF1_V1",
-      "rating_basis": "User-approved overall; unit splits are simulation estimates, not measured statistics.",
-      "season_note": "2025 playoff participant.",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2025 regular season 6-5; postseason: semifinal.",
       "stats": {
-        "passing_offense": 96,
-        "rushing_offense": 90,
-        "passing_defense": 95,
-        "rushing_defense": 91,
-        "special_teams": 93,
-        "discipline": 93
+        "passing_offense": 97,
+        "rushing_offense": 93,
+        "passing_defense": 98,
+        "rushing_defense": 94,
+        "special_teams": 94,
+        "discipline": 96
       },
-      "overall": 93,
-      "category_rank": 2
+      "overall": 95,
+      "category_rank": 4,
+      "regular_season_record": {
+        "wins": 6,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 493,
+        "points_against": 463,
+        "scored_games": 11,
+        "forfeits": 0
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 44,
+        "points_against": 75,
+        "scored_games": 1,
+        "forfeits": 0
+      },
+      "postseason_finish": "semifinal",
+      "champion": false,
+      "runner_up": false
     },
     {
       "id": "AF1_SDS",
@@ -768,7 +963,10 @@
         "Southwest Kansas Storm 2025",
         "AF1 Southwest Kansas Storm",
         "AF1 SKS",
-        "SW Kansas Storm"
+        "SW Kansas Storm",
+        "AF1 Southwest Kansas Storm 2025",
+        "AF1 SKS 2025",
+        "SKS 2025"
       ],
       "league": "AF1",
       "country": "United States",
@@ -784,19 +982,40 @@
       "roster_status": "former",
       "default_ruleset": "ARENA",
       "rating_status": "estimated",
-      "rating_version": "AF1_V1",
-      "rating_basis": "User-approved overall; unit splits are simulation estimates, not measured statistics.",
-      "season_note": "2025 playoff participant.",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2025 regular season 7-5; postseason: semifinal.",
       "stats": {
         "passing_offense": 98,
-        "rushing_offense": 92,
-        "passing_defense": 97,
-        "rushing_defense": 93,
-        "special_teams": 95,
-        "discipline": 95
+        "rushing_offense": 94,
+        "passing_defense": 99,
+        "rushing_defense": 95,
+        "special_teams": 96,
+        "discipline": 98
       },
-      "overall": 95,
-      "category_rank": 1
+      "overall": 97,
+      "category_rank": 3,
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 561,
+        "points_against": 491,
+        "scored_games": 12,
+        "forfeits": 0
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 43,
+        "points_against": 48,
+        "scored_games": 1,
+        "forfeits": 0
+      },
+      "postseason_finish": "semifinal",
+      "champion": false,
+      "runner_up": false
     },
     {
       "id": "AF1_STO",
@@ -1004,6 +1223,1717 @@
       },
       "overall": 84,
       "category_rank": 8
+    },
+    {
+      "id": "AF1_ALB",
+      "code": "ALB",
+      "name": "Albany Firebirds",
+      "aliases": [
+        "Albany Firebirds",
+        "ALB",
+        "AF1_ALB",
+        "AF1_ALB_2025",
+        "Albany Firebirds 2025",
+        "AF1 Albany Firebirds",
+        "AF1 ALB",
+        "AF1 Albany Firebirds 2025",
+        "AF1 ALB 2025",
+        "ALB 2025"
+      ],
+      "league": "AF1",
+      "country": "United States",
+      "season": 2025,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/alb.png",
+      "logo_source": "User-provided PNG; GitHub",
+      "emoji_name": "af1_alb",
+      "emoji_id": null,
+      "playable": true,
+      "status": "historical",
+      "af1_category": "former",
+      "af1_played": true,
+      "roster_status": "former",
+      "default_ruleset": "ARENA",
+      "rating_status": "estimated",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2025 regular season 10-0; postseason: champion.",
+      "stats": {
+        "passing_offense": 119,
+        "rushing_offense": 115,
+        "passing_defense": 115,
+        "rushing_defense": 111,
+        "special_teams": 114,
+        "discipline": 116
+      },
+      "overall": 115,
+      "category_rank": 1,
+      "regular_season_record": {
+        "wins": 10,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 675,
+        "points_against": 276,
+        "scored_games": 10,
+        "forfeits": 0
+      },
+      "playoff_record": {
+        "wins": 2,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 135,
+        "points_against": 101,
+        "scored_games": 2,
+        "forfeits": 0
+      },
+      "postseason_finish": "champion",
+      "champion": true,
+      "runner_up": false
+    },
+    {
+      "id": "AF1_NAS",
+      "code": "NAS",
+      "name": "Nashville Kats",
+      "aliases": [
+        "Nashville Kats",
+        "NAS",
+        "AF1_NAS",
+        "AF1_NAS_2025",
+        "Nashville Kats 2025",
+        "AF1 Nashville Kats",
+        "AF1 NAS",
+        "AF1 Nashville Kats 2025",
+        "AF1 NAS 2025",
+        "NAS 2025"
+      ],
+      "league": "AF1",
+      "country": "United States",
+      "season": 2025,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/nas.png",
+      "logo_source": "User-provided PNG; GitHub",
+      "emoji_name": "af1_nas",
+      "emoji_id": null,
+      "playable": true,
+      "status": "historical",
+      "af1_category": "former",
+      "af1_played": true,
+      "roster_status": "former",
+      "default_ruleset": "ARENA",
+      "rating_status": "estimated",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2025 regular season 6-4; postseason: runner-up.",
+      "stats": {
+        "passing_offense": 101,
+        "rushing_offense": 97,
+        "passing_defense": 102,
+        "rushing_defense": 98,
+        "special_teams": 98,
+        "discipline": 100
+      },
+      "overall": 99,
+      "category_rank": 2,
+      "regular_season_record": {
+        "wins": 6,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 472,
+        "points_against": 386,
+        "scored_games": 10,
+        "forfeits": 0
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 105,
+        "points_against": 103,
+        "scored_games": 2,
+        "forfeits": 0
+      },
+      "postseason_finish": "runner-up",
+      "champion": false,
+      "runner_up": true
+    },
+    {
+      "id": "AF1_ORE",
+      "code": "ORE",
+      "name": "Oregon Lightning",
+      "aliases": [
+        "Oregon Lightning",
+        "ORE",
+        "AF1_ORE",
+        "AF1_ORE_2025",
+        "Oregon Lightning 2025",
+        "AF1 Oregon Lightning",
+        "AF1 ORE",
+        "AF1 Oregon Lightning 2025",
+        "AF1 ORE 2025",
+        "ORE 2025"
+      ],
+      "league": "AF1",
+      "country": "United States",
+      "season": 2025,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/ore.png",
+      "logo_source": "User-provided PNG; GitHub",
+      "emoji_name": "af1_ore",
+      "emoji_id": null,
+      "playable": true,
+      "status": "historical",
+      "af1_category": "former",
+      "af1_played": true,
+      "roster_status": "former",
+      "default_ruleset": "ARENA",
+      "rating_status": "estimated",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2025 regular season 5-8; postseason: none.",
+      "stats": {
+        "passing_offense": 89,
+        "rushing_offense": 85,
+        "passing_defense": 97,
+        "rushing_defense": 93,
+        "special_teams": 90,
+        "discipline": 92
+      },
+      "overall": 91,
+      "category_rank": 6,
+      "regular_season_record": {
+        "wins": 5,
+        "losses": 8,
+        "ties": 0,
+        "points_for": 461,
+        "points_against": 502,
+        "scored_games": 13,
+        "forfeits": 0
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0,
+        "scored_games": 0,
+        "forfeits": 0
+      },
+      "postseason_finish": "none",
+      "champion": false,
+      "runner_up": false
+    },
+    {
+      "id": "AF1_WAS",
+      "code": "WAS",
+      "name": "Washington Wolfpack",
+      "aliases": [
+        "Washington Wolfpack",
+        "WAS",
+        "AF1_WAS",
+        "AF1_WAS_2025",
+        "Washington Wolfpack 2025",
+        "AF1 Washington Wolfpack",
+        "AF1 WAS",
+        "AF1 Washington Wolfpack 2025",
+        "AF1 WAS 2025",
+        "WAS 2025"
+      ],
+      "league": "AF1",
+      "country": "United States",
+      "season": 2025,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/was.png",
+      "logo_source": "User-provided PNG; GitHub",
+      "emoji_name": "af1_was",
+      "emoji_id": null,
+      "playable": true,
+      "status": "historical",
+      "af1_category": "former",
+      "af1_played": true,
+      "roster_status": "former",
+      "default_ruleset": "ARENA",
+      "rating_status": "estimated",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2025 regular season 2-10; postseason: none.",
+      "stats": {
+        "passing_offense": 77,
+        "rushing_offense": 73,
+        "passing_defense": 85,
+        "rushing_defense": 81,
+        "special_teams": 78,
+        "discipline": 80
+      },
+      "overall": 79,
+      "category_rank": 8,
+      "regular_season_record": {
+        "wins": 2,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 235,
+        "points_against": 701,
+        "scored_games": 12,
+        "forfeits": 0
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0,
+        "scored_games": 0,
+        "forfeits": 0
+      },
+      "postseason_finish": "none",
+      "champion": false,
+      "runner_up": false
+    },
+    {
+      "id": "AF1_NAS",
+      "code": "NAS",
+      "name": "Nashville Kats",
+      "aliases": [
+        "Nashville Kats",
+        "NAS",
+        "AF1_NAS",
+        "AF1_NAS_2026",
+        "Nashville Kats 2026",
+        "AF1 Nashville Kats",
+        "AF1 NAS",
+        "AF1 Nashville Kats 2026",
+        "AF1 NAS 2026",
+        "NAS 2026"
+      ],
+      "league": "AF1",
+      "country": "United States",
+      "season": 2026,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/nas.png",
+      "logo_source": "User-provided PNG; GitHub",
+      "emoji_name": "af1_nas",
+      "emoji_id": null,
+      "playable": true,
+      "status": "historical",
+      "af1_category": "former",
+      "af1_played": true,
+      "roster_status": "former",
+      "default_ruleset": "ARENA",
+      "rating_status": "estimated",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2026 regular season 11-1; postseason: champion.",
+      "stats": {
+        "passing_offense": 115,
+        "rushing_offense": 111,
+        "passing_defense": 110,
+        "rushing_defense": 106,
+        "special_teams": 109,
+        "discipline": 111
+      },
+      "overall": 110,
+      "category_rank": 1,
+      "regular_season_record": {
+        "wins": 11,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 738,
+        "points_against": 434,
+        "scored_games": 12,
+        "forfeits": 0
+      },
+      "playoff_record": {
+        "wins": 2,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 151,
+        "points_against": 129,
+        "scored_games": 2,
+        "forfeits": 0
+      },
+      "postseason_finish": "champion",
+      "champion": true,
+      "runner_up": false
+    },
+    {
+      "id": "AF1_ALB",
+      "code": "ALB",
+      "name": "Albany Firebirds",
+      "aliases": [
+        "Albany Firebirds",
+        "ALB",
+        "AF1_ALB",
+        "AF1_ALB_2026",
+        "Albany Firebirds 2026",
+        "AF1 Albany Firebirds",
+        "AF1 ALB",
+        "AF1 Albany Firebirds 2026",
+        "AF1 ALB 2026",
+        "ALB 2026"
+      ],
+      "league": "AF1",
+      "country": "United States",
+      "season": 2026,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/alb.png",
+      "logo_source": "User-provided PNG; GitHub",
+      "emoji_name": "af1_alb",
+      "emoji_id": null,
+      "playable": true,
+      "status": "historical",
+      "af1_category": "former",
+      "af1_played": true,
+      "roster_status": "former",
+      "default_ruleset": "ARENA",
+      "rating_status": "estimated",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2026 regular season 9-3; postseason: runner-up.",
+      "stats": {
+        "passing_offense": 107,
+        "rushing_offense": 103,
+        "passing_defense": 104,
+        "rushing_defense": 100,
+        "special_teams": 102,
+        "discipline": 104
+      },
+      "overall": 103,
+      "category_rank": 2,
+      "regular_season_record": {
+        "wins": 9,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 652,
+        "points_against": 487,
+        "scored_games": 12,
+        "forfeits": 0
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 122,
+        "points_against": 115,
+        "scored_games": 2,
+        "forfeits": 0
+      },
+      "postseason_finish": "runner-up",
+      "champion": false,
+      "runner_up": true
+    },
+    {
+      "id": "AF1_MIN",
+      "code": "MIN",
+      "name": "Minnesota Monsters",
+      "aliases": [
+        "Minnesota Monsters",
+        "MIN",
+        "AF1_MIN",
+        "AF1_MIN_2026",
+        "Minnesota Monsters 2026",
+        "AF1 Minnesota Monsters",
+        "AF1 MIN",
+        "AF1 Minnesota Monsters 2026",
+        "AF1 MIN 2026",
+        "MIN 2026"
+      ],
+      "league": "AF1",
+      "country": "United States",
+      "season": 2026,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/min.png",
+      "logo_source": "User-provided PNG; GitHub",
+      "emoji_name": "af1_min",
+      "emoji_id": null,
+      "playable": true,
+      "status": "historical",
+      "af1_category": "former",
+      "af1_played": true,
+      "roster_status": "former",
+      "default_ruleset": "ARENA",
+      "rating_status": "estimated",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2026 regular season 8-4; postseason: semifinal.",
+      "stats": {
+        "passing_offense": 96,
+        "rushing_offense": 92,
+        "passing_defense": 102,
+        "rushing_defense": 98,
+        "special_teams": 96,
+        "discipline": 98
+      },
+      "overall": 97,
+      "category_rank": 3,
+      "regular_season_record": {
+        "wins": 8,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 500,
+        "points_against": 445,
+        "scored_games": 12,
+        "forfeits": 0
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 104,
+        "points_against": 101,
+        "scored_games": 2,
+        "forfeits": 0
+      },
+      "postseason_finish": "semifinal",
+      "champion": false,
+      "runner_up": false
+    },
+    {
+      "id": "AF1_MIA",
+      "code": "MIA",
+      "name": "Michigan Arsenal",
+      "aliases": [
+        "Michigan Arsenal",
+        "MIA",
+        "AF1_MIA",
+        "AF1_MIA_2026",
+        "Michigan Arsenal 2026",
+        "AF1 Michigan Arsenal",
+        "AF1 MIA",
+        "AF1 Michigan Arsenal 2026",
+        "AF1 MIA 2026",
+        "MIA 2026"
+      ],
+      "league": "AF1",
+      "country": "United States",
+      "season": 2026,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/mia.png",
+      "logo_source": "User-provided PNG; GitHub",
+      "emoji_name": "af1_mia",
+      "emoji_id": null,
+      "playable": true,
+      "status": "historical",
+      "af1_category": "former",
+      "af1_played": true,
+      "roster_status": "former",
+      "default_ruleset": "ARENA",
+      "rating_status": "estimated",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2026 regular season 7-6; postseason: semifinal.",
+      "stats": {
+        "passing_offense": 98,
+        "rushing_offense": 94,
+        "passing_defense": 96,
+        "rushing_defense": 92,
+        "special_teams": 94,
+        "discipline": 96
+      },
+      "overall": 95,
+      "category_rank": 5,
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 616,
+        "points_against": 595,
+        "scored_games": 13,
+        "forfeits": 0
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 146,
+        "points_against": 128,
+        "scored_games": 2,
+        "forfeits": 0
+      },
+      "postseason_finish": "semifinal",
+      "champion": false,
+      "runner_up": false
+    },
+    {
+      "id": "AF1_WAS",
+      "code": "WAS",
+      "name": "Washington Wolfpack",
+      "aliases": [
+        "Washington Wolfpack",
+        "WAS",
+        "AF1_WAS",
+        "AF1_WAS_2026",
+        "Washington Wolfpack 2026",
+        "AF1 Washington Wolfpack",
+        "AF1 WAS",
+        "AF1 Washington Wolfpack 2026",
+        "AF1 WAS 2026",
+        "WAS 2026"
+      ],
+      "league": "AF1",
+      "country": "United States",
+      "season": 2026,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/was.png",
+      "logo_source": "User-provided PNG; GitHub",
+      "emoji_name": "af1_was",
+      "emoji_id": null,
+      "playable": true,
+      "status": "historical",
+      "af1_category": "former",
+      "af1_played": true,
+      "roster_status": "former",
+      "default_ruleset": "ARENA",
+      "rating_status": "estimated",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2026 regular season 5-7; postseason: quarterfinal.",
+      "stats": {
+        "passing_offense": 89,
+        "rushing_offense": 85,
+        "passing_defense": 96,
+        "rushing_defense": 92,
+        "special_teams": 90,
+        "discipline": 92
+      },
+      "overall": 91,
+      "category_rank": 6,
+      "regular_season_record": {
+        "wins": 5,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 424,
+        "points_against": 499,
+        "scored_games": 12,
+        "forfeits": 0
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 32,
+        "points_against": 48,
+        "scored_games": 1,
+        "forfeits": 0
+      },
+      "postseason_finish": "quarterfinal",
+      "champion": false,
+      "runner_up": false
+    },
+    {
+      "id": "AF1_BEA",
+      "code": "BEA",
+      "name": "Beaumont Renegades",
+      "aliases": [
+        "Beaumont Renegades",
+        "BEA",
+        "AF1_BEA",
+        "AF1_BEA_2026",
+        "Beaumont Renegades 2026",
+        "AF1 Beaumont Renegades",
+        "AF1 BEA",
+        "AF1 Beaumont Renegades 2026",
+        "AF1 BEA 2026",
+        "BEA 2026"
+      ],
+      "league": "AF1",
+      "country": "United States",
+      "season": 2026,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/bea.png",
+      "logo_source": "User-provided PNG; GitHub",
+      "emoji_name": "af1_bea",
+      "emoji_id": null,
+      "playable": true,
+      "status": "historical",
+      "af1_category": "former",
+      "af1_played": true,
+      "roster_status": "former",
+      "default_ruleset": "ARENA",
+      "rating_status": "estimated",
+      "rating_version": "AF1_HIST_V1",
+      "rating_basis": "Regular-season scoring rates and win percentage, small-sample shrinkage, playoff-finish adjustment; six unit ratings are modeled estimates.",
+      "season_note": "2026 regular season 4-8; postseason: none.",
+      "stats": {
+        "passing_offense": 89,
+        "rushing_offense": 85,
+        "passing_defense": 94,
+        "rushing_defense": 90,
+        "special_teams": 88,
+        "discipline": 90
+      },
+      "overall": 89,
+      "category_rank": 7,
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 8,
+        "ties": 0,
+        "points_for": 433,
+        "points_against": 545,
+        "scored_games": 12,
+        "forfeits": 0
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0,
+        "scored_games": 0,
+        "forfeits": 0
+      },
+      "postseason_finish": "none",
+      "champion": false,
+      "runner_up": false
     }
-  ]
+  ],
+  "historical_seasons": {
+    "2025": {
+      "sources": [
+        "https://sites.google.com/view/indoor-football-database/2025/af1",
+        "https://www.statscrew.com/indoorfootball/standings/l-AF1/y-2025"
+      ],
+      "standings": [
+        {
+          "team_key": "AF1_ALB_2025",
+          "wins": 10,
+          "losses": 0,
+          "ties": 0,
+          "points_for": 675,
+          "points_against": 276,
+          "scored_games": 10,
+          "forfeits": 0
+        },
+        {
+          "team_key": "AF1_NAS_2025",
+          "wins": 6,
+          "losses": 4,
+          "ties": 0,
+          "points_for": 472,
+          "points_against": 386,
+          "scored_games": 10,
+          "forfeits": 0
+        },
+        {
+          "team_key": "AF1_SKS_2025",
+          "wins": 7,
+          "losses": 5,
+          "ties": 0,
+          "points_for": 561,
+          "points_against": 491,
+          "scored_games": 12,
+          "forfeits": 0
+        },
+        {
+          "team_key": "AF1_SAL_2025",
+          "wins": 6,
+          "losses": 5,
+          "ties": 0,
+          "points_for": 493,
+          "points_against": 463,
+          "scored_games": 11,
+          "forfeits": 0
+        },
+        {
+          "team_key": "AF1_BIL_2025",
+          "wins": 6,
+          "losses": 6,
+          "ties": 0,
+          "points_for": 553,
+          "points_against": 466,
+          "scored_games": 12,
+          "forfeits": 0
+        },
+        {
+          "team_key": "AF1_ORE_2025",
+          "wins": 5,
+          "losses": 8,
+          "ties": 0,
+          "points_for": 461,
+          "points_against": 502,
+          "scored_games": 13,
+          "forfeits": 0
+        },
+        {
+          "team_key": "AF1_CCT_2025",
+          "wins": 3,
+          "losses": 7,
+          "ties": 0,
+          "points_for": 332,
+          "points_against": 497,
+          "scored_games": 10,
+          "forfeits": 0
+        },
+        {
+          "team_key": "AF1_WAS_2025",
+          "wins": 2,
+          "losses": 10,
+          "ties": 0,
+          "points_for": 235,
+          "points_against": 701,
+          "scored_games": 12,
+          "forfeits": 0
+        }
+      ],
+      "regular_season_games": [
+        {
+          "date": "2025-03-08",
+          "away": "NAS",
+          "home": "SKS",
+          "away_score": 26,
+          "home_score": 40,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-03-15",
+          "away": "BIL",
+          "home": "ORE",
+          "away_score": 78,
+          "home_score": 36,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-03-16",
+          "away": "SAL",
+          "home": "CCT",
+          "away_score": 12,
+          "home_score": 40,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-03-16",
+          "away": "SKS",
+          "home": "WAS",
+          "away_score": 63,
+          "home_score": 33,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-03-21",
+          "away": "SKS",
+          "home": "ALB",
+          "away_score": 20,
+          "home_score": 78,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-03-22",
+          "away": "ORE",
+          "home": "WAS",
+          "away_score": 28,
+          "home_score": 35,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-03-28",
+          "away": "SAL",
+          "home": "CCT",
+          "away_score": 37,
+          "home_score": 51,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-03-29",
+          "away": "ALB",
+          "home": "NAS",
+          "away_score": 42,
+          "home_score": 34,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-03-30",
+          "away": "ORE",
+          "home": "SKS",
+          "away_score": 41,
+          "home_score": 40,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-04-03",
+          "away": "BIL",
+          "home": "WAS",
+          "away_score": 61,
+          "home_score": 23,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-04-04",
+          "away": "ORE",
+          "home": "NAS",
+          "away_score": 32,
+          "home_score": 40,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-04-06",
+          "away": "ALB",
+          "home": "SAL",
+          "away_score": 57,
+          "home_score": 27,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-04-12",
+          "away": "SKS",
+          "home": "SAL",
+          "away_score": 22,
+          "home_score": 20,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-04-13",
+          "away": "CCT",
+          "home": "WAS",
+          "away_score": 61,
+          "home_score": 21,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-04-13",
+          "away": "BIL",
+          "home": "ALB",
+          "away_score": 24,
+          "home_score": 62,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-04-17",
+          "away": "NAS",
+          "home": "WAS",
+          "away_score": 68,
+          "home_score": 20,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-04-19",
+          "away": "ORE",
+          "home": "SAL",
+          "away_score": 32,
+          "home_score": 47,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-04-19",
+          "away": "SKS",
+          "home": "CCT",
+          "away_score": 47,
+          "home_score": 40,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-04-20",
+          "away": "ALB",
+          "home": "BIL",
+          "away_score": 39,
+          "home_score": 7,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-04-25",
+          "away": "SAL",
+          "home": "BIL",
+          "away_score": 43,
+          "home_score": 37,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-04-25",
+          "away": "ALB",
+          "home": "CCT",
+          "away_score": 100,
+          "home_score": 12,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-04-25",
+          "away": "WAS",
+          "home": "ORE",
+          "away_score": 41,
+          "home_score": 30,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-04-26",
+          "away": "NAS",
+          "home": "SKS",
+          "away_score": 41,
+          "home_score": 37,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-05-03",
+          "away": "BIL",
+          "home": "SKS",
+          "away_score": 31,
+          "home_score": 49,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-05-04",
+          "away": "SAL",
+          "home": "ALB",
+          "away_score": 58,
+          "home_score": 64,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-05-04",
+          "away": "ORE",
+          "home": "WAS",
+          "away_score": 37,
+          "home_score": 9,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-05-10",
+          "away": "NAS",
+          "home": "ALB",
+          "away_score": 55,
+          "home_score": 71,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-05-10",
+          "away": "WAS",
+          "home": "BIL",
+          "away_score": 10,
+          "home_score": 69,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-05-12",
+          "away": "CCT",
+          "home": "ORE",
+          "away_score": 20,
+          "home_score": 52,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-05-17",
+          "away": "SKS",
+          "home": "BIL",
+          "away_score": 65,
+          "home_score": 56,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-05-18",
+          "away": "WAS",
+          "home": "ORE",
+          "away_score": 20,
+          "home_score": 52,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-05-24",
+          "away": "ORE",
+          "home": "NAS",
+          "away_score": 36,
+          "home_score": 50,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-05-24",
+          "away": "BIL",
+          "home": "SAL",
+          "away_score": 41,
+          "home_score": 60,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-05-24",
+          "away": "CCT",
+          "home": "ALB",
+          "away_score": 27,
+          "home_score": 64,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-05-25",
+          "away": "WAS",
+          "home": "SKS",
+          "away_score": 7,
+          "home_score": 63,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-05-31",
+          "away": "WAS",
+          "home": "SAL",
+          "away_score": 4,
+          "home_score": 71,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-06-01",
+          "away": "ORE",
+          "home": "BIL",
+          "away_score": 7,
+          "home_score": 58,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-06-01",
+          "away": "NAS",
+          "home": "CCT",
+          "away_score": 44,
+          "home_score": 39,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-06-07",
+          "away": "SAL",
+          "home": "SKS",
+          "away_score": 65,
+          "home_score": 63,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-06-08",
+          "away": "CCT",
+          "home": "ORE",
+          "away_score": 24,
+          "home_score": 40,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-06-09",
+          "away": "NAS",
+          "home": "BIL",
+          "away_score": 34,
+          "home_score": 51,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-06-14",
+          "away": "CCT",
+          "home": "NAS",
+          "away_score": 18,
+          "home_score": 80,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-06-14",
+          "away": "WAS",
+          "home": "ALB",
+          "away_score": 12,
+          "home_score": 98,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-06-14",
+          "away": "BIL",
+          "home": "ORE",
+          "away_score": 40,
+          "home_score": 38,
+          "phase": "regular"
+        },
+        {
+          "date": "2025-06-15",
+          "away": "SKS",
+          "home": "SAL",
+          "away_score": 52,
+          "home_score": 53,
+          "phase": "regular"
+        }
+      ],
+      "playoff_games": [
+        {
+          "date": "2025-06-21",
+          "away": "SAL",
+          "home": "ALB",
+          "away_score": 44,
+          "home_score": 75,
+          "phase": "playoffs"
+        },
+        {
+          "date": "2025-06-22",
+          "away": "SKS",
+          "home": "NAS",
+          "away_score": 43,
+          "home_score": 48,
+          "phase": "playoffs"
+        },
+        {
+          "date": "2025-06-28",
+          "away": "NAS",
+          "home": "ALB",
+          "away_score": 57,
+          "home_score": 60,
+          "phase": "playoffs"
+        }
+      ],
+      "champion": "AF1_ALB_2025",
+      "runner_up": "AF1_NAS_2025",
+      "notes": "Published standings and scores reconcile."
+    },
+    "2026": {
+      "sources": [
+        "https://sites.google.com/view/indoor-football-database/2026/af1",
+        "https://www.statscrew.com/indoorfootball/standings/l-AF1/y-2026",
+        "https://www.oursportscentral.com/services/schedule/arena-football-one/l-278",
+        "https://indoorfootballindex.com/league?league=arena-football-one",
+        "https://www.oursportscentral.com/services/releases/introducing-the-oceanside-stealth/n-6387724",
+        "https://www.oursportscentral.com/services/releases/arena-football-one-af1-implements-strategic-schedule-update-to-ensure-strong-finish-to-2026-season/n-6379148"
+      ],
+      "standings": [
+        {
+          "team_key": "AF1_NAS_2026",
+          "wins": 11,
+          "losses": 1,
+          "ties": 0,
+          "points_for": 738,
+          "points_against": 434,
+          "scored_games": 12,
+          "forfeits": 0
+        },
+        {
+          "team_key": "AF1_ALB_2026",
+          "wins": 9,
+          "losses": 3,
+          "ties": 0,
+          "points_for": 652,
+          "points_against": 487,
+          "scored_games": 12,
+          "forfeits": 0
+        },
+        {
+          "team_key": "AF1_MIN_2026",
+          "wins": 8,
+          "losses": 4,
+          "ties": 0,
+          "points_for": 500,
+          "points_against": 445,
+          "scored_games": 12,
+          "forfeits": 0
+        },
+        {
+          "team_key": "AF1_KEN_2026",
+          "wins": 7,
+          "losses": 5,
+          "ties": 0,
+          "points_for": 448,
+          "points_against": 481,
+          "scored_games": 11,
+          "forfeits": 1,
+          "published_points_for": 449
+        },
+        {
+          "team_key": "AF1_MIA_2026",
+          "wins": 7,
+          "losses": 6,
+          "ties": 0,
+          "points_for": 616,
+          "points_against": 595,
+          "scored_games": 13,
+          "forfeits": 0
+        },
+        {
+          "team_key": "AF1_WAS_2026",
+          "wins": 5,
+          "losses": 7,
+          "ties": 0,
+          "points_for": 424,
+          "points_against": 499,
+          "scored_games": 12,
+          "forfeits": 0
+        },
+        {
+          "team_key": "AF1_BEA_2026",
+          "wins": 4,
+          "losses": 8,
+          "ties": 0,
+          "points_for": 433,
+          "points_against": 545,
+          "scored_games": 12,
+          "forfeits": 0
+        },
+        {
+          "team_key": "AF1_OCB_2026",
+          "wins": 1,
+          "losses": 11,
+          "ties": 0,
+          "points_for": 493,
+          "points_against": 651,
+          "scored_games": 12,
+          "forfeits": 0,
+          "combined_identity_keys": [
+            "AF1_OCB_2026",
+            "AF1_OCS_2026"
+          ]
+        },
+        {
+          "team_key": "AF1_ORE_2026",
+          "wins": 1,
+          "losses": 8,
+          "ties": 0,
+          "points_for": 206,
+          "points_against": 373,
+          "scored_games": 8,
+          "forfeits": 1
+        }
+      ],
+      "regular_season_games": [
+        {
+          "date": "2026-04-11",
+          "away": "MIN",
+          "home": "ALB",
+          "away_score": 23,
+          "home_score": 50,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-04-12",
+          "away": "MIA",
+          "home": "KEN",
+          "away_score": 26,
+          "home_score": 34,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-04-12",
+          "away": "ORE",
+          "home": "WAS",
+          "away_score": 33,
+          "home_score": 16,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-04-12",
+          "away": "BEA",
+          "home": "OCB",
+          "away_score": 32,
+          "home_score": 41,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-04-17",
+          "away": "MIA",
+          "home": "NAS",
+          "away_score": 40,
+          "home_score": 78,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-04-18",
+          "away": "ALB",
+          "home": "BEA",
+          "away_score": 55,
+          "home_score": 27,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-04-19",
+          "away": "OCB",
+          "home": "KEN",
+          "away_score": 42,
+          "home_score": 80,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-04-25",
+          "away": "WAS",
+          "home": "NAS",
+          "away_score": 3,
+          "home_score": 48,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-04-25",
+          "away": "MIN",
+          "home": "MIA",
+          "away_score": 45,
+          "home_score": 25,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-04-25",
+          "away": "ALB",
+          "home": "ORE",
+          "away_score": 48,
+          "home_score": 24,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-04-26",
+          "away": "OCB",
+          "home": "BEA",
+          "away_score": 55,
+          "home_score": 64,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-02",
+          "away": "ORE",
+          "home": "MIA",
+          "away_score": 36,
+          "home_score": 46,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-02",
+          "away": "ALB",
+          "home": "WAS",
+          "away_score": 42,
+          "home_score": 34,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-03",
+          "away": "NAS",
+          "home": "KEN",
+          "away_score": 36,
+          "home_score": 37,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-03",
+          "away": "MIN",
+          "home": "OCB",
+          "away_score": 40,
+          "home_score": 36,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-09",
+          "away": "WAS",
+          "home": "BEA",
+          "away_score": 33,
+          "home_score": 32,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-09",
+          "away": "ORE",
+          "home": "NAS",
+          "away_score": 21,
+          "home_score": 64,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-09",
+          "away": "MIN",
+          "home": "MIA",
+          "away_score": 31,
+          "home_score": 28,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-09",
+          "away": "KEN",
+          "home": "ALB",
+          "away_score": 37,
+          "home_score": 55,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-16",
+          "away": "OCB",
+          "home": "NAS",
+          "away_score": 49,
+          "home_score": 63,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-16",
+          "away": "ALB",
+          "home": "MIA",
+          "away_score": 60,
+          "home_score": 57,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-16",
+          "away": "WAS",
+          "home": "ORE",
+          "away_score": 79,
+          "home_score": 19,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-17",
+          "away": "BEA",
+          "home": "KEN",
+          "away_score": 36,
+          "home_score": 55,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-22",
+          "away": "NAS",
+          "home": "MIN",
+          "away_score": 58,
+          "home_score": 28,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-23",
+          "away": "BEA",
+          "home": "WAS",
+          "away_score": 42,
+          "home_score": 35,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-23",
+          "away": "MIA",
+          "home": "ORE",
+          "away_score": 54,
+          "home_score": 33,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-24",
+          "away": "KEN",
+          "home": "OCB",
+          "away_score": 63,
+          "home_score": 43,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-30",
+          "away": "KEN",
+          "home": "MIN",
+          "away_score": 32,
+          "home_score": 69,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-30",
+          "away": "OCB",
+          "home": "ALB",
+          "away_score": 33,
+          "home_score": 69,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-05-30",
+          "away": "WAS",
+          "home": "ORE",
+          "away_score": 26,
+          "home_score": 23,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-06-05",
+          "away": "BEA",
+          "home": "ALB",
+          "away_score": 12,
+          "home_score": 45,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-06-06",
+          "away": "NAS",
+          "home": "MIA",
+          "away_score": 68,
+          "home_score": 51,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-06-07",
+          "away": "KEN",
+          "home": "ORE",
+          "away_score": 40,
+          "home_score": 17,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-06-07",
+          "away": "MIN",
+          "home": "OCB",
+          "away_score": 40,
+          "home_score": 37,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-06-12",
+          "away": "MIA",
+          "home": "ALB",
+          "away_score": 57,
+          "home_score": 39,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-06-13",
+          "away": "MIN",
+          "home": "NAS",
+          "away_score": 32,
+          "home_score": 48,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-06-13",
+          "away": "ORE",
+          "home": "KEN",
+          "away_score": null,
+          "home_score": null,
+          "phase": "regular",
+          "status": "forfeit",
+          "winner": "KEN"
+        },
+        {
+          "date": "2026-06-14",
+          "away": "WAS",
+          "home": "OCB",
+          "away_score": 43,
+          "home_score": 30,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-06-20",
+          "away": "OCB",
+          "home": "BEA",
+          "away_score": 26,
+          "home_score": 30,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-06-20",
+          "away": "ALB",
+          "home": "NAS",
+          "away_score": 69,
+          "home_score": 78,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-06-20",
+          "away": "KEN",
+          "home": "WAS",
+          "away_score": 42,
+          "home_score": 47,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-06-22",
+          "away": "MIA",
+          "home": "MIN",
+          "away_score": 41,
+          "home_score": 34,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-06-27",
+          "away": "BEA",
+          "home": "NAS",
+          "away_score": 20,
+          "home_score": 72,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-06-27",
+          "away": "MIA",
+          "home": "WAS",
+          "away_score": 64,
+          "home_score": 36,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-07-03",
+          "away": "NAS",
+          "home": "WAS",
+          "away_score": 68,
+          "home_score": 30,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-07-05",
+          "away": "ALB",
+          "home": "BEA",
+          "away_score": 66,
+          "home_score": 48,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-07-05",
+          "away": "KEN",
+          "home": "MIN",
+          "away_score": 8,
+          "home_score": 60,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-07-10",
+          "away": "MIA",
+          "home": "OCS",
+          "away_score": 86,
+          "home_score": 74,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-07-11",
+          "away": "NAS",
+          "home": "ALB",
+          "away_score": 57,
+          "home_score": 54,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-07-11",
+          "away": "WAS",
+          "home": "MIN",
+          "away_score": 42,
+          "home_score": 56,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-07-11",
+          "away": "KEN",
+          "home": "BEA",
+          "away_score": 20,
+          "home_score": 50,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-07-18",
+          "away": "BEA",
+          "home": "MIN",
+          "away_score": 40,
+          "home_score": 42,
+          "phase": "regular"
+        },
+        {
+          "date": "2026-07-18",
+          "away": "OCS",
+          "home": "MIA",
+          "away_score": 27,
+          "home_score": 41,
+          "phase": "regular"
+        }
+      ],
+      "playoff_games": [
+        {
+          "date": "2026-07-25",
+          "away": "KEN",
+          "home": "MIA",
+          "away_score": 36,
+          "home_score": 70,
+          "phase": "playoffs"
+        },
+        {
+          "date": "2026-07-26",
+          "away": "WAS",
+          "home": "MIN",
+          "away_score": 32,
+          "home_score": 48,
+          "phase": "playoffs"
+        },
+        {
+          "date": "2026-08-01",
+          "away": "MIN",
+          "home": "ALB",
+          "away_score": 56,
+          "home_score": 69,
+          "phase": "playoffs"
+        },
+        {
+          "date": "2026-08-02",
+          "away": "MIA",
+          "home": "NAS",
+          "away_score": 76,
+          "home_score": 92,
+          "phase": "playoffs"
+        },
+        {
+          "date": "2026-08-08",
+          "away": "ALB",
+          "home": "NAS",
+          "away_score": 53,
+          "home_score": 59,
+          "phase": "playoffs"
+        }
+      ],
+      "champion": "AF1_NAS_2026",
+      "runner_up": "AF1_ALB_2026",
+      "notes": "Oceanside Bombers and Stealth are one franchise; archive labels July 10 and July 18 as Stealth. Oregon expelled; Kentucky forfeit has no played score (published PF includes nominal 1). April 25 Nashville 48–3 corroborated by Indoor Football Index and published points totals."
+    }
+  }
 }
