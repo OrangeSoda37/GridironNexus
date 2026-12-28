@@ -1,0 +1,61 @@
+name: ARENA6 Ruleset Expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-ruleset-expansion
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Append and validate ARENA6
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PYCODE'
+          import copy, json
+          from pathlib import Path
+          p = Path('catalogs/rulesets.json')
+          d = json.loads(p.read_text(encoding='utf-8'))
+          before = copy.deepcopy(d)
+          expected = ['AMERICAN', 'NCAA', 'CANADIAN', 'SPRING', 'ARENA', 'INDOOR', 'HYBRID', 'CLASSIC', 'CONTINENTAL', 'LONDON1863', 'SIXMAN', 'EIGHTMAN', 'NINEMAN']
+          arena = json.loads('{"id":"ARENA6","name":"Six-Man Arena Football","emoji":"🏟️","quarters":4,"quarter_minutes":15,"players_per_side":6,"field_yards":50,"field_width_feet":85,"play_clock_seconds":20,"drives_min":12,"drives_max":16,"td_chance":5600,"fg_chance":0,"fg_accuracy":0,"turnover_chance":1400,"safety_chance":80,"rouge_chance":0,"pat_accuracy":6800,"two_point_accuracy":4600,"three_point_accuracy":0,"passing_weight":25,"rushing_weight":12,"two_attempt_pct":30,"touchdown_points":6,"field_goal_points":0,"kick_pat_points":0,"play_pat_points":1,"play_two_points":2,"safety_points":2,"kicking_allowed":false,"conversion_mode":"play_one_two","overtime":"paired_drives","mercy_rule":false,"historical_league":"TAL","historical_season":2024,"simulation_notes":"2024 six-on-six format only. No kicks, field goals or rouges; one- and two-point play conversions. Drive count, chance weights, conversion rates, quarter length and bounded paired-drive overtime are simulator parameters, not verified official timing/overtime regulations. Uses aggregate drive outcomes, not play-by-play throwoffs, surrenders or onside conversions.","sources":["https://www.kcrg.com/2024/05/21/kcrg-air-arena-league-football/","https://en.wikipedia.org/wiki/2024_The_Arena_League_season","https://www.ksnblocal4.com/2026/05/23/arena-football-vs-outdoor-football-rule-differences/"]}')
+          ids = [r['id'] for r in d['rulesets']]
+          assert ids[:13] == expected, 'Existing ruleset indices are not compatible with BDFD'
+          assert len(ids) == len(set(ids)), 'Duplicate ruleset ID'
+          if 'ARENA6' in ids:
+              assert ids.index('ARENA6') == 13 and d['rulesets'][13] == arena, 'Conflicting ARENA6 ruleset'
+          else:
+              assert len(ids) == 13, 'Index 13 is occupied; refusing to shift existing rulesets'
+              d['rulesets'].append(arena)
+          assert d['rulesets'][:13] == before['rulesets'][:13]
+          for k,v in before['league_defaults'].items():
+              assert d['league_defaults'][k] == v
+          # Initial TAL default for the 2024 catalog. Future TAL seasons need ARENA7.
+          assert d['league_defaults'].get('TAL','ARENA6') == 'ARENA6'
+          d['league_defaults']['TAL'] = 'ARENA6'
+          season_defaults = d.setdefault('league_season_defaults', {}).setdefault('TAL', {})
+          assert season_defaults.get('2024','ARENA6') == 'ARENA6'
+          season_defaults['2024'] = 'ARENA6'
+          assert d['rulesets'][13]['fg_chance'] == d['rulesets'][13]['rouge_chance'] == 0
+          assert d['rulesets'][13]['drives_max'] <= 16
+          assert d['rulesets'][13]['kicking_allowed'] is False
+          p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          assert json.loads(p.read_text(encoding='utf-8')) == d
+          print('Verified ARENA6 index 13 and all 13 previous rulesets and defaults.')
+          PYCODE
+      - name: Commit ruleset catalog
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add catalogs/rulesets.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add 2024 Six-Man Arena ruleset"
+            git push origin HEAD:main
+          fi
