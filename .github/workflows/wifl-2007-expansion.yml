@@ -1,0 +1,212 @@
+name: WIFL 2007 Historical Expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-wifl-historical
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install historical catalogs and embedded logos
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          from urllib.parse import quote
+          import base64, hashlib, json, os, re
+          def read(p): return json.loads(Path(p).read_text(encoding='utf-8'))
+          def save(p,d):
+              p=Path(p);p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def cat(n): return Path('catalogs')/(n+'.json')
+          data=json.loads('{"meta":{"AUS":{"name":"Augusta Spartans","extra":[],"note":"Won World Indoor Bowl I, 63\\u201360 over Columbus. Reuses Augusta Spartans identity from 2006 AIFL."},"COL":{"name":"Columbus Lions","extra":[],"note":"Best regular-season record; lost championship 60\\u201363 to Augusta. Existing franchise logo reused."},"OSG":{"name":"Osceola Ghostriders","extra":["Osceola Ghost Riders"],"note":"Lost semifinal 19\\u201325 to Augusta. Distinct from Carolina/AIFL Ghostriders."},"DBT":{"name":"Daytona Beach Thunder","extra":[],"note":"Did not qualify for playoffs; distinct from the 2008 ThunderBirds rebrand."}},"rows":{"2007":[{"c":"AUS","w":8,"l":6,"g":14,"pf":654,"pa":666,"actual_w":8,"stage":"champion","status":"played","v":[82,75,77,74,76,75],"overall":77},{"c":"COL","w":10,"l":4,"g":14,"pf":638,"pa":574,"actual_w":10,"stage":"runner_up","status":"played","v":[80,73,78,75,75,74],"overall":76},{"c":"OSG","w":6,"l":8,"g":14,"pf":657,"pa":610,"actual_w":6,"stage":"playoff","status":"played","v":[76,69,72,69,70,69],"overall":71},{"c":"DBT","w":4,"l":10,"g":14,"pf":562,"pa":661,"actual_w":4,"stage":"none","status":"played","v":[71,64,68,65,65,64],"overall":66}]},"paths":{"AUS":"aifl_historical/aus.png","COL":"aal/Columbus_Lions_2022(1).png","OSG":"wifl_historical/osg.png","DBT":"aifl_historical/dbt.png"},"digests":{"OSG":"783b2b645b55c4630e8f9f7877db6b52f6c0c9c110fe0fae7286b1d722fa2d84"},"placeholder":[]}')
+          meta,rows,paths,digests=(data[k] for k in ('meta','rows','paths','digests'))
+          placeholders=set(data['placeholder'])
+          root=Path('teams/historical');league='World Indoor Football League';version='WIFL_HIST_V1'
+          idx,br,lv,co,cb=[read(cat(n)) for n in ('team_index','browse','leagues','countries','country_browse')]
+          rules=read(cat('rulesets'))
+          assert any(x['id']=='ARENA' for x in rules['rulesets']),'Missing ARENA ruleset'
+          assert rules['league_defaults'].get('WIFL','ARENA')=='ARENA','Conflicting WIFL ruleset'
+          rules['league_defaults']['WIFL']='ARENA'
+          # Add a distinct historical league code; preserve all previously published AIF seasons.
+          assert all(len([x for x in lv['leagues'] if x['id']==i])==1 for i in ('AIF','AIFA','AIFL')),'Expected existing AIF, AIFA and AIFL catalogs'
+          modern={p:p.read_bytes() for glob in ('aif_*.json','aifa_*.json','aifl_*.json') for p in root.glob(glob)}
+          old_index={k:v for k,v in idx['teams'].items() if v['league']!='WIFL'}
+          assert all(v['league']=='WIFL' and int(v['season'])==2007 for k,v in idx['teams'].items() if v['league']=='WIFL')
+          entry=dict(id='WIFL',name=league,aliases=['WIFL',league],category='indoor',gender='men',type='indoor',file='teams/historical/wifl_2007.json',status='historical')
+          existing=[x for x in lv['leagues'] if x['id']=='WIFL']
+          assert not existing or existing==[entry],'Existing WIFL definition conflicts'
+          if not existing: lv['leagues'].append(entry)
+          usa_country=next(x for x in co['countries'] if x['id']=='USA')
+          if 'WIFL' not in usa_country['leagues']: usa_country['leagues'].append('WIFL')
+          # Read own workflow filename dynamically; assets remain in Git after workflow removal.
+          workflow_ref=os.environ['GITHUB_WORKFLOW_REF']
+          workflow=Path('.github/workflows')/workflow_ref.split('/.github/workflows/',1)[1].rsplit('@',1)[0]
+          raw=workflow.read_text(encoding='utf-8')
+          blocks=re.findall(r'^# LOGO BEGIN ([A-Z0-9]+)\n((?:^# [A-Za-z0-9+/=]+\n)+)^# LOGO END$',raw,re.M)
+          assert len(blocks)==len(digests)==1 and set(c for c,_ in blocks)==set(digests),'Missing or duplicate logo payload'
+          for c,lines in blocks:
+              b=base64.b64decode(''.join(x[2:] for x in lines.splitlines()),validate=True)
+              assert b.startswith(b'\x89PNG\r\n\x1a\n') and hashlib.sha256(b).hexdigest()==digests[c],c
+              p=Path('assets/logos')/paths[c]
+              p.parent.mkdir(parents=True,exist_ok=True)
+              if p.exists(): assert p.read_bytes()==b,f'Refusing to overwrite different logo: {p}'
+              else: p.write_bytes(b)
+          for c,path in paths.items():
+              assert (Path('assets/logos')/path).is_file(),f'Missing existing logo: {c}: {path}'
+          def page(k,title,body,aliases):
+              assert len(body.encode('utf-16-le'))//2<4000
+              br['pages'][k]=dict(title=title,body=body)
+              for a in aliases:
+                  for s in (a.lower(),a.lower().replace(' ','_')):
+                      assert br['aliases'].get(s,k)==k,f'Browse alias collision: {s}'
+                      br['aliases'][s]=k
+          keys=('passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline')
+          expected=0
+          for ys,rr in rows.items():
+              y=int(ys);file=str(root/f'wifl_{y}.json')
+              if Path(file).exists():
+                  assert read(file).get('rating_version')==version,f'Refusing to overwrite unrelated catalog {file}'
+              source='https://www.statscrew.com/indoorfootball/standings/l-WIFL/y-2007'
+              season_name=league
+              schedule=f'https://sites.google.com/view/indoor-football-database/wifl-{y}'
+              catalog=dict(schema=1,league='WIFL',name=season_name,country='United States',continent='NA',season=y,rating_version=version,season_status='historical',source=source,sources=[source,schedule,'https://www.oursportscentral.com/services/releases/augusta-wins-over-osceola-ghostriders/n-3493585','https://en.wikipedia.org/wiki/2007_World_Indoor_Football_League_season'],teams=[])
+              lines=[]
+              for pos,row in enumerate(rr):
+                  c=row['c'];n=meta[c]['name'];ident='WIFL_'+c;k=f'{ident}_{y}'
+                  v=row['v'];o=row['overall'];status=row['status'];hyp=status=='announced_never_played'
+                  assert len(v)==6 and all(10<=x<=200 for x in v) and o==(sum(v)+3)//6
+                  logo='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/'+quote(paths[c])
+                  names=[n]+meta[c]['extra']
+                  aliases=list(dict.fromkeys([c,ident,k,f'{c} {y}',f'WIFL {c}',f'WIFL {c} {y}',f'WIFL {ident} {y}']+[a for name in names for a in (name,f'{name} {y}',f'WIFL {name}',f'WIFL {name} {y}',f'{name} WIFL {y}',f'{name} WIFL')]))
+                  t=dict(id=ident,name=n,code=c,season=y,league='WIFL',logo=logo)
+                  if k in idx['teams']: assert idx['teams'][k]['file']==file,k
+                  idx['teams'][k]=dict(t,file=file,position=pos)
+                  for a in aliases:
+                      for s in (a.lower(),a.lower().replace(' ','_')):
+                          e=idx['lookup'].setdefault(s,{'keys':[]})
+                          if k not in e['keys'] and k not in e.get('all_keys',[]): e['keys'].append(k)
+                  basis=('Hypothetical estimate, no WIFL games; prior or later form considered only where documented.' if hyp else 'Estimated from published standings (wins, losses, points for and against); short samples regressed, playoff performance considered. Category splits are simulation estimates, not measured statistics. Regular-season scoring totals only.')
+                  if meta[c]['note']: basis+=' '+meta[c]['note']
+                  if status=='guest_replacement': basis+=' Conservative guest-team rating.'
+                  if row['g']!=row['w']+row['l'] and row['g']:
+                      basis+=' Known forfeits omitted from the scoring sample; official record retained.'
+                  record=dict(wins=row['w'],losses=row['l'],ties=0)
+                  sample=dict(games=row['g'],points_for=row['pf'],points_against=row['pa'],wins=row['actual_w']) if row['g'] else None
+                  team=dict(t,country='United States',continent='NA',aliases=aliases,playable=True,status='historical',default_ruleset='ARENA',rating_version=version,rating_status='provisional' if hyp or status=='guest_replacement' or row['g']<3 else 'estimated',rating_basis=basis,participation_status=status,hypothetical=hyp,champion=row['stage']=='champion',runner_up=row['stage']=='runner_up',postseason=row['stage'],regular_season_record=record,scoring_sample=sample,record_source='published_standings',historical_note=meta[c]['note'],overall=o,stats=dict(zip(keys,v)),logo_status='placeholder' if c in placeholders else 'provided' if c in digests else 'reused',emoji_name='wifl_'+c.lower(),emoji_id=None)
+                  catalog['teams'].append(team)
+                  tag=' 🏆' if team['champion'] else ' • runner-up' if team['runner_up'] else ''
+                  if hyp: tag+=' • hypothetical'
+                  elif status=='partial': tag+=' • partial'
+                  elif status=='guest_replacement': tag+=' • guest replacement'
+                  lines.append(f'`{k}` — {n} • {o}'+tag)
+                  expected+=1
+              save(file,catalog)
+              page('WIFL_'+ys,f'{season_name} — {ys}','\n'.join(lines),[f'WIFL {ys}',f'WIFL{ys}',f'{league} {ys}',f'{season_name} {ys}'])
+          years=sorted(map(int,rows),reverse=True)
+          page('WIFL',league,'\n'.join(f'`!leagues WIFL {y}` — {len(read(root/f"wifl_{y}.json")["teams"])} entries' for y in years)+'\nAll four clubs that played in 2007. Tallahassee joined after the season for the planned 2008 campaign and is excluded.', ['WIFL',league])
+          usa=cb['pages']['USA']['body']
+          line='`WIFL` — World Indoor Football League (2007)'
+          if line not in usa:
+              assert '`IFL` — Indoor Football League' in usa
+              usa=usa.replace('`IFL` — Indoor Football League','`IFL` — Indoor Football League\n'+line,1)
+          usa=re.sub(r'Total Registered Leagues: \d+',f"Total Registered Leagues: {len(usa_country['leagues'])}",usa)
+          cb['pages']['USA']['body']=usa
+          for n,d in [('team_index',idx),('browse',br),('country_browse',cb),('countries',co),('leagues',lv),('rulesets',rules)]: save(cat(n),d)
+          assert all(p.read_bytes()==b for p,b in modern.items())
+          assert all(idx['teams'][k]==v for k,v in old_index.items())
+          assert len({t['c'] for rr in rows.values() for t in rr})==4
+          print(f'Installed {expected} season records in WIFL 2007; 1 embedded logo + 3 existing logos.')
+          PY
+          python3 scripts/normalize_team_search.py
+          python3 scripts/build_team_search_shards.py
+          python3 - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          def read(p):return json.loads(Path(p).read_text(encoding='utf-8'))
+          index=read('catalogs/team_index.json')
+          browse=read('catalogs/browse.json')
+          manifest=read('catalogs/team_search_v1/manifest.json')
+          assert manifest['source_sha256']==hashlib.sha256(Path('catalogs/team_index.json').read_bytes()).hexdigest()
+          assert read('catalogs/rulesets.json')['league_defaults']['WIFL']=='ARENA'
+          count=0;codes=set()
+          for y in (2007,):
+              p=f'teams/historical/wifl_{y}.json';d=read(p)
+              assert len(d['teams'])==4
+              assert len({t['code'] for t in d['teams']})==len(d['teams'])
+              for pos,t in enumerate(d['teams']):
+                  key=t['id']+'_'+str(y);e=index['teams'][key]
+                  assert (e['file'],e['position'],e['logo'])==(p,pos,t['logo'])
+                  assert index['lookup'][key.lower()]['keys']==[key]
+                  for alias in (f'wifl {t["code"].lower()} {y}',f'{t["name"].lower()} {y}',f'wifl {t["name"].lower()} {y}'):
+                      a=index['lookup'][alias];assert key in a['keys']+a.get('all_keys',[]),(key,alias)
+                      prefix=alias[:2] if len(alias)>=2 and all(c in "abcdefghijklmnopqrstuvwxyz0123456789" for c in alias[:2]) else "other"
+                      shard=read(f'catalogs/team_search_v1/{prefix}.json')
+                      assert shard['lookup'][alias]==a and shard['teams'][key]==e
+                  assert t['default_ruleset']=='ARENA'
+                  assert len(t['stats'])==6 and all(10<=v<=200 for v in t['stats'].values())
+                  codes.add(t['code']);count+=1
+              assert sum(t['champion'] for t in d['teams'])==1
+              assert browse['aliases'][f'wifl {y}']==f'WIFL_{y}'
+          assert count==4 and len(codes)==4
+          assert all(f'AIF_{y}' in browse['pages'] for y in range(2024,2028))
+          assert all(f'AIFA_{y}' in browse['pages'] for y in range(2007,2011))
+          assert all(f'AIFL_{y}' in browse['pages'] for y in (2005,2006))
+          print(f'Verified {count} historical WIFL entries, all exact and season-qualified searches, champion, ARENA ruleset and prior AIF/AIFA/AIFL browsing.')
+          PY
+      - name: Commit validated expansion
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/logos/wifl_historical teams/historical/wifl_2007.json catalogs/team_index.json catalogs/browse.json catalogs/country_browse.json catalogs/countries.json catalogs/leagues.json catalogs/rulesets.json catalogs/team_search_v1
+          if ! git diff --cached --quiet; then
+            git commit -m "Add WIFL 2007 historical catalogs, logos and smart search"
+            git push origin HEAD:main
+          fi
+
+# LOGO BEGIN OSG
+# iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAMAAADQmBKKAAAAkFBMVEXVqKOtXleQJivp19PJiXigRjqplZUoDxHawrleX19jCxWaO0TCeXZ7g4M8QkK1fIE8
+# PUB6gX67xcPWvsC9wb3EfIGvgXdAPUA3Qj5/f4D+/v4AAAACAgKCAhV6AQ7///8yNTXu6OaqqqrW19a1trb///////9GR0fLx8d0dnYoKSlmaGhWV1eGh4cV
+# FhaUlpYFwmyvAAAAMHRSTlP///////////////////////////////////4A////BP//////kNf////////////68AMmAAALXUlEQVR42u1bCXvbuBEFCVuW
+# fB9JtmVpLq4WN/D//11nAFDXbuxoN5HUrxonFgQCxONgjjdgQv51ZkIugC6ALoAugC6ALoAugC6A/t8B/X5mcn4a+veZCRnOTC6ALoAugC6AfqqYnCX3Vp4L
+# IHMzjkKNmsozARRDdkKMjsd8HoDkIJNX4+gd4/BVnYFRh2B9GkFARZLRkwNaJT1W0cMgRnU6QFLgHvkxNTyjAwWNi9MB0qPng3TjWrxgZd9OBwhWly6FKIzK
+# mmmNuhKnA2TYaAdjBVE5+sCaqvgJjVoGpxnb2rNq2Cf0Mu7HfTl1HMopKpY8a3CSGE4MaFBm4HJogPwP5rNfTj/MAfbzywGhV/Fq2PksAEGS5yIWA5JnAUgz
+# LmMBFM4CkLIrC2rCTGbVOQB6shoyWgBANkdzYkBGGcFcSgy9XlvHkqUnBGRszKCZNMcgN0K2dSeL1NLraNHbky18yKnsg7PWnYigSR3NqqrGCoTlhbIqysE7
+# fhJAecxSVUBhsADIxTS6PETHFvIUgMB4HFoQKkcp2DQPBA3YmdBOhxMAMsVubLXnlNkYIWAjSCUdG83xAcVK6m31L27FYIxBE/fDswYeeXRArfDxuqYw+Amp
+# JNhkghvD0QFJ3DGWR4YqCgKsJq4ZI2BkRwckEAY3I0McGI14ninj2w1s5euxAdnCxWQWHpwLsRi15rD4i4kjA/LNkfKolUWirwCQQ4Nyde80Py4g7fGYKkL6
+# SrYEowiALGJJ7keKj58NiAcF5J4PAoJzwHgIFgXOhqpKo/efs9mfDUhaE6OSA0QeF0YdUENMYemRmK4E2x53yzKzYCRcsTEFiM6OGesVArEQIrkG7wtHNupS
+# 8EjIp8m7xEXJIR41hTgZEyGp49qQ4eVsKAIgZU2GOAl0MUC0jpB3tQg+PJojAjJeherYWUdpNPiaklxKbqyL3isfvE/xmBrSjuGWZCjJTAQ8m/2RzvHsGBT7
+# 4biRmhVcCqK1ZTsuZWDzwOfG4wICFWFJFgahjB13DRjxxaRd4MfM9oLBbmlr/JCt03tUSRiNuU0claB5DdsiYuAy73k4cgA5/PNDVvTzAeXA0hh4Ttwk/Ue6
+# LWA73QevY34ByY8WkqvIQqW0H3AkG5mJECbDcasOjZU8h+oZKuod+wW9jdpA9Pz+GfovqDqc8xlwgC0J6XZTqc9IKPlgnuPxvAzq+JCzAlKkFWdQa6yvZAl0
+# MY6OcyPp0QApDeIhLCoBm2PyxnyFVQy+fQH1UdJR+XqcXGYASgwacjuU8nJtQVyCdxVAEMy9koTy/MB/ABDkQfrZkQAH2e9Zb1iJeQoMWo2MxxaHTGCOaRcr
+# IEgvFg9EvfgEEDikZijBW+v/RNB3chnzHLzgs+dgz2MoI8CA8KNW9k6u1FyrsaBZWselLIaFHVT8EJDQbPUgoOw1KtvgVrYKRI7Wsklw74JdqC9fFGIvZ2KW
+# aZvVF5VfPD7HQx368vDwYCOPRQdAy0wtRDan+fw3xe0j/z4gumLRvJGnDuSJEPpCSRE8XOGl9cYfLVsp6G9DRGCKw9/S84RjB7IjdBDFx2I7FFaJsdnGs4V4
+# 5b+vIf4cJOn6qcktsaR+oXbMpLQ6lZyg6zHv/YICuwmUrGcRMu1IxxUuyV2LRSqF1BBxL4eF+MCo9Yp3sMgsPbHLfnqfpp6GGdC9SAIWX495h4sxmc20iVBs
+# bgCRhcI3HNk1tQgANBZE3KuP41BktKv3xdujhh7K2lP/xsZYAZH8QG+xryzZEL2S99osGlmWK1O9B8zwkNXAmebEVQCNYDgyxI9zGWeCTO8FQAd7v+g6khsg
+# mq0s1ybyKivoqft637fWsGjQwK76jsLvu/cyGm2RWCeQ2c+ryzG4+vr14RP6oZ7pXbnx3TqiS1rW7NE4C47pfmign+RCNYX2nMy6GgzheDpN24NAE+rVCEQj
+# qE2JVKpp9ynJt5aUvegJbc5FBtq/r/eiWshQgd1RiHKZVFszQzE17P0SgoXoJwugDohGgv3RMQ9IfqSsppywwtef1mU+lgedOvHQHKUbTP++KzOgr4IN4rFd
+# JrTZ+dQTqHm0ZaYg7FR9Y59iwHQmvTMt86bo0qd1mc8V0H1+IbNxkPcdDU0VEJoq1MJEo7MjIJtxj4oVd1RDDVS3bAY0ehshoVlIuNVYsaRO+UcBdWpB6vIz
+# oB6lRYKmoU65qCFMlc5ldnHtoATo+z6gFDEUsRRL9SigNy3qP035xIbKyrAoEIPaqD0dBen67a4eQrSVta/DBCiHb/VCZx6dprU5AxoD7Bgoplp2bEeNn1Ud
+# 4hEWvQbpCF121+DBsDp8dNdkCWaKPXBJURxyDZEBTB8Hl2EQJ8o3vABWFGidr9Yvx4XB9B7nI+OkTRg/UFEBRJnCBLUluFL5VKMzV6UJFdXeoA5Y1nbXlXxM
+# ns7zyoaxEJBVc2sa74A9jN7dfFZ1RMbJ1bbQYXlFoIuK8VkSbBLKVpx82x5EeLR08/Ue9nL1AB0welkAWYhFXMqtqhZBJqfD7GdGLPJiITZEbs5lIXC6m6gp
+# WS6XhOdR0yW2KBiC3RkEyXz0fOs7B8oD1GCJbQEBx4WAfFavA2NV28rHlQsCmZR+Diu/CvofQMP3sn3AMwveZOfYOWyO6NNKrgfhazG4Oew3CnbwoMn6lZga
+# oyww4VnMVp1YXg5Fa6Kz6lED/Xp7Awa2NNbRPYIWHVzmlcUaEZWsYkfdWgbS7OrGV/VyqrxbaeeyqTfC85+bvhtFGw1lPOnvqoCvljkvRUEsuvG2gzCaHopL
+# T+iUxMxMiWwdVwIT1aDlZ/b8DDmgCtBVPTdhjenm5gYGaQaft8T4FXzCnBCgA6gAXi7iYPD9hojc9ndvQzcHgscR4+tyAQGscZepB5f5E5IvjQKBoolz2p4U
+# mq0lOcv3GPRuQcqdesIJcpXbW2sX0yawY+oxTnzdcCcEMHS3BQ/AremX300bamV+I4eXQWzRTdvZbXpq7OPOCLKhUzXJvYhuqkyksbUB9VGepcX1NqUM6On8
+# yuEgQKIREVIzKiaYsmCnavYHWrTo6iLd0rRMU4yeAjepT0PWk5tS3yG0PnV0Zk1/AdAtpcP9tMXPANBMF2hlStN0Z2ZygC4JRp1pyc23VLYLi1lDkK8WZPD2
+# YEC8AerXD0kQENJDkSuyr4ux5mlkSnXdluaIKzxv2p48J+XORKgiw8GAIMHUe3aNNXfGPDUe1egCEeOqrjcDmuk2Yct58vvUUKxpQm9USouDARn2pT1kMRwo
+# g7SaAS3qRgEgS4plA6ftt8oBAGTQqaa7wm9gsgzjBtEtEYz+BUDLrjKjvqzB/dg0dC9EbRCoi+7rlhVAM6Pq74WjdxVZnTwEC5F1XURBuXW4DSlWWVBXCdI1
+# kA15VQgcUWpROZOUjTQBU2oUq6YWmen2ZODceJCtZo7Vk6wPBgRaRWZxDb5VuVIczdU1fAf2o4A+ASW6J5WqwMVXWmnUElwMIQ2VKHXDN+yGyYtKpcod4Rbi
+# cEC5AuquZq5kbszMmsgeVbqSD3SPYNFdogV+cL11fZkP97L8XEkT3LvSIRokdpB7qpa7dIoMMfC9nkqU1p9S0HvgUI1KXfHwcjCgb2FoPKidclBBl7UB9eEu
+# m8o7TKl08b3JcnsKV04eDMjjsVf5mf9gtCw/r5VC8YE34sCYnY/V+PyL15M2nFkH0lk4OEw8/IxR58054n5E2JwlcpM9C8Z/r1yW68kb3qr8Gs8BgDhLrApQ
+# IjcLc6XHtUv4Fc9gh8d58Eba+PXQBMwKzw6huly9/pVTWCOaKCX2ZNMBbGp38B+Gqq1W9N7bLOivfbXw9+QC6ALobwP6z5nJ5f9K/+/9X+kLoAugC6ALoAug
+# C6ALoAugC6Dzkv8C36FaN9Mt5/sAAAAASUVORK5CYII=
+# LOGO END
