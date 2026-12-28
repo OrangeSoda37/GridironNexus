@@ -3228,13 +3228,14 @@
       ]
     },
     "bal": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "NFL_BAL_2026",
         "IFA_BAL_2025",
+        "NAL_BAL_2021",
         "AAFC_BAL_1947"
       ],
-      "choices": "Baltimore Ravens (NFL, 2026) — `!stats NFL_BAL_2026`\nBaltimore Lightning (IFA, 2025) — `!stats IFA_BAL_2025`\nBaltimore Colts (AAFC, 1947) — `!stats AAFC_BAL_1947`",
+      "choices": "Baltimore Ravens (NFL, 2026) — `!stats NFL_BAL_2026`\nBaltimore Lightning (IFA, 2025) — `!stats IFA_BAL_2025`\nBaltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`\nBaltimore Colts (AAFC, 1947) — `!stats AAFC_BAL_1947`",
       "all_keys": [
         "NFL_BAL_2026",
         "IFA_BAL_2025",
@@ -3242,6 +3243,7 @@
         "NFL_BAL_2024",
         "NFL_BAL_2023",
         "NFL_BAL_2022",
+        "NAL_BAL_2021",
         "NFL_BAL_2021",
         "NFL_BAL_2020",
         "NFL_BAL_2019",
@@ -6825,12 +6827,13 @@
       ]
     },
     "jax": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFL_JAX_2027",
-        "NFL_JAX_2026"
+        "NFL_JAX_2026",
+        "NAL_JAX_2023"
       ],
-      "choices": "Jacksonville Sharks (IFL, 2027) — `!stats IFL_JAX_2027`\nJacksonville Jaguars (NFL, 2026) — `!stats NFL_JAX_2026`",
+      "choices": "Jacksonville Sharks (IFL, 2027) — `!stats IFL_JAX_2027`\nJacksonville Jaguars (NFL, 2026) — `!stats NFL_JAX_2026`\nJacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`",
       "all_keys": [
         "IFL_JAX_2027",
         "NFL_JAX_2026",
@@ -6840,8 +6843,11 @@
         "NFL_JAX_2024",
         "IFL_JAX_2024",
         "NFL_JAX_2023",
+        "NAL_JAX_2023",
         "NFL_JAX_2022",
+        "NAL_JAX_2022",
         "NFL_JAX_2021",
+        "NAL_JAX_2021",
         "NFL_JAX_2020",
         "NFL_JAX_2019",
         "NFL_JAX_2018",
@@ -11558,7 +11564,10 @@
         "UFL_COL_2026",
         "AAL_COL_2026",
         "NCFA_COL_2026",
-        "NAL_COL_2025"
+        "NAL_COL_2025",
+        "NAL_COL_2023",
+        "NAL_COL_2022",
+        "NAL_COL_2021"
       ]
     },
     "columbus aviators": {
@@ -11725,15 +11734,16 @@
       "choices": "Louisville Kings (UFL, 2026) — `!stats UFL_LOU_2026`"
     },
     "lou": {
-      "count": 5,
+      "count": 6,
       "keys": [
         "NCAA_FBS_LOU_2026",
         "UFL_LOU_2026",
         "AFL_2024_LOU_2024",
         "IFL_LOU_2021",
+        "NAL_LOU_2021",
         "AAL_LOU_2020"
       ],
-      "choices": "Louisville Cardinals (NCAA_FBS, 2026) — `!stats NCAA_FBS_LOU_2026`\nLouisville Kings (UFL, 2026) — `!stats UFL_LOU_2026`\nLouisiana VooDoo (AFL_2024, 2024) — `!stats AFL_2024_LOU_2024`\nLouisville Xtreme (IFL, 2021) — `!stats IFL_LOU_2021`\nLouisville Xtreme (AAL, 2020) — `!stats AAL_LOU_2020`"
+      "choices": "Louisville Cardinals (NCAA_FBS, 2026) — `!stats NCAA_FBS_LOU_2026`\nLouisville Kings (UFL, 2026) — `!stats UFL_LOU_2026`\nLouisiana VooDoo (AFL_2024, 2024) — `!stats AFL_2024_LOU_2024`\nLouisville Xtreme (IFL, 2021) — `!stats IFL_LOU_2021`\nLouisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`\nLouisville Xtreme (AAL, 2020) — `!stats AAL_LOU_2020`"
     },
     "louisville kings": {
       "count": 1,
@@ -11764,13 +11774,22 @@
       "choices": "Orlando Storm (UFL, 2026) — `!stats UFL_ORL_2026`"
     },
     "orl": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "UFL_ORL_2026",
         "AF1_ORL_2025",
-        "AFL_2024_ORL_2024"
+        "AFL_2024_ORL_2024",
+        "NAL_ORL_2023"
       ],
-      "choices": "Orlando Storm (UFL, 2026) — `!stats UFL_ORL_2026`\nOrlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`\nOrlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`"
+      "choices": "Orlando Storm (UFL, 2026) — `!stats UFL_ORL_2026`\nOrlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`\nOrlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`\nOrlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`",
+      "all_keys": [
+        "UFL_ORL_2026",
+        "AF1_ORL_2025",
+        "AFL_2024_ORL_2024",
+        "NAL_ORL_2023",
+        "NAL_ORL_2022",
+        "NAL_ORL_2021"
+      ]
     },
     "orlando storm": {
       "count": 1,
@@ -41467,15 +41486,26 @@
       "choices": "UAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`"
     },
     "alb": {
-      "count": 5,
+      "count": 6,
       "keys": [
         "AF1_ALB_2027",
         "USPORTS_ALB_2026",
         "NCAA_FCS_ALB_2026",
         "IFA_ALB_2025",
-        "AFL_2024_ALB_2024"
+        "AFL_2024_ALB_2024",
+        "NAL_ALB_2023"
       ],
-      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`\nAlberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`\nUAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`\nAlabama Beavers (IFA, 2025) — `!stats IFA_ALB_2025`\nAlbany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`"
+      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`\nAlberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`\nUAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`\nAlabama Beavers (IFA, 2025) — `!stats IFA_ALB_2025`\nAlbany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`\nAlbany Empire (NAL, 2023) — `!stats NAL_ALB_2023`",
+      "all_keys": [
+        "AF1_ALB_2027",
+        "USPORTS_ALB_2026",
+        "NCAA_FCS_ALB_2026",
+        "IFA_ALB_2025",
+        "AFL_2024_ALB_2024",
+        "NAL_ALB_2023",
+        "NAL_ALB_2022",
+        "NAL_ALB_2021"
+      ]
     },
     "fcs alb": {
       "count": 1,
@@ -43445,28 +43475,32 @@
       "choices": "Huntsville Astros (IFA, 2025) — `!stats IFA_HUA_2025`"
     },
     "tampa bay tornadoes": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFA_TBT_2025",
-        "AAL_TBT_2021"
+        "AAL_TBT_2021",
+        "NAL_TBT_2021"
       ],
-      "choices": "Tampa Bay Tornadoes (IFA, 2025) — `!stats IFA_TBT_2025`\nTampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`",
+      "choices": "Tampa Bay Tornadoes (IFA, 2025) — `!stats IFA_TBT_2025`\nTampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`\nTampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`",
       "all_keys": [
         "IFA_TBT_2025",
         "AAL_TBT_2021",
+        "NAL_TBT_2021",
         "AAL_TBT_2020"
       ]
     },
     "tbt": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFA_TBT_2025",
-        "AAL_TBT_2021"
+        "AAL_TBT_2021",
+        "NAL_TBT_2021"
       ],
-      "choices": "Tampa Bay Tornadoes (IFA, 2025) — `!stats IFA_TBT_2025`\nTampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`",
+      "choices": "Tampa Bay Tornadoes (IFA, 2025) — `!stats IFA_TBT_2025`\nTampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`\nTampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`",
       "all_keys": [
         "IFA_TBT_2025",
         "AAL_TBT_2021",
+        "NAL_TBT_2021",
         "AAL_TBT_2020"
       ]
     },
@@ -43740,11 +43774,12 @@
       "choices": "Las Vegas Kings (IFA, 2025) — `!stats IFA_LVK_2025`"
     },
     "baltimore lightning": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFA_BAL_2025"
+        "IFA_BAL_2025",
+        "NAL_BAL_2021"
       ],
-      "choices": "Baltimore Lightning (IFA, 2025) — `!stats IFA_BAL_2025`"
+      "choices": "Baltimore Lightning (IFA, 2025) — `!stats IFA_BAL_2025`\nBaltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
     },
     "lightning": {
       "count": 1,
@@ -58314,7 +58349,10 @@
       "all_keys": [
         "NCAA_DIII_CCO_2026",
         "NAL_CCO_2025",
-        "NAL_CCO_2024"
+        "NAL_CCO_2024",
+        "NAL_CCO_2023",
+        "NAL_CCO_2022",
+        "NAL_CCO_2021"
       ]
     },
     "ncaa_diii_cco": {
@@ -71874,7 +71912,10 @@
       "all_keys": [
         "AAL_COL_2027",
         "AAL_COL_2026",
-        "NAL_COL_2025"
+        "NAL_COL_2025",
+        "NAL_COL_2023",
+        "NAL_COL_2022",
+        "NAL_COL_2021"
       ]
     },
     "aal columbus lions": {
@@ -152025,16 +152066,20 @@
       "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`"
     },
     "orlando predators": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "AF1_ORL_2025",
         "AFL_2024_ORL_2024",
+        "NAL_ORL_2023",
         "AFL_US_ORL_2016"
       ],
-      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`\nOrlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`\nOrlando Predators (AFL_US, 2016) — `!stats AFL_US_ORL_2016`",
+      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`\nOrlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`\nOrlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`\nOrlando Predators (AFL_US, 2016) — `!stats AFL_US_ORL_2016`",
       "all_keys": [
         "AF1_ORL_2025",
         "AFL_2024_ORL_2024",
+        "NAL_ORL_2023",
+        "NAL_ORL_2022",
+        "NAL_ORL_2021",
         "AFL_US_ORL_2016",
         "AFL_US_ORL_2015",
         "AFL_US_ORL_2014",
@@ -152070,16 +152115,20 @@
       "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`"
     },
     "orlando_predators": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "AF1_ORL_2025",
         "AFL_2024_ORL_2024",
+        "NAL_ORL_2023",
         "AFL_US_ORL_2016"
       ],
-      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`\nOrlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`\nOrlando Predators (AFL_US, 2016) — `!stats AFL_US_ORL_2016`",
+      "choices": "Orlando Predators (AF1, 2025) — `!stats AF1_ORL_2025`\nOrlando Predators (AFL_2024, 2024) — `!stats AFL_2024_ORL_2024`\nOrlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`\nOrlando Predators (AFL_US, 2016) — `!stats AFL_US_ORL_2016`",
       "all_keys": [
         "AF1_ORL_2025",
         "AFL_2024_ORL_2024",
+        "NAL_ORL_2023",
+        "NAL_ORL_2022",
+        "NAL_ORL_2021",
         "AFL_US_ORL_2016",
         "AFL_US_ORL_2015",
         "AFL_US_ORL_2014",
@@ -170176,6 +170225,9 @@
       "all_keys": [
         "NAL_CCO_2025",
         "NAL_CCO_2024",
+        "NAL_CCO_2023",
+        "NAL_CCO_2022",
+        "NAL_CCO_2021",
         "AFL_US_CAR_2004",
         "AFL_US_CAR_2003",
         "AFL_US_CAR_2002",
@@ -170200,6 +170252,9 @@
       "all_keys": [
         "NAL_CCO_2025",
         "NAL_CCO_2024",
+        "NAL_CCO_2023",
+        "NAL_CCO_2022",
+        "NAL_CCO_2021",
         "AFL_US_CAR_2004",
         "AFL_US_CAR_2003",
         "AFL_US_CAR_2002",
@@ -187715,17 +187770,21 @@
       "choices": "Jacksonville Sharks (AFL_US, 2010) — `!stats AFL_US_JAX_2010`"
     },
     "jacksonville sharks": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFL_JAX_2027",
+        "NAL_JAX_2023",
         "AFL_US_JAX_2016"
       ],
-      "choices": "Jacksonville Sharks (IFL, 2027) — `!stats IFL_JAX_2027`\nJacksonville Sharks (AFL_US, 2016) — `!stats AFL_US_JAX_2016`",
+      "choices": "Jacksonville Sharks (IFL, 2027) — `!stats IFL_JAX_2027`\nJacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`\nJacksonville Sharks (AFL_US, 2016) — `!stats AFL_US_JAX_2016`",
       "all_keys": [
         "IFL_JAX_2027",
         "IFL_JAX_2026",
         "IFL_JAX_2025",
         "IFL_JAX_2024",
+        "NAL_JAX_2023",
+        "NAL_JAX_2022",
+        "NAL_JAX_2021",
         "AFL_US_JAX_2016",
         "AFL_US_JAX_2015",
         "AFL_US_JAX_2014",
@@ -187743,17 +187802,21 @@
       "choices": "Jacksonville Sharks (AFL_US, 2010) — `!stats AFL_US_JAX_2010`"
     },
     "jacksonville_sharks": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFL_JAX_2027",
+        "NAL_JAX_2023",
         "AFL_US_JAX_2016"
       ],
-      "choices": "Jacksonville Sharks (IFL, 2027) — `!stats IFL_JAX_2027`\nJacksonville Sharks (AFL_US, 2016) — `!stats AFL_US_JAX_2016`",
+      "choices": "Jacksonville Sharks (IFL, 2027) — `!stats IFL_JAX_2027`\nJacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`\nJacksonville Sharks (AFL_US, 2016) — `!stats AFL_US_JAX_2016`",
       "all_keys": [
         "IFL_JAX_2027",
         "IFL_JAX_2026",
         "IFL_JAX_2025",
         "IFL_JAX_2024",
+        "NAL_JAX_2023",
+        "NAL_JAX_2022",
+        "NAL_JAX_2021",
         "AFL_US_JAX_2016",
         "AFL_US_JAX_2015",
         "AFL_US_JAX_2014",
@@ -198119,12 +198182,16 @@
       "choices": "Albany Empire (AFL_US, 2018) — `!stats AFL_US_ALE_2018`"
     },
     "albany empire": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_ALB_2023",
         "AFL_US_ALE_2019"
       ],
-      "choices": "Albany Empire (AFL_US, 2019) — `!stats AFL_US_ALE_2019`",
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`\nAlbany Empire (AFL_US, 2019) — `!stats AFL_US_ALE_2019`",
       "all_keys": [
+        "NAL_ALB_2023",
+        "NAL_ALB_2022",
+        "NAL_ALB_2021",
         "AFL_US_ALE_2019",
         "AFL_US_ALE_2018"
       ]
@@ -198137,12 +198204,16 @@
       "choices": "Albany Empire (AFL_US, 2018) — `!stats AFL_US_ALE_2018`"
     },
     "albany_empire": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_ALB_2023",
         "AFL_US_ALE_2019"
       ],
-      "choices": "Albany Empire (AFL_US, 2019) — `!stats AFL_US_ALE_2019`",
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`\nAlbany Empire (AFL_US, 2019) — `!stats AFL_US_ALE_2019`",
       "all_keys": [
+        "NAL_ALB_2023",
+        "NAL_ALB_2022",
+        "NAL_ALB_2021",
         "AFL_US_ALE_2019",
         "AFL_US_ALE_2018"
       ]
@@ -226927,15 +226998,17 @@
       "choices": "Huntsville Astros (IFA, 2025) — `!stats IFA_HUA_2025`"
     },
     "tampa_bay_tornadoes": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFA_TBT_2025",
-        "AAL_TBT_2021"
+        "AAL_TBT_2021",
+        "NAL_TBT_2021"
       ],
-      "choices": "Tampa Bay Tornadoes (IFA, 2025) — `!stats IFA_TBT_2025`\nTampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`",
+      "choices": "Tampa Bay Tornadoes (IFA, 2025) — `!stats IFA_TBT_2025`\nTampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`\nTampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`",
       "all_keys": [
         "IFA_TBT_2025",
         "AAL_TBT_2021",
+        "NAL_TBT_2021",
         "AAL_TBT_2020"
       ]
     },
@@ -227045,11 +227118,12 @@
       "choices": "Las Vegas Kings (IFA, 2025) — `!stats IFA_LVK_2025`"
     },
     "baltimore_lightning": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFA_BAL_2025"
+        "IFA_BAL_2025",
+        "NAL_BAL_2021"
       ],
-      "choices": "Baltimore Lightning (IFA, 2025) — `!stats IFA_BAL_2025`"
+      "choices": "Baltimore Lightning (IFA, 2025) — `!stats IFA_BAL_2025`\nBaltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
     },
     "ifa_bal": {
       "count": 1,
@@ -232984,7 +233058,10 @@
       "all_keys": [
         "AAL_COL_2027",
         "AAL_COL_2026",
-        "NAL_COL_2025"
+        "NAL_COL_2025",
+        "NAL_COL_2023",
+        "NAL_COL_2022",
+        "NAL_COL_2021"
       ]
     },
     "columbus_lions_2027": {
@@ -286794,36 +286871,42 @@
       "choices": "Michigan Panthers (USFL, 1984) — `!stats USFL_MCH_1984`"
     },
     "san antonio gunslingers": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "IFL_SAG_2027",
+        "NAL_SAG_2023",
         "AAL_SAG_2021",
         "USFL_SAG_1985"
       ],
-      "choices": "San Antonio Gunslingers (IFL, 2027) — `!stats IFL_SAG_2027`\nSan Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`\nSan Antonio Gunslingers (USFL, 1985) — `!stats USFL_SAG_1985`",
+      "choices": "San Antonio Gunslingers (IFL, 2027) — `!stats IFL_SAG_2027`\nSan Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`\nSan Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`\nSan Antonio Gunslingers (USFL, 1985) — `!stats USFL_SAG_1985`",
       "all_keys": [
         "IFL_SAG_2027",
         "IFL_SAG_2026",
         "IFL_SAG_2025",
         "IFL_SAG_2024",
+        "NAL_SAG_2023",
+        "NAL_SAG_2022",
         "AAL_SAG_2021",
         "USFL_SAG_1985",
         "USFL_SAG_1984"
       ]
     },
     "san_antonio_gunslingers": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "IFL_SAG_2027",
+        "NAL_SAG_2023",
         "AAL_SAG_2021",
         "USFL_SAG_1985"
       ],
-      "choices": "San Antonio Gunslingers (IFL, 2027) — `!stats IFL_SAG_2027`\nSan Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`\nSan Antonio Gunslingers (USFL, 1985) — `!stats USFL_SAG_1985`",
+      "choices": "San Antonio Gunslingers (IFL, 2027) — `!stats IFL_SAG_2027`\nSan Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`\nSan Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`\nSan Antonio Gunslingers (USFL, 1985) — `!stats USFL_SAG_1985`",
       "all_keys": [
         "IFL_SAG_2027",
         "IFL_SAG_2026",
         "IFL_SAG_2025",
         "IFL_SAG_2024",
+        "NAL_SAG_2023",
+        "NAL_SAG_2022",
         "AAL_SAG_2021",
         "USFL_SAG_1985",
         "USFL_SAG_1984"
@@ -317417,18 +317500,21 @@
       "choices": "San Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`"
     },
     "sag": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "IFL_SAG_2027",
+        "NAL_SAG_2023",
         "AAL_SAG_2021",
         "IFL_SAG_2009"
       ],
-      "choices": "San Antonio Gunslingers (IFL, 2027) — `!stats IFL_SAG_2027`\nSan Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`\nSaginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`",
+      "choices": "San Antonio Gunslingers (IFL, 2027) — `!stats IFL_SAG_2027`\nSan Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`\nSan Antonio Gunslingers (AAL, 2021) — `!stats AAL_SAG_2021`\nSaginaw Sting (IFL, 2009) — `!stats IFL_SAG_2009`",
       "all_keys": [
         "IFL_SAG_2027",
         "IFL_SAG_2026",
         "IFL_SAG_2025",
         "IFL_SAG_2024",
+        "NAL_SAG_2023",
+        "NAL_SAG_2022",
         "AAL_SAG_2021",
         "IFL_SAG_2009"
       ]
@@ -317497,18 +317583,20 @@
       "choices": "St. Louis Bandits (AAL, 2021) — `!stats AAL_STL_2021`"
     },
     "tampa_bay_tornadoes_2021": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AAL_TBT_2021"
+        "AAL_TBT_2021",
+        "NAL_TBT_2021"
       ],
-      "choices": "Tampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`"
+      "choices": "Tampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`\nTampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`"
     },
     "tampa bay tornadoes 2021": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AAL_TBT_2021"
+        "AAL_TBT_2021",
+        "NAL_TBT_2021"
       ],
-      "choices": "Tampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`"
+      "choices": "Tampa Bay Tornadoes (AAL, 2021) — `!stats AAL_TBT_2021`\nTampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`"
     },
     "aal_tbt": {
       "count": 1,
@@ -319055,20 +319143,22 @@
       "choices": "Music City Fire (AAL, 2020) — `!stats AAL_MCF_2020`"
     },
     "louisville_xtreme": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFL_LOU_2021",
+        "NAL_LOU_2021",
         "AAL_LOU_2020"
       ],
-      "choices": "Louisville Xtreme (IFL, 2021) — `!stats IFL_LOU_2021`\nLouisville Xtreme (AAL, 2020) — `!stats AAL_LOU_2020`"
+      "choices": "Louisville Xtreme (IFL, 2021) — `!stats IFL_LOU_2021`\nLouisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`\nLouisville Xtreme (AAL, 2020) — `!stats AAL_LOU_2020`"
     },
     "louisville xtreme": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFL_LOU_2021",
+        "NAL_LOU_2021",
         "AAL_LOU_2020"
       ],
-      "choices": "Louisville Xtreme (IFL, 2021) — `!stats IFL_LOU_2021`\nLouisville Xtreme (AAL, 2020) — `!stats AAL_LOU_2020`"
+      "choices": "Louisville Xtreme (IFL, 2021) — `!stats IFL_LOU_2021`\nLouisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`\nLouisville Xtreme (AAL, 2020) — `!stats AAL_LOU_2020`"
     },
     "louisville_xtreme_2020": {
       "count": 1,
@@ -319274,18 +319364,20 @@
       "choices": "Pennsylvania Copperheads (AAL, 2020) — `!stats AAL_PCH_2020`"
     },
     "west virginia roughriders": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_WVR_2021",
         "AAL_WVR_2019"
       ],
-      "choices": "West Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`\nWest Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
     },
     "west_virginia_roughriders": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_WVR_2021",
         "AAL_WVR_2019"
       ],
-      "choices": "West Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`\nWest Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
     },
     "west_virginia_roughriders_2019": {
       "count": 1,
@@ -319337,11 +319429,12 @@
       "choices": "West Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
     },
     "wvr": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_WVR_2021",
         "AAL_WVR_2019"
       ],
-      "choices": "West Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`\nWest Virginia Roughriders (AAL, 2019) — `!stats AAL_WVR_2019`"
     },
     "carolina_energy": {
       "count": 1,
@@ -319681,23 +319774,27 @@
       "choices": "Peach State Cats (AAL, 2019) — `!stats AAL_PSC_2019`"
     },
     "jersey_flight": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_JFL_2021",
         "AAL_JFL_2019"
       ],
-      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`",
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`\nJersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`",
       "all_keys": [
+        "NAL_JFL_2021",
         "AAL_JFL_2019",
         "AAL_JFL_2018"
       ]
     },
     "jersey flight": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_JFL_2021",
         "AAL_JFL_2019"
       ],
-      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`",
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`\nJersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`",
       "all_keys": [
+        "NAL_JFL_2021",
         "AAL_JFL_2019",
         "AAL_JFL_2018"
       ]
@@ -319756,12 +319853,14 @@
       "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`"
     },
     "jfl": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "NAL_JFL_2021",
         "AAL_JFL_2019"
       ],
-      "choices": "Jersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`",
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`\nJersey Flight (AAL, 2019) — `!stats AAL_JFL_2019`",
       "all_keys": [
+        "NAL_JFL_2021",
         "AAL_JFL_2019",
         "AAL_JFL_2018"
       ]
@@ -331490,18 +331589,20 @@
       "choices": "Northern Arizona Wranglers (IFL, 2021) — `!stats IFL_NAW_2021`"
     },
     "louisville xtreme 2021": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_LOU_2021"
+        "IFL_LOU_2021",
+        "NAL_LOU_2021"
       ],
-      "choices": "Louisville Xtreme (IFL, 2021) — `!stats IFL_LOU_2021`"
+      "choices": "Louisville Xtreme (IFL, 2021) — `!stats IFL_LOU_2021`\nLouisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`"
     },
     "louisville_xtreme_2021": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_LOU_2021"
+        "IFL_LOU_2021",
+        "NAL_LOU_2021"
       ],
-      "choices": "Louisville Xtreme (IFL, 2021) — `!stats IFL_LOU_2021`"
+      "choices": "Louisville Xtreme (IFL, 2021) — `!stats IFL_LOU_2021`\nLouisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`"
     },
     "louisville xtreme ifl 2021": {
       "count": 1,
@@ -331532,18 +331633,20 @@
       "choices": "Louisville Xtreme (IFL, 2021) — `!stats IFL_LOU_2021`"
     },
     "lou_2021": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_LOU_2021"
+        "IFL_LOU_2021",
+        "NAL_LOU_2021"
       ],
-      "choices": "Louisville Xtreme (IFL, 2021) — `!stats IFL_LOU_2021`"
+      "choices": "Louisville Xtreme (IFL, 2021) — `!stats IFL_LOU_2021`\nLouisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`"
     },
     "lou 2021": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_LOU_2021"
+        "IFL_LOU_2021",
+        "NAL_LOU_2021"
       ],
-      "choices": "Louisville Xtreme (IFL, 2021) — `!stats IFL_LOU_2021`"
+      "choices": "Louisville Xtreme (IFL, 2021) — `!stats IFL_LOU_2021`\nLouisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`"
     },
     "ifl_louisville_xtreme": {
       "count": 1,
@@ -348866,7 +348969,10 @@
       "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`",
       "all_keys": [
         "NAL_CCO_2025",
-        "NAL_CCO_2024"
+        "NAL_CCO_2024",
+        "NAL_CCO_2023",
+        "NAL_CCO_2022",
+        "NAL_CCO_2021"
       ]
     },
     "nal_cco_2024": {
@@ -348912,7 +349018,10 @@
       "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`",
       "all_keys": [
         "NAL_CCO_2025",
-        "NAL_CCO_2024"
+        "NAL_CCO_2024",
+        "NAL_CCO_2023",
+        "NAL_CCO_2022",
+        "NAL_CCO_2021"
       ]
     },
     "nal cco 2024": {
@@ -348930,7 +349039,10 @@
       "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`",
       "all_keys": [
         "NAL_CCO_2025",
-        "NAL_CCO_2024"
+        "NAL_CCO_2024",
+        "NAL_CCO_2023",
+        "NAL_CCO_2022",
+        "NAL_CCO_2021"
       ]
     },
     "nal_carolina_cobras": {
@@ -348941,7 +349053,10 @@
       "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`",
       "all_keys": [
         "NAL_CCO_2025",
-        "NAL_CCO_2024"
+        "NAL_CCO_2024",
+        "NAL_CCO_2023",
+        "NAL_CCO_2022",
+        "NAL_CCO_2021"
       ]
     },
     "nal carolina cobras 2024": {
@@ -348980,7 +349095,10 @@
       "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`",
       "all_keys": [
         "NAL_CCO_2025",
-        "NAL_CCO_2024"
+        "NAL_CCO_2024",
+        "NAL_CCO_2023",
+        "NAL_CCO_2022",
+        "NAL_CCO_2021"
       ]
     },
     "carolina_cobras_nal": {
@@ -348991,7 +349109,10 @@
       "choices": "Carolina Cobras (NAL, 2025) — `!stats NAL_CCO_2025`",
       "all_keys": [
         "NAL_CCO_2025",
-        "NAL_CCO_2024"
+        "NAL_CCO_2024",
+        "NAL_CCO_2023",
+        "NAL_CCO_2022",
+        "NAL_CCO_2021"
       ]
     },
     "colorado spartans": {
@@ -350042,7 +350163,13 @@
       "keys": [
         "NAL_COL_2025"
       ],
-      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`",
+      "all_keys": [
+        "NAL_COL_2025",
+        "NAL_COL_2023",
+        "NAL_COL_2022",
+        "NAL_COL_2021"
+      ]
     },
     "nal_col_2025": {
       "count": 1,
@@ -350084,7 +350211,13 @@
       "keys": [
         "NAL_COL_2025"
       ],
-      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`",
+      "all_keys": [
+        "NAL_COL_2025",
+        "NAL_COL_2023",
+        "NAL_COL_2022",
+        "NAL_COL_2021"
+      ]
     },
     "nal col 2025": {
       "count": 1,
@@ -350098,14 +350231,26 @@
       "keys": [
         "NAL_COL_2025"
       ],
-      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`",
+      "all_keys": [
+        "NAL_COL_2025",
+        "NAL_COL_2023",
+        "NAL_COL_2022",
+        "NAL_COL_2021"
+      ]
     },
     "nal_columbus_lions": {
       "count": 1,
       "keys": [
         "NAL_COL_2025"
       ],
-      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`",
+      "all_keys": [
+        "NAL_COL_2025",
+        "NAL_COL_2023",
+        "NAL_COL_2022",
+        "NAL_COL_2021"
+      ]
     },
     "nal columbus lions 2025": {
       "count": 1,
@@ -350140,14 +350285,26 @@
       "keys": [
         "NAL_COL_2025"
       ],
-      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`",
+      "all_keys": [
+        "NAL_COL_2025",
+        "NAL_COL_2023",
+        "NAL_COL_2022",
+        "NAL_COL_2021"
+      ]
     },
     "columbus_lions_nal": {
       "count": 1,
       "keys": [
         "NAL_COL_2025"
       ],
-      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`"
+      "choices": "Columbus Lions (NAL, 2025) — `!stats NAL_COL_2025`",
+      "all_keys": [
+        "NAL_COL_2025",
+        "NAL_COL_2023",
+        "NAL_COL_2022",
+        "NAL_COL_2021"
+      ]
     },
     "nal_scb_2025": {
       "count": 1,
@@ -352817,6 +352974,2395 @@
         "NAL_LRX_2027"
       ],
       "choices": "Louisiana Rouxgaroux (NAL, 2027) — `!stats NAL_LRX_2027`"
+    },
+    "nal_alb": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2023"
+      ],
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`",
+      "all_keys": [
+        "NAL_ALB_2023",
+        "NAL_ALB_2022",
+        "NAL_ALB_2021"
+      ]
+    },
+    "nal_alb_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2021"
+      ],
+      "choices": "Albany Empire (NAL, 2021) — `!stats NAL_ALB_2021`"
+    },
+    "albany empire 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2021"
+      ],
+      "choices": "Albany Empire (NAL, 2021) — `!stats NAL_ALB_2021`"
+    },
+    "albany_empire_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2021"
+      ],
+      "choices": "Albany Empire (NAL, 2021) — `!stats NAL_ALB_2021`"
+    },
+    "alb 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2021"
+      ],
+      "choices": "Albany Empire (NAL, 2021) — `!stats NAL_ALB_2021`"
+    },
+    "alb_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2021"
+      ],
+      "choices": "Albany Empire (NAL, 2021) — `!stats NAL_ALB_2021`"
+    },
+    "nal alb": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2023"
+      ],
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`",
+      "all_keys": [
+        "NAL_ALB_2023",
+        "NAL_ALB_2022",
+        "NAL_ALB_2021"
+      ]
+    },
+    "nal alb 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2021"
+      ],
+      "choices": "Albany Empire (NAL, 2021) — `!stats NAL_ALB_2021`"
+    },
+    "nal albany empire": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2023"
+      ],
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`",
+      "all_keys": [
+        "NAL_ALB_2023",
+        "NAL_ALB_2022",
+        "NAL_ALB_2021"
+      ]
+    },
+    "nal_albany_empire": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2023"
+      ],
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`",
+      "all_keys": [
+        "NAL_ALB_2023",
+        "NAL_ALB_2022",
+        "NAL_ALB_2021"
+      ]
+    },
+    "nal albany empire 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2021"
+      ],
+      "choices": "Albany Empire (NAL, 2021) — `!stats NAL_ALB_2021`"
+    },
+    "nal_albany_empire_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2021"
+      ],
+      "choices": "Albany Empire (NAL, 2021) — `!stats NAL_ALB_2021`"
+    },
+    "albany empire nal 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2021"
+      ],
+      "choices": "Albany Empire (NAL, 2021) — `!stats NAL_ALB_2021`"
+    },
+    "albany_empire_nal_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2021"
+      ],
+      "choices": "Albany Empire (NAL, 2021) — `!stats NAL_ALB_2021`"
+    },
+    "albany empire nal": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2023"
+      ],
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`",
+      "all_keys": [
+        "NAL_ALB_2023",
+        "NAL_ALB_2022",
+        "NAL_ALB_2021"
+      ]
+    },
+    "albany_empire_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2023"
+      ],
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`",
+      "all_keys": [
+        "NAL_ALB_2023",
+        "NAL_ALB_2022",
+        "NAL_ALB_2021"
+      ]
+    },
+    "nal_col_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2021"
+      ],
+      "choices": "Columbus Lions (NAL, 2021) — `!stats NAL_COL_2021`"
+    },
+    "columbus lions 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2021"
+      ],
+      "choices": "Columbus Lions (NAL, 2021) — `!stats NAL_COL_2021`"
+    },
+    "columbus_lions_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2021"
+      ],
+      "choices": "Columbus Lions (NAL, 2021) — `!stats NAL_COL_2021`"
+    },
+    "col 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2021"
+      ],
+      "choices": "Columbus Lions (NAL, 2021) — `!stats NAL_COL_2021`"
+    },
+    "col_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2021"
+      ],
+      "choices": "Columbus Lions (NAL, 2021) — `!stats NAL_COL_2021`"
+    },
+    "nal col 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2021"
+      ],
+      "choices": "Columbus Lions (NAL, 2021) — `!stats NAL_COL_2021`"
+    },
+    "nal columbus lions 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2021"
+      ],
+      "choices": "Columbus Lions (NAL, 2021) — `!stats NAL_COL_2021`"
+    },
+    "nal_columbus_lions_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2021"
+      ],
+      "choices": "Columbus Lions (NAL, 2021) — `!stats NAL_COL_2021`"
+    },
+    "columbus lions nal 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2021"
+      ],
+      "choices": "Columbus Lions (NAL, 2021) — `!stats NAL_COL_2021`"
+    },
+    "columbus_lions_nal_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2021"
+      ],
+      "choices": "Columbus Lions (NAL, 2021) — `!stats NAL_COL_2021`"
+    },
+    "nal_cco_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2021"
+      ],
+      "choices": "Carolina Cobras (NAL, 2021) — `!stats NAL_CCO_2021`"
+    },
+    "carolina cobras 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2021"
+      ],
+      "choices": "Carolina Cobras (NAL, 2021) — `!stats NAL_CCO_2021`"
+    },
+    "carolina_cobras_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2021"
+      ],
+      "choices": "Carolina Cobras (NAL, 2021) — `!stats NAL_CCO_2021`"
+    },
+    "cco 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2021"
+      ],
+      "choices": "Carolina Cobras (NAL, 2021) — `!stats NAL_CCO_2021`"
+    },
+    "cco_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2021"
+      ],
+      "choices": "Carolina Cobras (NAL, 2021) — `!stats NAL_CCO_2021`"
+    },
+    "nal cco 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2021"
+      ],
+      "choices": "Carolina Cobras (NAL, 2021) — `!stats NAL_CCO_2021`"
+    },
+    "nal carolina cobras 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2021"
+      ],
+      "choices": "Carolina Cobras (NAL, 2021) — `!stats NAL_CCO_2021`"
+    },
+    "nal_carolina_cobras_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2021"
+      ],
+      "choices": "Carolina Cobras (NAL, 2021) — `!stats NAL_CCO_2021`"
+    },
+    "carolina cobras nal 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2021"
+      ],
+      "choices": "Carolina Cobras (NAL, 2021) — `!stats NAL_CCO_2021`"
+    },
+    "carolina_cobras_nal_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2021"
+      ],
+      "choices": "Carolina Cobras (NAL, 2021) — `!stats NAL_CCO_2021`"
+    },
+    "nal_orl": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2023"
+      ],
+      "choices": "Orlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`",
+      "all_keys": [
+        "NAL_ORL_2023",
+        "NAL_ORL_2022",
+        "NAL_ORL_2021"
+      ]
+    },
+    "nal_orl_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2021"
+      ],
+      "choices": "Orlando Predators (NAL, 2021) — `!stats NAL_ORL_2021`"
+    },
+    "orlando predators 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2021"
+      ],
+      "choices": "Orlando Predators (NAL, 2021) — `!stats NAL_ORL_2021`"
+    },
+    "orlando_predators_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2021"
+      ],
+      "choices": "Orlando Predators (NAL, 2021) — `!stats NAL_ORL_2021`"
+    },
+    "orl 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2021"
+      ],
+      "choices": "Orlando Predators (NAL, 2021) — `!stats NAL_ORL_2021`"
+    },
+    "orl_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2021"
+      ],
+      "choices": "Orlando Predators (NAL, 2021) — `!stats NAL_ORL_2021`"
+    },
+    "nal orl": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2023"
+      ],
+      "choices": "Orlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`",
+      "all_keys": [
+        "NAL_ORL_2023",
+        "NAL_ORL_2022",
+        "NAL_ORL_2021"
+      ]
+    },
+    "nal orl 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2021"
+      ],
+      "choices": "Orlando Predators (NAL, 2021) — `!stats NAL_ORL_2021`"
+    },
+    "nal orlando predators": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2023"
+      ],
+      "choices": "Orlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`",
+      "all_keys": [
+        "NAL_ORL_2023",
+        "NAL_ORL_2022",
+        "NAL_ORL_2021"
+      ]
+    },
+    "nal_orlando_predators": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2023"
+      ],
+      "choices": "Orlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`",
+      "all_keys": [
+        "NAL_ORL_2023",
+        "NAL_ORL_2022",
+        "NAL_ORL_2021"
+      ]
+    },
+    "nal orlando predators 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2021"
+      ],
+      "choices": "Orlando Predators (NAL, 2021) — `!stats NAL_ORL_2021`"
+    },
+    "nal_orlando_predators_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2021"
+      ],
+      "choices": "Orlando Predators (NAL, 2021) — `!stats NAL_ORL_2021`"
+    },
+    "orlando predators nal 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2021"
+      ],
+      "choices": "Orlando Predators (NAL, 2021) — `!stats NAL_ORL_2021`"
+    },
+    "orlando_predators_nal_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2021"
+      ],
+      "choices": "Orlando Predators (NAL, 2021) — `!stats NAL_ORL_2021`"
+    },
+    "orlando predators nal": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2023"
+      ],
+      "choices": "Orlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`",
+      "all_keys": [
+        "NAL_ORL_2023",
+        "NAL_ORL_2022",
+        "NAL_ORL_2021"
+      ]
+    },
+    "orlando_predators_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2023"
+      ],
+      "choices": "Orlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`",
+      "all_keys": [
+        "NAL_ORL_2023",
+        "NAL_ORL_2022",
+        "NAL_ORL_2021"
+      ]
+    },
+    "nal_jax": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2023"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`",
+      "all_keys": [
+        "NAL_JAX_2023",
+        "NAL_JAX_2022",
+        "NAL_JAX_2021"
+      ]
+    },
+    "nal_jax_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2021"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2021) — `!stats NAL_JAX_2021`"
+    },
+    "jacksonville sharks 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2021"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2021) — `!stats NAL_JAX_2021`"
+    },
+    "jacksonville_sharks_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2021"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2021) — `!stats NAL_JAX_2021`"
+    },
+    "jax 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2021"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2021) — `!stats NAL_JAX_2021`"
+    },
+    "jax_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2021"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2021) — `!stats NAL_JAX_2021`"
+    },
+    "nal jax": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2023"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`",
+      "all_keys": [
+        "NAL_JAX_2023",
+        "NAL_JAX_2022",
+        "NAL_JAX_2021"
+      ]
+    },
+    "nal jax 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2021"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2021) — `!stats NAL_JAX_2021`"
+    },
+    "nal jacksonville sharks": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2023"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`",
+      "all_keys": [
+        "NAL_JAX_2023",
+        "NAL_JAX_2022",
+        "NAL_JAX_2021"
+      ]
+    },
+    "nal_jacksonville_sharks": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2023"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`",
+      "all_keys": [
+        "NAL_JAX_2023",
+        "NAL_JAX_2022",
+        "NAL_JAX_2021"
+      ]
+    },
+    "nal jacksonville sharks 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2021"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2021) — `!stats NAL_JAX_2021`"
+    },
+    "nal_jacksonville_sharks_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2021"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2021) — `!stats NAL_JAX_2021`"
+    },
+    "jacksonville sharks nal 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2021"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2021) — `!stats NAL_JAX_2021`"
+    },
+    "jacksonville_sharks_nal_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2021"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2021) — `!stats NAL_JAX_2021`"
+    },
+    "jacksonville sharks nal": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2023"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`",
+      "all_keys": [
+        "NAL_JAX_2023",
+        "NAL_JAX_2022",
+        "NAL_JAX_2021"
+      ]
+    },
+    "jacksonville_sharks_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2023"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`",
+      "all_keys": [
+        "NAL_JAX_2023",
+        "NAL_JAX_2022",
+        "NAL_JAX_2021"
+      ]
+    },
+    "nal_jfl": {
+      "count": 1,
+      "keys": [
+        "NAL_JFL_2021"
+      ],
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`"
+    },
+    "nal_jfl_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JFL_2021"
+      ],
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`"
+    },
+    "jersey flight 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JFL_2021"
+      ],
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`"
+    },
+    "jersey_flight_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JFL_2021"
+      ],
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`"
+    },
+    "jfl 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JFL_2021"
+      ],
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`"
+    },
+    "jfl_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JFL_2021"
+      ],
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`"
+    },
+    "nal jfl": {
+      "count": 1,
+      "keys": [
+        "NAL_JFL_2021"
+      ],
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`"
+    },
+    "nal jfl 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JFL_2021"
+      ],
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`"
+    },
+    "nal jersey flight": {
+      "count": 1,
+      "keys": [
+        "NAL_JFL_2021"
+      ],
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`"
+    },
+    "nal_jersey_flight": {
+      "count": 1,
+      "keys": [
+        "NAL_JFL_2021"
+      ],
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`"
+    },
+    "nal jersey flight 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JFL_2021"
+      ],
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`"
+    },
+    "nal_jersey_flight_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JFL_2021"
+      ],
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`"
+    },
+    "jersey flight nal 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JFL_2021"
+      ],
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`"
+    },
+    "jersey_flight_nal_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_JFL_2021"
+      ],
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`"
+    },
+    "jersey flight nal": {
+      "count": 1,
+      "keys": [
+        "NAL_JFL_2021"
+      ],
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`"
+    },
+    "jersey_flight_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_JFL_2021"
+      ],
+      "choices": "Jersey Flight (NAL, 2021) — `!stats NAL_JFL_2021`"
+    },
+    "nal_bal": {
+      "count": 1,
+      "keys": [
+        "NAL_BAL_2021"
+      ],
+      "choices": "Baltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
+    },
+    "nal_bal_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_BAL_2021"
+      ],
+      "choices": "Baltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
+    },
+    "baltimore lightning 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_BAL_2021"
+      ],
+      "choices": "Baltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
+    },
+    "baltimore_lightning_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_BAL_2021"
+      ],
+      "choices": "Baltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
+    },
+    "bal 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_BAL_2021"
+      ],
+      "choices": "Baltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
+    },
+    "bal_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_BAL_2021"
+      ],
+      "choices": "Baltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
+    },
+    "nal bal": {
+      "count": 1,
+      "keys": [
+        "NAL_BAL_2021"
+      ],
+      "choices": "Baltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
+    },
+    "nal bal 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_BAL_2021"
+      ],
+      "choices": "Baltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
+    },
+    "nal baltimore lightning": {
+      "count": 1,
+      "keys": [
+        "NAL_BAL_2021"
+      ],
+      "choices": "Baltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
+    },
+    "nal_baltimore_lightning": {
+      "count": 1,
+      "keys": [
+        "NAL_BAL_2021"
+      ],
+      "choices": "Baltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
+    },
+    "nal baltimore lightning 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_BAL_2021"
+      ],
+      "choices": "Baltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
+    },
+    "nal_baltimore_lightning_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_BAL_2021"
+      ],
+      "choices": "Baltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
+    },
+    "baltimore lightning nal 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_BAL_2021"
+      ],
+      "choices": "Baltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
+    },
+    "baltimore_lightning_nal_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_BAL_2021"
+      ],
+      "choices": "Baltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
+    },
+    "baltimore lightning nal": {
+      "count": 1,
+      "keys": [
+        "NAL_BAL_2021"
+      ],
+      "choices": "Baltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
+    },
+    "baltimore_lightning_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_BAL_2021"
+      ],
+      "choices": "Baltimore Lightning (NAL, 2021) — `!stats NAL_BAL_2021`"
+    },
+    "nal_lou": {
+      "count": 1,
+      "keys": [
+        "NAL_LOU_2021"
+      ],
+      "choices": "Louisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`"
+    },
+    "nal_lou_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_LOU_2021"
+      ],
+      "choices": "Louisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`"
+    },
+    "nal lou": {
+      "count": 1,
+      "keys": [
+        "NAL_LOU_2021"
+      ],
+      "choices": "Louisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`"
+    },
+    "nal lou 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_LOU_2021"
+      ],
+      "choices": "Louisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`"
+    },
+    "nal louisville xtreme": {
+      "count": 1,
+      "keys": [
+        "NAL_LOU_2021"
+      ],
+      "choices": "Louisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`"
+    },
+    "nal_louisville_xtreme": {
+      "count": 1,
+      "keys": [
+        "NAL_LOU_2021"
+      ],
+      "choices": "Louisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`"
+    },
+    "nal louisville xtreme 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_LOU_2021"
+      ],
+      "choices": "Louisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`"
+    },
+    "nal_louisville_xtreme_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_LOU_2021"
+      ],
+      "choices": "Louisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`"
+    },
+    "louisville xtreme nal 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_LOU_2021"
+      ],
+      "choices": "Louisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`"
+    },
+    "louisville_xtreme_nal_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_LOU_2021"
+      ],
+      "choices": "Louisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`"
+    },
+    "louisville xtreme nal": {
+      "count": 1,
+      "keys": [
+        "NAL_LOU_2021"
+      ],
+      "choices": "Louisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`"
+    },
+    "louisville_xtreme_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_LOU_2021"
+      ],
+      "choices": "Louisville Xtreme (NAL, 2021) — `!stats NAL_LOU_2021`"
+    },
+    "ontario bandits": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "ontario_bandits": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "onb": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "nal_onb": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "nal_onb_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "ontario bandits 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "ontario_bandits_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "onb 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "onb_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "nal onb": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "nal onb 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "nal ontario bandits": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "nal_ontario_bandits": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "nal ontario bandits 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "nal_ontario_bandits_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "ontario bandits nal 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "ontario_bandits_nal_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "ontario bandits nal": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "ontario_bandits_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_ONB_2021"
+      ],
+      "choices": "Ontario Bandits (NAL, 2021) — `!stats NAL_ONB_2021`"
+    },
+    "nal_tbt": {
+      "count": 1,
+      "keys": [
+        "NAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`"
+    },
+    "nal_tbt_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`"
+    },
+    "tbt 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`"
+    },
+    "tbt_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`"
+    },
+    "nal tbt": {
+      "count": 1,
+      "keys": [
+        "NAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`"
+    },
+    "nal tbt 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`"
+    },
+    "nal tampa bay tornadoes": {
+      "count": 1,
+      "keys": [
+        "NAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`"
+    },
+    "nal_tampa_bay_tornadoes": {
+      "count": 1,
+      "keys": [
+        "NAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`"
+    },
+    "nal tampa bay tornadoes 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`"
+    },
+    "nal_tampa_bay_tornadoes_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`"
+    },
+    "tampa bay tornadoes nal 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`"
+    },
+    "tampa_bay_tornadoes_nal_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`"
+    },
+    "tampa bay tornadoes nal": {
+      "count": 1,
+      "keys": [
+        "NAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`"
+    },
+    "tampa_bay_tornadoes_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_TBT_2021"
+      ],
+      "choices": "Tampa Bay Tornadoes (NAL, 2021) — `!stats NAL_TBT_2021`"
+    },
+    "nal_wvr": {
+      "count": 1,
+      "keys": [
+        "NAL_WVR_2021"
+      ],
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`"
+    },
+    "nal_wvr_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_WVR_2021"
+      ],
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`"
+    },
+    "west virginia roughriders 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_WVR_2021"
+      ],
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`"
+    },
+    "west_virginia_roughriders_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_WVR_2021"
+      ],
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`"
+    },
+    "wvr 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_WVR_2021"
+      ],
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`"
+    },
+    "wvr_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_WVR_2021"
+      ],
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`"
+    },
+    "nal wvr": {
+      "count": 1,
+      "keys": [
+        "NAL_WVR_2021"
+      ],
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`"
+    },
+    "nal wvr 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_WVR_2021"
+      ],
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`"
+    },
+    "nal west virginia roughriders": {
+      "count": 1,
+      "keys": [
+        "NAL_WVR_2021"
+      ],
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`"
+    },
+    "nal_west_virginia_roughriders": {
+      "count": 1,
+      "keys": [
+        "NAL_WVR_2021"
+      ],
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`"
+    },
+    "nal west virginia roughriders 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_WVR_2021"
+      ],
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`"
+    },
+    "nal_west_virginia_roughriders_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_WVR_2021"
+      ],
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`"
+    },
+    "west virginia roughriders nal 2021": {
+      "count": 1,
+      "keys": [
+        "NAL_WVR_2021"
+      ],
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`"
+    },
+    "west_virginia_roughriders_nal_2021": {
+      "count": 1,
+      "keys": [
+        "NAL_WVR_2021"
+      ],
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`"
+    },
+    "west virginia roughriders nal": {
+      "count": 1,
+      "keys": [
+        "NAL_WVR_2021"
+      ],
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`"
+    },
+    "west_virginia_roughriders_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_WVR_2021"
+      ],
+      "choices": "West Virginia Roughriders (NAL, 2021) — `!stats NAL_WVR_2021`"
+    },
+    "nal_alb_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2022"
+      ],
+      "choices": "Albany Empire (NAL, 2022) — `!stats NAL_ALB_2022`"
+    },
+    "albany empire 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2022"
+      ],
+      "choices": "Albany Empire (NAL, 2022) — `!stats NAL_ALB_2022`"
+    },
+    "albany_empire_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2022"
+      ],
+      "choices": "Albany Empire (NAL, 2022) — `!stats NAL_ALB_2022`"
+    },
+    "alb 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2022"
+      ],
+      "choices": "Albany Empire (NAL, 2022) — `!stats NAL_ALB_2022`"
+    },
+    "alb_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2022"
+      ],
+      "choices": "Albany Empire (NAL, 2022) — `!stats NAL_ALB_2022`"
+    },
+    "nal alb 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2022"
+      ],
+      "choices": "Albany Empire (NAL, 2022) — `!stats NAL_ALB_2022`"
+    },
+    "nal albany empire 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2022"
+      ],
+      "choices": "Albany Empire (NAL, 2022) — `!stats NAL_ALB_2022`"
+    },
+    "nal_albany_empire_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2022"
+      ],
+      "choices": "Albany Empire (NAL, 2022) — `!stats NAL_ALB_2022`"
+    },
+    "albany empire nal 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2022"
+      ],
+      "choices": "Albany Empire (NAL, 2022) — `!stats NAL_ALB_2022`"
+    },
+    "albany_empire_nal_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2022"
+      ],
+      "choices": "Albany Empire (NAL, 2022) — `!stats NAL_ALB_2022`"
+    },
+    "nal_cco_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2022"
+      ],
+      "choices": "Carolina Cobras (NAL, 2022) — `!stats NAL_CCO_2022`"
+    },
+    "carolina cobras 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2022"
+      ],
+      "choices": "Carolina Cobras (NAL, 2022) — `!stats NAL_CCO_2022`"
+    },
+    "carolina_cobras_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2022"
+      ],
+      "choices": "Carolina Cobras (NAL, 2022) — `!stats NAL_CCO_2022`"
+    },
+    "cco 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2022"
+      ],
+      "choices": "Carolina Cobras (NAL, 2022) — `!stats NAL_CCO_2022`"
+    },
+    "cco_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2022"
+      ],
+      "choices": "Carolina Cobras (NAL, 2022) — `!stats NAL_CCO_2022`"
+    },
+    "nal cco 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2022"
+      ],
+      "choices": "Carolina Cobras (NAL, 2022) — `!stats NAL_CCO_2022`"
+    },
+    "nal carolina cobras 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2022"
+      ],
+      "choices": "Carolina Cobras (NAL, 2022) — `!stats NAL_CCO_2022`"
+    },
+    "nal_carolina_cobras_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2022"
+      ],
+      "choices": "Carolina Cobras (NAL, 2022) — `!stats NAL_CCO_2022`"
+    },
+    "carolina cobras nal 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2022"
+      ],
+      "choices": "Carolina Cobras (NAL, 2022) — `!stats NAL_CCO_2022`"
+    },
+    "carolina_cobras_nal_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2022"
+      ],
+      "choices": "Carolina Cobras (NAL, 2022) — `!stats NAL_CCO_2022`"
+    },
+    "nal_jax_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2022"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2022) — `!stats NAL_JAX_2022`"
+    },
+    "jacksonville sharks 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2022"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2022) — `!stats NAL_JAX_2022`"
+    },
+    "jacksonville_sharks_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2022"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2022) — `!stats NAL_JAX_2022`"
+    },
+    "jax 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2022"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2022) — `!stats NAL_JAX_2022`"
+    },
+    "jax_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2022"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2022) — `!stats NAL_JAX_2022`"
+    },
+    "nal jax 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2022"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2022) — `!stats NAL_JAX_2022`"
+    },
+    "nal jacksonville sharks 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2022"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2022) — `!stats NAL_JAX_2022`"
+    },
+    "nal_jacksonville_sharks_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2022"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2022) — `!stats NAL_JAX_2022`"
+    },
+    "jacksonville sharks nal 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2022"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2022) — `!stats NAL_JAX_2022`"
+    },
+    "jacksonville_sharks_nal_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2022"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2022) — `!stats NAL_JAX_2022`"
+    },
+    "nal_orl_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2022"
+      ],
+      "choices": "Orlando Predators (NAL, 2022) — `!stats NAL_ORL_2022`"
+    },
+    "orlando predators 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2022"
+      ],
+      "choices": "Orlando Predators (NAL, 2022) — `!stats NAL_ORL_2022`"
+    },
+    "orlando_predators_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2022"
+      ],
+      "choices": "Orlando Predators (NAL, 2022) — `!stats NAL_ORL_2022`"
+    },
+    "orl 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2022"
+      ],
+      "choices": "Orlando Predators (NAL, 2022) — `!stats NAL_ORL_2022`"
+    },
+    "orl_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2022"
+      ],
+      "choices": "Orlando Predators (NAL, 2022) — `!stats NAL_ORL_2022`"
+    },
+    "nal orl 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2022"
+      ],
+      "choices": "Orlando Predators (NAL, 2022) — `!stats NAL_ORL_2022`"
+    },
+    "nal orlando predators 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2022"
+      ],
+      "choices": "Orlando Predators (NAL, 2022) — `!stats NAL_ORL_2022`"
+    },
+    "nal_orlando_predators_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2022"
+      ],
+      "choices": "Orlando Predators (NAL, 2022) — `!stats NAL_ORL_2022`"
+    },
+    "orlando predators nal 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2022"
+      ],
+      "choices": "Orlando Predators (NAL, 2022) — `!stats NAL_ORL_2022`"
+    },
+    "orlando_predators_nal_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2022"
+      ],
+      "choices": "Orlando Predators (NAL, 2022) — `!stats NAL_ORL_2022`"
+    },
+    "nal_sag": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2023"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`",
+      "all_keys": [
+        "NAL_SAG_2023",
+        "NAL_SAG_2022"
+      ]
+    },
+    "nal_sag_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2022"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2022) — `!stats NAL_SAG_2022`"
+    },
+    "san antonio gunslingers 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2022"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2022) — `!stats NAL_SAG_2022`"
+    },
+    "san_antonio_gunslingers_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2022"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2022) — `!stats NAL_SAG_2022`"
+    },
+    "sag 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2022"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2022) — `!stats NAL_SAG_2022`"
+    },
+    "sag_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2022"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2022) — `!stats NAL_SAG_2022`"
+    },
+    "nal sag": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2023"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`",
+      "all_keys": [
+        "NAL_SAG_2023",
+        "NAL_SAG_2022"
+      ]
+    },
+    "nal sag 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2022"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2022) — `!stats NAL_SAG_2022`"
+    },
+    "nal san antonio gunslingers": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2023"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`",
+      "all_keys": [
+        "NAL_SAG_2023",
+        "NAL_SAG_2022"
+      ]
+    },
+    "nal_san_antonio_gunslingers": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2023"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`",
+      "all_keys": [
+        "NAL_SAG_2023",
+        "NAL_SAG_2022"
+      ]
+    },
+    "nal san antonio gunslingers 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2022"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2022) — `!stats NAL_SAG_2022`"
+    },
+    "nal_san_antonio_gunslingers_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2022"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2022) — `!stats NAL_SAG_2022`"
+    },
+    "san antonio gunslingers nal 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2022"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2022) — `!stats NAL_SAG_2022`"
+    },
+    "san_antonio_gunslingers_nal_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2022"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2022) — `!stats NAL_SAG_2022`"
+    },
+    "san antonio gunslingers nal": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2023"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`",
+      "all_keys": [
+        "NAL_SAG_2023",
+        "NAL_SAG_2022"
+      ]
+    },
+    "san_antonio_gunslingers_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2023"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`",
+      "all_keys": [
+        "NAL_SAG_2023",
+        "NAL_SAG_2022"
+      ]
+    },
+    "nal_col_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2022"
+      ],
+      "choices": "Columbus Lions (NAL, 2022) — `!stats NAL_COL_2022`"
+    },
+    "columbus lions 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2022"
+      ],
+      "choices": "Columbus Lions (NAL, 2022) — `!stats NAL_COL_2022`"
+    },
+    "columbus_lions_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2022"
+      ],
+      "choices": "Columbus Lions (NAL, 2022) — `!stats NAL_COL_2022`"
+    },
+    "col 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2022"
+      ],
+      "choices": "Columbus Lions (NAL, 2022) — `!stats NAL_COL_2022`"
+    },
+    "col_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2022"
+      ],
+      "choices": "Columbus Lions (NAL, 2022) — `!stats NAL_COL_2022`"
+    },
+    "nal col 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2022"
+      ],
+      "choices": "Columbus Lions (NAL, 2022) — `!stats NAL_COL_2022`"
+    },
+    "nal columbus lions 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2022"
+      ],
+      "choices": "Columbus Lions (NAL, 2022) — `!stats NAL_COL_2022`"
+    },
+    "nal_columbus_lions_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2022"
+      ],
+      "choices": "Columbus Lions (NAL, 2022) — `!stats NAL_COL_2022`"
+    },
+    "columbus lions nal 2022": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2022"
+      ],
+      "choices": "Columbus Lions (NAL, 2022) — `!stats NAL_COL_2022`"
+    },
+    "columbus_lions_nal_2022": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2022"
+      ],
+      "choices": "Columbus Lions (NAL, 2022) — `!stats NAL_COL_2022`"
+    },
+    "nal_jax_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2023"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`"
+    },
+    "jacksonville sharks 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2023"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`"
+    },
+    "jacksonville_sharks_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2023"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`"
+    },
+    "jax 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2023"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`"
+    },
+    "jax_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2023"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`"
+    },
+    "nal jax 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2023"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`"
+    },
+    "nal jacksonville sharks 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2023"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`"
+    },
+    "nal_jacksonville_sharks_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2023"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`"
+    },
+    "jacksonville sharks nal 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2023"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`"
+    },
+    "jacksonville_sharks_nal_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_JAX_2023"
+      ],
+      "choices": "Jacksonville Sharks (NAL, 2023) — `!stats NAL_JAX_2023`"
+    },
+    "nal_sag_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2023"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`"
+    },
+    "san antonio gunslingers 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2023"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`"
+    },
+    "san_antonio_gunslingers_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2023"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`"
+    },
+    "sag 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2023"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`"
+    },
+    "sag_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2023"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`"
+    },
+    "nal sag 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2023"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`"
+    },
+    "nal san antonio gunslingers 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2023"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`"
+    },
+    "nal_san_antonio_gunslingers_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2023"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`"
+    },
+    "san antonio gunslingers nal 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2023"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`"
+    },
+    "san_antonio_gunslingers_nal_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_SAG_2023"
+      ],
+      "choices": "San Antonio Gunslingers (NAL, 2023) — `!stats NAL_SAG_2023`"
+    },
+    "nal_orl_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2023"
+      ],
+      "choices": "Orlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`"
+    },
+    "orlando predators 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2023"
+      ],
+      "choices": "Orlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`"
+    },
+    "orlando_predators_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2023"
+      ],
+      "choices": "Orlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`"
+    },
+    "orl 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2023"
+      ],
+      "choices": "Orlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`"
+    },
+    "orl_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2023"
+      ],
+      "choices": "Orlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`"
+    },
+    "nal orl 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2023"
+      ],
+      "choices": "Orlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`"
+    },
+    "nal orlando predators 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2023"
+      ],
+      "choices": "Orlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`"
+    },
+    "nal_orlando_predators_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2023"
+      ],
+      "choices": "Orlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`"
+    },
+    "orlando predators nal 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2023"
+      ],
+      "choices": "Orlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`"
+    },
+    "orlando_predators_nal_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ORL_2023"
+      ],
+      "choices": "Orlando Predators (NAL, 2023) — `!stats NAL_ORL_2023`"
+    },
+    "west texas warbirds": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "west_texas_warbirds": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "wtw": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "nal_wtw": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "nal_wtw_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "west texas warbirds 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "west_texas_warbirds_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "wtw 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "wtw_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "nal wtw": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "nal wtw 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "nal west texas warbirds": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "nal_west_texas_warbirds": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "nal west texas warbirds 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "nal_west_texas_warbirds_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "west texas warbirds nal 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "west_texas_warbirds_nal_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "west texas warbirds nal": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "west_texas_warbirds_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_WTW_2023"
+      ],
+      "choices": "West Texas Warbirds (NAL, 2023) — `!stats NAL_WTW_2023`"
+    },
+    "nal_cco_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2023"
+      ],
+      "choices": "Carolina Cobras (NAL, 2023) — `!stats NAL_CCO_2023`"
+    },
+    "carolina cobras 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2023"
+      ],
+      "choices": "Carolina Cobras (NAL, 2023) — `!stats NAL_CCO_2023`"
+    },
+    "carolina_cobras_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2023"
+      ],
+      "choices": "Carolina Cobras (NAL, 2023) — `!stats NAL_CCO_2023`"
+    },
+    "cco 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2023"
+      ],
+      "choices": "Carolina Cobras (NAL, 2023) — `!stats NAL_CCO_2023`"
+    },
+    "cco_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2023"
+      ],
+      "choices": "Carolina Cobras (NAL, 2023) — `!stats NAL_CCO_2023`"
+    },
+    "nal cco 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2023"
+      ],
+      "choices": "Carolina Cobras (NAL, 2023) — `!stats NAL_CCO_2023`"
+    },
+    "nal carolina cobras 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2023"
+      ],
+      "choices": "Carolina Cobras (NAL, 2023) — `!stats NAL_CCO_2023`"
+    },
+    "nal_carolina_cobras_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2023"
+      ],
+      "choices": "Carolina Cobras (NAL, 2023) — `!stats NAL_CCO_2023`"
+    },
+    "carolina cobras nal 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2023"
+      ],
+      "choices": "Carolina Cobras (NAL, 2023) — `!stats NAL_CCO_2023`"
+    },
+    "carolina_cobras_nal_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_CCO_2023"
+      ],
+      "choices": "Carolina Cobras (NAL, 2023) — `!stats NAL_CCO_2023`"
+    },
+    "fayetteville mustangs": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "fayetteville_mustangs": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "fay": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "nal_fay": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "nal_fay_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "fayetteville mustangs 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "fayetteville_mustangs_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "fay 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "fay_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "nal fay": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "nal fay 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "nal fayetteville mustangs": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "nal_fayetteville_mustangs": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "nal fayetteville mustangs 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "nal_fayetteville_mustangs_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "fayetteville mustangs nal 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "fayetteville_mustangs_nal_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "fayetteville mustangs nal": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "fayetteville_mustangs_nal": {
+      "count": 1,
+      "keys": [
+        "NAL_FAY_2023"
+      ],
+      "choices": "Fayetteville Mustangs (NAL, 2023) — `!stats NAL_FAY_2023`"
+    },
+    "nal_alb_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2023"
+      ],
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`"
+    },
+    "albany empire 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2023"
+      ],
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`"
+    },
+    "albany_empire_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2023"
+      ],
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`"
+    },
+    "alb 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2023"
+      ],
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`"
+    },
+    "alb_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2023"
+      ],
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`"
+    },
+    "nal alb 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2023"
+      ],
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`"
+    },
+    "nal albany empire 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2023"
+      ],
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`"
+    },
+    "nal_albany_empire_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2023"
+      ],
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`"
+    },
+    "albany empire nal 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2023"
+      ],
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`"
+    },
+    "albany_empire_nal_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_ALB_2023"
+      ],
+      "choices": "Albany Empire (NAL, 2023) — `!stats NAL_ALB_2023`"
+    },
+    "nal_col_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2023"
+      ],
+      "choices": "Columbus Lions (NAL, 2023) — `!stats NAL_COL_2023`"
+    },
+    "columbus lions 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2023"
+      ],
+      "choices": "Columbus Lions (NAL, 2023) — `!stats NAL_COL_2023`"
+    },
+    "columbus_lions_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2023"
+      ],
+      "choices": "Columbus Lions (NAL, 2023) — `!stats NAL_COL_2023`"
+    },
+    "col 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2023"
+      ],
+      "choices": "Columbus Lions (NAL, 2023) — `!stats NAL_COL_2023`"
+    },
+    "col_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2023"
+      ],
+      "choices": "Columbus Lions (NAL, 2023) — `!stats NAL_COL_2023`"
+    },
+    "nal col 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2023"
+      ],
+      "choices": "Columbus Lions (NAL, 2023) — `!stats NAL_COL_2023`"
+    },
+    "nal columbus lions 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2023"
+      ],
+      "choices": "Columbus Lions (NAL, 2023) — `!stats NAL_COL_2023`"
+    },
+    "nal_columbus_lions_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2023"
+      ],
+      "choices": "Columbus Lions (NAL, 2023) — `!stats NAL_COL_2023`"
+    },
+    "columbus lions nal 2023": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2023"
+      ],
+      "choices": "Columbus Lions (NAL, 2023) — `!stats NAL_COL_2023`"
+    },
+    "columbus_lions_nal_2023": {
+      "count": 1,
+      "keys": [
+        "NAL_COL_2023"
+      ],
+      "choices": "Columbus Lions (NAL, 2023) — `!stats NAL_COL_2023`"
     }
   },
   "teams": {
@@ -410020,6 +412566,256 @@
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/lrx.png",
       "file": "teams/historical/nal_2027.json",
       "position": 9
+    },
+    "NAL_ALB_2021": {
+      "id": "NAL_ALB",
+      "name": "Albany Empire",
+      "code": "ALB",
+      "season": 2021,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/alb.png",
+      "file": "teams/historical/nal_2021.json",
+      "position": 0
+    },
+    "NAL_COL_2021": {
+      "id": "NAL_COL",
+      "name": "Columbus Lions",
+      "code": "COL",
+      "season": 2021,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/Columbus_Lions_2022%281%29.png",
+      "file": "teams/historical/nal_2021.json",
+      "position": 1
+    },
+    "NAL_CCO_2021": {
+      "id": "NAL_CCO",
+      "name": "Carolina Cobras",
+      "code": "CCO",
+      "season": 2021,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/cco.png",
+      "file": "teams/historical/nal_2021.json",
+      "position": 2
+    },
+    "NAL_ORL_2021": {
+      "id": "NAL_ORL",
+      "name": "Orlando Predators",
+      "code": "ORL",
+      "season": 2021,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/orl.png",
+      "file": "teams/historical/nal_2021.json",
+      "position": 3
+    },
+    "NAL_JAX_2021": {
+      "id": "NAL_JAX",
+      "name": "Jacksonville Sharks",
+      "code": "JAX",
+      "season": 2021,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/jacksonville_sharks.png",
+      "file": "teams/historical/nal_2021.json",
+      "position": 4
+    },
+    "NAL_JFL_2021": {
+      "id": "NAL_JFL",
+      "name": "Jersey Flight",
+      "code": "JFL",
+      "season": 2021,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/jfl_2019.png",
+      "file": "teams/historical/nal_2021.json",
+      "position": 5
+    },
+    "NAL_BAL_2021": {
+      "id": "NAL_BAL",
+      "name": "Baltimore Lightning",
+      "code": "BAL",
+      "season": 2021,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifa/Untitled26_20261218200605.png",
+      "file": "teams/historical/nal_2021.json",
+      "position": 6
+    },
+    "NAL_LOU_2021": {
+      "id": "NAL_LOU",
+      "name": "Louisville Xtreme",
+      "code": "LOU",
+      "season": 2021,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/lou_2020.png",
+      "file": "teams/historical/nal_2021.json",
+      "position": 7
+    },
+    "NAL_ONB_2021": {
+      "id": "NAL_ONB",
+      "name": "Ontario Bandits",
+      "code": "ONB",
+      "season": 2021,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/onb.png",
+      "file": "teams/historical/nal_2021.json",
+      "position": 8
+    },
+    "NAL_TBT_2021": {
+      "id": "NAL_TBT",
+      "name": "Tampa Bay Tornadoes",
+      "code": "TBT",
+      "season": 2021,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifa/Untitled26_20261218192801.png",
+      "file": "teams/historical/nal_2021.json",
+      "position": 9
+    },
+    "NAL_WVR_2021": {
+      "id": "NAL_WVR",
+      "name": "West Virginia Roughriders",
+      "code": "WVR",
+      "season": 2021,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/wvr_2019.png",
+      "file": "teams/historical/nal_2021.json",
+      "position": 10
+    },
+    "NAL_ALB_2022": {
+      "id": "NAL_ALB",
+      "name": "Albany Empire",
+      "code": "ALB",
+      "season": 2022,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/alb.png",
+      "file": "teams/historical/nal_2022.json",
+      "position": 0
+    },
+    "NAL_CCO_2022": {
+      "id": "NAL_CCO",
+      "name": "Carolina Cobras",
+      "code": "CCO",
+      "season": 2022,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/cco.png",
+      "file": "teams/historical/nal_2022.json",
+      "position": 1
+    },
+    "NAL_JAX_2022": {
+      "id": "NAL_JAX",
+      "name": "Jacksonville Sharks",
+      "code": "JAX",
+      "season": 2022,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/jacksonville_sharks.png",
+      "file": "teams/historical/nal_2022.json",
+      "position": 2
+    },
+    "NAL_ORL_2022": {
+      "id": "NAL_ORL",
+      "name": "Orlando Predators",
+      "code": "ORL",
+      "season": 2022,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/orl.png",
+      "file": "teams/historical/nal_2022.json",
+      "position": 3
+    },
+    "NAL_SAG_2022": {
+      "id": "NAL_SAG",
+      "name": "San Antonio Gunslingers",
+      "code": "SAG",
+      "season": 2022,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/sag_2021.png",
+      "file": "teams/historical/nal_2022.json",
+      "position": 4
+    },
+    "NAL_COL_2022": {
+      "id": "NAL_COL",
+      "name": "Columbus Lions",
+      "code": "COL",
+      "season": 2022,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/Columbus_Lions_2022%281%29.png",
+      "file": "teams/historical/nal_2022.json",
+      "position": 5
+    },
+    "NAL_JAX_2023": {
+      "id": "NAL_JAX",
+      "name": "Jacksonville Sharks",
+      "code": "JAX",
+      "season": 2023,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/jacksonville_sharks.png",
+      "file": "teams/historical/nal_2023.json",
+      "position": 0
+    },
+    "NAL_SAG_2023": {
+      "id": "NAL_SAG",
+      "name": "San Antonio Gunslingers",
+      "code": "SAG",
+      "season": 2023,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/sag_2021.png",
+      "file": "teams/historical/nal_2023.json",
+      "position": 1
+    },
+    "NAL_ORL_2023": {
+      "id": "NAL_ORL",
+      "name": "Orlando Predators",
+      "code": "ORL",
+      "season": 2023,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af1/orl.png",
+      "file": "teams/historical/nal_2023.json",
+      "position": 2
+    },
+    "NAL_WTW_2023": {
+      "id": "NAL_WTW",
+      "name": "West Texas Warbirds",
+      "code": "WTW",
+      "season": 2023,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/wtw.png",
+      "file": "teams/historical/nal_2023.json",
+      "position": 3
+    },
+    "NAL_CCO_2023": {
+      "id": "NAL_CCO",
+      "name": "Carolina Cobras",
+      "code": "CCO",
+      "season": 2023,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/cco.png",
+      "file": "teams/historical/nal_2023.json",
+      "position": 4
+    },
+    "NAL_FAY_2023": {
+      "id": "NAL_FAY",
+      "name": "Fayetteville Mustangs",
+      "code": "FAY",
+      "season": 2023,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/fay.png",
+      "file": "teams/historical/nal_2023.json",
+      "position": 5
+    },
+    "NAL_ALB_2023": {
+      "id": "NAL_ALB",
+      "name": "Albany Empire",
+      "code": "ALB",
+      "season": 2023,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/alb.png",
+      "file": "teams/historical/nal_2023.json",
+      "position": 6
+    },
+    "NAL_COL_2023": {
+      "id": "NAL_COL",
+      "name": "Columbus Lions",
+      "code": "COL",
+      "season": 2023,
+      "league": "NAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/aal/Columbus_Lions_2022%281%29.png",
+      "file": "teams/historical/nal_2023.json",
+      "position": 7
     }
   }
 }
