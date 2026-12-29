@@ -1,0 +1,271 @@
+name: AF2 2000 Historical Expansion
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-af2-historical
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install historical AF2 seasons and verify existing logos
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          from copy import deepcopy
+          from urllib.parse import quote
+          import json, hashlib
+
+          # Embedded historical standings and game results; existing logos are reused.
+          DATA = (
+              '{"rows":{"2000":[["AUG","AUG","Augusta Stallions","American","",13,3,0,884,585,"conference_final","af2/aug.png"],["NOR","NNH","Norfolk Nighthawks","American","",10,6,0,672,682,"conference_final","af2/nnh.png"],["JAX","JTC","Jacksonville Tomcats","American","",9,7,0,674,680,"first_round","af2/jtc.png"],["CAR","CRH","Carolina Rhinos","American","",9,7,0,788,699,"first_round","af2/crh.png"],["RCH","RSP","Richmond Speed","American","",7,9,0,610,663,"none","af2/rsp.png"],["CHA","CSF","Charleston Swamp Foxes","American","",4,12,0,585,802,"none","af2/csf.png"],["GRE","GRP","Greensboro Prowlers","American","",3,13,0,407,831,"none","af2/grp.png"],["ROA","ROA","Roanoke Steam","American","",3,13,0,619,802,"none","af2/roa.png"],["QC","QCS","Quad City Steamwheelers","National","",16,0,0,1074,474,"champion","ifl/qcs.png"],["TEN","TVV","Tennessee Valley Vipers","National","",10,6,0,757,584,"runner_up","af2/ten.png"],["TUL","TUL","Tulsa Talons","National","",9,7,0,841,808,"first_round","afl_historical'
+              '/tulsa_talons.png"],["PEN","PEN","Pensacola Barracudas","National","",8,8,0,723,795,"first_round","af2/pen.png"],["ALA","ALA","Birmingham Steeldogs","National","",7,9,0,666,825,"none","af2/ala.png"],["ARK","ARK","Arkansas Twisters","National","",7,9,0,840,721,"none","af2/ark.png"],["TAL","TAL","Tallahassee Thunder","National","",5,11,0,780,874,"none","af2/tal.png"]]},"games":{"2000":[["2000-03-31","TEN",59,"ALA",18,"","regular"],["2000-04-07","ROA",27,"TAL",31,"","regular"],["2000-04-07","AUG",35,"JAX",37,"","regular"],["2000-04-07","GRE",7,"ALA",18,"","regular"],["2000-04-08","NOR",15,"TEN",48,"","regular"],["2000-04-08","RCH",41,"PEN",48,"","regular"],["2000-04-08","CAR",36,"TUL",53,"","regular"],["2000-04-08","CHA",13,"ARK",86,"","regular"],["2000-04-14","TEN",26,"CAR",38,"","regular"],["2000-04-14","JAX",37,"TAL",36,"","regular"],["2000-04-15","RCH",25,"NOR",28,"","regular"],["2000-04-15","AUG",63,"CHA",47,"","regular"],["2000-04-15","TUL",27,"QC",66,"","regular"],["2000-04-15","AR'
+              'K",27,"PEN",30,"","regular"],["2000-04-16","ROA",22,"GRE",37,"","regular"],["2000-04-21","JAX",33,"AUG",41,"","regular"],["2000-04-21","TEN",54,"ARK",45,"","regular"],["2000-04-22","PEN",43,"ALA",34,"","regular"],["2000-04-22","NOR",39,"CHA",38,"","regular"],["2000-04-22","QC",61,"TAL",28,"","regular"],["2000-04-22","GRE",19,"CAR",45,"","regular"],["2000-04-24","RCH",54,"TUL",56,"","regular"],["2000-04-28","TEN",59,"PEN",66,"OT","regular"],["2000-04-28","AUG",44,"RCH",13,"","regular"],["2000-04-28","CAR",56,"JAX",59,"","regular"],["2000-04-29","ROA",34,"ALA",36,"","regular"],["2000-04-29","QC",58,"TUL",32,"","regular"],["2000-04-29","TAL",66,"ARK",74,"","regular"],["2000-04-29","GRE",25,"CHA",39,"","regular"],["2000-05-05","CHA",51,"RCH",44,"","regular"],["2000-05-06","JAX",31,"CAR",40,"","regular"],["2000-05-06","TUL",68,"ROA",46,"","regular"],["2000-05-06","AUG",50,"QC",62,"","regular"],["2000-05-06","ALA",42,"PEN",69,"","regular"],["2000-05-06","TAL",40,"TEN",63,"","regular"],["2000'
+              '-05-07","GRE",12,"NOR",49,"","regular"],["2000-05-12","GRE",9,"TEN",63,"","regular"],["2000-05-12","ALA",24,"CAR",53,"","regular"],["2000-05-13","NOR",17,"QC",76,"","regular"],["2000-05-13","PEN",12,"CHA",33,"","regular"],["2000-05-13","TAL",53,"TUL",74,"","regular"],["2000-05-13","ARK",24,"AUG",50,"","regular"],["2000-05-13","JAX",63,"ROA",41,"","regular"],["2000-05-19","QC",65,"ARK",59,"OT","regular"],["2000-05-19","ALA",37,"RCH",23,"","regular"],["2000-05-19","PEN",26,"TAL",50,"","regular"],["2000-05-19","TUL",35,"TEN",38,"","regular"],["2000-05-20","ROA",39,"NOR",59,"","regular"],["2000-05-20","AUG",67,"GRE",7,"","regular"],["2000-05-20","CAR",58,"CHA",42,"","regular"],["2000-05-26","ARK",60,"RCH",21,"","regular"],["2000-05-26","NOR",47,"AUG",61,"","regular"],["2000-05-26","ALA",38,"JAX",53,"","regular"],["2000-05-26","TAL",58,"CAR",70,"","regular"],["2000-05-26","QC",103,"GRE",3,"","regular"],["2000-05-27","CHA",61,"ROA",71,"","regular"],["2000-05-27","PEN",73,"TUL",59,"","regular'
+              '"],["2000-06-02","TAL",74,"ALA",86,"","regular"],["2000-06-03","NOR",58,"CAR",65,"","regular"],["2000-06-03","RCH",41,"JAX",32,"","regular"],["2000-06-03","ROA",14,"QC",70,"","regular"],["2000-06-03","GRE",33,"ARK",88,"","regular"],["2000-06-03","AUG",60,"PEN",48,"","regular"],["2000-06-03","TEN",37,"TUL",32,"","regular"],["2000-06-09","QC",61,"RCH",30,"","regular"],["2000-06-09","CHA",46,"TAL",51,"","regular"],["2000-06-09","ARK",55,"ALA",58,"","regular"],["2000-06-10","GRE",42,"ROA",45,"","regular"],["2000-06-10","AUG",47,"NOR",54,"","regular"],["2000-06-10","TUL",64,"PEN",44,"","regular"],["2000-06-10","JAX",22,"TEN",45,"","regular"],["2000-06-16","TAL",37,"RCH",45,"","regular"],["2000-06-16","ROA",38,"AUG",73,"","regular"],["2000-06-16","PEN",41,"JAX",56,"","regular"],["2000-06-17","CAR",34,"NOR",47,"","regular"],["2000-06-17","ALA",50,"TUL",57,"","regular"],["2000-06-17","CHA",21,"TEN",56,"","regular"],["2000-06-17","ARK",20,"QC",47,"","regular"],["2000-06-24","NOR",67,"ROA",48,""'
+              ',"regular"],["2000-06-24","RCH",36,"GRE",31,"","regular"],["2000-06-24","PEN",55,"CAR",52,"OT","regular"],["2000-06-24","TUL",45,"ALA",56,"","regular"],["2000-06-24","ARK",74,"JAX",48,"","regular"],["2000-06-24","TEN",37,"QC",51,"","regular"],["2000-06-24","TAL",54,"CHA",24,"","regular"],["2000-06-30","QC",70,"PEN",26,"","regular"],["2000-06-30","GRE",21,"AUG",87,"","regular"],["2000-06-30","TEN",30,"JAX",34,"","regular"],["2000-07-01","ALA",61,"ROA",43,"","regular"],["2000-07-01","TUL",56,"ARK",59,"","regular"],["2000-07-01","CHA",23,"NOR",61,"","regular"],["2000-07-01","RCH",47,"CAR",44,"","regular"],["2000-07-07","NOR",28,"RCH",49,"","regular"],["2000-07-07","AUG",56,"TAL",54,"","regular"],["2000-07-07","CAR",48,"GRE",33,"","regular"],["2000-07-08","JAX",27,"CHA",23,"","regular"],["2000-07-08","PEN",53,"ROA",57,"","regular"],["2000-07-08","QC",62,"TEN",36,"","regular"],["2000-07-08","ARK",41,"TUL",55,"","regular"],["2000-07-15","CAR",36,"AUG",48,"","regular"],["2000-07-15","RCH",51,'
+              '"ROA",33,"","regular"],["2000-07-15","ALA",50,"TEN",61,"","regular"],["2000-07-15","TAL",37,"QC",73,"","regular"],["2000-07-15","TUL",65,"CHA",37,"","regular"],["2000-07-15","NOR",20,"GRE",44,"","regular"],["2000-07-15","JAX",41,"ARK",61,"","regular"],["2000-07-21","CAR",49,"TAL",51,"","regular"],["2000-07-21","RCH",38,"AUG",53,"","regular"],["2000-07-22","ROA",41,"JAX",73,"","regular"],["2000-07-22","TEN",45,"NOR",46,"","regular"],["2000-07-22","CHA",61,"GRE",41,"","regular"],["2000-07-22","ALA",21,"QC",82,"","regular"],["2000-07-22","PEN",41,"ARK",27,"","regular"],["2000-07-28","TUL",63,"TAL",60,"","regular"],["2000-07-28","CAR",64,"PEN",48,"","regular"],["2000-07-28","ROA",20,"RCH",52,"","regular"],["2000-07-28","CHA",26,"AUG",49,"","regular"],["2000-07-29","QC",67,"ALA",37,"","regular"],["2000-07-29","ARK",40,"GRE",43,"","regular"],["2000-07-29","JAX",28,"NOR",37,"","regular"],["2000-08-01","CAR",64,"AUG",76,"","conference_quarterfinal"],["2000-08-01","TUL",28,"TEN",49,"","conferen'
+              'ce_quarterfinal"],["2000-08-02","JAX",28,"NOR",41,"","conference_quarterfinal"],["2000-08-02","PEN",19,"QC",55,"","conference_quarterfinal"],["2000-08-05","TEN",47,"AUG",40,"","conference_final"],["2000-08-06","NOR",27,"QC",75,"","conference_final"],["2000-08-10","TEN",59,"QC",68,"","ArenaCup I"]]},"resolutions":{"2000:ROA":"ArenaFan game results and standings, corroborated by the 2002 San Diego Riptide media guide (2000 af2 in review), give PA 897 rather than StatsCrew 802."}}'
+          )
+          D = json.loads(DATA)
+
+          def read(p):
+              return json.loads(Path(p).read_text(encoding='utf-8'))
+
+          def save(p, d):
+              p = Path(p)
+              p.parent.mkdir(parents=True, exist_ok=True)
+              p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+          def cp(n):
+              return Path('catalogs') / (n + '.json')
+
+          root = Path('teams/historical')
+          idx, br, lv, co, rules = [read(cp(n)) for n in ('team_index','browse','leagues','countries','rulesets')]
+          assert any(x['id'] == 'ARENA' for x in rules['rulesets'])
+          assert rules['league_defaults']['AF2'] == 'ARENA'
+          assert len([x for x in lv['leagues'] if x['id'] == 'AF2']) == 1
+          assert 'AF2' in next(x for x in co['countries'] if x['id'] == 'USA')['leagues']
+          prior = {y: read(root/f'af2_{y}.json') for y in (2001,2002,2003,2004,2005,2006,2007,2008,2009,2010)}
+          assert all(d['league'] == 'AF2' for d in prior.values())
+          old_index, old_browse, old_aliases = deepcopy(idx['teams']), deepcopy(br['pages']), deepcopy(br['aliases'])
+          old_records = {y: hashlib.sha256((root/f'af2_{y}.json').read_bytes()).hexdigest() for y in prior}
+          base = 'https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/'
+          version = 'AF2_HIST_V1'
+
+          def record(gs,c):
+              w=l=t=pf=pa=0
+              for g in gs:
+                  k='AF2_'+c
+                  if k not in (g['home'],g['away']): continue
+                  a,b=(g['home_score'],g['away_score']) if g['home']==k else (g['away_score'],g['home_score'])
+                  w+=a>b; l+=a<b; t+=a==b; pf+=a; pa+=b
+              return dict(wins=w,losses=l,ties=t,points_for=pf,points_against=pa)
+
+          stats_keys=('passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline')
+          def rate(w,t,pf,pa,stage,avg):
+              shrink=16/18
+              bonus={'champion':4,'runner_up':2,'conference_final':1}.get(stage,0)
+              strength=16*((w+0.5*t)/16-.5)*shrink+bonus
+              off=86+strength+0.72*(pf/16-avg)*shrink
+              de=86+strength+0.72*(avg-pa/16)*shrink
+              mid=(off+de)/2
+              return [max(10,min(200,round(x))) for x in (off+2,off-2,de+2,de-2,mid-1,mid+1)]
+
+          def aliases(c,a,n,y):
+              ident='AF2_'+c; k=f'{ident}_{y}'
+              names=[n]
+              if c=='WBS': names+=['Wilkes Barre Scranton Pioneers','Wilkes-Barre Scranton Pioneers']
+              if c=='OKC': names+=['Oklahoma City YardDawgz']
+              if c=='MEM': names+=['Memphis Explorers']
+              if c=='HAI': names+=['Hawaii Islanders']
+              if c=='CWD': names+=['Columbus Wardogs','Columbus War Dogs']
+              if c=='BSB' and y<=2003: names+=['Bossier City Battlewings']
+              if c=='SD': names+=['San Diego Riptide']
+              codes=[c,a]+({'SD':['SDR'],'MAC':['MKN'],'MEM':['MXP']}.get(c,[]))
+              values=[ident,k]
+              for v in codes:
+                  values += [v,f'{v} {y}',f'AF2 {v}',f'AF2 {v} {y}']
+              for name in names:
+                  values += [name,f'{name} {y}',f'AF2 {name}',f'AF2 {name} {y}',f'{name} AF2 {y}']
+              return list(dict.fromkeys(values))
+
+          notes={
+              'ALB':'Albany Conquest became Albany Firebirds in 2009; earlier visual identity reused.',
+              'CVC':'Original Bakersfield Blitz franchise relocated to Fresno and became Central Valley Coyotes in 2004.',
+              'ALA':'Birmingham Steeldogs name; same franchise later became Alabama Steeldogs.',
+              'RGV':'Original af2 Dorados; shared visual branding reused.',
+              'QCS':'Original af2 franchise, not the later revival.',
+              'MOW':'Mohegan Wolves relocated to Manchester for 2004; distinct city-specific logo.',
+              'MAN':'Former Mohegan Wolves relocated to Manchester for 2004.',
+              'LAW':'Laredo Law is distinct from the later Laredo Lobos.',
+              'CSW':'Cincinnati Swarm is distinct from the later Cincinnati Jungle Kats.',
+              'CFW':'Cape Fear Wildcats relocated to South Georgia after 2004; city-specific logo retained.',
+              'MOB':'Only season played (2002); finished 0–16.',
+              'IOW':'2001 af2 Iowa Barnstormers; not the later revival.',
+              'FRF':'Fresno Frenzy played in 2002; distinct from the Central Valley Coyotes.',
+              'BSB':'Bossier City Battle Wings through 2003, Bossier-Shreveport Battle Wings from 2004; shared franchise logo.',
+          }
+          resolutions={(int(k.split(':')[0]),k.split(':')[1]):v for k,v in D['resolutions'].items()}
+          def page(k,title,body,als=()):
+              assert len(body.encode('utf-16-le'))//2<4000
+              br['pages'][k]=dict(title=title,body=body)
+              for a in als:
+                  for s in (a.lower(),a.lower().replace(' ','_')):
+                      assert br['aliases'].get(s,k)==k, f'Alias collision {s}'
+                      br['aliases'][s]=k
+
+          for y,n,champ,runner,final in [(2000,15,'QCS','TVV',(59,68))]:
+              rows=D['rows'][str(y)]; games=D['games'][str(y)]
+              playoffs=7
+              assert len(rows)==n and len(games)==n*8+playoffs
+              code={r[0]:r[1] for r in rows}
+              assert len(code)==len(set(code.values()))==n
+              reg=[]; post=[]
+              for date,a,x,b,z,note,stage in games:
+                  assert a!=b and (stage=='regular' or x!=z)
+                  out=dict(date=date,away='AF2_'+code[a],away_score=x,home='AF2_'+code[b],home_score=z)
+                  if note: out['archive_note']=note
+                  assert x!=z
+                  if note=='N': out['neutral_site']=True
+                  if 'OT' in note: out['overtime']=True
+                  if stage=='regular': reg.append(out)
+                  else: out['round']=stage; post.append(out)
+              assert len(reg)==n*8 and len(post)==playoffs
+              assert len({(g['date'],g['away'],g['home']) for g in reg+post})==n*8+playoffs
+              assert (post[-1]['away_score'],post[-1]['home_score'])==final
+              assert sum(g['away_score']==g['home_score'] for g in reg)==0
+              winner=post[-1]['away'] if final[0]>final[1] else post[-1]['home']
+              loser=post[-1]['home'] if final[0]>final[1] else post[-1]['away']
+              assert (winner,loser)==('AF2_'+champ,'AF2_'+runner)
+              avg=sum(g['away_score']+g['home_score'] for g in reg)/(n*16)
+              source=f'https://www.statscrew.com/indoorfootball/standings/l-AF2/y-{y}'
+              schedule=f'https://www.arenafan.com/af2/schedules/{y}'
+              teams=[]; discrepancies=[]
+              prior_teams={t['id']:t for t in prior[2001]['teams']}
+              for a,c,name,conf,div,w,l,t,pf,pa,stage,logo in rows:
+                  rr=record(reg,c); pr=record(post,c)
+                  published=dict(wins=w,losses=l,ties=t,points_for=pf,points_against=pa)
+                  assert rr['wins']+rr['losses']+rr['ties']==w+l+t==16
+                  if rr!=published:
+                      assert (y,c) in resolutions, (y,c,rr,published)
+                      discrepancies.append(dict(team=c,statscrew=published,schedule=rr,resolution=resolutions[(y,c)]))
+                  last=[g for g in post if 'AF2_'+c in (g['home'],g['away'])]
+                  finish='none'
+                  if last:
+                      rd=last[-1]['round']
+                      finish=('champion' if c==champ else 'runner_up') if rd.startswith('ArenaCup') else 'first_round' if rd=='conference_quarterfinal' else rd
+                  assert finish==stage, (name,finish,stage)
+                  p=Path('assets/logos')/logo
+                  assert p.is_file() and p.read_bytes().startswith(b'\x89PNG\r\n\x1a\n'), f'Invalid logo {p}'
+                  assert prior_teams['AF2_'+c]['name']==name and prior_teams['AF2_'+c]['logo']==base+quote(logo), c
+                  vals=rate(rr['wins'],rr['ties'],rr['points_for'],rr['points_against'],stage,avg)
+                  t=dict(id='AF2_'+c,code=c,arena_fan_code=a,league='AF2',name=name,season=y,country='United States',continent='NA',logo=base+quote(logo),aliases=aliases(c,a,name,y),status='historical',playable=True,default_ruleset='ARENA',participation_status='played',hypothetical=False,rating_status='estimated',rating_version=version,overall=(sum(vals)+3)//6,stats=dict(zip(stats_keys,vals)),logo_status='reused',emoji_name='af2_'+c.lower(),emoji_id=None)
+                  t.update(conference=conf,division=div or None,champion=stage=='champion',runner_up=stage=='runner_up',postseason=stage,regular_season_record=rr,schedule_derived_record=rr,playoff_record=pr,record_source=schedule,rating_basis='Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.',historical_note=notes.get(c,''))
+                  if rr!=published: t['alternate_published_record']=published
+                  teams.append(t)
+              assert len(teams)==n and sum(t['champion'] for t in teams)==1
+              assert 86<=sum(t["overall"] for t in teams)/n<=87
+              assert {x['team'] for x in discrepancies}=={c for yy,c in resolutions if yy==y}
+              assert sum(t['regular_season_record']['wins'] for t in teams)==n*8
+              assert sum(t['regular_season_record']['losses'] for t in teams)==n*8
+              assert sum(t['regular_season_record']['ties'] for t in teams)==0
+              assert sum(t['regular_season_record']['points_for'] for t in teams)==sum(t['regular_season_record']['points_against'] for t in teams)
+              sources=[source,schedule,'https://www.arenafan.com/af2/standings/2000','https://funwhileitlasted.net/wp-content/uploads/2021/10/2002-San-Diego-Riptide-Media-Guide.pdf#page=63']
+              d=dict(schema=1,league='AF2',name='arenafootball2',country='United States',continent='NA',season=y,default_ruleset='ARENA',rating_version=version,rating_status='estimated',rating_method='Same developmental arena base 86, W-L-T (tie counts as half a win), PF/PA per game relative to season average, 16/18 shrinkage and playoff bonus as 2009; unit splits are estimates.',source=source,sources=sources,historical_note='Inaugural season with two conferences and no divisions. The eight-team playoff bracket and all 127 results are from ArenaFan. Roanoke points against (897) reconciles with the 2002 San Diego media guide; alternate StatsCrew figure (802) is preserved.',score_discrepancies=discrepancies,regular_season_games=reg,playoff_games=post,champion='AF2_'+champ,runner_up='AF2_'+runner,teams=teams)
+              f=root/f'af2_{y}.json'
+              if f.exists(): assert read(f)==d, f'Refusing to overwrite changed catalog {f}'
+              save(f,d)
+              for pos,t in enumerate(teams):
+                  k=t['id']+'_'+str(y)
+                  e={a:t[a] for a in ('id','name','code','season','league','logo')}
+                  e.update(file=str(f),position=pos)
+                  assert k not in idx['teams'] or idx['teams'][k]==e,k
+                  idx['teams'][k]=e
+                  for a in t['aliases']:
+                      for s in (a.lower(),a.lower().replace(' ','_')):
+                          e=idx['lookup'].setdefault(s,{'keys':[]})
+                          if k not in e['keys']+e.get('all_keys',[]):e['keys'].append(k)
+              body='\n'.join(f"`{t['id']}_{y}` — {t['name']} • {t['overall']} OVR"+(' 🏆' if t['champion'] else '')+f" • {t['regular_season_record']['wins']}-{t['regular_season_record']['losses']}"+ (f"-{t['regular_season_record']['ties']}" if t['regular_season_record']['ties'] else '') for t in sorted(teams,key=lambda t:(-t['overall'],t['name'])))
+              page(f'AF2_{y}',f'arenafootball2 — {y}',body,[f'AF2 {y}',f'AF2{y}',f'arenafootball2 {y}',f'Arena Football 2 {y}'])
+              print(f'{y}: {n} teams, {len(reg)} regular-season games, {len(post)} playoffs; {len(discrepancies)} alternate records.')
+          years=sorted((int(p.stem.split('_')[-1]) for p in root.glob('af2_*.json') if p.stem.split('_')[-1].isdigit()),reverse=True)
+          page('AF2','arenafootball2 — Historical archive','\n'.join(f"`!leagues AF2 {y}` — "+('cancelled expansion (no games)' if y==2010 else f"{len(read(root/f'af2_{y}.json')['teams'])} teams") for y in years)+'\n\nARENA ruleset • historical developmental arena football.', ['AF2','arenafootball2','Arena Football 2','Arena Football League 2'])
+          assert all(idx['teams'][k]==v for k,v in old_index.items())
+          assert all(br['pages'][k]==v for k,v in old_browse.items() if k not in ('AF2','AF2_2000'))
+          assert all(br['aliases'][k]==v for k,v in old_aliases.items())
+          assert all(hashlib.sha256((root/f'af2_{y}.json').read_bytes()).hexdigest()==h for y,h in old_records.items())
+          save(cp('team_index'),idx); save(cp('browse'),br)
+          print('Installed 15 team-season entries, 127 games and reused all 15 existing logos.')
+          PY
+          python3 scripts/normalize_team_search.py
+          python3 scripts/build_team_search_shards.py
+          python3 - <<'PY'
+          import json,hashlib,string
+          from pathlib import Path
+          def read(p): return json.loads(Path(p).read_text(encoding='utf-8'))
+          i=read('catalogs/team_index.json'); b=read('catalogs/browse.json'); m=read('catalogs/team_search_v1/manifest.json')
+          assert m['source_sha256']==hashlib.sha256(Path('catalogs/team_index.json').read_bytes()).hexdigest()
+          assert read('catalogs/rulesets.json')['league_defaults']['AF2']=='ARENA'
+          assert b['aliases'].get('afl2')!='AF2'
+          for y,n in ((2000,15),(2001,28),(2002,34),(2003,27),(2004,25),(2005,20),(2006,23),(2007,30),(2008,29),(2009,25),(2010,1)):
+              f=f'teams/historical/af2_{y}.json'; d=read(f)
+              assert len(d['teams'])==n and len({t['id'] for t in d['teams']})==n
+              assert b['aliases'][f'af2 {y}']==f'AF2_{y}'
+              assert f'AF2_{y}' in b['pages']
+              for pos,t in enumerate(d['teams']):
+                  k=t['id']+'_'+str(y); e=i['teams'][k]
+                  assert (e['file'],e['position'],e['season'],e['logo'])==(f,pos,y,t['logo'])
+                  assert t['default_ruleset']=='ARENA' and len(t['stats'])==6 and all(10<=v<=200 for v in t['stats'].values())
+                  assert i['lookup'][k.lower()]['keys']==[k]
+                  for a in (k.lower(),f"{t['name'].lower()} {y}",f"af2 {t['code'].lower()} {y}",f"af2 {t['name'].lower()} {y}"):
+                      item=i['lookup'][a]; assert k in item['keys']+item.get('all_keys',[])
+                      prefix=a[:2] if len(a)>=2 and all(c in string.ascii_lowercase+string.digits for c in a[:2]) else 'other'
+                      sh=read(f'catalogs/team_search_v1/{prefix}.json')
+                      assert sh['teams'][k]==e and sh['lookup'][a]==item
+              if y==2000:
+                  assert len(d['regular_season_games'])==n*8 and len(d['playoff_games'])==7
+                  assert (d['champion'],d['runner_up'])==('AF2_QCS','AF2_TVV')
+                  g=d['playoff_games'][-1]
+                  assert (g['away_score'],g['home_score'])==(59,68)
+                  assert sum(t['champion'] for t in d['teams'])==1
+                  for t in d['teams']:
+                      p=Path('assets/logos')/t['logo'].split('/assets/logos/',1)[1]
+                      assert p.is_file() and p.read_bytes().startswith(b'\x89PNG\r\n\x1a\n')
+                      assert t['overall']==(sum(t['stats'].values())+3)//6
+
+
+          d=read('teams/historical/af2_2000.json')
+          assert len(d['score_discrepancies'])==1 and d['score_discrepancies'][0]['team']=='ROA'
+          teams={t['code']:t for t in d['teams']}
+          assert teams['ROA']['regular_season_record']['points_against']==897
+          assert teams['QCS']['regular_season_record']['wins']==16 and teams['QCS']['playoff_record']['wins']==3
+          assert teams['QCS']['overall']==max(t['overall'] for t in teams.values())
+          assert 86<=sum(t['overall'] for t in teams.values())/15<=87
+          for t in teams.values():
+              assert t['logo_status']=='reused'
+              k=t['id']+'_2000'
+              a=t['name'].lower()
+              assert k in i['lookup'][a]['keys']+i['lookup'][a].get('all_keys',[])
+              assert k not in i['lookup'][a]['keys'] or len(i['lookup'][a]['keys'])>1, (a,k)
+              # Explicit date is always available; unsuffixed name remains latest / multi-identity search.
+          print('Verified 15 inaugural teams, 127 games, 15 reused logos, prior catalogs and Smart Search.')
+          PY
+      - name: Commit validated expansion
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add teams/historical/af2_2000.json catalogs/team_index.json catalogs/browse.json catalogs/team_search_v1
+          if ! git diff --cached --quiet; then
+            git commit -m "Add AF2 2000 historical season"
+            git push origin HEAD:main
+          fi
