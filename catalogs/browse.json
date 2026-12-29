@@ -2824,7 +2824,32 @@
     "kafl all": "KAFL_ALL",
     "kafl_all": "KAFL_ALL",
     "kazakhstan american football league all": "KAFL_ALL",
-    "kazakhstan_american_football_league_all": "KAFL_ALL"
+    "kazakhstan_american_football_league_all": "KAFL_ALL",
+    "caafl 2015": "CAAFL_2015",
+    "caafl_2015": "CAAFL_2015",
+    "caafl2015": "CAAFL_2015",
+    "central asian american football league 2015": "CAAFL_2015",
+    "central_asian_american_football_league_2015": "CAAFL_2015",
+    "calaf 2015": "CAAFL_2015",
+    "calaf_2015": "CAAFL_2015",
+    "caafl 2016": "CAAFL_2016",
+    "caafl_2016": "CAAFL_2016",
+    "caafl2016": "CAAFL_2016",
+    "central asian american football league 2016": "CAAFL_2016",
+    "central_asian_american_football_league_2016": "CAAFL_2016",
+    "calaf 2016": "CAAFL_2016",
+    "calaf_2016": "CAAFL_2016",
+    "caafl": "CAAFL",
+    "central asian american football league": "CAAFL",
+    "central_asian_american_football_league": "CAAFL",
+    "central asian football league": "CAAFL",
+    "central_asian_football_league": "CAAFL",
+    "calaf": "CAAFL",
+    "цалаф": "CAAFL",
+    "caafl all": "CAAFL_ALL",
+    "caafl_all": "CAAFL_ALL",
+    "central asian american football league all": "CAAFL_ALL",
+    "central_asian_american_football_league_all": "CAAFL_ALL"
   },
   "pages": {
     "ALL": {
@@ -2845,7 +2870,7 @@
     },
     "AS": {
       "title": "🌏 Asian Football",
-      "body": "🇯🇵 Japan\n🇰🇿 Kazakhstan\n\nUse `!teams Japan` to browse leagues."
+      "body": "🇯🇵 Japan\n🇰🇿 Kazakhstan\n🇰🇬 Kyrgyzstan\n\nUse `!teams Japan` to browse leagues."
     },
     "AF": {
       "title": "🌍 African Football",
@@ -5846,6 +5871,22 @@
     "KAFL_ALL": {
       "title": "🇰🇿 Kazakhstan — All tackle clubs",
       "body": "`KAFL_WOL_2026` — Astana Wolves (2026, 57 OVR)\n`KAFL_NOM_2026` — Astana Nomad (2026, 54 OVR)\n`KAFL_HOR_2026` — Almaty Horde (2026, 48 OVR)\n`KAFL_TIT_2026` — Almaty Titans (2026, 47 OVR)\n`KAFL_PHX_2026` — Almaty Phoenix (2026, 46 OVR)\n`KAFL_LIO_2026` — Astana Lions (2026, 38 OVR)\n`KAFL_TIG_2026` — Karaganda Tigers (2026, 36 OVR)\n`KAFL_GHW_2026` — Astana Golden Hawks (2026, 35 OVR)\n`KAFL_CAP_2022` — Astana Capitals (2022, 31 OVR)"
+    },
+    "CAAFL_2015": {
+      "title": "Central Asian American Football League — 2015",
+      "body": "`CAAFL_TIT_2015` — Almaty Titans • 56 OVR • 6-0 🏆\n`CAAFL_WOL_2015` — Astana Wolves • 47 OVR • 3-3\n`CAAFL_BAR_2015` — Bishkek Snow Leopards • 46 OVR • 3-3\n`CAAFL_EAG_2015` — Almaty ITU Eagles • 28 OVR • 0-6"
+    },
+    "CAAFL_2016": {
+      "title": "Central Asian American Football League — 2016",
+      "body": "`CAAFL_TIT_2016` — Almaty Titans • 57 OVR • 4-0 🏆\n`CAAFL_WOL_2016` — Astana Wolves • 46 OVR • 2-2\n`CAAFL_BAR_2016` — Bishkek Snow Leopards • 32 OVR • 0-4"
+    },
+    "CAAFL": {
+      "title": "Central Asian American Football League",
+      "body": "🇰🇿 Kazakhstan • 🇰🇬 Kyrgyzstan\n\n`!leagues CAAFL 2016` — 3 teams\n`!leagues CAAFL 2015` — 4 teams\n`!leagues CAAFL all` — All four clubs\n\nHistorical tackle football • AMERICAN ruleset."
+    },
+    "CAAFL_ALL": {
+      "title": "Central Asian American Football League — all clubs",
+      "body": "`CAAFL_TIT_2016` — Almaty Titans • 57 OVR\n`CAAFL_WOL_2016` — Astana Wolves • 46 OVR\n`CAAFL_BAR_2016` — Bishkek Snow Leopards • 32 OVR\n`CAAFL_EAG_2015` — Almaty ITU Eagles • 28 OVR"
     }
   }
 }
