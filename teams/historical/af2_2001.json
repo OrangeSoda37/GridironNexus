@@ -1,0 +1,3762 @@
+{
+  "schema": 1,
+  "league": "AF2",
+  "name": "arenafootball2",
+  "country": "United States",
+  "continent": "NA",
+  "season": 2001,
+  "default_ruleset": "ARENA",
+  "rating_version": "AF2_HIST_V1",
+  "rating_status": "estimated",
+  "rating_method": "Same developmental arena base 86, W-L-T (tie counts as half a win), PF/PA per game relative to season average, 16/18 shrinkage and playoff bonus as 2009; unit splits are estimates.",
+  "source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2001",
+  "sources": [
+    "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2001",
+    "https://www.arenafan.com/af2/schedules/2001"
+  ],
+  "historical_note": "All regular-season totals reconcile with StatsCrew standings. Playoff rounds are derived from ArenaFan results: 8-team playoffs in 2001 and 16-team playoffs in 2002.",
+  "score_discrepancies": [],
+  "regular_season_games": [
+    {
+      "date": "2001-03-29",
+      "away": "AF2_PEO",
+      "away_score": 0,
+      "home": "AF2_QCS",
+      "home_score": 41
+    },
+    {
+      "date": "2001-03-31",
+      "away": "AF2_NNH",
+      "away_score": 39,
+      "home": "AF2_AUG",
+      "home_score": 55
+    },
+    {
+      "date": "2001-04-06",
+      "away": "AF2_FFC",
+      "away_score": 40,
+      "home": "AF2_JTC",
+      "home_score": 46
+    },
+    {
+      "date": "2001-04-06",
+      "away": "AF2_LOU",
+      "away_score": 6,
+      "home": "AF2_WST",
+      "home_score": 43
+    },
+    {
+      "date": "2001-04-07",
+      "away": "AF2_PEN",
+      "away_score": 32,
+      "home": "AF2_NNH",
+      "home_score": 23
+    },
+    {
+      "date": "2001-04-07",
+      "away": "AF2_RSP",
+      "away_score": 53,
+      "home": "AF2_ROA",
+      "home_score": 21
+    },
+    {
+      "date": "2001-04-07",
+      "away": "AF2_BRB",
+      "away_score": 43,
+      "home": "AF2_CWD",
+      "home_score": 20
+    },
+    {
+      "date": "2001-04-07",
+      "away": "AF2_RBR",
+      "away_score": 46,
+      "home": "AF2_LFR",
+      "home_score": 71
+    },
+    {
+      "date": "2001-04-07",
+      "away": "AF2_TAL",
+      "away_score": 15,
+      "home": "AF2_GRP",
+      "home_score": 24
+    },
+    {
+      "date": "2001-04-07",
+      "away": "AF2_CRH",
+      "away_score": 42,
+      "home": "AF2_CSF",
+      "home_score": 54
+    },
+    {
+      "date": "2001-04-07",
+      "away": "AF2_AUG",
+      "away_score": 64,
+      "home": "AF2_MAC",
+      "home_score": 60
+    },
+    {
+      "date": "2001-04-07",
+      "away": "AF2_IOW",
+      "away_score": 45,
+      "home": "AF2_LIG",
+      "home_score": 50
+    },
+    {
+      "date": "2001-04-07",
+      "away": "AF2_TUL",
+      "away_score": 56,
+      "home": "AF2_ARK",
+      "home_score": 53,
+      "archive_note": "OT",
+      "overtime": true
+    },
+    {
+      "date": "2001-04-07",
+      "away": "AF2_ALA",
+      "away_score": 63,
+      "home": "AF2_BSB",
+      "home_score": 57,
+      "archive_note": "OT",
+      "overtime": true
+    },
+    {
+      "date": "2001-04-07",
+      "away": "AF2_MEM",
+      "away_score": 14,
+      "home": "AF2_TVV",
+      "home_score": 55
+    },
+    {
+      "date": "2001-04-12",
+      "away": "AF2_TVV",
+      "away_score": 47,
+      "home": "AF2_BRB",
+      "home_score": 27
+    },
+    {
+      "date": "2001-04-13",
+      "away": "AF2_ROA",
+      "away_score": 31,
+      "home": "AF2_RBR",
+      "home_score": 49
+    },
+    {
+      "date": "2001-04-13",
+      "away": "AF2_MEM",
+      "away_score": 7,
+      "home": "AF2_QCS",
+      "home_score": 97
+    },
+    {
+      "date": "2001-04-13",
+      "away": "AF2_CRH",
+      "away_score": 42,
+      "home": "AF2_PEN",
+      "home_score": 33
+    },
+    {
+      "date": "2001-04-14",
+      "away": "AF2_CSF",
+      "away_score": 94,
+      "home": "AF2_CWD",
+      "home_score": 44
+    },
+    {
+      "date": "2001-04-14",
+      "away": "AF2_JTC",
+      "away_score": 48,
+      "home": "AF2_TAL",
+      "home_score": 45
+    },
+    {
+      "date": "2001-04-14",
+      "away": "AF2_AUG",
+      "away_score": 42,
+      "home": "AF2_FFC",
+      "home_score": 20
+    },
+    {
+      "date": "2001-04-14",
+      "away": "AF2_GRP",
+      "away_score": 34,
+      "home": "AF2_MAC",
+      "home_score": 62
+    },
+    {
+      "date": "2001-04-14",
+      "away": "AF2_NNH",
+      "away_score": 22,
+      "home": "AF2_RSP",
+      "home_score": 46
+    },
+    {
+      "date": "2001-04-14",
+      "away": "AF2_ARK",
+      "away_score": 43,
+      "home": "AF2_PEO",
+      "home_score": 46
+    },
+    {
+      "date": "2001-04-14",
+      "away": "AF2_BSB",
+      "away_score": 70,
+      "home": "AF2_LIG",
+      "home_score": 36
+    },
+    {
+      "date": "2001-04-14",
+      "away": "AF2_ALA",
+      "away_score": 39,
+      "home": "AF2_LOU",
+      "home_score": 21
+    },
+    {
+      "date": "2001-04-14",
+      "away": "AF2_LFR",
+      "away_score": 29,
+      "home": "AF2_TUL",
+      "home_score": 38
+    },
+    {
+      "date": "2001-04-14",
+      "away": "AF2_IOW",
+      "away_score": 36,
+      "home": "AF2_WST",
+      "home_score": 46
+    },
+    {
+      "date": "2001-04-20",
+      "away": "AF2_TUL",
+      "away_score": 51,
+      "home": "AF2_BSB",
+      "home_score": 39
+    },
+    {
+      "date": "2001-04-20",
+      "away": "AF2_MAC",
+      "away_score": 42,
+      "home": "AF2_PEN",
+      "home_score": 45
+    },
+    {
+      "date": "2001-04-20",
+      "away": "AF2_PEO",
+      "away_score": 39,
+      "home": "AF2_LOU",
+      "home_score": 42
+    },
+    {
+      "date": "2001-04-20",
+      "away": "AF2_ARK",
+      "away_score": 46,
+      "home": "AF2_ALA",
+      "home_score": 73
+    },
+    {
+      "date": "2001-04-21",
+      "away": "AF2_TAL",
+      "away_score": 30,
+      "home": "AF2_NNH",
+      "home_score": 27
+    },
+    {
+      "date": "2001-04-21",
+      "away": "AF2_JTC",
+      "away_score": 47,
+      "home": "AF2_ROA",
+      "home_score": 50
+    },
+    {
+      "date": "2001-04-21",
+      "away": "AF2_CWD",
+      "away_score": 17,
+      "home": "AF2_AUG",
+      "home_score": 66
+    },
+    {
+      "date": "2001-04-21",
+      "away": "AF2_WST",
+      "away_score": 33,
+      "home": "AF2_CSF",
+      "home_score": 37
+    },
+    {
+      "date": "2001-04-21",
+      "away": "AF2_CRH",
+      "away_score": 34,
+      "home": "AF2_FFC",
+      "home_score": 15
+    },
+    {
+      "date": "2001-04-21",
+      "away": "AF2_RBR",
+      "away_score": 29,
+      "home": "AF2_GRP",
+      "home_score": 45
+    },
+    {
+      "date": "2001-04-21",
+      "away": "AF2_QCS",
+      "away_score": 45,
+      "home": "AF2_IOW",
+      "home_score": 7
+    },
+    {
+      "date": "2001-04-21",
+      "away": "AF2_RSP",
+      "away_score": 14,
+      "home": "AF2_TVV",
+      "home_score": 56
+    },
+    {
+      "date": "2001-04-21",
+      "away": "AF2_LIG",
+      "away_score": 24,
+      "home": "AF2_MEM",
+      "home_score": 21
+    },
+    {
+      "date": "2001-04-21",
+      "away": "AF2_LFR",
+      "away_score": 45,
+      "home": "AF2_BRB",
+      "home_score": 48
+    },
+    {
+      "date": "2001-04-27",
+      "away": "AF2_FFC",
+      "away_score": 32,
+      "home": "AF2_PEN",
+      "home_score": 27
+    },
+    {
+      "date": "2001-04-27",
+      "away": "AF2_PEO",
+      "away_score": 35,
+      "home": "AF2_LIG",
+      "home_score": 28
+    },
+    {
+      "date": "2001-04-27",
+      "away": "AF2_LOU",
+      "away_score": 20,
+      "home": "AF2_BRB",
+      "home_score": 48
+    },
+    {
+      "date": "2001-04-28",
+      "away": "AF2_JTC",
+      "away_score": 30,
+      "home": "AF2_CWD",
+      "home_score": 23
+    },
+    {
+      "date": "2001-04-28",
+      "away": "AF2_RBR",
+      "away_score": 19,
+      "home": "AF2_CRH",
+      "home_score": 40
+    },
+    {
+      "date": "2001-04-28",
+      "away": "AF2_ROA",
+      "away_score": 28,
+      "home": "AF2_RSP",
+      "home_score": 66
+    },
+    {
+      "date": "2001-04-28",
+      "away": "AF2_GRP",
+      "away_score": 46,
+      "home": "AF2_CSF",
+      "home_score": 54
+    },
+    {
+      "date": "2001-04-28",
+      "away": "AF2_TAL",
+      "away_score": 28,
+      "home": "AF2_MAC",
+      "home_score": 42
+    },
+    {
+      "date": "2001-04-28",
+      "away": "AF2_MEM",
+      "away_score": 23,
+      "home": "AF2_IOW",
+      "home_score": 71
+    },
+    {
+      "date": "2001-04-28",
+      "away": "AF2_QCS",
+      "away_score": 56,
+      "home": "AF2_ARK",
+      "home_score": 19
+    },
+    {
+      "date": "2001-04-28",
+      "away": "AF2_WST",
+      "away_score": 27,
+      "home": "AF2_TUL",
+      "home_score": 39
+    },
+    {
+      "date": "2001-04-28",
+      "away": "AF2_BSB",
+      "away_score": 48,
+      "home": "AF2_LFR",
+      "home_score": 58
+    },
+    {
+      "date": "2001-04-28",
+      "away": "AF2_TVV",
+      "away_score": 51,
+      "home": "AF2_ALA",
+      "home_score": 42
+    },
+    {
+      "date": "2001-05-04",
+      "away": "AF2_NNH",
+      "away_score": 39,
+      "home": "AF2_ROA",
+      "home_score": 29
+    },
+    {
+      "date": "2001-05-04",
+      "away": "AF2_FFC",
+      "away_score": 45,
+      "home": "AF2_TAL",
+      "home_score": 60
+    },
+    {
+      "date": "2001-05-04",
+      "away": "AF2_PEN",
+      "away_score": 38,
+      "home": "AF2_JTC",
+      "home_score": 41
+    },
+    {
+      "date": "2001-05-04",
+      "away": "AF2_CRH",
+      "away_score": 38,
+      "home": "AF2_RBR",
+      "home_score": 14
+    },
+    {
+      "date": "2001-05-04",
+      "away": "AF2_BSB",
+      "away_score": 43,
+      "home": "AF2_QCS",
+      "home_score": 55
+    },
+    {
+      "date": "2001-05-04",
+      "away": "AF2_IOW",
+      "away_score": 34,
+      "home": "AF2_PEO",
+      "home_score": 48
+    },
+    {
+      "date": "2001-05-05",
+      "away": "AF2_AUG",
+      "away_score": 62,
+      "home": "AF2_CWD",
+      "home_score": 10
+    },
+    {
+      "date": "2001-05-05",
+      "away": "AF2_CSF",
+      "away_score": 21,
+      "home": "AF2_GRP",
+      "home_score": 52
+    },
+    {
+      "date": "2001-05-05",
+      "away": "AF2_RSP",
+      "away_score": 61,
+      "home": "AF2_MAC",
+      "home_score": 46
+    },
+    {
+      "date": "2001-05-05",
+      "away": "AF2_ALA",
+      "away_score": 60,
+      "home": "AF2_LFR",
+      "home_score": 49
+    },
+    {
+      "date": "2001-05-05",
+      "away": "AF2_LOU",
+      "away_score": 37,
+      "home": "AF2_TUL",
+      "home_score": 65
+    },
+    {
+      "date": "2001-05-05",
+      "away": "AF2_LIG",
+      "away_score": 37,
+      "home": "AF2_WST",
+      "home_score": 48
+    },
+    {
+      "date": "2001-05-05",
+      "away": "AF2_BRB",
+      "away_score": 17,
+      "home": "AF2_TVV",
+      "home_score": 67
+    },
+    {
+      "date": "2001-05-05",
+      "away": "AF2_ARK",
+      "away_score": 49,
+      "home": "AF2_MEM",
+      "home_score": 28
+    },
+    {
+      "date": "2001-05-11",
+      "away": "AF2_MAC",
+      "away_score": 36,
+      "home": "AF2_CRH",
+      "home_score": 45
+    },
+    {
+      "date": "2001-05-11",
+      "away": "AF2_TVV",
+      "away_score": 68,
+      "home": "AF2_PEN",
+      "home_score": 49
+    },
+    {
+      "date": "2001-05-11",
+      "away": "AF2_LFR",
+      "away_score": 36,
+      "home": "AF2_WST",
+      "home_score": 37
+    },
+    {
+      "date": "2001-05-12",
+      "away": "AF2_GRP",
+      "away_score": 23,
+      "home": "AF2_NNH",
+      "home_score": 50
+    },
+    {
+      "date": "2001-05-12",
+      "away": "AF2_TAL",
+      "away_score": 60,
+      "home": "AF2_CWD",
+      "home_score": 52
+    },
+    {
+      "date": "2001-05-12",
+      "away": "AF2_FFC",
+      "away_score": 48,
+      "home": "AF2_AUG",
+      "home_score": 55
+    },
+    {
+      "date": "2001-05-12",
+      "away": "AF2_RBR",
+      "away_score": 33,
+      "home": "AF2_RSP",
+      "home_score": 61
+    },
+    {
+      "date": "2001-05-12",
+      "away": "AF2_ROA",
+      "away_score": 45,
+      "home": "AF2_CSF",
+      "home_score": 40
+    },
+    {
+      "date": "2001-05-12",
+      "away": "AF2_IOW",
+      "away_score": 50,
+      "home": "AF2_JTC",
+      "home_score": 47
+    },
+    {
+      "date": "2001-05-12",
+      "away": "AF2_ARK",
+      "away_score": 48,
+      "home": "AF2_BSB",
+      "home_score": 39
+    },
+    {
+      "date": "2001-05-12",
+      "away": "AF2_QCS",
+      "away_score": 47,
+      "home": "AF2_TUL",
+      "home_score": 49
+    },
+    {
+      "date": "2001-05-12",
+      "away": "AF2_PEO",
+      "away_score": 42,
+      "home": "AF2_ALA",
+      "home_score": 65
+    },
+    {
+      "date": "2001-05-12",
+      "away": "AF2_LOU",
+      "away_score": 35,
+      "home": "AF2_MEM",
+      "home_score": 48
+    },
+    {
+      "date": "2001-05-12",
+      "away": "AF2_LIG",
+      "away_score": 44,
+      "home": "AF2_BRB",
+      "home_score": 49
+    },
+    {
+      "date": "2001-05-18",
+      "away": "AF2_AUG",
+      "away_score": 25,
+      "home": "AF2_NNH",
+      "home_score": 40
+    },
+    {
+      "date": "2001-05-18",
+      "away": "AF2_CSF",
+      "away_score": 19,
+      "home": "AF2_ROA",
+      "home_score": 35
+    },
+    {
+      "date": "2001-05-18",
+      "away": "AF2_RSP",
+      "away_score": 50,
+      "home": "AF2_RBR",
+      "home_score": 21
+    },
+    {
+      "date": "2001-05-18",
+      "away": "AF2_JTC",
+      "away_score": 34,
+      "home": "AF2_FFC",
+      "home_score": 53
+    },
+    {
+      "date": "2001-05-19",
+      "away": "AF2_PEN",
+      "away_score": 36,
+      "home": "AF2_TAL",
+      "home_score": 33
+    },
+    {
+      "date": "2001-05-19",
+      "away": "AF2_CRH",
+      "away_score": 21,
+      "home": "AF2_GRP",
+      "home_score": 28
+    },
+    {
+      "date": "2001-05-19",
+      "away": "AF2_CWD",
+      "away_score": 27,
+      "home": "AF2_MAC",
+      "home_score": 49
+    },
+    {
+      "date": "2001-05-19",
+      "away": "AF2_LIG",
+      "away_score": 12,
+      "home": "AF2_LOU",
+      "home_score": 71
+    },
+    {
+      "date": "2001-05-19",
+      "away": "AF2_WST",
+      "away_score": 56,
+      "home": "AF2_IOW",
+      "home_score": 68
+    },
+    {
+      "date": "2001-05-19",
+      "away": "AF2_ALA",
+      "away_score": 27,
+      "home": "AF2_ARK",
+      "home_score": 60
+    },
+    {
+      "date": "2001-05-19",
+      "away": "AF2_BRB",
+      "away_score": 31,
+      "home": "AF2_LFR",
+      "home_score": 28
+    },
+    {
+      "date": "2001-05-19",
+      "away": "AF2_TUL",
+      "away_score": 28,
+      "home": "AF2_PEO",
+      "home_score": 51
+    },
+    {
+      "date": "2001-05-19",
+      "away": "AF2_QCS",
+      "away_score": 77,
+      "home": "AF2_TVV",
+      "home_score": 47
+    },
+    {
+      "date": "2001-05-19",
+      "away": "AF2_BSB",
+      "away_score": 44,
+      "home": "AF2_MEM",
+      "home_score": 25
+    },
+    {
+      "date": "2001-05-24",
+      "away": "AF2_MEM",
+      "away_score": 37,
+      "home": "AF2_BRB",
+      "home_score": 47
+    },
+    {
+      "date": "2001-05-25",
+      "away": "AF2_RBR",
+      "away_score": 13,
+      "home": "AF2_ROA",
+      "home_score": 46
+    },
+    {
+      "date": "2001-05-25",
+      "away": "AF2_NNH",
+      "away_score": 35,
+      "home": "AF2_CRH",
+      "home_score": 45
+    },
+    {
+      "date": "2001-05-25",
+      "away": "AF2_CSF",
+      "away_score": 59,
+      "home": "AF2_JTC",
+      "home_score": 51
+    },
+    {
+      "date": "2001-05-25",
+      "away": "AF2_LFR",
+      "away_score": 33,
+      "home": "AF2_LOU",
+      "home_score": 56
+    },
+    {
+      "date": "2001-05-25",
+      "away": "AF2_TVV",
+      "away_score": 56,
+      "home": "AF2_PEO",
+      "home_score": 16
+    },
+    {
+      "date": "2001-05-26",
+      "away": "AF2_PEN",
+      "away_score": 51,
+      "home": "AF2_CWD",
+      "home_score": 40
+    },
+    {
+      "date": "2001-05-26",
+      "away": "AF2_GRP",
+      "away_score": 39,
+      "home": "AF2_AUG",
+      "home_score": 49
+    },
+    {
+      "date": "2001-05-26",
+      "away": "AF2_MAC",
+      "away_score": 52,
+      "home": "AF2_FFC",
+      "home_score": 38
+    },
+    {
+      "date": "2001-05-26",
+      "away": "AF2_TAL",
+      "away_score": 38,
+      "home": "AF2_RSP",
+      "home_score": 42
+    },
+    {
+      "date": "2001-05-26",
+      "away": "AF2_ARK",
+      "away_score": 32,
+      "home": "AF2_QCS",
+      "home_score": 60
+    },
+    {
+      "date": "2001-05-26",
+      "away": "AF2_ALA",
+      "away_score": 50,
+      "home": "AF2_LIG",
+      "home_score": 49
+    },
+    {
+      "date": "2001-05-26",
+      "away": "AF2_TUL",
+      "away_score": 65,
+      "home": "AF2_IOW",
+      "home_score": 62,
+      "archive_note": "OT",
+      "overtime": true
+    },
+    {
+      "date": "2001-05-26",
+      "away": "AF2_BSB",
+      "away_score": 67,
+      "home": "AF2_WST",
+      "home_score": 76
+    },
+    {
+      "date": "2001-06-01",
+      "away": "AF2_RSP",
+      "away_score": 47,
+      "home": "AF2_NNH",
+      "home_score": 71
+    },
+    {
+      "date": "2001-06-02",
+      "away": "AF2_CWD",
+      "away_score": 18,
+      "home": "AF2_TAL",
+      "home_score": 64
+    },
+    {
+      "date": "2001-06-02",
+      "away": "AF2_JTC",
+      "away_score": 22,
+      "home": "AF2_RBR",
+      "home_score": 53
+    },
+    {
+      "date": "2001-06-02",
+      "away": "AF2_AUG",
+      "away_score": 37,
+      "home": "AF2_CRH",
+      "home_score": 41
+    },
+    {
+      "date": "2001-06-02",
+      "away": "AF2_ROA",
+      "away_score": 49,
+      "home": "AF2_GRP",
+      "home_score": 30
+    },
+    {
+      "date": "2001-06-02",
+      "away": "AF2_CSF",
+      "away_score": 43,
+      "home": "AF2_MAC",
+      "home_score": 52
+    },
+    {
+      "date": "2001-06-02",
+      "away": "AF2_WST",
+      "away_score": 30,
+      "home": "AF2_QCS",
+      "home_score": 51
+    },
+    {
+      "date": "2001-06-02",
+      "away": "AF2_LOU",
+      "away_score": 62,
+      "home": "AF2_PEO",
+      "home_score": 35
+    },
+    {
+      "date": "2001-06-02",
+      "away": "AF2_IOW",
+      "away_score": 51,
+      "home": "AF2_BSB",
+      "home_score": 52
+    },
+    {
+      "date": "2001-06-02",
+      "away": "AF2_FFC",
+      "away_score": 68,
+      "home": "AF2_BRB",
+      "home_score": 59
+    },
+    {
+      "date": "2001-06-02",
+      "away": "AF2_PEN",
+      "away_score": 48,
+      "home": "AF2_ALA",
+      "home_score": 57
+    },
+    {
+      "date": "2001-06-02",
+      "away": "AF2_LIG",
+      "away_score": 26,
+      "home": "AF2_TUL",
+      "home_score": 41
+    },
+    {
+      "date": "2001-06-02",
+      "away": "AF2_ARK",
+      "away_score": 43,
+      "home": "AF2_TVV",
+      "home_score": 55
+    },
+    {
+      "date": "2001-06-02",
+      "away": "AF2_LFR",
+      "away_score": 53,
+      "home": "AF2_MEM",
+      "home_score": 50
+    },
+    {
+      "date": "2001-06-08",
+      "away": "AF2_RBR",
+      "away_score": 21,
+      "home": "AF2_NNH",
+      "home_score": 35
+    },
+    {
+      "date": "2001-06-08",
+      "away": "AF2_ROA",
+      "away_score": 41,
+      "home": "AF2_LOU",
+      "home_score": 83
+    },
+    {
+      "date": "2001-06-08",
+      "away": "AF2_QCS",
+      "away_score": 58,
+      "home": "AF2_LIG",
+      "home_score": 27
+    },
+    {
+      "date": "2001-06-08",
+      "away": "AF2_CWD",
+      "away_score": 14,
+      "home": "AF2_ALA",
+      "home_score": 64
+    },
+    {
+      "date": "2001-06-09",
+      "away": "AF2_BRB",
+      "away_score": 44,
+      "home": "AF2_TAL",
+      "home_score": 76
+    },
+    {
+      "date": "2001-06-09",
+      "away": "AF2_CRH",
+      "away_score": 27,
+      "home": "AF2_RSP",
+      "home_score": 40
+    },
+    {
+      "date": "2001-06-09",
+      "away": "AF2_JTC",
+      "away_score": 54,
+      "home": "AF2_CSF",
+      "home_score": 52
+    },
+    {
+      "date": "2001-06-09",
+      "away": "AF2_TVV",
+      "away_score": 50,
+      "home": "AF2_GRP",
+      "home_score": 30
+    },
+    {
+      "date": "2001-06-09",
+      "away": "AF2_FFC",
+      "away_score": 39,
+      "home": "AF2_MAC",
+      "home_score": 59
+    },
+    {
+      "date": "2001-06-09",
+      "away": "AF2_AUG",
+      "away_score": 58,
+      "home": "AF2_PEN",
+      "home_score": 51
+    },
+    {
+      "date": "2001-06-09",
+      "away": "AF2_PEO",
+      "away_score": 20,
+      "home": "AF2_IOW",
+      "home_score": 62
+    },
+    {
+      "date": "2001-06-09",
+      "away": "AF2_BSB",
+      "away_score": 47,
+      "home": "AF2_ARK",
+      "home_score": 43
+    },
+    {
+      "date": "2001-06-09",
+      "away": "AF2_MEM",
+      "away_score": 55,
+      "home": "AF2_LFR",
+      "home_score": 48
+    },
+    {
+      "date": "2001-06-09",
+      "away": "AF2_TUL",
+      "away_score": 45,
+      "home": "AF2_WST",
+      "home_score": 43
+    },
+    {
+      "date": "2001-06-15",
+      "away": "AF2_GRP",
+      "away_score": 37,
+      "home": "AF2_ROA",
+      "home_score": 40
+    },
+    {
+      "date": "2001-06-15",
+      "away": "AF2_NNH",
+      "away_score": 57,
+      "home": "AF2_JTC",
+      "home_score": 62
+    },
+    {
+      "date": "2001-06-15",
+      "away": "AF2_LFR",
+      "away_score": 31,
+      "home": "AF2_ALA",
+      "home_score": 75
+    },
+    {
+      "date": "2001-06-15",
+      "away": "AF2_ARK",
+      "away_score": 22,
+      "home": "AF2_TUL",
+      "home_score": 60
+    },
+    {
+      "date": "2001-06-16",
+      "away": "AF2_PEO",
+      "away_score": 65,
+      "home": "AF2_CWD",
+      "home_score": 36
+    },
+    {
+      "date": "2001-06-16",
+      "away": "AF2_RSP",
+      "away_score": 51,
+      "home": "AF2_AUG",
+      "home_score": 27
+    },
+    {
+      "date": "2001-06-16",
+      "away": "AF2_MAC",
+      "away_score": 72,
+      "home": "AF2_RBR",
+      "home_score": 56
+    },
+    {
+      "date": "2001-06-16",
+      "away": "AF2_TAL",
+      "away_score": 64,
+      "home": "AF2_FFC",
+      "home_score": 38
+    },
+    {
+      "date": "2001-06-16",
+      "away": "AF2_CSF",
+      "away_score": 23,
+      "home": "AF2_CRH",
+      "home_score": 71
+    },
+    {
+      "date": "2001-06-16",
+      "away": "AF2_IOW",
+      "away_score": 35,
+      "home": "AF2_QCS",
+      "home_score": 78
+    },
+    {
+      "date": "2001-06-16",
+      "away": "AF2_LOU",
+      "away_score": 28,
+      "home": "AF2_LIG",
+      "home_score": 35
+    },
+    {
+      "date": "2001-06-16",
+      "away": "AF2_TVV",
+      "away_score": 74,
+      "home": "AF2_BSB",
+      "home_score": 44
+    },
+    {
+      "date": "2001-06-16",
+      "away": "AF2_BRB",
+      "away_score": 27,
+      "home": "AF2_WST",
+      "home_score": 69
+    },
+    {
+      "date": "2001-06-16",
+      "away": "AF2_PEN",
+      "away_score": 39,
+      "home": "AF2_MEM",
+      "home_score": 45
+    },
+    {
+      "date": "2001-06-22",
+      "away": "AF2_CRH",
+      "away_score": 60,
+      "home": "AF2_NNH",
+      "home_score": 45
+    },
+    {
+      "date": "2001-06-22",
+      "away": "AF2_TAL",
+      "away_score": 52,
+      "home": "AF2_JTC",
+      "home_score": 48
+    },
+    {
+      "date": "2001-06-22",
+      "away": "AF2_WST",
+      "away_score": 33,
+      "home": "AF2_LFR",
+      "home_score": 30
+    },
+    {
+      "date": "2001-06-23",
+      "away": "AF2_PEN",
+      "away_score": 34,
+      "home": "AF2_AUG",
+      "home_score": 62
+    },
+    {
+      "date": "2001-06-23",
+      "away": "AF2_CWD",
+      "away_score": 39,
+      "home": "AF2_CSF",
+      "home_score": 59
+    },
+    {
+      "date": "2001-06-23",
+      "away": "AF2_FFC",
+      "away_score": 59,
+      "home": "AF2_GRP",
+      "home_score": 25
+    },
+    {
+      "date": "2001-06-23",
+      "away": "AF2_LOU",
+      "away_score": 45,
+      "home": "AF2_RSP",
+      "home_score": 59
+    },
+    {
+      "date": "2001-06-23",
+      "away": "AF2_ALA",
+      "away_score": 38,
+      "home": "AF2_PEO",
+      "home_score": 28
+    },
+    {
+      "date": "2001-06-23",
+      "away": "AF2_LIG",
+      "away_score": 16,
+      "home": "AF2_QCS",
+      "home_score": 82
+    },
+    {
+      "date": "2001-06-23",
+      "away": "AF2_MEM",
+      "away_score": 38,
+      "home": "AF2_ARK",
+      "home_score": 69
+    },
+    {
+      "date": "2001-06-23",
+      "away": "AF2_MAC",
+      "away_score": 37,
+      "home": "AF2_TUL",
+      "home_score": 48
+    },
+    {
+      "date": "2001-06-23",
+      "away": "AF2_RBR",
+      "away_score": 41,
+      "home": "AF2_IOW",
+      "home_score": 67
+    },
+    {
+      "date": "2001-06-23",
+      "away": "AF2_ROA",
+      "away_score": 27,
+      "home": "AF2_TVV",
+      "home_score": 33
+    },
+    {
+      "date": "2001-06-23",
+      "away": "AF2_BSB",
+      "away_score": 45,
+      "home": "AF2_BRB",
+      "home_score": 62
+    },
+    {
+      "date": "2001-06-29",
+      "away": "AF2_AUG",
+      "away_score": 52,
+      "home": "AF2_ROA",
+      "home_score": 57
+    },
+    {
+      "date": "2001-06-29",
+      "away": "AF2_QCS",
+      "away_score": 74,
+      "home": "AF2_RBR",
+      "home_score": 29
+    },
+    {
+      "date": "2001-06-29",
+      "away": "AF2_BRB",
+      "away_score": 48,
+      "home": "AF2_ALA",
+      "home_score": 69
+    },
+    {
+      "date": "2001-06-30",
+      "away": "AF2_TUL",
+      "away_score": 34,
+      "home": "AF2_TAL",
+      "home_score": 44
+    },
+    {
+      "date": "2001-06-30",
+      "away": "AF2_PEN",
+      "away_score": 21,
+      "home": "AF2_FFC",
+      "home_score": 48
+    },
+    {
+      "date": "2001-06-30",
+      "away": "AF2_GRP",
+      "away_score": 41,
+      "home": "AF2_CRH",
+      "home_score": 62
+    },
+    {
+      "date": "2001-06-30",
+      "away": "AF2_CSF",
+      "away_score": 37,
+      "home": "AF2_RSP",
+      "home_score": 61
+    },
+    {
+      "date": "2001-06-30",
+      "away": "AF2_JTC",
+      "away_score": 45,
+      "home": "AF2_MAC",
+      "home_score": 49
+    },
+    {
+      "date": "2001-06-30",
+      "away": "AF2_WST",
+      "away_score": 53,
+      "home": "AF2_LOU",
+      "home_score": 73
+    },
+    {
+      "date": "2001-06-30",
+      "away": "AF2_NNH",
+      "away_score": 37,
+      "home": "AF2_IOW",
+      "home_score": 44
+    },
+    {
+      "date": "2001-06-30",
+      "away": "AF2_PEO",
+      "away_score": 59,
+      "home": "AF2_ARK",
+      "home_score": 40
+    },
+    {
+      "date": "2001-06-30",
+      "away": "AF2_LFR",
+      "away_score": 43,
+      "home": "AF2_BSB",
+      "home_score": 82
+    },
+    {
+      "date": "2001-06-30",
+      "away": "AF2_CWD",
+      "away_score": 19,
+      "home": "AF2_LIG",
+      "home_score": 46
+    },
+    {
+      "date": "2001-06-30",
+      "away": "AF2_TVV",
+      "away_score": 49,
+      "home": "AF2_MEM",
+      "home_score": 48
+    },
+    {
+      "date": "2001-07-05",
+      "away": "AF2_CSF",
+      "away_score": 39,
+      "home": "AF2_RBR",
+      "home_score": 38
+    },
+    {
+      "date": "2001-07-07",
+      "away": "AF2_JTC",
+      "away_score": 49,
+      "home": "AF2_AUG",
+      "home_score": 46
+    },
+    {
+      "date": "2001-07-07",
+      "away": "AF2_MAC",
+      "away_score": 68,
+      "home": "AF2_CWD",
+      "home_score": 17
+    },
+    {
+      "date": "2001-07-07",
+      "away": "AF2_ROA",
+      "away_score": 36,
+      "home": "AF2_FFC",
+      "home_score": 49
+    },
+    {
+      "date": "2001-07-07",
+      "away": "AF2_RSP",
+      "away_score": 37,
+      "home": "AF2_CRH",
+      "home_score": 40
+    },
+    {
+      "date": "2001-07-07",
+      "away": "AF2_TAL",
+      "away_score": 60,
+      "home": "AF2_PEN",
+      "home_score": 35
+    },
+    {
+      "date": "2001-07-07",
+      "away": "AF2_TUL",
+      "away_score": 44,
+      "home": "AF2_QCS",
+      "home_score": 65
+    },
+    {
+      "date": "2001-07-07",
+      "away": "AF2_LIG",
+      "away_score": 28,
+      "home": "AF2_PEO",
+      "home_score": 41
+    },
+    {
+      "date": "2001-07-07",
+      "away": "AF2_LOU",
+      "away_score": 32,
+      "home": "AF2_IOW",
+      "home_score": 59
+    },
+    {
+      "date": "2001-07-07",
+      "away": "AF2_WST",
+      "away_score": 54,
+      "home": "AF2_BSB",
+      "home_score": 60,
+      "archive_note": "OT",
+      "overtime": true
+    },
+    {
+      "date": "2001-07-07",
+      "away": "AF2_ARK",
+      "away_score": 86,
+      "home": "AF2_LFR",
+      "home_score": 42
+    },
+    {
+      "date": "2001-07-07",
+      "away": "AF2_ALA",
+      "away_score": 48,
+      "home": "AF2_TVV",
+      "home_score": 52
+    },
+    {
+      "date": "2001-07-07",
+      "away": "AF2_BRB",
+      "away_score": 75,
+      "home": "AF2_MEM",
+      "home_score": 66
+    },
+    {
+      "date": "2001-07-08",
+      "away": "AF2_NNH",
+      "away_score": 15,
+      "home": "AF2_GRP",
+      "home_score": 30
+    },
+    {
+      "date": "2001-07-13",
+      "away": "AF2_CWD",
+      "away_score": 26,
+      "home": "AF2_JTC",
+      "home_score": 73
+    },
+    {
+      "date": "2001-07-13",
+      "away": "AF2_RBR",
+      "away_score": 31,
+      "home": "AF2_PEN",
+      "home_score": 28
+    },
+    {
+      "date": "2001-07-13",
+      "away": "AF2_PEO",
+      "away_score": 37,
+      "home": "AF2_TUL",
+      "home_score": 41
+    },
+    {
+      "date": "2001-07-14",
+      "away": "AF2_MAC",
+      "away_score": 56,
+      "home": "AF2_AUG",
+      "home_score": 32
+    },
+    {
+      "date": "2001-07-14",
+      "away": "AF2_LIG",
+      "away_score": 45,
+      "home": "AF2_ROA",
+      "home_score": 41
+    },
+    {
+      "date": "2001-07-14",
+      "away": "AF2_CRH",
+      "away_score": 45,
+      "home": "AF2_TAL",
+      "home_score": 46
+    },
+    {
+      "date": "2001-07-14",
+      "away": "AF2_GRP",
+      "away_score": 24,
+      "home": "AF2_FFC",
+      "home_score": 48
+    },
+    {
+      "date": "2001-07-14",
+      "away": "AF2_MEM",
+      "away_score": 63,
+      "home": "AF2_RSP",
+      "home_score": 71
+    },
+    {
+      "date": "2001-07-14",
+      "away": "AF2_NNH",
+      "away_score": 47,
+      "home": "AF2_CSF",
+      "home_score": 41
+    },
+    {
+      "date": "2001-07-14",
+      "away": "AF2_IOW",
+      "away_score": 57,
+      "home": "AF2_LOU",
+      "home_score": 43
+    },
+    {
+      "date": "2001-07-14",
+      "away": "AF2_LFR",
+      "away_score": 20,
+      "home": "AF2_ARK",
+      "home_score": 74
+    },
+    {
+      "date": "2001-07-14",
+      "away": "AF2_QCS",
+      "away_score": 85,
+      "home": "AF2_WST",
+      "home_score": 61
+    },
+    {
+      "date": "2001-07-14",
+      "away": "AF2_BSB",
+      "away_score": 60,
+      "home": "AF2_TVV",
+      "home_score": 56
+    },
+    {
+      "date": "2001-07-14",
+      "away": "AF2_ALA",
+      "away_score": 36,
+      "home": "AF2_BRB",
+      "home_score": 68
+    },
+    {
+      "date": "2001-07-20",
+      "away": "AF2_ROA",
+      "away_score": 21,
+      "home": "AF2_NNH",
+      "home_score": 49
+    },
+    {
+      "date": "2001-07-20",
+      "away": "AF2_FFC",
+      "away_score": 16,
+      "home": "AF2_CRH",
+      "home_score": 34
+    },
+    {
+      "date": "2001-07-20",
+      "away": "AF2_AUG",
+      "away_score": 44,
+      "home": "AF2_JTC",
+      "home_score": 70
+    },
+    {
+      "date": "2001-07-21",
+      "away": "AF2_MAC",
+      "away_score": 32,
+      "home": "AF2_TAL",
+      "home_score": 74
+    },
+    {
+      "date": "2001-07-21",
+      "away": "AF2_GRP",
+      "away_score": 30,
+      "home": "AF2_RBR",
+      "home_score": 49
+    },
+    {
+      "date": "2001-07-21",
+      "away": "AF2_RSP",
+      "away_score": 55,
+      "home": "AF2_CSF",
+      "home_score": 30
+    },
+    {
+      "date": "2001-07-21",
+      "away": "AF2_TVV",
+      "away_score": 56,
+      "home": "AF2_ARK",
+      "home_score": 55
+    },
+    {
+      "date": "2001-07-21",
+      "away": "AF2_CWD",
+      "away_score": 16,
+      "home": "AF2_PEN",
+      "home_score": 51
+    },
+    {
+      "date": "2001-07-21",
+      "away": "AF2_QCS",
+      "away_score": 45,
+      "home": "AF2_PEO",
+      "home_score": 7
+    },
+    {
+      "date": "2001-07-21",
+      "away": "AF2_WST",
+      "away_score": 6,
+      "home": "AF2_LIG",
+      "home_score": 29
+    },
+    {
+      "date": "2001-07-21",
+      "away": "AF2_TUL",
+      "away_score": 70,
+      "home": "AF2_LOU",
+      "home_score": 57
+    },
+    {
+      "date": "2001-07-21",
+      "away": "AF2_BRB",
+      "away_score": 50,
+      "home": "AF2_BSB",
+      "home_score": 46
+    },
+    {
+      "date": "2001-07-21",
+      "away": "AF2_IOW",
+      "away_score": 49,
+      "home": "AF2_LFR",
+      "home_score": 38
+    },
+    {
+      "date": "2001-07-21",
+      "away": "AF2_MEM",
+      "away_score": 39,
+      "home": "AF2_ALA",
+      "home_score": 67
+    }
+  ],
+  "playoff_games": [
+    {
+      "date": "2001-07-28",
+      "away": "AF2_MAC",
+      "away_score": 55,
+      "home": "AF2_QCS",
+      "home_score": 80,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2001-07-29",
+      "away": "AF2_CRH",
+      "away_score": 69,
+      "home": "AF2_TUL",
+      "home_score": 35,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2001-07-30",
+      "away": "AF2_TAL",
+      "away_score": 52,
+      "home": "AF2_TVV",
+      "home_score": 70,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2001-07-30",
+      "away": "AF2_ALA",
+      "away_score": 60,
+      "home": "AF2_RSP",
+      "home_score": 67,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2001-08-04",
+      "away": "AF2_CRH",
+      "away_score": 16,
+      "home": "AF2_QCS",
+      "home_score": 35,
+      "round": "conference_final"
+    },
+    {
+      "date": "2001-08-04",
+      "away": "AF2_RSP",
+      "away_score": 51,
+      "home": "AF2_TVV",
+      "home_score": 50,
+      "round": "conference_final"
+    },
+    {
+      "date": "2001-08-10",
+      "away": "AF2_RSP",
+      "away_score": 51,
+      "home": "AF2_QCS",
+      "home_score": 55,
+      "round": "ArenaCup II"
+    }
+  ],
+  "champion": "AF2_QCS",
+  "runner_up": "AF2_RSP",
+  "teams": [
+    {
+      "id": "AF2_RSP",
+      "code": "RSP",
+      "arena_fan_code": "RCH",
+      "league": "AF2",
+      "name": "Richmond Speed",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/rsp.png",
+      "aliases": [
+        "AF2_RSP",
+        "AF2_RSP_2001",
+        "RSP",
+        "RSP 2001",
+        "AF2 RSP",
+        "AF2 RSP 2001",
+        "RCH",
+        "RCH 2001",
+        "AF2 RCH",
+        "AF2 RCH 2001",
+        "Richmond Speed",
+        "Richmond Speed 2001",
+        "AF2 Richmond Speed",
+        "AF2 Richmond Speed 2001",
+        "Richmond Speed AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 97,
+      "stats": {
+        "passing_offense": 99,
+        "rushing_offense": 95,
+        "passing_defense": 99,
+        "rushing_defense": 95,
+        "special_teams": 96,
+        "discipline": 98
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_rsp",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Northeast",
+      "champion": false,
+      "runner_up": true,
+      "postseason": "runner_up",
+      "regular_season_record": {
+        "wins": 13,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 814,
+        "points_against": 605
+      },
+      "schedule_derived_record": {
+        "wins": 13,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 814,
+        "points_against": 605
+      },
+      "playoff_record": {
+        "wins": 2,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 169,
+        "points_against": 165
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_CRH",
+      "code": "CRH",
+      "arena_fan_code": "CAR",
+      "league": "AF2",
+      "name": "Carolina Rhinos",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/crh.png",
+      "aliases": [
+        "AF2_CRH",
+        "AF2_CRH_2001",
+        "CRH",
+        "CRH 2001",
+        "AF2 CRH",
+        "AF2 CRH 2001",
+        "CAR",
+        "CAR 2001",
+        "AF2 CAR",
+        "AF2 CAR 2001",
+        "Carolina Rhinos",
+        "Carolina Rhinos 2001",
+        "AF2 Carolina Rhinos",
+        "AF2 Carolina Rhinos 2001",
+        "Carolina Rhinos AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 94,
+      "stats": {
+        "passing_offense": 92,
+        "rushing_offense": 88,
+        "passing_defense": 100,
+        "rushing_defense": 96,
+        "special_teams": 93,
+        "discipline": 95
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_crh",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Northeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_final",
+      "regular_season_record": {
+        "wins": 12,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 687,
+        "points_against": 519
+      },
+      "schedule_derived_record": {
+        "wins": 12,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 687,
+        "points_against": 519
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 85,
+        "points_against": 70
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_ROA",
+      "code": "ROA",
+      "arena_fan_code": "ROA",
+      "league": "AF2",
+      "name": "Roanoke Steam",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/roa.png",
+      "aliases": [
+        "AF2_ROA",
+        "AF2_ROA_2001",
+        "ROA",
+        "ROA 2001",
+        "AF2 ROA",
+        "AF2 ROA 2001",
+        "Roanoke Steam",
+        "Roanoke Steam 2001",
+        "AF2 Roanoke Steam",
+        "AF2 Roanoke Steam 2001",
+        "Roanoke Steam AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 83,
+      "stats": {
+        "passing_offense": 83,
+        "rushing_offense": 79,
+        "passing_defense": 87,
+        "rushing_defense": 83,
+        "special_teams": 82,
+        "discipline": 84
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_roa",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Northeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 597,
+        "points_against": 704
+      },
+      "schedule_derived_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 597,
+        "points_against": 704
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_NNH",
+      "code": "NNH",
+      "arena_fan_code": "NOR",
+      "league": "AF2",
+      "name": "Norfolk Nighthawks",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/nnh.png",
+      "aliases": [
+        "AF2_NNH",
+        "AF2_NNH_2001",
+        "NNH",
+        "NNH 2001",
+        "AF2 NNH",
+        "AF2 NNH 2001",
+        "NOR",
+        "NOR 2001",
+        "AF2 NOR",
+        "AF2 NOR 2001",
+        "Norfolk Nighthawks",
+        "Norfolk Nighthawks 2001",
+        "AF2 Norfolk Nighthawks",
+        "AF2 Norfolk Nighthawks 2001",
+        "Norfolk Nighthawks AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 86,
+      "stats": {
+        "passing_offense": 84,
+        "rushing_offense": 80,
+        "passing_defense": 91,
+        "rushing_defense": 87,
+        "special_teams": 85,
+        "discipline": 87
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_nnh",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Northeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 631,
+        "points_against": 611
+      },
+      "schedule_derived_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 631,
+        "points_against": 611
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_CSF",
+      "code": "CSF",
+      "arena_fan_code": "CHA",
+      "league": "AF2",
+      "name": "Charleston Swamp Foxes",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/csf.png",
+      "aliases": [
+        "AF2_CSF",
+        "AF2_CSF_2001",
+        "CSF",
+        "CSF 2001",
+        "AF2 CSF",
+        "AF2 CSF 2001",
+        "CHA",
+        "CHA 2001",
+        "AF2 CHA",
+        "AF2 CHA 2001",
+        "Charleston Swamp Foxes",
+        "Charleston Swamp Foxes 2001",
+        "AF2 Charleston Swamp Foxes",
+        "AF2 Charleston Swamp Foxes 2001",
+        "Charleston Swamp Foxes AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 84,
+      "stats": {
+        "passing_offense": 87,
+        "rushing_offense": 83,
+        "passing_defense": 85,
+        "rushing_defense": 81,
+        "special_teams": 83,
+        "discipline": 85
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_csf",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Northeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 702,
+        "points_against": 765
+      },
+      "schedule_derived_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 702,
+        "points_against": 765
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_GRP",
+      "code": "GRP",
+      "arena_fan_code": "GRE",
+      "league": "AF2",
+      "name": "Greensboro Prowlers",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/grp.png",
+      "aliases": [
+        "AF2_GRP",
+        "AF2_GRP_2001",
+        "GRP",
+        "GRP 2001",
+        "AF2 GRP",
+        "AF2 GRP 2001",
+        "GRE",
+        "GRE 2001",
+        "AF2 GRE",
+        "AF2 GRE 2001",
+        "Greensboro Prowlers",
+        "Greensboro Prowlers 2001",
+        "AF2 Greensboro Prowlers",
+        "AF2 Greensboro Prowlers 2001",
+        "Greensboro Prowlers AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 81,
+      "stats": {
+        "passing_offense": 79,
+        "rushing_offense": 75,
+        "passing_defense": 87,
+        "rushing_defense": 83,
+        "special_teams": 80,
+        "discipline": 82
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_grp",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Northeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 538,
+        "points_against": 673
+      },
+      "schedule_derived_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 538,
+        "points_against": 673
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_RBR",
+      "code": "RBR",
+      "arena_fan_code": "ROC",
+      "league": "AF2",
+      "name": "Rochester Brigade",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/rbr.png",
+      "aliases": [
+        "AF2_RBR",
+        "AF2_RBR_2001",
+        "RBR",
+        "RBR 2001",
+        "AF2 RBR",
+        "AF2 RBR 2001",
+        "ROC",
+        "ROC 2001",
+        "AF2 ROC",
+        "AF2 ROC 2001",
+        "Rochester Brigade",
+        "Rochester Brigade 2001",
+        "AF2 Rochester Brigade",
+        "AF2 Rochester Brigade 2001",
+        "Rochester Brigade AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 78,
+      "stats": {
+        "passing_offense": 78,
+        "rushing_offense": 74,
+        "passing_defense": 83,
+        "rushing_defense": 79,
+        "special_teams": 77,
+        "discipline": 79
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_rbr",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Northeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 12,
+        "ties": 0,
+        "points_for": 542,
+        "points_against": 749
+      },
+      "schedule_derived_record": {
+        "wins": 4,
+        "losses": 12,
+        "ties": 0,
+        "points_for": 542,
+        "points_against": 749
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_TAL",
+      "code": "TAL",
+      "arena_fan_code": "TAL",
+      "league": "AF2",
+      "name": "Tallahassee Thunder",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/tal.png",
+      "aliases": [
+        "AF2_TAL",
+        "AF2_TAL_2001",
+        "TAL",
+        "TAL 2001",
+        "AF2 TAL",
+        "AF2 TAL 2001",
+        "Tallahassee Thunder",
+        "Tallahassee Thunder 2001",
+        "AF2 Tallahassee Thunder",
+        "AF2 Tallahassee Thunder 2001",
+        "Tallahassee Thunder AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 92,
+      "stats": {
+        "passing_offense": 94,
+        "rushing_offense": 90,
+        "passing_defense": 95,
+        "rushing_defense": 91,
+        "special_teams": 91,
+        "discipline": 93
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_tal",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Southeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 789,
+        "points_against": 610
+      },
+      "schedule_derived_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 789,
+        "points_against": 610
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 52,
+        "points_against": 70
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_MAC",
+      "code": "MAC",
+      "arena_fan_code": "MAC",
+      "league": "AF2",
+      "name": "Macon Knights",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/mac.png",
+      "aliases": [
+        "AF2_MAC",
+        "AF2_MAC_2001",
+        "MAC",
+        "MAC 2001",
+        "AF2 MAC",
+        "AF2 MAC 2001",
+        "MKN",
+        "MKN 2001",
+        "AF2 MKN",
+        "AF2 MKN 2001",
+        "Macon Knights",
+        "Macon Knights 2001",
+        "AF2 Macon Knights",
+        "AF2 Macon Knights 2001",
+        "Macon Knights AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 90,
+      "stats": {
+        "passing_offense": 94,
+        "rushing_offense": 90,
+        "passing_defense": 90,
+        "rushing_defense": 86,
+        "special_teams": 89,
+        "discipline": 91
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_mac",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Southeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 814,
+        "points_against": 696
+      },
+      "schedule_derived_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 814,
+        "points_against": 696
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 55,
+        "points_against": 80
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_JTC",
+      "code": "JTC",
+      "arena_fan_code": "JAX",
+      "league": "AF2",
+      "name": "Jacksonville Tomcats",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/jtc.png",
+      "aliases": [
+        "AF2_JTC",
+        "AF2_JTC_2001",
+        "JTC",
+        "JTC 2001",
+        "AF2 JTC",
+        "AF2 JTC 2001",
+        "JAX",
+        "JAX 2001",
+        "AF2 JAX",
+        "AF2 JAX 2001",
+        "Jacksonville Tomcats",
+        "Jacksonville Tomcats 2001",
+        "AF2 Jacksonville Tomcats",
+        "AF2 Jacksonville Tomcats 2001",
+        "Jacksonville Tomcats AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 87,
+      "stats": {
+        "passing_offense": 91,
+        "rushing_offense": 87,
+        "passing_defense": 88,
+        "rushing_defense": 84,
+        "special_teams": 86,
+        "discipline": 88
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_jtc",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Southeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 767,
+        "points_against": 737
+      },
+      "schedule_derived_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 767,
+        "points_against": 737
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_AUG",
+      "code": "AUG",
+      "arena_fan_code": "AUG",
+      "league": "AF2",
+      "name": "Augusta Stallions",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/aug.png",
+      "aliases": [
+        "AF2_AUG",
+        "AF2_AUG_2001",
+        "AUG",
+        "AUG 2001",
+        "AF2 AUG",
+        "AF2 AUG 2001",
+        "Augusta Stallions",
+        "Augusta Stallions 2001",
+        "AF2 Augusta Stallions",
+        "AF2 Augusta Stallions 2001",
+        "Augusta Stallions AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 89,
+      "stats": {
+        "passing_offense": 92,
+        "rushing_offense": 88,
+        "passing_defense": 90,
+        "rushing_defense": 86,
+        "special_teams": 88,
+        "discipline": 90
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_aug",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Southeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 776,
+        "points_against": 682
+      },
+      "schedule_derived_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 776,
+        "points_against": 682
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_FFC",
+      "code": "FFC",
+      "arena_fan_code": "FFI",
+      "league": "AF2",
+      "name": "Florida Firecats",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ffi.png",
+      "aliases": [
+        "AF2_FFC",
+        "AF2_FFC_2001",
+        "FFC",
+        "FFC 2001",
+        "AF2 FFC",
+        "AF2 FFC 2001",
+        "FFI",
+        "FFI 2001",
+        "AF2 FFI",
+        "AF2 FFI 2001",
+        "Florida Firecats",
+        "Florida Firecats 2001",
+        "AF2 Florida Firecats",
+        "AF2 Florida Firecats 2001",
+        "Florida Firecats AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 85,
+      "stats": {
+        "passing_offense": 85,
+        "rushing_offense": 81,
+        "passing_defense": 89,
+        "rushing_defense": 85,
+        "special_teams": 84,
+        "discipline": 86
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_ffc",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Southeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 656,
+        "points_against": 672
+      },
+      "schedule_derived_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 656,
+        "points_against": 672
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_PEN",
+      "code": "PEN",
+      "arena_fan_code": "PEN",
+      "league": "AF2",
+      "name": "Pensacola Barracudas",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/pen.png",
+      "aliases": [
+        "AF2_PEN",
+        "AF2_PEN_2001",
+        "PEN",
+        "PEN 2001",
+        "AF2 PEN",
+        "AF2 PEN 2001",
+        "Pensacola Barracudas",
+        "Pensacola Barracudas 2001",
+        "AF2 Pensacola Barracudas",
+        "AF2 Pensacola Barracudas 2001",
+        "Pensacola Barracudas AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 82,
+      "stats": {
+        "passing_offense": 82,
+        "rushing_offense": 78,
+        "passing_defense": 86,
+        "rushing_defense": 82,
+        "special_teams": 81,
+        "discipline": 83
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_pen",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Southeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 618,
+        "points_against": 698
+      },
+      "schedule_derived_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 618,
+        "points_against": 698
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_CWD",
+      "code": "CWD",
+      "arena_fan_code": "COL",
+      "league": "AF2",
+      "name": "Columbus Wardogs",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/cwd.png",
+      "aliases": [
+        "AF2_CWD",
+        "AF2_CWD_2001",
+        "CWD",
+        "CWD 2001",
+        "AF2 CWD",
+        "AF2 CWD 2001",
+        "COL",
+        "COL 2001",
+        "AF2 COL",
+        "AF2 COL 2001",
+        "Columbus Wardogs",
+        "Columbus Wardogs 2001",
+        "AF2 Columbus Wardogs",
+        "AF2 Columbus Wardogs 2001",
+        "Columbus Wardogs AF2 2001",
+        "Columbus War Dogs",
+        "Columbus War Dogs 2001",
+        "AF2 Columbus War Dogs",
+        "AF2 Columbus War Dogs 2001",
+        "Columbus War Dogs AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 68,
+      "stats": {
+        "passing_offense": 69,
+        "rushing_offense": 65,
+        "passing_defense": 71,
+        "rushing_defense": 67,
+        "special_teams": 67,
+        "discipline": 69
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_cwd",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Southeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 0,
+        "losses": 16,
+        "ties": 0,
+        "points_for": 418,
+        "points_against": 945
+      },
+      "schedule_derived_record": {
+        "wins": 0,
+        "losses": 16,
+        "ties": 0,
+        "points_for": 418,
+        "points_against": 945
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_QCS",
+      "code": "QCS",
+      "arena_fan_code": "QC",
+      "league": "AF2",
+      "name": "Quad City Steamwheelers",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl/qcs.png",
+      "aliases": [
+        "AF2_QCS",
+        "AF2_QCS_2001",
+        "QCS",
+        "QCS 2001",
+        "AF2 QCS",
+        "AF2 QCS 2001",
+        "QC",
+        "QC 2001",
+        "AF2 QC",
+        "AF2 QC 2001",
+        "Quad City Steamwheelers",
+        "Quad City Steamwheelers 2001",
+        "AF2 Quad City Steamwheelers",
+        "AF2 Quad City Steamwheelers 2001",
+        "Quad City Steamwheelers AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 107,
+      "stats": {
+        "passing_offense": 111,
+        "rushing_offense": 107,
+        "passing_defense": 108,
+        "rushing_defense": 104,
+        "special_teams": 106,
+        "discipline": 108
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_qcs",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": true,
+      "runner_up": false,
+      "postseason": "champion",
+      "regular_season_record": {
+        "wins": 15,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 1016,
+        "points_against": 453
+      },
+      "schedule_derived_record": {
+        "wins": 15,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 1016,
+        "points_against": 453
+      },
+      "playoff_record": {
+        "wins": 3,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 170,
+        "points_against": 122
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Original af2 franchise, not the later revival."
+    },
+    {
+      "id": "AF2_TUL",
+      "code": "TUL",
+      "arena_fan_code": "TUL",
+      "league": "AF2",
+      "name": "Tulsa Talons",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/tulsa_talons.png",
+      "aliases": [
+        "AF2_TUL",
+        "AF2_TUL_2001",
+        "TUL",
+        "TUL 2001",
+        "AF2 TUL",
+        "AF2 TUL 2001",
+        "Tulsa Talons",
+        "Tulsa Talons 2001",
+        "AF2 Tulsa Talons",
+        "AF2 Tulsa Talons 2001",
+        "Tulsa Talons AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 92,
+      "stats": {
+        "passing_offense": 95,
+        "rushing_offense": 91,
+        "passing_defense": 94,
+        "rushing_defense": 90,
+        "special_teams": 91,
+        "discipline": 93
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_tul",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 13,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 774,
+        "points_against": 676
+      },
+      "schedule_derived_record": {
+        "wins": 13,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 774,
+        "points_against": 676
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 35,
+        "points_against": 69
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_IOW",
+      "code": "IOW",
+      "arena_fan_code": "IOW",
+      "league": "AF2",
+      "name": "Iowa Barnstormers",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/iowa_barnstormers.png",
+      "aliases": [
+        "AF2_IOW",
+        "AF2_IOW_2001",
+        "IOW",
+        "IOW 2001",
+        "AF2 IOW",
+        "AF2 IOW 2001",
+        "Iowa Barnstormers",
+        "Iowa Barnstormers 2001",
+        "AF2 Iowa Barnstormers",
+        "AF2 Iowa Barnstormers 2001",
+        "Iowa Barnstormers AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 88,
+      "stats": {
+        "passing_offense": 92,
+        "rushing_offense": 88,
+        "passing_defense": 88,
+        "rushing_defense": 84,
+        "special_teams": 87,
+        "discipline": 89
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_iow",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 797,
+        "points_against": 721
+      },
+      "schedule_derived_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 797,
+        "points_against": 721
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "2001 af2 Iowa Barnstormers; not the later revival."
+    },
+    {
+      "id": "AF2_PEO",
+      "code": "PEO",
+      "arena_fan_code": "PEO",
+      "league": "AF2",
+      "name": "Peoria Pirates",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/peo.png",
+      "aliases": [
+        "AF2_PEO",
+        "AF2_PEO_2001",
+        "PEO",
+        "PEO 2001",
+        "AF2 PEO",
+        "AF2 PEO 2001",
+        "Peoria Pirates",
+        "Peoria Pirates 2001",
+        "AF2 Peoria Pirates",
+        "AF2 Peoria Pirates 2001",
+        "Peoria Pirates AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 83,
+      "stats": {
+        "passing_offense": 82,
+        "rushing_offense": 78,
+        "passing_defense": 88,
+        "rushing_defense": 84,
+        "special_teams": 82,
+        "discipline": 84
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_peo",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 569,
+        "points_against": 689
+      },
+      "schedule_derived_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 569,
+        "points_against": 689
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_WST",
+      "code": "WST",
+      "arena_fan_code": "WIC",
+      "league": "AF2",
+      "name": "Wichita Stealth",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/wst.png",
+      "aliases": [
+        "AF2_WST",
+        "AF2_WST_2001",
+        "WST",
+        "WST 2001",
+        "AF2 WST",
+        "AF2 WST 2001",
+        "WIC",
+        "WIC 2001",
+        "AF2 WIC",
+        "AF2 WIC 2001",
+        "Wichita Stealth",
+        "Wichita Stealth 2001",
+        "AF2 Wichita Stealth",
+        "AF2 Wichita Stealth 2001",
+        "Wichita Stealth AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 85,
+      "stats": {
+        "passing_offense": 87,
+        "rushing_offense": 83,
+        "passing_defense": 86,
+        "rushing_defense": 82,
+        "special_teams": 84,
+        "discipline": 86
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_wst",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 715,
+        "points_against": 726
+      },
+      "schedule_derived_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 715,
+        "points_against": 726
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_LIG",
+      "code": "LIG",
+      "arena_fan_code": "LIN",
+      "league": "AF2",
+      "name": "Lincoln Lightning",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/lig.png",
+      "aliases": [
+        "AF2_LIG",
+        "AF2_LIG_2001",
+        "LIG",
+        "LIG 2001",
+        "AF2 LIG",
+        "AF2 LIG 2001",
+        "LIN",
+        "LIN 2001",
+        "AF2 LIN",
+        "AF2 LIN 2001",
+        "Lincoln Lightning",
+        "Lincoln Lightning 2001",
+        "AF2 Lincoln Lightning",
+        "AF2 Lincoln Lightning 2001",
+        "Lincoln Lightning AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 81,
+      "stats": {
+        "passing_offense": 79,
+        "rushing_offense": 75,
+        "passing_defense": 86,
+        "rushing_defense": 82,
+        "special_teams": 80,
+        "discipline": 82
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_lig",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 532,
+        "points_against": 705
+      },
+      "schedule_derived_record": {
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 532,
+        "points_against": 705
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_LOU",
+      "code": "LOU",
+      "arena_fan_code": "LOU",
+      "league": "AF2",
+      "name": "Louisville Fire",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/lou.png",
+      "aliases": [
+        "AF2_LOU",
+        "AF2_LOU_2001",
+        "LOU",
+        "LOU 2001",
+        "AF2 LOU",
+        "AF2 LOU 2001",
+        "Louisville Fire",
+        "Louisville Fire 2001",
+        "AF2 Louisville Fire",
+        "AF2 Louisville Fire 2001",
+        "Louisville Fire AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 84,
+      "stats": {
+        "passing_offense": 86,
+        "rushing_offense": 82,
+        "passing_defense": 85,
+        "rushing_defense": 81,
+        "special_teams": 83,
+        "discipline": 85
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_lou",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 711,
+        "points_against": 736
+      },
+      "schedule_derived_record": {
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 711,
+        "points_against": 736
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_TVV",
+      "code": "TVV",
+      "arena_fan_code": "TEN",
+      "league": "AF2",
+      "name": "Tennessee Valley Vipers",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ten.png",
+      "aliases": [
+        "AF2_TVV",
+        "AF2_TVV_2001",
+        "TVV",
+        "TVV 2001",
+        "AF2 TVV",
+        "AF2 TVV 2001",
+        "TEN",
+        "TEN 2001",
+        "AF2 TEN",
+        "AF2 TEN 2001",
+        "Tennessee Valley Vipers",
+        "Tennessee Valley Vipers 2001",
+        "AF2 Tennessee Valley Vipers",
+        "AF2 Tennessee Valley Vipers 2001",
+        "Tennessee Valley Vipers AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 98,
+      "stats": {
+        "passing_offense": 101,
+        "rushing_offense": 97,
+        "passing_defense": 98,
+        "rushing_defense": 94,
+        "special_teams": 97,
+        "discipline": 99
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_tvv",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "South Central",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_final",
+      "regular_season_record": {
+        "wins": 14,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 872,
+        "points_against": 611
+      },
+      "schedule_derived_record": {
+        "wins": 14,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 872,
+        "points_against": 611
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 120,
+        "points_against": 103
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_ALA",
+      "code": "ALA",
+      "arena_fan_code": "ALA",
+      "league": "AF2",
+      "name": "Birmingham Steeldogs",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ala.png",
+      "aliases": [
+        "AF2_ALA",
+        "AF2_ALA_2001",
+        "ALA",
+        "ALA 2001",
+        "AF2 ALA",
+        "AF2 ALA 2001",
+        "Birmingham Steeldogs",
+        "Birmingham Steeldogs 2001",
+        "AF2 Birmingham Steeldogs",
+        "AF2 Birmingham Steeldogs 2001",
+        "Birmingham Steeldogs AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 93,
+      "stats": {
+        "passing_offense": 98,
+        "rushing_offense": 94,
+        "passing_defense": 92,
+        "rushing_defense": 88,
+        "special_teams": 92,
+        "discipline": 94
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_ala",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "South Central",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 12,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 873,
+        "points_against": 703
+      },
+      "schedule_derived_record": {
+        "wins": 12,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 873,
+        "points_against": 703
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 60,
+        "points_against": 67
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Birmingham Steeldogs name; same franchise later became Alabama Steeldogs."
+    },
+    {
+      "id": "AF2_BRB",
+      "code": "BRB",
+      "arena_fan_code": "BR",
+      "league": "AF2",
+      "name": "Baton Rouge Blaze",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/brb.png",
+      "aliases": [
+        "AF2_BRB",
+        "AF2_BRB_2001",
+        "BRB",
+        "BRB 2001",
+        "AF2 BRB",
+        "AF2 BRB 2001",
+        "BR",
+        "BR 2001",
+        "AF2 BR",
+        "AF2 BR 2001",
+        "Baton Rouge Blaze",
+        "Baton Rouge Blaze 2001",
+        "AF2 Baton Rouge Blaze",
+        "AF2 Baton Rouge Blaze 2001",
+        "Baton Rouge Blaze AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 87,
+      "stats": {
+        "passing_offense": 91,
+        "rushing_offense": 87,
+        "passing_defense": 87,
+        "rushing_defense": 83,
+        "special_teams": 86,
+        "discipline": 88
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_brb",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "South Central",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 743,
+        "points_against": 783
+      },
+      "schedule_derived_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 743,
+        "points_against": 783
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_BSB",
+      "code": "BSB",
+      "arena_fan_code": "BOS",
+      "league": "AF2",
+      "name": "Bossier City Battle Wings",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/bossier_shreveport_battle_wings.png",
+      "aliases": [
+        "AF2_BSB",
+        "AF2_BSB_2001",
+        "BSB",
+        "BSB 2001",
+        "AF2 BSB",
+        "AF2 BSB 2001",
+        "BOS",
+        "BOS 2001",
+        "AF2 BOS",
+        "AF2 BOS 2001",
+        "Bossier City Battle Wings",
+        "Bossier City Battle Wings 2001",
+        "AF2 Bossier City Battle Wings",
+        "AF2 Bossier City Battle Wings 2001",
+        "Bossier City Battle Wings AF2 2001",
+        "Bossier City Battlewings",
+        "Bossier City Battlewings 2001",
+        "AF2 Bossier City Battlewings",
+        "AF2 Bossier City Battlewings 2001",
+        "Bossier City Battlewings AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 85,
+      "stats": {
+        "passing_offense": 92,
+        "rushing_offense": 88,
+        "passing_defense": 82,
+        "rushing_defense": 78,
+        "special_teams": 84,
+        "discipline": 86
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_bsb",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "South Central",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 843,
+        "points_against": 845
+      },
+      "schedule_derived_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 843,
+        "points_against": 845
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Bossier City Battle Wings through 2003, Bossier-Shreveport Battle Wings from 2004; shared franchise logo."
+    },
+    {
+      "id": "AF2_ARK",
+      "code": "ARK",
+      "arena_fan_code": "ARK",
+      "league": "AF2",
+      "name": "Arkansas Twisters",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ark.png",
+      "aliases": [
+        "AF2_ARK",
+        "AF2_ARK_2001",
+        "ARK",
+        "ARK 2001",
+        "AF2 ARK",
+        "AF2 ARK 2001",
+        "Arkansas Twisters",
+        "Arkansas Twisters 2001",
+        "AF2 Arkansas Twisters",
+        "AF2 Arkansas Twisters 2001",
+        "Arkansas Twisters AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 85,
+      "stats": {
+        "passing_offense": 89,
+        "rushing_offense": 85,
+        "passing_defense": 84,
+        "rushing_defense": 80,
+        "special_teams": 84,
+        "discipline": 86
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_ark",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "South Central",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 782,
+        "points_against": 762
+      },
+      "schedule_derived_record": {
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 782,
+        "points_against": 762
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_MEM",
+      "code": "MEM",
+      "arena_fan_code": "MEM",
+      "league": "AF2",
+      "name": "Memphis Xplorers",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/mem.png",
+      "aliases": [
+        "AF2_MEM",
+        "AF2_MEM_2001",
+        "MEM",
+        "MEM 2001",
+        "AF2 MEM",
+        "AF2 MEM 2001",
+        "MXP",
+        "MXP 2001",
+        "AF2 MXP",
+        "AF2 MXP 2001",
+        "Memphis Xplorers",
+        "Memphis Xplorers 2001",
+        "AF2 Memphis Xplorers",
+        "AF2 Memphis Xplorers 2001",
+        "Memphis Xplorers AF2 2001",
+        "Memphis Explorers",
+        "Memphis Explorers 2001",
+        "AF2 Memphis Explorers",
+        "AF2 Memphis Explorers 2001",
+        "Memphis Explorers AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 76,
+      "stats": {
+        "passing_offense": 79,
+        "rushing_offense": 75,
+        "passing_defense": 76,
+        "rushing_defense": 72,
+        "special_teams": 75,
+        "discipline": 77
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_mem",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "South Central",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 607,
+        "points_against": 893
+      },
+      "schedule_derived_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 607,
+        "points_against": 893
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_LFR",
+      "code": "LFR",
+      "arena_fan_code": "LAF",
+      "league": "AF2",
+      "name": "Lafayette Roughnecks",
+      "season": 2001,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/lfr.png",
+      "aliases": [
+        "AF2_LFR",
+        "AF2_LFR_2001",
+        "LFR",
+        "LFR 2001",
+        "AF2 LFR",
+        "AF2 LFR 2001",
+        "LAF",
+        "LAF 2001",
+        "AF2 LAF",
+        "AF2 LAF 2001",
+        "Lafayette Roughnecks",
+        "Lafayette Roughnecks 2001",
+        "AF2 Lafayette Roughnecks",
+        "AF2 Lafayette Roughnecks 2001",
+        "Lafayette Roughnecks AF2 2001"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 77,
+      "stats": {
+        "passing_offense": 81,
+        "rushing_offense": 77,
+        "passing_defense": 77,
+        "rushing_defense": 73,
+        "special_teams": 76,
+        "discipline": 78
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_lfr",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "South Central",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 654,
+        "points_against": 868
+      },
+      "schedule_derived_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 654,
+        "points_against": 868
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2001",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    }
+  ]
+}
