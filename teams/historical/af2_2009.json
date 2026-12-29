@@ -1,0 +1,3447 @@
+{
+  "schema": 1,
+  "league": "AF2",
+  "name": "arenafootball2",
+  "country": "United States",
+  "continent": "NA",
+  "season": 2009,
+  "default_ruleset": "ARENA",
+  "rating_version": "AF2_HIST_V1",
+  "rating_status": "estimated",
+  "rating_method": "Developmental arena league base 86; published W-L and per-game PF/PA relative to league scoring, shrunk by 16/18, modest playoff adjustment. Unit splits are simulation estimates.",
+  "source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+  "sources": [
+    "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+    "https://www.arenafan.com/af2/schedules/2009",
+    "https://sites.google.com/view/indoor-football-database/af2-2009",
+    "https://www.oursportscentral.com/services/releases/final-2009-af2-playoff-seedings/n-3873101"
+  ],
+  "historical_note": "All 200 regular-season game outcomes reconcile to published 16-game records. Published PF/PA can differ from the ArenaFan score archive; preserve both, use published PF/PA for ratings, and do not silently change source scores.",
+  "score_discrepancies": [
+    {
+      "team": "QCS",
+      "published_pf": 770,
+      "published_pa": 900,
+      "archive_pf": 766,
+      "archive_pa": 900
+    },
+    {
+      "team": "SGW",
+      "published_pf": 876,
+      "published_pa": 806,
+      "archive_pf": 876,
+      "archive_pa": 802
+    },
+    {
+      "team": "FFC",
+      "published_pf": 796,
+      "published_pa": 854,
+      "archive_pf": 795,
+      "archive_pa": 854
+    },
+    {
+      "team": "ARK",
+      "published_pf": 958,
+      "published_pa": 839,
+      "archive_pf": 958,
+      "archive_pa": 849
+    },
+    {
+      "team": "BSB",
+      "published_pf": 1003,
+      "published_pa": 807,
+      "archive_pf": 983,
+      "archive_pa": 806
+    },
+    {
+      "team": "RGV",
+      "published_pf": 921,
+      "published_pa": 885,
+      "archive_pf": 920,
+      "archive_pa": 885
+    },
+    {
+      "team": "STO",
+      "published_pf": 793,
+      "published_pa": 875,
+      "archive_pf": 791,
+      "archive_pa": 875
+    },
+    {
+      "team": "TCF",
+      "published_pf": 543,
+      "published_pa": 909,
+      "archive_pf": 543,
+      "archive_pa": 907
+    }
+  ],
+  "regular_season_games": [
+    {
+      "date": "2009-03-20",
+      "away": "AF2_TCF",
+      "away_score": 38,
+      "home": "AF2_CVC",
+      "home_score": 47
+    },
+    {
+      "date": "2009-03-21",
+      "away": "AF2_SGW",
+      "away_score": 54,
+      "home": "AF2_FFC",
+      "home_score": 53
+    },
+    {
+      "date": "2009-03-27",
+      "away": "AF2_ALB",
+      "away_score": 34,
+      "home": "AF2_MVT",
+      "home_score": 44
+    },
+    {
+      "date": "2009-03-27",
+      "away": "AF2_MAN",
+      "away_score": 28,
+      "home": "AF2_WBS",
+      "home_score": 59
+    },
+    {
+      "date": "2009-03-27",
+      "away": "AF2_IOW",
+      "away_score": 60,
+      "home": "AF2_MIL",
+      "home_score": 38
+    },
+    {
+      "date": "2009-03-27",
+      "away": "AF2_BOI",
+      "away_score": 48,
+      "home": "AF2_TCF",
+      "home_score": 15
+    },
+    {
+      "date": "2009-03-28",
+      "away": "AF2_FFC",
+      "away_score": 41,
+      "home": "AF2_SGW",
+      "home_score": 56
+    },
+    {
+      "date": "2009-03-28",
+      "away": "AF2_TVV",
+      "away_score": 40,
+      "home": "AF2_GBB",
+      "home_score": 53
+    },
+    {
+      "date": "2009-03-28",
+      "away": "AF2_KEN",
+      "away_score": 48,
+      "home": "AF2_TUL",
+      "home_score": 51
+    },
+    {
+      "date": "2009-03-28",
+      "away": "AF2_BSB",
+      "away_score": 38,
+      "home": "AF2_ARK",
+      "home_score": 39
+    },
+    {
+      "date": "2009-03-28",
+      "away": "AF2_RGV",
+      "away_score": 40,
+      "home": "AF2_CCS",
+      "home_score": 33
+    },
+    {
+      "date": "2009-03-28",
+      "away": "AF2_STO",
+      "away_score": 68,
+      "home": "AF2_CVC",
+      "home_score": 54
+    },
+    {
+      "date": "2009-03-29",
+      "away": "AF2_OKC",
+      "away_score": 76,
+      "home": "AF2_AMA",
+      "home_score": 29
+    },
+    {
+      "date": "2009-03-29",
+      "away": "AF2_PEO",
+      "away_score": 56,
+      "home": "AF2_QCS",
+      "home_score": 72
+    },
+    {
+      "date": "2009-04-03",
+      "away": "AF2_ALB",
+      "away_score": 28,
+      "home": "AF2_WBS",
+      "home_score": 70
+    },
+    {
+      "date": "2009-04-03",
+      "away": "AF2_STO",
+      "away_score": 42,
+      "home": "AF2_SPO",
+      "home_score": 59
+    },
+    {
+      "date": "2009-04-04",
+      "away": "AF2_MIL",
+      "away_score": 59,
+      "home": "AF2_MVT",
+      "home_score": 39
+    },
+    {
+      "date": "2009-04-04",
+      "away": "AF2_ARK",
+      "away_score": 45,
+      "home": "AF2_AMA",
+      "home_score": 24
+    },
+    {
+      "date": "2009-04-04",
+      "away": "AF2_CCS",
+      "away_score": 14,
+      "home": "AF2_BSB",
+      "home_score": 59
+    },
+    {
+      "date": "2009-04-04",
+      "away": "AF2_TUL",
+      "away_score": 68,
+      "home": "AF2_IOW",
+      "home_score": 73
+    },
+    {
+      "date": "2009-04-04",
+      "away": "AF2_SGW",
+      "away_score": 58,
+      "home": "AF2_OKC",
+      "home_score": 66
+    },
+    {
+      "date": "2009-04-04",
+      "away": "AF2_QCS",
+      "away_score": 20,
+      "home": "AF2_TVV",
+      "home_score": 74
+    },
+    {
+      "date": "2009-04-10",
+      "away": "AF2_FFC",
+      "away_score": 32,
+      "home": "AF2_ALB",
+      "home_score": 27
+    },
+    {
+      "date": "2009-04-10",
+      "away": "AF2_IOW",
+      "away_score": 53,
+      "home": "AF2_PEO",
+      "home_score": 38
+    },
+    {
+      "date": "2009-04-10",
+      "away": "AF2_MAN",
+      "away_score": 53,
+      "home": "AF2_GBB",
+      "home_score": 28
+    },
+    {
+      "date": "2009-04-11",
+      "away": "AF2_WBS",
+      "away_score": 56,
+      "home": "AF2_KEN",
+      "home_score": 63
+    },
+    {
+      "date": "2009-04-11",
+      "away": "AF2_TVV",
+      "away_score": 33,
+      "home": "AF2_SGW",
+      "home_score": 55
+    },
+    {
+      "date": "2009-04-11",
+      "away": "AF2_MVT",
+      "away_score": 35,
+      "home": "AF2_TUL",
+      "home_score": 79
+    },
+    {
+      "date": "2009-04-11",
+      "away": "AF2_BOI",
+      "away_score": 54,
+      "home": "AF2_BSB",
+      "home_score": 45
+    },
+    {
+      "date": "2009-04-11",
+      "away": "AF2_RGV",
+      "away_score": 64,
+      "home": "AF2_ARK",
+      "home_score": 77
+    },
+    {
+      "date": "2009-04-11",
+      "away": "AF2_AMA",
+      "away_score": 47,
+      "home": "AF2_CCS",
+      "home_score": 63
+    },
+    {
+      "date": "2009-04-11",
+      "away": "AF2_MIL",
+      "away_score": 48,
+      "home": "AF2_QCS",
+      "home_score": 69
+    },
+    {
+      "date": "2009-04-11",
+      "away": "AF2_CVC",
+      "away_score": 38,
+      "home": "AF2_OKC",
+      "home_score": 76
+    },
+    {
+      "date": "2009-04-11",
+      "away": "AF2_TCF",
+      "away_score": 32,
+      "home": "AF2_SPO",
+      "home_score": 62
+    },
+    {
+      "date": "2009-04-17",
+      "away": "AF2_PEO",
+      "away_score": 50,
+      "home": "AF2_MIL",
+      "home_score": 34
+    },
+    {
+      "date": "2009-04-18",
+      "away": "AF2_KEN",
+      "away_score": 62,
+      "home": "AF2_FFC",
+      "home_score": 68
+    },
+    {
+      "date": "2009-04-18",
+      "away": "AF2_MVT",
+      "away_score": 43,
+      "home": "AF2_WBS",
+      "home_score": 80
+    },
+    {
+      "date": "2009-04-18",
+      "away": "AF2_ALB",
+      "away_score": 53,
+      "home": "AF2_MAN",
+      "home_score": 74
+    },
+    {
+      "date": "2009-04-18",
+      "away": "AF2_IOW",
+      "away_score": 31,
+      "home": "AF2_TUL",
+      "home_score": 58
+    },
+    {
+      "date": "2009-04-18",
+      "away": "AF2_TVV",
+      "away_score": 61,
+      "home": "AF2_ARK",
+      "home_score": 60
+    },
+    {
+      "date": "2009-04-18",
+      "away": "AF2_GBB",
+      "away_score": 65,
+      "home": "AF2_QCS",
+      "home_score": 52
+    },
+    {
+      "date": "2009-04-18",
+      "away": "AF2_BSB",
+      "away_score": 49,
+      "home": "AF2_RGV",
+      "home_score": 57
+    },
+    {
+      "date": "2009-04-18",
+      "away": "AF2_SPO",
+      "away_score": 63,
+      "home": "AF2_BOI",
+      "home_score": 45
+    },
+    {
+      "date": "2009-04-18",
+      "away": "AF2_CVC",
+      "away_score": 65,
+      "home": "AF2_STO",
+      "home_score": 58
+    },
+    {
+      "date": "2009-04-18",
+      "away": "AF2_SGW",
+      "away_score": 84,
+      "home": "AF2_TCF",
+      "home_score": 34
+    },
+    {
+      "date": "2009-04-24",
+      "away": "AF2_TCF",
+      "away_score": 33,
+      "home": "AF2_MAN",
+      "home_score": 69
+    },
+    {
+      "date": "2009-04-24",
+      "away": "AF2_ARK",
+      "away_score": 62,
+      "home": "AF2_GBB",
+      "home_score": 47
+    },
+    {
+      "date": "2009-04-25",
+      "away": "AF2_WBS",
+      "away_score": 70,
+      "home": "AF2_ALB",
+      "home_score": 26
+    },
+    {
+      "date": "2009-04-25",
+      "away": "AF2_MIL",
+      "away_score": 38,
+      "home": "AF2_KEN",
+      "home_score": 56
+    },
+    {
+      "date": "2009-04-25",
+      "away": "AF2_TUL",
+      "away_score": 66,
+      "home": "AF2_MVT",
+      "home_score": 30
+    },
+    {
+      "date": "2009-04-25",
+      "away": "AF2_PEO",
+      "away_score": 54,
+      "home": "AF2_SGW",
+      "home_score": 83
+    },
+    {
+      "date": "2009-04-25",
+      "away": "AF2_QCS",
+      "away_score": 33,
+      "home": "AF2_IOW",
+      "home_score": 29
+    },
+    {
+      "date": "2009-04-25",
+      "away": "AF2_AMA",
+      "away_score": 28,
+      "home": "AF2_OKC",
+      "home_score": 41
+    },
+    {
+      "date": "2009-04-25",
+      "away": "AF2_FFC",
+      "away_score": 43,
+      "home": "AF2_TVV",
+      "home_score": 69
+    },
+    {
+      "date": "2009-04-25",
+      "away": "AF2_CCS",
+      "away_score": 50,
+      "home": "AF2_RGV",
+      "home_score": 77
+    },
+    {
+      "date": "2009-04-25",
+      "away": "AF2_BOI",
+      "away_score": 52,
+      "home": "AF2_CVC",
+      "home_score": 45
+    },
+    {
+      "date": "2009-04-25",
+      "away": "AF2_SPO",
+      "away_score": 71,
+      "home": "AF2_STO",
+      "home_score": 50
+    },
+    {
+      "date": "2009-05-01",
+      "away": "AF2_CCS",
+      "away_score": 48,
+      "home": "AF2_FFC",
+      "home_score": 66
+    },
+    {
+      "date": "2009-05-01",
+      "away": "AF2_MAN",
+      "away_score": 50,
+      "home": "AF2_WBS",
+      "home_score": 53
+    },
+    {
+      "date": "2009-05-01",
+      "away": "AF2_GBB",
+      "away_score": 56,
+      "home": "AF2_MIL",
+      "home_score": 28
+    },
+    {
+      "date": "2009-05-01",
+      "away": "AF2_RGV",
+      "away_score": 74,
+      "home": "AF2_OKC",
+      "home_score": 73
+    },
+    {
+      "date": "2009-05-02",
+      "away": "AF2_MVT",
+      "away_score": 41,
+      "home": "AF2_ALB",
+      "home_score": 50
+    },
+    {
+      "date": "2009-05-02",
+      "away": "AF2_TUL",
+      "away_score": 58,
+      "home": "AF2_AMA",
+      "home_score": 43
+    },
+    {
+      "date": "2009-05-02",
+      "away": "AF2_ARK",
+      "away_score": 61,
+      "home": "AF2_BSB",
+      "home_score": 69
+    },
+    {
+      "date": "2009-05-02",
+      "away": "AF2_KEN",
+      "away_score": 93,
+      "home": "AF2_PEO",
+      "home_score": 72
+    },
+    {
+      "date": "2009-05-02",
+      "away": "AF2_SGW",
+      "away_score": 28,
+      "home": "AF2_TVV",
+      "home_score": 54
+    },
+    {
+      "date": "2009-05-02",
+      "away": "AF2_STO",
+      "away_score": 18,
+      "home": "AF2_BOI",
+      "home_score": 68
+    },
+    {
+      "date": "2009-05-02",
+      "away": "AF2_IOW",
+      "away_score": 30,
+      "home": "AF2_SPO",
+      "home_score": 49
+    },
+    {
+      "date": "2009-05-02",
+      "away": "AF2_CVC",
+      "away_score": 64,
+      "home": "AF2_TCF",
+      "home_score": 44
+    },
+    {
+      "date": "2009-05-08",
+      "away": "AF2_WBS",
+      "away_score": 73,
+      "home": "AF2_MVT",
+      "home_score": 37
+    },
+    {
+      "date": "2009-05-08",
+      "away": "AF2_IOW",
+      "away_score": 46,
+      "home": "AF2_GBB",
+      "home_score": 41
+    },
+    {
+      "date": "2009-05-09",
+      "away": "AF2_KEN",
+      "away_score": 66,
+      "home": "AF2_SGW",
+      "home_score": 72
+    },
+    {
+      "date": "2009-05-09",
+      "away": "AF2_QCS",
+      "away_score": 50,
+      "home": "AF2_MAN",
+      "home_score": 48
+    },
+    {
+      "date": "2009-05-09",
+      "away": "AF2_OKC",
+      "away_score": 56,
+      "home": "AF2_TUL",
+      "home_score": 75
+    },
+    {
+      "date": "2009-05-09",
+      "away": "AF2_ALB",
+      "away_score": 54,
+      "home": "AF2_BSB",
+      "home_score": 41
+    },
+    {
+      "date": "2009-05-09",
+      "away": "AF2_MIL",
+      "away_score": 62,
+      "home": "AF2_PEO",
+      "home_score": 57
+    },
+    {
+      "date": "2009-05-09",
+      "away": "AF2_FFC",
+      "away_score": 42,
+      "home": "AF2_ARK",
+      "home_score": 55
+    },
+    {
+      "date": "2009-05-09",
+      "away": "AF2_TVV",
+      "away_score": 44,
+      "home": "AF2_CCS",
+      "home_score": 36
+    },
+    {
+      "date": "2009-05-09",
+      "away": "AF2_BOI",
+      "away_score": 62,
+      "home": "AF2_SPO",
+      "home_score": 64
+    },
+    {
+      "date": "2009-05-09",
+      "away": "AF2_STO",
+      "away_score": 42,
+      "home": "AF2_TCF",
+      "home_score": 43
+    },
+    {
+      "date": "2009-05-11",
+      "away": "AF2_AMA",
+      "away_score": 25,
+      "home": "AF2_RGV",
+      "home_score": 66
+    },
+    {
+      "date": "2009-05-15",
+      "away": "AF2_TUL",
+      "away_score": 53,
+      "home": "AF2_MIL",
+      "home_score": 19
+    },
+    {
+      "date": "2009-05-15",
+      "away": "AF2_PEO",
+      "away_score": 34,
+      "home": "AF2_GBB",
+      "home_score": 55
+    },
+    {
+      "date": "2009-05-16",
+      "away": "AF2_MAN",
+      "away_score": 51,
+      "home": "AF2_ALB",
+      "home_score": 53
+    },
+    {
+      "date": "2009-05-16",
+      "away": "AF2_BSB",
+      "away_score": 78,
+      "home": "AF2_KEN",
+      "home_score": 64
+    },
+    {
+      "date": "2009-05-16",
+      "away": "AF2_SPO",
+      "away_score": 49,
+      "home": "AF2_FFC",
+      "home_score": 38
+    },
+    {
+      "date": "2009-05-16",
+      "away": "AF2_CCS",
+      "away_score": 32,
+      "home": "AF2_AMA",
+      "home_score": 42
+    },
+    {
+      "date": "2009-05-16",
+      "away": "AF2_SGW",
+      "away_score": 56,
+      "home": "AF2_QCS",
+      "home_score": 45
+    },
+    {
+      "date": "2009-05-16",
+      "away": "AF2_OKC",
+      "away_score": 24,
+      "home": "AF2_TVV",
+      "home_score": 49
+    },
+    {
+      "date": "2009-05-16",
+      "away": "AF2_TCF",
+      "away_score": 28,
+      "home": "AF2_BOI",
+      "home_score": 77
+    },
+    {
+      "date": "2009-05-16",
+      "away": "AF2_ARK",
+      "away_score": 68,
+      "home": "AF2_CVC",
+      "home_score": 51
+    },
+    {
+      "date": "2009-05-16",
+      "away": "AF2_RGV",
+      "away_score": 56,
+      "home": "AF2_STO",
+      "home_score": 83
+    },
+    {
+      "date": "2009-05-22",
+      "away": "AF2_MVT",
+      "away_score": 42,
+      "home": "AF2_MAN",
+      "home_score": 56
+    },
+    {
+      "date": "2009-05-22",
+      "away": "AF2_RGV",
+      "away_score": 59,
+      "home": "AF2_BSB",
+      "home_score": 76
+    },
+    {
+      "date": "2009-05-23",
+      "away": "AF2_FFC",
+      "away_score": 48,
+      "home": "AF2_KEN",
+      "home_score": 83
+    },
+    {
+      "date": "2009-05-23",
+      "away": "AF2_GBB",
+      "away_score": 19,
+      "home": "AF2_WBS",
+      "home_score": 69
+    },
+    {
+      "date": "2009-05-23",
+      "away": "AF2_QCS",
+      "away_score": 48,
+      "home": "AF2_PEO",
+      "home_score": 65
+    },
+    {
+      "date": "2009-05-23",
+      "away": "AF2_AMA",
+      "away_score": 42,
+      "home": "AF2_IOW",
+      "home_score": 71
+    },
+    {
+      "date": "2009-05-23",
+      "away": "AF2_CVC",
+      "away_score": 22,
+      "home": "AF2_SPO",
+      "home_score": 43
+    },
+    {
+      "date": "2009-05-23",
+      "away": "AF2_BOI",
+      "away_score": 59,
+      "home": "AF2_STO",
+      "home_score": 44
+    },
+    {
+      "date": "2009-05-25",
+      "away": "AF2_OKC",
+      "away_score": 62,
+      "home": "AF2_CCS",
+      "home_score": 65
+    },
+    {
+      "date": "2009-05-29",
+      "away": "AF2_QCS",
+      "away_score": 49,
+      "home": "AF2_GBB",
+      "home_score": 52,
+      "archive_note": "OT"
+    },
+    {
+      "date": "2009-05-30",
+      "away": "AF2_MIL",
+      "away_score": 66,
+      "home": "AF2_ALB",
+      "home_score": 63
+    },
+    {
+      "date": "2009-05-30",
+      "away": "AF2_KEN",
+      "away_score": 61,
+      "home": "AF2_MVT",
+      "home_score": 39
+    },
+    {
+      "date": "2009-05-30",
+      "away": "AF2_MAN",
+      "away_score": 53,
+      "home": "AF2_FFC",
+      "home_score": 69
+    },
+    {
+      "date": "2009-05-30",
+      "away": "AF2_TVV",
+      "away_score": 34,
+      "home": "AF2_WBS",
+      "home_score": 48
+    },
+    {
+      "date": "2009-05-30",
+      "away": "AF2_BSB",
+      "away_score": 56,
+      "home": "AF2_SGW",
+      "home_score": 63
+    },
+    {
+      "date": "2009-05-30",
+      "away": "AF2_ARK",
+      "away_score": 82,
+      "home": "AF2_CCS",
+      "home_score": 59
+    },
+    {
+      "date": "2009-05-30",
+      "away": "AF2_PEO",
+      "away_score": 40,
+      "home": "AF2_IOW",
+      "home_score": 77
+    },
+    {
+      "date": "2009-05-30",
+      "away": "AF2_TUL",
+      "away_score": 73,
+      "home": "AF2_OKC",
+      "home_score": 46
+    },
+    {
+      "date": "2009-05-30",
+      "away": "AF2_AMA",
+      "away_score": 40,
+      "home": "AF2_BOI",
+      "home_score": 51
+    },
+    {
+      "date": "2009-05-30",
+      "away": "AF2_STO",
+      "away_score": 57,
+      "home": "AF2_CVC",
+      "home_score": 56
+    },
+    {
+      "date": "2009-05-30",
+      "away": "AF2_SPO",
+      "away_score": 61,
+      "home": "AF2_TCF",
+      "home_score": 20
+    },
+    {
+      "date": "2009-06-05",
+      "away": "AF2_ALB",
+      "away_score": 48,
+      "home": "AF2_MAN",
+      "home_score": 46
+    },
+    {
+      "date": "2009-06-05",
+      "away": "AF2_MVT",
+      "away_score": 47,
+      "home": "AF2_MIL",
+      "home_score": 58
+    },
+    {
+      "date": "2009-06-06",
+      "away": "AF2_RGV",
+      "away_score": 48,
+      "home": "AF2_AMA",
+      "home_score": 62
+    },
+    {
+      "date": "2009-06-06",
+      "away": "AF2_WBS",
+      "away_score": 48,
+      "home": "AF2_TUL",
+      "home_score": 66
+    },
+    {
+      "date": "2009-06-06",
+      "away": "AF2_CCS",
+      "away_score": 29,
+      "home": "AF2_BSB",
+      "home_score": 79
+    },
+    {
+      "date": "2009-06-06",
+      "away": "AF2_GBB",
+      "away_score": 49,
+      "home": "AF2_PEO",
+      "home_score": 47
+    },
+    {
+      "date": "2009-06-06",
+      "away": "AF2_OKC",
+      "away_score": 56,
+      "home": "AF2_ARK",
+      "home_score": 54
+    },
+    {
+      "date": "2009-06-06",
+      "away": "AF2_IOW",
+      "away_score": 69,
+      "home": "AF2_QCS",
+      "home_score": 49
+    },
+    {
+      "date": "2009-06-06",
+      "away": "AF2_KEN",
+      "away_score": 13,
+      "home": "AF2_TVV",
+      "home_score": 41
+    },
+    {
+      "date": "2009-06-06",
+      "away": "AF2_CVC",
+      "away_score": 48,
+      "home": "AF2_BOI",
+      "home_score": 67
+    },
+    {
+      "date": "2009-06-06",
+      "away": "AF2_TCF",
+      "away_score": 37,
+      "home": "AF2_STO",
+      "home_score": 53
+    },
+    {
+      "date": "2009-06-11",
+      "away": "AF2_WBS",
+      "away_score": 63,
+      "home": "AF2_MAN",
+      "home_score": 34
+    },
+    {
+      "date": "2009-06-12",
+      "away": "AF2_SPO",
+      "away_score": 88,
+      "home": "AF2_STO",
+      "home_score": 27
+    },
+    {
+      "date": "2009-06-13",
+      "away": "AF2_MVT",
+      "away_score": 28,
+      "home": "AF2_ALB",
+      "home_score": 62
+    },
+    {
+      "date": "2009-06-13",
+      "away": "AF2_QCS",
+      "away_score": 56,
+      "home": "AF2_KEN",
+      "home_score": 75
+    },
+    {
+      "date": "2009-06-13",
+      "away": "AF2_TVV",
+      "away_score": 44,
+      "home": "AF2_SGW",
+      "home_score": 27
+    },
+    {
+      "date": "2009-06-13",
+      "away": "AF2_BSB",
+      "away_score": 79,
+      "home": "AF2_AMA",
+      "home_score": 77,
+      "archive_note": "OT"
+    },
+    {
+      "date": "2009-06-13",
+      "away": "AF2_ARK",
+      "away_score": 47,
+      "home": "AF2_TUL",
+      "home_score": 56
+    },
+    {
+      "date": "2009-06-13",
+      "away": "AF2_RGV",
+      "away_score": 51,
+      "home": "AF2_CCS",
+      "home_score": 48
+    },
+    {
+      "date": "2009-06-13",
+      "away": "AF2_GBB",
+      "away_score": 71,
+      "home": "AF2_IOW",
+      "home_score": 65,
+      "archive_note": "OT"
+    },
+    {
+      "date": "2009-06-13",
+      "away": "AF2_MIL",
+      "away_score": 28,
+      "home": "AF2_OKC",
+      "home_score": 63
+    },
+    {
+      "date": "2009-06-13",
+      "away": "AF2_FFC",
+      "away_score": 63,
+      "home": "AF2_CVC",
+      "home_score": 52
+    },
+    {
+      "date": "2009-06-13",
+      "away": "AF2_BOI",
+      "away_score": 56,
+      "home": "AF2_TCF",
+      "home_score": 21
+    },
+    {
+      "date": "2009-06-19",
+      "away": "AF2_MAN",
+      "away_score": 59,
+      "home": "AF2_MVT",
+      "home_score": 53
+    },
+    {
+      "date": "2009-06-19",
+      "away": "AF2_QCS",
+      "away_score": 41,
+      "home": "AF2_MIL",
+      "home_score": 60
+    },
+    {
+      "date": "2009-06-19",
+      "away": "AF2_TUL",
+      "away_score": 66,
+      "home": "AF2_GBB",
+      "home_score": 54
+    },
+    {
+      "date": "2009-06-20",
+      "away": "AF2_SGW",
+      "away_score": 41,
+      "home": "AF2_KEN",
+      "home_score": 69
+    },
+    {
+      "date": "2009-06-20",
+      "away": "AF2_CVC",
+      "away_score": 20,
+      "home": "AF2_WBS",
+      "home_score": 58
+    },
+    {
+      "date": "2009-06-20",
+      "away": "AF2_ALB",
+      "away_score": 42,
+      "home": "AF2_PEO",
+      "home_score": 46
+    },
+    {
+      "date": "2009-06-20",
+      "away": "AF2_AMA",
+      "away_score": 62,
+      "home": "AF2_ARK",
+      "home_score": 63
+    },
+    {
+      "date": "2009-06-20",
+      "away": "AF2_CCS",
+      "away_score": 41,
+      "home": "AF2_OKC",
+      "home_score": 93
+    },
+    {
+      "date": "2009-06-20",
+      "away": "AF2_FFC",
+      "away_score": 29,
+      "home": "AF2_TVV",
+      "home_score": 54
+    },
+    {
+      "date": "2009-06-20",
+      "away": "AF2_BSB",
+      "away_score": 59,
+      "home": "AF2_RGV",
+      "home_score": 56
+    },
+    {
+      "date": "2009-06-20",
+      "away": "AF2_STO",
+      "away_score": 54,
+      "home": "AF2_BOI",
+      "home_score": 57
+    },
+    {
+      "date": "2009-06-20",
+      "away": "AF2_TCF",
+      "away_score": 22,
+      "home": "AF2_SPO",
+      "home_score": 69
+    },
+    {
+      "date": "2009-06-26",
+      "away": "AF2_PEO",
+      "away_score": 52,
+      "home": "AF2_ALB",
+      "home_score": 56
+    },
+    {
+      "date": "2009-06-26",
+      "away": "AF2_GBB",
+      "away_score": 86,
+      "home": "AF2_MIL",
+      "home_score": 42
+    },
+    {
+      "date": "2009-06-26",
+      "away": "AF2_OKC",
+      "away_score": 28,
+      "home": "AF2_SPO",
+      "home_score": 61
+    },
+    {
+      "date": "2009-06-27",
+      "away": "AF2_WBS",
+      "away_score": 62,
+      "home": "AF2_MVT",
+      "home_score": 47
+    },
+    {
+      "date": "2009-06-27",
+      "away": "AF2_SGW",
+      "away_score": 45,
+      "home": "AF2_FFC",
+      "home_score": 62
+    },
+    {
+      "date": "2009-06-27",
+      "away": "AF2_IOW",
+      "away_score": 55,
+      "home": "AF2_AMA",
+      "home_score": 54
+    },
+    {
+      "date": "2009-06-27",
+      "away": "AF2_KEN",
+      "away_score": 58,
+      "home": "AF2_CCS",
+      "home_score": 37
+    },
+    {
+      "date": "2009-06-27",
+      "away": "AF2_MAN",
+      "away_score": 53,
+      "home": "AF2_QCS",
+      "home_score": 35
+    },
+    {
+      "date": "2009-06-27",
+      "away": "AF2_TUL",
+      "away_score": 39,
+      "home": "AF2_TVV",
+      "home_score": 55
+    },
+    {
+      "date": "2009-06-27",
+      "away": "AF2_ARK",
+      "away_score": 57,
+      "home": "AF2_RGV",
+      "home_score": 54
+    },
+    {
+      "date": "2009-06-27",
+      "away": "AF2_BOI",
+      "away_score": 55,
+      "home": "AF2_CVC",
+      "home_score": 19
+    },
+    {
+      "date": "2009-06-27",
+      "away": "AF2_STO",
+      "away_score": 33,
+      "home": "AF2_TCF",
+      "home_score": 42
+    },
+    {
+      "date": "2009-07-03",
+      "away": "AF2_QCS",
+      "away_score": 36,
+      "home": "AF2_PEO",
+      "home_score": 49
+    },
+    {
+      "date": "2009-07-03",
+      "away": "AF2_OKC",
+      "away_score": 43,
+      "home": "AF2_RGV",
+      "home_score": 46
+    },
+    {
+      "date": "2009-07-04",
+      "away": "AF2_AMA",
+      "away_score": 27,
+      "home": "AF2_BSB",
+      "home_score": 62
+    },
+    {
+      "date": "2009-07-04",
+      "away": "AF2_SPO",
+      "away_score": 48,
+      "home": "AF2_IOW",
+      "home_score": 54
+    },
+    {
+      "date": "2009-07-11",
+      "away": "AF2_MAN",
+      "away_score": 59,
+      "home": "AF2_ALB",
+      "home_score": 45
+    },
+    {
+      "date": "2009-07-11",
+      "away": "AF2_TVV",
+      "away_score": 40,
+      "home": "AF2_KEN",
+      "home_score": 42
+    },
+    {
+      "date": "2009-07-11",
+      "away": "AF2_FFC",
+      "away_score": 35,
+      "home": "AF2_SGW",
+      "home_score": 52
+    },
+    {
+      "date": "2009-07-11",
+      "away": "AF2_RGV",
+      "away_score": 50,
+      "home": "AF2_TUL",
+      "home_score": 62
+    },
+    {
+      "date": "2009-07-11",
+      "away": "AF2_MVT",
+      "away_score": 34,
+      "home": "AF2_PEO",
+      "home_score": 76
+    },
+    {
+      "date": "2009-07-11",
+      "away": "AF2_CCS",
+      "away_score": 47,
+      "home": "AF2_ARK",
+      "home_score": 57
+    },
+    {
+      "date": "2009-07-11",
+      "away": "AF2_GBB",
+      "away_score": 44,
+      "home": "AF2_QCS",
+      "home_score": 62
+    },
+    {
+      "date": "2009-07-11",
+      "away": "AF2_MIL",
+      "away_score": 37,
+      "home": "AF2_IOW",
+      "home_score": 69
+    },
+    {
+      "date": "2009-07-11",
+      "away": "AF2_BSB",
+      "away_score": 69,
+      "home": "AF2_OKC",
+      "home_score": 67
+    },
+    {
+      "date": "2009-07-11",
+      "away": "AF2_TCF",
+      "away_score": 21,
+      "home": "AF2_BOI",
+      "home_score": 63
+    },
+    {
+      "date": "2009-07-11",
+      "away": "AF2_WBS",
+      "away_score": 52,
+      "home": "AF2_SPO",
+      "home_score": 56
+    },
+    {
+      "date": "2009-07-11",
+      "away": "AF2_CVC",
+      "away_score": 31,
+      "home": "AF2_STO",
+      "home_score": 57
+    },
+    {
+      "date": "2009-07-17",
+      "away": "AF2_MVT",
+      "away_score": 41,
+      "home": "AF2_MAN",
+      "home_score": 39
+    },
+    {
+      "date": "2009-07-17",
+      "away": "AF2_MIL",
+      "away_score": 20,
+      "home": "AF2_GBB",
+      "home_score": 60
+    },
+    {
+      "date": "2009-07-18",
+      "away": "AF2_PEO",
+      "away_score": 34,
+      "home": "AF2_KEN",
+      "home_score": 43
+    },
+    {
+      "date": "2009-07-18",
+      "away": "AF2_TVV",
+      "away_score": 56,
+      "home": "AF2_FFC",
+      "home_score": 39
+    },
+    {
+      "date": "2009-07-18",
+      "away": "AF2_ALB",
+      "away_score": 40,
+      "home": "AF2_WBS",
+      "home_score": 49
+    },
+    {
+      "date": "2009-07-18",
+      "away": "AF2_BOI",
+      "away_score": 45,
+      "home": "AF2_SGW",
+      "home_score": 55
+    },
+    {
+      "date": "2009-07-18",
+      "away": "AF2_STO",
+      "away_score": 41,
+      "home": "AF2_AMA",
+      "home_score": 42
+    },
+    {
+      "date": "2009-07-18",
+      "away": "AF2_TUL",
+      "away_score": 55,
+      "home": "AF2_ARK",
+      "home_score": 81
+    },
+    {
+      "date": "2009-07-18",
+      "away": "AF2_BSB",
+      "away_score": 60,
+      "home": "AF2_CCS",
+      "home_score": 35
+    },
+    {
+      "date": "2009-07-18",
+      "away": "AF2_IOW",
+      "away_score": 57,
+      "home": "AF2_QCS",
+      "home_score": 49
+    },
+    {
+      "date": "2009-07-18",
+      "away": "AF2_TCF",
+      "away_score": 37,
+      "home": "AF2_RGV",
+      "home_score": 44
+    },
+    {
+      "date": "2009-07-18",
+      "away": "AF2_SPO",
+      "away_score": 74,
+      "home": "AF2_CVC",
+      "home_score": 26
+    },
+    {
+      "date": "2009-07-24",
+      "away": "AF2_WBS",
+      "away_score": 63,
+      "home": "AF2_MAN",
+      "home_score": 38
+    },
+    {
+      "date": "2009-07-24",
+      "away": "AF2_ALB",
+      "away_score": 58,
+      "home": "AF2_MIL",
+      "home_score": 55
+    },
+    {
+      "date": "2009-07-24",
+      "away": "AF2_PEO",
+      "away_score": 47,
+      "home": "AF2_STO",
+      "home_score": 64
+    },
+    {
+      "date": "2009-07-25",
+      "away": "AF2_GBB",
+      "away_score": 63,
+      "home": "AF2_MVT",
+      "home_score": 43
+    },
+    {
+      "date": "2009-07-25",
+      "away": "AF2_KEN",
+      "away_score": 39,
+      "home": "AF2_FFC",
+      "home_score": 67
+    },
+    {
+      "date": "2009-07-25",
+      "away": "AF2_AMA",
+      "away_score": 42,
+      "home": "AF2_TUL",
+      "home_score": 63
+    },
+    {
+      "date": "2009-07-25",
+      "away": "AF2_ARK",
+      "away_score": 50,
+      "home": "AF2_BSB",
+      "home_score": 64
+    },
+    {
+      "date": "2009-07-25",
+      "away": "AF2_OKC",
+      "away_score": 59,
+      "home": "AF2_IOW",
+      "home_score": 63
+    },
+    {
+      "date": "2009-07-25",
+      "away": "AF2_SGW",
+      "away_score": 47,
+      "home": "AF2_TVV",
+      "home_score": 45
+    },
+    {
+      "date": "2009-07-25",
+      "away": "AF2_CCS",
+      "away_score": 51,
+      "home": "AF2_RGV",
+      "home_score": 78
+    },
+    {
+      "date": "2009-07-25",
+      "away": "AF2_SPO",
+      "away_score": 56,
+      "home": "AF2_BOI",
+      "home_score": 51
+    },
+    {
+      "date": "2009-07-25",
+      "away": "AF2_CVC",
+      "away_score": 35,
+      "home": "AF2_TCF",
+      "home_score": 76
+    }
+  ],
+  "playoff_games": [
+    {
+      "date": "2009-07-31",
+      "away": "AF2_MAN",
+      "away_score": 53,
+      "home": "AF2_IOW",
+      "home_score": 70,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2009-08-01",
+      "away": "AF2_ALB",
+      "away_score": 21,
+      "home": "AF2_WBS",
+      "home_score": 78,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2009-08-01",
+      "away": "AF2_KEN",
+      "away_score": 66,
+      "home": "AF2_SGW",
+      "home_score": 63,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2009-08-01",
+      "away": "AF2_RGV",
+      "away_score": 46,
+      "home": "AF2_BSB",
+      "home_score": 56,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2009-08-01",
+      "away": "AF2_OKC",
+      "away_score": 75,
+      "home": "AF2_TUL",
+      "home_score": 90,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2009-08-01",
+      "away": "AF2_GBB",
+      "away_score": 60,
+      "home": "AF2_TVV",
+      "home_score": 56,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2009-08-01",
+      "away": "AF2_ARK",
+      "away_score": 36,
+      "home": "AF2_BOI",
+      "home_score": 77,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2009-08-01",
+      "away": "AF2_STO",
+      "away_score": 21,
+      "home": "AF2_SPO",
+      "home_score": 62,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2009-08-08",
+      "away": "AF2_KEN",
+      "away_score": 49,
+      "home": "AF2_WBS",
+      "home_score": 82,
+      "round": "conference_semifinal"
+    },
+    {
+      "date": "2009-08-08",
+      "away": "AF2_GBB",
+      "away_score": 51,
+      "home": "AF2_IOW",
+      "home_score": 46,
+      "round": "conference_semifinal"
+    },
+    {
+      "date": "2009-08-08",
+      "away": "AF2_BSB",
+      "away_score": 34,
+      "home": "AF2_TUL",
+      "home_score": 59,
+      "round": "conference_semifinal"
+    },
+    {
+      "date": "2009-08-08",
+      "away": "AF2_BOI",
+      "away_score": 35,
+      "home": "AF2_SPO",
+      "home_score": 59,
+      "round": "conference_semifinal"
+    },
+    {
+      "date": "2009-08-15",
+      "away": "AF2_GBB",
+      "away_score": 67,
+      "home": "AF2_WBS",
+      "home_score": 72,
+      "round": "conference_final"
+    },
+    {
+      "date": "2009-08-15",
+      "away": "AF2_TUL",
+      "away_score": 44,
+      "home": "AF2_SPO",
+      "home_score": 51,
+      "round": "conference_final"
+    },
+    {
+      "date": "2009-08-22",
+      "away": "AF2_SPO",
+      "away_score": 74,
+      "home": "AF2_WBS",
+      "home_score": 27,
+      "archive_note": "N",
+      "neutral_site": true,
+      "round": "ArenaCup X"
+    }
+  ],
+  "champion": "AF2_SPO",
+  "runner_up": "AF2_WBS",
+  "teams": [
+    {
+      "id": "AF2_WBS",
+      "code": "WBS",
+      "arena_fan_code": "WBS",
+      "league": "AF2",
+      "name": "Wilkes-Barre/Scranton Pioneers",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/wbs.png",
+      "aliases": [
+        "WBS",
+        "AF2_WBS",
+        "AF2_WBS_2009",
+        "WBS 2009",
+        "AF2 WBS",
+        "AF2 WBS 2009",
+        "Wilkes-Barre/Scranton Pioneers",
+        "Wilkes-Barre/Scranton Pioneers 2009",
+        "AF2 Wilkes-Barre/Scranton Pioneers",
+        "AF2 Wilkes-Barre/Scranton Pioneers 2009",
+        "Wilkes-Barre/Scranton Pioneers AF2 2009",
+        "Wilkes Barre Scranton Pioneers",
+        "Wilkes Barre Scranton Pioneers 2009",
+        "Wilkes-Barre Scranton Pioneers",
+        "Wilkes-Barre Scranton Pioneers 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 99,
+      "stats": {
+        "passing_offense": 100,
+        "rushing_offense": 96,
+        "passing_defense": 102,
+        "rushing_defense": 98,
+        "special_teams": 98,
+        "discipline": 100
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_wbs",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "East",
+      "champion": false,
+      "runner_up": true,
+      "postseason": "runner_up",
+      "regular_season_record": {
+        "wins": 13,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 973,
+        "points_against": 629
+      },
+      "schedule_derived_record": {
+        "wins": 13,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 973,
+        "points_against": 629
+      },
+      "playoff_record": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 259,
+        "points_against": 211
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_ALB",
+      "code": "ALB",
+      "arena_fan_code": "ALB",
+      "league": "AF2",
+      "name": "Albany Firebirds",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/albany_firebirds_classic.png",
+      "aliases": [
+        "ALB",
+        "AF2_ALB",
+        "AF2_ALB_2009",
+        "ALB 2009",
+        "AF2 ALB",
+        "AF2 ALB 2009",
+        "Albany Firebirds",
+        "Albany Firebirds 2009",
+        "AF2 Albany Firebirds",
+        "AF2 Albany Firebirds 2009",
+        "Albany Firebirds AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 83,
+      "stats": {
+        "passing_offense": 84,
+        "rushing_offense": 80,
+        "passing_defense": 87,
+        "rushing_defense": 83,
+        "special_teams": 82,
+        "discipline": 84
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_alb",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "East",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 739,
+        "points_against": 824
+      },
+      "schedule_derived_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 739,
+        "points_against": 824
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 21,
+        "points_against": 78
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": "Albany Conquest rebranded as Albany Firebirds for 2009; separate franchise from the 1990s AFL and modern AF1 team. Reused classic branding."
+    },
+    {
+      "id": "AF2_MAN",
+      "code": "MAN",
+      "arena_fan_code": "MAN",
+      "league": "AF2",
+      "name": "Manchester Wolves",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/man.png",
+      "aliases": [
+        "MAN",
+        "AF2_MAN",
+        "AF2_MAN_2009",
+        "MAN 2009",
+        "AF2 MAN",
+        "AF2 MAN 2009",
+        "Manchester Wolves",
+        "Manchester Wolves 2009",
+        "AF2 Manchester Wolves",
+        "AF2 Manchester Wolves 2009",
+        "Manchester Wolves AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 86,
+      "stats": {
+        "passing_offense": 86,
+        "rushing_offense": 82,
+        "passing_defense": 89,
+        "rushing_defense": 85,
+        "special_teams": 85,
+        "discipline": 87
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_man",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "East",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 810,
+        "points_against": 788
+      },
+      "schedule_derived_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 810,
+        "points_against": 788
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 53,
+        "points_against": 70
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_MVT",
+      "code": "MVT",
+      "arena_fan_code": "MV",
+      "league": "AF2",
+      "name": "Mahoning Valley Thunder",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/mv.png",
+      "aliases": [
+        "MVT",
+        "MV",
+        "AF2_MVT",
+        "AF2_MVT_2009",
+        "MVT 2009",
+        "MV 2009",
+        "AF2 MVT",
+        "AF2 MVT 2009",
+        "AF2 MV 2009",
+        "Mahoning Valley Thunder",
+        "Mahoning Valley Thunder 2009",
+        "AF2 Mahoning Valley Thunder",
+        "AF2 Mahoning Valley Thunder 2009",
+        "Mahoning Valley Thunder AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 74,
+      "stats": {
+        "passing_offense": 75,
+        "rushing_offense": 71,
+        "passing_defense": 77,
+        "rushing_defense": 73,
+        "special_teams": 73,
+        "discipline": 75
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_mvt",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "East",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 2,
+        "losses": 14,
+        "ties": 0,
+        "points_for": 643,
+        "points_against": 977
+      },
+      "schedule_derived_record": {
+        "wins": 2,
+        "losses": 14,
+        "ties": 0,
+        "points_for": 643,
+        "points_against": 977
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_IOW",
+      "code": "IOW",
+      "arena_fan_code": "IOW",
+      "league": "AF2",
+      "name": "Iowa Barnstormers",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/iowa_barnstormers.png",
+      "aliases": [
+        "IOW",
+        "AF2_IOW",
+        "AF2_IOW_2009",
+        "IOW 2009",
+        "AF2 IOW",
+        "AF2 IOW 2009",
+        "Iowa Barnstormers",
+        "Iowa Barnstormers 2009",
+        "AF2 Iowa Barnstormers",
+        "AF2 Iowa Barnstormers 2009",
+        "Iowa Barnstormers AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 92,
+      "stats": {
+        "passing_offense": 95,
+        "rushing_offense": 91,
+        "passing_defense": 94,
+        "rushing_defense": 90,
+        "special_teams": 91,
+        "discipline": 93
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_iow",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_semifinal",
+      "regular_season_record": {
+        "wins": 12,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 902,
+        "points_against": 774
+      },
+      "schedule_derived_record": {
+        "wins": 12,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 902,
+        "points_against": 774
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 116,
+        "points_against": 104
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_GBB",
+      "code": "GBB",
+      "arena_fan_code": "GB",
+      "league": "AF2",
+      "name": "Green Bay Blizzard",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl/gbb.png",
+      "aliases": [
+        "GBB",
+        "GB",
+        "AF2_GBB",
+        "AF2_GBB_2009",
+        "GBB 2009",
+        "GB 2009",
+        "AF2 GBB",
+        "AF2 GBB 2009",
+        "AF2 GB 2009",
+        "Green Bay Blizzard",
+        "Green Bay Blizzard 2009",
+        "AF2 Green Bay Blizzard",
+        "AF2 Green Bay Blizzard 2009",
+        "Green Bay Blizzard AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 90,
+      "stats": {
+        "passing_offense": 91,
+        "rushing_offense": 87,
+        "passing_defense": 93,
+        "rushing_defense": 89,
+        "special_teams": 89,
+        "discipline": 91
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_gbb",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_final",
+      "regular_season_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 843,
+        "points_against": 778
+      },
+      "schedule_derived_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 843,
+        "points_against": 778
+      },
+      "playoff_record": {
+        "wins": 2,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 178,
+        "points_against": 174
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_MIL",
+      "code": "MIL",
+      "arena_fan_code": "MIL",
+      "league": "AF2",
+      "name": "Milwaukee Iron",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/milwaukee_iron.png",
+      "aliases": [
+        "MIL",
+        "AF2_MIL",
+        "AF2_MIL_2009",
+        "MIL 2009",
+        "AF2 MIL",
+        "AF2 MIL 2009",
+        "Milwaukee Iron",
+        "Milwaukee Iron 2009",
+        "AF2 Milwaukee Iron",
+        "AF2 Milwaukee Iron 2009",
+        "Milwaukee Iron AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 79,
+      "stats": {
+        "passing_offense": 80,
+        "rushing_offense": 76,
+        "passing_defense": 81,
+        "rushing_defense": 77,
+        "special_teams": 78,
+        "discipline": 80
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_mil",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 692,
+        "points_against": 927
+      },
+      "schedule_derived_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 692,
+        "points_against": 927
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_QCS",
+      "code": "QCS",
+      "arena_fan_code": "QC",
+      "league": "AF2",
+      "name": "Quad City Steamwheelers",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl/qcs.png",
+      "aliases": [
+        "QCS",
+        "QC",
+        "AF2_QCS",
+        "AF2_QCS_2009",
+        "QCS 2009",
+        "QC 2009",
+        "AF2 QCS",
+        "AF2 QCS 2009",
+        "AF2 QC 2009",
+        "Quad City Steamwheelers",
+        "Quad City Steamwheelers 2009",
+        "AF2 Quad City Steamwheelers",
+        "AF2 Quad City Steamwheelers 2009",
+        "Quad City Steamwheelers AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 81,
+      "stats": {
+        "passing_offense": 83,
+        "rushing_offense": 79,
+        "passing_defense": 82,
+        "rushing_defense": 78,
+        "special_teams": 80,
+        "discipline": 82
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_qcs",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 770,
+        "points_against": 900
+      },
+      "schedule_derived_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 766,
+        "points_against": 900
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": "Original af2 team; distinct historical franchise record from the later revival."
+    },
+    {
+      "id": "AF2_PEO",
+      "code": "PEO",
+      "arena_fan_code": "PEO",
+      "league": "AF2",
+      "name": "Peoria Pirates",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/peo.png",
+      "aliases": [
+        "PEO",
+        "AF2_PEO",
+        "AF2_PEO_2009",
+        "PEO 2009",
+        "AF2 PEO",
+        "AF2 PEO 2009",
+        "Peoria Pirates",
+        "Peoria Pirates 2009",
+        "AF2 Peoria Pirates",
+        "AF2 Peoria Pirates 2009",
+        "Peoria Pirates AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 82,
+      "stats": {
+        "passing_offense": 85,
+        "rushing_offense": 81,
+        "passing_defense": 82,
+        "rushing_defense": 78,
+        "special_teams": 81,
+        "discipline": 83
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_peo",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 817,
+        "points_against": 901
+      },
+      "schedule_derived_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 817,
+        "points_against": 901
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_TVV",
+      "code": "TVV",
+      "arena_fan_code": "TEN",
+      "league": "AF2",
+      "name": "Tennessee Valley Vipers",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ten.png",
+      "aliases": [
+        "TVV",
+        "TEN",
+        "AF2_TVV",
+        "AF2_TVV_2009",
+        "TVV 2009",
+        "TEN 2009",
+        "AF2 TVV",
+        "AF2 TVV 2009",
+        "AF2 TEN 2009",
+        "Tennessee Valley Vipers",
+        "Tennessee Valley Vipers 2009",
+        "AF2 Tennessee Valley Vipers",
+        "AF2 Tennessee Valley Vipers 2009",
+        "Tennessee Valley Vipers AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 92,
+      "stats": {
+        "passing_offense": 89,
+        "rushing_offense": 85,
+        "passing_defense": 100,
+        "rushing_defense": 96,
+        "special_teams": 91,
+        "discipline": 93
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_tvv",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 793,
+        "points_against": 603
+      },
+      "schedule_derived_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 793,
+        "points_against": 603
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 56,
+        "points_against": 60
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_SGW",
+      "code": "SGW",
+      "arena_fan_code": "SG",
+      "league": "AF2",
+      "name": "South Georgia Wildcats",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/sg.png",
+      "aliases": [
+        "SGW",
+        "SG",
+        "AF2_SGW",
+        "AF2_SGW_2009",
+        "SGW 2009",
+        "SG 2009",
+        "AF2 SGW",
+        "AF2 SGW 2009",
+        "AF2 SG 2009",
+        "South Georgia Wildcats",
+        "South Georgia Wildcats 2009",
+        "AF2 South Georgia Wildcats",
+        "AF2 South Georgia Wildcats 2009",
+        "South Georgia Wildcats AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 90,
+      "stats": {
+        "passing_offense": 93,
+        "rushing_offense": 89,
+        "passing_defense": 91,
+        "rushing_defense": 87,
+        "special_teams": 89,
+        "discipline": 91
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_sgw",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 876,
+        "points_against": 806
+      },
+      "schedule_derived_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 876,
+        "points_against": 802
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 63,
+        "points_against": 66
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_KEN",
+      "code": "KEN",
+      "arena_fan_code": "KEN",
+      "league": "AF2",
+      "name": "Kentucky Horsemen",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ken.png",
+      "aliases": [
+        "KEN",
+        "AF2_KEN",
+        "AF2_KEN_2009",
+        "KEN 2009",
+        "AF2 KEN",
+        "AF2 KEN 2009",
+        "Kentucky Horsemen",
+        "Kentucky Horsemen 2009",
+        "AF2 Kentucky Horsemen",
+        "AF2 Kentucky Horsemen 2009",
+        "Kentucky Horsemen AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 90,
+      "stats": {
+        "passing_offense": 94,
+        "rushing_offense": 90,
+        "passing_defense": 89,
+        "rushing_defense": 85,
+        "special_teams": 89,
+        "discipline": 91
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_ken",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_semifinal",
+      "regular_season_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 935,
+        "points_against": 838
+      },
+      "schedule_derived_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 935,
+        "points_against": 838
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 115,
+        "points_against": 145
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": "Formerly Lexington Horsemen; this is the 2009 Kentucky identity."
+    },
+    {
+      "id": "AF2_FFC",
+      "code": "FFC",
+      "arena_fan_code": "FFI",
+      "league": "AF2",
+      "name": "Florida Firecats",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ffi.png",
+      "aliases": [
+        "FFC",
+        "FFI",
+        "AF2_FFC",
+        "AF2_FFC_2009",
+        "FFC 2009",
+        "FFI 2009",
+        "AF2 FFC",
+        "AF2 FFC 2009",
+        "AF2 FFI 2009",
+        "Florida Firecats",
+        "Florida Firecats 2009",
+        "AF2 Florida Firecats",
+        "AF2 Florida Firecats 2009",
+        "Florida Firecats AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 84,
+      "stats": {
+        "passing_offense": 86,
+        "rushing_offense": 82,
+        "passing_defense": 86,
+        "rushing_defense": 82,
+        "special_teams": 83,
+        "discipline": 85
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_ffc",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 796,
+        "points_against": 854
+      },
+      "schedule_derived_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 795,
+        "points_against": 854
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_TUL",
+      "code": "TUL",
+      "arena_fan_code": "TUL",
+      "league": "AF2",
+      "name": "Tulsa Talons",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/tulsa_talons.png",
+      "aliases": [
+        "TUL",
+        "AF2_TUL",
+        "AF2_TUL_2009",
+        "TUL 2009",
+        "AF2 TUL",
+        "AF2 TUL 2009",
+        "Tulsa Talons",
+        "Tulsa Talons 2009",
+        "AF2 Tulsa Talons",
+        "AF2 Tulsa Talons 2009",
+        "Tulsa Talons AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 96,
+      "stats": {
+        "passing_offense": 100,
+        "rushing_offense": 96,
+        "passing_defense": 96,
+        "rushing_defense": 92,
+        "special_teams": 95,
+        "discipline": 97
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_tul",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Central",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_final",
+      "regular_season_record": {
+        "wins": 13,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 988,
+        "points_against": 758
+      },
+      "schedule_derived_record": {
+        "wins": 13,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 988,
+        "points_against": 758
+      },
+      "playoff_record": {
+        "wins": 2,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 193,
+        "points_against": 160
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_OKC",
+      "code": "OKC",
+      "arena_fan_code": "OCY",
+      "league": "AF2",
+      "name": "Oklahoma City Yard Dawgz",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/oklahoma_city_yard_dawgz.png",
+      "aliases": [
+        "OKC",
+        "OCY",
+        "AF2_OKC",
+        "AF2_OKC_2009",
+        "OKC 2009",
+        "OCY 2009",
+        "AF2 OKC",
+        "AF2 OKC 2009",
+        "AF2 OCY 2009",
+        "Oklahoma City Yard Dawgz",
+        "Oklahoma City Yard Dawgz 2009",
+        "AF2 Oklahoma City Yard Dawgz",
+        "AF2 Oklahoma City Yard Dawgz 2009",
+        "Oklahoma City Yard Dawgz AF2 2009",
+        "Oklahoma City YardDawgz",
+        "Oklahoma City YardDawgz 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 87,
+      "stats": {
+        "passing_offense": 91,
+        "rushing_offense": 87,
+        "passing_defense": 86,
+        "rushing_defense": 82,
+        "special_teams": 86,
+        "discipline": 88
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_okc",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Central",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 929,
+        "points_against": 851
+      },
+      "schedule_derived_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 929,
+        "points_against": 851
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 75,
+        "points_against": 90
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_AMA",
+      "code": "AMA",
+      "arena_fan_code": "AMA",
+      "league": "AF2",
+      "name": "Amarillo Dusters",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/adu.png",
+      "aliases": [
+        "AMA",
+        "AF2_AMA",
+        "AF2_AMA_2009",
+        "AMA 2009",
+        "AF2 AMA",
+        "AF2 AMA 2009",
+        "Amarillo Dusters",
+        "Amarillo Dusters 2009",
+        "AF2 Amarillo Dusters",
+        "AF2 Amarillo Dusters 2009",
+        "Amarillo Dusters AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 77,
+      "stats": {
+        "passing_offense": 78,
+        "rushing_offense": 74,
+        "passing_defense": 80,
+        "rushing_defense": 76,
+        "special_teams": 76,
+        "discipline": 78
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_ama",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Central",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 686,
+        "points_against": 914
+      },
+      "schedule_derived_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 686,
+        "points_against": 914
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": "Original Amarillo Dusters franchise, not the later revival; same visual branding reused."
+    },
+    {
+      "id": "AF2_ARK",
+      "code": "ARK",
+      "arena_fan_code": "ARK",
+      "league": "AF2",
+      "name": "Arkansas Twisters",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ark.png",
+      "aliases": [
+        "ARK",
+        "AF2_ARK",
+        "AF2_ARK_2009",
+        "ARK 2009",
+        "AF2 ARK",
+        "AF2 ARK 2009",
+        "Arkansas Twisters",
+        "Arkansas Twisters 2009",
+        "AF2 Arkansas Twisters",
+        "AF2 Arkansas Twisters 2009",
+        "Arkansas Twisters AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 91,
+      "stats": {
+        "passing_offense": 96,
+        "rushing_offense": 92,
+        "passing_defense": 90,
+        "rushing_defense": 86,
+        "special_teams": 90,
+        "discipline": 92
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_ark",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Southwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 958,
+        "points_against": 839
+      },
+      "schedule_derived_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 958,
+        "points_against": 849
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 36,
+        "points_against": 77
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_BSB",
+      "code": "BSB",
+      "arena_fan_code": "BOS",
+      "league": "AF2",
+      "name": "Bossier-Shreveport Battle Wings",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/bossier_shreveport_battle_wings.png",
+      "aliases": [
+        "BSB",
+        "BOS",
+        "AF2_BSB",
+        "AF2_BSB_2009",
+        "BSB 2009",
+        "BOS 2009",
+        "AF2 BSB",
+        "AF2 BSB 2009",
+        "AF2 BOS 2009",
+        "Bossier-Shreveport Battle Wings",
+        "Bossier-Shreveport Battle Wings 2009",
+        "AF2 Bossier-Shreveport Battle Wings",
+        "AF2 Bossier-Shreveport Battle Wings 2009",
+        "Bossier-Shreveport Battle Wings AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 93,
+      "stats": {
+        "passing_offense": 98,
+        "rushing_offense": 94,
+        "passing_defense": 91,
+        "rushing_defense": 87,
+        "special_teams": 92,
+        "discipline": 94
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_bsb",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Southwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_semifinal",
+      "regular_season_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 1003,
+        "points_against": 807
+      },
+      "schedule_derived_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 983,
+        "points_against": 806
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 90,
+        "points_against": 105
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": "Formerly Bossier City Battle Wings; the 2009 Bossier-Shreveport identity is separate from the earlier city name."
+    },
+    {
+      "id": "AF2_RGV",
+      "code": "RGV",
+      "arena_fan_code": "RGV",
+      "league": "AF2",
+      "name": "Rio Grande Valley Dorados",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/iafl/rgv.png",
+      "aliases": [
+        "RGV",
+        "AF2_RGV",
+        "AF2_RGV_2009",
+        "RGV 2009",
+        "AF2 RGV",
+        "AF2 RGV 2009",
+        "Rio Grande Valley Dorados",
+        "Rio Grande Valley Dorados 2009",
+        "AF2 Rio Grande Valley Dorados",
+        "AF2 Rio Grande Valley Dorados 2009",
+        "Rio Grande Valley Dorados AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 88,
+      "stats": {
+        "passing_offense": 93,
+        "rushing_offense": 89,
+        "passing_defense": 87,
+        "rushing_defense": 83,
+        "special_teams": 87,
+        "discipline": 89
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_rgv",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Southwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 921,
+        "points_against": 885
+      },
+      "schedule_derived_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 920,
+        "points_against": 885
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 46,
+        "points_against": 56
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": "Original af2 Dorados, not the 2019 revival; reused shared branding."
+    },
+    {
+      "id": "AF2_CCS",
+      "code": "CCS",
+      "arena_fan_code": "CC",
+      "league": "AF2",
+      "name": "Corpus Christi Sharks",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/cc.png",
+      "aliases": [
+        "CCS",
+        "CC",
+        "AF2_CCS",
+        "AF2_CCS_2009",
+        "CCS 2009",
+        "CC 2009",
+        "AF2 CCS",
+        "AF2 CCS 2009",
+        "AF2 CC 2009",
+        "Corpus Christi Sharks",
+        "Corpus Christi Sharks 2009",
+        "AF2 Corpus Christi Sharks",
+        "AF2 Corpus Christi Sharks 2009",
+        "Corpus Christi Sharks AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 75,
+      "stats": {
+        "passing_offense": 77,
+        "rushing_offense": 73,
+        "passing_defense": 76,
+        "rushing_defense": 72,
+        "special_teams": 74,
+        "discipline": 76
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_ccs",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Southwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 2,
+        "losses": 14,
+        "ties": 0,
+        "points_for": 688,
+        "points_against": 995
+      },
+      "schedule_derived_record": {
+        "wins": 2,
+        "losses": 14,
+        "ties": 0,
+        "points_for": 688,
+        "points_against": 995
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_SPO",
+      "code": "SPO",
+      "arena_fan_code": "SPO",
+      "league": "AF2",
+      "name": "Spokane Shock",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/spokane_shock.png",
+      "aliases": [
+        "SPO",
+        "AF2_SPO",
+        "AF2_SPO_2009",
+        "SPO 2009",
+        "AF2 SPO",
+        "AF2 SPO 2009",
+        "Spokane Shock",
+        "Spokane Shock 2009",
+        "AF2 Spokane Shock",
+        "AF2 Spokane Shock 2009",
+        "Spokane Shock AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 104,
+      "stats": {
+        "passing_offense": 104,
+        "rushing_offense": 100,
+        "passing_defense": 107,
+        "rushing_defense": 103,
+        "special_teams": 103,
+        "discipline": 105
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_spo",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "West",
+      "champion": true,
+      "runner_up": false,
+      "postseason": "champion",
+      "regular_season_record": {
+        "wins": 15,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 973,
+        "points_against": 601
+      },
+      "schedule_derived_record": {
+        "wins": 15,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 973,
+        "points_against": 601
+      },
+      "playoff_record": {
+        "wins": 4,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 246,
+        "points_against": 127
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_BOI",
+      "code": "BOI",
+      "arena_fan_code": "BOI",
+      "league": "AF2",
+      "name": "Boise Burn",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/boi.png",
+      "aliases": [
+        "BOI",
+        "AF2_BOI",
+        "AF2_BOI_2009",
+        "BOI 2009",
+        "AF2 BOI",
+        "AF2 BOI 2009",
+        "Boise Burn",
+        "Boise Burn 2009",
+        "AF2 Boise Burn",
+        "AF2 Boise Burn 2009",
+        "Boise Burn AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 95,
+      "stats": {
+        "passing_offense": 95,
+        "rushing_offense": 91,
+        "passing_defense": 99,
+        "rushing_defense": 95,
+        "special_teams": 94,
+        "discipline": 96
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_boi",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "West",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_semifinal",
+      "regular_season_record": {
+        "wins": 12,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 910,
+        "points_against": 636
+      },
+      "schedule_derived_record": {
+        "wins": 12,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 910,
+        "points_against": 636
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 112,
+        "points_against": 95
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_STO",
+      "code": "STO",
+      "arena_fan_code": "STO",
+      "league": "AF2",
+      "name": "Stockton Lightning",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/sto.png",
+      "aliases": [
+        "STO",
+        "AF2_STO",
+        "AF2_STO_2009",
+        "STO 2009",
+        "AF2 STO",
+        "AF2 STO 2009",
+        "Stockton Lightning",
+        "Stockton Lightning 2009",
+        "AF2 Stockton Lightning",
+        "AF2 Stockton Lightning 2009",
+        "Stockton Lightning AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 83,
+      "stats": {
+        "passing_offense": 85,
+        "rushing_offense": 81,
+        "passing_defense": 84,
+        "rushing_defense": 80,
+        "special_teams": 82,
+        "discipline": 84
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_sto",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "West",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 793,
+        "points_against": 875
+      },
+      "schedule_derived_record": {
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 791,
+        "points_against": 875
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 21,
+        "points_against": 62
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_TCF",
+      "code": "TCF",
+      "arena_fan_code": "TRI",
+      "league": "AF2",
+      "name": "Tri-Cities Fever",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/tcf.png",
+      "aliases": [
+        "TCF",
+        "TRI",
+        "AF2_TCF",
+        "AF2_TCF_2009",
+        "TCF 2009",
+        "TRI 2009",
+        "AF2 TCF",
+        "AF2 TCF 2009",
+        "AF2 TRI 2009",
+        "Tri-Cities Fever",
+        "Tri-Cities Fever 2009",
+        "AF2 Tri-Cities Fever",
+        "AF2 Tri-Cities Fever 2009",
+        "Tri-Cities Fever AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 74,
+      "stats": {
+        "passing_offense": 72,
+        "rushing_offense": 68,
+        "passing_defense": 80,
+        "rushing_defense": 76,
+        "special_teams": 73,
+        "discipline": 75
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_tcf",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "West",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 543,
+        "points_against": 909
+      },
+      "schedule_derived_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 543,
+        "points_against": 907
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_CVC",
+      "code": "CVC",
+      "arena_fan_code": "CVC",
+      "league": "AF2",
+      "name": "Central Valley Coyotes",
+      "season": 2009,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/cvc.png",
+      "aliases": [
+        "CVC",
+        "AF2_CVC",
+        "AF2_CVC_2009",
+        "CVC 2009",
+        "AF2 CVC",
+        "AF2 CVC 2009",
+        "Central Valley Coyotes",
+        "Central Valley Coyotes 2009",
+        "AF2 Central Valley Coyotes",
+        "AF2 Central Valley Coyotes 2009",
+        "Central Valley Coyotes AF2 2009"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 76,
+      "stats": {
+        "passing_offense": 77,
+        "rushing_offense": 73,
+        "passing_defense": 78,
+        "rushing_defense": 74,
+        "special_teams": 75,
+        "discipline": 77
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_cvc",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "West",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 673,
+        "points_against": 954
+      },
+      "schedule_derived_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 673,
+        "points_against": 954
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2009",
+      "rating_basis": "Published regular-season W-L and PF/PA; league-relative scoring, shrinkage and playoff finish; six category estimates, not measured player statistics.",
+      "historical_note": "Original Bakersfield Blitz franchise relocated to Fresno and became Central Valley Coyotes in 2004; distinct from the 2004–2007 Bakersfield Blitz franchise."
+    }
+  ]
+}

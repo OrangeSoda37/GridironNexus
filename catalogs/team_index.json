@@ -6397,12 +6397,13 @@
       ]
     },
     "gb": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "INT_GBR_2026",
-        "NFL_GNB_2026"
+        "NFL_GNB_2026",
+        "AF2_GBB_2009"
       ],
-      "choices": "Great Britain (INT, 2026) — `!stats INT_GBR_2026`\nGreen Bay Packers (NFL, 2026) — `!stats NFL_GNB_2026`"
+      "choices": "Great Britain (INT, 2026) — `!stats INT_GBR_2026`\nGreen Bay Packers (NFL, 2026) — `!stats NFL_GNB_2026`\nGreen Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
     },
     "nfl_hou_2026": {
       "count": 1,
@@ -11319,12 +11320,13 @@
       ]
     },
     "ten": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NFL_TEN_2026",
+        "AF2_TVV_2009",
         "NFL_TEN_1998"
       ],
-      "choices": "Tennessee Titans (NFL, 2026) — `!stats NFL_TEN_2026`\nTennessee Oilers (NFL, 1998) — `!stats NFL_TEN_1998`",
+      "choices": "Tennessee Titans (NFL, 2026) — `!stats NFL_TEN_2026`\nTennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`\nTennessee Oilers (NFL, 1998) — `!stats NFL_TEN_1998`",
       "all_keys": [
         "NFL_TEN_2026",
         "NFL_TEN_2025",
@@ -11344,6 +11346,7 @@
         "NFL_TEN_2011",
         "NFL_TEN_2010",
         "NFL_TEN_2009",
+        "AF2_TVV_2009",
         "NFL_TEN_2008",
         "NFL_TEN_2007",
         "NFL_TEN_2006",
@@ -16245,16 +16248,18 @@
       ]
     },
     "mil": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "COFL_MIL_2027",
         "ELF_MIL_2024",
+        "AF2_MIL_2009",
         "NFL_MIL_1926"
       ],
-      "choices": "Milwaukee Silverbacks (COFL, 2027) — `!stats COFL_MIL_2027`\nMilano Seamen (ELF, 2024) — `!stats ELF_MIL_2024`\nMilwaukee Badgers (NFL, 1926) — `!stats NFL_MIL_1926`",
+      "choices": "Milwaukee Silverbacks (COFL, 2027) — `!stats COFL_MIL_2027`\nMilano Seamen (ELF, 2024) — `!stats ELF_MIL_2024`\nMilwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`\nMilwaukee Badgers (NFL, 1926) — `!stats NFL_MIL_1926`",
       "all_keys": [
         "COFL_MIL_2027",
         "ELF_MIL_2024",
+        "AF2_MIL_2009",
         "NFL_MIL_1926",
         "NFL_MIL_1925",
         "NFL_MIL_1924",
@@ -16350,16 +16355,18 @@
       "choices": "Toledo Maroons (NFL, 1922) — `!stats NFL_TOL_1922`"
     },
     "tol": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "NCAA_FBS_TOL_2026",
         "NCFA_TOL_2026",
+        "AF2_TOL_2010",
         "NFL_TOL_1923"
       ],
-      "choices": "Toledo Rockets (NCAA_FBS, 2026) — `!stats NCAA_FBS_TOL_2026`\nToledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`\nToledo Maroons (NFL, 1923) — `!stats NFL_TOL_1923`",
+      "choices": "Toledo Rockets (NCAA_FBS, 2026) — `!stats NCAA_FBS_TOL_2026`\nToledo Rockets (Club) (NCFA, 2026) — `!stats NCFA_TOL_2026`\nToledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`\nToledo Maroons (NFL, 1923) — `!stats NFL_TOL_1923`",
       "all_keys": [
         "NCAA_FBS_TOL_2026",
         "NCFA_TOL_2026",
+        "AF2_TOL_2010",
         "NFL_TOL_1923",
         "NFL_TOL_1922"
       ]
@@ -16564,13 +16571,14 @@
       "choices": "Kenosha Maroons (NFL, 1924) — `!stats NFL_KEN_1924`"
     },
     "ken": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "AF1_KEN_2026",
         "INT_KEN_2026",
+        "AF2_KEN_2009",
         "NFL_KEN_1924"
       ],
-      "choices": "Kentucky Barrels (AF1, 2026) — `!stats AF1_KEN_2026`\nKenya (INT, 2026) — `!stats INT_KEN_2026`\nKenosha Maroons (NFL, 1924) — `!stats NFL_KEN_1924`"
+      "choices": "Kentucky Barrels (AF1, 2026) — `!stats AF1_KEN_2026`\nKenya (INT, 2026) — `!stats INT_KEN_2026`\nKentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`\nKenosha Maroons (NFL, 1924) — `!stats NFL_KEN_1924`"
     },
     "nfl_ken_1924": {
       "count": 1,
@@ -25297,11 +25305,12 @@
       "choices": "Arkansas Razorbacks (NCAA_FBS, 2026) — `!stats NCAA_FBS_ARK_2026`"
     },
     "ark": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_FBS_ARK_2026"
+        "NCAA_FBS_ARK_2026",
+        "AF2_ARK_2009"
       ],
-      "choices": "Arkansas Razorbacks (NCAA_FBS, 2026) — `!stats NCAA_FBS_ARK_2026`"
+      "choices": "Arkansas Razorbacks (NCAA_FBS, 2026) — `!stats NCAA_FBS_ARK_2026`\nArkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
     },
     "ncaa ark": {
       "count": 1,
@@ -41048,12 +41057,13 @@
       "choices": "Stonehill Skyhawks (NCAA_FCS, 2026) — `!stats NCAA_FCS_STO_2026`"
     },
     "sto": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "AF1_STO_2027",
-        "NCAA_FCS_STO_2026"
+        "NCAA_FCS_STO_2026",
+        "AF2_STO_2009"
       ],
-      "choices": "Stockton Crusaders (AF1, 2027) — `!stats AF1_STO_2027`\nStonehill Skyhawks (NCAA_FCS, 2026) — `!stats NCAA_FCS_STO_2026`"
+      "choices": "Stockton Crusaders (AF1, 2027) — `!stats AF1_STO_2027`\nStonehill Skyhawks (NCAA_FCS, 2026) — `!stats NCAA_FCS_STO_2026`\nStockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
     },
     "stonehill skyhawks 2026": {
       "count": 1,
@@ -41539,16 +41549,17 @@
       "choices": "UAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`"
     },
     "alb": {
-      "count": 6,
+      "count": 7,
       "keys": [
         "AF1_ALB_2027",
         "USPORTS_ALB_2026",
         "NCAA_FCS_ALB_2026",
         "IFA_ALB_2025",
         "AFL_2024_ALB_2024",
-        "NAL_ALB_2023"
+        "NAL_ALB_2023",
+        "AF2_ALB_2009"
       ],
-      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`\nAlberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`\nUAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`\nAlabama Beavers (IFA, 2025) — `!stats IFA_ALB_2025`\nAlbany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`\nAlbany Empire (NAL, 2023) — `!stats NAL_ALB_2023`",
+      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`\nAlberta Golden Bears (USPORTS, 2026) — `!stats USPORTS_ALB_2026`\nUAlbany Great Danes (NCAA_FCS, 2026) — `!stats NCAA_FCS_ALB_2026`\nAlabama Beavers (IFA, 2025) — `!stats IFA_ALB_2025`\nAlbany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`\nAlbany Empire (NAL, 2023) — `!stats NAL_ALB_2023`\nAlbany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`",
       "all_keys": [
         "AF1_ALB_2027",
         "AF1_ALB_2026",
@@ -41559,7 +41570,8 @@
         "AFL_2024_ALB_2024",
         "NAL_ALB_2023",
         "NAL_ALB_2022",
-        "NAL_ALB_2021"
+        "NAL_ALB_2021",
+        "AF2_ALB_2009"
       ]
     },
     "fcs alb": {
@@ -41717,12 +41729,13 @@
       "choices": "UT Rio Grande Valley Vaqueros (NCAA_FCS, 2026) — `!stats NCAA_FCS_RGV_2026`"
     },
     "rgv": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NCAA_FCS_RGV_2026",
-        "IAFL_RGV_2019"
+        "IAFL_RGV_2019",
+        "AF2_RGV_2009"
       ],
-      "choices": "UT Rio Grande Valley Vaqueros (NCAA_FCS, 2026) — `!stats NCAA_FCS_RGV_2026`\nRio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`"
+      "choices": "UT Rio Grande Valley Vaqueros (NCAA_FCS, 2026) — `!stats NCAA_FCS_RGV_2026`\nRio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`\nRio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
     },
     "vaqueros": {
       "count": 1,
@@ -59312,11 +59325,12 @@
       "choices": "Curry Colonels (NCAA_DIII, 2026) — `!stats NCAA_DIII_CC_2026`"
     },
     "cc": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_DIII_CC_2026"
+        "NCAA_DIII_CC_2026",
+        "AF2_CCS_2009"
       ],
-      "choices": "Curry Colonels (NCAA_DIII, 2026) — `!stats NCAA_DIII_CC_2026`"
+      "choices": "Curry Colonels (NCAA_DIII, 2026) — `!stats NCAA_DIII_CC_2026`\nCorpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
     },
     "diii curry colonels": {
       "count": 1,
@@ -102361,11 +102375,12 @@
       "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`"
     },
     "man": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "USPORTS_MAN_2026"
+        "USPORTS_MAN_2026",
+        "AF2_MAN_2009"
       ],
-      "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`"
+      "choices": "Manitoba Bisons (USPORTS, 2026) — `!stats USPORTS_MAN_2026`\nManchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
     },
     "usports_man": {
       "count": 1,
@@ -150957,18 +150972,20 @@
       ]
     },
     "albany firebirds": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "AF1_ALB_2027",
         "AFL_2024_ALB_2024",
+        "AF2_ALB_2009",
         "AFL_US_ALB_2000"
       ],
-      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`\nAlbany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`\nAlbany Firebirds (AFL_US, 2000) — `!stats AFL_US_ALB_2000`",
+      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`\nAlbany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`\nAlbany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`\nAlbany Firebirds (AFL_US, 2000) — `!stats AFL_US_ALB_2000`",
       "all_keys": [
         "AF1_ALB_2027",
         "AF1_ALB_2026",
         "AF1_ALB_2025",
         "AFL_2024_ALB_2024",
+        "AF2_ALB_2009",
         "AFL_US_ALB_2000",
         "AFL_US_ALB_1999",
         "AFL_US_ALB_1998",
@@ -150990,18 +151007,20 @@
       "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`"
     },
     "albany_firebirds": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "AF1_ALB_2027",
         "AFL_2024_ALB_2024",
+        "AF2_ALB_2009",
         "AFL_US_ALB_2000"
       ],
-      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`\nAlbany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`\nAlbany Firebirds (AFL_US, 2000) — `!stats AFL_US_ALB_2000`",
+      "choices": "Albany Firebirds (AF1, 2027) — `!stats AF1_ALB_2027`\nAlbany Firebirds (AFL_2024, 2024) — `!stats AFL_2024_ALB_2024`\nAlbany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`\nAlbany Firebirds (AFL_US, 2000) — `!stats AFL_US_ALB_2000`",
       "all_keys": [
         "AF1_ALB_2027",
         "AF1_ALB_2026",
         "AF1_ALB_2025",
         "AFL_2024_ALB_2024",
+        "AF2_ALB_2009",
         "AFL_US_ALB_2000",
         "AFL_US_ALB_1999",
         "AFL_US_ALB_1998",
@@ -153009,11 +153028,12 @@
       "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
     },
     "wbs": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AF1_WBS_2025"
+        "AF1_WBS_2025",
+        "AF2_WBS_2009"
       ],
-      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`"
+      "choices": "Wilkes-Barre/Scranton Mavericks (AF1, 2025) — `!stats AF1_WBS_2025`\nWilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
     },
     "wilkes barre scranton mavericks": {
       "count": 1,
@@ -153578,13 +153598,14 @@
       "choices": "Iowa Rampage (AFL_2024, 2024) — `!stats AFL_2024_IOW_2024`"
     },
     "iow": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "IFL_IOW_2027",
         "TAL_IOW_2026",
-        "AFL_2024_IOW_2024"
+        "AFL_2024_IOW_2024",
+        "AF2_IOW_2009"
       ],
-      "choices": "Iowa Barnstormers (IFL, 2027) — `!stats IFL_IOW_2027`\nIowa Woo (TAL, 2026) — `!stats TAL_IOW_2026`\nIowa Rampage (AFL_2024, 2024) — `!stats AFL_2024_IOW_2024`",
+      "choices": "Iowa Barnstormers (IFL, 2027) — `!stats IFL_IOW_2027`\nIowa Woo (TAL, 2026) — `!stats TAL_IOW_2026`\nIowa Rampage (AFL_2024, 2024) — `!stats AFL_2024_IOW_2024`\nIowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`",
       "all_keys": [
         "IFL_IOW_2027",
         "IFL_IOW_2026",
@@ -153602,7 +153623,8 @@
         "IFL_IOW_2018",
         "IFL_IOW_2017",
         "IFL_IOW_2016",
-        "IFL_IOW_2015"
+        "IFL_IOW_2015",
+        "AF2_IOW_2009"
       ]
     },
     "iowa rampage": {
@@ -162712,12 +162734,13 @@
       "choices": "Iowa Barnstormers (AFL_US, 1995) — `!stats AFL_US_IOW_1995`"
     },
     "iowa barnstormers": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFL_IOW_2027",
-        "AFL_US_IOW_2014"
+        "AFL_US_IOW_2014",
+        "AF2_IOW_2009"
       ],
-      "choices": "Iowa Barnstormers (IFL, 2027) — `!stats IFL_IOW_2027`\nIowa Barnstormers (AFL_US, 2014) — `!stats AFL_US_IOW_2014`",
+      "choices": "Iowa Barnstormers (IFL, 2027) — `!stats IFL_IOW_2027`\nIowa Barnstormers (AFL_US, 2014) — `!stats AFL_US_IOW_2014`\nIowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`",
       "all_keys": [
         "IFL_IOW_2027",
         "IFL_IOW_2026",
@@ -162737,6 +162760,7 @@
         "AFL_US_IOW_2012",
         "AFL_US_IOW_2011",
         "AFL_US_IOW_2010",
+        "AF2_IOW_2009",
         "AFL_US_IOW_2000",
         "AFL_US_IOW_1999",
         "AFL_US_IOW_1998",
@@ -162753,12 +162777,13 @@
       "choices": "Iowa Barnstormers (AFL_US, 1995) — `!stats AFL_US_IOW_1995`"
     },
     "iowa_barnstormers": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFL_IOW_2027",
-        "AFL_US_IOW_2014"
+        "AFL_US_IOW_2014",
+        "AF2_IOW_2009"
       ],
-      "choices": "Iowa Barnstormers (IFL, 2027) — `!stats IFL_IOW_2027`\nIowa Barnstormers (AFL_US, 2014) — `!stats AFL_US_IOW_2014`",
+      "choices": "Iowa Barnstormers (IFL, 2027) — `!stats IFL_IOW_2027`\nIowa Barnstormers (AFL_US, 2014) — `!stats AFL_US_IOW_2014`\nIowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`",
       "all_keys": [
         "IFL_IOW_2027",
         "IFL_IOW_2026",
@@ -162778,6 +162803,7 @@
         "AFL_US_IOW_2012",
         "AFL_US_IOW_2011",
         "AFL_US_IOW_2010",
+        "AF2_IOW_2009",
         "AFL_US_IOW_2000",
         "AFL_US_IOW_1999",
         "AFL_US_IOW_1998",
@@ -187511,11 +187537,12 @@
       "choices": "Bossier-Shreveport Battle Wings (AFL_US, 2010) — `!stats AFL_US_BSB_2010`"
     },
     "bossier-shreveport battle wings": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AFL_US_BSB_2010"
+        "AFL_US_BSB_2010",
+        "AF2_BSB_2009"
       ],
-      "choices": "Bossier-Shreveport Battle Wings (AFL_US, 2010) — `!stats AFL_US_BSB_2010`"
+      "choices": "Bossier-Shreveport Battle Wings (AFL_US, 2010) — `!stats AFL_US_BSB_2010`\nBossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
     },
     "bossier-shreveport battle wings 2010": {
       "count": 1,
@@ -187525,11 +187552,12 @@
       "choices": "Bossier-Shreveport Battle Wings (AFL_US, 2010) — `!stats AFL_US_BSB_2010`"
     },
     "bossier-shreveport_battle_wings": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AFL_US_BSB_2010"
+        "AFL_US_BSB_2010",
+        "AF2_BSB_2009"
       ],
-      "choices": "Bossier-Shreveport Battle Wings (AFL_US, 2010) — `!stats AFL_US_BSB_2010`"
+      "choices": "Bossier-Shreveport Battle Wings (AFL_US, 2010) — `!stats AFL_US_BSB_2010`\nBossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
     },
     "bossier-shreveport_battle_wings_2010": {
       "count": 1,
@@ -188233,11 +188261,12 @@
       "choices": "Milwaukee Iron (AFL_US, 2010) — `!stats AFL_US_MIR_2010`"
     },
     "milwaukee iron": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AFL_US_MIR_2010"
+        "AFL_US_MIR_2010",
+        "AF2_MIL_2009"
       ],
-      "choices": "Milwaukee Iron (AFL_US, 2010) — `!stats AFL_US_MIR_2010`"
+      "choices": "Milwaukee Iron (AFL_US, 2010) — `!stats AFL_US_MIR_2010`\nMilwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`"
     },
     "milwaukee iron 2010": {
       "count": 1,
@@ -188247,11 +188276,12 @@
       "choices": "Milwaukee Iron (AFL_US, 2010) — `!stats AFL_US_MIR_2010`"
     },
     "milwaukee_iron": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AFL_US_MIR_2010"
+        "AFL_US_MIR_2010",
+        "AF2_MIL_2009"
       ],
-      "choices": "Milwaukee Iron (AFL_US, 2010) — `!stats AFL_US_MIR_2010`"
+      "choices": "Milwaukee Iron (AFL_US, 2010) — `!stats AFL_US_MIR_2010`\nMilwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`"
     },
     "milwaukee_iron_2010": {
       "count": 1,
@@ -188366,11 +188396,12 @@
       "choices": "Oklahoma City Yard Dawgz (AFL_US, 2010) — `!stats AFL_US_OKC_2010`"
     },
     "oklahoma city yard dawgz": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AFL_US_OKC_2010"
+        "AFL_US_OKC_2010",
+        "AF2_OKC_2009"
       ],
-      "choices": "Oklahoma City Yard Dawgz (AFL_US, 2010) — `!stats AFL_US_OKC_2010`"
+      "choices": "Oklahoma City Yard Dawgz (AFL_US, 2010) — `!stats AFL_US_OKC_2010`\nOklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
     },
     "oklahoma city yard dawgz 2010": {
       "count": 1,
@@ -188380,11 +188411,12 @@
       "choices": "Oklahoma City Yard Dawgz (AFL_US, 2010) — `!stats AFL_US_OKC_2010`"
     },
     "oklahoma_city_yard_dawgz": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AFL_US_OKC_2010"
+        "AFL_US_OKC_2010",
+        "AF2_OKC_2009"
       ],
-      "choices": "Oklahoma City Yard Dawgz (AFL_US, 2010) — `!stats AFL_US_OKC_2010`"
+      "choices": "Oklahoma City Yard Dawgz (AFL_US, 2010) — `!stats AFL_US_OKC_2010`\nOklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
     },
     "oklahoma_city_yard_dawgz_2010": {
       "count": 1,
@@ -188590,12 +188622,13 @@
       "choices": "Spokane Shock (AFL_US, 2010) — `!stats AFL_US_SPO_2010`"
     },
     "spokane shock": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFL_SPO_2021",
-        "AFL_US_SPO_2015"
+        "AFL_US_SPO_2015",
+        "AF2_SPO_2009"
       ],
-      "choices": "Spokane Shock (IFL, 2021) — `!stats IFL_SPO_2021`\nSpokane Shock (AFL_US, 2015) — `!stats AFL_US_SPO_2015`",
+      "choices": "Spokane Shock (IFL, 2021) — `!stats IFL_SPO_2021`\nSpokane Shock (AFL_US, 2015) — `!stats AFL_US_SPO_2015`\nSpokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`",
       "all_keys": [
         "IFL_SPO_2021",
         "IFL_SPO_2020",
@@ -188604,7 +188637,8 @@
         "AFL_US_SPO_2013",
         "AFL_US_SPO_2012",
         "AFL_US_SPO_2011",
-        "AFL_US_SPO_2010"
+        "AFL_US_SPO_2010",
+        "AF2_SPO_2009"
       ]
     },
     "spokane shock 2010": {
@@ -188615,12 +188649,13 @@
       "choices": "Spokane Shock (AFL_US, 2010) — `!stats AFL_US_SPO_2010`"
     },
     "spokane_shock": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFL_SPO_2021",
-        "AFL_US_SPO_2015"
+        "AFL_US_SPO_2015",
+        "AF2_SPO_2009"
       ],
-      "choices": "Spokane Shock (IFL, 2021) — `!stats IFL_SPO_2021`\nSpokane Shock (AFL_US, 2015) — `!stats AFL_US_SPO_2015`",
+      "choices": "Spokane Shock (IFL, 2021) — `!stats IFL_SPO_2021`\nSpokane Shock (AFL_US, 2015) — `!stats AFL_US_SPO_2015`\nSpokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`",
       "all_keys": [
         "IFL_SPO_2021",
         "IFL_SPO_2020",
@@ -188629,7 +188664,8 @@
         "AFL_US_SPO_2013",
         "AFL_US_SPO_2012",
         "AFL_US_SPO_2011",
-        "AFL_US_SPO_2010"
+        "AFL_US_SPO_2010",
+        "AF2_SPO_2009"
       ]
     },
     "spokane_shock_2010": {
@@ -188836,14 +188872,16 @@
       "choices": "Tulsa Talons (AFL_US, 2010) — `!stats AFL_US_TUL_2010`"
     },
     "tulsa talons": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AFL_US_TUL_2011"
+        "AFL_US_TUL_2011",
+        "AF2_TUL_2009"
       ],
-      "choices": "Tulsa Talons (AFL_US, 2011) — `!stats AFL_US_TUL_2011`",
+      "choices": "Tulsa Talons (AFL_US, 2011) — `!stats AFL_US_TUL_2011`\nTulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`",
       "all_keys": [
         "AFL_US_TUL_2011",
-        "AFL_US_TUL_2010"
+        "AFL_US_TUL_2010",
+        "AF2_TUL_2009"
       ]
     },
     "tulsa talons 2010": {
@@ -188854,14 +188892,16 @@
       "choices": "Tulsa Talons (AFL_US, 2010) — `!stats AFL_US_TUL_2010`"
     },
     "tulsa_talons": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AFL_US_TUL_2011"
+        "AFL_US_TUL_2011",
+        "AF2_TUL_2009"
       ],
-      "choices": "Tulsa Talons (AFL_US, 2011) — `!stats AFL_US_TUL_2011`",
+      "choices": "Tulsa Talons (AFL_US, 2011) — `!stats AFL_US_TUL_2011`\nTulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`",
       "all_keys": [
         "AFL_US_TUL_2011",
-        "AFL_US_TUL_2010"
+        "AFL_US_TUL_2010",
+        "AF2_TUL_2009"
       ]
     },
     "tulsa_talons_2010": {
@@ -201836,18 +201876,20 @@
       "choices": "Football Mexicah (IAFL, 2019) — `!stats IAFL_MEX_2019`"
     },
     "rio grande valley dorados": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IAFL_RGV_2019"
+        "IAFL_RGV_2019",
+        "AF2_RGV_2009"
       ],
-      "choices": "Rio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`"
+      "choices": "Rio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`\nRio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
     },
     "rio_grande_valley_dorados": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IAFL_RGV_2019"
+        "IAFL_RGV_2019",
+        "AF2_RGV_2009"
       ],
-      "choices": "Rio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`"
+      "choices": "Rio Grande Valley Dorados (IAFL, 2019) — `!stats IAFL_RGV_2019`\nRio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
     },
     "iafl_rgv": {
       "count": 1,
@@ -321848,11 +321890,12 @@
       "choices": "Savannah Coastal Outlaws (AAL, 2018) — `!stats AAL_SCO_2018`"
     },
     "green bay blizzard": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_GBB_2027"
+        "IFL_GBB_2027",
+        "AF2_GBB_2009"
       ],
-      "choices": "Green Bay Blizzard (IFL, 2027) — `!stats IFL_GBB_2027`",
+      "choices": "Green Bay Blizzard (IFL, 2027) — `!stats IFL_GBB_2027`\nGreen Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`",
       "all_keys": [
         "IFL_GBB_2027",
         "IFL_GBB_2026",
@@ -321871,15 +321914,17 @@
         "IFL_GBB_2013",
         "IFL_GBB_2012",
         "IFL_GBB_2011",
-        "IFL_GBB_2010"
+        "IFL_GBB_2010",
+        "AF2_GBB_2009"
       ]
     },
     "green_bay_blizzard": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_GBB_2027"
+        "IFL_GBB_2027",
+        "AF2_GBB_2009"
       ],
-      "choices": "Green Bay Blizzard (IFL, 2027) — `!stats IFL_GBB_2027`",
+      "choices": "Green Bay Blizzard (IFL, 2027) — `!stats IFL_GBB_2027`\nGreen Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`",
       "all_keys": [
         "IFL_GBB_2027",
         "IFL_GBB_2026",
@@ -321898,7 +321943,8 @@
         "IFL_GBB_2013",
         "IFL_GBB_2012",
         "IFL_GBB_2011",
-        "IFL_GBB_2010"
+        "IFL_GBB_2010",
+        "AF2_GBB_2009"
       ]
     },
     "green bay blizzard 2027": {
@@ -321964,11 +322010,12 @@
       "choices": "Green Bay Blizzard (IFL, 2027) — `!stats IFL_GBB_2027`"
     },
     "gbb": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_GBB_2027"
+        "IFL_GBB_2027",
+        "AF2_GBB_2009"
       ],
-      "choices": "Green Bay Blizzard (IFL, 2027) — `!stats IFL_GBB_2027`",
+      "choices": "Green Bay Blizzard (IFL, 2027) — `!stats IFL_GBB_2027`\nGreen Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`",
       "all_keys": [
         "IFL_GBB_2027",
         "IFL_GBB_2026",
@@ -321987,7 +322034,8 @@
         "IFL_GBB_2013",
         "IFL_GBB_2012",
         "IFL_GBB_2011",
-        "IFL_GBB_2010"
+        "IFL_GBB_2010",
+        "AF2_GBB_2009"
       ]
     },
     "gbb_2027": {
@@ -322987,17 +323035,19 @@
       "choices": "Tulsa Oilers (IFL, 2027) — `!stats IFL_TUL_2027`"
     },
     "tul": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_TUL_2027"
+        "IFL_TUL_2027",
+        "AF2_TUL_2009"
       ],
-      "choices": "Tulsa Oilers (IFL, 2027) — `!stats IFL_TUL_2027`",
+      "choices": "Tulsa Oilers (IFL, 2027) — `!stats IFL_TUL_2027`\nTulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`",
       "all_keys": [
         "IFL_TUL_2027",
         "IFL_TUL_2026",
         "IFL_TUL_2025",
         "IFL_TUL_2024",
-        "IFL_TUL_2023"
+        "IFL_TUL_2023",
+        "AF2_TUL_2009"
       ]
     },
     "tul_2027": {
@@ -323685,11 +323735,12 @@
       ]
     },
     "quad city steamwheelers": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_QCS_2027"
+        "IFL_QCS_2027",
+        "AF2_QCS_2009"
       ],
-      "choices": "Quad City Steamwheelers (IFL, 2027) — `!stats IFL_QCS_2027`",
+      "choices": "Quad City Steamwheelers (IFL, 2027) — `!stats IFL_QCS_2027`\nQuad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`",
       "all_keys": [
         "IFL_QCS_2027",
         "IFL_QCS_2026",
@@ -323698,15 +323749,17 @@
         "IFL_QCS_2023",
         "IFL_QCS_2022",
         "IFL_QCS_2020",
-        "IFL_QCS_2019"
+        "IFL_QCS_2019",
+        "AF2_QCS_2009"
       ]
     },
     "quad_city_steamwheelers": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_QCS_2027"
+        "IFL_QCS_2027",
+        "AF2_QCS_2009"
       ],
-      "choices": "Quad City Steamwheelers (IFL, 2027) — `!stats IFL_QCS_2027`",
+      "choices": "Quad City Steamwheelers (IFL, 2027) — `!stats IFL_QCS_2027`\nQuad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`",
       "all_keys": [
         "IFL_QCS_2027",
         "IFL_QCS_2026",
@@ -323715,7 +323768,8 @@
         "IFL_QCS_2023",
         "IFL_QCS_2022",
         "IFL_QCS_2020",
-        "IFL_QCS_2019"
+        "IFL_QCS_2019",
+        "AF2_QCS_2009"
       ]
     },
     "quad city steamwheelers 2027": {
@@ -323771,11 +323825,12 @@
       "choices": "Quad City Steamwheelers (IFL, 2027) — `!stats IFL_QCS_2027`"
     },
     "qcs": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_QCS_2027"
+        "IFL_QCS_2027",
+        "AF2_QCS_2009"
       ],
-      "choices": "Quad City Steamwheelers (IFL, 2027) — `!stats IFL_QCS_2027`",
+      "choices": "Quad City Steamwheelers (IFL, 2027) — `!stats IFL_QCS_2027`\nQuad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`",
       "all_keys": [
         "IFL_QCS_2027",
         "IFL_QCS_2026",
@@ -323784,7 +323839,8 @@
         "IFL_QCS_2023",
         "IFL_QCS_2022",
         "IFL_QCS_2020",
-        "IFL_QCS_2019"
+        "IFL_QCS_2019",
+        "AF2_QCS_2009"
       ]
     },
     "qcs_2027": {
@@ -331535,14 +331591,16 @@
       "choices": "Spokane Shock (IFL, 2021) — `!stats IFL_SPO_2021`"
     },
     "spo": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_SPO_2021"
+        "IFL_SPO_2021",
+        "AF2_SPO_2009"
       ],
-      "choices": "Spokane Shock (IFL, 2021) — `!stats IFL_SPO_2021`",
+      "choices": "Spokane Shock (IFL, 2021) — `!stats IFL_SPO_2021`\nSpokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`",
       "all_keys": [
         "IFL_SPO_2021",
-        "IFL_SPO_2020"
+        "IFL_SPO_2020",
+        "AF2_SPO_2009"
       ]
     },
     "spo_2021": {
@@ -336766,11 +336824,12 @@
       "choices": "Iowa Barnstormers (IFL, 2016) — `!stats IFL_IOW_2016`"
     },
     "tri-cities_fever": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_TCF_2016"
+        "IFL_TCF_2016",
+        "AF2_TCF_2009"
       ],
-      "choices": "Tri-Cities Fever (IFL, 2016) — `!stats IFL_TCF_2016`",
+      "choices": "Tri-Cities Fever (IFL, 2016) — `!stats IFL_TCF_2016`\nTri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`",
       "all_keys": [
         "IFL_TCF_2016",
         "IFL_TCF_2015",
@@ -336778,15 +336837,17 @@
         "IFL_TCF_2013",
         "IFL_TCF_2012",
         "IFL_TCF_2011",
-        "IFL_TCF_2010"
+        "IFL_TCF_2010",
+        "AF2_TCF_2009"
       ]
     },
     "tri-cities fever": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_TCF_2016"
+        "IFL_TCF_2016",
+        "AF2_TCF_2009"
       ],
-      "choices": "Tri-Cities Fever (IFL, 2016) — `!stats IFL_TCF_2016`",
+      "choices": "Tri-Cities Fever (IFL, 2016) — `!stats IFL_TCF_2016`\nTri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`",
       "all_keys": [
         "IFL_TCF_2016",
         "IFL_TCF_2015",
@@ -336794,7 +336855,8 @@
         "IFL_TCF_2013",
         "IFL_TCF_2012",
         "IFL_TCF_2011",
-        "IFL_TCF_2010"
+        "IFL_TCF_2010",
+        "AF2_TCF_2009"
       ]
     },
     "tri-cities fever 2016": {
@@ -336849,11 +336911,12 @@
       "choices": "Tri-Cities Fever (IFL, 2016) — `!stats IFL_TCF_2016`"
     },
     "tcf": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFL_TCF_2016"
+        "IFL_TCF_2016",
+        "AF2_TCF_2009"
       ],
-      "choices": "Tri-Cities Fever (IFL, 2016) — `!stats IFL_TCF_2016`",
+      "choices": "Tri-Cities Fever (IFL, 2016) — `!stats IFL_TCF_2016`\nTri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`",
       "all_keys": [
         "IFL_TCF_2016",
         "IFL_TCF_2015",
@@ -336861,7 +336924,8 @@
         "IFL_TCF_2013",
         "IFL_TCF_2012",
         "IFL_TCF_2011",
-        "IFL_TCF_2010"
+        "IFL_TCF_2010",
+        "AF2_TCF_2009"
       ]
     },
     "tcf_2016": {
@@ -351610,18 +351674,20 @@
       "choices": "Corpus Christi Tritons (NAL, 2025) — `!stats NAL_CCT_2025`"
     },
     "amarillo dusters": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NAL_ADU_2025"
+        "NAL_ADU_2025",
+        "AF2_AMA_2009"
       ],
-      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`\nAmarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
     },
     "amarillo_dusters": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NAL_ADU_2025"
+        "NAL_ADU_2025",
+        "AF2_AMA_2009"
       ],
-      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`"
+      "choices": "Amarillo Dusters (NAL, 2025) — `!stats NAL_ADU_2025`\nAmarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
     },
     "adu": {
       "count": 1,
@@ -386651,11 +386717,12 @@
       "choices": "AIFL Ghostchasers (AIFL, 2006) — `!stats AIFL_AGC_2006`"
     },
     "cvc": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AF2_CVC_2009",
         "AIFL_CVC_2006"
       ],
-      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`\nCumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
     },
     "aifl_cvc": {
       "count": 1,
@@ -391083,6 +391150,3233 @@
         "AF1_OCS_2026"
       ],
       "choices": "Oceanside Stealth (AF1, 2026) — `!stats AF1_OCS_2026`"
+    },
+    "af2_wbs": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "af2_wbs_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "wbs 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "wbs_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "af2 wbs": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "af2 wbs 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "wilkes-barre/scranton pioneers": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "wilkes-barre/scranton_pioneers": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "wilkes-barre/scranton pioneers 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "wilkes-barre/scranton_pioneers_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "af2 wilkes-barre/scranton pioneers": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "af2_wilkes-barre/scranton_pioneers": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "af2 wilkes-barre/scranton pioneers 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "af2_wilkes-barre/scranton_pioneers_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "wilkes-barre/scranton pioneers af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "wilkes-barre/scranton_pioneers_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "wilkes barre scranton pioneers": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "wilkes_barre_scranton_pioneers": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "wilkes barre scranton pioneers 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "wilkes_barre_scranton_pioneers_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "wilkes-barre scranton pioneers": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "wilkes-barre_scranton_pioneers": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "wilkes-barre scranton pioneers 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "wilkes-barre_scranton_pioneers_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2009"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2009) — `!stats AF2_WBS_2009`"
+    },
+    "af2_alb": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2009"
+      ],
+      "choices": "Albany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`"
+    },
+    "af2_alb_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2009"
+      ],
+      "choices": "Albany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`"
+    },
+    "alb 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2009"
+      ],
+      "choices": "Albany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`"
+    },
+    "alb_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2009"
+      ],
+      "choices": "Albany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`"
+    },
+    "af2 alb": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2009"
+      ],
+      "choices": "Albany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`"
+    },
+    "af2 alb 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2009"
+      ],
+      "choices": "Albany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`"
+    },
+    "albany firebirds 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2009"
+      ],
+      "choices": "Albany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`"
+    },
+    "albany_firebirds_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2009"
+      ],
+      "choices": "Albany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`"
+    },
+    "af2 albany firebirds": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2009"
+      ],
+      "choices": "Albany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`"
+    },
+    "af2_albany_firebirds": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2009"
+      ],
+      "choices": "Albany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`"
+    },
+    "af2 albany firebirds 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2009"
+      ],
+      "choices": "Albany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`"
+    },
+    "af2_albany_firebirds_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2009"
+      ],
+      "choices": "Albany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`"
+    },
+    "albany firebirds af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2009"
+      ],
+      "choices": "Albany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`"
+    },
+    "albany_firebirds_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2009"
+      ],
+      "choices": "Albany Firebirds (AF2, 2009) — `!stats AF2_ALB_2009`"
+    },
+    "af2_man": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2009"
+      ],
+      "choices": "Manchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
+    },
+    "af2_man_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2009"
+      ],
+      "choices": "Manchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
+    },
+    "man 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2009"
+      ],
+      "choices": "Manchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
+    },
+    "man_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2009"
+      ],
+      "choices": "Manchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
+    },
+    "af2 man": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2009"
+      ],
+      "choices": "Manchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
+    },
+    "af2 man 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2009"
+      ],
+      "choices": "Manchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
+    },
+    "manchester wolves": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2009"
+      ],
+      "choices": "Manchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
+    },
+    "manchester_wolves": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2009"
+      ],
+      "choices": "Manchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
+    },
+    "manchester wolves 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2009"
+      ],
+      "choices": "Manchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
+    },
+    "manchester_wolves_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2009"
+      ],
+      "choices": "Manchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
+    },
+    "af2 manchester wolves": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2009"
+      ],
+      "choices": "Manchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
+    },
+    "af2_manchester_wolves": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2009"
+      ],
+      "choices": "Manchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
+    },
+    "af2 manchester wolves 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2009"
+      ],
+      "choices": "Manchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
+    },
+    "af2_manchester_wolves_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2009"
+      ],
+      "choices": "Manchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
+    },
+    "manchester wolves af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2009"
+      ],
+      "choices": "Manchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
+    },
+    "manchester_wolves_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2009"
+      ],
+      "choices": "Manchester Wolves (AF2, 2009) — `!stats AF2_MAN_2009`"
+    },
+    "mvt": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "mv": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "af2_mvt": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "af2_mvt_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "mvt 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "mvt_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "mv 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "mv_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "af2 mvt": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "af2 mvt 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "af2 mv 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "af2_mv_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "mahoning valley thunder": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "mahoning_valley_thunder": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "mahoning valley thunder 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "mahoning_valley_thunder_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "af2 mahoning valley thunder": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "af2_mahoning_valley_thunder": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "af2 mahoning valley thunder 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "af2_mahoning_valley_thunder_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "mahoning valley thunder af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "mahoning_valley_thunder_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MVT_2009"
+      ],
+      "choices": "Mahoning Valley Thunder (AF2, 2009) — `!stats AF2_MVT_2009`"
+    },
+    "af2_iow": {
+      "count": 1,
+      "keys": [
+        "AF2_IOW_2009"
+      ],
+      "choices": "Iowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`"
+    },
+    "af2_iow_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_IOW_2009"
+      ],
+      "choices": "Iowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`"
+    },
+    "iow 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_IOW_2009"
+      ],
+      "choices": "Iowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`"
+    },
+    "iow_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_IOW_2009"
+      ],
+      "choices": "Iowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`"
+    },
+    "af2 iow": {
+      "count": 1,
+      "keys": [
+        "AF2_IOW_2009"
+      ],
+      "choices": "Iowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`"
+    },
+    "af2 iow 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_IOW_2009"
+      ],
+      "choices": "Iowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`"
+    },
+    "iowa barnstormers 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_IOW_2009"
+      ],
+      "choices": "Iowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`"
+    },
+    "iowa_barnstormers_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_IOW_2009"
+      ],
+      "choices": "Iowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`"
+    },
+    "af2 iowa barnstormers": {
+      "count": 1,
+      "keys": [
+        "AF2_IOW_2009"
+      ],
+      "choices": "Iowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`"
+    },
+    "af2_iowa_barnstormers": {
+      "count": 1,
+      "keys": [
+        "AF2_IOW_2009"
+      ],
+      "choices": "Iowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`"
+    },
+    "af2 iowa barnstormers 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_IOW_2009"
+      ],
+      "choices": "Iowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`"
+    },
+    "af2_iowa_barnstormers_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_IOW_2009"
+      ],
+      "choices": "Iowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`"
+    },
+    "iowa barnstormers af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_IOW_2009"
+      ],
+      "choices": "Iowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`"
+    },
+    "iowa_barnstormers_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_IOW_2009"
+      ],
+      "choices": "Iowa Barnstormers (AF2, 2009) — `!stats AF2_IOW_2009`"
+    },
+    "af2_gbb": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "af2_gbb_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "gbb 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "gbb_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "gb 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "gb_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "af2 gbb": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "af2 gbb 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "af2 gb 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "af2_gb_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "green bay blizzard 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "green_bay_blizzard_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "af2 green bay blizzard": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "af2_green_bay_blizzard": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "af2 green bay blizzard 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "af2_green_bay_blizzard_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "green bay blizzard af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "green_bay_blizzard_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2009"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2009) — `!stats AF2_GBB_2009`"
+    },
+    "af2_mil": {
+      "count": 1,
+      "keys": [
+        "AF2_MIL_2009"
+      ],
+      "choices": "Milwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`"
+    },
+    "af2_mil_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MIL_2009"
+      ],
+      "choices": "Milwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`"
+    },
+    "mil 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MIL_2009"
+      ],
+      "choices": "Milwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`"
+    },
+    "mil_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MIL_2009"
+      ],
+      "choices": "Milwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`"
+    },
+    "af2 mil": {
+      "count": 1,
+      "keys": [
+        "AF2_MIL_2009"
+      ],
+      "choices": "Milwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`"
+    },
+    "af2 mil 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MIL_2009"
+      ],
+      "choices": "Milwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`"
+    },
+    "milwaukee iron 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MIL_2009"
+      ],
+      "choices": "Milwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`"
+    },
+    "milwaukee_iron_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MIL_2009"
+      ],
+      "choices": "Milwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`"
+    },
+    "af2 milwaukee iron": {
+      "count": 1,
+      "keys": [
+        "AF2_MIL_2009"
+      ],
+      "choices": "Milwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`"
+    },
+    "af2_milwaukee_iron": {
+      "count": 1,
+      "keys": [
+        "AF2_MIL_2009"
+      ],
+      "choices": "Milwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`"
+    },
+    "af2 milwaukee iron 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MIL_2009"
+      ],
+      "choices": "Milwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`"
+    },
+    "af2_milwaukee_iron_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MIL_2009"
+      ],
+      "choices": "Milwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`"
+    },
+    "milwaukee iron af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MIL_2009"
+      ],
+      "choices": "Milwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`"
+    },
+    "milwaukee_iron_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_MIL_2009"
+      ],
+      "choices": "Milwaukee Iron (AF2, 2009) — `!stats AF2_MIL_2009`"
+    },
+    "qc": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "af2_qcs": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "af2_qcs_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "qcs 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "qcs_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "qc 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "qc_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "af2 qcs": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "af2 qcs 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "af2 qc 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "af2_qc_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "quad city steamwheelers 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "quad_city_steamwheelers_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "af2 quad city steamwheelers": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "af2_quad_city_steamwheelers": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "af2 quad city steamwheelers 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "af2_quad_city_steamwheelers_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "quad city steamwheelers af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "quad_city_steamwheelers_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2009"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2009) — `!stats AF2_QCS_2009`"
+    },
+    "peo": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "af2_peo": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "af2_peo_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "peo 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "peo_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "af2 peo": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "af2 peo 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "peoria pirates": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "peoria_pirates": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "peoria pirates 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "peoria_pirates_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "af2 peoria pirates": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "af2_peoria_pirates": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "af2 peoria pirates 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "af2_peoria_pirates_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "peoria pirates af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "peoria_pirates_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_PEO_2009"
+      ],
+      "choices": "Peoria Pirates (AF2, 2009) — `!stats AF2_PEO_2009`"
+    },
+    "tvv": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "af2_tvv": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "af2_tvv_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "tvv 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "tvv_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "ten 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "ten_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "af2 tvv": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "af2 tvv 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "af2 ten 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "af2_ten_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "tennessee valley vipers": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "tennessee_valley_vipers": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "tennessee valley vipers 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "tennessee_valley_vipers_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "af2 tennessee valley vipers": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "af2_tennessee_valley_vipers": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "af2 tennessee valley vipers 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "af2_tennessee_valley_vipers_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "tennessee valley vipers af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "tennessee_valley_vipers_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2009"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2009) — `!stats AF2_TVV_2009`"
+    },
+    "sgw": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "sg": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "af2_sgw": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "af2_sgw_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "sgw 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "sgw_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "sg 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "sg_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "af2 sgw": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "af2 sgw 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "af2 sg 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "af2_sg_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "south georgia wildcats": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "south_georgia_wildcats": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "south georgia wildcats 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "south_georgia_wildcats_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "af2 south georgia wildcats": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "af2_south_georgia_wildcats": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "af2 south georgia wildcats 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "af2_south_georgia_wildcats_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "south georgia wildcats af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "south_georgia_wildcats_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2009"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2009) — `!stats AF2_SGW_2009`"
+    },
+    "af2_ken": {
+      "count": 1,
+      "keys": [
+        "AF2_KEN_2009"
+      ],
+      "choices": "Kentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`"
+    },
+    "af2_ken_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_KEN_2009"
+      ],
+      "choices": "Kentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`"
+    },
+    "ken 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_KEN_2009"
+      ],
+      "choices": "Kentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`"
+    },
+    "ken_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_KEN_2009"
+      ],
+      "choices": "Kentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`"
+    },
+    "af2 ken": {
+      "count": 1,
+      "keys": [
+        "AF2_KEN_2009"
+      ],
+      "choices": "Kentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`"
+    },
+    "af2 ken 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_KEN_2009"
+      ],
+      "choices": "Kentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`"
+    },
+    "kentucky horsemen": {
+      "count": 1,
+      "keys": [
+        "AF2_KEN_2009"
+      ],
+      "choices": "Kentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`"
+    },
+    "kentucky_horsemen": {
+      "count": 1,
+      "keys": [
+        "AF2_KEN_2009"
+      ],
+      "choices": "Kentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`"
+    },
+    "kentucky horsemen 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_KEN_2009"
+      ],
+      "choices": "Kentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`"
+    },
+    "kentucky_horsemen_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_KEN_2009"
+      ],
+      "choices": "Kentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`"
+    },
+    "af2 kentucky horsemen": {
+      "count": 1,
+      "keys": [
+        "AF2_KEN_2009"
+      ],
+      "choices": "Kentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`"
+    },
+    "af2_kentucky_horsemen": {
+      "count": 1,
+      "keys": [
+        "AF2_KEN_2009"
+      ],
+      "choices": "Kentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`"
+    },
+    "af2 kentucky horsemen 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_KEN_2009"
+      ],
+      "choices": "Kentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`"
+    },
+    "af2_kentucky_horsemen_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_KEN_2009"
+      ],
+      "choices": "Kentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`"
+    },
+    "kentucky horsemen af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_KEN_2009"
+      ],
+      "choices": "Kentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`"
+    },
+    "kentucky_horsemen_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_KEN_2009"
+      ],
+      "choices": "Kentucky Horsemen (AF2, 2009) — `!stats AF2_KEN_2009`"
+    },
+    "ffc": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "ffi": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "af2_ffc": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "af2_ffc_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "ffc 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "ffc_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "ffi 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "ffi_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "af2 ffc": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "af2 ffc 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "af2 ffi 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "af2_ffi_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "florida firecats": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "florida_firecats": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "florida firecats 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "florida_firecats_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "af2 florida firecats": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "af2_florida_firecats": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "af2 florida firecats 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "af2_florida_firecats_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "florida firecats af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "florida_firecats_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2009"
+      ],
+      "choices": "Florida Firecats (AF2, 2009) — `!stats AF2_FFC_2009`"
+    },
+    "af2_tul": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2009"
+      ],
+      "choices": "Tulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`"
+    },
+    "af2_tul_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2009"
+      ],
+      "choices": "Tulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`"
+    },
+    "tul 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2009"
+      ],
+      "choices": "Tulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`"
+    },
+    "tul_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2009"
+      ],
+      "choices": "Tulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`"
+    },
+    "af2 tul": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2009"
+      ],
+      "choices": "Tulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`"
+    },
+    "af2 tul 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2009"
+      ],
+      "choices": "Tulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`"
+    },
+    "tulsa talons 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2009"
+      ],
+      "choices": "Tulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`"
+    },
+    "tulsa_talons_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2009"
+      ],
+      "choices": "Tulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`"
+    },
+    "af2 tulsa talons": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2009"
+      ],
+      "choices": "Tulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`"
+    },
+    "af2_tulsa_talons": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2009"
+      ],
+      "choices": "Tulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`"
+    },
+    "af2 tulsa talons 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2009"
+      ],
+      "choices": "Tulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`"
+    },
+    "af2_tulsa_talons_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2009"
+      ],
+      "choices": "Tulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`"
+    },
+    "tulsa talons af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2009"
+      ],
+      "choices": "Tulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`"
+    },
+    "tulsa_talons_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2009"
+      ],
+      "choices": "Tulsa Talons (AF2, 2009) — `!stats AF2_TUL_2009`"
+    },
+    "okc": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "ocy": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "af2_okc": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "af2_okc_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "okc 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "okc_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "ocy 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "ocy_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "af2 okc": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "af2 okc 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "af2 ocy 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "af2_ocy_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "oklahoma city yard dawgz 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "oklahoma_city_yard_dawgz_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "af2 oklahoma city yard dawgz": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "af2_oklahoma_city_yard_dawgz": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "af2 oklahoma city yard dawgz 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "af2_oklahoma_city_yard_dawgz_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "oklahoma city yard dawgz af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "oklahoma_city_yard_dawgz_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "oklahoma city yarddawgz": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "oklahoma_city_yarddawgz": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "oklahoma city yarddawgz 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "oklahoma_city_yarddawgz_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2009"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2009) — `!stats AF2_OKC_2009`"
+    },
+    "ama": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2009"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
+    },
+    "af2_ama": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2009"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
+    },
+    "af2_ama_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2009"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
+    },
+    "ama 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2009"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
+    },
+    "ama_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2009"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
+    },
+    "af2 ama": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2009"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
+    },
+    "af2 ama 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2009"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
+    },
+    "amarillo dusters 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2009"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
+    },
+    "amarillo_dusters_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2009"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
+    },
+    "af2 amarillo dusters": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2009"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
+    },
+    "af2_amarillo_dusters": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2009"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
+    },
+    "af2 amarillo dusters 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2009"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
+    },
+    "af2_amarillo_dusters_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2009"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
+    },
+    "amarillo dusters af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2009"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
+    },
+    "amarillo_dusters_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2009"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2009) — `!stats AF2_AMA_2009`"
+    },
+    "af2_ark": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2009"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
+    },
+    "af2_ark_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2009"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
+    },
+    "ark 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2009"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
+    },
+    "ark_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2009"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
+    },
+    "af2 ark": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2009"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
+    },
+    "af2 ark 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2009"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
+    },
+    "arkansas twisters": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2009"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
+    },
+    "arkansas_twisters": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2009"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
+    },
+    "arkansas twisters 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2009"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
+    },
+    "arkansas_twisters_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2009"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
+    },
+    "af2 arkansas twisters": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2009"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
+    },
+    "af2_arkansas_twisters": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2009"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
+    },
+    "af2 arkansas twisters 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2009"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
+    },
+    "af2_arkansas_twisters_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2009"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
+    },
+    "arkansas twisters af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2009"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
+    },
+    "arkansas_twisters_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2009"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2009) — `!stats AF2_ARK_2009`"
+    },
+    "bsb": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "bos": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "af2_bsb": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "af2_bsb_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "bsb 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "bsb_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "bos 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "bos_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "af2 bsb": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "af2 bsb 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "af2 bos 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "af2_bos_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "bossier-shreveport battle wings 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "bossier-shreveport_battle_wings_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "af2 bossier-shreveport battle wings": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "af2_bossier-shreveport_battle_wings": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "af2 bossier-shreveport battle wings 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "af2_bossier-shreveport_battle_wings_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "bossier-shreveport battle wings af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "bossier-shreveport_battle_wings_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2009"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2009) — `!stats AF2_BSB_2009`"
+    },
+    "af2_rgv": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2009"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
+    },
+    "af2_rgv_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2009"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
+    },
+    "rgv 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2009"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
+    },
+    "rgv_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2009"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
+    },
+    "af2 rgv": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2009"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
+    },
+    "af2 rgv 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2009"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
+    },
+    "rio grande valley dorados 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2009"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
+    },
+    "rio_grande_valley_dorados_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2009"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
+    },
+    "af2 rio grande valley dorados": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2009"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
+    },
+    "af2_rio_grande_valley_dorados": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2009"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
+    },
+    "af2 rio grande valley dorados 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2009"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
+    },
+    "af2_rio_grande_valley_dorados_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2009"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
+    },
+    "rio grande valley dorados af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2009"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
+    },
+    "rio_grande_valley_dorados_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2009"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2009) — `!stats AF2_RGV_2009`"
+    },
+    "ccs": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "af2_ccs": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "af2_ccs_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "ccs 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "ccs_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "cc 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "cc_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "af2 ccs": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "af2 ccs 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "af2 cc 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "af2_cc_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "corpus christi sharks": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "corpus_christi_sharks": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "corpus christi sharks 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "corpus_christi_sharks_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "af2 corpus christi sharks": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "af2_corpus_christi_sharks": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "af2 corpus christi sharks 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "af2_corpus_christi_sharks_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "corpus christi sharks af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "corpus_christi_sharks_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CCS_2009"
+      ],
+      "choices": "Corpus Christi Sharks (AF2, 2009) — `!stats AF2_CCS_2009`"
+    },
+    "af2_spo": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2009"
+      ],
+      "choices": "Spokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`"
+    },
+    "af2_spo_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2009"
+      ],
+      "choices": "Spokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`"
+    },
+    "spo 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2009"
+      ],
+      "choices": "Spokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`"
+    },
+    "spo_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2009"
+      ],
+      "choices": "Spokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`"
+    },
+    "af2 spo": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2009"
+      ],
+      "choices": "Spokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`"
+    },
+    "af2 spo 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2009"
+      ],
+      "choices": "Spokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`"
+    },
+    "spokane shock 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2009"
+      ],
+      "choices": "Spokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`"
+    },
+    "spokane_shock_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2009"
+      ],
+      "choices": "Spokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`"
+    },
+    "af2 spokane shock": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2009"
+      ],
+      "choices": "Spokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`"
+    },
+    "af2_spokane_shock": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2009"
+      ],
+      "choices": "Spokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`"
+    },
+    "af2 spokane shock 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2009"
+      ],
+      "choices": "Spokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`"
+    },
+    "af2_spokane_shock_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2009"
+      ],
+      "choices": "Spokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`"
+    },
+    "spokane shock af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2009"
+      ],
+      "choices": "Spokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`"
+    },
+    "spokane_shock_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2009"
+      ],
+      "choices": "Spokane Shock (AF2, 2009) — `!stats AF2_SPO_2009`"
+    },
+    "boi": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "af2_boi": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "af2_boi_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "boi 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "boi_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "af2 boi": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "af2 boi 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "boise burn": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "boise_burn": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "boise burn 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "boise_burn_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "af2 boise burn": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "af2_boise_burn": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "af2 boise burn 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "af2_boise_burn_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "boise burn af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "boise_burn_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_BOI_2009"
+      ],
+      "choices": "Boise Burn (AF2, 2009) — `!stats AF2_BOI_2009`"
+    },
+    "af2_sto": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2009"
+      ],
+      "choices": "Stockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
+    },
+    "af2_sto_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2009"
+      ],
+      "choices": "Stockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
+    },
+    "sto 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2009"
+      ],
+      "choices": "Stockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
+    },
+    "sto_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2009"
+      ],
+      "choices": "Stockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
+    },
+    "af2 sto": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2009"
+      ],
+      "choices": "Stockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
+    },
+    "af2 sto 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2009"
+      ],
+      "choices": "Stockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
+    },
+    "stockton lightning": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2009"
+      ],
+      "choices": "Stockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
+    },
+    "stockton_lightning": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2009"
+      ],
+      "choices": "Stockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
+    },
+    "stockton lightning 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2009"
+      ],
+      "choices": "Stockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
+    },
+    "stockton_lightning_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2009"
+      ],
+      "choices": "Stockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
+    },
+    "af2 stockton lightning": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2009"
+      ],
+      "choices": "Stockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
+    },
+    "af2_stockton_lightning": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2009"
+      ],
+      "choices": "Stockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
+    },
+    "af2 stockton lightning 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2009"
+      ],
+      "choices": "Stockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
+    },
+    "af2_stockton_lightning_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2009"
+      ],
+      "choices": "Stockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
+    },
+    "stockton lightning af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2009"
+      ],
+      "choices": "Stockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
+    },
+    "stockton_lightning_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2009"
+      ],
+      "choices": "Stockton Lightning (AF2, 2009) — `!stats AF2_STO_2009`"
+    },
+    "tri": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "af2_tcf": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "af2_tcf_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "tcf 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "tcf_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "tri 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "tri_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "af2 tcf": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "af2 tcf 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "af2 tri 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "af2_tri_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "tri-cities fever 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "tri-cities_fever_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "af2 tri-cities fever": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "af2_tri-cities_fever": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "af2 tri-cities fever 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "af2_tri-cities_fever_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "tri-cities fever af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "tri-cities_fever_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_TCF_2009"
+      ],
+      "choices": "Tri-Cities Fever (AF2, 2009) — `!stats AF2_TCF_2009`"
+    },
+    "af2_cvc": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2009"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`"
+    },
+    "af2_cvc_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2009"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`"
+    },
+    "cvc 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2009"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`"
+    },
+    "cvc_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2009"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`"
+    },
+    "af2 cvc": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2009"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`"
+    },
+    "af2 cvc 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2009"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`"
+    },
+    "central valley coyotes": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2009"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`"
+    },
+    "central_valley_coyotes": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2009"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`"
+    },
+    "central valley coyotes 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2009"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`"
+    },
+    "central_valley_coyotes_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2009"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`"
+    },
+    "af2 central valley coyotes": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2009"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`"
+    },
+    "af2_central_valley_coyotes": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2009"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`"
+    },
+    "af2 central valley coyotes 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2009"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`"
+    },
+    "af2_central_valley_coyotes_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2009"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`"
+    },
+    "central valley coyotes af2 2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2009"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`"
+    },
+    "central_valley_coyotes_af2_2009": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2009"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2009) — `!stats AF2_CVC_2009`"
+    },
+    "af2_tol": {
+      "count": 1,
+      "keys": [
+        "AF2_TOL_2010"
+      ],
+      "choices": "Toledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`"
+    },
+    "af2_tol_2010": {
+      "count": 1,
+      "keys": [
+        "AF2_TOL_2010"
+      ],
+      "choices": "Toledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`"
+    },
+    "tol 2010": {
+      "count": 1,
+      "keys": [
+        "AF2_TOL_2010"
+      ],
+      "choices": "Toledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`"
+    },
+    "tol_2010": {
+      "count": 1,
+      "keys": [
+        "AF2_TOL_2010"
+      ],
+      "choices": "Toledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`"
+    },
+    "af2 tol": {
+      "count": 1,
+      "keys": [
+        "AF2_TOL_2010"
+      ],
+      "choices": "Toledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`"
+    },
+    "af2 tol 2010": {
+      "count": 1,
+      "keys": [
+        "AF2_TOL_2010"
+      ],
+      "choices": "Toledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`"
+    },
+    "toledo bullfrogs": {
+      "count": 1,
+      "keys": [
+        "AF2_TOL_2010"
+      ],
+      "choices": "Toledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`"
+    },
+    "toledo_bullfrogs": {
+      "count": 1,
+      "keys": [
+        "AF2_TOL_2010"
+      ],
+      "choices": "Toledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`"
+    },
+    "toledo bullfrogs 2010": {
+      "count": 1,
+      "keys": [
+        "AF2_TOL_2010"
+      ],
+      "choices": "Toledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`"
+    },
+    "toledo_bullfrogs_2010": {
+      "count": 1,
+      "keys": [
+        "AF2_TOL_2010"
+      ],
+      "choices": "Toledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`"
+    },
+    "af2 toledo bullfrogs": {
+      "count": 1,
+      "keys": [
+        "AF2_TOL_2010"
+      ],
+      "choices": "Toledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`"
+    },
+    "af2_toledo_bullfrogs": {
+      "count": 1,
+      "keys": [
+        "AF2_TOL_2010"
+      ],
+      "choices": "Toledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`"
+    },
+    "af2 toledo bullfrogs 2010": {
+      "count": 1,
+      "keys": [
+        "AF2_TOL_2010"
+      ],
+      "choices": "Toledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`"
+    },
+    "af2_toledo_bullfrogs_2010": {
+      "count": 1,
+      "keys": [
+        "AF2_TOL_2010"
+      ],
+      "choices": "Toledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`"
+    },
+    "toledo bullfrogs af2 2010": {
+      "count": 1,
+      "keys": [
+        "AF2_TOL_2010"
+      ],
+      "choices": "Toledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`"
+    },
+    "toledo_bullfrogs_af2_2010": {
+      "count": 1,
+      "keys": [
+        "AF2_TOL_2010"
+      ],
+      "choices": "Toledo Bullfrogs (AF2, 2010) — `!stats AF2_TOL_2010`"
     }
   },
   "teams": {
@@ -451026,6 +454320,266 @@
       "name": "Beaumont Renegades",
       "position": 33,
       "season": 2026
+    },
+    "AF2_WBS_2009": {
+      "id": "AF2_WBS",
+      "name": "Wilkes-Barre/Scranton Pioneers",
+      "code": "WBS",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/wbs.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 0
+    },
+    "AF2_ALB_2009": {
+      "id": "AF2_ALB",
+      "name": "Albany Firebirds",
+      "code": "ALB",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/albany_firebirds_classic.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 1
+    },
+    "AF2_MAN_2009": {
+      "id": "AF2_MAN",
+      "name": "Manchester Wolves",
+      "code": "MAN",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/man.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 2
+    },
+    "AF2_MVT_2009": {
+      "id": "AF2_MVT",
+      "name": "Mahoning Valley Thunder",
+      "code": "MVT",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/mv.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 3
+    },
+    "AF2_IOW_2009": {
+      "id": "AF2_IOW",
+      "name": "Iowa Barnstormers",
+      "code": "IOW",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/iowa_barnstormers.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 4
+    },
+    "AF2_GBB_2009": {
+      "id": "AF2_GBB",
+      "name": "Green Bay Blizzard",
+      "code": "GBB",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl/gbb.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 5
+    },
+    "AF2_MIL_2009": {
+      "id": "AF2_MIL",
+      "name": "Milwaukee Iron",
+      "code": "MIL",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/milwaukee_iron.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 6
+    },
+    "AF2_QCS_2009": {
+      "id": "AF2_QCS",
+      "name": "Quad City Steamwheelers",
+      "code": "QCS",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl/qcs.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 7
+    },
+    "AF2_PEO_2009": {
+      "id": "AF2_PEO",
+      "name": "Peoria Pirates",
+      "code": "PEO",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/peo.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 8
+    },
+    "AF2_TVV_2009": {
+      "id": "AF2_TVV",
+      "name": "Tennessee Valley Vipers",
+      "code": "TVV",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ten.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 9
+    },
+    "AF2_SGW_2009": {
+      "id": "AF2_SGW",
+      "name": "South Georgia Wildcats",
+      "code": "SGW",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/sg.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 10
+    },
+    "AF2_KEN_2009": {
+      "id": "AF2_KEN",
+      "name": "Kentucky Horsemen",
+      "code": "KEN",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ken.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 11
+    },
+    "AF2_FFC_2009": {
+      "id": "AF2_FFC",
+      "name": "Florida Firecats",
+      "code": "FFC",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ffi.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 12
+    },
+    "AF2_TUL_2009": {
+      "id": "AF2_TUL",
+      "name": "Tulsa Talons",
+      "code": "TUL",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/tulsa_talons.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 13
+    },
+    "AF2_OKC_2009": {
+      "id": "AF2_OKC",
+      "name": "Oklahoma City Yard Dawgz",
+      "code": "OKC",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/oklahoma_city_yard_dawgz.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 14
+    },
+    "AF2_AMA_2009": {
+      "id": "AF2_AMA",
+      "name": "Amarillo Dusters",
+      "code": "AMA",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/adu.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 15
+    },
+    "AF2_ARK_2009": {
+      "id": "AF2_ARK",
+      "name": "Arkansas Twisters",
+      "code": "ARK",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ark.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 16
+    },
+    "AF2_BSB_2009": {
+      "id": "AF2_BSB",
+      "name": "Bossier-Shreveport Battle Wings",
+      "code": "BSB",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/bossier_shreveport_battle_wings.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 17
+    },
+    "AF2_RGV_2009": {
+      "id": "AF2_RGV",
+      "name": "Rio Grande Valley Dorados",
+      "code": "RGV",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/iafl/rgv.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 18
+    },
+    "AF2_CCS_2009": {
+      "id": "AF2_CCS",
+      "name": "Corpus Christi Sharks",
+      "code": "CCS",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/cc.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 19
+    },
+    "AF2_SPO_2009": {
+      "id": "AF2_SPO",
+      "name": "Spokane Shock",
+      "code": "SPO",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/spokane_shock.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 20
+    },
+    "AF2_BOI_2009": {
+      "id": "AF2_BOI",
+      "name": "Boise Burn",
+      "code": "BOI",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/boi.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 21
+    },
+    "AF2_STO_2009": {
+      "id": "AF2_STO",
+      "name": "Stockton Lightning",
+      "code": "STO",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/sto.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 22
+    },
+    "AF2_TCF_2009": {
+      "id": "AF2_TCF",
+      "name": "Tri-Cities Fever",
+      "code": "TCF",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/tcf.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 23
+    },
+    "AF2_CVC_2009": {
+      "id": "AF2_CVC",
+      "name": "Central Valley Coyotes",
+      "code": "CVC",
+      "season": 2009,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/cvc.png",
+      "file": "teams/historical/af2_2009.json",
+      "position": 24
+    },
+    "AF2_TOL_2010": {
+      "id": "AF2_TOL",
+      "name": "Toledo Bullfrogs",
+      "code": "TOL",
+      "season": 2010,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/tol.png",
+      "file": "teams/historical/af2_2010.json",
+      "position": 0
     }
   }
 }

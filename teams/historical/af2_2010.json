@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "league": "AF2",
+  "name": "arenafootball2",
+  "country": "United States",
+  "continent": "NA",
+  "season": 2010,
+  "default_ruleset": "ARENA",
+  "rating_version": "AF2_HIST_V1",
+  "season_status": "cancelled_expansion",
+  "sources": [
+    "https://www.oursportscentral.com/services/releases/toledo-bullfrogs-to-begin-play-in-af2-in-2010/n-3741550",
+    "https://www.oursportscentral.com/services/releases/toledo-bullfrogs-will-not-play-football-in-2010/n-3927892",
+    "https://www.oursportscentral.com/services/releases/dusters-to-operate-as-normal-in-2009/n-3752580"
+  ],
+  "historical_note": "No 2010 af2 season occurred. Worcester, Massachusetts was announced for 2010; no verified nickname/logo, so documented here without an invented playable identity.",
+  "announced_unbranded_markets": [
+    {
+      "city": "Worcester",
+      "state": "Massachusetts",
+      "planned_season": 2010,
+      "played": false,
+      "source": "https://www.oursportscentral.com/services/releases/dusters-to-operate-as-normal-in-2009/n-3752580"
+    }
+  ],
+  "regular_season_games": [],
+  "playoff_games": [],
+  "teams": [
+    {
+      "id": "AF2_TOL",
+      "code": "TOL",
+      "arena_fan_code": "TOL",
+      "league": "AF2",
+      "name": "Toledo Bullfrogs",
+      "season": 2010,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/tol.png",
+      "aliases": [
+        "TOL",
+        "AF2_TOL",
+        "AF2_TOL_2010",
+        "TOL 2010",
+        "AF2 TOL",
+        "AF2 TOL 2010",
+        "Toledo Bullfrogs",
+        "Toledo Bullfrogs 2010",
+        "AF2 Toledo Bullfrogs",
+        "AF2 Toledo Bullfrogs 2010",
+        "Toledo Bullfrogs AF2 2010"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "announced_never_played",
+      "hypothetical": true,
+      "rating_status": "provisional",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 63,
+      "stats": {
+        "passing_offense": 66,
+        "rushing_offense": 63,
+        "passing_defense": 64,
+        "rushing_defense": 62,
+        "special_teams": 61,
+        "discipline": 64
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_tol",
+      "emoji_id": null,
+      "regular_season_record": null,
+      "playoff_record": null,
+      "champion": false,
+      "runner_up": false,
+      "postseason": "not_played",
+      "rating_basis": "Conservative hypothetical simulation estimate only. No games played.",
+      "historical_note": "Scheduled for 2010 af2 expansion; the league folded in 2009. Toledo declined membership in the successor league."
+    }
+  ]
+}
