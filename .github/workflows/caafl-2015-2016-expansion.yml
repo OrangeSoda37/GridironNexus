@@ -1,0 +1,164 @@
+name: Central Asian American Football League 2015-2016
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-caafl-expansion
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install CAAFL history and logos
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          DATA = (
+              '{"teams":{"TIT":["Almaty Titans","Kazakhstan","Almaty","kafl/tit.png",["KIMEP Titans","\\u0422\\u0438\\u0442\\u0430\\u043d\\u044b \\u0410\\u043b\\u043c\\u0430\\u0442\\u044b"]],"WOL":["Astana Wolves","Kazakhstan","Astana","kafl/wol.png",["\\u0412\\u043e\\u043b\\u043a\\u0438 \\u0410\\u0441\\u0442\\u0430\\u043d\\u0430"]],"BAR":["Bishkek Snow Leopards","Kyrgyzstan","Bishkek","caafl/bar.png",["Bishkek Barsy","Bishkek Bars","Barsy","\\u0411\\u0438\\u0448\\u043a\\u0435\\u043a\\u0441\\u043a\\u0438\\u0435 \\u0411\\u0430\\u0440\\u0441\\u044b","AUCA Barsy"]],"EAG":["Almaty ITU Eagles","Kazakhstan","Almaty","caafl/eag.png",["Almaty Eagles","IITU Eagles","ITU Eagles","Almaty ITU","Almaty IITU","\\u041e\\u0440\\u043b\\u044b \\u0410\\u043b\\u043c\\u0430\\u0442\\u044b"]]},"games":{"2015":[["2015-03-22","TIT",42,"WOL",6,""],["2015-03-22","EAG",14,"WOL",16,""],["2015-04-05","BAR",28,"EAG",9,""],["2015-04-26","BAR",12,"TIT",35,""],["2015-05-02","WOL",12,"TIT",26,""],["2015-05-10","EAG",0,"BAR",60,""],["2015-05-23","EAG",0,"TIT",61,""],["2015-05-31","WOL",22,"BAR",26,"Italian archive reverses score; contemporary final standings support Barsy win."],["2015-09-19","TIT",13,"BAR",12,""],["2015-09-26","EAG",6,"WOL",56,""],["2015-10-10","TIT",21,"EAG",0,"Awarded technical victory (forfeit), not on-field score."],["2015-10-24","BAR",12,"WOL",36,""]],"2016":[["2016-03-20","TIT",36,"WOL",12,""],["2016-05-07","BAR",18,"TIT",30,""],["2016-06-18","WOL",20,"BAR",9,"Italian archive dates game June 18; Wolves history lists June 19, the date of the match report."],["2016-09-17","WOL",20,"TIT",38,""],["2016-10-30","TIT",60,"BAR",0,""],["2016-11-13","BAR",0,"WOL",36,""]]},"ratings":{"2015":[["TIT",56],["WOL",47],["BAR",46],["EAG",28]],"2016":[["TIT",57],["WOL",46],["BAR",32]]},"sources":{"2015":["https://ru.wikipedia.org/wiki/\\u0426\\u0435\\u043d\\u0442\\u0440\\u0430\\u043b\\u044c\\u043d\\u043e-\\u0410\\u0437\\u0438\\u0430\\u0442\\u0441\\u043a\\u0430\\u044f_\\u043b\\u0438\\u0433\\u0430_\\u043f\\u043e_\\u0430\\u043c\\u0435\\u0440\\u0438\\u043a\\u0430\\u043d\\u0441\\u043a\\u043e\\u043c\\u0443_\\u0444\\u0443\\u0442\\u0431\\u043e\\u043b\\u0443_2015","https://it.wikipedia.org/wiki/Central_Asian_American_Football_League_2015","https://www.vb.kg/doc/327332_amerikanskiy_fytbol%3A_bishkekskie_barsy_ystypili_volkam_iz_astany.html","https://firstandgoal.ru/2015/12/champions-parade-2015/","https://kazpravda.kz/n/vstrecha-pervoprohodtsev/"],"2016":["https://it.wikipedia.org/wiki/Central_Asian_American_Football_League_2016","https://firstandgoal.ru/2016/11/our-2016-champions/","https://firstandgoal.ru/2016/03/titans-won-over-wolves-in-calaf-2016-debut/","https://firstandgoal.ru/2016/05/almaty-titans-won-in-bishkek/","https://firstandgoal.ru/2016/06/calaf-wolves-beat-bars/","https://firstandgoal.ru/2016/09/astana-wolves-lost-to-titans-in-calaf/"]},"logos":{"BAR":["iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAMAAACahl6sAAABgFBMVEUAAAD9/f2bm5sCAgKlpaUXFxcmJibX19a3t7fn5+fHx8f+/v43NzaIiIdnZ2ZHR0d3d3dXV1d+fn6qqqqnp6epqam3t7ezs7Orq6u4uLjFxcXW1tZVVVW9vb0nJybIyMiysrKsrKzn5+doaGc2NjY3NzcqKio+Pj5HR0aXl5dHR0d'
+              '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'
+              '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'
+              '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'
+              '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","918b8201e775bd068c8f28a8557b6f90ec6d111cc08db2ea8b32c86f2e64cab0"],"EAG":["iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAMAAACahl6sAAABgFBMVEUAAAAZGRf///8kJCTkARB/f3+rq6tISEZXV1eysrIqKipgYF5VVVVYWFdGRka1tbVISEloaGZISEg/Pz87OzpLS0vT09PcAQn/f3/z0tB/AAA8PDvdND3YRkzea3bYVFv/AADJycgMDAx2dnYyMjJdXV3GxsZAQD5nZ2dkZGPVOETcS1XSXGTbdHT2z9EhIR5VVVVTU1NsbGt4eHeKion09PE5OTY4ODYyMjI/P0tmZmZpaWlycnJ+fn6UlJSQkJCrq6u3t7ffDSDZX2DSYl/Na3DKdXXUmZPU1NTgND3jQk7ganXljZDn5+fr6+sAAAAAAAAAAAAAAAAAAAAAA'
+              'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABz1aiqAAAAgHRSTlMA/gb4/gIM7NAK15EDskgzLYuIBPvXLP0CLAKE/deo0AEq/5PZkRb8PLT95d2xMP8382paZChCf7osBcwxfQxVNET/4d3T0IMY+teliwsoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEbIyk0AAAJ7SURBVHja7dxpc9JAAIfx7UI4FMRgNKWKFiggtNDD1vu+7+//cYzTF5rsv+MOl4k+zxsmmU3Cr5t2ypZiDBERERERERERERERERERFaBds7uTyez8vadjxb7gf5oPa7/OZrfTfZl9SOYp22gwvLzuwuGgJ+bkNAyH2XGZUdvG7pedXh+I2R1FWxsoapmKc/HmoTvuhWmk70jbjd0ObPbrEpjWRiAlCRHjwuy3lu2Wy2lFsp1/yFbT59aK3+YfUk0/xWRrP3Yhb4oI6bozUr7j/NQCAgQIECBAgADZKOSzglhTwBmJYwUp4C+Ncdl5YSUhpf76Hf0lIO+m01vpPk3fi1urdxyNI1n1V+NxVJUzl+x2Dsts/Tw+Om6J1+wekKROZ95JN5931DJF74ZbLymz5/vpobjuyVlPHPz71sfzB7VC4gdZeXdL4rr3lzmjH2RbJK2BZ0cCUroSPP7DYfb8IUcz8khC0qs365iRlXcVCBAgQIAAAQIECJCiQ2z+Idbpor/Jew30h1jPS3tB7KDmNhDnG03EwGfi7RWekIa5J074pCXO6LeKUnVXefo1tYoSieWg9uIzcs2Eajno1cLLQdfFqJq4CypqTWHVkGUW6IAAAQIECBAgQC6EBECAAAECBAgQIECAAAECBAgQIECAAAECBAgQIECAAAECBAgQIECAAAEiIS/dN9HbQkLOxDvAJkWENB+0b2ZqVwsI8Q4IECBAgAABAgQIECBA/llIQ3/iWY4g9bxDmpfcJgIyeuiO2zsRt9bTPTHwSP1jvhjoXehcuVKpZ3teF0sZpi6yvgMrauC3+uKt+yM4iIiIiIiIiIiIiIiIiKig/QBl6brpm+eylQAAAABJRU5ErkJggg==","9966ba3e1f5ccca051a5f36edb96c8bceb034f2d0e5ccfce3ace25aadcaab0a6"]}}'
+          )
+          from pathlib import Path
+          from copy import deepcopy
+          import base64,hashlib,json
+          D=json.loads(DATA)
+          ID='CAAFL';NAME='Central Asian American Football League'
+          base='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/'
+          def read(p):return json.loads(Path(p).read_text(encoding='utf-8'))
+          def save(p,d):
+              p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def cp(n):return Path('catalogs')/(n+'.json')
+          i,b,l,c,r=[read(cp(n)) for n in ('team_index','browse','leagues','countries','rulesets')]
+          old=deepcopy(i['teams']);oldpages=deepcopy(b['pages']);oldaliases=deepcopy(b['aliases'])
+          assert any(x['id']=='AMERICAN' for x in r['rulesets'])
+          assert r['league_defaults'].get(ID,'AMERICAN')=='AMERICAN';r['league_defaults'][ID]='AMERICAN'
+          reg=dict(id=ID,name=NAME,aliases=[ID,NAME,'Central Asian Football League','CALAF','ЦАЛАФ'],category='international',gender='men',type='outdoor',file='teams/historical/caafl_2016.json',status='historical')
+          matches=[x for x in l['leagues'] if x['id']==ID]
+          assert not matches or matches==[reg]
+          if not matches:l['leagues'].append(reg)
+          for cid,name,emoji,aliases in [('KAZ','Kazakhstan','🇰🇿',['KAZ','KZ','Қазақстан','Казахстан']),('KGZ','Kyrgyzstan','🇰🇬',['KGZ','KG','Kyrgyz Republic','Кыргызстан','Киргизия'])]:
+              co=next((x for x in c['countries'] if x['id']==cid),None)
+              if co is None:
+                  co=dict(id=cid,name=name,aliases=aliases,continent='AS',emoji=emoji,leagues=[]);c['countries'].append(co)
+              if ID not in co['leagues']:co['leagues'].append(ID)
+              if emoji+' '+name not in b['pages']['AS']['body']:
+                  body=b['pages']['AS']['body'];b['pages']['AS']['body']=body.replace('\n\n','\n'+emoji+' '+name+'\n\n',1) if '\n\n' in body else body+'\n'+emoji+' '+name
+          for code,(s,digest) in D['logos'].items():
+              p=Path('assets/logos')/D['teams'][code][3];p.parent.mkdir(parents=True,exist_ok=True)
+              raw=base64.b64decode(s,validate=True);assert hashlib.sha256(raw).hexdigest()==digest
+              assert raw.startswith(b'\x89PNG\r\n\x1a\n')
+              if p.exists():assert p.read_bytes()==raw
+              else:p.write_bytes(raw)
+          for code in ('TIT','WOL'):
+              p=Path('assets/logos')/D['teams'][code][3]
+              assert p.is_file() and p.read_bytes().startswith(b'\x89PNG\r\n\x1a\n'),f'Missing reused KAFL logo {p}'
+          def page(key,title,body,aliases):
+              v=dict(title=title,body=body)
+              assert len(body.encode('utf-16-le'))//2<4000 and (key not in b['pages'] or b['pages'][key]==v)
+              b['pages'][key]=v
+              for a in aliases:
+                  for s in (a.lower(),a.lower().replace(' ','_')):
+                      assert b['aliases'].get(s,key)==key,(s,key)
+                      b['aliases'][s]=key
+          def record(games,code):
+              w=l=t=pf=pa=0
+              for date,a,x,b,z,note in games:
+                  if code not in (a,b):continue
+                  p,q=(x,z) if code==a else (z,x)
+                  w+=p>q;l+=p<q;t+=p==q;pf+=p;pa+=q
+              return dict(wins=w,losses=l,ties=t,points_for=pf,points_against=pa)
+          keys=('passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline')
+          latest={}
+          for ystr,rows in sorted(D['ratings'].items()):
+              y=int(ystr);games=D['games'][ystr];n=len(rows);assert len(games)==n*(n-1)
+              ts=[]
+              for rank,(code,ovr) in enumerate(rows,1):
+                  name,country,city,logo,extra=D['teams'][code];ident=ID+'_'+code;k=f'{ident}_{y}'
+                  rec=record(games,code);assert rec['wins']+rec['losses']+rec['ties']==2*(n-1)
+                  als=[ident,k,code,f'{code} {y}',f'{ID} {code}',f'{ID} {code} {y}']
+                  for a in [name]+extra:als.extend([a,f'{a} {y}',f'{ID} {a}',f'{ID} {a} {y}'])
+                  t=dict(id=ident,code=code,name=name,league=ID,country=country,continent='AS',city=city,season=y,logo=base+logo,logo_source='Reused KAFL logo' if code in ('WOL','TIT') else 'User-supplied authentic team logo from AUCA' if code=='BAR' else 'User-supplied IITU university logo; substitute for unavailable Eagles emblem',aliases=list(dict.fromkeys(als)),playable=True,status='historical',default_ruleset='AMERICAN',rating_status='estimated',rating_version='CAAFL_HIST_V1',rating_basis='Conservative amateur simulation ratings based on results, relative scoring and standings; six balanced attributes are estimates, not measured stats. 2015 Wolves and Barsy both 3-3; Wolves placed second on head-to-head differential.',regular_season_record=rec,champion=rank==1,runner_up=rank==2,standings_rank=rank,stats=dict.fromkeys(keys,ovr),overall=ovr)
+                  ts.append(t);latest[code]=t
+              assert sum(t['regular_season_record']['points_for'] for t in ts)==sum(t['regular_season_record']['points_against'] for t in ts)
+              assert sum(t['regular_season_record']['wins'] for t in ts)==len(games)
+              assert ts[0]['regular_season_record']['losses']==0
+              mapped=[dict(date=date,team_a=ID+'_'+a,team_b=ID+'_'+bb,score_a=x,score_b=z,archive_note=note,forfeit='forfeit' in note) for date,a,x,bb,z,note in games]
+              d=dict(schema=1,league=ID,name=NAME,country='Kazakhstan / Kyrgyzstan',continent='AS',season=y,default_ruleset='AMERICAN',rating_version='CAAFL_HIST_V1',rating_status='estimated',champion='CAAFL_TIT',runner_up='CAAFL_WOL',sources=D['sources'][ystr],regular_season_games=mapped,teams=ts,format='Double round robin; no playoffs documented.')
+              if y==2015:
+                  d['historical_note']='Russian schedule used for May 31 score; contemporary October 2015 report confirms equal 3-3 records and Wolves head-to-head tiebreak. PF/PA recomputed from 12 results, including 21-0 awarded result. Published Russian aggregate Titans 217-42 and Eagles 29-250 is inconsistent. Italian archive reverses May 31 result.'
+                  d['alternate_published_records']={'Italian archive':{'WOL':[4,2,152,122],'BAR':[2,4,146,119]},'Russian archive':{'TIT':[6,0,217,42],'EAG':[0,6,29,250]}}
+              else:d['historical_note']='Eagles did not enter 2016; Temirtau Black Lions withdrew before first game. Three clubs played four games each.'
+              f=Path('teams/historical')/f'caafl_{y}.json'
+              if f.exists():assert read(f)==d
+              else:save(f,d)
+              for pos,t in enumerate(ts):
+                  k=f"{t['id']}_{y}"
+                  e={a:t[a] for a in ('id','name','code','season','league','logo')};e.update(file=str(f),position=pos)
+                  assert k not in i['teams'] or i['teams'][k]==e;i['teams'][k]=e
+                  for a in t['aliases']:
+                      for s in (a.lower(),a.lower().replace(' ','_')):
+                          ent=i['lookup'].setdefault(s,{'keys':[]})
+                          if k not in ent['keys']+ent.get('all_keys',[]):ent['keys'].append(k)
+              lines=[]
+              for t in ts:
+                  rec=t['regular_season_record'];lines.append(f"`{t['id']}_{y}` — {t['name']} • {t['overall']} OVR • {rec['wins']}-{rec['losses']}"+(' 🏆' if t['champion'] else ''))
+              page(f'CAAFL_{y}',f'{NAME} — {y}','\n'.join(lines),[f'CAAFL {y}',f'CAAFL{y}',f'{NAME} {y}',f'CALAF {y}'])
+              print(y,n,len(games),sum(t['overall'] for t in ts)/n)
+          page(ID,NAME,'🇰🇿 Kazakhstan • 🇰🇬 Kyrgyzstan\n\n`!leagues CAAFL 2016` — 3 teams\n`!leagues CAAFL 2015` — 4 teams\n`!leagues CAAFL all` — All four clubs\n\nHistorical tackle football • AMERICAN ruleset.',[ID,NAME,'Central Asian Football League','CALAF','ЦАЛАФ'])
+          page('CAAFL_ALL',NAME+' — all clubs','\n'.join(f"`{t['id']}_{t['season']}` — {t['name']} • {t['overall']} OVR" for t in sorted(latest.values(),key=lambda x:-x['overall'])),['CAAFL all',NAME+' all'])
+          assert all(i['teams'][k]==v for k,v in old.items())
+          assert all(b['pages'][k]==v for k,v in oldpages.items() if k!='AS')
+          assert all(b['aliases'][k]==v for k,v in oldaliases.items())
+          for n,d in [('team_index',i),('browse',b),('leagues',l),('countries',c),('rulesets',r)]:save(cp(n),d)
+          PY
+          python3 scripts/normalize_team_search.py
+          python3 scripts/build_team_search_shards.py
+          python3 - <<'PY'
+          from pathlib import Path
+          import json,hashlib,string
+          def read(p):return json.loads(Path(p).read_text(encoding='utf-8'))
+          i=read('catalogs/team_index.json');b=read('catalogs/browse.json')
+          assert read('catalogs/team_search_v1/manifest.json')['source_sha256']==hashlib.sha256(Path('catalogs/team_index.json').read_bytes()).hexdigest()
+          assert read('catalogs/rulesets.json')['league_defaults']['CAAFL']=='AMERICAN'
+          assert all('CAAFL' in next(c for c in read('catalogs/countries.json')['countries'] if c['id']==cid)['leagues'] for cid in ('KAZ','KGZ'))
+          expected={2015:{'TIT':(6,0,198,42),'WOL':(3,3,148,126),'BAR':(3,3,150,115),'EAG':(0,6,29,242)},2016:{'TIT':(4,0,164,50),'WOL':(2,2,88,83),'BAR':(0,4,27,146)}}
+          for y,n in [(2015,4),(2016,3)]:
+              f=f'teams/historical/caafl_{y}.json';d=read(f)
+              assert len(d['teams'])==n and len(d['regular_season_games'])==n*(n-1)
+              assert d['champion']=='CAAFL_TIT' and d['runner_up']=='CAAFL_WOL'
+              assert b['aliases'][f'caafl {y}']==f'CAAFL_{y}'
+              for pos,t in enumerate(d['teams']):
+                  k=f"{t['id']}_{y}";e=i['teams'][k];rec=t['regular_season_record']
+                  assert tuple(rec[x] for x in ('wins','losses','points_for','points_against'))==expected[y][t['code']]
+                  assert (e['file'],e['position'],e['season'],e['logo'])==(f,pos,y,t['logo'])
+                  assert t['default_ruleset']=='AMERICAN' and len(t['stats'])==6 and sum(t['stats'].values())==6*t['overall']
+                  assert Path('assets/logos',t['logo'].split('/assets/logos/',1)[1]).read_bytes().startswith(b'\x89PNG\r\n\x1a\n')
+                  assert i['lookup'][k.lower()]['keys']==[k]
+                  for a in (k.lower(),f"caafl {t['name'].lower()} {y}",f"{t['name'].lower()} {y}"):
+                      item=i['lookup'][a];assert k in item['keys']+item.get('all_keys',[])
+                      p=a[:2] if len(a)>=2 and all(c in string.ascii_lowercase+string.digits for c in a[:2]) else 'other'
+                      sh=read(f'catalogs/team_search_v1/{p}.json');assert sh['teams'][k]==e and sh['lookup'][a]==item
+          for name,k in [('caafl astana wolves','CAAFL_WOL_2016'),('caafl almaty titans','CAAFL_TIT_2016'),('bishkek snow leopards','CAAFL_BAR_2016'),('almaty itu eagles','CAAFL_EAG_2015')]:
+              assert i['lookup'][name]['keys']==[k]
+          assert len(list(Path('assets/logos/caafl').glob('*.png')))==2
+          print('Validated 7 team seasons, 18 results, 2 new and 2 reused logos, Smart Search.')
+          PY
+      - name: Commit validated expansion
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add teams/historical/caafl_*.json assets/logos/caafl catalogs/countries.json catalogs/leagues.json catalogs/rulesets.json catalogs/browse.json catalogs/team_index.json catalogs/team_search_v1
+          if ! git diff --cached --quiet; then
+            git commit -m "Add Central Asian American Football League 2015-2016"
+            git push origin HEAD:main
+          fi
