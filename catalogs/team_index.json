@@ -6411,7 +6411,9 @@
         "NFL_GNB_2026",
         "AF2_GBB_2009",
         "AF2_GBB_2008",
-        "AF2_GBB_2007"
+        "AF2_GBB_2007",
+        "AF2_GBB_2006",
+        "AF2_GBB_2005"
       ]
     },
     "nfl_hou_2026": {
@@ -11363,6 +11365,7 @@
         "NFL_TEN_2007",
         "AF2_TVV_2007",
         "NFL_TEN_2006",
+        "AF2_TVV_2006",
         "NFL_TEN_2005",
         "NFL_TEN_2004",
         "NFL_TEN_2003",
@@ -11799,7 +11802,9 @@
         "NAL_LOU_2021",
         "AAL_LOU_2020",
         "AF2_LOU_2008",
-        "AF2_LOU_2007"
+        "AF2_LOU_2007",
+        "AF2_LOU_2006",
+        "AF2_LOU_2005"
       ]
     },
     "louisville kings": {
@@ -12268,13 +12273,21 @@
       ]
     },
     "mem": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "AAL_MEM_2027",
         "NCAA_FBS_MEM_2026",
-        "UFL_MEM_2025"
+        "UFL_MEM_2025",
+        "AF2_MEM_2006"
       ],
-      "choices": "Memphis Blues (AAL, 2027) — `!stats AAL_MEM_2027`\nMemphis Tigers (NCAA_FBS, 2026) — `!stats NCAA_FBS_MEM_2026`\nMemphis Showboats (UFL, 2025) — `!stats UFL_MEM_2025`"
+      "choices": "Memphis Blues (AAL, 2027) — `!stats AAL_MEM_2027`\nMemphis Tigers (NCAA_FBS, 2026) — `!stats NCAA_FBS_MEM_2026`\nMemphis Showboats (UFL, 2025) — `!stats UFL_MEM_2025`\nMemphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`",
+      "all_keys": [
+        "AAL_MEM_2027",
+        "NCAA_FBS_MEM_2026",
+        "UFL_MEM_2025",
+        "AF2_MEM_2006",
+        "AF2_MEM_2005"
+      ]
     },
     "memphis showboats": {
       "count": 3,
@@ -25065,12 +25078,19 @@
       "choices": "Alabama Crimson Tide (NCAA_FBS, 2026) — `!stats NCAA_FBS_ALA_2026`"
     },
     "ala": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NCAA_FBS_ALA_2026",
-        "AF2_ALA_2007"
+        "AF2_ALA_2007",
+        "AF2_ALA_2006"
       ],
-      "choices": "Alabama Crimson Tide (NCAA_FBS, 2026) — `!stats NCAA_FBS_ALA_2026`\nAlabama Steeldogs (AF2, 2007) — `!stats AF2_ALA_2007`"
+      "choices": "Alabama Crimson Tide (NCAA_FBS, 2026) — `!stats NCAA_FBS_ALA_2026`\nAlabama Steeldogs (AF2, 2007) — `!stats AF2_ALA_2007`\nBirmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`",
+      "all_keys": [
+        "NCAA_FBS_ALA_2026",
+        "AF2_ALA_2007",
+        "AF2_ALA_2006",
+        "AF2_ALA_2005"
+      ]
     },
     "crimson tide": {
       "count": 1,
@@ -25343,7 +25363,9 @@
         "NCAA_FBS_ARK_2026",
         "AF2_ARK_2009",
         "AF2_ARK_2008",
-        "AF2_ARK_2007"
+        "AF2_ARK_2007",
+        "AF2_ARK_2006",
+        "AF2_ARK_2005"
       ]
     },
     "ncaa ark": {
@@ -41103,7 +41125,8 @@
         "NCAA_FCS_STO_2026",
         "AF2_STO_2009",
         "AF2_STO_2008",
-        "AF2_STO_2007"
+        "AF2_STO_2007",
+        "AF2_STO_2006"
       ]
     },
     "stonehill skyhawks 2026": {
@@ -41615,7 +41638,9 @@
         "NAL_ALB_2021",
         "AF2_ALB_2009",
         "AF2_ALB_2008",
-        "AF2_ALB_2007"
+        "AF2_ALB_2007",
+        "AF2_ALB_2006",
+        "AF2_ALB_2005"
       ]
     },
     "fcs alb": {
@@ -41785,7 +41810,9 @@
         "IAFL_RGV_2019",
         "AF2_RGV_2009",
         "AF2_RGV_2008",
-        "AF2_RGV_2007"
+        "AF2_RGV_2007",
+        "AF2_RGV_2006",
+        "AF2_RGV_2005"
       ]
     },
     "vaqueros": {
@@ -63735,11 +63762,17 @@
       "choices": "Macalester Scots (NCAA_DIII, 2026) — `!stats NCAA_DIII_MAC_2026`"
     },
     "mac": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "NCAA_DIII_MAC_2026"
+        "NCAA_DIII_MAC_2026",
+        "AF2_MAC_2006"
       ],
-      "choices": "Macalester Scots (NCAA_DIII, 2026) — `!stats NCAA_DIII_MAC_2026`"
+      "choices": "Macalester Scots (NCAA_DIII, 2026) — `!stats NCAA_DIII_MAC_2026`\nMacon Knights (AF2, 2006) — `!stats AF2_MAC_2006`",
+      "all_keys": [
+        "NCAA_DIII_MAC_2026",
+        "AF2_MAC_2006",
+        "AF2_MAC_2005"
+      ]
     },
     "diii macalester scots": {
       "count": 1,
@@ -83788,7 +83821,13 @@
         "NAIA_BAK_2026",
         "AF2_BAK_2007"
       ],
-      "choices": "Baker Wildcats (NAIA, 2026) — `!stats NAIA_BAK_2026`\nBakersfield Blitz (AF2, 2007) — `!stats AF2_BAK_2007`"
+      "choices": "Baker Wildcats (NAIA, 2026) — `!stats NAIA_BAK_2026`\nBakersfield Blitz (AF2, 2007) — `!stats AF2_BAK_2007`",
+      "all_keys": [
+        "NAIA_BAK_2026",
+        "AF2_BAK_2007",
+        "AF2_BAK_2006",
+        "AF2_BAK_2005"
+      ]
     },
     "naia_bak": {
       "count": 1,
@@ -102451,7 +102490,9 @@
         "USPORTS_MAN_2026",
         "AF2_MAN_2009",
         "AF2_MAN_2008",
-        "AF2_MAN_2007"
+        "AF2_MAN_2007",
+        "AF2_MAN_2006",
+        "AF2_MAN_2005"
       ]
     },
     "usports_man": {
@@ -153110,7 +153151,9 @@
         "AF1_WBS_2025",
         "AF2_WBS_2009",
         "AF2_WBS_2008",
-        "AF2_WBS_2007"
+        "AF2_WBS_2007",
+        "AF2_WBS_2006",
+        "AF2_WBS_2005"
       ]
     },
     "wilkes barre scranton mavericks": {
@@ -187632,7 +187675,9 @@
         "AFL_US_BSB_2010",
         "AF2_BSB_2009",
         "AF2_BSB_2008",
-        "AF2_BSB_2007"
+        "AF2_BSB_2007",
+        "AF2_BSB_2006",
+        "AF2_BSB_2005"
       ]
     },
     "bossier-shreveport battle wings 2010": {
@@ -187653,7 +187698,9 @@
         "AFL_US_BSB_2010",
         "AF2_BSB_2009",
         "AF2_BSB_2008",
-        "AF2_BSB_2007"
+        "AF2_BSB_2007",
+        "AF2_BSB_2006",
+        "AF2_BSB_2005"
       ]
     },
     "bossier-shreveport_battle_wings_2010": {
@@ -188503,7 +188550,9 @@
         "AFL_US_OKC_2010",
         "AF2_OKC_2009",
         "AF2_OKC_2008",
-        "AF2_OKC_2007"
+        "AF2_OKC_2007",
+        "AF2_OKC_2006",
+        "AF2_OKC_2005"
       ]
     },
     "oklahoma city yard dawgz 2010": {
@@ -188524,7 +188573,9 @@
         "AFL_US_OKC_2010",
         "AF2_OKC_2009",
         "AF2_OKC_2008",
-        "AF2_OKC_2007"
+        "AF2_OKC_2007",
+        "AF2_OKC_2006",
+        "AF2_OKC_2005"
       ]
     },
     "oklahoma_city_yard_dawgz_2010": {
@@ -188749,7 +188800,8 @@
         "AFL_US_SPO_2010",
         "AF2_SPO_2009",
         "AF2_SPO_2008",
-        "AF2_SPO_2007"
+        "AF2_SPO_2007",
+        "AF2_SPO_2006"
       ]
     },
     "spokane shock 2010": {
@@ -188778,7 +188830,8 @@
         "AFL_US_SPO_2010",
         "AF2_SPO_2009",
         "AF2_SPO_2008",
-        "AF2_SPO_2007"
+        "AF2_SPO_2007",
+        "AF2_SPO_2006"
       ]
     },
     "spokane_shock_2010": {
@@ -188996,7 +189049,9 @@
         "AFL_US_TUL_2010",
         "AF2_TUL_2009",
         "AF2_TUL_2008",
-        "AF2_TUL_2007"
+        "AF2_TUL_2007",
+        "AF2_TUL_2006",
+        "AF2_TUL_2005"
       ]
     },
     "tulsa talons 2010": {
@@ -189018,7 +189073,9 @@
         "AFL_US_TUL_2010",
         "AF2_TUL_2009",
         "AF2_TUL_2008",
-        "AF2_TUL_2007"
+        "AF2_TUL_2007",
+        "AF2_TUL_2006",
+        "AF2_TUL_2005"
       ]
     },
     "tulsa_talons_2010": {
@@ -202003,7 +202060,9 @@
         "IAFL_RGV_2019",
         "AF2_RGV_2009",
         "AF2_RGV_2008",
-        "AF2_RGV_2007"
+        "AF2_RGV_2007",
+        "AF2_RGV_2006",
+        "AF2_RGV_2005"
       ]
     },
     "rio_grande_valley_dorados": {
@@ -202017,7 +202076,9 @@
         "IAFL_RGV_2019",
         "AF2_RGV_2009",
         "AF2_RGV_2008",
-        "AF2_RGV_2007"
+        "AF2_RGV_2007",
+        "AF2_RGV_2006",
+        "AF2_RGV_2005"
       ]
     },
     "iafl_rgv": {
@@ -322046,7 +322107,9 @@
         "IFL_GBB_2010",
         "AF2_GBB_2009",
         "AF2_GBB_2008",
-        "AF2_GBB_2007"
+        "AF2_GBB_2007",
+        "AF2_GBB_2006",
+        "AF2_GBB_2005"
       ]
     },
     "green_bay_blizzard": {
@@ -322077,7 +322140,9 @@
         "IFL_GBB_2010",
         "AF2_GBB_2009",
         "AF2_GBB_2008",
-        "AF2_GBB_2007"
+        "AF2_GBB_2007",
+        "AF2_GBB_2006",
+        "AF2_GBB_2005"
       ]
     },
     "green bay blizzard 2027": {
@@ -322170,7 +322235,9 @@
         "IFL_GBB_2010",
         "AF2_GBB_2009",
         "AF2_GBB_2008",
-        "AF2_GBB_2007"
+        "AF2_GBB_2007",
+        "AF2_GBB_2006",
+        "AF2_GBB_2005"
       ]
     },
     "gbb_2027": {
@@ -323184,7 +323251,9 @@
         "IFL_TUL_2023",
         "AF2_TUL_2009",
         "AF2_TUL_2008",
-        "AF2_TUL_2007"
+        "AF2_TUL_2007",
+        "AF2_TUL_2006",
+        "AF2_TUL_2005"
       ]
     },
     "tul_2027": {
@@ -323889,7 +323958,9 @@
         "IFL_QCS_2019",
         "AF2_QCS_2009",
         "AF2_QCS_2008",
-        "AF2_QCS_2007"
+        "AF2_QCS_2007",
+        "AF2_QCS_2006",
+        "AF2_QCS_2005"
       ]
     },
     "quad_city_steamwheelers": {
@@ -323910,7 +323981,9 @@
         "IFL_QCS_2019",
         "AF2_QCS_2009",
         "AF2_QCS_2008",
-        "AF2_QCS_2007"
+        "AF2_QCS_2007",
+        "AF2_QCS_2006",
+        "AF2_QCS_2005"
       ]
     },
     "quad city steamwheelers 2027": {
@@ -323983,7 +324056,9 @@
         "IFL_QCS_2019",
         "AF2_QCS_2009",
         "AF2_QCS_2008",
-        "AF2_QCS_2007"
+        "AF2_QCS_2007",
+        "AF2_QCS_2006",
+        "AF2_QCS_2005"
       ]
     },
     "qcs_2027": {
@@ -331745,7 +331820,8 @@
         "IFL_SPO_2020",
         "AF2_SPO_2009",
         "AF2_SPO_2008",
-        "AF2_SPO_2007"
+        "AF2_SPO_2007",
+        "AF2_SPO_2006"
       ]
     },
     "spo_2021": {
@@ -351835,7 +351911,9 @@
         "NAL_ADU_2025",
         "AF2_AMA_2009",
         "AF2_AMA_2008",
-        "AF2_AMA_2007"
+        "AF2_AMA_2007",
+        "AF2_AMA_2006",
+        "AF2_AMA_2005"
       ]
     },
     "amarillo_dusters": {
@@ -351849,7 +351927,9 @@
         "NAL_ADU_2025",
         "AF2_AMA_2009",
         "AF2_AMA_2008",
-        "AF2_AMA_2007"
+        "AF2_AMA_2007",
+        "AF2_AMA_2006",
+        "AF2_AMA_2005"
       ]
     },
     "adu": {
@@ -386890,7 +386970,9 @@
         "AF2_CVC_2009",
         "AF2_CVC_2008",
         "AF2_CVC_2007",
-        "AIFL_CVC_2006"
+        "AF2_CVC_2006",
+        "AIFL_CVC_2006",
+        "AF2_CVC_2005"
       ]
     },
     "aifl_cvc": {
@@ -386908,18 +386990,20 @@
       "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
     },
     "cvc 2006": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AF2_CVC_2006",
         "AIFL_CVC_2006"
       ],
-      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+      "choices": "Central Valley Coyotes (AF2, 2006) — `!stats AF2_CVC_2006`\nCumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
     },
     "cvc_2006": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "AF2_CVC_2006",
         "AIFL_CVC_2006"
       ],
-      "choices": "Cumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
+      "choices": "Central Valley Coyotes (AF2, 2006) — `!stats AF2_CVC_2006`\nCumberland Valley Cardinals (AIFL, 2006) — `!stats AIFL_CVC_2006`"
     },
     "aifl cvc": {
       "count": 1,
@@ -391329,7 +391413,9 @@
       "all_keys": [
         "AF2_WBS_2009",
         "AF2_WBS_2008",
-        "AF2_WBS_2007"
+        "AF2_WBS_2007",
+        "AF2_WBS_2006",
+        "AF2_WBS_2005"
       ]
     },
     "af2_wbs_2009": {
@@ -391362,7 +391448,9 @@
       "all_keys": [
         "AF2_WBS_2009",
         "AF2_WBS_2008",
-        "AF2_WBS_2007"
+        "AF2_WBS_2007",
+        "AF2_WBS_2006",
+        "AF2_WBS_2005"
       ]
     },
     "af2 wbs 2009": {
@@ -391381,7 +391469,9 @@
       "all_keys": [
         "AF2_WBS_2009",
         "AF2_WBS_2008",
-        "AF2_WBS_2007"
+        "AF2_WBS_2007",
+        "AF2_WBS_2006",
+        "AF2_WBS_2005"
       ]
     },
     "wilkes-barre/scranton_pioneers": {
@@ -391393,7 +391483,9 @@
       "all_keys": [
         "AF2_WBS_2009",
         "AF2_WBS_2008",
-        "AF2_WBS_2007"
+        "AF2_WBS_2007",
+        "AF2_WBS_2006",
+        "AF2_WBS_2005"
       ]
     },
     "wilkes-barre/scranton pioneers 2009": {
@@ -391419,7 +391511,9 @@
       "all_keys": [
         "AF2_WBS_2009",
         "AF2_WBS_2008",
-        "AF2_WBS_2007"
+        "AF2_WBS_2007",
+        "AF2_WBS_2006",
+        "AF2_WBS_2005"
       ]
     },
     "af2_wilkes-barre/scranton_pioneers": {
@@ -391431,7 +391525,9 @@
       "all_keys": [
         "AF2_WBS_2009",
         "AF2_WBS_2008",
-        "AF2_WBS_2007"
+        "AF2_WBS_2007",
+        "AF2_WBS_2006",
+        "AF2_WBS_2005"
       ]
     },
     "af2 wilkes-barre/scranton pioneers 2009": {
@@ -391471,7 +391567,9 @@
       "all_keys": [
         "AF2_WBS_2009",
         "AF2_WBS_2008",
-        "AF2_WBS_2007"
+        "AF2_WBS_2007",
+        "AF2_WBS_2006",
+        "AF2_WBS_2005"
       ]
     },
     "wilkes_barre_scranton_pioneers": {
@@ -391483,7 +391581,9 @@
       "all_keys": [
         "AF2_WBS_2009",
         "AF2_WBS_2008",
-        "AF2_WBS_2007"
+        "AF2_WBS_2007",
+        "AF2_WBS_2006",
+        "AF2_WBS_2005"
       ]
     },
     "wilkes barre scranton pioneers 2009": {
@@ -391509,7 +391609,9 @@
       "all_keys": [
         "AF2_WBS_2009",
         "AF2_WBS_2008",
-        "AF2_WBS_2007"
+        "AF2_WBS_2007",
+        "AF2_WBS_2006",
+        "AF2_WBS_2005"
       ]
     },
     "wilkes-barre_scranton_pioneers": {
@@ -391521,7 +391623,9 @@
       "all_keys": [
         "AF2_WBS_2009",
         "AF2_WBS_2008",
-        "AF2_WBS_2007"
+        "AF2_WBS_2007",
+        "AF2_WBS_2006",
+        "AF2_WBS_2005"
       ]
     },
     "wilkes-barre scranton pioneers 2009": {
@@ -391548,7 +391652,9 @@
       "all_keys": [
         "AF2_ALB_2009",
         "AF2_ALB_2008",
-        "AF2_ALB_2007"
+        "AF2_ALB_2007",
+        "AF2_ALB_2006",
+        "AF2_ALB_2005"
       ]
     },
     "af2_alb_2009": {
@@ -391582,7 +391688,9 @@
       "all_keys": [
         "AF2_ALB_2009",
         "AF2_ALB_2008",
-        "AF2_ALB_2007"
+        "AF2_ALB_2007",
+        "AF2_ALB_2006",
+        "AF2_ALB_2005"
       ]
     },
     "af2 alb 2009": {
@@ -391657,7 +391765,9 @@
       "all_keys": [
         "AF2_MAN_2009",
         "AF2_MAN_2008",
-        "AF2_MAN_2007"
+        "AF2_MAN_2007",
+        "AF2_MAN_2006",
+        "AF2_MAN_2005"
       ]
     },
     "af2_man_2009": {
@@ -391690,7 +391800,9 @@
       "all_keys": [
         "AF2_MAN_2009",
         "AF2_MAN_2008",
-        "AF2_MAN_2007"
+        "AF2_MAN_2007",
+        "AF2_MAN_2006",
+        "AF2_MAN_2005"
       ]
     },
     "af2 man 2009": {
@@ -391709,7 +391821,9 @@
       "all_keys": [
         "AF2_MAN_2009",
         "AF2_MAN_2008",
-        "AF2_MAN_2007"
+        "AF2_MAN_2007",
+        "AF2_MAN_2006",
+        "AF2_MAN_2005"
       ]
     },
     "manchester_wolves": {
@@ -391721,7 +391835,9 @@
       "all_keys": [
         "AF2_MAN_2009",
         "AF2_MAN_2008",
-        "AF2_MAN_2007"
+        "AF2_MAN_2007",
+        "AF2_MAN_2006",
+        "AF2_MAN_2005"
       ]
     },
     "manchester wolves 2009": {
@@ -391747,7 +391863,9 @@
       "all_keys": [
         "AF2_MAN_2009",
         "AF2_MAN_2008",
-        "AF2_MAN_2007"
+        "AF2_MAN_2007",
+        "AF2_MAN_2006",
+        "AF2_MAN_2005"
       ]
     },
     "af2_manchester_wolves": {
@@ -391759,7 +391877,9 @@
       "all_keys": [
         "AF2_MAN_2009",
         "AF2_MAN_2008",
-        "AF2_MAN_2007"
+        "AF2_MAN_2007",
+        "AF2_MAN_2006",
+        "AF2_MAN_2005"
       ]
     },
     "af2 manchester wolves 2009": {
@@ -392107,7 +392227,9 @@
       "all_keys": [
         "AF2_GBB_2009",
         "AF2_GBB_2008",
-        "AF2_GBB_2007"
+        "AF2_GBB_2007",
+        "AF2_GBB_2006",
+        "AF2_GBB_2005"
       ]
     },
     "af2_gbb_2009": {
@@ -392154,7 +392276,9 @@
       "all_keys": [
         "AF2_GBB_2009",
         "AF2_GBB_2008",
-        "AF2_GBB_2007"
+        "AF2_GBB_2007",
+        "AF2_GBB_2006",
+        "AF2_GBB_2005"
       ]
     },
     "af2 gbb 2009": {
@@ -392201,7 +392325,9 @@
       "all_keys": [
         "AF2_GBB_2009",
         "AF2_GBB_2008",
-        "AF2_GBB_2007"
+        "AF2_GBB_2007",
+        "AF2_GBB_2006",
+        "AF2_GBB_2005"
       ]
     },
     "af2_green_bay_blizzard": {
@@ -392213,7 +392339,9 @@
       "all_keys": [
         "AF2_GBB_2009",
         "AF2_GBB_2008",
-        "AF2_GBB_2007"
+        "AF2_GBB_2007",
+        "AF2_GBB_2006",
+        "AF2_GBB_2005"
       ]
     },
     "af2 green bay blizzard 2009": {
@@ -392351,7 +392479,9 @@
       "all_keys": [
         "AF2_QCS_2009",
         "AF2_QCS_2008",
-        "AF2_QCS_2007"
+        "AF2_QCS_2007",
+        "AF2_QCS_2006",
+        "AF2_QCS_2005"
       ]
     },
     "af2_qcs": {
@@ -392363,7 +392493,9 @@
       "all_keys": [
         "AF2_QCS_2009",
         "AF2_QCS_2008",
-        "AF2_QCS_2007"
+        "AF2_QCS_2007",
+        "AF2_QCS_2006",
+        "AF2_QCS_2005"
       ]
     },
     "af2_qcs_2009": {
@@ -392410,7 +392542,9 @@
       "all_keys": [
         "AF2_QCS_2009",
         "AF2_QCS_2008",
-        "AF2_QCS_2007"
+        "AF2_QCS_2007",
+        "AF2_QCS_2006",
+        "AF2_QCS_2005"
       ]
     },
     "af2 qcs 2009": {
@@ -392457,7 +392591,9 @@
       "all_keys": [
         "AF2_QCS_2009",
         "AF2_QCS_2008",
-        "AF2_QCS_2007"
+        "AF2_QCS_2007",
+        "AF2_QCS_2006",
+        "AF2_QCS_2005"
       ]
     },
     "af2_quad_city_steamwheelers": {
@@ -392469,7 +392605,9 @@
       "all_keys": [
         "AF2_QCS_2009",
         "AF2_QCS_2008",
-        "AF2_QCS_2007"
+        "AF2_QCS_2007",
+        "AF2_QCS_2006",
+        "AF2_QCS_2005"
       ]
     },
     "af2 quad city steamwheelers 2009": {
@@ -392656,7 +392794,8 @@
       "all_keys": [
         "AF2_TVV_2009",
         "AF2_TVV_2008",
-        "AF2_TVV_2007"
+        "AF2_TVV_2007",
+        "AF2_TVV_2006"
       ]
     },
     "af2_tvv": {
@@ -392668,7 +392807,8 @@
       "all_keys": [
         "AF2_TVV_2009",
         "AF2_TVV_2008",
-        "AF2_TVV_2007"
+        "AF2_TVV_2007",
+        "AF2_TVV_2006"
       ]
     },
     "af2_tvv_2009": {
@@ -392715,7 +392855,8 @@
       "all_keys": [
         "AF2_TVV_2009",
         "AF2_TVV_2008",
-        "AF2_TVV_2007"
+        "AF2_TVV_2007",
+        "AF2_TVV_2006"
       ]
     },
     "af2 tvv 2009": {
@@ -392748,7 +392889,8 @@
       "all_keys": [
         "AF2_TVV_2009",
         "AF2_TVV_2008",
-        "AF2_TVV_2007"
+        "AF2_TVV_2007",
+        "AF2_TVV_2006"
       ]
     },
     "tennessee_valley_vipers": {
@@ -392760,7 +392902,8 @@
       "all_keys": [
         "AF2_TVV_2009",
         "AF2_TVV_2008",
-        "AF2_TVV_2007"
+        "AF2_TVV_2007",
+        "AF2_TVV_2006"
       ]
     },
     "tennessee valley vipers 2009": {
@@ -392786,7 +392929,8 @@
       "all_keys": [
         "AF2_TVV_2009",
         "AF2_TVV_2008",
-        "AF2_TVV_2007"
+        "AF2_TVV_2007",
+        "AF2_TVV_2006"
       ]
     },
     "af2_tennessee_valley_vipers": {
@@ -392798,7 +392942,8 @@
       "all_keys": [
         "AF2_TVV_2009",
         "AF2_TVV_2008",
-        "AF2_TVV_2007"
+        "AF2_TVV_2007",
+        "AF2_TVV_2006"
       ]
     },
     "af2 tennessee valley vipers 2009": {
@@ -392838,7 +392983,9 @@
       "all_keys": [
         "AF2_SGW_2009",
         "AF2_SGW_2008",
-        "AF2_SGW_2007"
+        "AF2_SGW_2007",
+        "AF2_SGW_2006",
+        "AF2_SGW_2005"
       ]
     },
     "sg": {
@@ -392850,7 +392997,9 @@
       "all_keys": [
         "AF2_SGW_2009",
         "AF2_SGW_2008",
-        "AF2_SGW_2007"
+        "AF2_SGW_2007",
+        "AF2_SGW_2006",
+        "AF2_SGW_2005"
       ]
     },
     "af2_sgw": {
@@ -392862,7 +393011,9 @@
       "all_keys": [
         "AF2_SGW_2009",
         "AF2_SGW_2008",
-        "AF2_SGW_2007"
+        "AF2_SGW_2007",
+        "AF2_SGW_2006",
+        "AF2_SGW_2005"
       ]
     },
     "af2_sgw_2009": {
@@ -392909,7 +393060,9 @@
       "all_keys": [
         "AF2_SGW_2009",
         "AF2_SGW_2008",
-        "AF2_SGW_2007"
+        "AF2_SGW_2007",
+        "AF2_SGW_2006",
+        "AF2_SGW_2005"
       ]
     },
     "af2 sgw 2009": {
@@ -392942,7 +393095,9 @@
       "all_keys": [
         "AF2_SGW_2009",
         "AF2_SGW_2008",
-        "AF2_SGW_2007"
+        "AF2_SGW_2007",
+        "AF2_SGW_2006",
+        "AF2_SGW_2005"
       ]
     },
     "south_georgia_wildcats": {
@@ -392954,7 +393109,9 @@
       "all_keys": [
         "AF2_SGW_2009",
         "AF2_SGW_2008",
-        "AF2_SGW_2007"
+        "AF2_SGW_2007",
+        "AF2_SGW_2006",
+        "AF2_SGW_2005"
       ]
     },
     "south georgia wildcats 2009": {
@@ -392980,7 +393137,9 @@
       "all_keys": [
         "AF2_SGW_2009",
         "AF2_SGW_2008",
-        "AF2_SGW_2007"
+        "AF2_SGW_2007",
+        "AF2_SGW_2006",
+        "AF2_SGW_2005"
       ]
     },
     "af2_south_georgia_wildcats": {
@@ -392992,7 +393151,9 @@
       "all_keys": [
         "AF2_SGW_2009",
         "AF2_SGW_2008",
-        "AF2_SGW_2007"
+        "AF2_SGW_2007",
+        "AF2_SGW_2006",
+        "AF2_SGW_2005"
       ]
     },
     "af2 south georgia wildcats 2009": {
@@ -393144,7 +393305,9 @@
       "all_keys": [
         "AF2_FFC_2009",
         "AF2_FFC_2008",
-        "AF2_FFC_2007"
+        "AF2_FFC_2007",
+        "AF2_FFC_2006",
+        "AF2_FFC_2005"
       ]
     },
     "ffi": {
@@ -393156,7 +393319,9 @@
       "all_keys": [
         "AF2_FFC_2009",
         "AF2_FFC_2008",
-        "AF2_FFC_2007"
+        "AF2_FFC_2007",
+        "AF2_FFC_2006",
+        "AF2_FFC_2005"
       ]
     },
     "af2_ffc": {
@@ -393168,7 +393333,9 @@
       "all_keys": [
         "AF2_FFC_2009",
         "AF2_FFC_2008",
-        "AF2_FFC_2007"
+        "AF2_FFC_2007",
+        "AF2_FFC_2006",
+        "AF2_FFC_2005"
       ]
     },
     "af2_ffc_2009": {
@@ -393215,7 +393382,9 @@
       "all_keys": [
         "AF2_FFC_2009",
         "AF2_FFC_2008",
-        "AF2_FFC_2007"
+        "AF2_FFC_2007",
+        "AF2_FFC_2006",
+        "AF2_FFC_2005"
       ]
     },
     "af2 ffc 2009": {
@@ -393248,7 +393417,9 @@
       "all_keys": [
         "AF2_FFC_2009",
         "AF2_FFC_2008",
-        "AF2_FFC_2007"
+        "AF2_FFC_2007",
+        "AF2_FFC_2006",
+        "AF2_FFC_2005"
       ]
     },
     "florida_firecats": {
@@ -393260,7 +393431,9 @@
       "all_keys": [
         "AF2_FFC_2009",
         "AF2_FFC_2008",
-        "AF2_FFC_2007"
+        "AF2_FFC_2007",
+        "AF2_FFC_2006",
+        "AF2_FFC_2005"
       ]
     },
     "florida firecats 2009": {
@@ -393286,7 +393459,9 @@
       "all_keys": [
         "AF2_FFC_2009",
         "AF2_FFC_2008",
-        "AF2_FFC_2007"
+        "AF2_FFC_2007",
+        "AF2_FFC_2006",
+        "AF2_FFC_2005"
       ]
     },
     "af2_florida_firecats": {
@@ -393298,7 +393473,9 @@
       "all_keys": [
         "AF2_FFC_2009",
         "AF2_FFC_2008",
-        "AF2_FFC_2007"
+        "AF2_FFC_2007",
+        "AF2_FFC_2006",
+        "AF2_FFC_2005"
       ]
     },
     "af2 florida firecats 2009": {
@@ -393338,7 +393515,9 @@
       "all_keys": [
         "AF2_TUL_2009",
         "AF2_TUL_2008",
-        "AF2_TUL_2007"
+        "AF2_TUL_2007",
+        "AF2_TUL_2006",
+        "AF2_TUL_2005"
       ]
     },
     "af2_tul_2009": {
@@ -393371,7 +393550,9 @@
       "all_keys": [
         "AF2_TUL_2009",
         "AF2_TUL_2008",
-        "AF2_TUL_2007"
+        "AF2_TUL_2007",
+        "AF2_TUL_2006",
+        "AF2_TUL_2005"
       ]
     },
     "af2 tul 2009": {
@@ -393404,7 +393585,9 @@
       "all_keys": [
         "AF2_TUL_2009",
         "AF2_TUL_2008",
-        "AF2_TUL_2007"
+        "AF2_TUL_2007",
+        "AF2_TUL_2006",
+        "AF2_TUL_2005"
       ]
     },
     "af2_tulsa_talons": {
@@ -393416,7 +393599,9 @@
       "all_keys": [
         "AF2_TUL_2009",
         "AF2_TUL_2008",
-        "AF2_TUL_2007"
+        "AF2_TUL_2007",
+        "AF2_TUL_2006",
+        "AF2_TUL_2005"
       ]
     },
     "af2 tulsa talons 2009": {
@@ -393456,7 +393641,9 @@
       "all_keys": [
         "AF2_OKC_2009",
         "AF2_OKC_2008",
-        "AF2_OKC_2007"
+        "AF2_OKC_2007",
+        "AF2_OKC_2006",
+        "AF2_OKC_2005"
       ]
     },
     "ocy": {
@@ -393468,7 +393655,9 @@
       "all_keys": [
         "AF2_OKC_2009",
         "AF2_OKC_2008",
-        "AF2_OKC_2007"
+        "AF2_OKC_2007",
+        "AF2_OKC_2006",
+        "AF2_OKC_2005"
       ]
     },
     "af2_okc": {
@@ -393480,7 +393669,9 @@
       "all_keys": [
         "AF2_OKC_2009",
         "AF2_OKC_2008",
-        "AF2_OKC_2007"
+        "AF2_OKC_2007",
+        "AF2_OKC_2006",
+        "AF2_OKC_2005"
       ]
     },
     "af2_okc_2009": {
@@ -393527,7 +393718,9 @@
       "all_keys": [
         "AF2_OKC_2009",
         "AF2_OKC_2008",
-        "AF2_OKC_2007"
+        "AF2_OKC_2007",
+        "AF2_OKC_2006",
+        "AF2_OKC_2005"
       ]
     },
     "af2 okc 2009": {
@@ -393574,7 +393767,9 @@
       "all_keys": [
         "AF2_OKC_2009",
         "AF2_OKC_2008",
-        "AF2_OKC_2007"
+        "AF2_OKC_2007",
+        "AF2_OKC_2006",
+        "AF2_OKC_2005"
       ]
     },
     "af2_oklahoma_city_yard_dawgz": {
@@ -393586,7 +393781,9 @@
       "all_keys": [
         "AF2_OKC_2009",
         "AF2_OKC_2008",
-        "AF2_OKC_2007"
+        "AF2_OKC_2007",
+        "AF2_OKC_2006",
+        "AF2_OKC_2005"
       ]
     },
     "af2 oklahoma city yard dawgz 2009": {
@@ -393626,7 +393823,9 @@
       "all_keys": [
         "AF2_OKC_2009",
         "AF2_OKC_2008",
-        "AF2_OKC_2007"
+        "AF2_OKC_2007",
+        "AF2_OKC_2006",
+        "AF2_OKC_2005"
       ]
     },
     "oklahoma_city_yarddawgz": {
@@ -393638,7 +393837,9 @@
       "all_keys": [
         "AF2_OKC_2009",
         "AF2_OKC_2008",
-        "AF2_OKC_2007"
+        "AF2_OKC_2007",
+        "AF2_OKC_2006",
+        "AF2_OKC_2005"
       ]
     },
     "oklahoma city yarddawgz 2009": {
@@ -393664,7 +393865,9 @@
       "all_keys": [
         "AF2_AMA_2009",
         "AF2_AMA_2008",
-        "AF2_AMA_2007"
+        "AF2_AMA_2007",
+        "AF2_AMA_2006",
+        "AF2_AMA_2005"
       ]
     },
     "af2_ama": {
@@ -393676,7 +393879,9 @@
       "all_keys": [
         "AF2_AMA_2009",
         "AF2_AMA_2008",
-        "AF2_AMA_2007"
+        "AF2_AMA_2007",
+        "AF2_AMA_2006",
+        "AF2_AMA_2005"
       ]
     },
     "af2_ama_2009": {
@@ -393709,7 +393914,9 @@
       "all_keys": [
         "AF2_AMA_2009",
         "AF2_AMA_2008",
-        "AF2_AMA_2007"
+        "AF2_AMA_2007",
+        "AF2_AMA_2006",
+        "AF2_AMA_2005"
       ]
     },
     "af2 ama 2009": {
@@ -393742,7 +393949,9 @@
       "all_keys": [
         "AF2_AMA_2009",
         "AF2_AMA_2008",
-        "AF2_AMA_2007"
+        "AF2_AMA_2007",
+        "AF2_AMA_2006",
+        "AF2_AMA_2005"
       ]
     },
     "af2_amarillo_dusters": {
@@ -393754,7 +393963,9 @@
       "all_keys": [
         "AF2_AMA_2009",
         "AF2_AMA_2008",
-        "AF2_AMA_2007"
+        "AF2_AMA_2007",
+        "AF2_AMA_2006",
+        "AF2_AMA_2005"
       ]
     },
     "af2 amarillo dusters 2009": {
@@ -393794,7 +394005,9 @@
       "all_keys": [
         "AF2_ARK_2009",
         "AF2_ARK_2008",
-        "AF2_ARK_2007"
+        "AF2_ARK_2007",
+        "AF2_ARK_2006",
+        "AF2_ARK_2005"
       ]
     },
     "af2_ark_2009": {
@@ -393827,7 +394040,9 @@
       "all_keys": [
         "AF2_ARK_2009",
         "AF2_ARK_2008",
-        "AF2_ARK_2007"
+        "AF2_ARK_2007",
+        "AF2_ARK_2006",
+        "AF2_ARK_2005"
       ]
     },
     "af2 ark 2009": {
@@ -393846,7 +394061,9 @@
       "all_keys": [
         "AF2_ARK_2009",
         "AF2_ARK_2008",
-        "AF2_ARK_2007"
+        "AF2_ARK_2007",
+        "AF2_ARK_2006",
+        "AF2_ARK_2005"
       ]
     },
     "arkansas_twisters": {
@@ -393858,7 +394075,9 @@
       "all_keys": [
         "AF2_ARK_2009",
         "AF2_ARK_2008",
-        "AF2_ARK_2007"
+        "AF2_ARK_2007",
+        "AF2_ARK_2006",
+        "AF2_ARK_2005"
       ]
     },
     "arkansas twisters 2009": {
@@ -393884,7 +394103,9 @@
       "all_keys": [
         "AF2_ARK_2009",
         "AF2_ARK_2008",
-        "AF2_ARK_2007"
+        "AF2_ARK_2007",
+        "AF2_ARK_2006",
+        "AF2_ARK_2005"
       ]
     },
     "af2_arkansas_twisters": {
@@ -393896,7 +394117,9 @@
       "all_keys": [
         "AF2_ARK_2009",
         "AF2_ARK_2008",
-        "AF2_ARK_2007"
+        "AF2_ARK_2007",
+        "AF2_ARK_2006",
+        "AF2_ARK_2005"
       ]
     },
     "af2 arkansas twisters 2009": {
@@ -393936,7 +394159,9 @@
       "all_keys": [
         "AF2_BSB_2009",
         "AF2_BSB_2008",
-        "AF2_BSB_2007"
+        "AF2_BSB_2007",
+        "AF2_BSB_2006",
+        "AF2_BSB_2005"
       ]
     },
     "bos": {
@@ -393948,7 +394173,9 @@
       "all_keys": [
         "AF2_BSB_2009",
         "AF2_BSB_2008",
-        "AF2_BSB_2007"
+        "AF2_BSB_2007",
+        "AF2_BSB_2006",
+        "AF2_BSB_2005"
       ]
     },
     "af2_bsb": {
@@ -393960,7 +394187,9 @@
       "all_keys": [
         "AF2_BSB_2009",
         "AF2_BSB_2008",
-        "AF2_BSB_2007"
+        "AF2_BSB_2007",
+        "AF2_BSB_2006",
+        "AF2_BSB_2005"
       ]
     },
     "af2_bsb_2009": {
@@ -394007,7 +394236,9 @@
       "all_keys": [
         "AF2_BSB_2009",
         "AF2_BSB_2008",
-        "AF2_BSB_2007"
+        "AF2_BSB_2007",
+        "AF2_BSB_2006",
+        "AF2_BSB_2005"
       ]
     },
     "af2 bsb 2009": {
@@ -394054,7 +394285,9 @@
       "all_keys": [
         "AF2_BSB_2009",
         "AF2_BSB_2008",
-        "AF2_BSB_2007"
+        "AF2_BSB_2007",
+        "AF2_BSB_2006",
+        "AF2_BSB_2005"
       ]
     },
     "af2_bossier-shreveport_battle_wings": {
@@ -394066,7 +394299,9 @@
       "all_keys": [
         "AF2_BSB_2009",
         "AF2_BSB_2008",
-        "AF2_BSB_2007"
+        "AF2_BSB_2007",
+        "AF2_BSB_2006",
+        "AF2_BSB_2005"
       ]
     },
     "af2 bossier-shreveport battle wings 2009": {
@@ -394106,7 +394341,9 @@
       "all_keys": [
         "AF2_RGV_2009",
         "AF2_RGV_2008",
-        "AF2_RGV_2007"
+        "AF2_RGV_2007",
+        "AF2_RGV_2006",
+        "AF2_RGV_2005"
       ]
     },
     "af2_rgv_2009": {
@@ -394139,7 +394376,9 @@
       "all_keys": [
         "AF2_RGV_2009",
         "AF2_RGV_2008",
-        "AF2_RGV_2007"
+        "AF2_RGV_2007",
+        "AF2_RGV_2006",
+        "AF2_RGV_2005"
       ]
     },
     "af2 rgv 2009": {
@@ -394172,7 +394411,9 @@
       "all_keys": [
         "AF2_RGV_2009",
         "AF2_RGV_2008",
-        "AF2_RGV_2007"
+        "AF2_RGV_2007",
+        "AF2_RGV_2006",
+        "AF2_RGV_2005"
       ]
     },
     "af2_rio_grande_valley_dorados": {
@@ -394184,7 +394425,9 @@
       "all_keys": [
         "AF2_RGV_2009",
         "AF2_RGV_2008",
-        "AF2_RGV_2007"
+        "AF2_RGV_2007",
+        "AF2_RGV_2006",
+        "AF2_RGV_2005"
       ]
     },
     "af2 rio grande valley dorados 2009": {
@@ -394406,7 +394649,8 @@
       "all_keys": [
         "AF2_SPO_2009",
         "AF2_SPO_2008",
-        "AF2_SPO_2007"
+        "AF2_SPO_2007",
+        "AF2_SPO_2006"
       ]
     },
     "af2_spo_2009": {
@@ -394439,7 +394683,8 @@
       "all_keys": [
         "AF2_SPO_2009",
         "AF2_SPO_2008",
-        "AF2_SPO_2007"
+        "AF2_SPO_2007",
+        "AF2_SPO_2006"
       ]
     },
     "af2 spo 2009": {
@@ -394472,7 +394717,8 @@
       "all_keys": [
         "AF2_SPO_2009",
         "AF2_SPO_2008",
-        "AF2_SPO_2007"
+        "AF2_SPO_2007",
+        "AF2_SPO_2006"
       ]
     },
     "af2_spokane_shock": {
@@ -394484,7 +394730,8 @@
       "all_keys": [
         "AF2_SPO_2009",
         "AF2_SPO_2008",
-        "AF2_SPO_2007"
+        "AF2_SPO_2007",
+        "AF2_SPO_2006"
       ]
     },
     "af2 spokane shock 2009": {
@@ -394678,7 +394925,8 @@
       "all_keys": [
         "AF2_STO_2009",
         "AF2_STO_2008",
-        "AF2_STO_2007"
+        "AF2_STO_2007",
+        "AF2_STO_2006"
       ]
     },
     "af2_sto_2009": {
@@ -394711,7 +394959,8 @@
       "all_keys": [
         "AF2_STO_2009",
         "AF2_STO_2008",
-        "AF2_STO_2007"
+        "AF2_STO_2007",
+        "AF2_STO_2006"
       ]
     },
     "af2 sto 2009": {
@@ -394730,7 +394979,8 @@
       "all_keys": [
         "AF2_STO_2009",
         "AF2_STO_2008",
-        "AF2_STO_2007"
+        "AF2_STO_2007",
+        "AF2_STO_2006"
       ]
     },
     "stockton_lightning": {
@@ -394742,7 +394992,8 @@
       "all_keys": [
         "AF2_STO_2009",
         "AF2_STO_2008",
-        "AF2_STO_2007"
+        "AF2_STO_2007",
+        "AF2_STO_2006"
       ]
     },
     "stockton lightning 2009": {
@@ -394768,7 +395019,8 @@
       "all_keys": [
         "AF2_STO_2009",
         "AF2_STO_2008",
-        "AF2_STO_2007"
+        "AF2_STO_2007",
+        "AF2_STO_2006"
       ]
     },
     "af2_stockton_lightning": {
@@ -394780,7 +395032,8 @@
       "all_keys": [
         "AF2_STO_2009",
         "AF2_STO_2008",
-        "AF2_STO_2007"
+        "AF2_STO_2007",
+        "AF2_STO_2006"
       ]
     },
     "af2 stockton lightning 2009": {
@@ -394978,7 +395231,9 @@
       "all_keys": [
         "AF2_CVC_2009",
         "AF2_CVC_2008",
-        "AF2_CVC_2007"
+        "AF2_CVC_2007",
+        "AF2_CVC_2006",
+        "AF2_CVC_2005"
       ]
     },
     "af2_cvc_2009": {
@@ -395011,7 +395266,9 @@
       "all_keys": [
         "AF2_CVC_2009",
         "AF2_CVC_2008",
-        "AF2_CVC_2007"
+        "AF2_CVC_2007",
+        "AF2_CVC_2006",
+        "AF2_CVC_2005"
       ]
     },
     "af2 cvc 2009": {
@@ -395030,7 +395287,9 @@
       "all_keys": [
         "AF2_CVC_2009",
         "AF2_CVC_2008",
-        "AF2_CVC_2007"
+        "AF2_CVC_2007",
+        "AF2_CVC_2006",
+        "AF2_CVC_2005"
       ]
     },
     "central_valley_coyotes": {
@@ -395042,7 +395301,9 @@
       "all_keys": [
         "AF2_CVC_2009",
         "AF2_CVC_2008",
-        "AF2_CVC_2007"
+        "AF2_CVC_2007",
+        "AF2_CVC_2006",
+        "AF2_CVC_2005"
       ]
     },
     "central valley coyotes 2009": {
@@ -395068,7 +395329,9 @@
       "all_keys": [
         "AF2_CVC_2009",
         "AF2_CVC_2008",
-        "AF2_CVC_2007"
+        "AF2_CVC_2007",
+        "AF2_CVC_2006",
+        "AF2_CVC_2005"
       ]
     },
     "af2_central_valley_coyotes": {
@@ -395080,7 +395343,9 @@
       "all_keys": [
         "AF2_CVC_2009",
         "AF2_CVC_2008",
-        "AF2_CVC_2007"
+        "AF2_CVC_2007",
+        "AF2_CVC_2006",
+        "AF2_CVC_2005"
       ]
     },
     "af2 central valley coyotes 2009": {
@@ -395315,7 +395580,9 @@
       "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2008) — `!stats AF2_WBS_2008`",
       "all_keys": [
         "AF2_WBS_2008",
-        "AF2_WBS_2007"
+        "AF2_WBS_2007",
+        "AF2_WBS_2006",
+        "AF2_WBS_2005"
       ]
     },
     "af2_wilkes_barre_scranton_pioneers": {
@@ -395326,7 +395593,9 @@
       "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2008) — `!stats AF2_WBS_2008`",
       "all_keys": [
         "AF2_WBS_2008",
-        "AF2_WBS_2007"
+        "AF2_WBS_2007",
+        "AF2_WBS_2006",
+        "AF2_WBS_2005"
       ]
     },
     "af2 wilkes barre scranton pioneers 2007": {
@@ -395379,7 +395648,9 @@
       "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2008) — `!stats AF2_WBS_2008`",
       "all_keys": [
         "AF2_WBS_2008",
-        "AF2_WBS_2007"
+        "AF2_WBS_2007",
+        "AF2_WBS_2006",
+        "AF2_WBS_2005"
       ]
     },
     "af2_wilkes-barre_scranton_pioneers": {
@@ -395390,7 +395661,9 @@
       "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2008) — `!stats AF2_WBS_2008`",
       "all_keys": [
         "AF2_WBS_2008",
-        "AF2_WBS_2007"
+        "AF2_WBS_2007",
+        "AF2_WBS_2006",
+        "AF2_WBS_2005"
       ]
     },
     "af2 wilkes-barre scranton pioneers 2007": {
@@ -395625,7 +395898,9 @@
       "choices": "Albany Conquest (AF2, 2008) — `!stats AF2_ALB_2008`",
       "all_keys": [
         "AF2_ALB_2008",
-        "AF2_ALB_2007"
+        "AF2_ALB_2007",
+        "AF2_ALB_2006",
+        "AF2_ALB_2005"
       ]
     },
     "albany_conquest": {
@@ -395636,7 +395911,9 @@
       "choices": "Albany Conquest (AF2, 2008) — `!stats AF2_ALB_2008`",
       "all_keys": [
         "AF2_ALB_2008",
-        "AF2_ALB_2007"
+        "AF2_ALB_2007",
+        "AF2_ALB_2006",
+        "AF2_ALB_2005"
       ]
     },
     "albany conquest 2007": {
@@ -395661,7 +395938,9 @@
       "choices": "Albany Conquest (AF2, 2008) — `!stats AF2_ALB_2008`",
       "all_keys": [
         "AF2_ALB_2008",
-        "AF2_ALB_2007"
+        "AF2_ALB_2007",
+        "AF2_ALB_2006",
+        "AF2_ALB_2005"
       ]
     },
     "af2_albany_conquest": {
@@ -395672,7 +395951,9 @@
       "choices": "Albany Conquest (AF2, 2008) — `!stats AF2_ALB_2008`",
       "all_keys": [
         "AF2_ALB_2008",
-        "AF2_ALB_2007"
+        "AF2_ALB_2007",
+        "AF2_ALB_2006",
+        "AF2_ALB_2005"
       ]
     },
     "af2 albany conquest 2007": {
@@ -395809,7 +396090,9 @@
       "choices": "Louisville Fire (AF2, 2008) — `!stats AF2_LOU_2008`",
       "all_keys": [
         "AF2_LOU_2008",
-        "AF2_LOU_2007"
+        "AF2_LOU_2007",
+        "AF2_LOU_2006",
+        "AF2_LOU_2005"
       ]
     },
     "af2_lou_2007": {
@@ -395841,7 +396124,9 @@
       "choices": "Louisville Fire (AF2, 2008) — `!stats AF2_LOU_2008`",
       "all_keys": [
         "AF2_LOU_2008",
-        "AF2_LOU_2007"
+        "AF2_LOU_2007",
+        "AF2_LOU_2006",
+        "AF2_LOU_2005"
       ]
     },
     "af2 lou 2007": {
@@ -395859,7 +396144,9 @@
       "choices": "Louisville Fire (AF2, 2008) — `!stats AF2_LOU_2008`",
       "all_keys": [
         "AF2_LOU_2008",
-        "AF2_LOU_2007"
+        "AF2_LOU_2007",
+        "AF2_LOU_2006",
+        "AF2_LOU_2005"
       ]
     },
     "louisville_fire": {
@@ -395870,7 +396157,9 @@
       "choices": "Louisville Fire (AF2, 2008) — `!stats AF2_LOU_2008`",
       "all_keys": [
         "AF2_LOU_2008",
-        "AF2_LOU_2007"
+        "AF2_LOU_2007",
+        "AF2_LOU_2006",
+        "AF2_LOU_2005"
       ]
     },
     "louisville fire 2007": {
@@ -395895,7 +396184,9 @@
       "choices": "Louisville Fire (AF2, 2008) — `!stats AF2_LOU_2008`",
       "all_keys": [
         "AF2_LOU_2008",
-        "AF2_LOU_2007"
+        "AF2_LOU_2007",
+        "AF2_LOU_2006",
+        "AF2_LOU_2005"
       ]
     },
     "af2_louisville_fire": {
@@ -395906,7 +396197,9 @@
       "choices": "Louisville Fire (AF2, 2008) — `!stats AF2_LOU_2008`",
       "all_keys": [
         "AF2_LOU_2008",
-        "AF2_LOU_2007"
+        "AF2_LOU_2007",
+        "AF2_LOU_2006",
+        "AF2_LOU_2005"
       ]
     },
     "af2 louisville fire 2007": {
@@ -396579,7 +396872,12 @@
       "keys": [
         "AF2_BAK_2007"
       ],
-      "choices": "Bakersfield Blitz (AF2, 2007) — `!stats AF2_BAK_2007`"
+      "choices": "Bakersfield Blitz (AF2, 2007) — `!stats AF2_BAK_2007`",
+      "all_keys": [
+        "AF2_BAK_2007",
+        "AF2_BAK_2006",
+        "AF2_BAK_2005"
+      ]
     },
     "af2_bak_2007": {
       "count": 1,
@@ -396607,7 +396905,12 @@
       "keys": [
         "AF2_BAK_2007"
       ],
-      "choices": "Bakersfield Blitz (AF2, 2007) — `!stats AF2_BAK_2007`"
+      "choices": "Bakersfield Blitz (AF2, 2007) — `!stats AF2_BAK_2007`",
+      "all_keys": [
+        "AF2_BAK_2007",
+        "AF2_BAK_2006",
+        "AF2_BAK_2005"
+      ]
     },
     "af2 bak 2007": {
       "count": 1,
@@ -396621,14 +396924,24 @@
       "keys": [
         "AF2_BAK_2007"
       ],
-      "choices": "Bakersfield Blitz (AF2, 2007) — `!stats AF2_BAK_2007`"
+      "choices": "Bakersfield Blitz (AF2, 2007) — `!stats AF2_BAK_2007`",
+      "all_keys": [
+        "AF2_BAK_2007",
+        "AF2_BAK_2006",
+        "AF2_BAK_2005"
+      ]
     },
     "bakersfield_blitz": {
       "count": 1,
       "keys": [
         "AF2_BAK_2007"
       ],
-      "choices": "Bakersfield Blitz (AF2, 2007) — `!stats AF2_BAK_2007`"
+      "choices": "Bakersfield Blitz (AF2, 2007) — `!stats AF2_BAK_2007`",
+      "all_keys": [
+        "AF2_BAK_2007",
+        "AF2_BAK_2006",
+        "AF2_BAK_2005"
+      ]
     },
     "bakersfield blitz 2007": {
       "count": 1,
@@ -396649,14 +396962,24 @@
       "keys": [
         "AF2_BAK_2007"
       ],
-      "choices": "Bakersfield Blitz (AF2, 2007) — `!stats AF2_BAK_2007`"
+      "choices": "Bakersfield Blitz (AF2, 2007) — `!stats AF2_BAK_2007`",
+      "all_keys": [
+        "AF2_BAK_2007",
+        "AF2_BAK_2006",
+        "AF2_BAK_2005"
+      ]
     },
     "af2_bakersfield_blitz": {
       "count": 1,
       "keys": [
         "AF2_BAK_2007"
       ],
-      "choices": "Bakersfield Blitz (AF2, 2007) — `!stats AF2_BAK_2007`"
+      "choices": "Bakersfield Blitz (AF2, 2007) — `!stats AF2_BAK_2007`",
+      "all_keys": [
+        "AF2_BAK_2007",
+        "AF2_BAK_2006",
+        "AF2_BAK_2005"
+      ]
     },
     "af2 bakersfield blitz 2007": {
       "count": 1,
@@ -396691,14 +397014,22 @@
       "keys": [
         "AF2_EVE_2007"
       ],
-      "choices": "Everett Hawks (AF2, 2007) — `!stats AF2_EVE_2007`"
+      "choices": "Everett Hawks (AF2, 2007) — `!stats AF2_EVE_2007`",
+      "all_keys": [
+        "AF2_EVE_2007",
+        "AF2_EVE_2006"
+      ]
     },
     "af2_eve": {
       "count": 1,
       "keys": [
         "AF2_EVE_2007"
       ],
-      "choices": "Everett Hawks (AF2, 2007) — `!stats AF2_EVE_2007`"
+      "choices": "Everett Hawks (AF2, 2007) — `!stats AF2_EVE_2007`",
+      "all_keys": [
+        "AF2_EVE_2007",
+        "AF2_EVE_2006"
+      ]
     },
     "af2_eve_2007": {
       "count": 1,
@@ -396726,7 +397057,11 @@
       "keys": [
         "AF2_EVE_2007"
       ],
-      "choices": "Everett Hawks (AF2, 2007) — `!stats AF2_EVE_2007`"
+      "choices": "Everett Hawks (AF2, 2007) — `!stats AF2_EVE_2007`",
+      "all_keys": [
+        "AF2_EVE_2007",
+        "AF2_EVE_2006"
+      ]
     },
     "af2 eve 2007": {
       "count": 1,
@@ -396740,14 +397075,22 @@
       "keys": [
         "AF2_EVE_2007"
       ],
-      "choices": "Everett Hawks (AF2, 2007) — `!stats AF2_EVE_2007`"
+      "choices": "Everett Hawks (AF2, 2007) — `!stats AF2_EVE_2007`",
+      "all_keys": [
+        "AF2_EVE_2007",
+        "AF2_EVE_2006"
+      ]
     },
     "everett_hawks": {
       "count": 1,
       "keys": [
         "AF2_EVE_2007"
       ],
-      "choices": "Everett Hawks (AF2, 2007) — `!stats AF2_EVE_2007`"
+      "choices": "Everett Hawks (AF2, 2007) — `!stats AF2_EVE_2007`",
+      "all_keys": [
+        "AF2_EVE_2007",
+        "AF2_EVE_2006"
+      ]
     },
     "everett hawks 2007": {
       "count": 1,
@@ -396768,14 +397111,22 @@
       "keys": [
         "AF2_EVE_2007"
       ],
-      "choices": "Everett Hawks (AF2, 2007) — `!stats AF2_EVE_2007`"
+      "choices": "Everett Hawks (AF2, 2007) — `!stats AF2_EVE_2007`",
+      "all_keys": [
+        "AF2_EVE_2007",
+        "AF2_EVE_2006"
+      ]
     },
     "af2_everett_hawks": {
       "count": 1,
       "keys": [
         "AF2_EVE_2007"
       ],
-      "choices": "Everett Hawks (AF2, 2007) — `!stats AF2_EVE_2007`"
+      "choices": "Everett Hawks (AF2, 2007) — `!stats AF2_EVE_2007`",
+      "all_keys": [
+        "AF2_EVE_2007",
+        "AF2_EVE_2006"
+      ]
     },
     "af2 everett hawks 2007": {
       "count": 1,
@@ -397135,7 +397486,9 @@
       "choices": "Oklahoma City Yard Dawgz (AF2, 2008) — `!stats AF2_OKC_2008`",
       "all_keys": [
         "AF2_OKC_2008",
-        "AF2_OKC_2007"
+        "AF2_OKC_2007",
+        "AF2_OKC_2006",
+        "AF2_OKC_2005"
       ]
     },
     "af2_oklahoma_city_yarddawgz": {
@@ -397146,7 +397499,9 @@
       "choices": "Oklahoma City Yard Dawgz (AF2, 2008) — `!stats AF2_OKC_2008`",
       "all_keys": [
         "AF2_OKC_2008",
-        "AF2_OKC_2007"
+        "AF2_OKC_2007",
+        "AF2_OKC_2006",
+        "AF2_OKC_2005"
       ]
     },
     "af2 oklahoma city yarddawgz 2007": {
@@ -397591,11 +397946,17 @@
       "choices": "South Georgia Wildcats (AF2, 2007) — `!stats AF2_SGW_2007`"
     },
     "af2_ala": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AF2_ALA_2007"
+        "AF2_ALA_2007",
+        "AF2_ALA_2006"
       ],
-      "choices": "Alabama Steeldogs (AF2, 2007) — `!stats AF2_ALA_2007`"
+      "choices": "Alabama Steeldogs (AF2, 2007) — `!stats AF2_ALA_2007`\nBirmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`",
+      "all_keys": [
+        "AF2_ALA_2007",
+        "AF2_ALA_2006",
+        "AF2_ALA_2005"
+      ]
     },
     "af2_ala_2007": {
       "count": 1,
@@ -397619,11 +397980,17 @@
       "choices": "Alabama Steeldogs (AF2, 2007) — `!stats AF2_ALA_2007`"
     },
     "af2 ala": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "AF2_ALA_2007"
+        "AF2_ALA_2007",
+        "AF2_ALA_2006"
       ],
-      "choices": "Alabama Steeldogs (AF2, 2007) — `!stats AF2_ALA_2007`"
+      "choices": "Alabama Steeldogs (AF2, 2007) — `!stats AF2_ALA_2007`\nBirmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`",
+      "all_keys": [
+        "AF2_ALA_2007",
+        "AF2_ALA_2006",
+        "AF2_ALA_2005"
+      ]
     },
     "af2 ala 2007": {
       "count": 1,
@@ -400963,6 +401330,4117 @@
         "AF2_TCF_2008"
       ],
       "choices": "Tri-Cities Fever (AF2, 2008) — `!stats AF2_TCF_2008`"
+    },
+    "af2_man_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2005"
+      ],
+      "choices": "Manchester Wolves (AF2, 2005) — `!stats AF2_MAN_2005`"
+    },
+    "man 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2005"
+      ],
+      "choices": "Manchester Wolves (AF2, 2005) — `!stats AF2_MAN_2005`"
+    },
+    "man_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2005"
+      ],
+      "choices": "Manchester Wolves (AF2, 2005) — `!stats AF2_MAN_2005`"
+    },
+    "af2 man 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2005"
+      ],
+      "choices": "Manchester Wolves (AF2, 2005) — `!stats AF2_MAN_2005`"
+    },
+    "manchester wolves 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2005"
+      ],
+      "choices": "Manchester Wolves (AF2, 2005) — `!stats AF2_MAN_2005`"
+    },
+    "manchester_wolves_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2005"
+      ],
+      "choices": "Manchester Wolves (AF2, 2005) — `!stats AF2_MAN_2005`"
+    },
+    "af2 manchester wolves 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2005"
+      ],
+      "choices": "Manchester Wolves (AF2, 2005) — `!stats AF2_MAN_2005`"
+    },
+    "af2_manchester_wolves_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2005"
+      ],
+      "choices": "Manchester Wolves (AF2, 2005) — `!stats AF2_MAN_2005`"
+    },
+    "manchester wolves af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2005"
+      ],
+      "choices": "Manchester Wolves (AF2, 2005) — `!stats AF2_MAN_2005`"
+    },
+    "manchester_wolves_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2005"
+      ],
+      "choices": "Manchester Wolves (AF2, 2005) — `!stats AF2_MAN_2005`"
+    },
+    "af2_lou_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2005"
+      ],
+      "choices": "Louisville Fire (AF2, 2005) — `!stats AF2_LOU_2005`"
+    },
+    "lou 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2005"
+      ],
+      "choices": "Louisville Fire (AF2, 2005) — `!stats AF2_LOU_2005`"
+    },
+    "lou_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2005"
+      ],
+      "choices": "Louisville Fire (AF2, 2005) — `!stats AF2_LOU_2005`"
+    },
+    "af2 lou 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2005"
+      ],
+      "choices": "Louisville Fire (AF2, 2005) — `!stats AF2_LOU_2005`"
+    },
+    "louisville fire 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2005"
+      ],
+      "choices": "Louisville Fire (AF2, 2005) — `!stats AF2_LOU_2005`"
+    },
+    "louisville_fire_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2005"
+      ],
+      "choices": "Louisville Fire (AF2, 2005) — `!stats AF2_LOU_2005`"
+    },
+    "af2 louisville fire 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2005"
+      ],
+      "choices": "Louisville Fire (AF2, 2005) — `!stats AF2_LOU_2005`"
+    },
+    "af2_louisville_fire_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2005"
+      ],
+      "choices": "Louisville Fire (AF2, 2005) — `!stats AF2_LOU_2005`"
+    },
+    "louisville fire af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2005"
+      ],
+      "choices": "Louisville Fire (AF2, 2005) — `!stats AF2_LOU_2005`"
+    },
+    "louisville_fire_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2005"
+      ],
+      "choices": "Louisville Fire (AF2, 2005) — `!stats AF2_LOU_2005`"
+    },
+    "af2_gbb_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2005"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2005) — `!stats AF2_GBB_2005`"
+    },
+    "gbb 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2005"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2005) — `!stats AF2_GBB_2005`"
+    },
+    "gbb_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2005"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2005) — `!stats AF2_GBB_2005`"
+    },
+    "af2 gbb 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2005"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2005) — `!stats AF2_GBB_2005`"
+    },
+    "gb 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2005"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2005) — `!stats AF2_GBB_2005`"
+    },
+    "gb_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2005"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2005) — `!stats AF2_GBB_2005`"
+    },
+    "af2 gb": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2006"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2006) — `!stats AF2_GBB_2006`",
+      "all_keys": [
+        "AF2_GBB_2006",
+        "AF2_GBB_2005"
+      ]
+    },
+    "af2_gb": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2006"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2006) — `!stats AF2_GBB_2006`",
+      "all_keys": [
+        "AF2_GBB_2006",
+        "AF2_GBB_2005"
+      ]
+    },
+    "af2 gb 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2005"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2005) — `!stats AF2_GBB_2005`"
+    },
+    "af2_gb_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2005"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2005) — `!stats AF2_GBB_2005`"
+    },
+    "green bay blizzard 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2005"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2005) — `!stats AF2_GBB_2005`"
+    },
+    "green_bay_blizzard_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2005"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2005) — `!stats AF2_GBB_2005`"
+    },
+    "af2 green bay blizzard 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2005"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2005) — `!stats AF2_GBB_2005`"
+    },
+    "af2_green_bay_blizzard_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2005"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2005) — `!stats AF2_GBB_2005`"
+    },
+    "green bay blizzard af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2005"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2005) — `!stats AF2_GBB_2005`"
+    },
+    "green_bay_blizzard_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2005"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2005) — `!stats AF2_GBB_2005`"
+    },
+    "af2_wbs_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "wbs 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "wbs_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "af2 wbs 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "wilkes-barre/scranton pioneers 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "wilkes-barre/scranton_pioneers_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "af2 wilkes-barre/scranton pioneers 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "af2_wilkes-barre/scranton_pioneers_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "wilkes-barre/scranton pioneers af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "wilkes-barre/scranton_pioneers_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "wilkes barre scranton pioneers 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "wilkes_barre_scranton_pioneers_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "af2 wilkes barre scranton pioneers 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "af2_wilkes_barre_scranton_pioneers_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "wilkes barre scranton pioneers af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "wilkes_barre_scranton_pioneers_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "wilkes-barre scranton pioneers 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "wilkes-barre_scranton_pioneers_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "af2 wilkes-barre scranton pioneers 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "af2_wilkes-barre_scranton_pioneers_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "wilkes-barre scranton pioneers af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "wilkes-barre_scranton_pioneers_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2005"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2005) — `!stats AF2_WBS_2005`"
+    },
+    "af2_alb_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2005"
+      ],
+      "choices": "Albany Conquest (AF2, 2005) — `!stats AF2_ALB_2005`"
+    },
+    "alb 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2005"
+      ],
+      "choices": "Albany Conquest (AF2, 2005) — `!stats AF2_ALB_2005`"
+    },
+    "alb_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2005"
+      ],
+      "choices": "Albany Conquest (AF2, 2005) — `!stats AF2_ALB_2005`"
+    },
+    "af2 alb 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2005"
+      ],
+      "choices": "Albany Conquest (AF2, 2005) — `!stats AF2_ALB_2005`"
+    },
+    "albany conquest 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2005"
+      ],
+      "choices": "Albany Conquest (AF2, 2005) — `!stats AF2_ALB_2005`"
+    },
+    "albany_conquest_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2005"
+      ],
+      "choices": "Albany Conquest (AF2, 2005) — `!stats AF2_ALB_2005`"
+    },
+    "af2 albany conquest 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2005"
+      ],
+      "choices": "Albany Conquest (AF2, 2005) — `!stats AF2_ALB_2005`"
+    },
+    "af2_albany_conquest_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2005"
+      ],
+      "choices": "Albany Conquest (AF2, 2005) — `!stats AF2_ALB_2005`"
+    },
+    "albany conquest af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2005"
+      ],
+      "choices": "Albany Conquest (AF2, 2005) — `!stats AF2_ALB_2005`"
+    },
+    "albany_conquest_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2005"
+      ],
+      "choices": "Albany Conquest (AF2, 2005) — `!stats AF2_ALB_2005`"
+    },
+    "af2_ffc_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2005"
+      ],
+      "choices": "Florida Firecats (AF2, 2005) — `!stats AF2_FFC_2005`"
+    },
+    "ffc 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2005"
+      ],
+      "choices": "Florida Firecats (AF2, 2005) — `!stats AF2_FFC_2005`"
+    },
+    "ffc_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2005"
+      ],
+      "choices": "Florida Firecats (AF2, 2005) — `!stats AF2_FFC_2005`"
+    },
+    "af2 ffc 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2005"
+      ],
+      "choices": "Florida Firecats (AF2, 2005) — `!stats AF2_FFC_2005`"
+    },
+    "ffi 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2005"
+      ],
+      "choices": "Florida Firecats (AF2, 2005) — `!stats AF2_FFC_2005`"
+    },
+    "ffi_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2005"
+      ],
+      "choices": "Florida Firecats (AF2, 2005) — `!stats AF2_FFC_2005`"
+    },
+    "af2 ffi": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2006"
+      ],
+      "choices": "Florida Firecats (AF2, 2006) — `!stats AF2_FFC_2006`",
+      "all_keys": [
+        "AF2_FFC_2006",
+        "AF2_FFC_2005"
+      ]
+    },
+    "af2_ffi": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2006"
+      ],
+      "choices": "Florida Firecats (AF2, 2006) — `!stats AF2_FFC_2006`",
+      "all_keys": [
+        "AF2_FFC_2006",
+        "AF2_FFC_2005"
+      ]
+    },
+    "af2 ffi 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2005"
+      ],
+      "choices": "Florida Firecats (AF2, 2005) — `!stats AF2_FFC_2005`"
+    },
+    "af2_ffi_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2005"
+      ],
+      "choices": "Florida Firecats (AF2, 2005) — `!stats AF2_FFC_2005`"
+    },
+    "florida firecats 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2005"
+      ],
+      "choices": "Florida Firecats (AF2, 2005) — `!stats AF2_FFC_2005`"
+    },
+    "florida_firecats_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2005"
+      ],
+      "choices": "Florida Firecats (AF2, 2005) — `!stats AF2_FFC_2005`"
+    },
+    "af2 florida firecats 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2005"
+      ],
+      "choices": "Florida Firecats (AF2, 2005) — `!stats AF2_FFC_2005`"
+    },
+    "af2_florida_firecats_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2005"
+      ],
+      "choices": "Florida Firecats (AF2, 2005) — `!stats AF2_FFC_2005`"
+    },
+    "florida firecats af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2005"
+      ],
+      "choices": "Florida Firecats (AF2, 2005) — `!stats AF2_FFC_2005`"
+    },
+    "florida_firecats_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2005"
+      ],
+      "choices": "Florida Firecats (AF2, 2005) — `!stats AF2_FFC_2005`"
+    },
+    "af2_mac": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2006"
+      ],
+      "choices": "Macon Knights (AF2, 2006) — `!stats AF2_MAC_2006`",
+      "all_keys": [
+        "AF2_MAC_2006",
+        "AF2_MAC_2005"
+      ]
+    },
+    "af2_mac_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2005"
+      ],
+      "choices": "Macon Knights (AF2, 2005) — `!stats AF2_MAC_2005`"
+    },
+    "mac 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2005"
+      ],
+      "choices": "Macon Knights (AF2, 2005) — `!stats AF2_MAC_2005`"
+    },
+    "mac_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2005"
+      ],
+      "choices": "Macon Knights (AF2, 2005) — `!stats AF2_MAC_2005`"
+    },
+    "af2 mac": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2006"
+      ],
+      "choices": "Macon Knights (AF2, 2006) — `!stats AF2_MAC_2006`",
+      "all_keys": [
+        "AF2_MAC_2006",
+        "AF2_MAC_2005"
+      ]
+    },
+    "af2 mac 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2005"
+      ],
+      "choices": "Macon Knights (AF2, 2005) — `!stats AF2_MAC_2005`"
+    },
+    "macon knights": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2006"
+      ],
+      "choices": "Macon Knights (AF2, 2006) — `!stats AF2_MAC_2006`",
+      "all_keys": [
+        "AF2_MAC_2006",
+        "AF2_MAC_2005"
+      ]
+    },
+    "macon_knights": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2006"
+      ],
+      "choices": "Macon Knights (AF2, 2006) — `!stats AF2_MAC_2006`",
+      "all_keys": [
+        "AF2_MAC_2006",
+        "AF2_MAC_2005"
+      ]
+    },
+    "macon knights 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2005"
+      ],
+      "choices": "Macon Knights (AF2, 2005) — `!stats AF2_MAC_2005`"
+    },
+    "macon_knights_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2005"
+      ],
+      "choices": "Macon Knights (AF2, 2005) — `!stats AF2_MAC_2005`"
+    },
+    "af2 macon knights": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2006"
+      ],
+      "choices": "Macon Knights (AF2, 2006) — `!stats AF2_MAC_2006`",
+      "all_keys": [
+        "AF2_MAC_2006",
+        "AF2_MAC_2005"
+      ]
+    },
+    "af2_macon_knights": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2006"
+      ],
+      "choices": "Macon Knights (AF2, 2006) — `!stats AF2_MAC_2006`",
+      "all_keys": [
+        "AF2_MAC_2006",
+        "AF2_MAC_2005"
+      ]
+    },
+    "af2 macon knights 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2005"
+      ],
+      "choices": "Macon Knights (AF2, 2005) — `!stats AF2_MAC_2005`"
+    },
+    "af2_macon_knights_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2005"
+      ],
+      "choices": "Macon Knights (AF2, 2005) — `!stats AF2_MAC_2005`"
+    },
+    "macon knights af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2005"
+      ],
+      "choices": "Macon Knights (AF2, 2005) — `!stats AF2_MAC_2005`"
+    },
+    "macon_knights_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2005"
+      ],
+      "choices": "Macon Knights (AF2, 2005) — `!stats AF2_MAC_2005`"
+    },
+    "af2_ark_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2005"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2005) — `!stats AF2_ARK_2005`"
+    },
+    "ark 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2005"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2005) — `!stats AF2_ARK_2005`"
+    },
+    "ark_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2005"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2005) — `!stats AF2_ARK_2005`"
+    },
+    "af2 ark 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2005"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2005) — `!stats AF2_ARK_2005`"
+    },
+    "arkansas twisters 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2005"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2005) — `!stats AF2_ARK_2005`"
+    },
+    "arkansas_twisters_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2005"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2005) — `!stats AF2_ARK_2005`"
+    },
+    "af2 arkansas twisters 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2005"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2005) — `!stats AF2_ARK_2005`"
+    },
+    "af2_arkansas_twisters_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2005"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2005) — `!stats AF2_ARK_2005`"
+    },
+    "arkansas twisters af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2005"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2005) — `!stats AF2_ARK_2005`"
+    },
+    "arkansas_twisters_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2005"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2005) — `!stats AF2_ARK_2005`"
+    },
+    "af2_sgw_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2005"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2005) — `!stats AF2_SGW_2005`"
+    },
+    "sgw 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2005"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2005) — `!stats AF2_SGW_2005`"
+    },
+    "sgw_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2005"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2005) — `!stats AF2_SGW_2005`"
+    },
+    "af2 sgw 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2005"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2005) — `!stats AF2_SGW_2005`"
+    },
+    "sg 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2005"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2005) — `!stats AF2_SGW_2005`"
+    },
+    "sg_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2005"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2005) — `!stats AF2_SGW_2005`"
+    },
+    "af2 sg": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2006"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2006) — `!stats AF2_SGW_2006`",
+      "all_keys": [
+        "AF2_SGW_2006",
+        "AF2_SGW_2005"
+      ]
+    },
+    "af2_sg": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2006"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2006) — `!stats AF2_SGW_2006`",
+      "all_keys": [
+        "AF2_SGW_2006",
+        "AF2_SGW_2005"
+      ]
+    },
+    "af2 sg 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2005"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2005) — `!stats AF2_SGW_2005`"
+    },
+    "af2_sg_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2005"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2005) — `!stats AF2_SGW_2005`"
+    },
+    "south georgia wildcats 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2005"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2005) — `!stats AF2_SGW_2005`"
+    },
+    "south_georgia_wildcats_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2005"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2005) — `!stats AF2_SGW_2005`"
+    },
+    "af2 south georgia wildcats 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2005"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2005) — `!stats AF2_SGW_2005`"
+    },
+    "af2_south_georgia_wildcats_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2005"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2005) — `!stats AF2_SGW_2005`"
+    },
+    "south georgia wildcats af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2005"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2005) — `!stats AF2_SGW_2005`"
+    },
+    "south_georgia_wildcats_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2005"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2005) — `!stats AF2_SGW_2005`"
+    },
+    "af2_ala_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2005"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2005) — `!stats AF2_ALA_2005`"
+    },
+    "ala 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2005"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2005) — `!stats AF2_ALA_2005`"
+    },
+    "ala_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2005"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2005) — `!stats AF2_ALA_2005`"
+    },
+    "af2 ala 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2005"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2005) — `!stats AF2_ALA_2005`"
+    },
+    "birmingham steeldogs": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2006"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`",
+      "all_keys": [
+        "AF2_ALA_2006",
+        "AF2_ALA_2005"
+      ]
+    },
+    "birmingham_steeldogs": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2006"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`",
+      "all_keys": [
+        "AF2_ALA_2006",
+        "AF2_ALA_2005"
+      ]
+    },
+    "birmingham steeldogs 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2005"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2005) — `!stats AF2_ALA_2005`"
+    },
+    "birmingham_steeldogs_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2005"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2005) — `!stats AF2_ALA_2005`"
+    },
+    "af2 birmingham steeldogs": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2006"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`",
+      "all_keys": [
+        "AF2_ALA_2006",
+        "AF2_ALA_2005"
+      ]
+    },
+    "af2_birmingham_steeldogs": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2006"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`",
+      "all_keys": [
+        "AF2_ALA_2006",
+        "AF2_ALA_2005"
+      ]
+    },
+    "af2 birmingham steeldogs 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2005"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2005) — `!stats AF2_ALA_2005`"
+    },
+    "af2_birmingham_steeldogs_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2005"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2005) — `!stats AF2_ALA_2005`"
+    },
+    "birmingham steeldogs af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2005"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2005) — `!stats AF2_ALA_2005`"
+    },
+    "birmingham_steeldogs_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2005"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2005) — `!stats AF2_ALA_2005`"
+    },
+    "af2_mem": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`",
+      "all_keys": [
+        "AF2_MEM_2006",
+        "AF2_MEM_2005"
+      ]
+    },
+    "af2_mem_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2005"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2005) — `!stats AF2_MEM_2005`"
+    },
+    "mem 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2005"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2005) — `!stats AF2_MEM_2005`"
+    },
+    "mem_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2005"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2005) — `!stats AF2_MEM_2005`"
+    },
+    "af2 mem": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`",
+      "all_keys": [
+        "AF2_MEM_2006",
+        "AF2_MEM_2005"
+      ]
+    },
+    "af2 mem 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2005"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2005) — `!stats AF2_MEM_2005`"
+    },
+    "memphis xplorers": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`",
+      "all_keys": [
+        "AF2_MEM_2006",
+        "AF2_MEM_2005"
+      ]
+    },
+    "memphis_xplorers": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`",
+      "all_keys": [
+        "AF2_MEM_2006",
+        "AF2_MEM_2005"
+      ]
+    },
+    "memphis xplorers 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2005"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2005) — `!stats AF2_MEM_2005`"
+    },
+    "memphis_xplorers_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2005"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2005) — `!stats AF2_MEM_2005`"
+    },
+    "af2 memphis xplorers": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`",
+      "all_keys": [
+        "AF2_MEM_2006",
+        "AF2_MEM_2005"
+      ]
+    },
+    "af2_memphis_xplorers": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`",
+      "all_keys": [
+        "AF2_MEM_2006",
+        "AF2_MEM_2005"
+      ]
+    },
+    "af2 memphis xplorers 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2005"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2005) — `!stats AF2_MEM_2005`"
+    },
+    "af2_memphis_xplorers_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2005"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2005) — `!stats AF2_MEM_2005`"
+    },
+    "memphis xplorers af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2005"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2005) — `!stats AF2_MEM_2005`"
+    },
+    "memphis_xplorers_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2005"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2005) — `!stats AF2_MEM_2005`"
+    },
+    "memphis explorers": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`",
+      "all_keys": [
+        "AF2_MEM_2006",
+        "AF2_MEM_2005"
+      ]
+    },
+    "memphis_explorers": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`",
+      "all_keys": [
+        "AF2_MEM_2006",
+        "AF2_MEM_2005"
+      ]
+    },
+    "memphis explorers 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2005"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2005) — `!stats AF2_MEM_2005`"
+    },
+    "memphis_explorers_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2005"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2005) — `!stats AF2_MEM_2005`"
+    },
+    "af2 memphis explorers": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`",
+      "all_keys": [
+        "AF2_MEM_2006",
+        "AF2_MEM_2005"
+      ]
+    },
+    "af2_memphis_explorers": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`",
+      "all_keys": [
+        "AF2_MEM_2006",
+        "AF2_MEM_2005"
+      ]
+    },
+    "af2 memphis explorers 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2005"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2005) — `!stats AF2_MEM_2005`"
+    },
+    "af2_memphis_explorers_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2005"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2005) — `!stats AF2_MEM_2005`"
+    },
+    "memphis explorers af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2005"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2005) — `!stats AF2_MEM_2005`"
+    },
+    "memphis_explorers_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2005"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2005) — `!stats AF2_MEM_2005`"
+    },
+    "af2_okc_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "okc 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "okc_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "af2 okc 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "ocy 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "ocy_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "af2 ocy": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`",
+      "all_keys": [
+        "AF2_OKC_2006",
+        "AF2_OKC_2005"
+      ]
+    },
+    "af2_ocy": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`",
+      "all_keys": [
+        "AF2_OKC_2006",
+        "AF2_OKC_2005"
+      ]
+    },
+    "af2 ocy 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "af2_ocy_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "oklahoma city yard dawgz 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "oklahoma_city_yard_dawgz_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "af2 oklahoma city yard dawgz 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "af2_oklahoma_city_yard_dawgz_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "oklahoma city yard dawgz af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "oklahoma_city_yard_dawgz_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "oklahoma city yarddawgz 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "oklahoma_city_yarddawgz_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "af2 oklahoma city yarddawgz 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "af2_oklahoma_city_yarddawgz_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "oklahoma city yarddawgz af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "oklahoma_city_yarddawgz_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2005"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2005) — `!stats AF2_OKC_2005`"
+    },
+    "af2_qcs_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2005"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2005) — `!stats AF2_QCS_2005`"
+    },
+    "qcs 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2005"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2005) — `!stats AF2_QCS_2005`"
+    },
+    "qcs_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2005"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2005) — `!stats AF2_QCS_2005`"
+    },
+    "af2 qcs 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2005"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2005) — `!stats AF2_QCS_2005`"
+    },
+    "qc 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2005"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2005) — `!stats AF2_QCS_2005`"
+    },
+    "qc_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2005"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2005) — `!stats AF2_QCS_2005`"
+    },
+    "af2 qc": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2006"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2006) — `!stats AF2_QCS_2006`",
+      "all_keys": [
+        "AF2_QCS_2006",
+        "AF2_QCS_2005"
+      ]
+    },
+    "af2_qc": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2006"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2006) — `!stats AF2_QCS_2006`",
+      "all_keys": [
+        "AF2_QCS_2006",
+        "AF2_QCS_2005"
+      ]
+    },
+    "af2 qc 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2005"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2005) — `!stats AF2_QCS_2005`"
+    },
+    "af2_qc_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2005"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2005) — `!stats AF2_QCS_2005`"
+    },
+    "quad city steamwheelers 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2005"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2005) — `!stats AF2_QCS_2005`"
+    },
+    "quad_city_steamwheelers_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2005"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2005) — `!stats AF2_QCS_2005`"
+    },
+    "af2 quad city steamwheelers 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2005"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2005) — `!stats AF2_QCS_2005`"
+    },
+    "af2_quad_city_steamwheelers_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2005"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2005) — `!stats AF2_QCS_2005`"
+    },
+    "quad city steamwheelers af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2005"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2005) — `!stats AF2_QCS_2005`"
+    },
+    "quad_city_steamwheelers_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2005"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2005) — `!stats AF2_QCS_2005`"
+    },
+    "af2_ama_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2005"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2005) — `!stats AF2_AMA_2005`"
+    },
+    "ama 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2005"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2005) — `!stats AF2_AMA_2005`"
+    },
+    "ama_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2005"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2005) — `!stats AF2_AMA_2005`"
+    },
+    "af2 ama 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2005"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2005) — `!stats AF2_AMA_2005`"
+    },
+    "amarillo dusters 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2005"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2005) — `!stats AF2_AMA_2005`"
+    },
+    "amarillo_dusters_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2005"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2005) — `!stats AF2_AMA_2005`"
+    },
+    "af2 amarillo dusters 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2005"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2005) — `!stats AF2_AMA_2005`"
+    },
+    "af2_amarillo_dusters_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2005"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2005) — `!stats AF2_AMA_2005`"
+    },
+    "amarillo dusters af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2005"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2005) — `!stats AF2_AMA_2005`"
+    },
+    "amarillo_dusters_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2005"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2005) — `!stats AF2_AMA_2005`"
+    },
+    "af2_bsb_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2005"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2005) — `!stats AF2_BSB_2005`"
+    },
+    "bsb 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2005"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2005) — `!stats AF2_BSB_2005`"
+    },
+    "bsb_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2005"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2005) — `!stats AF2_BSB_2005`"
+    },
+    "af2 bsb 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2005"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2005) — `!stats AF2_BSB_2005`"
+    },
+    "bos 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2005"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2005) — `!stats AF2_BSB_2005`"
+    },
+    "bos_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2005"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2005) — `!stats AF2_BSB_2005`"
+    },
+    "af2 bos": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2006"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2006) — `!stats AF2_BSB_2006`",
+      "all_keys": [
+        "AF2_BSB_2006",
+        "AF2_BSB_2005"
+      ]
+    },
+    "af2_bos": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2006"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2006) — `!stats AF2_BSB_2006`",
+      "all_keys": [
+        "AF2_BSB_2006",
+        "AF2_BSB_2005"
+      ]
+    },
+    "af2 bos 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2005"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2005) — `!stats AF2_BSB_2005`"
+    },
+    "af2_bos_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2005"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2005) — `!stats AF2_BSB_2005`"
+    },
+    "bossier-shreveport battle wings 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2005"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2005) — `!stats AF2_BSB_2005`"
+    },
+    "bossier-shreveport_battle_wings_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2005"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2005) — `!stats AF2_BSB_2005`"
+    },
+    "af2 bossier-shreveport battle wings 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2005"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2005) — `!stats AF2_BSB_2005`"
+    },
+    "af2_bossier-shreveport_battle_wings_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2005"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2005) — `!stats AF2_BSB_2005`"
+    },
+    "bossier-shreveport battle wings af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2005"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2005) — `!stats AF2_BSB_2005`"
+    },
+    "bossier-shreveport_battle_wings_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2005"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2005) — `!stats AF2_BSB_2005`"
+    },
+    "af2_tul_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2005"
+      ],
+      "choices": "Tulsa Talons (AF2, 2005) — `!stats AF2_TUL_2005`"
+    },
+    "tul 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2005"
+      ],
+      "choices": "Tulsa Talons (AF2, 2005) — `!stats AF2_TUL_2005`"
+    },
+    "tul_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2005"
+      ],
+      "choices": "Tulsa Talons (AF2, 2005) — `!stats AF2_TUL_2005`"
+    },
+    "af2 tul 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2005"
+      ],
+      "choices": "Tulsa Talons (AF2, 2005) — `!stats AF2_TUL_2005`"
+    },
+    "tulsa talons 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2005"
+      ],
+      "choices": "Tulsa Talons (AF2, 2005) — `!stats AF2_TUL_2005`"
+    },
+    "tulsa_talons_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2005"
+      ],
+      "choices": "Tulsa Talons (AF2, 2005) — `!stats AF2_TUL_2005`"
+    },
+    "af2 tulsa talons 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2005"
+      ],
+      "choices": "Tulsa Talons (AF2, 2005) — `!stats AF2_TUL_2005`"
+    },
+    "af2_tulsa_talons_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2005"
+      ],
+      "choices": "Tulsa Talons (AF2, 2005) — `!stats AF2_TUL_2005`"
+    },
+    "tulsa talons af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2005"
+      ],
+      "choices": "Tulsa Talons (AF2, 2005) — `!stats AF2_TUL_2005`"
+    },
+    "tulsa_talons_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2005"
+      ],
+      "choices": "Tulsa Talons (AF2, 2005) — `!stats AF2_TUL_2005`"
+    },
+    "af2_rgv_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2005"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2005) — `!stats AF2_RGV_2005`"
+    },
+    "rgv 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2005"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2005) — `!stats AF2_RGV_2005`"
+    },
+    "rgv_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2005"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2005) — `!stats AF2_RGV_2005`"
+    },
+    "af2 rgv 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2005"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2005) — `!stats AF2_RGV_2005`"
+    },
+    "rio grande valley dorados 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2005"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2005) — `!stats AF2_RGV_2005`"
+    },
+    "rio_grande_valley_dorados_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2005"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2005) — `!stats AF2_RGV_2005`"
+    },
+    "af2 rio grande valley dorados 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2005"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2005) — `!stats AF2_RGV_2005`"
+    },
+    "af2_rio_grande_valley_dorados_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2005"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2005) — `!stats AF2_RGV_2005`"
+    },
+    "rio grande valley dorados af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2005"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2005) — `!stats AF2_RGV_2005`"
+    },
+    "rio_grande_valley_dorados_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2005"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2005) — `!stats AF2_RGV_2005`"
+    },
+    "af2_cvc_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2005"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2005) — `!stats AF2_CVC_2005`"
+    },
+    "cvc 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2005"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2005) — `!stats AF2_CVC_2005`"
+    },
+    "cvc_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2005"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2005) — `!stats AF2_CVC_2005`"
+    },
+    "af2 cvc 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2005"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2005) — `!stats AF2_CVC_2005`"
+    },
+    "central valley coyotes 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2005"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2005) — `!stats AF2_CVC_2005`"
+    },
+    "central_valley_coyotes_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2005"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2005) — `!stats AF2_CVC_2005`"
+    },
+    "af2 central valley coyotes 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2005"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2005) — `!stats AF2_CVC_2005`"
+    },
+    "af2_central_valley_coyotes_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2005"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2005) — `!stats AF2_CVC_2005`"
+    },
+    "central valley coyotes af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2005"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2005) — `!stats AF2_CVC_2005`"
+    },
+    "central_valley_coyotes_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2005"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2005) — `!stats AF2_CVC_2005`"
+    },
+    "af2_bak_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2005"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2005) — `!stats AF2_BAK_2005`"
+    },
+    "bak 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2005"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2005) — `!stats AF2_BAK_2005`"
+    },
+    "bak_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2005"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2005) — `!stats AF2_BAK_2005`"
+    },
+    "af2 bak 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2005"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2005) — `!stats AF2_BAK_2005`"
+    },
+    "bakersfield blitz 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2005"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2005) — `!stats AF2_BAK_2005`"
+    },
+    "bakersfield_blitz_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2005"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2005) — `!stats AF2_BAK_2005`"
+    },
+    "af2 bakersfield blitz 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2005"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2005) — `!stats AF2_BAK_2005`"
+    },
+    "af2_bakersfield_blitz_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2005"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2005) — `!stats AF2_BAK_2005`"
+    },
+    "bakersfield blitz af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2005"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2005) — `!stats AF2_BAK_2005`"
+    },
+    "bakersfield_blitz_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2005"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2005) — `!stats AF2_BAK_2005`"
+    },
+    "af2_sd": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "af2_sd_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "sd": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "sd 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "sd_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "af2 sd": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "af2 sd 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "san diego riptide": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "san_diego_riptide": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "san diego riptide 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "san_diego_riptide_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "af2 san diego riptide": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "af2_san_diego_riptide": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "af2 san diego riptide 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "af2_san_diego_riptide_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "san diego riptide af2 2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "san_diego_riptide_af2_2005": {
+      "count": 1,
+      "keys": [
+        "AF2_SD_2005"
+      ],
+      "choices": "San Diego Riptide (AF2, 2005) — `!stats AF2_SD_2005`"
+    },
+    "af2_gbb_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2006"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2006) — `!stats AF2_GBB_2006`"
+    },
+    "gbb 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2006"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2006) — `!stats AF2_GBB_2006`"
+    },
+    "gbb_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2006"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2006) — `!stats AF2_GBB_2006`"
+    },
+    "af2 gbb 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2006"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2006) — `!stats AF2_GBB_2006`"
+    },
+    "gb 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2006"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2006) — `!stats AF2_GBB_2006`"
+    },
+    "gb_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2006"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2006) — `!stats AF2_GBB_2006`"
+    },
+    "af2 gb 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2006"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2006) — `!stats AF2_GBB_2006`"
+    },
+    "af2_gb_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2006"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2006) — `!stats AF2_GBB_2006`"
+    },
+    "green bay blizzard 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2006"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2006) — `!stats AF2_GBB_2006`"
+    },
+    "green_bay_blizzard_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2006"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2006) — `!stats AF2_GBB_2006`"
+    },
+    "af2 green bay blizzard 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2006"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2006) — `!stats AF2_GBB_2006`"
+    },
+    "af2_green_bay_blizzard_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2006"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2006) — `!stats AF2_GBB_2006`"
+    },
+    "green bay blizzard af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2006"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2006) — `!stats AF2_GBB_2006`"
+    },
+    "green_bay_blizzard_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_GBB_2006"
+      ],
+      "choices": "Green Bay Blizzard (AF2, 2006) — `!stats AF2_GBB_2006`"
+    },
+    "af2_wbs_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "wbs 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "wbs_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "af2 wbs 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "wilkes-barre/scranton pioneers 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "wilkes-barre/scranton_pioneers_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "af2 wilkes-barre/scranton pioneers 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "af2_wilkes-barre/scranton_pioneers_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "wilkes-barre/scranton pioneers af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "wilkes-barre/scranton_pioneers_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "wilkes barre scranton pioneers 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "wilkes_barre_scranton_pioneers_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "af2 wilkes barre scranton pioneers 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "af2_wilkes_barre_scranton_pioneers_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "wilkes barre scranton pioneers af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "wilkes_barre_scranton_pioneers_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "wilkes-barre scranton pioneers 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "wilkes-barre_scranton_pioneers_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "af2 wilkes-barre scranton pioneers 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "af2_wilkes-barre_scranton_pioneers_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "wilkes-barre scranton pioneers af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "wilkes-barre_scranton_pioneers_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_WBS_2006"
+      ],
+      "choices": "Wilkes-Barre/Scranton Pioneers (AF2, 2006) — `!stats AF2_WBS_2006`"
+    },
+    "af2_lou_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2006"
+      ],
+      "choices": "Louisville Fire (AF2, 2006) — `!stats AF2_LOU_2006`"
+    },
+    "lou 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2006"
+      ],
+      "choices": "Louisville Fire (AF2, 2006) — `!stats AF2_LOU_2006`"
+    },
+    "lou_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2006"
+      ],
+      "choices": "Louisville Fire (AF2, 2006) — `!stats AF2_LOU_2006`"
+    },
+    "af2 lou 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2006"
+      ],
+      "choices": "Louisville Fire (AF2, 2006) — `!stats AF2_LOU_2006`"
+    },
+    "louisville fire 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2006"
+      ],
+      "choices": "Louisville Fire (AF2, 2006) — `!stats AF2_LOU_2006`"
+    },
+    "louisville_fire_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2006"
+      ],
+      "choices": "Louisville Fire (AF2, 2006) — `!stats AF2_LOU_2006`"
+    },
+    "af2 louisville fire 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2006"
+      ],
+      "choices": "Louisville Fire (AF2, 2006) — `!stats AF2_LOU_2006`"
+    },
+    "af2_louisville_fire_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2006"
+      ],
+      "choices": "Louisville Fire (AF2, 2006) — `!stats AF2_LOU_2006`"
+    },
+    "louisville fire af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2006"
+      ],
+      "choices": "Louisville Fire (AF2, 2006) — `!stats AF2_LOU_2006`"
+    },
+    "louisville_fire_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_LOU_2006"
+      ],
+      "choices": "Louisville Fire (AF2, 2006) — `!stats AF2_LOU_2006`"
+    },
+    "af2_man_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2006"
+      ],
+      "choices": "Manchester Wolves (AF2, 2006) — `!stats AF2_MAN_2006`"
+    },
+    "man 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2006"
+      ],
+      "choices": "Manchester Wolves (AF2, 2006) — `!stats AF2_MAN_2006`"
+    },
+    "man_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2006"
+      ],
+      "choices": "Manchester Wolves (AF2, 2006) — `!stats AF2_MAN_2006`"
+    },
+    "af2 man 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2006"
+      ],
+      "choices": "Manchester Wolves (AF2, 2006) — `!stats AF2_MAN_2006`"
+    },
+    "manchester wolves 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2006"
+      ],
+      "choices": "Manchester Wolves (AF2, 2006) — `!stats AF2_MAN_2006`"
+    },
+    "manchester_wolves_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2006"
+      ],
+      "choices": "Manchester Wolves (AF2, 2006) — `!stats AF2_MAN_2006`"
+    },
+    "af2 manchester wolves 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2006"
+      ],
+      "choices": "Manchester Wolves (AF2, 2006) — `!stats AF2_MAN_2006`"
+    },
+    "af2_manchester_wolves_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2006"
+      ],
+      "choices": "Manchester Wolves (AF2, 2006) — `!stats AF2_MAN_2006`"
+    },
+    "manchester wolves af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2006"
+      ],
+      "choices": "Manchester Wolves (AF2, 2006) — `!stats AF2_MAN_2006`"
+    },
+    "manchester_wolves_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAN_2006"
+      ],
+      "choices": "Manchester Wolves (AF2, 2006) — `!stats AF2_MAN_2006`"
+    },
+    "af2_qcs_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2006"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2006) — `!stats AF2_QCS_2006`"
+    },
+    "qcs 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2006"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2006) — `!stats AF2_QCS_2006`"
+    },
+    "qcs_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2006"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2006) — `!stats AF2_QCS_2006`"
+    },
+    "af2 qcs 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2006"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2006) — `!stats AF2_QCS_2006`"
+    },
+    "qc 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2006"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2006) — `!stats AF2_QCS_2006`"
+    },
+    "qc_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2006"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2006) — `!stats AF2_QCS_2006`"
+    },
+    "af2 qc 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2006"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2006) — `!stats AF2_QCS_2006`"
+    },
+    "af2_qc_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2006"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2006) — `!stats AF2_QCS_2006`"
+    },
+    "quad city steamwheelers 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2006"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2006) — `!stats AF2_QCS_2006`"
+    },
+    "quad_city_steamwheelers_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2006"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2006) — `!stats AF2_QCS_2006`"
+    },
+    "af2 quad city steamwheelers 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2006"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2006) — `!stats AF2_QCS_2006`"
+    },
+    "af2_quad_city_steamwheelers_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2006"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2006) — `!stats AF2_QCS_2006`"
+    },
+    "quad city steamwheelers af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2006"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2006) — `!stats AF2_QCS_2006`"
+    },
+    "quad_city_steamwheelers_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_QCS_2006"
+      ],
+      "choices": "Quad City Steamwheelers (AF2, 2006) — `!stats AF2_QCS_2006`"
+    },
+    "af2_alb_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2006"
+      ],
+      "choices": "Albany Conquest (AF2, 2006) — `!stats AF2_ALB_2006`"
+    },
+    "alb 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2006"
+      ],
+      "choices": "Albany Conquest (AF2, 2006) — `!stats AF2_ALB_2006`"
+    },
+    "alb_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2006"
+      ],
+      "choices": "Albany Conquest (AF2, 2006) — `!stats AF2_ALB_2006`"
+    },
+    "af2 alb 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2006"
+      ],
+      "choices": "Albany Conquest (AF2, 2006) — `!stats AF2_ALB_2006`"
+    },
+    "albany conquest 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2006"
+      ],
+      "choices": "Albany Conquest (AF2, 2006) — `!stats AF2_ALB_2006`"
+    },
+    "albany_conquest_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2006"
+      ],
+      "choices": "Albany Conquest (AF2, 2006) — `!stats AF2_ALB_2006`"
+    },
+    "af2 albany conquest 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2006"
+      ],
+      "choices": "Albany Conquest (AF2, 2006) — `!stats AF2_ALB_2006`"
+    },
+    "af2_albany_conquest_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2006"
+      ],
+      "choices": "Albany Conquest (AF2, 2006) — `!stats AF2_ALB_2006`"
+    },
+    "albany conquest af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2006"
+      ],
+      "choices": "Albany Conquest (AF2, 2006) — `!stats AF2_ALB_2006`"
+    },
+    "albany_conquest_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALB_2006"
+      ],
+      "choices": "Albany Conquest (AF2, 2006) — `!stats AF2_ALB_2006`"
+    },
+    "af2_ffc_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2006"
+      ],
+      "choices": "Florida Firecats (AF2, 2006) — `!stats AF2_FFC_2006`"
+    },
+    "ffc 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2006"
+      ],
+      "choices": "Florida Firecats (AF2, 2006) — `!stats AF2_FFC_2006`"
+    },
+    "ffc_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2006"
+      ],
+      "choices": "Florida Firecats (AF2, 2006) — `!stats AF2_FFC_2006`"
+    },
+    "af2 ffc 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2006"
+      ],
+      "choices": "Florida Firecats (AF2, 2006) — `!stats AF2_FFC_2006`"
+    },
+    "ffi 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2006"
+      ],
+      "choices": "Florida Firecats (AF2, 2006) — `!stats AF2_FFC_2006`"
+    },
+    "ffi_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2006"
+      ],
+      "choices": "Florida Firecats (AF2, 2006) — `!stats AF2_FFC_2006`"
+    },
+    "af2 ffi 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2006"
+      ],
+      "choices": "Florida Firecats (AF2, 2006) — `!stats AF2_FFC_2006`"
+    },
+    "af2_ffi_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2006"
+      ],
+      "choices": "Florida Firecats (AF2, 2006) — `!stats AF2_FFC_2006`"
+    },
+    "florida firecats 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2006"
+      ],
+      "choices": "Florida Firecats (AF2, 2006) — `!stats AF2_FFC_2006`"
+    },
+    "florida_firecats_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2006"
+      ],
+      "choices": "Florida Firecats (AF2, 2006) — `!stats AF2_FFC_2006`"
+    },
+    "af2 florida firecats 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2006"
+      ],
+      "choices": "Florida Firecats (AF2, 2006) — `!stats AF2_FFC_2006`"
+    },
+    "af2_florida_firecats_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2006"
+      ],
+      "choices": "Florida Firecats (AF2, 2006) — `!stats AF2_FFC_2006`"
+    },
+    "florida firecats af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2006"
+      ],
+      "choices": "Florida Firecats (AF2, 2006) — `!stats AF2_FFC_2006`"
+    },
+    "florida_firecats_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_FFC_2006"
+      ],
+      "choices": "Florida Firecats (AF2, 2006) — `!stats AF2_FFC_2006`"
+    },
+    "af2_mem_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`"
+    },
+    "mem 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`"
+    },
+    "mem_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`"
+    },
+    "af2 mem 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`"
+    },
+    "memphis xplorers 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`"
+    },
+    "memphis_xplorers_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`"
+    },
+    "af2 memphis xplorers 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`"
+    },
+    "af2_memphis_xplorers_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`"
+    },
+    "memphis xplorers af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`"
+    },
+    "memphis_xplorers_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`"
+    },
+    "memphis explorers 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`"
+    },
+    "memphis_explorers_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`"
+    },
+    "af2 memphis explorers 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`"
+    },
+    "af2_memphis_explorers_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`"
+    },
+    "memphis explorers af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`"
+    },
+    "memphis_explorers_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MEM_2006"
+      ],
+      "choices": "Memphis Xplorers (AF2, 2006) — `!stats AF2_MEM_2006`"
+    },
+    "af2_mac_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2006"
+      ],
+      "choices": "Macon Knights (AF2, 2006) — `!stats AF2_MAC_2006`"
+    },
+    "mac 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2006"
+      ],
+      "choices": "Macon Knights (AF2, 2006) — `!stats AF2_MAC_2006`"
+    },
+    "mac_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2006"
+      ],
+      "choices": "Macon Knights (AF2, 2006) — `!stats AF2_MAC_2006`"
+    },
+    "af2 mac 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2006"
+      ],
+      "choices": "Macon Knights (AF2, 2006) — `!stats AF2_MAC_2006`"
+    },
+    "macon knights 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2006"
+      ],
+      "choices": "Macon Knights (AF2, 2006) — `!stats AF2_MAC_2006`"
+    },
+    "macon_knights_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2006"
+      ],
+      "choices": "Macon Knights (AF2, 2006) — `!stats AF2_MAC_2006`"
+    },
+    "af2 macon knights 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2006"
+      ],
+      "choices": "Macon Knights (AF2, 2006) — `!stats AF2_MAC_2006`"
+    },
+    "af2_macon_knights_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2006"
+      ],
+      "choices": "Macon Knights (AF2, 2006) — `!stats AF2_MAC_2006`"
+    },
+    "macon knights af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2006"
+      ],
+      "choices": "Macon Knights (AF2, 2006) — `!stats AF2_MAC_2006`"
+    },
+    "macon_knights_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_MAC_2006"
+      ],
+      "choices": "Macon Knights (AF2, 2006) — `!stats AF2_MAC_2006`"
+    },
+    "af2_ala_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2006"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`"
+    },
+    "ala 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2006"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`"
+    },
+    "ala_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2006"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`"
+    },
+    "af2 ala 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2006"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`"
+    },
+    "birmingham steeldogs 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2006"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`"
+    },
+    "birmingham_steeldogs_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2006"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`"
+    },
+    "af2 birmingham steeldogs 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2006"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`"
+    },
+    "af2_birmingham_steeldogs_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2006"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`"
+    },
+    "birmingham steeldogs af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2006"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`"
+    },
+    "birmingham_steeldogs_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ALA_2006"
+      ],
+      "choices": "Birmingham Steeldogs (AF2, 2006) — `!stats AF2_ALA_2006`"
+    },
+    "af2_tvv_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2006"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2006) — `!stats AF2_TVV_2006`"
+    },
+    "tvv 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2006"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2006) — `!stats AF2_TVV_2006`"
+    },
+    "tvv_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2006"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2006) — `!stats AF2_TVV_2006`"
+    },
+    "af2 tvv 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2006"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2006) — `!stats AF2_TVV_2006`"
+    },
+    "ten 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2006"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2006) — `!stats AF2_TVV_2006`"
+    },
+    "ten_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2006"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2006) — `!stats AF2_TVV_2006`"
+    },
+    "af2 ten": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2006"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2006) — `!stats AF2_TVV_2006`"
+    },
+    "af2_ten": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2006"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2006) — `!stats AF2_TVV_2006`"
+    },
+    "af2 ten 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2006"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2006) — `!stats AF2_TVV_2006`"
+    },
+    "af2_ten_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2006"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2006) — `!stats AF2_TVV_2006`"
+    },
+    "tennessee valley vipers 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2006"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2006) — `!stats AF2_TVV_2006`"
+    },
+    "tennessee_valley_vipers_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2006"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2006) — `!stats AF2_TVV_2006`"
+    },
+    "af2 tennessee valley vipers 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2006"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2006) — `!stats AF2_TVV_2006`"
+    },
+    "af2_tennessee_valley_vipers_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2006"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2006) — `!stats AF2_TVV_2006`"
+    },
+    "tennessee valley vipers af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2006"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2006) — `!stats AF2_TVV_2006`"
+    },
+    "tennessee_valley_vipers_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TVV_2006"
+      ],
+      "choices": "Tennessee Valley Vipers (AF2, 2006) — `!stats AF2_TVV_2006`"
+    },
+    "af2_sgw_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2006"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2006) — `!stats AF2_SGW_2006`"
+    },
+    "sgw 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2006"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2006) — `!stats AF2_SGW_2006`"
+    },
+    "sgw_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2006"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2006) — `!stats AF2_SGW_2006`"
+    },
+    "af2 sgw 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2006"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2006) — `!stats AF2_SGW_2006`"
+    },
+    "sg 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2006"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2006) — `!stats AF2_SGW_2006`"
+    },
+    "sg_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2006"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2006) — `!stats AF2_SGW_2006`"
+    },
+    "af2 sg 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2006"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2006) — `!stats AF2_SGW_2006`"
+    },
+    "af2_sg_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2006"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2006) — `!stats AF2_SGW_2006`"
+    },
+    "south georgia wildcats 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2006"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2006) — `!stats AF2_SGW_2006`"
+    },
+    "south_georgia_wildcats_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2006"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2006) — `!stats AF2_SGW_2006`"
+    },
+    "af2 south georgia wildcats 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2006"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2006) — `!stats AF2_SGW_2006`"
+    },
+    "af2_south_georgia_wildcats_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2006"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2006) — `!stats AF2_SGW_2006`"
+    },
+    "south georgia wildcats af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2006"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2006) — `!stats AF2_SGW_2006`"
+    },
+    "south_georgia_wildcats_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SGW_2006"
+      ],
+      "choices": "South Georgia Wildcats (AF2, 2006) — `!stats AF2_SGW_2006`"
+    },
+    "af2_okc_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "okc 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "okc_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "af2 okc 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "ocy 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "ocy_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "af2 ocy 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "af2_ocy_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "oklahoma city yard dawgz 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "oklahoma_city_yard_dawgz_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "af2 oklahoma city yard dawgz 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "af2_oklahoma_city_yard_dawgz_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "oklahoma city yard dawgz af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "oklahoma_city_yard_dawgz_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "oklahoma city yarddawgz 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "oklahoma_city_yarddawgz_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "af2 oklahoma city yarddawgz 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "af2_oklahoma_city_yarddawgz_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "oklahoma city yarddawgz af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "oklahoma_city_yarddawgz_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_OKC_2006"
+      ],
+      "choices": "Oklahoma City Yard Dawgz (AF2, 2006) — `!stats AF2_OKC_2006`"
+    },
+    "af2_tul_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2006"
+      ],
+      "choices": "Tulsa Talons (AF2, 2006) — `!stats AF2_TUL_2006`"
+    },
+    "tul 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2006"
+      ],
+      "choices": "Tulsa Talons (AF2, 2006) — `!stats AF2_TUL_2006`"
+    },
+    "tul_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2006"
+      ],
+      "choices": "Tulsa Talons (AF2, 2006) — `!stats AF2_TUL_2006`"
+    },
+    "af2 tul 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2006"
+      ],
+      "choices": "Tulsa Talons (AF2, 2006) — `!stats AF2_TUL_2006`"
+    },
+    "tulsa talons 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2006"
+      ],
+      "choices": "Tulsa Talons (AF2, 2006) — `!stats AF2_TUL_2006`"
+    },
+    "tulsa_talons_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2006"
+      ],
+      "choices": "Tulsa Talons (AF2, 2006) — `!stats AF2_TUL_2006`"
+    },
+    "af2 tulsa talons 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2006"
+      ],
+      "choices": "Tulsa Talons (AF2, 2006) — `!stats AF2_TUL_2006`"
+    },
+    "af2_tulsa_talons_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2006"
+      ],
+      "choices": "Tulsa Talons (AF2, 2006) — `!stats AF2_TUL_2006`"
+    },
+    "tulsa talons af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2006"
+      ],
+      "choices": "Tulsa Talons (AF2, 2006) — `!stats AF2_TUL_2006`"
+    },
+    "tulsa_talons_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_TUL_2006"
+      ],
+      "choices": "Tulsa Talons (AF2, 2006) — `!stats AF2_TUL_2006`"
+    },
+    "af2_ark_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2006"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2006) — `!stats AF2_ARK_2006`"
+    },
+    "ark 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2006"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2006) — `!stats AF2_ARK_2006`"
+    },
+    "ark_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2006"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2006) — `!stats AF2_ARK_2006`"
+    },
+    "af2 ark 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2006"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2006) — `!stats AF2_ARK_2006`"
+    },
+    "arkansas twisters 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2006"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2006) — `!stats AF2_ARK_2006`"
+    },
+    "arkansas_twisters_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2006"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2006) — `!stats AF2_ARK_2006`"
+    },
+    "af2 arkansas twisters 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2006"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2006) — `!stats AF2_ARK_2006`"
+    },
+    "af2_arkansas_twisters_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2006"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2006) — `!stats AF2_ARK_2006`"
+    },
+    "arkansas twisters af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2006"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2006) — `!stats AF2_ARK_2006`"
+    },
+    "arkansas_twisters_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_ARK_2006"
+      ],
+      "choices": "Arkansas Twisters (AF2, 2006) — `!stats AF2_ARK_2006`"
+    },
+    "af2_rgv_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2006"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2006) — `!stats AF2_RGV_2006`"
+    },
+    "rgv 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2006"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2006) — `!stats AF2_RGV_2006`"
+    },
+    "rgv_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2006"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2006) — `!stats AF2_RGV_2006`"
+    },
+    "af2 rgv 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2006"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2006) — `!stats AF2_RGV_2006`"
+    },
+    "rio grande valley dorados 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2006"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2006) — `!stats AF2_RGV_2006`"
+    },
+    "rio_grande_valley_dorados_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2006"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2006) — `!stats AF2_RGV_2006`"
+    },
+    "af2 rio grande valley dorados 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2006"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2006) — `!stats AF2_RGV_2006`"
+    },
+    "af2_rio_grande_valley_dorados_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2006"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2006) — `!stats AF2_RGV_2006`"
+    },
+    "rio grande valley dorados af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2006"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2006) — `!stats AF2_RGV_2006`"
+    },
+    "rio_grande_valley_dorados_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_RGV_2006"
+      ],
+      "choices": "Rio Grande Valley Dorados (AF2, 2006) — `!stats AF2_RGV_2006`"
+    },
+    "af2_ama_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2006"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2006) — `!stats AF2_AMA_2006`"
+    },
+    "ama 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2006"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2006) — `!stats AF2_AMA_2006`"
+    },
+    "ama_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2006"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2006) — `!stats AF2_AMA_2006`"
+    },
+    "af2 ama 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2006"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2006) — `!stats AF2_AMA_2006`"
+    },
+    "amarillo dusters 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2006"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2006) — `!stats AF2_AMA_2006`"
+    },
+    "amarillo_dusters_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2006"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2006) — `!stats AF2_AMA_2006`"
+    },
+    "af2 amarillo dusters 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2006"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2006) — `!stats AF2_AMA_2006`"
+    },
+    "af2_amarillo_dusters_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2006"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2006) — `!stats AF2_AMA_2006`"
+    },
+    "amarillo dusters af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2006"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2006) — `!stats AF2_AMA_2006`"
+    },
+    "amarillo_dusters_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_AMA_2006"
+      ],
+      "choices": "Amarillo Dusters (AF2, 2006) — `!stats AF2_AMA_2006`"
+    },
+    "af2_bsb_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2006"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2006) — `!stats AF2_BSB_2006`"
+    },
+    "bsb 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2006"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2006) — `!stats AF2_BSB_2006`"
+    },
+    "bsb_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2006"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2006) — `!stats AF2_BSB_2006`"
+    },
+    "af2 bsb 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2006"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2006) — `!stats AF2_BSB_2006`"
+    },
+    "bos 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2006"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2006) — `!stats AF2_BSB_2006`"
+    },
+    "bos_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2006"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2006) — `!stats AF2_BSB_2006`"
+    },
+    "af2 bos 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2006"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2006) — `!stats AF2_BSB_2006`"
+    },
+    "af2_bos_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2006"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2006) — `!stats AF2_BSB_2006`"
+    },
+    "bossier-shreveport battle wings 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2006"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2006) — `!stats AF2_BSB_2006`"
+    },
+    "bossier-shreveport_battle_wings_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2006"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2006) — `!stats AF2_BSB_2006`"
+    },
+    "af2 bossier-shreveport battle wings 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2006"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2006) — `!stats AF2_BSB_2006`"
+    },
+    "af2_bossier-shreveport_battle_wings_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2006"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2006) — `!stats AF2_BSB_2006`"
+    },
+    "bossier-shreveport battle wings af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2006"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2006) — `!stats AF2_BSB_2006`"
+    },
+    "bossier-shreveport_battle_wings_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BSB_2006"
+      ],
+      "choices": "Bossier-Shreveport Battle Wings (AF2, 2006) — `!stats AF2_BSB_2006`"
+    },
+    "af2_spo_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2006"
+      ],
+      "choices": "Spokane Shock (AF2, 2006) — `!stats AF2_SPO_2006`"
+    },
+    "spo 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2006"
+      ],
+      "choices": "Spokane Shock (AF2, 2006) — `!stats AF2_SPO_2006`"
+    },
+    "spo_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2006"
+      ],
+      "choices": "Spokane Shock (AF2, 2006) — `!stats AF2_SPO_2006`"
+    },
+    "af2 spo 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2006"
+      ],
+      "choices": "Spokane Shock (AF2, 2006) — `!stats AF2_SPO_2006`"
+    },
+    "spokane shock 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2006"
+      ],
+      "choices": "Spokane Shock (AF2, 2006) — `!stats AF2_SPO_2006`"
+    },
+    "spokane_shock_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2006"
+      ],
+      "choices": "Spokane Shock (AF2, 2006) — `!stats AF2_SPO_2006`"
+    },
+    "af2 spokane shock 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2006"
+      ],
+      "choices": "Spokane Shock (AF2, 2006) — `!stats AF2_SPO_2006`"
+    },
+    "af2_spokane_shock_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2006"
+      ],
+      "choices": "Spokane Shock (AF2, 2006) — `!stats AF2_SPO_2006`"
+    },
+    "spokane shock af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2006"
+      ],
+      "choices": "Spokane Shock (AF2, 2006) — `!stats AF2_SPO_2006`"
+    },
+    "spokane_shock_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_SPO_2006"
+      ],
+      "choices": "Spokane Shock (AF2, 2006) — `!stats AF2_SPO_2006`"
+    },
+    "af2_cvc_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2006"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2006) — `!stats AF2_CVC_2006`"
+    },
+    "af2 cvc 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2006"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2006) — `!stats AF2_CVC_2006`"
+    },
+    "central valley coyotes 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2006"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2006) — `!stats AF2_CVC_2006`"
+    },
+    "central_valley_coyotes_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2006"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2006) — `!stats AF2_CVC_2006`"
+    },
+    "af2 central valley coyotes 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2006"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2006) — `!stats AF2_CVC_2006`"
+    },
+    "af2_central_valley_coyotes_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2006"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2006) — `!stats AF2_CVC_2006`"
+    },
+    "central valley coyotes af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2006"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2006) — `!stats AF2_CVC_2006`"
+    },
+    "central_valley_coyotes_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_CVC_2006"
+      ],
+      "choices": "Central Valley Coyotes (AF2, 2006) — `!stats AF2_CVC_2006`"
+    },
+    "af2_bak_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2006"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2006) — `!stats AF2_BAK_2006`"
+    },
+    "bak 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2006"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2006) — `!stats AF2_BAK_2006`"
+    },
+    "bak_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2006"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2006) — `!stats AF2_BAK_2006`"
+    },
+    "af2 bak 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2006"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2006) — `!stats AF2_BAK_2006`"
+    },
+    "bakersfield blitz 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2006"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2006) — `!stats AF2_BAK_2006`"
+    },
+    "bakersfield_blitz_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2006"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2006) — `!stats AF2_BAK_2006`"
+    },
+    "af2 bakersfield blitz 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2006"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2006) — `!stats AF2_BAK_2006`"
+    },
+    "af2_bakersfield_blitz_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2006"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2006) — `!stats AF2_BAK_2006`"
+    },
+    "bakersfield blitz af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2006"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2006) — `!stats AF2_BAK_2006`"
+    },
+    "bakersfield_blitz_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_BAK_2006"
+      ],
+      "choices": "Bakersfield Blitz (AF2, 2006) — `!stats AF2_BAK_2006`"
+    },
+    "af2_sto_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2006"
+      ],
+      "choices": "Stockton Lightning (AF2, 2006) — `!stats AF2_STO_2006`"
+    },
+    "sto 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2006"
+      ],
+      "choices": "Stockton Lightning (AF2, 2006) — `!stats AF2_STO_2006`"
+    },
+    "sto_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2006"
+      ],
+      "choices": "Stockton Lightning (AF2, 2006) — `!stats AF2_STO_2006`"
+    },
+    "af2 sto 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2006"
+      ],
+      "choices": "Stockton Lightning (AF2, 2006) — `!stats AF2_STO_2006`"
+    },
+    "stockton lightning 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2006"
+      ],
+      "choices": "Stockton Lightning (AF2, 2006) — `!stats AF2_STO_2006`"
+    },
+    "stockton_lightning_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2006"
+      ],
+      "choices": "Stockton Lightning (AF2, 2006) — `!stats AF2_STO_2006`"
+    },
+    "af2 stockton lightning 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2006"
+      ],
+      "choices": "Stockton Lightning (AF2, 2006) — `!stats AF2_STO_2006`"
+    },
+    "af2_stockton_lightning_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2006"
+      ],
+      "choices": "Stockton Lightning (AF2, 2006) — `!stats AF2_STO_2006`"
+    },
+    "stockton lightning af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2006"
+      ],
+      "choices": "Stockton Lightning (AF2, 2006) — `!stats AF2_STO_2006`"
+    },
+    "stockton_lightning_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_STO_2006"
+      ],
+      "choices": "Stockton Lightning (AF2, 2006) — `!stats AF2_STO_2006`"
+    },
+    "af2_eve_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_EVE_2006"
+      ],
+      "choices": "Everett Hawks (AF2, 2006) — `!stats AF2_EVE_2006`"
+    },
+    "eve 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_EVE_2006"
+      ],
+      "choices": "Everett Hawks (AF2, 2006) — `!stats AF2_EVE_2006`"
+    },
+    "eve_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_EVE_2006"
+      ],
+      "choices": "Everett Hawks (AF2, 2006) — `!stats AF2_EVE_2006`"
+    },
+    "af2 eve 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_EVE_2006"
+      ],
+      "choices": "Everett Hawks (AF2, 2006) — `!stats AF2_EVE_2006`"
+    },
+    "everett hawks 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_EVE_2006"
+      ],
+      "choices": "Everett Hawks (AF2, 2006) — `!stats AF2_EVE_2006`"
+    },
+    "everett_hawks_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_EVE_2006"
+      ],
+      "choices": "Everett Hawks (AF2, 2006) — `!stats AF2_EVE_2006`"
+    },
+    "af2 everett hawks 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_EVE_2006"
+      ],
+      "choices": "Everett Hawks (AF2, 2006) — `!stats AF2_EVE_2006`"
+    },
+    "af2_everett_hawks_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_EVE_2006"
+      ],
+      "choices": "Everett Hawks (AF2, 2006) — `!stats AF2_EVE_2006`"
+    },
+    "everett hawks af2 2006": {
+      "count": 1,
+      "keys": [
+        "AF2_EVE_2006"
+      ],
+      "choices": "Everett Hawks (AF2, 2006) — `!stats AF2_EVE_2006`"
+    },
+    "everett_hawks_af2_2006": {
+      "count": 1,
+      "keys": [
+        "AF2_EVE_2006"
+      ],
+      "choices": "Everett Hawks (AF2, 2006) — `!stats AF2_EVE_2006`"
     }
   },
   "teams": {
@@ -461756,6 +466234,436 @@
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl_historical/tcf.png",
       "file": "teams/historical/af2_2008.json",
       "position": 28
+    },
+    "AF2_MAN_2005": {
+      "id": "AF2_MAN",
+      "name": "Manchester Wolves",
+      "code": "MAN",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/man.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 0
+    },
+    "AF2_LOU_2005": {
+      "id": "AF2_LOU",
+      "name": "Louisville Fire",
+      "code": "LOU",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/lou.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 1
+    },
+    "AF2_GBB_2005": {
+      "id": "AF2_GBB",
+      "name": "Green Bay Blizzard",
+      "code": "GBB",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl/gbb.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 2
+    },
+    "AF2_WBS_2005": {
+      "id": "AF2_WBS",
+      "name": "Wilkes-Barre/Scranton Pioneers",
+      "code": "WBS",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/wbs.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 3
+    },
+    "AF2_ALB_2005": {
+      "id": "AF2_ALB",
+      "name": "Albany Conquest",
+      "code": "ALB",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/alb.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 4
+    },
+    "AF2_FFC_2005": {
+      "id": "AF2_FFC",
+      "name": "Florida Firecats",
+      "code": "FFC",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ffi.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 5
+    },
+    "AF2_MAC_2005": {
+      "id": "AF2_MAC",
+      "name": "Macon Knights",
+      "code": "MAC",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/mac.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 6
+    },
+    "AF2_ARK_2005": {
+      "id": "AF2_ARK",
+      "name": "Arkansas Twisters",
+      "code": "ARK",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ark.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 7
+    },
+    "AF2_SGW_2005": {
+      "id": "AF2_SGW",
+      "name": "South Georgia Wildcats",
+      "code": "SGW",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/sg.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 8
+    },
+    "AF2_ALA_2005": {
+      "id": "AF2_ALA",
+      "name": "Birmingham Steeldogs",
+      "code": "ALA",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ala.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 9
+    },
+    "AF2_MEM_2005": {
+      "id": "AF2_MEM",
+      "name": "Memphis Xplorers",
+      "code": "MEM",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/mem.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 10
+    },
+    "AF2_OKC_2005": {
+      "id": "AF2_OKC",
+      "name": "Oklahoma City Yard Dawgz",
+      "code": "OKC",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/oklahoma_city_yard_dawgz.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 11
+    },
+    "AF2_QCS_2005": {
+      "id": "AF2_QCS",
+      "name": "Quad City Steamwheelers",
+      "code": "QCS",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl/qcs.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 12
+    },
+    "AF2_AMA_2005": {
+      "id": "AF2_AMA",
+      "name": "Amarillo Dusters",
+      "code": "AMA",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/adu.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 13
+    },
+    "AF2_BSB_2005": {
+      "id": "AF2_BSB",
+      "name": "Bossier-Shreveport Battle Wings",
+      "code": "BSB",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/bossier_shreveport_battle_wings.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 14
+    },
+    "AF2_TUL_2005": {
+      "id": "AF2_TUL",
+      "name": "Tulsa Talons",
+      "code": "TUL",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/tulsa_talons.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 15
+    },
+    "AF2_RGV_2005": {
+      "id": "AF2_RGV",
+      "name": "Rio Grande Valley Dorados",
+      "code": "RGV",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/iafl/rgv.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 16
+    },
+    "AF2_CVC_2005": {
+      "id": "AF2_CVC",
+      "name": "Central Valley Coyotes",
+      "code": "CVC",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/cvc.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 17
+    },
+    "AF2_BAK_2005": {
+      "id": "AF2_BAK",
+      "name": "Bakersfield Blitz",
+      "code": "BAK",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/bak.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 18
+    },
+    "AF2_SD_2005": {
+      "id": "AF2_SD",
+      "name": "San Diego Riptide",
+      "code": "SD",
+      "season": 2005,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/sd.png",
+      "file": "teams/historical/af2_2005.json",
+      "position": 19
+    },
+    "AF2_GBB_2006": {
+      "id": "AF2_GBB",
+      "name": "Green Bay Blizzard",
+      "code": "GBB",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl/gbb.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 0
+    },
+    "AF2_WBS_2006": {
+      "id": "AF2_WBS",
+      "name": "Wilkes-Barre/Scranton Pioneers",
+      "code": "WBS",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/wbs.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 1
+    },
+    "AF2_LOU_2006": {
+      "id": "AF2_LOU",
+      "name": "Louisville Fire",
+      "code": "LOU",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/lou.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 2
+    },
+    "AF2_MAN_2006": {
+      "id": "AF2_MAN",
+      "name": "Manchester Wolves",
+      "code": "MAN",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/man.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 3
+    },
+    "AF2_QCS_2006": {
+      "id": "AF2_QCS",
+      "name": "Quad City Steamwheelers",
+      "code": "QCS",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl/qcs.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 4
+    },
+    "AF2_ALB_2006": {
+      "id": "AF2_ALB",
+      "name": "Albany Conquest",
+      "code": "ALB",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/alb.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 5
+    },
+    "AF2_FFC_2006": {
+      "id": "AF2_FFC",
+      "name": "Florida Firecats",
+      "code": "FFC",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ffi.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 6
+    },
+    "AF2_MEM_2006": {
+      "id": "AF2_MEM",
+      "name": "Memphis Xplorers",
+      "code": "MEM",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/mem.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 7
+    },
+    "AF2_MAC_2006": {
+      "id": "AF2_MAC",
+      "name": "Macon Knights",
+      "code": "MAC",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/mac.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 8
+    },
+    "AF2_ALA_2006": {
+      "id": "AF2_ALA",
+      "name": "Birmingham Steeldogs",
+      "code": "ALA",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ala.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 9
+    },
+    "AF2_TVV_2006": {
+      "id": "AF2_TVV",
+      "name": "Tennessee Valley Vipers",
+      "code": "TVV",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ten.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 10
+    },
+    "AF2_SGW_2006": {
+      "id": "AF2_SGW",
+      "name": "South Georgia Wildcats",
+      "code": "SGW",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/sg.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 11
+    },
+    "AF2_OKC_2006": {
+      "id": "AF2_OKC",
+      "name": "Oklahoma City Yard Dawgz",
+      "code": "OKC",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/oklahoma_city_yard_dawgz.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 12
+    },
+    "AF2_TUL_2006": {
+      "id": "AF2_TUL",
+      "name": "Tulsa Talons",
+      "code": "TUL",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/tulsa_talons.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 13
+    },
+    "AF2_ARK_2006": {
+      "id": "AF2_ARK",
+      "name": "Arkansas Twisters",
+      "code": "ARK",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ark.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 14
+    },
+    "AF2_RGV_2006": {
+      "id": "AF2_RGV",
+      "name": "Rio Grande Valley Dorados",
+      "code": "RGV",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/iafl/rgv.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 15
+    },
+    "AF2_AMA_2006": {
+      "id": "AF2_AMA",
+      "name": "Amarillo Dusters",
+      "code": "AMA",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/adu.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 16
+    },
+    "AF2_BSB_2006": {
+      "id": "AF2_BSB",
+      "name": "Bossier-Shreveport Battle Wings",
+      "code": "BSB",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/bossier_shreveport_battle_wings.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 17
+    },
+    "AF2_SPO_2006": {
+      "id": "AF2_SPO",
+      "name": "Spokane Shock",
+      "code": "SPO",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/spokane_shock.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 18
+    },
+    "AF2_CVC_2006": {
+      "id": "AF2_CVC",
+      "name": "Central Valley Coyotes",
+      "code": "CVC",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/cvc.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 19
+    },
+    "AF2_BAK_2006": {
+      "id": "AF2_BAK",
+      "name": "Bakersfield Blitz",
+      "code": "BAK",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/bak.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 20
+    },
+    "AF2_STO_2006": {
+      "id": "AF2_STO",
+      "name": "Stockton Lightning",
+      "code": "STO",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/sto.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 21
+    },
+    "AF2_EVE_2006": {
+      "id": "AF2_EVE",
+      "name": "Everett Hawks",
+      "code": "EVE",
+      "season": 2006,
+      "league": "AF2",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/eve.png",
+      "file": "teams/historical/af2_2006.json",
+      "position": 22
     }
   }
 }

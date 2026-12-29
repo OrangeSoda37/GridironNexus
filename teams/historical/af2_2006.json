@@ -1,0 +1,3198 @@
+{
+  "schema": 1,
+  "league": "AF2",
+  "name": "arenafootball2",
+  "country": "United States",
+  "continent": "NA",
+  "season": 2006,
+  "default_ruleset": "ARENA",
+  "rating_version": "AF2_HIST_V1",
+  "rating_status": "estimated",
+  "rating_method": "Same developmental arena base 86, W-L, PF/PA per game relative to season average, 16/18 shrinkage and playoff bonus as 2009; unit splits are estimates.",
+  "source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2006",
+  "sources": [
+    "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2006",
+    "https://www.arenafan.com/af2/schedules/2006",
+    "https://www.arenafan.com/af2/standings/2006",
+    "https://www.arenafan.com/af2/arenacups",
+    "https://sites.google.com/view/indoor-football-database/af2-2006"
+  ],
+  "historical_note": "ArenaFan game results are used to calculate records; alternate published statistics retained for six team-season discrepancies. Twelve-team playoff format with 11 total games.",
+  "score_discrepancies": [
+    {
+      "team": "BSB",
+      "statscrew": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 544,
+        "points_against": 867
+      },
+      "schedule": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 554,
+        "points_against": 867
+      },
+      "resolution": "ArenaFan schedule and Indoor Football Database scores agree; use game-derived total instead of alternate StatsCrew total."
+    },
+    {
+      "team": "SPO",
+      "statscrew": {
+        "wins": 14,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 892,
+        "points_against": 760
+      },
+      "schedule": {
+        "wins": 14,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 892,
+        "points_against": 759
+      },
+      "resolution": "ArenaFan schedule and Indoor Football Database scores agree; use game-derived total instead of alternate StatsCrew total."
+    },
+    {
+      "team": "EVE",
+      "statscrew": {
+        "wins": 4,
+        "losses": 12,
+        "ties": 0,
+        "points_for": 737,
+        "points_against": 798
+      },
+      "schedule": {
+        "wins": 4,
+        "losses": 12,
+        "ties": 0,
+        "points_for": 736,
+        "points_against": 798
+      },
+      "resolution": "ArenaFan schedule and Indoor Football Database scores agree; use game-derived total instead of alternate StatsCrew total."
+    }
+  ],
+  "regular_season_games": [
+    {
+      "date": "2006-03-30",
+      "away": "AF2_STO",
+      "away_score": 40,
+      "home": "AF2_SPO",
+      "home_score": 41
+    },
+    {
+      "date": "2006-03-30",
+      "away": "AF2_BAK",
+      "away_score": 60,
+      "home": "AF2_EVE",
+      "home_score": 54
+    },
+    {
+      "date": "2006-03-31",
+      "away": "AF2_LOU",
+      "away_score": 37,
+      "home": "AF2_WBS",
+      "home_score": 45
+    },
+    {
+      "date": "2006-03-31",
+      "away": "AF2_ARK",
+      "away_score": 68,
+      "home": "AF2_QCS",
+      "home_score": 58
+    },
+    {
+      "date": "2006-03-31",
+      "away": "AF2_ALB",
+      "away_score": 48,
+      "home": "AF2_GBB",
+      "home_score": 40
+    },
+    {
+      "date": "2006-04-01",
+      "away": "AF2_MEM",
+      "away_score": 47,
+      "home": "AF2_TVV",
+      "home_score": 25
+    },
+    {
+      "date": "2006-04-01",
+      "away": "AF2_RGV",
+      "away_score": 34,
+      "home": "AF2_CVC",
+      "home_score": 65
+    },
+    {
+      "date": "2006-04-07",
+      "away": "AF2_GBB",
+      "away_score": 48,
+      "home": "AF2_MAN",
+      "home_score": 34
+    },
+    {
+      "date": "2006-04-08",
+      "away": "AF2_ALB",
+      "away_score": 54,
+      "home": "AF2_MAC",
+      "home_score": 25
+    },
+    {
+      "date": "2006-04-08",
+      "away": "AF2_TVV",
+      "away_score": 58,
+      "home": "AF2_SGW",
+      "home_score": 50
+    },
+    {
+      "date": "2006-04-08",
+      "away": "AF2_AMA",
+      "away_score": 20,
+      "home": "AF2_ARK",
+      "home_score": 58
+    },
+    {
+      "date": "2006-04-08",
+      "away": "AF2_EVE",
+      "away_score": 36,
+      "home": "AF2_ALA",
+      "home_score": 41
+    },
+    {
+      "date": "2006-04-08",
+      "away": "AF2_CVC",
+      "away_score": 63,
+      "home": "AF2_BSB",
+      "home_score": 34
+    },
+    {
+      "date": "2006-04-08",
+      "away": "AF2_STO",
+      "away_score": 50,
+      "home": "AF2_OKC",
+      "home_score": 60
+    },
+    {
+      "date": "2006-04-08",
+      "away": "AF2_FFC",
+      "away_score": 46,
+      "home": "AF2_MEM",
+      "home_score": 78
+    },
+    {
+      "date": "2006-04-08",
+      "away": "AF2_TUL",
+      "away_score": 40,
+      "home": "AF2_RGV",
+      "home_score": 75
+    },
+    {
+      "date": "2006-04-09",
+      "away": "AF2_SPO",
+      "away_score": 49,
+      "home": "AF2_BAK",
+      "home_score": 45
+    },
+    {
+      "date": "2006-04-14",
+      "away": "AF2_WBS",
+      "away_score": 55,
+      "home": "AF2_ALB",
+      "home_score": 48,
+      "archive_note": "OT",
+      "overtime": true
+    },
+    {
+      "date": "2006-04-14",
+      "away": "AF2_MAN",
+      "away_score": 39,
+      "home": "AF2_LOU",
+      "home_score": 34
+    },
+    {
+      "date": "2006-04-14",
+      "away": "AF2_RGV",
+      "away_score": 44,
+      "home": "AF2_ALA",
+      "home_score": 43,
+      "archive_note": "OT",
+      "overtime": true
+    },
+    {
+      "date": "2006-04-15",
+      "away": "AF2_FFC",
+      "away_score": 53,
+      "home": "AF2_MAC",
+      "home_score": 40
+    },
+    {
+      "date": "2006-04-15",
+      "away": "AF2_TUL",
+      "away_score": 46,
+      "home": "AF2_SGW",
+      "home_score": 24
+    },
+    {
+      "date": "2006-04-15",
+      "away": "AF2_OKC",
+      "away_score": 61,
+      "home": "AF2_AMA",
+      "home_score": 44
+    },
+    {
+      "date": "2006-04-15",
+      "away": "AF2_ARK",
+      "away_score": 55,
+      "home": "AF2_BSB",
+      "home_score": 35
+    },
+    {
+      "date": "2006-04-15",
+      "away": "AF2_TVV",
+      "away_score": 21,
+      "home": "AF2_MEM",
+      "home_score": 56
+    },
+    {
+      "date": "2006-04-15",
+      "away": "AF2_GBB",
+      "away_score": 57,
+      "home": "AF2_QCS",
+      "home_score": 34
+    },
+    {
+      "date": "2006-04-15",
+      "away": "AF2_EVE",
+      "away_score": 41,
+      "home": "AF2_SPO",
+      "home_score": 44
+    },
+    {
+      "date": "2006-04-15",
+      "away": "AF2_BAK",
+      "away_score": 38,
+      "home": "AF2_CVC",
+      "home_score": 28
+    },
+    {
+      "date": "2006-04-21",
+      "away": "AF2_SGW",
+      "away_score": 33,
+      "home": "AF2_WBS",
+      "home_score": 36
+    },
+    {
+      "date": "2006-04-21",
+      "away": "AF2_ALA",
+      "away_score": 40,
+      "home": "AF2_LOU",
+      "home_score": 62
+    },
+    {
+      "date": "2006-04-21",
+      "away": "AF2_OKC",
+      "away_score": 44,
+      "home": "AF2_GBB",
+      "home_score": 32
+    },
+    {
+      "date": "2006-04-22",
+      "away": "AF2_ALB",
+      "away_score": 45,
+      "home": "AF2_MAN",
+      "home_score": 59
+    },
+    {
+      "date": "2006-04-22",
+      "away": "AF2_MEM",
+      "away_score": 55,
+      "home": "AF2_FFC",
+      "home_score": 60
+    },
+    {
+      "date": "2006-04-22",
+      "away": "AF2_SPO",
+      "away_score": 66,
+      "home": "AF2_AMA",
+      "home_score": 62
+    },
+    {
+      "date": "2006-04-22",
+      "away": "AF2_BSB",
+      "away_score": 3,
+      "home": "AF2_TUL",
+      "home_score": 72
+    },
+    {
+      "date": "2006-04-22",
+      "away": "AF2_STO",
+      "away_score": 60,
+      "home": "AF2_QCS",
+      "home_score": 46
+    },
+    {
+      "date": "2006-04-22",
+      "away": "AF2_MAC",
+      "away_score": 58,
+      "home": "AF2_TVV",
+      "home_score": 55
+    },
+    {
+      "date": "2006-04-22",
+      "away": "AF2_ARK",
+      "away_score": 55,
+      "home": "AF2_RGV",
+      "home_score": 57
+    },
+    {
+      "date": "2006-04-28",
+      "away": "AF2_MAC",
+      "away_score": 26,
+      "home": "AF2_MEM",
+      "home_score": 62
+    },
+    {
+      "date": "2006-04-29",
+      "away": "AF2_GBB",
+      "away_score": 39,
+      "home": "AF2_LOU",
+      "home_score": 45
+    },
+    {
+      "date": "2006-04-29",
+      "away": "AF2_QCS",
+      "away_score": 62,
+      "home": "AF2_ALB",
+      "home_score": 73
+    },
+    {
+      "date": "2006-04-29",
+      "away": "AF2_WBS",
+      "away_score": 62,
+      "home": "AF2_MAN",
+      "home_score": 47
+    },
+    {
+      "date": "2006-04-29",
+      "away": "AF2_ALA",
+      "away_score": 40,
+      "home": "AF2_SGW",
+      "home_score": 34
+    },
+    {
+      "date": "2006-04-29",
+      "away": "AF2_TVV",
+      "away_score": 56,
+      "home": "AF2_ARK",
+      "home_score": 62
+    },
+    {
+      "date": "2006-04-29",
+      "away": "AF2_FFC",
+      "away_score": 47,
+      "home": "AF2_BSB",
+      "home_score": 26
+    },
+    {
+      "date": "2006-04-29",
+      "away": "AF2_AMA",
+      "away_score": 58,
+      "home": "AF2_OKC",
+      "home_score": 56
+    },
+    {
+      "date": "2006-04-29",
+      "away": "AF2_RGV",
+      "away_score": 38,
+      "home": "AF2_TUL",
+      "home_score": 57
+    },
+    {
+      "date": "2006-04-29",
+      "away": "AF2_BAK",
+      "away_score": 55,
+      "home": "AF2_STO",
+      "home_score": 26
+    },
+    {
+      "date": "2006-04-30",
+      "away": "AF2_CVC",
+      "away_score": 60,
+      "home": "AF2_EVE",
+      "home_score": 41
+    },
+    {
+      "date": "2006-05-05",
+      "away": "AF2_GBB",
+      "away_score": 27,
+      "home": "AF2_WBS",
+      "home_score": 42
+    },
+    {
+      "date": "2006-05-05",
+      "away": "AF2_LOU",
+      "away_score": 60,
+      "home": "AF2_ALA",
+      "home_score": 63
+    },
+    {
+      "date": "2006-05-06",
+      "away": "AF2_SGW",
+      "away_score": 22,
+      "home": "AF2_MAC",
+      "home_score": 60
+    },
+    {
+      "date": "2006-05-06",
+      "away": "AF2_ARK",
+      "away_score": 34,
+      "home": "AF2_AMA",
+      "home_score": 45
+    },
+    {
+      "date": "2006-05-06",
+      "away": "AF2_TUL",
+      "away_score": 54,
+      "home": "AF2_OKC",
+      "home_score": 90
+    },
+    {
+      "date": "2006-05-06",
+      "away": "AF2_MAN",
+      "away_score": 52,
+      "home": "AF2_MEM",
+      "home_score": 58
+    },
+    {
+      "date": "2006-05-06",
+      "away": "AF2_FFC",
+      "away_score": 76,
+      "home": "AF2_TVV",
+      "home_score": 37
+    },
+    {
+      "date": "2006-05-06",
+      "away": "AF2_BSB",
+      "away_score": 28,
+      "home": "AF2_RGV",
+      "home_score": 43
+    },
+    {
+      "date": "2006-05-06",
+      "away": "AF2_BAK",
+      "away_score": 52,
+      "home": "AF2_SPO",
+      "home_score": 20
+    },
+    {
+      "date": "2006-05-06",
+      "away": "AF2_EVE",
+      "away_score": 40,
+      "home": "AF2_STO",
+      "home_score": 50
+    },
+    {
+      "date": "2006-05-06",
+      "away": "AF2_QCS",
+      "away_score": 59,
+      "home": "AF2_CVC",
+      "home_score": 52,
+      "archive_note": "OT",
+      "overtime": true
+    },
+    {
+      "date": "2006-05-12",
+      "away": "AF2_SPO",
+      "away_score": 58,
+      "home": "AF2_EVE",
+      "home_score": 29
+    },
+    {
+      "date": "2006-05-13",
+      "away": "AF2_MAN",
+      "away_score": 61,
+      "home": "AF2_ALB",
+      "home_score": 63
+    },
+    {
+      "date": "2006-05-13",
+      "away": "AF2_TUL",
+      "away_score": 53,
+      "home": "AF2_WBS",
+      "home_score": 37
+    },
+    {
+      "date": "2006-05-13",
+      "away": "AF2_MEM",
+      "away_score": 41,
+      "home": "AF2_SGW",
+      "home_score": 48
+    },
+    {
+      "date": "2006-05-13",
+      "away": "AF2_ALA",
+      "away_score": 44,
+      "home": "AF2_FFC",
+      "home_score": 62
+    },
+    {
+      "date": "2006-05-13",
+      "away": "AF2_OKC",
+      "away_score": 56,
+      "home": "AF2_ARK",
+      "home_score": 44
+    },
+    {
+      "date": "2006-05-13",
+      "away": "AF2_AMA",
+      "away_score": 53,
+      "home": "AF2_BSB",
+      "home_score": 34
+    },
+    {
+      "date": "2006-05-13",
+      "away": "AF2_LOU",
+      "away_score": 62,
+      "home": "AF2_QCS",
+      "home_score": 68,
+      "archive_note": "OT",
+      "overtime": true
+    },
+    {
+      "date": "2006-05-13",
+      "away": "AF2_MAC",
+      "away_score": 19,
+      "home": "AF2_GBB",
+      "home_score": 53
+    },
+    {
+      "date": "2006-05-13",
+      "away": "AF2_RGV",
+      "away_score": 45,
+      "home": "AF2_BAK",
+      "home_score": 53
+    },
+    {
+      "date": "2006-05-13",
+      "away": "AF2_CVC",
+      "away_score": 63,
+      "home": "AF2_STO",
+      "home_score": 61
+    },
+    {
+      "date": "2006-05-19",
+      "away": "AF2_QCS",
+      "away_score": 35,
+      "home": "AF2_GBB",
+      "home_score": 40
+    },
+    {
+      "date": "2006-05-20",
+      "away": "AF2_ALB",
+      "away_score": 38,
+      "home": "AF2_LOU",
+      "home_score": 51
+    },
+    {
+      "date": "2006-05-20",
+      "away": "AF2_FFC",
+      "away_score": 62,
+      "home": "AF2_MAN",
+      "home_score": 79
+    },
+    {
+      "date": "2006-05-20",
+      "away": "AF2_WBS",
+      "away_score": 38,
+      "home": "AF2_MAC",
+      "home_score": 22
+    },
+    {
+      "date": "2006-05-20",
+      "away": "AF2_RGV",
+      "away_score": 28,
+      "home": "AF2_AMA",
+      "home_score": 35
+    },
+    {
+      "date": "2006-05-20",
+      "away": "AF2_SGW",
+      "away_score": 33,
+      "home": "AF2_OKC",
+      "home_score": 66
+    },
+    {
+      "date": "2006-05-20",
+      "away": "AF2_BSB",
+      "away_score": 32,
+      "home": "AF2_MEM",
+      "home_score": 67
+    },
+    {
+      "date": "2006-05-20",
+      "away": "AF2_EVE",
+      "away_score": 49,
+      "home": "AF2_TUL",
+      "home_score": 53
+    },
+    {
+      "date": "2006-05-20",
+      "away": "AF2_ALA",
+      "away_score": 17,
+      "home": "AF2_TVV",
+      "home_score": 21
+    },
+    {
+      "date": "2006-05-20",
+      "away": "AF2_STO",
+      "away_score": 49,
+      "home": "AF2_BAK",
+      "home_score": 42
+    },
+    {
+      "date": "2006-05-20",
+      "away": "AF2_SPO",
+      "away_score": 68,
+      "home": "AF2_CVC",
+      "home_score": 54
+    },
+    {
+      "date": "2006-05-27",
+      "away": "AF2_GBB",
+      "away_score": 56,
+      "home": "AF2_ALB",
+      "home_score": 51
+    },
+    {
+      "date": "2006-05-27",
+      "away": "AF2_MAN",
+      "away_score": 48,
+      "home": "AF2_WBS",
+      "home_score": 28
+    },
+    {
+      "date": "2006-05-27",
+      "away": "AF2_SGW",
+      "away_score": 28,
+      "home": "AF2_FFC",
+      "home_score": 64
+    },
+    {
+      "date": "2006-05-27",
+      "away": "AF2_MAC",
+      "away_score": 30,
+      "home": "AF2_ALA",
+      "home_score": 71
+    },
+    {
+      "date": "2006-05-27",
+      "away": "AF2_OKC",
+      "away_score": 50,
+      "home": "AF2_BSB",
+      "home_score": 53
+    },
+    {
+      "date": "2006-05-27",
+      "away": "AF2_ARK",
+      "away_score": 45,
+      "home": "AF2_TUL",
+      "home_score": 42
+    },
+    {
+      "date": "2006-05-27",
+      "away": "AF2_LOU",
+      "away_score": 62,
+      "home": "AF2_TVV",
+      "home_score": 56
+    },
+    {
+      "date": "2006-05-27",
+      "away": "AF2_QCS",
+      "away_score": 63,
+      "home": "AF2_SPO",
+      "home_score": 68
+    },
+    {
+      "date": "2006-05-27",
+      "away": "AF2_BAK",
+      "away_score": 46,
+      "home": "AF2_CVC",
+      "home_score": 56
+    },
+    {
+      "date": "2006-05-27",
+      "away": "AF2_STO",
+      "away_score": 40,
+      "home": "AF2_EVE",
+      "home_score": 41
+    },
+    {
+      "date": "2006-05-28",
+      "away": "AF2_MEM",
+      "away_score": 34,
+      "home": "AF2_AMA",
+      "home_score": 27
+    },
+    {
+      "date": "2006-06-03",
+      "away": "AF2_WBS",
+      "away_score": 51,
+      "home": "AF2_LOU",
+      "home_score": 48
+    },
+    {
+      "date": "2006-06-03",
+      "away": "AF2_TUL",
+      "away_score": 50,
+      "home": "AF2_MAN",
+      "home_score": 35
+    },
+    {
+      "date": "2006-06-03",
+      "away": "AF2_MAC",
+      "away_score": 55,
+      "home": "AF2_SGW",
+      "home_score": 42
+    },
+    {
+      "date": "2006-06-03",
+      "away": "AF2_TVV",
+      "away_score": 33,
+      "home": "AF2_FFC",
+      "home_score": 74
+    },
+    {
+      "date": "2006-06-03",
+      "away": "AF2_BSB",
+      "away_score": 29,
+      "home": "AF2_ARK",
+      "home_score": 55
+    },
+    {
+      "date": "2006-06-03",
+      "away": "AF2_RGV",
+      "away_score": 13,
+      "home": "AF2_OKC",
+      "home_score": 46
+    },
+    {
+      "date": "2006-06-03",
+      "away": "AF2_ALB",
+      "away_score": 62,
+      "home": "AF2_QCS",
+      "home_score": 71
+    },
+    {
+      "date": "2006-06-03",
+      "away": "AF2_CVC",
+      "away_score": 59,
+      "home": "AF2_SPO",
+      "home_score": 61
+    },
+    {
+      "date": "2006-06-03",
+      "away": "AF2_AMA",
+      "away_score": 39,
+      "home": "AF2_BAK",
+      "home_score": 40
+    },
+    {
+      "date": "2006-06-03",
+      "away": "AF2_ALA",
+      "away_score": 31,
+      "home": "AF2_EVE",
+      "home_score": 40
+    },
+    {
+      "date": "2006-06-03",
+      "away": "AF2_MEM",
+      "away_score": 73,
+      "home": "AF2_STO",
+      "home_score": 54
+    },
+    {
+      "date": "2006-06-10",
+      "away": "AF2_SPO",
+      "away_score": 69,
+      "home": "AF2_LOU",
+      "home_score": 79
+    },
+    {
+      "date": "2006-06-10",
+      "away": "AF2_WBS",
+      "away_score": 70,
+      "home": "AF2_ALB",
+      "home_score": 73
+    },
+    {
+      "date": "2006-06-10",
+      "away": "AF2_ARK",
+      "away_score": 35,
+      "home": "AF2_MAC",
+      "home_score": 62
+    },
+    {
+      "date": "2006-06-10",
+      "away": "AF2_OKC",
+      "away_score": 58,
+      "home": "AF2_TUL",
+      "home_score": 59
+    },
+    {
+      "date": "2006-06-10",
+      "away": "AF2_MAN",
+      "away_score": 59,
+      "home": "AF2_QCS",
+      "home_score": 62
+    },
+    {
+      "date": "2006-06-10",
+      "away": "AF2_STO",
+      "away_score": 68,
+      "home": "AF2_GBB",
+      "home_score": 62,
+      "archive_note": "OT",
+      "overtime": true
+    },
+    {
+      "date": "2006-06-10",
+      "away": "AF2_BAK",
+      "away_score": 55,
+      "home": "AF2_TVV",
+      "home_score": 32
+    },
+    {
+      "date": "2006-06-10",
+      "away": "AF2_AMA",
+      "away_score": 45,
+      "home": "AF2_RGV",
+      "home_score": 49
+    },
+    {
+      "date": "2006-06-10",
+      "away": "AF2_SGW",
+      "away_score": 35,
+      "home": "AF2_ALA",
+      "home_score": 42
+    },
+    {
+      "date": "2006-06-10",
+      "away": "AF2_EVE",
+      "away_score": 48,
+      "home": "AF2_CVC",
+      "home_score": 54
+    },
+    {
+      "date": "2006-06-17",
+      "away": "AF2_LOU",
+      "away_score": 86,
+      "home": "AF2_ALB",
+      "home_score": 66
+    },
+    {
+      "date": "2006-06-17",
+      "away": "AF2_QCS",
+      "away_score": 52,
+      "home": "AF2_WBS",
+      "home_score": 55
+    },
+    {
+      "date": "2006-06-17",
+      "away": "AF2_GBB",
+      "away_score": 52,
+      "home": "AF2_SGW",
+      "home_score": 50
+    },
+    {
+      "date": "2006-06-17",
+      "away": "AF2_MAC",
+      "away_score": 54,
+      "home": "AF2_FFC",
+      "home_score": 66
+    },
+    {
+      "date": "2006-06-17",
+      "away": "AF2_CVC",
+      "away_score": 59,
+      "home": "AF2_AMA",
+      "home_score": 42
+    },
+    {
+      "date": "2006-06-17",
+      "away": "AF2_RGV",
+      "away_score": 38,
+      "home": "AF2_ARK",
+      "home_score": 41
+    },
+    {
+      "date": "2006-06-17",
+      "away": "AF2_TVV",
+      "away_score": 40,
+      "home": "AF2_BSB",
+      "home_score": 43
+    },
+    {
+      "date": "2006-06-17",
+      "away": "AF2_BAK",
+      "away_score": 63,
+      "home": "AF2_OKC",
+      "home_score": 64
+    },
+    {
+      "date": "2006-06-17",
+      "away": "AF2_ALA",
+      "away_score": 43,
+      "home": "AF2_MEM",
+      "home_score": 42
+    },
+    {
+      "date": "2006-06-17",
+      "away": "AF2_MAN",
+      "away_score": 59,
+      "home": "AF2_TUL",
+      "home_score": 24
+    },
+    {
+      "date": "2006-06-17",
+      "away": "AF2_EVE",
+      "away_score": 50,
+      "home": "AF2_STO",
+      "home_score": 41
+    },
+    {
+      "date": "2006-06-23",
+      "away": "AF2_LOU",
+      "away_score": 59,
+      "home": "AF2_MAN",
+      "home_score": 49
+    },
+    {
+      "date": "2006-06-24",
+      "away": "AF2_TUL",
+      "away_score": 87,
+      "home": "AF2_AMA",
+      "home_score": 38
+    },
+    {
+      "date": "2006-06-24",
+      "away": "AF2_FFC",
+      "away_score": 60,
+      "home": "AF2_ALA",
+      "home_score": 27
+    },
+    {
+      "date": "2006-06-24",
+      "away": "AF2_SGW",
+      "away_score": 53,
+      "home": "AF2_MEM",
+      "home_score": 81
+    },
+    {
+      "date": "2006-06-24",
+      "away": "AF2_WBS",
+      "away_score": 35,
+      "home": "AF2_GBB",
+      "home_score": 65
+    },
+    {
+      "date": "2006-06-24",
+      "away": "AF2_QCS",
+      "away_score": 65,
+      "home": "AF2_TVV",
+      "home_score": 59
+    },
+    {
+      "date": "2006-06-24",
+      "away": "AF2_OKC",
+      "away_score": 56,
+      "home": "AF2_RGV",
+      "home_score": 14
+    },
+    {
+      "date": "2006-06-24",
+      "away": "AF2_ALB",
+      "away_score": 46,
+      "home": "AF2_SPO",
+      "home_score": 49
+    },
+    {
+      "date": "2006-06-24",
+      "away": "AF2_BSB",
+      "away_score": 41,
+      "home": "AF2_STO",
+      "home_score": 51
+    },
+    {
+      "date": "2006-06-24",
+      "away": "AF2_CVC",
+      "away_score": 61,
+      "home": "AF2_EVE",
+      "home_score": 42
+    },
+    {
+      "date": "2006-06-25",
+      "away": "AF2_ARK",
+      "away_score": 50,
+      "home": "AF2_BAK",
+      "home_score": 32
+    },
+    {
+      "date": "2006-06-30",
+      "away": "AF2_MEM",
+      "away_score": 33,
+      "home": "AF2_MAC",
+      "home_score": 38
+    },
+    {
+      "date": "2006-07-01",
+      "away": "AF2_GBB",
+      "away_score": 48,
+      "home": "AF2_FFC",
+      "home_score": 47
+    },
+    {
+      "date": "2006-07-01",
+      "away": "AF2_SPO",
+      "away_score": 46,
+      "home": "AF2_ARK",
+      "home_score": 23
+    },
+    {
+      "date": "2006-07-01",
+      "away": "AF2_RGV",
+      "away_score": 61,
+      "home": "AF2_BSB",
+      "home_score": 48
+    },
+    {
+      "date": "2006-07-07",
+      "away": "AF2_MAN",
+      "away_score": 62,
+      "home": "AF2_GBB",
+      "home_score": 58
+    },
+    {
+      "date": "2006-07-08",
+      "away": "AF2_MEM",
+      "away_score": 55,
+      "home": "AF2_LOU",
+      "home_score": 63
+    },
+    {
+      "date": "2006-07-08",
+      "away": "AF2_MAC",
+      "away_score": 51,
+      "home": "AF2_ALB",
+      "home_score": 48
+    },
+    {
+      "date": "2006-07-08",
+      "away": "AF2_FFC",
+      "away_score": 56,
+      "home": "AF2_WBS",
+      "home_score": 51
+    },
+    {
+      "date": "2006-07-08",
+      "away": "AF2_BSB",
+      "away_score": 22,
+      "home": "AF2_SGW",
+      "home_score": 51
+    },
+    {
+      "date": "2006-07-08",
+      "away": "AF2_OKC",
+      "away_score": 49,
+      "home": "AF2_TUL",
+      "home_score": 71
+    },
+    {
+      "date": "2006-07-08",
+      "away": "AF2_TVV",
+      "away_score": 21,
+      "home": "AF2_QCS",
+      "home_score": 59
+    },
+    {
+      "date": "2006-07-08",
+      "away": "AF2_ALA",
+      "away_score": 84,
+      "home": "AF2_RGV",
+      "home_score": 46
+    },
+    {
+      "date": "2006-07-08",
+      "away": "AF2_AMA",
+      "away_score": 24,
+      "home": "AF2_SPO",
+      "home_score": 67
+    },
+    {
+      "date": "2006-07-08",
+      "away": "AF2_STO",
+      "away_score": 46,
+      "home": "AF2_CVC",
+      "home_score": 58
+    },
+    {
+      "date": "2006-07-08",
+      "away": "AF2_BAK",
+      "away_score": 34,
+      "home": "AF2_EVE",
+      "home_score": 63
+    },
+    {
+      "date": "2006-07-14",
+      "away": "AF2_WBS",
+      "away_score": 14,
+      "home": "AF2_MAN",
+      "home_score": 45
+    },
+    {
+      "date": "2006-07-15",
+      "away": "AF2_QCS",
+      "away_score": 60,
+      "home": "AF2_LOU",
+      "home_score": 67
+    },
+    {
+      "date": "2006-07-15",
+      "away": "AF2_ALA",
+      "away_score": 47,
+      "home": "AF2_MAC",
+      "home_score": 52
+    },
+    {
+      "date": "2006-07-15",
+      "away": "AF2_ALB",
+      "away_score": 56,
+      "home": "AF2_FFC",
+      "home_score": 66
+    },
+    {
+      "date": "2006-07-15",
+      "away": "AF2_TUL",
+      "away_score": 53,
+      "home": "AF2_BSB",
+      "home_score": 14
+    },
+    {
+      "date": "2006-07-15",
+      "away": "AF2_ARK",
+      "away_score": 25,
+      "home": "AF2_OKC",
+      "home_score": 64
+    },
+    {
+      "date": "2006-07-15",
+      "away": "AF2_AMA",
+      "away_score": 15,
+      "home": "AF2_MEM",
+      "home_score": 75
+    },
+    {
+      "date": "2006-07-15",
+      "away": "AF2_SGW",
+      "away_score": 82,
+      "home": "AF2_TVV",
+      "home_score": 37
+    },
+    {
+      "date": "2006-07-15",
+      "away": "AF2_CVC",
+      "away_score": 51,
+      "home": "AF2_BAK",
+      "home_score": 37
+    },
+    {
+      "date": "2006-07-15",
+      "away": "AF2_SPO",
+      "away_score": 63,
+      "home": "AF2_STO",
+      "home_score": 44
+    },
+    {
+      "date": "2006-07-15",
+      "away": "AF2_GBB",
+      "away_score": 55,
+      "home": "AF2_EVE",
+      "home_score": 52
+    },
+    {
+      "date": "2006-07-22",
+      "away": "AF2_MAN",
+      "away_score": 51,
+      "home": "AF2_ALB",
+      "home_score": 50
+    },
+    {
+      "date": "2006-07-22",
+      "away": "AF2_TVV",
+      "away_score": 28,
+      "home": "AF2_MAC",
+      "home_score": 81
+    },
+    {
+      "date": "2006-07-22",
+      "away": "AF2_LOU",
+      "away_score": 56,
+      "home": "AF2_FFC",
+      "home_score": 62
+    },
+    {
+      "date": "2006-07-22",
+      "away": "AF2_BSB",
+      "away_score": 46,
+      "home": "AF2_AMA",
+      "home_score": 34
+    },
+    {
+      "date": "2006-07-22",
+      "away": "AF2_TUL",
+      "away_score": 40,
+      "home": "AF2_ARK",
+      "home_score": 61
+    },
+    {
+      "date": "2006-07-22",
+      "away": "AF2_WBS",
+      "away_score": 34,
+      "home": "AF2_QCS",
+      "home_score": 55
+    },
+    {
+      "date": "2006-07-22",
+      "away": "AF2_SGW",
+      "away_score": 46,
+      "home": "AF2_RGV",
+      "home_score": 52
+    },
+    {
+      "date": "2006-07-22",
+      "away": "AF2_MEM",
+      "away_score": 56,
+      "home": "AF2_ALA",
+      "home_score": 52
+    },
+    {
+      "date": "2006-07-22",
+      "away": "AF2_EVE",
+      "away_score": 68,
+      "home": "AF2_SPO",
+      "home_score": 69
+    },
+    {
+      "date": "2006-07-22",
+      "away": "AF2_STO",
+      "away_score": 51,
+      "home": "AF2_BAK",
+      "home_score": 72
+    },
+    {
+      "date": "2006-07-22",
+      "away": "AF2_OKC",
+      "away_score": 42,
+      "home": "AF2_CVC",
+      "home_score": 60
+    },
+    {
+      "date": "2006-07-28",
+      "away": "AF2_QCS",
+      "away_score": 48,
+      "home": "AF2_MAN",
+      "home_score": 79
+    },
+    {
+      "date": "2006-07-28",
+      "away": "AF2_LOU",
+      "away_score": 53,
+      "home": "AF2_GBB",
+      "home_score": 54
+    },
+    {
+      "date": "2006-07-29",
+      "away": "AF2_ALB",
+      "away_score": 27,
+      "home": "AF2_WBS",
+      "home_score": 54
+    },
+    {
+      "date": "2006-07-29",
+      "away": "AF2_FFC",
+      "away_score": 46,
+      "home": "AF2_SGW",
+      "home_score": 40
+    },
+    {
+      "date": "2006-07-29",
+      "away": "AF2_MAC",
+      "away_score": 33,
+      "home": "AF2_ARK",
+      "home_score": 53
+    },
+    {
+      "date": "2006-07-29",
+      "away": "AF2_BSB",
+      "away_score": 66,
+      "home": "AF2_OKC",
+      "home_score": 72
+    },
+    {
+      "date": "2006-07-29",
+      "away": "AF2_AMA",
+      "away_score": 33,
+      "home": "AF2_TUL",
+      "home_score": 67
+    },
+    {
+      "date": "2006-07-29",
+      "away": "AF2_SPO",
+      "away_score": 54,
+      "home": "AF2_RGV",
+      "home_score": 30
+    },
+    {
+      "date": "2006-07-29",
+      "away": "AF2_TVV",
+      "away_score": 55,
+      "home": "AF2_ALA",
+      "home_score": 40
+    },
+    {
+      "date": "2006-07-29",
+      "away": "AF2_EVE",
+      "away_score": 42,
+      "home": "AF2_BAK",
+      "home_score": 47
+    },
+    {
+      "date": "2006-07-29",
+      "away": "AF2_CVC",
+      "away_score": 62,
+      "home": "AF2_STO",
+      "home_score": 49
+    }
+  ],
+  "playoff_games": [
+    {
+      "date": "2006-08-04",
+      "away": "AF2_WBS",
+      "away_score": 47,
+      "home": "AF2_MAN",
+      "home_score": 55,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2006-08-04",
+      "away": "AF2_BAK",
+      "away_score": 45,
+      "home": "AF2_CVC",
+      "home_score": 37,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2006-08-05",
+      "away": "AF2_LOU",
+      "away_score": 61,
+      "home": "AF2_MEM",
+      "home_score": 83,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2006-08-05",
+      "away": "AF2_ARK",
+      "away_score": 47,
+      "home": "AF2_OKC",
+      "home_score": 43,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2006-08-11",
+      "away": "AF2_MEM",
+      "away_score": 50,
+      "home": "AF2_GBB",
+      "home_score": 67,
+      "round": "conference_semifinal"
+    },
+    {
+      "date": "2006-08-12",
+      "away": "AF2_MAN",
+      "away_score": 39,
+      "home": "AF2_FFC",
+      "home_score": 40,
+      "round": "conference_semifinal"
+    },
+    {
+      "date": "2006-08-12",
+      "away": "AF2_ARK",
+      "away_score": 53,
+      "home": "AF2_TUL",
+      "home_score": 51,
+      "round": "conference_semifinal"
+    },
+    {
+      "date": "2006-08-12",
+      "away": "AF2_BAK",
+      "away_score": 47,
+      "home": "AF2_SPO",
+      "home_score": 50,
+      "round": "conference_semifinal"
+    },
+    {
+      "date": "2006-08-19",
+      "away": "AF2_GBB",
+      "away_score": 60,
+      "home": "AF2_FFC",
+      "home_score": 47,
+      "round": "conference_final"
+    },
+    {
+      "date": "2006-08-19",
+      "away": "AF2_ARK",
+      "away_score": 30,
+      "home": "AF2_SPO",
+      "home_score": 48,
+      "round": "conference_final"
+    },
+    {
+      "date": "2006-08-26",
+      "away": "AF2_GBB",
+      "away_score": 34,
+      "home": "AF2_SPO",
+      "home_score": 57,
+      "archive_note": "N",
+      "neutral_site": true,
+      "round": "ArenaCup VII"
+    }
+  ],
+  "champion": "AF2_SPO",
+  "runner_up": "AF2_GBB",
+  "teams": [
+    {
+      "id": "AF2_GBB",
+      "code": "GBB",
+      "arena_fan_code": "GB",
+      "league": "AF2",
+      "name": "Green Bay Blizzard",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl/gbb.png",
+      "aliases": [
+        "AF2_GBB",
+        "AF2_GBB_2006",
+        "GBB",
+        "GBB 2006",
+        "AF2 GBB",
+        "AF2 GBB 2006",
+        "GB",
+        "GB 2006",
+        "AF2 GB",
+        "AF2 GB 2006",
+        "Green Bay Blizzard",
+        "Green Bay Blizzard 2006",
+        "AF2 Green Bay Blizzard",
+        "AF2 Green Bay Blizzard 2006",
+        "Green Bay Blizzard AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 91,
+      "stats": {
+        "passing_offense": 92,
+        "rushing_offense": 88,
+        "passing_defense": 94,
+        "rushing_defense": 90,
+        "special_teams": 90,
+        "discipline": 92
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_gbb",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "East",
+      "champion": false,
+      "runner_up": true,
+      "postseason": "runner_up",
+      "regular_season_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 786,
+        "points_against": 719
+      },
+      "schedule_derived_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 786,
+        "points_against": 719
+      },
+      "playoff_record": {
+        "wins": 2,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 161,
+        "points_against": 154
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_WBS",
+      "code": "WBS",
+      "arena_fan_code": "WBS",
+      "league": "AF2",
+      "name": "Wilkes-Barre/Scranton Pioneers",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/wbs.png",
+      "aliases": [
+        "AF2_WBS",
+        "AF2_WBS_2006",
+        "WBS",
+        "WBS 2006",
+        "AF2 WBS",
+        "AF2 WBS 2006",
+        "Wilkes-Barre/Scranton Pioneers",
+        "Wilkes-Barre/Scranton Pioneers 2006",
+        "AF2 Wilkes-Barre/Scranton Pioneers",
+        "AF2 Wilkes-Barre/Scranton Pioneers 2006",
+        "Wilkes-Barre/Scranton Pioneers AF2 2006",
+        "Wilkes Barre Scranton Pioneers",
+        "Wilkes Barre Scranton Pioneers 2006",
+        "AF2 Wilkes Barre Scranton Pioneers",
+        "AF2 Wilkes Barre Scranton Pioneers 2006",
+        "Wilkes Barre Scranton Pioneers AF2 2006",
+        "Wilkes-Barre Scranton Pioneers",
+        "Wilkes-Barre Scranton Pioneers 2006",
+        "AF2 Wilkes-Barre Scranton Pioneers",
+        "AF2 Wilkes-Barre Scranton Pioneers 2006",
+        "Wilkes-Barre Scranton Pioneers AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 86,
+      "stats": {
+        "passing_offense": 86,
+        "rushing_offense": 82,
+        "passing_defense": 91,
+        "rushing_defense": 87,
+        "special_teams": 85,
+        "discipline": 87
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_wbs",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "East",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 707,
+        "points_against": 736
+      },
+      "schedule_derived_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 707,
+        "points_against": 736
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 47,
+        "points_against": 55
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_LOU",
+      "code": "LOU",
+      "arena_fan_code": "LOU",
+      "league": "AF2",
+      "name": "Louisville Fire",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/lou.png",
+      "aliases": [
+        "AF2_LOU",
+        "AF2_LOU_2006",
+        "LOU",
+        "LOU 2006",
+        "AF2 LOU",
+        "AF2 LOU 2006",
+        "Louisville Fire",
+        "Louisville Fire 2006",
+        "AF2 Louisville Fire",
+        "AF2 Louisville Fire 2006",
+        "Louisville Fire AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 88,
+      "stats": {
+        "passing_offense": 94,
+        "rushing_offense": 90,
+        "passing_defense": 86,
+        "rushing_defense": 82,
+        "special_teams": 87,
+        "discipline": 89
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_lou",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "East",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 924,
+        "points_against": 854
+      },
+      "schedule_derived_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 924,
+        "points_against": 854
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 61,
+        "points_against": 83
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_MAN",
+      "code": "MAN",
+      "arena_fan_code": "MAN",
+      "league": "AF2",
+      "name": "Manchester Wolves",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/man.png",
+      "aliases": [
+        "AF2_MAN",
+        "AF2_MAN_2006",
+        "MAN",
+        "MAN 2006",
+        "AF2 MAN",
+        "AF2 MAN 2006",
+        "Manchester Wolves",
+        "Manchester Wolves 2006",
+        "AF2 Manchester Wolves",
+        "AF2 Manchester Wolves 2006",
+        "Manchester Wolves AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 89,
+      "stats": {
+        "passing_offense": 92,
+        "rushing_offense": 88,
+        "passing_defense": 90,
+        "rushing_defense": 86,
+        "special_teams": 88,
+        "discipline": 90
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_man",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "East",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_semifinal",
+      "regular_season_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 858,
+        "points_against": 765
+      },
+      "schedule_derived_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 858,
+        "points_against": 765
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 94,
+        "points_against": 87
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_QCS",
+      "code": "QCS",
+      "arena_fan_code": "QC",
+      "league": "AF2",
+      "name": "Quad City Steamwheelers",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl/qcs.png",
+      "aliases": [
+        "AF2_QCS",
+        "AF2_QCS_2006",
+        "QCS",
+        "QCS 2006",
+        "AF2 QCS",
+        "AF2 QCS 2006",
+        "QC",
+        "QC 2006",
+        "AF2 QC",
+        "AF2 QC 2006",
+        "Quad City Steamwheelers",
+        "Quad City Steamwheelers 2006",
+        "AF2 Quad City Steamwheelers",
+        "AF2 Quad City Steamwheelers 2006",
+        "Quad City Steamwheelers AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 85,
+      "stats": {
+        "passing_offense": 92,
+        "rushing_offense": 88,
+        "passing_defense": 82,
+        "rushing_defense": 78,
+        "special_teams": 84,
+        "discipline": 86
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_qcs",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "East",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 897,
+        "points_against": 916
+      },
+      "schedule_derived_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 897,
+        "points_against": 916
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Original af2 franchise, not the later revival."
+    },
+    {
+      "id": "AF2_ALB",
+      "code": "ALB",
+      "arena_fan_code": "ALB",
+      "league": "AF2",
+      "name": "Albany Conquest",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/alb.png",
+      "aliases": [
+        "AF2_ALB",
+        "AF2_ALB_2006",
+        "ALB",
+        "ALB 2006",
+        "AF2 ALB",
+        "AF2 ALB 2006",
+        "Albany Conquest",
+        "Albany Conquest 2006",
+        "AF2 Albany Conquest",
+        "AF2 Albany Conquest 2006",
+        "Albany Conquest AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 82,
+      "stats": {
+        "passing_offense": 88,
+        "rushing_offense": 84,
+        "passing_defense": 81,
+        "rushing_defense": 77,
+        "special_teams": 81,
+        "discipline": 83
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_alb",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "East",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 848,
+        "points_against": 907
+      },
+      "schedule_derived_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 848,
+        "points_against": 907
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Albany Conquest became Albany Firebirds in 2009; earlier name and supplied logo retained."
+    },
+    {
+      "id": "AF2_FFC",
+      "code": "FFC",
+      "arena_fan_code": "FFI",
+      "league": "AF2",
+      "name": "Florida Firecats",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ffi.png",
+      "aliases": [
+        "AF2_FFC",
+        "AF2_FFC_2006",
+        "FFC",
+        "FFC 2006",
+        "AF2 FFC",
+        "AF2 FFC 2006",
+        "FFI",
+        "FFI 2006",
+        "AF2 FFI",
+        "AF2 FFI 2006",
+        "Florida Firecats",
+        "Florida Firecats 2006",
+        "AF2 Florida Firecats",
+        "AF2 Florida Firecats 2006",
+        "Florida Firecats AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 95,
+      "stats": {
+        "passing_offense": 100,
+        "rushing_offense": 96,
+        "passing_defense": 95,
+        "rushing_defense": 91,
+        "special_teams": 94,
+        "discipline": 96
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_ffc",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_final",
+      "regular_season_record": {
+        "wins": 13,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 947,
+        "points_against": 752
+      },
+      "schedule_derived_record": {
+        "wins": 13,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 947,
+        "points_against": 752
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 87,
+        "points_against": 99
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_MEM",
+      "code": "MEM",
+      "arena_fan_code": "MEM",
+      "league": "AF2",
+      "name": "Memphis Xplorers",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/mem.png",
+      "aliases": [
+        "AF2_MEM",
+        "AF2_MEM_2006",
+        "MEM",
+        "MEM 2006",
+        "AF2 MEM",
+        "AF2 MEM 2006",
+        "Memphis Xplorers",
+        "Memphis Xplorers 2006",
+        "AF2 Memphis Xplorers",
+        "AF2 Memphis Xplorers 2006",
+        "Memphis Xplorers AF2 2006",
+        "Memphis Explorers",
+        "Memphis Explorers 2006",
+        "AF2 Memphis Explorers",
+        "AF2 Memphis Explorers 2006",
+        "Memphis Explorers AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 94,
+      "stats": {
+        "passing_offense": 96,
+        "rushing_offense": 92,
+        "passing_defense": 96,
+        "rushing_defense": 92,
+        "special_teams": 93,
+        "discipline": 95
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_mem",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_semifinal",
+      "regular_season_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 913,
+        "points_against": 655
+      },
+      "schedule_derived_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 913,
+        "points_against": 655
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 133,
+        "points_against": 128
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Memphis Xplorers, ArenaCup VI champions in 2005; supplied logo used."
+    },
+    {
+      "id": "AF2_MAC",
+      "code": "MAC",
+      "arena_fan_code": "MAC",
+      "league": "AF2",
+      "name": "Macon Knights",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/mac.png",
+      "aliases": [
+        "AF2_MAC",
+        "AF2_MAC_2006",
+        "MAC",
+        "MAC 2006",
+        "AF2 MAC",
+        "AF2 MAC 2006",
+        "Macon Knights",
+        "Macon Knights 2006",
+        "AF2 Macon Knights",
+        "AF2 Macon Knights 2006",
+        "Macon Knights AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 85,
+      "stats": {
+        "passing_offense": 85,
+        "rushing_offense": 81,
+        "passing_defense": 89,
+        "rushing_defense": 85,
+        "special_teams": 84,
+        "discipline": 86
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_mac",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 8,
+        "losses": 8,
+        "ties": 0,
+        "points_for": 706,
+        "points_against": 760
+      },
+      "schedule_derived_record": {
+        "wins": 8,
+        "losses": 8,
+        "ties": 0,
+        "points_for": 706,
+        "points_against": 760
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_ALA",
+      "code": "ALA",
+      "arena_fan_code": "ALA",
+      "league": "AF2",
+      "name": "Birmingham Steeldogs",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ala.png",
+      "aliases": [
+        "AF2_ALA",
+        "AF2_ALA_2006",
+        "ALA",
+        "ALA 2006",
+        "AF2 ALA",
+        "AF2 ALA 2006",
+        "Birmingham Steeldogs",
+        "Birmingham Steeldogs 2006",
+        "AF2 Birmingham Steeldogs",
+        "AF2 Birmingham Steeldogs 2006",
+        "Birmingham Steeldogs AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 85,
+      "stats": {
+        "passing_offense": 85,
+        "rushing_offense": 81,
+        "passing_defense": 89,
+        "rushing_defense": 85,
+        "special_teams": 84,
+        "discipline": 86
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_ala",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 725,
+        "points_against": 735
+      },
+      "schedule_derived_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 725,
+        "points_against": 735
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Birmingham Steeldogs name used in 2005–2006; the same franchise became Alabama Steeldogs in 2007. Shared identity artwork reused."
+    },
+    {
+      "id": "AF2_TVV",
+      "code": "TVV",
+      "arena_fan_code": "TEN",
+      "league": "AF2",
+      "name": "Tennessee Valley Vipers",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ten.png",
+      "aliases": [
+        "AF2_TVV",
+        "AF2_TVV_2006",
+        "TVV",
+        "TVV 2006",
+        "AF2 TVV",
+        "AF2 TVV 2006",
+        "TEN",
+        "TEN 2006",
+        "AF2 TEN",
+        "AF2 TEN 2006",
+        "Tennessee Valley Vipers",
+        "Tennessee Valley Vipers 2006",
+        "AF2 Tennessee Valley Vipers",
+        "AF2 Tennessee Valley Vipers 2006",
+        "Tennessee Valley Vipers AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 76,
+      "stats": {
+        "passing_offense": 77,
+        "rushing_offense": 73,
+        "passing_defense": 78,
+        "rushing_defense": 74,
+        "special_teams": 75,
+        "discipline": 77
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_tvv",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 634,
+        "points_against": 927
+      },
+      "schedule_derived_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 634,
+        "points_against": 927
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_SGW",
+      "code": "SGW",
+      "arena_fan_code": "SG",
+      "league": "AF2",
+      "name": "South Georgia Wildcats",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/sg.png",
+      "aliases": [
+        "AF2_SGW",
+        "AF2_SGW_2006",
+        "SGW",
+        "SGW 2006",
+        "AF2 SGW",
+        "AF2 SGW 2006",
+        "SG",
+        "SG 2006",
+        "AF2 SG",
+        "AF2 SG 2006",
+        "South Georgia Wildcats",
+        "South Georgia Wildcats 2006",
+        "AF2 South Georgia Wildcats",
+        "AF2 South Georgia Wildcats 2006",
+        "South Georgia Wildcats AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 79,
+      "stats": {
+        "passing_offense": 79,
+        "rushing_offense": 75,
+        "passing_defense": 83,
+        "rushing_defense": 79,
+        "special_teams": 78,
+        "discipline": 80
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_sgw",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 671,
+        "points_against": 798
+      },
+      "schedule_derived_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 671,
+        "points_against": 798
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_OKC",
+      "code": "OKC",
+      "arena_fan_code": "OCY",
+      "league": "AF2",
+      "name": "Oklahoma City Yard Dawgz",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/oklahoma_city_yard_dawgz.png",
+      "aliases": [
+        "AF2_OKC",
+        "AF2_OKC_2006",
+        "OKC",
+        "OKC 2006",
+        "AF2 OKC",
+        "AF2 OKC 2006",
+        "OCY",
+        "OCY 2006",
+        "AF2 OCY",
+        "AF2 OCY 2006",
+        "Oklahoma City Yard Dawgz",
+        "Oklahoma City Yard Dawgz 2006",
+        "AF2 Oklahoma City Yard Dawgz",
+        "AF2 Oklahoma City Yard Dawgz 2006",
+        "Oklahoma City Yard Dawgz AF2 2006",
+        "Oklahoma City YardDawgz",
+        "Oklahoma City YardDawgz 2006",
+        "AF2 Oklahoma City YardDawgz",
+        "AF2 Oklahoma City YardDawgz 2006",
+        "Oklahoma City YardDawgz AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 93,
+      "stats": {
+        "passing_offense": 97,
+        "rushing_offense": 93,
+        "passing_defense": 93,
+        "rushing_defense": 89,
+        "special_teams": 92,
+        "discipline": 94
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_okc",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 934,
+        "points_against": 739
+      },
+      "schedule_derived_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 934,
+        "points_against": 739
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 43,
+        "points_against": 47
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_TUL",
+      "code": "TUL",
+      "arena_fan_code": "TUL",
+      "league": "AF2",
+      "name": "Tulsa Talons",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/tulsa_talons.png",
+      "aliases": [
+        "AF2_TUL",
+        "AF2_TUL_2006",
+        "TUL",
+        "TUL 2006",
+        "AF2 TUL",
+        "AF2 TUL 2006",
+        "Tulsa Talons",
+        "Tulsa Talons 2006",
+        "AF2 Tulsa Talons",
+        "AF2 Tulsa Talons 2006",
+        "Tulsa Talons AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 92,
+      "stats": {
+        "passing_offense": 94,
+        "rushing_offense": 90,
+        "passing_defense": 94,
+        "rushing_defense": 90,
+        "special_teams": 91,
+        "discipline": 93
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_tul",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_semifinal",
+      "regular_season_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 868,
+        "points_against": 708
+      },
+      "schedule_derived_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 868,
+        "points_against": 708
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 51,
+        "points_against": 53
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_ARK",
+      "code": "ARK",
+      "arena_fan_code": "ARK",
+      "league": "AF2",
+      "name": "Arkansas Twisters",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ark.png",
+      "aliases": [
+        "AF2_ARK",
+        "AF2_ARK_2006",
+        "ARK",
+        "ARK 2006",
+        "AF2 ARK",
+        "AF2 ARK 2006",
+        "Arkansas Twisters",
+        "Arkansas Twisters 2006",
+        "AF2 Arkansas Twisters",
+        "AF2 Arkansas Twisters 2006",
+        "Arkansas Twisters AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 90,
+      "stats": {
+        "passing_offense": 90,
+        "rushing_offense": 86,
+        "passing_defense": 94,
+        "rushing_defense": 90,
+        "special_teams": 89,
+        "discipline": 91
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_ark",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_final",
+      "regular_season_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 764,
+        "points_against": 713
+      },
+      "schedule_derived_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 764,
+        "points_against": 713
+      },
+      "playoff_record": {
+        "wins": 2,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 130,
+        "points_against": 142
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_RGV",
+      "code": "RGV",
+      "arena_fan_code": "RGV",
+      "league": "AF2",
+      "name": "Rio Grande Valley Dorados",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/iafl/rgv.png",
+      "aliases": [
+        "AF2_RGV",
+        "AF2_RGV_2006",
+        "RGV",
+        "RGV 2006",
+        "AF2 RGV",
+        "AF2 RGV 2006",
+        "Rio Grande Valley Dorados",
+        "Rio Grande Valley Dorados 2006",
+        "AF2 Rio Grande Valley Dorados",
+        "AF2 Rio Grande Valley Dorados 2006",
+        "Rio Grande Valley Dorados AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 83,
+      "stats": {
+        "passing_offense": 82,
+        "rushing_offense": 78,
+        "passing_defense": 87,
+        "rushing_defense": 83,
+        "special_teams": 82,
+        "discipline": 84
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_rgv",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 667,
+        "points_against": 796
+      },
+      "schedule_derived_record": {
+        "wins": 7,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 667,
+        "points_against": 796
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Original af2 Dorados; shared visual branding reused."
+    },
+    {
+      "id": "AF2_AMA",
+      "code": "AMA",
+      "arena_fan_code": "AMA",
+      "league": "AF2",
+      "name": "Amarillo Dusters",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/nal/adu.png",
+      "aliases": [
+        "AF2_AMA",
+        "AF2_AMA_2006",
+        "AMA",
+        "AMA 2006",
+        "AF2 AMA",
+        "AF2 AMA 2006",
+        "Amarillo Dusters",
+        "Amarillo Dusters 2006",
+        "AF2 Amarillo Dusters",
+        "AF2 Amarillo Dusters 2006",
+        "Amarillo Dusters AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 78,
+      "stats": {
+        "passing_offense": 78,
+        "rushing_offense": 74,
+        "passing_defense": 81,
+        "rushing_defense": 77,
+        "special_teams": 77,
+        "discipline": 79
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_ama",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 12,
+        "ties": 0,
+        "points_for": 614,
+        "points_against": 861
+      },
+      "schedule_derived_record": {
+        "wins": 4,
+        "losses": 12,
+        "ties": 0,
+        "points_for": 614,
+        "points_against": 861
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Original Amarillo Dusters franchise, not the later revival."
+    },
+    {
+      "id": "AF2_BSB",
+      "code": "BSB",
+      "arena_fan_code": "BOS",
+      "league": "AF2",
+      "name": "Bossier-Shreveport Battle Wings",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/bossier_shreveport_battle_wings.png",
+      "aliases": [
+        "AF2_BSB",
+        "AF2_BSB_2006",
+        "BSB",
+        "BSB 2006",
+        "AF2 BSB",
+        "AF2 BSB 2006",
+        "BOS",
+        "BOS 2006",
+        "AF2 BOS",
+        "AF2 BOS 2006",
+        "Bossier-Shreveport Battle Wings",
+        "Bossier-Shreveport Battle Wings 2006",
+        "AF2 Bossier-Shreveport Battle Wings",
+        "AF2 Bossier-Shreveport Battle Wings 2006",
+        "Bossier-Shreveport Battle Wings AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 75,
+      "stats": {
+        "passing_offense": 74,
+        "rushing_offense": 70,
+        "passing_defense": 80,
+        "rushing_defense": 76,
+        "special_teams": 74,
+        "discipline": 76
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_bsb",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 554,
+        "points_against": 867
+      },
+      "schedule_derived_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 554,
+        "points_against": 867
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "",
+      "alternate_published_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 544,
+        "points_against": 867
+      }
+    },
+    {
+      "id": "AF2_SPO",
+      "code": "SPO",
+      "arena_fan_code": "SPO",
+      "league": "AF2",
+      "name": "Spokane Shock",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/spokane_shock.png",
+      "aliases": [
+        "AF2_SPO",
+        "AF2_SPO_2006",
+        "SPO",
+        "SPO 2006",
+        "AF2 SPO",
+        "AF2 SPO 2006",
+        "Spokane Shock",
+        "Spokane Shock 2006",
+        "AF2 Spokane Shock",
+        "AF2 Spokane Shock 2006",
+        "Spokane Shock AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 98,
+      "stats": {
+        "passing_offense": 102,
+        "rushing_offense": 98,
+        "passing_defense": 98,
+        "rushing_defense": 94,
+        "special_teams": 97,
+        "discipline": 99
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_spo",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "West",
+      "champion": true,
+      "runner_up": false,
+      "postseason": "champion",
+      "regular_season_record": {
+        "wins": 14,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 892,
+        "points_against": 759
+      },
+      "schedule_derived_record": {
+        "wins": 14,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 892,
+        "points_against": 759
+      },
+      "playoff_record": {
+        "wins": 3,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 155,
+        "points_against": 111
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "",
+      "alternate_published_record": {
+        "wins": 14,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 892,
+        "points_against": 760
+      }
+    },
+    {
+      "id": "AF2_CVC",
+      "code": "CVC",
+      "arena_fan_code": "CVC",
+      "league": "AF2",
+      "name": "Central Valley Coyotes",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/cvc.png",
+      "aliases": [
+        "AF2_CVC",
+        "AF2_CVC_2006",
+        "CVC",
+        "CVC 2006",
+        "AF2 CVC",
+        "AF2 CVC 2006",
+        "Central Valley Coyotes",
+        "Central Valley Coyotes 2006",
+        "AF2 Central Valley Coyotes",
+        "AF2 Central Valley Coyotes 2006",
+        "Central Valley Coyotes AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 93,
+      "stats": {
+        "passing_offense": 96,
+        "rushing_offense": 92,
+        "passing_defense": 93,
+        "rushing_defense": 89,
+        "special_teams": 92,
+        "discipline": 94
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_cvc",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "West",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 12,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 905,
+        "points_against": 748
+      },
+      "schedule_derived_record": {
+        "wins": 12,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 905,
+        "points_against": 748
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 37,
+        "points_against": 45
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Original Bakersfield Blitz franchise relocated to Fresno and became Central Valley Coyotes in 2004."
+    },
+    {
+      "id": "AF2_BAK",
+      "code": "BAK",
+      "arena_fan_code": "BAK",
+      "league": "AF2",
+      "name": "Bakersfield Blitz",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/bak.png",
+      "aliases": [
+        "AF2_BAK",
+        "AF2_BAK_2006",
+        "BAK",
+        "BAK 2006",
+        "AF2 BAK",
+        "AF2 BAK 2006",
+        "Bakersfield Blitz",
+        "Bakersfield Blitz 2006",
+        "AF2 Bakersfield Blitz",
+        "AF2 Bakersfield Blitz 2006",
+        "Bakersfield Blitz AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 88,
+      "stats": {
+        "passing_offense": 88,
+        "rushing_offense": 84,
+        "passing_defense": 92,
+        "rushing_defense": 88,
+        "special_teams": 87,
+        "discipline": 89
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_bak",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "West",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_semifinal",
+      "regular_season_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 771,
+        "points_against": 719
+      },
+      "schedule_derived_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 771,
+        "points_against": 719
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 92,
+        "points_against": 87
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "2004–2007 Bakersfield Blitz franchise, distinct from the 2002–2003 franchise that moved to Fresno."
+    },
+    {
+      "id": "AF2_STO",
+      "code": "STO",
+      "arena_fan_code": "STO",
+      "league": "AF2",
+      "name": "Stockton Lightning",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/sto.png",
+      "aliases": [
+        "AF2_STO",
+        "AF2_STO_2006",
+        "STO",
+        "STO 2006",
+        "AF2 STO",
+        "AF2 STO 2006",
+        "Stockton Lightning",
+        "Stockton Lightning 2006",
+        "AF2 Stockton Lightning",
+        "AF2 Stockton Lightning 2006",
+        "Stockton Lightning AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 82,
+      "stats": {
+        "passing_offense": 85,
+        "rushing_offense": 81,
+        "passing_defense": 82,
+        "rushing_defense": 78,
+        "special_teams": 81,
+        "discipline": 83
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_sto",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "West",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 780,
+        "points_against": 869
+      },
+      "schedule_derived_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 780,
+        "points_against": 869
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_EVE",
+      "code": "EVE",
+      "arena_fan_code": "EVE",
+      "league": "AF2",
+      "name": "Everett Hawks",
+      "season": 2006,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/eve.png",
+      "aliases": [
+        "AF2_EVE",
+        "AF2_EVE_2006",
+        "EVE",
+        "EVE 2006",
+        "AF2 EVE",
+        "AF2 EVE 2006",
+        "Everett Hawks",
+        "Everett Hawks 2006",
+        "AF2 Everett Hawks",
+        "AF2 Everett Hawks 2006",
+        "Everett Hawks AF2 2006"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 81,
+      "stats": {
+        "passing_offense": 82,
+        "rushing_offense": 78,
+        "passing_defense": 84,
+        "rushing_defense": 80,
+        "special_teams": 80,
+        "discipline": 82
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_eve",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "West",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 12,
+        "ties": 0,
+        "points_for": 736,
+        "points_against": 798
+      },
+      "schedule_derived_record": {
+        "wins": 4,
+        "losses": 12,
+        "ties": 0,
+        "points_for": 736,
+        "points_against": 798
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2006",
+      "rating_basis": "Season W-L and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "",
+      "alternate_published_record": {
+        "wins": 4,
+        "losses": 12,
+        "ties": 0,
+        "points_for": 737,
+        "points_against": 798
+      }
+    }
+  ]
+}
