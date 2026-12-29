@@ -1,0 +1,3464 @@
+{
+  "schema": 1,
+  "league": "AF2",
+  "name": "arenafootball2",
+  "country": "United States",
+  "continent": "NA",
+  "season": 2004,
+  "default_ruleset": "ARENA",
+  "rating_version": "AF2_HIST_V1",
+  "rating_status": "estimated",
+  "rating_method": "Same developmental arena base 86, W-L-T (tie counts as half a win), PF/PA per game relative to season average, 16/18 shrinkage and playoff bonus as 2009; unit splits are estimates.",
+  "source": "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2004",
+  "sources": [
+    "https://www.statscrew.com/indoorfootball/standings/l-AF2/y-2004",
+    "https://www.arenafan.com/af2/schedules/2004",
+    "https://www.oursportscentral.com/services/releases/sorting-out-hawaiis-playoff-hopes/n-3067096",
+    "https://www.oursportscentral.com/services/releases/week-18-af2-game-recaps/n-3069601",
+    "https://www.oursportscentral.com/services/releases/blitz-begin-march-for-arenacup/n-3069725",
+    "https://www.oursportscentral.com/services/releases/coyotes-spoil-riptides-playoff-hopes-48-34/n-3068780"
+  ],
+  "historical_note": "ArenaFan game results are used to calculate records; alternate published statistics retained for two 2004 team-season discrepancies. Twelve-team playoff format with 11 total games. The 2003 official 7–7 tie is retained; the 2004 records are reconstructed from all 16 games.",
+  "score_discrepancies": [
+    {
+      "team": "SD",
+      "statscrew": {
+        "wins": 8,
+        "losses": 7,
+        "ties": 1,
+        "points_for": 823,
+        "points_against": 770
+      },
+      "schedule": {
+        "wins": 8,
+        "losses": 8,
+        "ties": 0,
+        "points_for": 823,
+        "points_against": 770
+      },
+      "resolution": "All 16 ArenaFan game results yield 8–8, with matching PF/PA. Contemporary week 17 playoff report lists 8–7 and final week recaps confirm a loss; StatsCrew lists 8–7–1."
+    },
+    {
+      "team": "HAI",
+      "statscrew": {
+        "wins": 8,
+        "losses": 7,
+        "ties": 1,
+        "points_for": 856,
+        "points_against": 845
+      },
+      "schedule": {
+        "wins": 8,
+        "losses": 8,
+        "ties": 0,
+        "points_for": 856,
+        "points_against": 845
+      },
+      "resolution": "All 16 ArenaFan game results yield 8–8, with matching PF/PA. Contemporary week 17 playoff report lists 8–7 and final week recaps confirm a loss; StatsCrew lists 8–7–1."
+    }
+  ],
+  "regular_season_games": [
+    {
+      "date": "2004-03-27",
+      "away": "AF2_ALA",
+      "away_score": 41,
+      "home": "AF2_BSB",
+      "home_score": 63
+    },
+    {
+      "date": "2004-03-27",
+      "away": "AF2_HAI",
+      "away_score": 68,
+      "home": "AF2_CVC",
+      "home_score": 35
+    },
+    {
+      "date": "2004-04-03",
+      "away": "AF2_PEO",
+      "away_score": 13,
+      "home": "AF2_WST",
+      "home_score": 33
+    },
+    {
+      "date": "2004-04-03",
+      "away": "AF2_SD",
+      "away_score": 38,
+      "home": "AF2_ARK",
+      "home_score": 48
+    },
+    {
+      "date": "2004-04-03",
+      "away": "AF2_MAN",
+      "away_score": 32,
+      "home": "AF2_QCS",
+      "home_score": 71
+    },
+    {
+      "date": "2004-04-03",
+      "away": "AF2_LAW",
+      "away_score": 6,
+      "home": "AF2_RGV",
+      "home_score": 37
+    },
+    {
+      "date": "2004-04-03",
+      "away": "AF2_BAK",
+      "away_score": 35,
+      "home": "AF2_TVV",
+      "home_score": 60
+    },
+    {
+      "date": "2004-04-03",
+      "away": "AF2_OKC",
+      "away_score": 70,
+      "home": "AF2_TUL",
+      "home_score": 63,
+      "archive_note": "OT",
+      "overtime": true
+    },
+    {
+      "date": "2004-04-09",
+      "away": "AF2_ARK",
+      "away_score": 13,
+      "home": "AF2_PEO",
+      "home_score": 22
+    },
+    {
+      "date": "2004-04-09",
+      "away": "AF2_GBB",
+      "away_score": 67,
+      "home": "AF2_SD",
+      "home_score": 49
+    },
+    {
+      "date": "2004-04-10",
+      "away": "AF2_CWD",
+      "away_score": 33,
+      "home": "AF2_WBS",
+      "home_score": 38
+    },
+    {
+      "date": "2004-04-10",
+      "away": "AF2_HAI",
+      "away_score": 35,
+      "home": "AF2_LOU",
+      "home_score": 37
+    },
+    {
+      "date": "2004-04-10",
+      "away": "AF2_TUL",
+      "away_score": 49,
+      "home": "AF2_MAC",
+      "home_score": 40
+    },
+    {
+      "date": "2004-04-10",
+      "away": "AF2_ALB",
+      "away_score": 55,
+      "home": "AF2_CFW",
+      "home_score": 70
+    },
+    {
+      "date": "2004-04-10",
+      "away": "AF2_QCS",
+      "away_score": 45,
+      "home": "AF2_MAN",
+      "home_score": 42
+    },
+    {
+      "date": "2004-04-10",
+      "away": "AF2_BSB",
+      "away_score": 31,
+      "home": "AF2_FFC",
+      "home_score": 46
+    },
+    {
+      "date": "2004-04-10",
+      "away": "AF2_LAW",
+      "away_score": 22,
+      "home": "AF2_WST",
+      "home_score": 44
+    },
+    {
+      "date": "2004-04-10",
+      "away": "AF2_RGV",
+      "away_score": 17,
+      "home": "AF2_OKC",
+      "home_score": 55
+    },
+    {
+      "date": "2004-04-10",
+      "away": "AF2_MEM",
+      "away_score": 21,
+      "home": "AF2_ALA",
+      "home_score": 44
+    },
+    {
+      "date": "2004-04-10",
+      "away": "AF2_BAK",
+      "away_score": 65,
+      "home": "AF2_CVC",
+      "home_score": 48
+    },
+    {
+      "date": "2004-04-16",
+      "away": "AF2_MAC",
+      "away_score": 42,
+      "home": "AF2_LOU",
+      "home_score": 78
+    },
+    {
+      "date": "2004-04-16",
+      "away": "AF2_MAN",
+      "away_score": 47,
+      "home": "AF2_ALB",
+      "home_score": 34
+    },
+    {
+      "date": "2004-04-16",
+      "away": "AF2_WST",
+      "away_score": 47,
+      "home": "AF2_PEO",
+      "home_score": 26
+    },
+    {
+      "date": "2004-04-16",
+      "away": "AF2_WBS",
+      "away_score": 75,
+      "home": "AF2_GBB",
+      "home_score": 39
+    },
+    {
+      "date": "2004-04-17",
+      "away": "AF2_CFW",
+      "away_score": 52,
+      "home": "AF2_CWD",
+      "home_score": 62
+    },
+    {
+      "date": "2004-04-17",
+      "away": "AF2_ALA",
+      "away_score": 56,
+      "home": "AF2_ARK",
+      "home_score": 40
+    },
+    {
+      "date": "2004-04-17",
+      "away": "AF2_FFC",
+      "away_score": 51,
+      "home": "AF2_MEM",
+      "home_score": 54
+    },
+    {
+      "date": "2004-04-17",
+      "away": "AF2_TVV",
+      "away_score": 29,
+      "home": "AF2_QCS",
+      "home_score": 47
+    },
+    {
+      "date": "2004-04-17",
+      "away": "AF2_SD",
+      "away_score": 54,
+      "home": "AF2_BAK",
+      "home_score": 57
+    },
+    {
+      "date": "2004-04-18",
+      "away": "AF2_BSB",
+      "away_score": 60,
+      "home": "AF2_HAI",
+      "home_score": 63
+    },
+    {
+      "date": "2004-04-23",
+      "away": "AF2_MEM",
+      "away_score": 69,
+      "home": "AF2_BSB",
+      "home_score": 29
+    },
+    {
+      "date": "2004-04-23",
+      "away": "AF2_TVV",
+      "away_score": 68,
+      "home": "AF2_LAW",
+      "home_score": 43
+    },
+    {
+      "date": "2004-04-23",
+      "away": "AF2_CWD",
+      "away_score": 45,
+      "home": "AF2_ALA",
+      "home_score": 77
+    },
+    {
+      "date": "2004-04-23",
+      "away": "AF2_PEO",
+      "away_score": 47,
+      "home": "AF2_TUL",
+      "home_score": 66
+    },
+    {
+      "date": "2004-04-23",
+      "away": "AF2_CVC",
+      "away_score": 34,
+      "home": "AF2_SD",
+      "home_score": 59
+    },
+    {
+      "date": "2004-04-24",
+      "away": "AF2_QCS",
+      "away_score": 27,
+      "home": "AF2_WBS",
+      "home_score": 40
+    },
+    {
+      "date": "2004-04-24",
+      "away": "AF2_LOU",
+      "away_score": 62,
+      "home": "AF2_ALB",
+      "home_score": 56
+    },
+    {
+      "date": "2004-04-24",
+      "away": "AF2_MAN",
+      "away_score": 34,
+      "home": "AF2_MAC",
+      "home_score": 57
+    },
+    {
+      "date": "2004-04-24",
+      "away": "AF2_CFW",
+      "away_score": 55,
+      "home": "AF2_FFC",
+      "home_score": 35
+    },
+    {
+      "date": "2004-04-24",
+      "away": "AF2_GBB",
+      "away_score": 53,
+      "home": "AF2_WST",
+      "home_score": 68
+    },
+    {
+      "date": "2004-04-24",
+      "away": "AF2_OKC",
+      "away_score": 41,
+      "home": "AF2_RGV",
+      "home_score": 44
+    },
+    {
+      "date": "2004-04-25",
+      "away": "AF2_BAK",
+      "away_score": 40,
+      "home": "AF2_HAI",
+      "home_score": 45
+    },
+    {
+      "date": "2004-04-30",
+      "away": "AF2_ALB",
+      "away_score": 34,
+      "home": "AF2_MAN",
+      "home_score": 51
+    },
+    {
+      "date": "2004-04-30",
+      "away": "AF2_HAI",
+      "away_score": 42,
+      "home": "AF2_BSB",
+      "home_score": 61
+    },
+    {
+      "date": "2004-05-01",
+      "away": "AF2_LOU",
+      "away_score": 51,
+      "home": "AF2_WBS",
+      "home_score": 59
+    },
+    {
+      "date": "2004-05-01",
+      "away": "AF2_FFC",
+      "away_score": 58,
+      "home": "AF2_MAC",
+      "home_score": 23
+    },
+    {
+      "date": "2004-05-01",
+      "away": "AF2_CWD",
+      "away_score": 21,
+      "home": "AF2_CFW",
+      "home_score": 60
+    },
+    {
+      "date": "2004-05-01",
+      "away": "AF2_GBB",
+      "away_score": 26,
+      "home": "AF2_QCS",
+      "home_score": 47
+    },
+    {
+      "date": "2004-05-01",
+      "away": "AF2_TUL",
+      "away_score": 60,
+      "home": "AF2_OKC",
+      "home_score": 62
+    },
+    {
+      "date": "2004-05-01",
+      "away": "AF2_RGV",
+      "away_score": 58,
+      "home": "AF2_LAW",
+      "home_score": 38
+    },
+    {
+      "date": "2004-05-01",
+      "away": "AF2_MEM",
+      "away_score": 33,
+      "home": "AF2_TVV",
+      "home_score": 43
+    },
+    {
+      "date": "2004-05-01",
+      "away": "AF2_ARK",
+      "away_score": 21,
+      "home": "AF2_BAK",
+      "home_score": 49
+    },
+    {
+      "date": "2004-05-01",
+      "away": "AF2_PEO",
+      "away_score": 34,
+      "home": "AF2_CVC",
+      "home_score": 33
+    },
+    {
+      "date": "2004-05-07",
+      "away": "AF2_QCS",
+      "away_score": 47,
+      "home": "AF2_PEO",
+      "home_score": 20
+    },
+    {
+      "date": "2004-05-08",
+      "away": "AF2_WBS",
+      "away_score": 45,
+      "home": "AF2_ALB",
+      "home_score": 52
+    },
+    {
+      "date": "2004-05-08",
+      "away": "AF2_MAN",
+      "away_score": 45,
+      "home": "AF2_CFW",
+      "home_score": 41
+    },
+    {
+      "date": "2004-05-08",
+      "away": "AF2_FFC",
+      "away_score": 62,
+      "home": "AF2_CWD",
+      "home_score": 33
+    },
+    {
+      "date": "2004-05-08",
+      "away": "AF2_TVV",
+      "away_score": 53,
+      "home": "AF2_ARK",
+      "home_score": 34
+    },
+    {
+      "date": "2004-05-08",
+      "away": "AF2_LOU",
+      "away_score": 70,
+      "home": "AF2_MEM",
+      "home_score": 63
+    },
+    {
+      "date": "2004-05-08",
+      "away": "AF2_LAW",
+      "away_score": 48,
+      "home": "AF2_OKC",
+      "home_score": 79
+    },
+    {
+      "date": "2004-05-08",
+      "away": "AF2_MAC",
+      "away_score": 27,
+      "home": "AF2_ALA",
+      "home_score": 55
+    },
+    {
+      "date": "2004-05-08",
+      "away": "AF2_CVC",
+      "away_score": 32,
+      "home": "AF2_GBB",
+      "home_score": 50
+    },
+    {
+      "date": "2004-05-08",
+      "away": "AF2_WST",
+      "away_score": 35,
+      "home": "AF2_RGV",
+      "home_score": 28
+    },
+    {
+      "date": "2004-05-08",
+      "away": "AF2_BSB",
+      "away_score": 59,
+      "home": "AF2_TUL",
+      "home_score": 65
+    },
+    {
+      "date": "2004-05-08",
+      "away": "AF2_HAI",
+      "away_score": 55,
+      "home": "AF2_SD",
+      "home_score": 54,
+      "archive_note": "OT",
+      "overtime": true
+    },
+    {
+      "date": "2004-05-14",
+      "away": "AF2_FFC",
+      "away_score": 34,
+      "home": "AF2_ALA",
+      "home_score": 55
+    },
+    {
+      "date": "2004-05-14",
+      "away": "AF2_OKC",
+      "away_score": 53,
+      "home": "AF2_GBB",
+      "home_score": 71
+    },
+    {
+      "date": "2004-05-15",
+      "away": "AF2_ALB",
+      "away_score": 60,
+      "home": "AF2_LOU",
+      "home_score": 56
+    },
+    {
+      "date": "2004-05-15",
+      "away": "AF2_CWD",
+      "away_score": 40,
+      "home": "AF2_MAC",
+      "home_score": 55
+    },
+    {
+      "date": "2004-05-15",
+      "away": "AF2_ARK",
+      "away_score": 35,
+      "home": "AF2_MEM",
+      "home_score": 37
+    },
+    {
+      "date": "2004-05-15",
+      "away": "AF2_WBS",
+      "away_score": 33,
+      "home": "AF2_PEO",
+      "home_score": 30
+    },
+    {
+      "date": "2004-05-15",
+      "away": "AF2_WST",
+      "away_score": 39,
+      "home": "AF2_QCS",
+      "home_score": 73
+    },
+    {
+      "date": "2004-05-15",
+      "away": "AF2_TUL",
+      "away_score": 48,
+      "home": "AF2_LAW",
+      "home_score": 57
+    },
+    {
+      "date": "2004-05-15",
+      "away": "AF2_BSB",
+      "away_score": 14,
+      "home": "AF2_TVV",
+      "home_score": 52
+    },
+    {
+      "date": "2004-05-15",
+      "away": "AF2_SD",
+      "away_score": 36,
+      "home": "AF2_BAK",
+      "home_score": 39
+    },
+    {
+      "date": "2004-05-15",
+      "away": "AF2_RGV",
+      "away_score": 25,
+      "home": "AF2_CVC",
+      "home_score": 42
+    },
+    {
+      "date": "2004-05-21",
+      "away": "AF2_ALA",
+      "away_score": 52,
+      "home": "AF2_MAN",
+      "home_score": 49
+    },
+    {
+      "date": "2004-05-21",
+      "away": "AF2_CWD",
+      "away_score": 54,
+      "home": "AF2_BSB",
+      "home_score": 50
+    },
+    {
+      "date": "2004-05-22",
+      "away": "AF2_CFW",
+      "away_score": 41,
+      "home": "AF2_WBS",
+      "home_score": 48
+    },
+    {
+      "date": "2004-05-22",
+      "away": "AF2_MAC",
+      "away_score": 37,
+      "home": "AF2_ALB",
+      "home_score": 56
+    },
+    {
+      "date": "2004-05-22",
+      "away": "AF2_TUL",
+      "away_score": 61,
+      "home": "AF2_ARK",
+      "home_score": 53
+    },
+    {
+      "date": "2004-05-22",
+      "away": "AF2_WST",
+      "away_score": 25,
+      "home": "AF2_OKC",
+      "home_score": 53
+    },
+    {
+      "date": "2004-05-22",
+      "away": "AF2_FFC",
+      "away_score": 53,
+      "home": "AF2_TVV",
+      "home_score": 30
+    },
+    {
+      "date": "2004-05-22",
+      "away": "AF2_LOU",
+      "away_score": 59,
+      "home": "AF2_GBB",
+      "home_score": 54
+    },
+    {
+      "date": "2004-05-22",
+      "away": "AF2_LAW",
+      "away_score": 42,
+      "home": "AF2_RGV",
+      "home_score": 40
+    },
+    {
+      "date": "2004-05-22",
+      "away": "AF2_QCS",
+      "away_score": 52,
+      "home": "AF2_SD",
+      "home_score": 62
+    },
+    {
+      "date": "2004-05-22",
+      "away": "AF2_MEM",
+      "away_score": 72,
+      "home": "AF2_BAK",
+      "home_score": 51
+    },
+    {
+      "date": "2004-05-23",
+      "away": "AF2_CVC",
+      "away_score": 48,
+      "home": "AF2_HAI",
+      "home_score": 54
+    },
+    {
+      "date": "2004-05-28",
+      "away": "AF2_GBB",
+      "away_score": 61,
+      "home": "AF2_MAN",
+      "home_score": 66
+    },
+    {
+      "date": "2004-05-28",
+      "away": "AF2_RGV",
+      "away_score": 38,
+      "home": "AF2_TUL",
+      "home_score": 51
+    },
+    {
+      "date": "2004-05-29",
+      "away": "AF2_SD",
+      "away_score": 91,
+      "home": "AF2_HAI",
+      "home_score": 77
+    },
+    {
+      "date": "2004-05-29",
+      "away": "AF2_WBS",
+      "away_score": 47,
+      "home": "AF2_LOU",
+      "home_score": 48
+    },
+    {
+      "date": "2004-05-29",
+      "away": "AF2_MAC",
+      "away_score": 42,
+      "home": "AF2_CFW",
+      "home_score": 60
+    },
+    {
+      "date": "2004-05-29",
+      "away": "AF2_BSB",
+      "away_score": 41,
+      "home": "AF2_CWD",
+      "home_score": 51
+    },
+    {
+      "date": "2004-05-29",
+      "away": "AF2_MEM",
+      "away_score": 20,
+      "home": "AF2_FFC",
+      "home_score": 43
+    },
+    {
+      "date": "2004-05-29",
+      "away": "AF2_LAW",
+      "away_score": 34,
+      "home": "AF2_WST",
+      "home_score": 64
+    },
+    {
+      "date": "2004-05-29",
+      "away": "AF2_ALB",
+      "away_score": 24,
+      "home": "AF2_PEO",
+      "home_score": 44
+    },
+    {
+      "date": "2004-05-29",
+      "away": "AF2_ARK",
+      "away_score": 54,
+      "home": "AF2_OKC",
+      "home_score": 75
+    },
+    {
+      "date": "2004-05-29",
+      "away": "AF2_TVV",
+      "away_score": 30,
+      "home": "AF2_ALA",
+      "home_score": 36
+    },
+    {
+      "date": "2004-05-29",
+      "away": "AF2_BAK",
+      "away_score": 41,
+      "home": "AF2_CVC",
+      "home_score": 25
+    },
+    {
+      "date": "2004-06-04",
+      "away": "AF2_FFC",
+      "away_score": 41,
+      "home": "AF2_MAC",
+      "home_score": 29
+    },
+    {
+      "date": "2004-06-05",
+      "away": "AF2_MAN",
+      "away_score": 41,
+      "home": "AF2_WBS",
+      "home_score": 57
+    },
+    {
+      "date": "2004-06-05",
+      "away": "AF2_QCS",
+      "away_score": 61,
+      "home": "AF2_LOU",
+      "home_score": 62
+    },
+    {
+      "date": "2004-06-05",
+      "away": "AF2_ALA",
+      "away_score": 42,
+      "home": "AF2_CWD",
+      "home_score": 44
+    },
+    {
+      "date": "2004-06-05",
+      "away": "AF2_BSB",
+      "away_score": 67,
+      "home": "AF2_MEM",
+      "home_score": 28
+    },
+    {
+      "date": "2004-06-05",
+      "away": "AF2_OKC",
+      "away_score": 66,
+      "home": "AF2_LAW",
+      "home_score": 41
+    },
+    {
+      "date": "2004-06-05",
+      "away": "AF2_ARK",
+      "away_score": 23,
+      "home": "AF2_TVV",
+      "home_score": 36
+    },
+    {
+      "date": "2004-06-05",
+      "away": "AF2_PEO",
+      "away_score": 29,
+      "home": "AF2_GBB",
+      "home_score": 57
+    },
+    {
+      "date": "2004-06-05",
+      "away": "AF2_WST",
+      "away_score": 49,
+      "home": "AF2_TUL",
+      "home_score": 62
+    },
+    {
+      "date": "2004-06-05",
+      "away": "AF2_HAI",
+      "away_score": 44,
+      "home": "AF2_BAK",
+      "home_score": 52
+    },
+    {
+      "date": "2004-06-05",
+      "away": "AF2_SD",
+      "away_score": 45,
+      "home": "AF2_CVC",
+      "home_score": 24
+    },
+    {
+      "date": "2004-06-06",
+      "away": "AF2_CFW",
+      "away_score": 78,
+      "home": "AF2_ALB",
+      "home_score": 51
+    },
+    {
+      "date": "2004-06-11",
+      "away": "AF2_BSB",
+      "away_score": 78,
+      "home": "AF2_LAW",
+      "home_score": 63
+    },
+    {
+      "date": "2004-06-12",
+      "away": "AF2_TVV",
+      "away_score": 54,
+      "home": "AF2_MAC",
+      "home_score": 38
+    },
+    {
+      "date": "2004-06-12",
+      "away": "AF2_MAN",
+      "away_score": 38,
+      "home": "AF2_CFW",
+      "home_score": 47
+    },
+    {
+      "date": "2004-06-12",
+      "away": "AF2_CWD",
+      "away_score": 34,
+      "home": "AF2_FFC",
+      "home_score": 54
+    },
+    {
+      "date": "2004-06-12",
+      "away": "AF2_OKC",
+      "away_score": 35,
+      "home": "AF2_WST",
+      "home_score": 70
+    },
+    {
+      "date": "2004-06-12",
+      "away": "AF2_ALB",
+      "away_score": 66,
+      "home": "AF2_ARK",
+      "home_score": 54
+    },
+    {
+      "date": "2004-06-12",
+      "away": "AF2_BAK",
+      "away_score": 31,
+      "home": "AF2_MEM",
+      "home_score": 59
+    },
+    {
+      "date": "2004-06-12",
+      "away": "AF2_LOU",
+      "away_score": 31,
+      "home": "AF2_PEO",
+      "home_score": 35
+    },
+    {
+      "date": "2004-06-12",
+      "away": "AF2_WBS",
+      "away_score": 46,
+      "home": "AF2_QCS",
+      "home_score": 39
+    },
+    {
+      "date": "2004-06-12",
+      "away": "AF2_GBB",
+      "away_score": 54,
+      "home": "AF2_ALA",
+      "home_score": 56
+    },
+    {
+      "date": "2004-06-12",
+      "away": "AF2_TUL",
+      "away_score": 45,
+      "home": "AF2_RGV",
+      "home_score": 35
+    },
+    {
+      "date": "2004-06-13",
+      "away": "AF2_CVC",
+      "away_score": 42,
+      "home": "AF2_HAI",
+      "home_score": 70
+    },
+    {
+      "date": "2004-06-18",
+      "away": "AF2_WBS",
+      "away_score": 69,
+      "home": "AF2_ALB",
+      "home_score": 43
+    },
+    {
+      "date": "2004-06-18",
+      "away": "AF2_MEM",
+      "away_score": 55,
+      "home": "AF2_MAN",
+      "home_score": 54
+    },
+    {
+      "date": "2004-06-18",
+      "away": "AF2_RGV",
+      "away_score": 59,
+      "home": "AF2_BSB",
+      "home_score": 66,
+      "archive_note": "OT",
+      "overtime": true
+    },
+    {
+      "date": "2004-06-18",
+      "away": "AF2_QCS",
+      "away_score": 62,
+      "home": "AF2_GBB",
+      "home_score": 53
+    },
+    {
+      "date": "2004-06-19",
+      "away": "AF2_PEO",
+      "away_score": 51,
+      "home": "AF2_LOU",
+      "home_score": 50,
+      "archive_note": "OT",
+      "overtime": true
+    },
+    {
+      "date": "2004-06-19",
+      "away": "AF2_FFC",
+      "away_score": 49,
+      "home": "AF2_CFW",
+      "home_score": 57
+    },
+    {
+      "date": "2004-06-19",
+      "away": "AF2_MAC",
+      "away_score": 45,
+      "home": "AF2_CWD",
+      "home_score": 46
+    },
+    {
+      "date": "2004-06-19",
+      "away": "AF2_TUL",
+      "away_score": 62,
+      "home": "AF2_WST",
+      "home_score": 34
+    },
+    {
+      "date": "2004-06-19",
+      "away": "AF2_LAW",
+      "away_score": 39,
+      "home": "AF2_OKC",
+      "home_score": 58
+    },
+    {
+      "date": "2004-06-19",
+      "away": "AF2_ALA",
+      "away_score": 64,
+      "home": "AF2_TVV",
+      "home_score": 67
+    },
+    {
+      "date": "2004-06-19",
+      "away": "AF2_CVC",
+      "away_score": 26,
+      "home": "AF2_BAK",
+      "home_score": 33
+    },
+    {
+      "date": "2004-06-20",
+      "away": "AF2_SD",
+      "away_score": 64,
+      "home": "AF2_HAI",
+      "home_score": 59
+    },
+    {
+      "date": "2004-06-25",
+      "away": "AF2_GBB",
+      "away_score": 26,
+      "home": "AF2_ALB",
+      "home_score": 59
+    },
+    {
+      "date": "2004-06-25",
+      "away": "AF2_LOU",
+      "away_score": 28,
+      "home": "AF2_MAN",
+      "home_score": 49
+    },
+    {
+      "date": "2004-06-25",
+      "away": "AF2_QCS",
+      "away_score": 54,
+      "home": "AF2_ARK",
+      "home_score": 23
+    },
+    {
+      "date": "2004-06-26",
+      "away": "AF2_CFW",
+      "away_score": 57,
+      "home": "AF2_WBS",
+      "home_score": 49
+    },
+    {
+      "date": "2004-06-26",
+      "away": "AF2_OKC",
+      "away_score": 56,
+      "home": "AF2_CWD",
+      "home_score": 62
+    },
+    {
+      "date": "2004-06-26",
+      "away": "AF2_MAC",
+      "away_score": 43,
+      "home": "AF2_FFC",
+      "home_score": 34
+    },
+    {
+      "date": "2004-06-26",
+      "away": "AF2_TVV",
+      "away_score": 48,
+      "home": "AF2_MEM",
+      "home_score": 54
+    },
+    {
+      "date": "2004-06-26",
+      "away": "AF2_RGV",
+      "away_score": 58,
+      "home": "AF2_ALA",
+      "home_score": 59
+    },
+    {
+      "date": "2004-06-26",
+      "away": "AF2_BAK",
+      "away_score": 57,
+      "home": "AF2_SD",
+      "home_score": 53
+    },
+    {
+      "date": "2004-07-02",
+      "away": "AF2_ARK",
+      "away_score": 67,
+      "home": "AF2_BSB",
+      "home_score": 61
+    },
+    {
+      "date": "2004-07-02",
+      "away": "AF2_PEO",
+      "away_score": 29,
+      "home": "AF2_QCS",
+      "home_score": 13
+    },
+    {
+      "date": "2004-07-03",
+      "away": "AF2_CFW",
+      "away_score": 46,
+      "home": "AF2_MEM",
+      "home_score": 35
+    },
+    {
+      "date": "2004-07-03",
+      "away": "AF2_CVC",
+      "away_score": 35,
+      "home": "AF2_OKC",
+      "home_score": 69
+    },
+    {
+      "date": "2004-07-03",
+      "away": "AF2_TUL",
+      "away_score": 60,
+      "home": "AF2_LAW",
+      "home_score": 40
+    },
+    {
+      "date": "2004-07-03",
+      "away": "AF2_WST",
+      "away_score": 34,
+      "home": "AF2_RGV",
+      "home_score": 49
+    },
+    {
+      "date": "2004-07-03",
+      "away": "AF2_HAI",
+      "away_score": 40,
+      "home": "AF2_SD",
+      "home_score": 37
+    },
+    {
+      "date": "2004-07-09",
+      "away": "AF2_PEO",
+      "away_score": 46,
+      "home": "AF2_BSB",
+      "home_score": 38
+    },
+    {
+      "date": "2004-07-09",
+      "away": "AF2_ARK",
+      "away_score": 47,
+      "home": "AF2_LAW",
+      "home_score": 50
+    },
+    {
+      "date": "2004-07-09",
+      "away": "AF2_ALB",
+      "away_score": 47,
+      "home": "AF2_GBB",
+      "home_score": 49
+    },
+    {
+      "date": "2004-07-10",
+      "away": "AF2_MAN",
+      "away_score": 42,
+      "home": "AF2_WBS",
+      "home_score": 61
+    },
+    {
+      "date": "2004-07-10",
+      "away": "AF2_CWD",
+      "away_score": 61,
+      "home": "AF2_LOU",
+      "home_score": 63
+    },
+    {
+      "date": "2004-07-10",
+      "away": "AF2_CFW",
+      "away_score": 47,
+      "home": "AF2_MAC",
+      "home_score": 41
+    },
+    {
+      "date": "2004-07-10",
+      "away": "AF2_ALA",
+      "away_score": 28,
+      "home": "AF2_FFC",
+      "home_score": 55
+    },
+    {
+      "date": "2004-07-10",
+      "away": "AF2_QCS",
+      "away_score": 41,
+      "home": "AF2_TVV",
+      "home_score": 48
+    },
+    {
+      "date": "2004-07-10",
+      "away": "AF2_OKC",
+      "away_score": 43,
+      "home": "AF2_RGV",
+      "home_score": 51
+    },
+    {
+      "date": "2004-07-10",
+      "away": "AF2_WST",
+      "away_score": 35,
+      "home": "AF2_TUL",
+      "home_score": 41
+    },
+    {
+      "date": "2004-07-10",
+      "away": "AF2_SD",
+      "away_score": 63,
+      "home": "AF2_CVC",
+      "home_score": 49
+    },
+    {
+      "date": "2004-07-11",
+      "away": "AF2_BAK",
+      "away_score": 43,
+      "home": "AF2_HAI",
+      "home_score": 41
+    },
+    {
+      "date": "2004-07-16",
+      "away": "AF2_CFW",
+      "away_score": 47,
+      "home": "AF2_MAN",
+      "home_score": 33
+    },
+    {
+      "date": "2004-07-16",
+      "away": "AF2_MEM",
+      "away_score": 64,
+      "home": "AF2_ARK",
+      "home_score": 46
+    },
+    {
+      "date": "2004-07-17",
+      "away": "AF2_ALB",
+      "away_score": 31,
+      "home": "AF2_WBS",
+      "home_score": 55
+    },
+    {
+      "date": "2004-07-17",
+      "away": "AF2_LAW",
+      "away_score": 17,
+      "home": "AF2_FFC",
+      "home_score": 67
+    },
+    {
+      "date": "2004-07-17",
+      "away": "AF2_OKC",
+      "away_score": 62,
+      "home": "AF2_WST",
+      "home_score": 42
+    },
+    {
+      "date": "2004-07-17",
+      "away": "AF2_CWD",
+      "away_score": 40,
+      "home": "AF2_PEO",
+      "home_score": 58
+    },
+    {
+      "date": "2004-07-17",
+      "away": "AF2_ALA",
+      "away_score": 22,
+      "home": "AF2_QCS",
+      "home_score": 56
+    },
+    {
+      "date": "2004-07-17",
+      "away": "AF2_MAC",
+      "away_score": 37,
+      "home": "AF2_TVV",
+      "home_score": 40
+    },
+    {
+      "date": "2004-07-17",
+      "away": "AF2_SD",
+      "away_score": 50,
+      "home": "AF2_GBB",
+      "home_score": 34
+    },
+    {
+      "date": "2004-07-17",
+      "away": "AF2_RGV",
+      "away_score": 60,
+      "home": "AF2_TUL",
+      "home_score": 66
+    },
+    {
+      "date": "2004-07-17",
+      "away": "AF2_CVC",
+      "away_score": 19,
+      "home": "AF2_BAK",
+      "home_score": 45
+    },
+    {
+      "date": "2004-07-18",
+      "away": "AF2_LOU",
+      "away_score": 59,
+      "home": "AF2_HAI",
+      "home_score": 62
+    },
+    {
+      "date": "2004-07-23",
+      "away": "AF2_MAN",
+      "away_score": 47,
+      "home": "AF2_ALB",
+      "home_score": 54
+    },
+    {
+      "date": "2004-07-23",
+      "away": "AF2_TVV",
+      "away_score": 62,
+      "home": "AF2_BSB",
+      "home_score": 35
+    },
+    {
+      "date": "2004-07-24",
+      "away": "AF2_GBB",
+      "away_score": 47,
+      "home": "AF2_LOU",
+      "home_score": 52
+    },
+    {
+      "date": "2004-07-24",
+      "away": "AF2_WBS",
+      "away_score": 53,
+      "home": "AF2_CFW",
+      "home_score": 46
+    },
+    {
+      "date": "2004-07-24",
+      "away": "AF2_MAC",
+      "away_score": 12,
+      "home": "AF2_MEM",
+      "home_score": 37
+    },
+    {
+      "date": "2004-07-24",
+      "away": "AF2_TUL",
+      "away_score": 47,
+      "home": "AF2_OKC",
+      "home_score": 30
+    },
+    {
+      "date": "2004-07-24",
+      "away": "AF2_WST",
+      "away_score": 49,
+      "home": "AF2_LAW",
+      "home_score": 34
+    },
+    {
+      "date": "2004-07-24",
+      "away": "AF2_ARK",
+      "away_score": 42,
+      "home": "AF2_RGV",
+      "home_score": 28
+    },
+    {
+      "date": "2004-07-24",
+      "away": "AF2_PEO",
+      "away_score": 46,
+      "home": "AF2_ALA",
+      "home_score": 42
+    },
+    {
+      "date": "2004-07-24",
+      "away": "AF2_BAK",
+      "away_score": 30,
+      "home": "AF2_SD",
+      "home_score": 34
+    },
+    {
+      "date": "2004-07-24",
+      "away": "AF2_HAI",
+      "away_score": 63,
+      "home": "AF2_CVC",
+      "home_score": 64
+    },
+    {
+      "date": "2004-07-26",
+      "away": "AF2_FFC",
+      "away_score": 43,
+      "home": "AF2_CWD",
+      "home_score": 26
+    },
+    {
+      "date": "2004-07-30",
+      "away": "AF2_WBS",
+      "away_score": 44,
+      "home": "AF2_MAN",
+      "home_score": 37
+    },
+    {
+      "date": "2004-07-30",
+      "away": "AF2_CVC",
+      "away_score": 48,
+      "home": "AF2_SD",
+      "home_score": 34
+    },
+    {
+      "date": "2004-07-31",
+      "away": "AF2_ALA",
+      "away_score": 50,
+      "home": "AF2_MAC",
+      "home_score": 31
+    },
+    {
+      "date": "2004-07-31",
+      "away": "AF2_ALB",
+      "away_score": 37,
+      "home": "AF2_CFW",
+      "home_score": 44
+    },
+    {
+      "date": "2004-07-31",
+      "away": "AF2_MEM",
+      "away_score": 65,
+      "home": "AF2_CWD",
+      "home_score": 62
+    },
+    {
+      "date": "2004-07-31",
+      "away": "AF2_TVV",
+      "away_score": 76,
+      "home": "AF2_FFC",
+      "home_score": 60
+    },
+    {
+      "date": "2004-07-31",
+      "away": "AF2_RGV",
+      "away_score": 47,
+      "home": "AF2_WST",
+      "home_score": 43
+    },
+    {
+      "date": "2004-07-31",
+      "away": "AF2_BSB",
+      "away_score": 36,
+      "home": "AF2_ARK",
+      "home_score": 60
+    },
+    {
+      "date": "2004-07-31",
+      "away": "AF2_GBB",
+      "away_score": 33,
+      "home": "AF2_PEO",
+      "home_score": 30
+    },
+    {
+      "date": "2004-07-31",
+      "away": "AF2_LOU",
+      "away_score": 38,
+      "home": "AF2_QCS",
+      "home_score": 66
+    },
+    {
+      "date": "2004-07-31",
+      "away": "AF2_LAW",
+      "away_score": 28,
+      "home": "AF2_TUL",
+      "home_score": 76
+    },
+    {
+      "date": "2004-07-31",
+      "away": "AF2_HAI",
+      "away_score": 38,
+      "home": "AF2_BAK",
+      "home_score": 58
+    }
+  ],
+  "playoff_games": [
+    {
+      "date": "2004-08-07",
+      "away": "AF2_PEO",
+      "away_score": 45,
+      "home": "AF2_OKC",
+      "home_score": 36,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2004-08-07",
+      "away": "AF2_MEM",
+      "away_score": 33,
+      "home": "AF2_FFC",
+      "home_score": 35,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2004-08-07",
+      "away": "AF2_ALA",
+      "away_score": 53,
+      "home": "AF2_CFW",
+      "home_score": 54,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2004-08-07",
+      "away": "AF2_LOU",
+      "away_score": 53,
+      "home": "AF2_QCS",
+      "home_score": 48,
+      "round": "conference_quarterfinal"
+    },
+    {
+      "date": "2004-08-13",
+      "away": "AF2_FFC",
+      "away_score": 62,
+      "home": "AF2_TVV",
+      "home_score": 58,
+      "round": "conference_semifinal"
+    },
+    {
+      "date": "2004-08-14",
+      "away": "AF2_CFW",
+      "away_score": 37,
+      "home": "AF2_WBS",
+      "home_score": 40,
+      "round": "conference_semifinal"
+    },
+    {
+      "date": "2004-08-14",
+      "away": "AF2_LOU",
+      "away_score": 42,
+      "home": "AF2_TUL",
+      "home_score": 49,
+      "round": "conference_semifinal"
+    },
+    {
+      "date": "2004-08-14",
+      "away": "AF2_PEO",
+      "away_score": 38,
+      "home": "AF2_BAK",
+      "home_score": 36,
+      "round": "conference_semifinal"
+    },
+    {
+      "date": "2004-08-21",
+      "away": "AF2_PEO",
+      "away_score": 30,
+      "home": "AF2_TUL",
+      "home_score": 28,
+      "round": "conference_final"
+    },
+    {
+      "date": "2004-08-22",
+      "away": "AF2_FFC",
+      "away_score": 41,
+      "home": "AF2_WBS",
+      "home_score": 31,
+      "round": "conference_final"
+    },
+    {
+      "date": "2004-08-27",
+      "away": "AF2_PEO",
+      "away_score": 26,
+      "home": "AF2_FFC",
+      "home_score": 39,
+      "round": "ArenaCup V"
+    }
+  ],
+  "champion": "AF2_FFC",
+  "runner_up": "AF2_PEO",
+  "teams": [
+    {
+      "id": "AF2_TVV",
+      "code": "TVV",
+      "arena_fan_code": "TEN",
+      "league": "AF2",
+      "name": "Tennessee Valley Vipers",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ten.png",
+      "aliases": [
+        "AF2_TVV",
+        "AF2_TVV_2004",
+        "TVV",
+        "TVV 2004",
+        "AF2 TVV",
+        "AF2 TVV 2004",
+        "TEN",
+        "TEN 2004",
+        "AF2 TEN",
+        "AF2 TEN 2004",
+        "Tennessee Valley Vipers",
+        "Tennessee Valley Vipers 2004",
+        "AF2 Tennessee Valley Vipers",
+        "AF2 Tennessee Valley Vipers 2004",
+        "Tennessee Valley Vipers AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 93,
+      "stats": {
+        "passing_offense": 93,
+        "rushing_offense": 89,
+        "passing_defense": 96,
+        "rushing_defense": 92,
+        "special_teams": 92,
+        "discipline": 94
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_tvv",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Mid-South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_semifinal",
+      "regular_season_record": {
+        "wins": 12,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 796,
+        "points_against": 647
+      },
+      "schedule_derived_record": {
+        "wins": 12,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 796,
+        "points_against": 647
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 58,
+        "points_against": 62
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_MEM",
+      "code": "MEM",
+      "arena_fan_code": "MEM",
+      "league": "AF2",
+      "name": "Memphis Xplorers",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/mem.png",
+      "aliases": [
+        "AF2_MEM",
+        "AF2_MEM_2004",
+        "MEM",
+        "MEM 2004",
+        "AF2 MEM",
+        "AF2 MEM 2004",
+        "MXP",
+        "MXP 2004",
+        "AF2 MXP",
+        "AF2 MXP 2004",
+        "Memphis Xplorers",
+        "Memphis Xplorers 2004",
+        "AF2 Memphis Xplorers",
+        "AF2 Memphis Xplorers 2004",
+        "Memphis Xplorers AF2 2004",
+        "Memphis Explorers",
+        "Memphis Explorers 2004",
+        "AF2 Memphis Explorers",
+        "AF2 Memphis Explorers 2004",
+        "Memphis Explorers AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 88,
+      "stats": {
+        "passing_offense": 90,
+        "rushing_offense": 86,
+        "passing_defense": 91,
+        "rushing_defense": 87,
+        "special_teams": 87,
+        "discipline": 89
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_mem",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Mid-South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 766,
+        "points_against": 732
+      },
+      "schedule_derived_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 766,
+        "points_against": 732
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 33,
+        "points_against": 35
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_BSB",
+      "code": "BSB",
+      "arena_fan_code": "BOS",
+      "league": "AF2",
+      "name": "Bossier-Shreveport Battle Wings",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/bossier_shreveport_battle_wings.png",
+      "aliases": [
+        "AF2_BSB",
+        "AF2_BSB_2004",
+        "BSB",
+        "BSB 2004",
+        "AF2 BSB",
+        "AF2 BSB 2004",
+        "BOS",
+        "BOS 2004",
+        "AF2 BOS",
+        "AF2 BOS 2004",
+        "Bossier-Shreveport Battle Wings",
+        "Bossier-Shreveport Battle Wings 2004",
+        "AF2 Bossier-Shreveport Battle Wings",
+        "AF2 Bossier-Shreveport Battle Wings 2004",
+        "Bossier-Shreveport Battle Wings AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 82,
+      "stats": {
+        "passing_offense": 87,
+        "rushing_offense": 83,
+        "passing_defense": 81,
+        "rushing_defense": 77,
+        "special_teams": 81,
+        "discipline": 83
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_bsb",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Mid-South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 789,
+        "points_against": 868
+      },
+      "schedule_derived_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 789,
+        "points_against": 868
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Bossier City Battle Wings in 2003, Bossier-Shreveport Battle Wings in 2004; shared franchise logo."
+    },
+    {
+      "id": "AF2_ARK",
+      "code": "ARK",
+      "arena_fan_code": "ARK",
+      "league": "AF2",
+      "name": "Arkansas Twisters",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ark.png",
+      "aliases": [
+        "AF2_ARK",
+        "AF2_ARK_2004",
+        "ARK",
+        "ARK 2004",
+        "AF2 ARK",
+        "AF2 ARK 2004",
+        "Arkansas Twisters",
+        "Arkansas Twisters 2004",
+        "AF2 Arkansas Twisters",
+        "AF2 Arkansas Twisters 2004",
+        "Arkansas Twisters AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 80,
+      "stats": {
+        "passing_offense": 81,
+        "rushing_offense": 77,
+        "passing_defense": 83,
+        "rushing_defense": 79,
+        "special_teams": 79,
+        "discipline": 81
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_ark",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Mid-South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 12,
+        "ties": 0,
+        "points_for": 660,
+        "points_against": 786
+      },
+      "schedule_derived_record": {
+        "wins": 4,
+        "losses": 12,
+        "ties": 0,
+        "points_for": 660,
+        "points_against": 786
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_WBS",
+      "code": "WBS",
+      "arena_fan_code": "WBS",
+      "league": "AF2",
+      "name": "Wilkes-Barre/Scranton Pioneers",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/wbs.png",
+      "aliases": [
+        "AF2_WBS",
+        "AF2_WBS_2004",
+        "WBS",
+        "WBS 2004",
+        "AF2 WBS",
+        "AF2 WBS 2004",
+        "Wilkes-Barre/Scranton Pioneers",
+        "Wilkes-Barre/Scranton Pioneers 2004",
+        "AF2 Wilkes-Barre/Scranton Pioneers",
+        "AF2 Wilkes-Barre/Scranton Pioneers 2004",
+        "Wilkes-Barre/Scranton Pioneers AF2 2004",
+        "Wilkes Barre Scranton Pioneers",
+        "Wilkes Barre Scranton Pioneers 2004",
+        "AF2 Wilkes Barre Scranton Pioneers",
+        "AF2 Wilkes Barre Scranton Pioneers 2004",
+        "Wilkes Barre Scranton Pioneers AF2 2004",
+        "Wilkes-Barre Scranton Pioneers",
+        "Wilkes-Barre Scranton Pioneers 2004",
+        "AF2 Wilkes-Barre Scranton Pioneers",
+        "AF2 Wilkes-Barre Scranton Pioneers 2004",
+        "Wilkes-Barre Scranton Pioneers AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 95,
+      "stats": {
+        "passing_offense": 96,
+        "rushing_offense": 92,
+        "passing_defense": 97,
+        "rushing_defense": 93,
+        "special_teams": 94,
+        "discipline": 96
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_wbs",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Northeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_final",
+      "regular_season_record": {
+        "wins": 13,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 819,
+        "points_against": 657
+      },
+      "schedule_derived_record": {
+        "wins": 13,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 819,
+        "points_against": 657
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 71,
+        "points_against": 78
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_CFW",
+      "code": "CFW",
+      "arena_fan_code": "CF",
+      "league": "AF2",
+      "name": "Cape Fear Wildcats",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/cfw.png",
+      "aliases": [
+        "AF2_CFW",
+        "AF2_CFW_2004",
+        "CFW",
+        "CFW 2004",
+        "AF2 CFW",
+        "AF2 CFW 2004",
+        "CF",
+        "CF 2004",
+        "AF2 CF",
+        "AF2 CF 2004",
+        "Cape Fear Wildcats",
+        "Cape Fear Wildcats 2004",
+        "AF2 Cape Fear Wildcats",
+        "AF2 Cape Fear Wildcats 2004",
+        "Cape Fear Wildcats AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 93,
+      "stats": {
+        "passing_offense": 95,
+        "rushing_offense": 91,
+        "passing_defense": 94,
+        "rushing_defense": 90,
+        "special_teams": 92,
+        "discipline": 94
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_cfw",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Northeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_semifinal",
+      "regular_season_record": {
+        "wins": 12,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 848,
+        "points_against": 694
+      },
+      "schedule_derived_record": {
+        "wins": 12,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 848,
+        "points_against": 694
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 91,
+        "points_against": 93
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Cape Fear Wildcats relocated to South Georgia after 2004; city-specific logo retained."
+    },
+    {
+      "id": "AF2_ALB",
+      "code": "ALB",
+      "arena_fan_code": "ALB",
+      "league": "AF2",
+      "name": "Albany Conquest",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/alb.png",
+      "aliases": [
+        "AF2_ALB",
+        "AF2_ALB_2004",
+        "ALB",
+        "ALB 2004",
+        "AF2 ALB",
+        "AF2 ALB 2004",
+        "Albany Conquest",
+        "Albany Conquest 2004",
+        "AF2 Albany Conquest",
+        "AF2 Albany Conquest 2004",
+        "Albany Conquest AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 83,
+      "stats": {
+        "passing_offense": 86,
+        "rushing_offense": 82,
+        "passing_defense": 83,
+        "rushing_defense": 79,
+        "special_teams": 82,
+        "discipline": 84
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_alb",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Northeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 759,
+        "points_against": 834
+      },
+      "schedule_derived_record": {
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 759,
+        "points_against": 834
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Albany Conquest became Albany Firebirds in 2009; earlier visual identity reused."
+    },
+    {
+      "id": "AF2_MAN",
+      "code": "MAN",
+      "arena_fan_code": "MAN",
+      "league": "AF2",
+      "name": "Manchester Wolves",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/man.png",
+      "aliases": [
+        "AF2_MAN",
+        "AF2_MAN_2004",
+        "MAN",
+        "MAN 2004",
+        "AF2 MAN",
+        "AF2 MAN 2004",
+        "Manchester Wolves",
+        "Manchester Wolves 2004",
+        "AF2 Manchester Wolves",
+        "AF2 Manchester Wolves 2004",
+        "Manchester Wolves AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 82,
+      "stats": {
+        "passing_offense": 83,
+        "rushing_offense": 79,
+        "passing_defense": 84,
+        "rushing_defense": 80,
+        "special_teams": 81,
+        "discipline": 83
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_man",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "Northeast",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 707,
+        "points_against": 788
+      },
+      "schedule_derived_record": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 707,
+        "points_against": 788
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Former Mohegan Wolves relocated to Manchester for 2004."
+    },
+    {
+      "id": "AF2_FFC",
+      "code": "FFC",
+      "arena_fan_code": "FFI",
+      "league": "AF2",
+      "name": "Florida Firecats",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ffi.png",
+      "aliases": [
+        "AF2_FFC",
+        "AF2_FFC_2004",
+        "FFC",
+        "FFC 2004",
+        "AF2 FFC",
+        "AF2 FFC 2004",
+        "FFI",
+        "FFI 2004",
+        "AF2 FFI",
+        "AF2 FFI 2004",
+        "Florida Firecats",
+        "Florida Firecats 2004",
+        "AF2 Florida Firecats",
+        "AF2 Florida Firecats 2004",
+        "Florida Firecats AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 95,
+      "stats": {
+        "passing_offense": 95,
+        "rushing_offense": 91,
+        "passing_defense": 99,
+        "rushing_defense": 95,
+        "special_teams": 94,
+        "discipline": 96
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_ffc",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "South",
+      "champion": true,
+      "runner_up": false,
+      "postseason": "champion",
+      "regular_season_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 785,
+        "points_against": 611
+      },
+      "schedule_derived_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 785,
+        "points_against": 611
+      },
+      "playoff_record": {
+        "wins": 4,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 177,
+        "points_against": 148
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_ALA",
+      "code": "ALA",
+      "arena_fan_code": "ALA",
+      "league": "AF2",
+      "name": "Birmingham Steeldogs",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/ala.png",
+      "aliases": [
+        "AF2_ALA",
+        "AF2_ALA_2004",
+        "ALA",
+        "ALA 2004",
+        "AF2 ALA",
+        "AF2 ALA 2004",
+        "Birmingham Steeldogs",
+        "Birmingham Steeldogs 2004",
+        "AF2 Birmingham Steeldogs",
+        "AF2 Birmingham Steeldogs 2004",
+        "Birmingham Steeldogs AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 89,
+      "stats": {
+        "passing_offense": 91,
+        "rushing_offense": 87,
+        "passing_defense": 91,
+        "rushing_defense": 87,
+        "special_teams": 88,
+        "discipline": 90
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_ala",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 779,
+        "points_against": 720
+      },
+      "schedule_derived_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 779,
+        "points_against": 720
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 53,
+        "points_against": 54
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Birmingham Steeldogs name; same franchise later became Alabama Steeldogs."
+    },
+    {
+      "id": "AF2_CWD",
+      "code": "CWD",
+      "arena_fan_code": "COL",
+      "league": "AF2",
+      "name": "Columbus Wardogs",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/cwd.png",
+      "aliases": [
+        "AF2_CWD",
+        "AF2_CWD_2004",
+        "CWD",
+        "CWD 2004",
+        "AF2 CWD",
+        "AF2 CWD 2004",
+        "COL",
+        "COL 2004",
+        "AF2 COL",
+        "AF2 COL 2004",
+        "Columbus Wardogs",
+        "Columbus Wardogs 2004",
+        "AF2 Columbus Wardogs",
+        "AF2 Columbus Wardogs 2004",
+        "Columbus Wardogs AF2 2004",
+        "Columbus War Dogs",
+        "Columbus War Dogs 2004",
+        "AF2 Columbus War Dogs",
+        "AF2 Columbus War Dogs 2004",
+        "Columbus War Dogs AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 81,
+      "stats": {
+        "passing_offense": 85,
+        "rushing_offense": 81,
+        "passing_defense": 82,
+        "rushing_defense": 78,
+        "special_teams": 80,
+        "discipline": 82
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_cwd",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 714,
+        "points_against": 861
+      },
+      "schedule_derived_record": {
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 714,
+        "points_against": 861
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_MAC",
+      "code": "MAC",
+      "arena_fan_code": "MAC",
+      "league": "AF2",
+      "name": "Macon Knights",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/mac.png",
+      "aliases": [
+        "AF2_MAC",
+        "AF2_MAC_2004",
+        "MAC",
+        "MAC 2004",
+        "AF2 MAC",
+        "AF2 MAC 2004",
+        "MKN",
+        "MKN 2004",
+        "AF2 MKN",
+        "AF2 MKN 2004",
+        "Macon Knights",
+        "Macon Knights 2004",
+        "AF2 Macon Knights",
+        "AF2 Macon Knights 2004",
+        "Macon Knights AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 78,
+      "stats": {
+        "passing_offense": 77,
+        "rushing_offense": 73,
+        "passing_defense": 83,
+        "rushing_defense": 79,
+        "special_teams": 77,
+        "discipline": 79
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_mac",
+      "emoji_id": null,
+      "conference": "American",
+      "division": "South",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 599,
+        "points_against": 779
+      },
+      "schedule_derived_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 599,
+        "points_against": 779
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_QCS",
+      "code": "QCS",
+      "arena_fan_code": "QC",
+      "league": "AF2",
+      "name": "Quad City Steamwheelers",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl/qcs.png",
+      "aliases": [
+        "AF2_QCS",
+        "AF2_QCS_2004",
+        "QCS",
+        "QCS 2004",
+        "AF2 QCS",
+        "AF2 QCS 2004",
+        "QC",
+        "QC 2004",
+        "AF2 QC",
+        "AF2 QC 2004",
+        "Quad City Steamwheelers",
+        "Quad City Steamwheelers 2004",
+        "AF2 Quad City Steamwheelers",
+        "AF2 Quad City Steamwheelers 2004",
+        "Quad City Steamwheelers AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 92,
+      "stats": {
+        "passing_offense": 92,
+        "rushing_offense": 88,
+        "passing_defense": 95,
+        "rushing_defense": 91,
+        "special_teams": 91,
+        "discipline": 93
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_qcs",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 801,
+        "points_against": 611
+      },
+      "schedule_derived_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 801,
+        "points_against": 611
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 48,
+        "points_against": 53
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Original af2 franchise, not the later revival."
+    },
+    {
+      "id": "AF2_LOU",
+      "code": "LOU",
+      "arena_fan_code": "LOU",
+      "league": "AF2",
+      "name": "Louisville Fire",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/lou.png",
+      "aliases": [
+        "AF2_LOU",
+        "AF2_LOU_2004",
+        "LOU",
+        "LOU 2004",
+        "AF2 LOU",
+        "AF2 LOU 2004",
+        "Louisville Fire",
+        "Louisville Fire 2004",
+        "AF2 Louisville Fire",
+        "AF2 Louisville Fire 2004",
+        "Louisville Fire AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 87,
+      "stats": {
+        "passing_offense": 93,
+        "rushing_offense": 89,
+        "passing_defense": 85,
+        "rushing_defense": 81,
+        "special_teams": 86,
+        "discipline": 88
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_lou",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_semifinal",
+      "regular_season_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 844,
+        "points_against": 848
+      },
+      "schedule_derived_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 844,
+        "points_against": 848
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 95,
+        "points_against": 97
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_PEO",
+      "code": "PEO",
+      "arena_fan_code": "PEO",
+      "league": "AF2",
+      "name": "Peoria Pirates",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/peo.png",
+      "aliases": [
+        "AF2_PEO",
+        "AF2_PEO_2004",
+        "PEO",
+        "PEO 2004",
+        "AF2 PEO",
+        "AF2 PEO 2004",
+        "Peoria Pirates",
+        "Peoria Pirates 2004",
+        "AF2 Peoria Pirates",
+        "AF2 Peoria Pirates 2004",
+        "Peoria Pirates AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 88,
+      "stats": {
+        "passing_offense": 83,
+        "rushing_offense": 79,
+        "passing_defense": 97,
+        "rushing_defense": 93,
+        "special_teams": 87,
+        "discipline": 89
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_peo",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": true,
+      "postseason": "runner_up",
+      "regular_season_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 560,
+        "points_against": 600
+      },
+      "schedule_derived_record": {
+        "wins": 9,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 560,
+        "points_against": 600
+      },
+      "playoff_record": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 139,
+        "points_against": 139
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_GBB",
+      "code": "GBB",
+      "arena_fan_code": "GB",
+      "league": "AF2",
+      "name": "Green Bay Blizzard",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifl/gbb.png",
+      "aliases": [
+        "AF2_GBB",
+        "AF2_GBB_2004",
+        "GBB",
+        "GBB 2004",
+        "AF2 GBB",
+        "AF2 GBB 2004",
+        "GB",
+        "GB 2004",
+        "AF2 GB",
+        "AF2 GB 2004",
+        "Green Bay Blizzard",
+        "Green Bay Blizzard 2004",
+        "AF2 Green Bay Blizzard",
+        "AF2 Green Bay Blizzard 2004",
+        "Green Bay Blizzard AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 83,
+      "stats": {
+        "passing_offense": 87,
+        "rushing_offense": 83,
+        "passing_defense": 83,
+        "rushing_defense": 79,
+        "special_teams": 82,
+        "discipline": 84
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_gbb",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Midwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 774,
+        "points_against": 834
+      },
+      "schedule_derived_record": {
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 774,
+        "points_against": 834
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_TUL",
+      "code": "TUL",
+      "arena_fan_code": "TUL",
+      "league": "AF2",
+      "name": "Tulsa Talons",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/tulsa_talons.png",
+      "aliases": [
+        "AF2_TUL",
+        "AF2_TUL_2004",
+        "TUL",
+        "TUL 2004",
+        "AF2 TUL",
+        "AF2 TUL 2004",
+        "Tulsa Talons",
+        "Tulsa Talons 2004",
+        "AF2 Tulsa Talons",
+        "AF2 Tulsa Talons 2004",
+        "Tulsa Talons AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 95,
+      "stats": {
+        "passing_offense": 100,
+        "rushing_offense": 96,
+        "passing_defense": 94,
+        "rushing_defense": 90,
+        "special_teams": 94,
+        "discipline": 96
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_tul",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Southwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_final",
+      "regular_season_record": {
+        "wins": 13,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 922,
+        "points_against": 737
+      },
+      "schedule_derived_record": {
+        "wins": 13,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 922,
+        "points_against": 737
+      },
+      "playoff_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 77,
+        "points_against": 72
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_OKC",
+      "code": "OKC",
+      "arena_fan_code": "OCY",
+      "league": "AF2",
+      "name": "Oklahoma City Yard Dawgz",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/afl_historical/oklahoma_city_yard_dawgz.png",
+      "aliases": [
+        "AF2_OKC",
+        "AF2_OKC_2004",
+        "OKC",
+        "OKC 2004",
+        "AF2 OKC",
+        "AF2 OKC 2004",
+        "OCY",
+        "OCY 2004",
+        "AF2 OCY",
+        "AF2 OCY 2004",
+        "Oklahoma City Yard Dawgz",
+        "Oklahoma City Yard Dawgz 2004",
+        "AF2 Oklahoma City Yard Dawgz",
+        "AF2 Oklahoma City Yard Dawgz 2004",
+        "Oklahoma City Yard Dawgz AF2 2004",
+        "Oklahoma City YardDawgz",
+        "Oklahoma City YardDawgz 2004",
+        "AF2 Oklahoma City YardDawgz",
+        "AF2 Oklahoma City YardDawgz 2004",
+        "Oklahoma City YardDawgz AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 91,
+      "stats": {
+        "passing_offense": 96,
+        "rushing_offense": 92,
+        "passing_defense": 89,
+        "rushing_defense": 85,
+        "special_teams": 90,
+        "discipline": 92
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_okc",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Southwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "first_round",
+      "regular_season_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 907,
+        "points_against": 769
+      },
+      "schedule_derived_record": {
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 907,
+        "points_against": 769
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 36,
+        "points_against": 45
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_WST",
+      "code": "WST",
+      "arena_fan_code": "WIC",
+      "league": "AF2",
+      "name": "Wichita Stealth",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/wst.png",
+      "aliases": [
+        "AF2_WST",
+        "AF2_WST_2004",
+        "WST",
+        "WST 2004",
+        "AF2 WST",
+        "AF2 WST 2004",
+        "WIC",
+        "WIC 2004",
+        "AF2 WIC",
+        "AF2 WIC 2004",
+        "Wichita Stealth",
+        "Wichita Stealth 2004",
+        "AF2 Wichita Stealth",
+        "AF2 Wichita Stealth 2004",
+        "Wichita Stealth AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 86,
+      "stats": {
+        "passing_offense": 86,
+        "rushing_offense": 82,
+        "passing_defense": 90,
+        "rushing_defense": 86,
+        "special_teams": 85,
+        "discipline": 87
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_wst",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Southwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 8,
+        "losses": 8,
+        "ties": 0,
+        "points_for": 711,
+        "points_against": 694
+      },
+      "schedule_derived_record": {
+        "wins": 8,
+        "losses": 8,
+        "ties": 0,
+        "points_for": 711,
+        "points_against": 694
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": ""
+    },
+    {
+      "id": "AF2_RGV",
+      "code": "RGV",
+      "arena_fan_code": "RGV",
+      "league": "AF2",
+      "name": "Rio Grande Valley Dorados",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/iafl/rgv.png",
+      "aliases": [
+        "AF2_RGV",
+        "AF2_RGV_2004",
+        "RGV",
+        "RGV 2004",
+        "AF2 RGV",
+        "AF2 RGV 2004",
+        "Rio Grande Valley Dorados",
+        "Rio Grande Valley Dorados 2004",
+        "AF2 Rio Grande Valley Dorados",
+        "AF2 Rio Grande Valley Dorados 2004",
+        "Rio Grande Valley Dorados AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 84,
+      "stats": {
+        "passing_offense": 83,
+        "rushing_offense": 79,
+        "passing_defense": 88,
+        "rushing_defense": 84,
+        "special_teams": 83,
+        "discipline": 85
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_rgv",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Southwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 674,
+        "points_against": 708
+      },
+      "schedule_derived_record": {
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 674,
+        "points_against": 708
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Original af2 Dorados; shared visual branding reused."
+    },
+    {
+      "id": "AF2_LAW",
+      "code": "LAW",
+      "arena_fan_code": "LAR",
+      "league": "AF2",
+      "name": "Laredo Law",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/law.png",
+      "aliases": [
+        "AF2_LAW",
+        "AF2_LAW_2004",
+        "LAW",
+        "LAW 2004",
+        "AF2 LAW",
+        "AF2 LAW 2004",
+        "LAR",
+        "LAR 2004",
+        "AF2 LAR",
+        "AF2 LAR 2004",
+        "Laredo Law",
+        "Laredo Law 2004",
+        "AF2 Laredo Law",
+        "AF2 Laredo Law 2004",
+        "Laredo Law AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 75,
+      "stats": {
+        "passing_offense": 78,
+        "rushing_offense": 74,
+        "passing_defense": 76,
+        "rushing_defense": 72,
+        "special_teams": 74,
+        "discipline": 76
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_law",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "Southwest",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 602,
+        "points_against": 939
+      },
+      "schedule_derived_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 602,
+        "points_against": 939
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Laredo Law is distinct from the later Laredo Lobos."
+    },
+    {
+      "id": "AF2_BAK",
+      "code": "BAK",
+      "arena_fan_code": "BAK",
+      "league": "AF2",
+      "name": "Bakersfield Blitz",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/bak.png",
+      "aliases": [
+        "AF2_BAK",
+        "AF2_BAK_2004",
+        "BAK",
+        "BAK 2004",
+        "AF2 BAK",
+        "AF2 BAK 2004",
+        "Bakersfield Blitz",
+        "Bakersfield Blitz 2004",
+        "AF2 Bakersfield Blitz",
+        "AF2 Bakersfield Blitz 2004",
+        "Bakersfield Blitz AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 90,
+      "stats": {
+        "passing_offense": 90,
+        "rushing_offense": 86,
+        "passing_defense": 94,
+        "rushing_defense": 90,
+        "special_teams": 89,
+        "discipline": 91
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_bak",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "West",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "conference_semifinal",
+      "regular_season_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 726,
+        "points_against": 675
+      },
+      "schedule_derived_record": {
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 726,
+        "points_against": 675
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 36,
+        "points_against": 38
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "New Bakersfield franchise from 2004; shared city/name logo."
+    },
+    {
+      "id": "AF2_SD",
+      "code": "SD",
+      "arena_fan_code": "SD",
+      "league": "AF2",
+      "name": "San Diego Riptide",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/sd.png",
+      "aliases": [
+        "AF2_SD",
+        "AF2_SD_2004",
+        "SD",
+        "SD 2004",
+        "AF2 SD",
+        "AF2 SD 2004",
+        "SDR",
+        "SDR 2004",
+        "AF2 SDR",
+        "AF2 SDR 2004",
+        "San Diego Riptide",
+        "San Diego Riptide 2004",
+        "AF2 San Diego Riptide",
+        "AF2 San Diego Riptide 2004",
+        "San Diego Riptide AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 87,
+      "stats": {
+        "passing_offense": 91,
+        "rushing_offense": 87,
+        "passing_defense": 87,
+        "rushing_defense": 83,
+        "special_teams": 86,
+        "discipline": 88
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_sd",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "West",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 8,
+        "losses": 8,
+        "ties": 0,
+        "points_for": 823,
+        "points_against": 770
+      },
+      "schedule_derived_record": {
+        "wins": 8,
+        "losses": 8,
+        "ties": 0,
+        "points_for": 823,
+        "points_against": 770
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "",
+      "alternate_published_record": {
+        "wins": 8,
+        "losses": 7,
+        "ties": 1,
+        "points_for": 823,
+        "points_against": 770
+      }
+    },
+    {
+      "id": "AF2_HAI",
+      "code": "HAI",
+      "arena_fan_code": "HAW",
+      "league": "AF2",
+      "name": "Hawaiian Islanders",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/hai.png",
+      "aliases": [
+        "AF2_HAI",
+        "AF2_HAI_2004",
+        "HAI",
+        "HAI 2004",
+        "AF2 HAI",
+        "AF2 HAI 2004",
+        "HAW",
+        "HAW 2004",
+        "AF2 HAW",
+        "AF2 HAW 2004",
+        "Hawaiian Islanders",
+        "Hawaiian Islanders 2004",
+        "AF2 Hawaiian Islanders",
+        "AF2 Hawaiian Islanders 2004",
+        "Hawaiian Islanders AF2 2004",
+        "Hawaii Islanders",
+        "Hawaii Islanders 2004",
+        "AF2 Hawaii Islanders",
+        "AF2 Hawaii Islanders 2004",
+        "Hawaii Islanders AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 86,
+      "stats": {
+        "passing_offense": 92,
+        "rushing_offense": 88,
+        "passing_defense": 84,
+        "rushing_defense": 80,
+        "special_teams": 85,
+        "discipline": 87
+      },
+      "logo_status": "provided",
+      "emoji_name": "af2_hai",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "West",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 8,
+        "losses": 8,
+        "ties": 0,
+        "points_for": 856,
+        "points_against": 845
+      },
+      "schedule_derived_record": {
+        "wins": 8,
+        "losses": 8,
+        "ties": 0,
+        "points_for": 856,
+        "points_against": 845
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "",
+      "alternate_published_record": {
+        "wins": 8,
+        "losses": 7,
+        "ties": 1,
+        "points_for": 856,
+        "points_against": 845
+      }
+    },
+    {
+      "id": "AF2_CVC",
+      "code": "CVC",
+      "arena_fan_code": "CVC",
+      "league": "AF2",
+      "name": "Central Valley Coyotes",
+      "season": 2004,
+      "country": "United States",
+      "continent": "NA",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/af2/cvc.png",
+      "aliases": [
+        "AF2_CVC",
+        "AF2_CVC_2004",
+        "CVC",
+        "CVC 2004",
+        "AF2 CVC",
+        "AF2 CVC 2004",
+        "Central Valley Coyotes",
+        "Central Valley Coyotes 2004",
+        "AF2 Central Valley Coyotes",
+        "AF2 Central Valley Coyotes 2004",
+        "Central Valley Coyotes AF2 2004"
+      ],
+      "status": "historical",
+      "playable": true,
+      "default_ruleset": "ARENA",
+      "participation_status": "played",
+      "hypothetical": false,
+      "rating_status": "estimated",
+      "rating_version": "AF2_HIST_V1",
+      "overall": 77,
+      "stats": {
+        "passing_offense": 78,
+        "rushing_offense": 74,
+        "passing_defense": 81,
+        "rushing_defense": 77,
+        "special_teams": 76,
+        "discipline": 78
+      },
+      "logo_status": "reused",
+      "emoji_name": "af2_cvc",
+      "emoji_id": null,
+      "conference": "National",
+      "division": "West",
+      "champion": false,
+      "runner_up": false,
+      "postseason": "none",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 604,
+        "points_against": 818
+      },
+      "schedule_derived_record": {
+        "wins": 3,
+        "losses": 13,
+        "ties": 0,
+        "points_for": 604,
+        "points_against": 818
+      },
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0
+      },
+      "record_source": "https://www.arenafan.com/af2/schedules/2004",
+      "rating_basis": "Season W-L-T and PF/PA; league-relative scoring and playoff finish; simulation estimates, not measured unit stats.",
+      "historical_note": "Original Bakersfield Blitz franchise relocated to Fresno and became Central Valley Coyotes in 2004."
+    }
+  ]
+}
