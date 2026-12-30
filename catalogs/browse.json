@@ -3091,7 +3091,31 @@
     "cofl 1965-1969": "COFL_HISTORICAL",
     "cofl_1965-1969": "COFL_HISTORICAL",
     "continental football league historical": "COFL_HISTORICAL",
-    "continental_football_league_historical": "COFL_HISTORICAL"
+    "continental_football_league_historical": "COFL_HISTORICAL",
+    "efli 2011": "EFLI_2011",
+    "efli_2011": "EFLI_2011",
+    "efli2011": "EFLI_2011",
+    "elite football league of india 2011": "EFLI_2011",
+    "elite_football_league_of_india_2011": "EFLI_2011",
+    "efli 2012": "EFLI_2012",
+    "efli_2012": "EFLI_2012",
+    "efli2012": "EFLI_2012",
+    "elite football league of india 2012": "EFLI_2012",
+    "elite_football_league_of_india_2012": "EFLI_2012",
+    "efli 2013": "EFLI_2013",
+    "efli_2013": "EFLI_2013",
+    "efli2013": "EFLI_2013",
+    "elite football league of india 2013": "EFLI_2013",
+    "elite_football_league_of_india_2013": "EFLI_2013",
+    "efli": "EFLI",
+    "elite football league of india": "EFLI",
+    "elite_football_league_of_india": "EFLI",
+    "elite football league india": "EFLI",
+    "elite_football_league_india": "EFLI",
+    "efli all": "EFLI_ALL",
+    "efli_all": "EFLI_ALL",
+    "elite football league of india all": "EFLI_ALL",
+    "elite_football_league_of_india_all": "EFLI_ALL"
   },
   "pages": {
     "ALL": {
@@ -3112,7 +3136,7 @@
     },
     "AS": {
       "title": "🌏 Asian Football",
-      "body": "🇯🇵 Japan\n🇰🇿 Kazakhstan\n🇰🇬 Kyrgyzstan\n\nUse `!teams Japan` to browse leagues."
+      "body": "🇯🇵 Japan\n🇰🇿 Kazakhstan\n🇰🇬 Kyrgyzstan\n🇮🇳 India\n🇱🇰 Sri Lanka\n🇵🇰 Pakistan\n\nUse `!teams Japan` to browse leagues."
     },
     "AF": {
       "title": "🌍 African Football",
@@ -6289,6 +6313,26 @@
     "COFL_HISTORICAL": {
       "title": "Continental Football League — 1965–1969",
       "body": "`!leagues COFL 1965`\n`!leagues COFL 1966`\n`!leagues COFL 1967`\n`!leagues COFL 1968`\n`!leagues COFL 1969`\n\nHistorical ratings and standings; AMERICAN ruleset. Modern COFL remains separate by season."
+    },
+    "EFLI_2011": {
+      "title": "Elite Football League of India — 2011",
+      "body": "2011 • 0 played (documented) • 4 proposed identities\n\n`EFLI_BHU_2011` — Bhubaneswar Warhawks | 48 OVR | proposed / unverified\n`EFLI_GSW_2011` — Goa Swarm | 48 OVR | proposed / unverified\n`EFLI_PBT_2011` — Pune Blacktigers | 48 OVR | proposed / unverified\n`EFLI_PWA_2011` — Punjab Warriors | 48 OVR | proposed / unverified\n\nOriginal launch identities announced in August 2011, subsequently revised before the inaugural season. Only four superseded identities with no recorded senior EFLI results are listed here; Delhi, Mumbai, Kolkata and Hyderabad are represented in their played catalogs. Not a played 2011 league season."
+    },
+    "EFLI_2012": {
+      "title": "Elite Football League of India — 2012",
+      "body": "2012 • 8 played (documented) • 0 proposed identities\n\n`EFLI_PUN_2012` — Pune Marathas | 69 OVR | 4-2 🏆\n`EFLI_DEL_2012` — Delhi Defenders | 66 OVR | 4-2\n`EFLI_BAN_2012` — Bangalore Warhawks | 64 OVR | 4-2\n`EFLI_COL_2012` — Colombo Lions | 63 OVR | 4-1\n`EFLI_MUM_2012` — Mumbai Gladiators | 61 OVR | 4-2\n`EFLI_KSK_2012` — Kandy Skykings | 55 OVR | 2-4\n`EFLI_WOL_2012` — Pakistan Wolfpak | 53 OVR | 1-4\n`EFLI_KOL_2012` — Kolkata Vipers | 50 OVR | 0-6\n\nEight participating teams, 23 recorded regular-season scores, two semifinals, Elite Bowl I. All games hosted in Colombo. The supplied TV listings show July/August game labels and September-November telecasts, so dates shown are broadcast chronology. Colombo–Pakistan listing was cancelled and Delhi–Kolkata played instead. Published standings list Delhi PA 55 but game scores give 54; Mumbai 15–0 Bangalore follows the English archive and both standings tables rather than the conflicting Italian game listing."
+    },
+    "EFLI_2013": {
+      "title": "Elite Football League of India — 2013",
+      "body": "2013 • 4 played (documented) • 16 proposed identities\n\n`EFLI_DEL_2013` — Delhi Defenders | 68 OVR | 1-0\n`EFLI_HYD_2013` — Hyderabad Skykings | 64 OVR | 1-0\n`EFLI_BAN_2013` — Bangalore Warhawks | 63 OVR | 0-1\n`EFLI_KOL_2013` — Kolkata Vipers | 50 OVR | 0-1\n`EFLI_AMR_2013` — Amritsar Guardians | 48 OVR | proposed / unverified\n`EFLI_BDR_2013` — Bangalore Dragons | 48 OVR | proposed / unverified\n`EFLI_CHA_2013` — Chandigarh Tigers | 48 OVR | proposed / unverified\n`EFLI_CHE_2013` — Chennai Cobras | 48 OVR | proposed / unverified\n`EFLI_GOA_2013` — Goa Waves | 48 OVR | proposed / unverified\n`EFLI_GUJ_2013` — Gujarat Veers | 48 OVR | proposed / unverified\n`EFLI_HAR_2013` — Haryana Warriors | 48 OVR | proposed / unverified\n`EFLI_IND_2013` — Indore Flash | 48 OVR | proposed / unverified\n`EFLI_JAI_2013` — Jaipur Legends | 48 OVR | proposed / unverified\n`EFLI_KKI_2013` — Kandy Kings | 48 OVR | proposed / unverified\n`EFLI_LUC_2013` — Lucknow Swarm | 48 OVR | proposed / unverified\n`EFLI_NMS_2013` — Navi Mumbai Sabers | 48 OVR | proposed / unverified\n`EFLI_PAT_2013` — Patiala Silverbacks | 48 OVR | proposed / unverified\n`EFLI_PBP_2013` — Pune Blue Panthers | 48 OVR | proposed / unverified\n`EFLI_PST_2013` — Punjab Stallions | 48 OVR | proposed / unverified\n`EFLI_SUR_2013` — Surat Diamonds | 48 OVR | proposed / unverified\n\nTwo games reported in the Italian historical archive: Delhi 32–0 Kolkata; Hyderabad 26–20 Bangalore. A contemporary June 2014 report describes season-two uncertainty. No completed season or championship is verified. Sixteen other identities were shown on the season-two expansion roster; their participation in senior EFLI play is unverified. Not a full standings table."
+    },
+    "EFLI": {
+      "title": "Elite Football League of India",
+      "body": "🇮🇳 India • 🇱🇰 Sri Lanka • 🇵🇰 Pakistan\n\n`!leagues EFLI 2012` — Inaugural season (8 teams)\n`!leagues EFLI 2013` — Four teams with reported games and 16 planned brands\n`!leagues EFLI 2011` — Four original unplayed identities\n`!leagues EFLI all` — All 29 team identities\n\nAMERICAN ruleset. Proposed teams are playable estimates, not historical results."
+    },
+    "EFLI_ALL": {
+      "title": "Elite Football League of India — all identities",
+      "body": "`EFLI_PUN_2012` — Pune Marathas | 69 OVR\n`EFLI_DEL_2013` — Delhi Defenders | 68 OVR\n`EFLI_HYD_2013` — Hyderabad Skykings | 64 OVR\n`EFLI_BAN_2013` — Bangalore Warhawks | 63 OVR\n`EFLI_COL_2012` — Colombo Lions | 63 OVR\n`EFLI_MUM_2012` — Mumbai Gladiators | 61 OVR\n`EFLI_KSK_2012` — Kandy Skykings | 55 OVR\n`EFLI_WOL_2012` — Pakistan Wolfpak | 53 OVR\n`EFLI_KOL_2013` — Kolkata Vipers | 50 OVR\n`EFLI_AMR_2013` — Amritsar Guardians | 48 OVR (proposed)\n`EFLI_BDR_2013` — Bangalore Dragons | 48 OVR (proposed)\n`EFLI_BHU_2011` — Bhubaneswar Warhawks | 48 OVR (proposed)\n`EFLI_CHA_2013` — Chandigarh Tigers | 48 OVR (proposed)\n`EFLI_CHE_2013` — Chennai Cobras | 48 OVR (proposed)\n`EFLI_GSW_2011` — Goa Swarm | 48 OVR (proposed)\n`EFLI_GOA_2013` — Goa Waves | 48 OVR (proposed)\n`EFLI_GUJ_2013` — Gujarat Veers | 48 OVR (proposed)\n`EFLI_HAR_2013` — Haryana Warriors | 48 OVR (proposed)\n`EFLI_IND_2013` — Indore Flash | 48 OVR (proposed)\n`EFLI_JAI_2013` — Jaipur Legends | 48 OVR (proposed)\n`EFLI_KKI_2013` — Kandy Kings | 48 OVR (proposed)\n`EFLI_LUC_2013` — Lucknow Swarm | 48 OVR (proposed)\n`EFLI_NMS_2013` — Navi Mumbai Sabers | 48 OVR (proposed)\n`EFLI_PAT_2013` — Patiala Silverbacks | 48 OVR (proposed)\n`EFLI_PBT_2011` — Pune Blacktigers | 48 OVR (proposed)\n`EFLI_PBP_2013` — Pune Blue Panthers | 48 OVR (proposed)\n`EFLI_PST_2013` — Punjab Stallions | 48 OVR (proposed)\n`EFLI_PWA_2011` — Punjab Warriors | 48 OVR (proposed)\n`EFLI_SUR_2013` — Surat Diamonds | 48 OVR (proposed)"
     }
   }
 }

@@ -1,0 +1,816 @@
+{
+  "schema": 1,
+  "league": "EFLI",
+  "name": "Elite Football League of India",
+  "country": "India / Sri Lanka / Pakistan",
+  "continent": "AS",
+  "season": 2012,
+  "default_ruleset": "AMERICAN",
+  "rating_version": "EFLI_HIST_V1",
+  "rating_status": "estimated",
+  "season_status": "completed",
+  "champion": "EFLI_PUN",
+  "runner_up": "EFLI_DEL",
+  "regular_season_games": [
+    {
+      "team_a": "EFLI_BAN",
+      "team_b": "EFLI_WOL",
+      "score_a": 26,
+      "score_b": 6,
+      "archive_broadcast_date": "2012-09-22"
+    },
+    {
+      "team_a": "EFLI_PUN",
+      "team_b": "EFLI_DEL",
+      "score_a": 31,
+      "score_b": 7,
+      "archive_broadcast_date": "2012-09-23"
+    },
+    {
+      "team_a": "EFLI_KSK",
+      "team_b": "EFLI_KOL",
+      "score_a": 13,
+      "score_b": 0,
+      "archive_broadcast_date": "2012-09-24"
+    },
+    {
+      "team_a": "EFLI_MUM",
+      "team_b": "EFLI_COL",
+      "score_a": 7,
+      "score_b": 12,
+      "archive_broadcast_date": "2012-09-25"
+    },
+    {
+      "team_a": "EFLI_PUN",
+      "team_b": "EFLI_KOL",
+      "score_a": 16,
+      "score_b": 6,
+      "archive_broadcast_date": "2012-09-29"
+    },
+    {
+      "team_a": "EFLI_WOL",
+      "team_b": "EFLI_MUM",
+      "score_a": 12,
+      "score_b": 14,
+      "archive_broadcast_date": "2012-09-30"
+    },
+    {
+      "team_a": "EFLI_BAN",
+      "team_b": "EFLI_COL",
+      "score_a": 10,
+      "score_b": 7,
+      "archive_broadcast_date": "2012-10-01"
+    },
+    {
+      "team_a": "EFLI_DEL",
+      "team_b": "EFLI_KSK",
+      "score_a": 43,
+      "score_b": 6,
+      "archive_broadcast_date": "2012-10-02"
+    },
+    {
+      "team_a": "EFLI_BAN",
+      "team_b": "EFLI_PUN",
+      "score_a": 7,
+      "score_b": 10,
+      "archive_broadcast_date": "2012-10-06"
+    },
+    {
+      "team_a": "EFLI_KOL",
+      "team_b": "EFLI_COL",
+      "score_a": 6,
+      "score_b": 26,
+      "archive_broadcast_date": "2012-10-07"
+    },
+    {
+      "team_a": "EFLI_WOL",
+      "team_b": "EFLI_DEL",
+      "score_a": 0,
+      "score_b": 21,
+      "archive_broadcast_date": "2012-10-08"
+    },
+    {
+      "team_a": "EFLI_KSK",
+      "team_b": "EFLI_MUM",
+      "score_a": 3,
+      "score_b": 11,
+      "archive_broadcast_date": "2012-10-09"
+    },
+    {
+      "team_a": "EFLI_PUN",
+      "team_b": "EFLI_MUM",
+      "score_a": 6,
+      "score_b": 13,
+      "archive_broadcast_date": "2012-10-13"
+    },
+    {
+      "team_a": "EFLI_WOL",
+      "team_b": "EFLI_KOL",
+      "score_a": 14,
+      "score_b": 3,
+      "archive_broadcast_date": "2012-10-14"
+    },
+    {
+      "team_a": "EFLI_BAN",
+      "team_b": "EFLI_KSK",
+      "score_a": 13,
+      "score_b": 6,
+      "archive_broadcast_date": "2012-10-15"
+    },
+    {
+      "team_a": "EFLI_DEL",
+      "team_b": "EFLI_COL",
+      "score_a": 6,
+      "score_b": 10,
+      "archive_broadcast_date": "2012-10-16"
+    },
+    {
+      "team_a": "EFLI_DEL",
+      "team_b": "EFLI_KOL",
+      "score_a": 7,
+      "score_b": 0,
+      "archive_broadcast_date": "2012-10-20"
+    },
+    {
+      "team_a": "EFLI_BAN",
+      "team_b": "EFLI_MUM",
+      "score_a": 0,
+      "score_b": 15,
+      "archive_broadcast_date": "2012-10-21"
+    },
+    {
+      "team_a": "EFLI_PUN",
+      "team_b": "EFLI_KSK",
+      "score_a": 19,
+      "score_b": 0,
+      "archive_broadcast_date": "2012-10-22"
+    },
+    {
+      "team_a": "EFLI_BAN",
+      "team_b": "EFLI_KOL",
+      "score_a": 28,
+      "score_b": 0,
+      "archive_broadcast_date": "2012-10-27"
+    },
+    {
+      "team_a": "EFLI_PUN",
+      "team_b": "EFLI_COL",
+      "score_a": 6,
+      "score_b": 9,
+      "archive_broadcast_date": "2012-10-28"
+    },
+    {
+      "team_a": "EFLI_DEL",
+      "team_b": "EFLI_MUM",
+      "score_a": 12,
+      "score_b": 7,
+      "archive_broadcast_date": "2012-10-29"
+    },
+    {
+      "team_a": "EFLI_WOL",
+      "team_b": "EFLI_KSK",
+      "score_a": 6,
+      "score_b": 27,
+      "archive_broadcast_date": "2012-10-30"
+    }
+  ],
+  "postseason_games": [
+    {
+      "archive_broadcast_date": "2012-11-03",
+      "team_a": "EFLI_DEL",
+      "team_b": "EFLI_BAN",
+      "score_a": 22,
+      "score_b": 14,
+      "stage": "semifinal",
+      "overtime": true
+    },
+    {
+      "archive_broadcast_date": "2012-11-04",
+      "team_a": "EFLI_PUN",
+      "team_b": "EFLI_COL",
+      "score_a": 21,
+      "score_b": 7,
+      "stage": "semifinal",
+      "overtime": false
+    },
+    {
+      "archive_broadcast_date": "2012-11-10",
+      "team_a": "EFLI_PUN",
+      "team_b": "EFLI_DEL",
+      "score_a": 6,
+      "score_b": 0,
+      "stage": "championship",
+      "overtime": false
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/2012_Elite_Football_League_of_India_season",
+    "https://it.wikipedia.org/wiki/Elite_Football_League_of_India_2012",
+    "https://www.scribd.com/document/894618042/EFL-Sponsor",
+    "User supplied Ten Sports India and Ten Action programming schedules"
+  ],
+  "historical_note": "Eight participating teams, 23 recorded regular-season scores, two semifinals, Elite Bowl I. All games hosted in Colombo. The supplied TV listings show July/August game labels and September-November telecasts, so dates shown are broadcast chronology. Colombo–Pakistan listing was cancelled and Delhi–Kolkata played instead. Published standings list Delhi PA 55 but game scores give 54; Mumbai 15–0 Bangalore follows the English archive and both standings tables rather than the conflicting Italian game listing.",
+  "rating_comparison": {
+    "KAFL_2025_range": [
+      34,
+      56
+    ],
+    "CAAFL_2016_range": [
+      32,
+      57
+    ],
+    "TSL_2021_range": [
+      84,
+      116
+    ]
+  },
+  "teams": [
+    {
+      "id": "EFLI_PUN",
+      "code": "PUN",
+      "name": "Pune Marathas",
+      "league": "EFLI",
+      "country": "IND",
+      "continent": "AS",
+      "city": "Pune",
+      "franchise_id": "EFLI_PUN",
+      "season": 2012,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efli/pun.png",
+      "logo_source": "User-supplied team image",
+      "aliases": [
+        "EFLI_PUN",
+        "EFLI_PUN_2012",
+        "EFLI PUN",
+        "EFLI PUN 2012",
+        "Pune Marathas",
+        "Pune Marathas 2012",
+        "EFLI Pune Marathas",
+        "EFLI Pune Marathas 2012",
+        "EFLI 2012 Pune Marathas"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "EFLI_HIST_V1",
+      "rating_basis": "Played teams: estimated six attributes anchored to game scores, standings, playoffs and approved league scale. 2013 one-game samples are low confidence. Proposed brands receive conservative equal OVR with modeled profile differences, not invented standings.",
+      "record": {
+        "wins": 4,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 88,
+        "points_against": 42,
+        "games_played": 6
+      },
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 88,
+        "points_against": 42,
+        "games_played": 6
+      },
+      "champion": true,
+      "runner_up": false,
+      "division": "West",
+      "division_rank": 1,
+      "rating_confidence": "moderate",
+      "stats": {
+        "passing_offense": 67,
+        "rushing_offense": 69,
+        "passing_defense": 71,
+        "rushing_defense": 69,
+        "special_teams": 68,
+        "discipline": 70
+      },
+      "overall": 69,
+      "rating_rank": 1
+    },
+    {
+      "id": "EFLI_DEL",
+      "code": "DEL",
+      "name": "Delhi Defenders",
+      "league": "EFLI",
+      "country": "IND",
+      "continent": "AS",
+      "city": "Delhi",
+      "franchise_id": "EFLI_DEL",
+      "season": 2012,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efli/del.png",
+      "logo_source": "User-supplied team image",
+      "aliases": [
+        "EFLI_DEL",
+        "EFLI_DEL_2012",
+        "EFLI DEL",
+        "EFLI DEL 2012",
+        "Delhi Defenders",
+        "Delhi Defenders 2012",
+        "EFLI Delhi Defenders",
+        "EFLI Delhi Defenders 2012",
+        "EFLI 2012 Delhi Defenders"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "EFLI_HIST_V1",
+      "rating_basis": "Played teams: estimated six attributes anchored to game scores, standings, playoffs and approved league scale. 2013 one-game samples are low confidence. Proposed brands receive conservative equal OVR with modeled profile differences, not invented standings.",
+      "record": {
+        "wins": 4,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 96,
+        "points_against": 54,
+        "games_played": 6
+      },
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 96,
+        "points_against": 54,
+        "games_played": 6
+      },
+      "champion": false,
+      "runner_up": true,
+      "division": "East",
+      "division_rank": 2,
+      "rating_confidence": "moderate",
+      "stats": {
+        "passing_offense": 65,
+        "rushing_offense": 67,
+        "passing_defense": 67,
+        "rushing_defense": 65,
+        "special_teams": 66,
+        "discipline": 66
+      },
+      "overall": 66,
+      "rating_rank": 2
+    },
+    {
+      "id": "EFLI_BAN",
+      "code": "BAN",
+      "name": "Bangalore Warhawks",
+      "league": "EFLI",
+      "country": "IND",
+      "continent": "AS",
+      "city": "Bangalore",
+      "franchise_id": "EFLI_BAN",
+      "season": 2012,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efli/ban.png",
+      "logo_source": "User-supplied team image",
+      "aliases": [
+        "EFLI_BAN",
+        "EFLI_BAN_2012",
+        "EFLI BAN",
+        "EFLI BAN 2012",
+        "Bangalore Warhawks",
+        "Bangalore Warhawks 2012",
+        "EFLI Bangalore Warhawks",
+        "EFLI Bangalore Warhawks 2012",
+        "EFLI 2012 Bangalore Warhawks",
+        "Bengaluru Warhawks",
+        "Bengaluru Warhawks 2012",
+        "EFLI Bengaluru Warhawks",
+        "EFLI Bengaluru Warhawks 2012",
+        "EFLI 2012 Bengaluru Warhawks",
+        "Bangalore War Hawks",
+        "Bangalore War Hawks 2012",
+        "EFLI Bangalore War Hawks",
+        "EFLI Bangalore War Hawks 2012",
+        "EFLI 2012 Bangalore War Hawks"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "EFLI_HIST_V1",
+      "rating_basis": "Played teams: estimated six attributes anchored to game scores, standings, playoffs and approved league scale. 2013 one-game samples are low confidence. Proposed brands receive conservative equal OVR with modeled profile differences, not invented standings.",
+      "record": {
+        "wins": 4,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 84,
+        "points_against": 44,
+        "games_played": 6
+      },
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 84,
+        "points_against": 44,
+        "games_played": 6
+      },
+      "champion": false,
+      "runner_up": false,
+      "division": "West",
+      "division_rank": 2,
+      "rating_confidence": "moderate",
+      "stats": {
+        "passing_offense": 60,
+        "rushing_offense": 66,
+        "passing_defense": 66,
+        "rushing_defense": 64,
+        "special_teams": 65,
+        "discipline": 63
+      },
+      "overall": 64,
+      "rating_rank": 3
+    },
+    {
+      "id": "EFLI_COL",
+      "code": "COL",
+      "name": "Colombo Lions",
+      "league": "EFLI",
+      "country": "LKA",
+      "continent": "AS",
+      "city": "Colombo",
+      "franchise_id": "EFLI_COL",
+      "season": 2012,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efli/col.png",
+      "logo_source": "User-supplied team image",
+      "aliases": [
+        "EFLI_COL",
+        "EFLI_COL_2012",
+        "EFLI COL",
+        "EFLI COL 2012",
+        "Colombo Lions",
+        "Colombo Lions 2012",
+        "EFLI Colombo Lions",
+        "EFLI Colombo Lions 2012",
+        "EFLI 2012 Colombo Lions"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "EFLI_HIST_V1",
+      "rating_basis": "Played teams: estimated six attributes anchored to game scores, standings, playoffs and approved league scale. 2013 one-game samples are low confidence. Proposed brands receive conservative equal OVR with modeled profile differences, not invented standings.",
+      "record": {
+        "wins": 4,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 64,
+        "points_against": 35,
+        "games_played": 5
+      },
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 64,
+        "points_against": 35,
+        "games_played": 5
+      },
+      "champion": false,
+      "runner_up": false,
+      "division": "East",
+      "division_rank": 1,
+      "rating_confidence": "moderate",
+      "stats": {
+        "passing_offense": 61,
+        "rushing_offense": 63,
+        "passing_defense": 65,
+        "rushing_defense": 63,
+        "special_teams": 62,
+        "discipline": 64
+      },
+      "overall": 63,
+      "rating_rank": 4
+    },
+    {
+      "id": "EFLI_MUM",
+      "code": "MUM",
+      "name": "Mumbai Gladiators",
+      "league": "EFLI",
+      "country": "IND",
+      "continent": "AS",
+      "city": "Mumbai",
+      "franchise_id": "EFLI_MUM",
+      "season": 2012,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efli/mum.png",
+      "logo_source": "User-supplied team image",
+      "aliases": [
+        "EFLI_MUM",
+        "EFLI_MUM_2012",
+        "EFLI MUM",
+        "EFLI MUM 2012",
+        "Mumbai Gladiators",
+        "Mumbai Gladiators 2012",
+        "EFLI Mumbai Gladiators",
+        "EFLI Mumbai Gladiators 2012",
+        "EFLI 2012 Mumbai Gladiators"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "EFLI_HIST_V1",
+      "rating_basis": "Played teams: estimated six attributes anchored to game scores, standings, playoffs and approved league scale. 2013 one-game samples are low confidence. Proposed brands receive conservative equal OVR with modeled profile differences, not invented standings.",
+      "record": {
+        "wins": 4,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 67,
+        "points_against": 45,
+        "games_played": 6
+      },
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 67,
+        "points_against": 45,
+        "games_played": 6
+      },
+      "champion": false,
+      "runner_up": false,
+      "division": "West",
+      "division_rank": 3,
+      "rating_confidence": "moderate",
+      "stats": {
+        "passing_offense": 58,
+        "rushing_offense": 60,
+        "passing_defense": 64,
+        "rushing_defense": 62,
+        "special_teams": 60,
+        "discipline": 62
+      },
+      "overall": 61,
+      "rating_rank": 5
+    },
+    {
+      "id": "EFLI_KSK",
+      "code": "KSK",
+      "name": "Kandy Skykings",
+      "league": "EFLI",
+      "country": "LKA",
+      "continent": "AS",
+      "city": "Kandy",
+      "franchise_id": "EFLI_KSK",
+      "season": 2012,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efli/ksk.png",
+      "logo_source": "User-supplied team image",
+      "aliases": [
+        "EFLI_KSK",
+        "EFLI_KSK_2012",
+        "EFLI KSK",
+        "EFLI KSK 2012",
+        "Kandy Skykings",
+        "Kandy Skykings 2012",
+        "EFLI Kandy Skykings",
+        "EFLI Kandy Skykings 2012",
+        "EFLI 2012 Kandy Skykings",
+        "Kandy Sky Kings",
+        "Kandy Sky Kings 2012",
+        "EFLI Kandy Sky Kings",
+        "EFLI Kandy Sky Kings 2012",
+        "EFLI 2012 Kandy Sky Kings"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "EFLI_HIST_V1",
+      "rating_basis": "Played teams: estimated six attributes anchored to game scores, standings, playoffs and approved league scale. 2013 one-game samples are low confidence. Proposed brands receive conservative equal OVR with modeled profile differences, not invented standings.",
+      "record": {
+        "wins": 2,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 55,
+        "points_against": 92,
+        "games_played": 6
+      },
+      "regular_season_record": {
+        "wins": 2,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 55,
+        "points_against": 92,
+        "games_played": 6
+      },
+      "champion": false,
+      "runner_up": false,
+      "division": "East",
+      "division_rank": 3,
+      "rating_confidence": "moderate",
+      "stats": {
+        "passing_offense": 54,
+        "rushing_offense": 56,
+        "passing_defense": 56,
+        "rushing_defense": 54,
+        "special_teams": 55,
+        "discipline": 55
+      },
+      "overall": 55,
+      "rating_rank": 6
+    },
+    {
+      "id": "EFLI_WOL",
+      "code": "WOL",
+      "name": "Pakistan Wolfpak",
+      "league": "EFLI",
+      "country": "PAK",
+      "continent": "AS",
+      "city": "Peshawar",
+      "franchise_id": "EFLI_WOL",
+      "season": 2012,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efli/wol.png",
+      "logo_source": "User-supplied team image",
+      "aliases": [
+        "EFLI_WOL",
+        "EFLI_WOL_2012",
+        "EFLI WOL",
+        "EFLI WOL 2012",
+        "Pakistan Wolfpak",
+        "Pakistan Wolfpak 2012",
+        "EFLI Pakistan Wolfpak",
+        "EFLI Pakistan Wolfpak 2012",
+        "EFLI 2012 Pakistan Wolfpak",
+        "Pakistan Wolfpack",
+        "Pakistan Wolfpack 2012",
+        "EFLI Pakistan Wolfpack",
+        "EFLI Pakistan Wolfpack 2012",
+        "EFLI 2012 Pakistan Wolfpack",
+        "Peshawar Wolfpak",
+        "Peshawar Wolfpak 2012",
+        "EFLI Peshawar Wolfpak",
+        "EFLI Peshawar Wolfpak 2012",
+        "EFLI 2012 Peshawar Wolfpak"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "EFLI_HIST_V1",
+      "rating_basis": "Played teams: estimated six attributes anchored to game scores, standings, playoffs and approved league scale. 2013 one-game samples are low confidence. Proposed brands receive conservative equal OVR with modeled profile differences, not invented standings.",
+      "record": {
+        "wins": 1,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 38,
+        "points_against": 91,
+        "games_played": 5
+      },
+      "regular_season_record": {
+        "wins": 1,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 38,
+        "points_against": 91,
+        "games_played": 5
+      },
+      "champion": false,
+      "runner_up": false,
+      "division": "West",
+      "division_rank": 4,
+      "rating_confidence": "moderate",
+      "stats": {
+        "passing_offense": 53,
+        "rushing_offense": 55,
+        "passing_defense": 53,
+        "rushing_defense": 51,
+        "special_teams": 52,
+        "discipline": 54
+      },
+      "overall": 53,
+      "rating_rank": 7
+    },
+    {
+      "id": "EFLI_KOL",
+      "code": "KOL",
+      "name": "Kolkata Vipers",
+      "league": "EFLI",
+      "country": "IND",
+      "continent": "AS",
+      "city": "Kolkata",
+      "franchise_id": "EFLI_KOL",
+      "season": 2012,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/efli/kol.png",
+      "logo_source": "User-supplied team image",
+      "aliases": [
+        "EFLI_KOL",
+        "EFLI_KOL_2012",
+        "EFLI KOL",
+        "EFLI KOL 2012",
+        "Kolkata Vipers",
+        "Kolkata Vipers 2012",
+        "EFLI Kolkata Vipers",
+        "EFLI Kolkata Vipers 2012",
+        "EFLI 2012 Kolkata Vipers",
+        "Calcutta Vipers",
+        "Calcutta Vipers 2012",
+        "EFLI Calcutta Vipers",
+        "EFLI Calcutta Vipers 2012",
+        "EFLI 2012 Calcutta Vipers"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "EFLI_HIST_V1",
+      "rating_basis": "Played teams: estimated six attributes anchored to game scores, standings, playoffs and approved league scale. 2013 one-game samples are low confidence. Proposed brands receive conservative equal OVR with modeled profile differences, not invented standings.",
+      "record": {
+        "wins": 0,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 15,
+        "points_against": 104,
+        "games_played": 6
+      },
+      "regular_season_record": {
+        "wins": 0,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 15,
+        "points_against": 104,
+        "games_played": 6
+      },
+      "champion": false,
+      "runner_up": false,
+      "division": "East",
+      "division_rank": 4,
+      "rating_confidence": "moderate",
+      "stats": {
+        "passing_offense": 47,
+        "rushing_offense": 49,
+        "passing_defense": 53,
+        "rushing_defense": 51,
+        "special_teams": 49,
+        "discipline": 51
+      },
+      "overall": 50,
+      "rating_rank": 8
+    }
+  ],
+  "published_standings": {
+    "EFLI_COL": {
+      "wins": 4,
+      "losses": 1,
+      "points_for": 64,
+      "points_against": 35
+    },
+    "EFLI_DEL": {
+      "wins": 4,
+      "losses": 2,
+      "points_for": 96,
+      "points_against": 55
+    },
+    "EFLI_KSK": {
+      "wins": 2,
+      "losses": 4,
+      "points_for": 55,
+      "points_against": 92
+    },
+    "EFLI_KOL": {
+      "wins": 0,
+      "losses": 6,
+      "points_for": 15,
+      "points_against": 104
+    },
+    "EFLI_PUN": {
+      "wins": 4,
+      "losses": 2,
+      "points_for": 88,
+      "points_against": 42
+    },
+    "EFLI_BAN": {
+      "wins": 4,
+      "losses": 2,
+      "points_for": 84,
+      "points_against": 44
+    },
+    "EFLI_MUM": {
+      "wins": 4,
+      "losses": 2,
+      "points_for": 67,
+      "points_against": 45
+    },
+    "EFLI_WOL": {
+      "wins": 1,
+      "losses": 4,
+      "points_for": 38,
+      "points_against": 91
+    }
+  },
+  "cancelled_games": [
+    {
+      "team_a": "EFLI_COL",
+      "team_b": "EFLI_WOL",
+      "archive_broadcast_date": "2012-10-20",
+      "replacement": [
+        "EFLI_DEL",
+        "EFLI_KOL"
+      ]
+    }
+  ]
+}
