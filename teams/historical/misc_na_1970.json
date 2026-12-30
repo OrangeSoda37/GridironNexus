@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "league": "MISC_NA",
+  "name": "North American Miscellaneous Teams",
+  "season": 1970,
+  "default_ruleset": "AMERICAN",
+  "rating_status": "estimated",
+  "rating_version": "MISC_BATCH1_V1",
+  "historical_note": "Catalog of independent representative selections, not an actual league or standings table. AMERICAN is simulation fallback; historical exhibition rules may differ.",
+  "teams": [
+    {
+      "id": "MISC_NA_CCA",
+      "code": "CCA",
+      "name": "Chicago College All-Stars",
+      "league": "MISC_NA",
+      "country": "USA",
+      "continent": "NA",
+      "season": 1970,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/misc/cca.png",
+      "logo_source": "User-supplied representative emblem; not verified as official team logo",
+      "aliases": [
+        "Chicago College All-Stars",
+        "Chicago College All-Stars 1970",
+        "MISC_NA_CCA",
+        "MISC_NA_CCA_1970",
+        "MISC_NA Chicago College All-Stars",
+        "MISC_NA Chicago College All-Stars 1970",
+        "MISC_NA CCA 1970",
+        "Chicago Charities College All-Stars",
+        "Chicago Charities College All-Stars 1970",
+        "College All-Stars",
+        "College All-Stars 1970"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "MISC_BATCH1_V1",
+      "rating_basis": "Level-specific baseline adjusted by documented exhibition scoring margin; unit ratings estimated, not measured. Unknown scores use conservative baseline.",
+      "team_type": "representative",
+      "age_class": "college graduates",
+      "record": {
+        "games_played": 1,
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "unknown_results": 0,
+        "points_for": 3,
+        "points_against": 24
+      },
+      "exhibition_games": [
+        {
+          "opponent": "Kansas City Chiefs",
+          "points_for": 3,
+          "points_against": 24,
+          "event": "Chicago College All-Star Game",
+          "score_status": "known"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chicago_Charities_College_All-Star_Game"
+      ],
+      "stats": {
+        "passing_offense": 117,
+        "rushing_offense": 119,
+        "passing_defense": 121,
+        "rushing_defense": 119,
+        "special_teams": 118,
+        "discipline": 120
+      },
+      "overall": 119
+    }
+  ]
+}

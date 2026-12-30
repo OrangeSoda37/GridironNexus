@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "league": "MISC_ASIA",
+  "name": "Asian Miscellaneous Teams",
+  "season": 1994,
+  "default_ruleset": "AMERICAN",
+  "rating_status": "estimated",
+  "rating_version": "MISC_BATCH1_V1",
+  "historical_note": "Catalog of independent representative selections, not an actual league or standings table. AMERICAN is simulation fallback; historical exhibition rules may differ.",
+  "teams": [
+    {
+      "id": "MISC_ASIA_JCA",
+      "code": "JCA",
+      "name": "Japanese Collegiate All-Stars",
+      "league": "MISC_ASIA",
+      "country": "JPN",
+      "continent": "AS",
+      "season": 1994,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/misc/japan_all_stars.png",
+      "logo_source": "User-supplied representative emblem; not verified as official team logo",
+      "aliases": [
+        "Japanese Collegiate All-Stars",
+        "Japanese Collegiate All-Stars 1994",
+        "MISC_ASIA_JCA",
+        "MISC_ASIA_JCA_1994",
+        "MISC_ASIA Japanese Collegiate All-Stars",
+        "MISC_ASIA Japanese Collegiate All-Stars 1994",
+        "MISC_ASIA JCA 1994",
+        "Japan Collegiate All-Stars",
+        "Japan Collegiate All-Stars 1994",
+        "Japan College All-Stars",
+        "Japan College All-Stars 1994"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "MISC_BATCH1_V1",
+      "rating_basis": "Level-specific baseline adjusted by documented exhibition scoring margin; unit ratings estimated, not measured. Unknown scores use conservative baseline.",
+      "team_type": "representative",
+      "age_class": "college",
+      "record": {
+        "games_played": 1,
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "unknown_results": 0,
+        "points_for": 14,
+        "points_against": 31
+      },
+      "exhibition_games": [
+        {
+          "opponent": "Ivy League All-Stars",
+          "points_for": 14,
+          "points_against": 31,
+          "event": "Ivy Bowl",
+          "score_status": "known"
+        }
+      ],
+      "sources": [
+        "https://americanfootball.jp/top_news/383/"
+      ],
+      "stats": {
+        "passing_offense": 82,
+        "rushing_offense": 84,
+        "passing_defense": 80,
+        "rushing_defense": 80,
+        "special_teams": 84,
+        "discipline": 82
+      },
+      "overall": 82
+    }
+  ]
+}

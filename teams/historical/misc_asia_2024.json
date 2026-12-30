@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "league": "MISC_ASIA",
+  "name": "Asian Miscellaneous Teams",
+  "season": 2024,
+  "default_ruleset": "AMERICAN",
+  "rating_status": "estimated",
+  "rating_version": "MISC_BATCH1_V1",
+  "historical_note": "Catalog of independent representative selections, not an actual league or standings table. AMERICAN is simulation fallback; historical exhibition rules may differ.",
+  "teams": [
+    {
+      "id": "MISC_ASIA_JAS",
+      "code": "JAS",
+      "name": "Japan All-Stars",
+      "league": "MISC_ASIA",
+      "country": "JPN",
+      "continent": "AS",
+      "season": 2024,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/misc/japan_all_stars.png",
+      "logo_source": "User-supplied representative emblem; not verified as official team logo",
+      "aliases": [
+        "Japan All-Stars",
+        "Japan All-Stars 2024",
+        "MISC_ASIA_JAS",
+        "MISC_ASIA_JAS_2024",
+        "MISC_ASIA Japan All-Stars",
+        "MISC_ASIA Japan All-Stars 2024",
+        "MISC_ASIA JAS 2024"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "MISC_BATCH1_V1",
+      "rating_basis": "Level-specific baseline adjusted by documented exhibition scoring margin; unit ratings estimated, not measured. Unknown scores use conservative baseline.",
+      "team_type": "representative",
+      "age_class": "mixed senior",
+      "record": {
+        "games_played": 1,
+        "wins": 1,
+        "losses": 0,
+        "ties": 0,
+        "unknown_results": 0,
+        "points_for": 10,
+        "points_against": 5
+      },
+      "exhibition_games": [
+        {
+          "opponent": "Ivy League All-Stars",
+          "points_for": 10,
+          "points_against": 5,
+          "event": "Dream Japan Bowl",
+          "score_status": "known"
+        }
+      ],
+      "sources": [
+        "https://americanfootball.jp/top_news/383/"
+      ],
+      "stats": {
+        "passing_offense": 104,
+        "rushing_offense": 104,
+        "passing_defense": 107,
+        "rushing_defense": 106,
+        "special_teams": 107,
+        "discipline": 102
+      },
+      "overall": 105
+    }
+  ]
+}

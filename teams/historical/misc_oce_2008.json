@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "league": "MISC_OCE",
+  "name": "Oceanian Miscellaneous Teams",
+  "season": 2008,
+  "default_ruleset": "AMERICAN",
+  "rating_status": "estimated",
+  "rating_version": "MISC_BATCH1_V1",
+  "historical_note": "Catalog of independent representative selections, not an actual league or standings table. AMERICAN is simulation fallback; historical exhibition rules may differ.",
+  "teams": [
+    {
+      "id": "MISC_OCE_HWU",
+      "code": "HWU",
+      "name": "Hawaii U19",
+      "league": "MISC_OCE",
+      "country": "USA",
+      "continent": "OC",
+      "season": 2008,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/misc/hwu.png",
+      "logo_source": "User-supplied representative emblem; not verified as official team logo",
+      "aliases": [
+        "Hawaii U19",
+        "Hawaii U19 2008",
+        "MISC_OCE_HWU",
+        "MISC_OCE_HWU_2008",
+        "MISC_OCE Hawaii U19",
+        "MISC_OCE Hawaii U19 2008",
+        "MISC_OCE HWU 2008",
+        "Hawaii U19 All-Stars",
+        "Hawaii U19 All-Stars 2008",
+        "Hawaii All-Stars",
+        "Hawaii All-Stars 2008",
+        "Hawaii",
+        "Hawaii 2008"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "MISC_BATCH1_V1",
+      "rating_basis": "Level-specific baseline adjusted by documented exhibition scoring margin; unit ratings estimated, not measured. Unknown scores use conservative baseline.",
+      "team_type": "representative",
+      "age_class": "youth (U19 provisional)",
+      "record": {
+        "games_played": 1,
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "unknown_results": 0,
+        "points_for": 7,
+        "points_against": 22
+      },
+      "exhibition_games": [
+        {
+          "opponent": "American Samoa U19",
+          "points_for": 7,
+          "points_against": 22,
+          "event": "Samoa Bowl",
+          "score_status": "known"
+        }
+      ],
+      "sources": [
+        "User-provided Samoa Bowl results screenshots"
+      ],
+      "stats": {
+        "passing_offense": 68,
+        "rushing_offense": 68,
+        "passing_defense": 69,
+        "rushing_defense": 68,
+        "special_teams": 68,
+        "discipline": 67
+      },
+      "overall": 68
+    }
+  ]
+}

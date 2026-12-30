@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "league": "MISC_NA",
+  "name": "North American Miscellaneous Teams",
+  "season": 2009,
+  "default_ruleset": "AMERICAN",
+  "rating_status": "estimated",
+  "rating_version": "MISC_BATCH1_V1",
+  "historical_note": "Catalog of independent representative selections, not an actual league or standings table. AMERICAN is simulation fallback; historical exhibition rules may differ.",
+  "teams": [
+    {
+      "id": "MISC_NA_NDL",
+      "code": "NDL",
+      "name": "Fighting Irish Legends",
+      "league": "MISC_NA",
+      "country": "USA",
+      "continent": "NA",
+      "season": 2009,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/misc/ndl.png",
+      "logo_source": "User-supplied representative emblem; not verified as official team logo",
+      "aliases": [
+        "Fighting Irish Legends",
+        "Fighting Irish Legends 2009",
+        "MISC_NA_NDL",
+        "MISC_NA_NDL_2009",
+        "MISC_NA Fighting Irish Legends",
+        "MISC_NA Fighting Irish Legends 2009",
+        "MISC_NA NDL 2009",
+        "Notre Dame Legends",
+        "Notre Dame Legends 2009",
+        "Notre Dame Football Legends",
+        "Notre Dame Football Legends 2009"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "MISC_BATCH1_V1",
+      "rating_basis": "Level-specific baseline adjusted by documented exhibition scoring margin; unit ratings estimated, not measured. Unknown scores use conservative baseline.",
+      "team_type": "representative",
+      "age_class": "alumni",
+      "record": {
+        "games_played": 1,
+        "wins": 1,
+        "losses": 0,
+        "ties": 0,
+        "unknown_results": 0,
+        "points_for": 19,
+        "points_against": 3
+      },
+      "exhibition_games": [
+        {
+          "opponent": "Japan national team",
+          "points_for": 19,
+          "points_against": 3,
+          "event": "Notre Dame Japan Bowl",
+          "score_status": "known"
+        }
+      ],
+      "sources": [
+        "https://fightingirish.com/news/2009/07/25/irish-legends-football-team-run-over-japan-national-team-19-3"
+      ],
+      "stats": {
+        "passing_offense": 109,
+        "rushing_offense": 134,
+        "passing_defense": 126,
+        "rushing_defense": 128,
+        "special_teams": 119,
+        "discipline": 116
+      },
+      "overall": 122
+    },
+    {
+      "id": "MISC_NA_TSS",
+      "code": "TSS",
+      "name": "Team Stars & Stripes",
+      "league": "MISC_NA",
+      "country": "USA",
+      "continent": "NA",
+      "season": 2009,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/misc/tss.png",
+      "logo_source": "User-supplied representative emblem; not verified as official team logo",
+      "aliases": [
+        "Team Stars & Stripes",
+        "Team Stars & Stripes 2009",
+        "MISC_NA_TSS",
+        "MISC_NA_TSS_2009",
+        "MISC_NA Team Stars & Stripes",
+        "MISC_NA Team Stars & Stripes 2009",
+        "MISC_NA TSS 2009",
+        "Team Stars and Stripes",
+        "Team Stars and Stripes 2009"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "MISC_BATCH1_V1",
+      "rating_basis": "Level-specific baseline adjusted by documented exhibition scoring margin; unit ratings estimated, not measured. Unknown scores use conservative baseline.",
+      "team_type": "representative",
+      "age_class": "college",
+      "record": {
+        "games_played": 1,
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "unknown_results": 0,
+        "points_for": 12,
+        "points_against": 24
+      },
+      "exhibition_games": [
+        {
+          "opponent": "Tec de Monterrey All-Stars",
+          "points_for": 12,
+          "points_against": 24,
+          "event": "Tazon de Estrellas",
+          "score_status": "known"
+        }
+      ],
+      "sources": [
+        "https://www.globalfootball.com/since-1996/history/tazon-de-estrellas/history/"
+      ],
+      "stats": {
+        "passing_offense": 90,
+        "rushing_offense": 92,
+        "passing_defense": 90,
+        "rushing_defense": 90,
+        "special_teams": 89,
+        "discipline": 95
+      },
+      "overall": 91
+    }
+  ]
+}

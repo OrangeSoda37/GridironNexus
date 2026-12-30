@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "league": "MISC_ASIA",
+  "name": "Asian Miscellaneous Teams",
+  "season": 2019,
+  "default_ruleset": "AMERICAN",
+  "rating_status": "estimated",
+  "rating_version": "MISC_BATCH1_V1",
+  "historical_note": "Catalog of independent representative selections, not an actual league or standings table. AMERICAN is simulation fallback; historical exhibition rules may differ.",
+  "teams": [
+    {
+      "id": "MISC_ASIA_CAS",
+      "code": "CAS",
+      "name": "China All-Stars",
+      "league": "MISC_ASIA",
+      "country": "CHN",
+      "continent": "AS",
+      "season": 2019,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/misc/cas.png",
+      "logo_source": "User-supplied representative emblem; not verified as official team logo",
+      "aliases": [
+        "China All-Stars",
+        "China All-Stars 2019",
+        "MISC_ASIA_CAS",
+        "MISC_ASIA_CAS_2019",
+        "MISC_ASIA China All-Stars",
+        "MISC_ASIA China All-Stars 2019",
+        "MISC_ASIA CAS 2019"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "MISC_BATCH1_V1",
+      "rating_basis": "Level-specific baseline adjusted by documented exhibition scoring margin; unit ratings estimated, not measured. Unknown scores use conservative baseline.",
+      "team_type": "representative",
+      "age_class": "senior selection",
+      "record": {
+        "games_played": 1,
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "unknown_results": 0,
+        "points_for": 0,
+        "points_against": 85
+      },
+      "exhibition_games": [
+        {
+          "opponent": "Penn",
+          "points_for": 0,
+          "points_against": 85,
+          "event": "Exhibition",
+          "score_status": "known"
+        }
+      ],
+      "sources": [
+        "https://fs.ncaa.org.s3.amazonaws.com/Docs/stats/football_records/Bowls.pdf"
+      ],
+      "stats": {
+        "passing_offense": 50,
+        "rushing_offense": 50,
+        "passing_defense": 42,
+        "rushing_defense": 40,
+        "special_teams": 44,
+        "discipline": 44
+      },
+      "overall": 45
+    }
+  ]
+}

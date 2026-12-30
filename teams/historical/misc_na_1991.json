@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "league": "MISC_NA",
+  "name": "North American Miscellaneous Teams",
+  "season": 1991,
+  "default_ruleset": "AMERICAN",
+  "rating_status": "estimated",
+  "rating_version": "MISC_BATCH1_V1",
+  "historical_note": "Catalog of independent representative selections, not an actual league or standings table. AMERICAN is simulation fallback; historical exhibition rules may differ.",
+  "teams": [
+    {
+      "id": "MISC_NA_IVY",
+      "code": "IVY",
+      "name": "Ivy League All-Stars",
+      "league": "MISC_NA",
+      "country": "USA",
+      "continent": "NA",
+      "season": 1991,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/misc/ivy.png",
+      "logo_source": "User-supplied representative emblem; not verified as official team logo",
+      "aliases": [
+        "Ivy League All-Stars",
+        "Ivy League All-Stars 1991",
+        "MISC_NA_IVY",
+        "MISC_NA_IVY_1991",
+        "MISC_NA Ivy League All-Stars",
+        "MISC_NA Ivy League All-Stars 1991",
+        "MISC_NA IVY 1991",
+        "Ivy League All Stars",
+        "Ivy League All Stars 1991"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "MISC_BATCH1_V1",
+      "rating_basis": "Level-specific baseline adjusted by documented exhibition scoring margin; unit ratings estimated, not measured. Unknown scores use conservative baseline.",
+      "team_type": "representative",
+      "age_class": "college",
+      "record": {
+        "games_played": 1,
+        "wins": 1,
+        "losses": 0,
+        "ties": 0,
+        "unknown_results": 0,
+        "points_for": 24,
+        "points_against": 0
+      },
+      "exhibition_games": [
+        {
+          "opponent": "Japanese Collegiate All-Stars",
+          "points_for": 24,
+          "points_against": 0,
+          "event": "Ivy Bowl",
+          "score_status": "known"
+        }
+      ],
+      "sources": [
+        "https://americanfootball.jp/top_news/383/"
+      ],
+      "stats": {
+        "passing_offense": 107,
+        "rushing_offense": 107,
+        "passing_defense": 106,
+        "rushing_defense": 107,
+        "special_teams": 108,
+        "discipline": 107
+      },
+      "overall": 107
+    }
+  ]
+}

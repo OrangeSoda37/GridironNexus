@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "league": "MISC_NA",
+  "name": "North American Miscellaneous Teams",
+  "season": 2015,
+  "default_ruleset": "AMERICAN",
+  "rating_status": "estimated",
+  "rating_version": "MISC_BATCH1_V1",
+  "historical_note": "Catalog of independent representative selections, not an actual league or standings table. AMERICAN is simulation fallback; historical exhibition rules may differ.",
+  "teams": [
+    {
+      "id": "MISC_NA_TSS",
+      "code": "TSS",
+      "name": "Team Stars & Stripes",
+      "league": "MISC_NA",
+      "country": "USA",
+      "continent": "NA",
+      "season": 2015,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/misc/tss.png",
+      "logo_source": "User-supplied representative emblem; not verified as official team logo",
+      "aliases": [
+        "Team Stars & Stripes",
+        "Team Stars & Stripes 2015",
+        "MISC_NA_TSS",
+        "MISC_NA_TSS_2015",
+        "MISC_NA Team Stars & Stripes",
+        "MISC_NA Team Stars & Stripes 2015",
+        "MISC_NA TSS 2015",
+        "Team Stars and Stripes",
+        "Team Stars and Stripes 2015"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "MISC_BATCH1_V1",
+      "rating_basis": "Level-specific baseline adjusted by documented exhibition scoring margin; unit ratings estimated, not measured. Unknown scores use conservative baseline.",
+      "team_type": "representative",
+      "age_class": "college",
+      "record": {
+        "games_played": 1,
+        "wins": 1,
+        "losses": 0,
+        "ties": 0,
+        "unknown_results": 0,
+        "points_for": 15,
+        "points_against": 14
+      },
+      "exhibition_games": [
+        {
+          "opponent": "CONADEIP All-Stars",
+          "points_for": 15,
+          "points_against": 14,
+          "event": "Tazon de Estrellas",
+          "score_status": "known"
+        }
+      ],
+      "sources": [
+        "https://www.globalfootball.com/since-1996/history/tazon-de-estrellas/history/"
+      ],
+      "stats": {
+        "passing_offense": 94,
+        "rushing_offense": 94,
+        "passing_defense": 95,
+        "rushing_defense": 94,
+        "special_teams": 93,
+        "discipline": 94
+      },
+      "overall": 94
+    }
+  ]
+}
