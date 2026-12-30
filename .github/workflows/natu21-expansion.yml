@@ -1,0 +1,311 @@
+name: NATU21 - National U21 teams expansion
+
+'on':
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  expand:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Install U21 catalog without replacing existing teams
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import copy
+          import json
+          from pathlib import Path
+
+          LEAGUE = 'NATU21'
+          SEASON = 2026
+          FILE = 'teams/international/natu21.json'
+          RULESET = 'AMERICAN'
+          ROOT = 'https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          STATS = ('passing_offense', 'rushing_offense', 'passing_defense',
+                   'rushing_defense', 'special_teams', 'discipline')
+          # Rating snapshot, not an assertion that teams played in 2026.
+          # (country code, OVR, estimated unit splits, wins, losses, PF, PA,
+          #  last documented year, senior benchmark, evidence note)
+          DATA = [
+              ('ITA', 72, (74,74,70,70,72,72), 0,1,13,53,2023,84,
+               '2023 exhibition: Italy U21 13-53 AFW Elite, a US high-school selection; opponent is not USA U21. First rank provisional.'),
+              ('URY', 53, (51,51,56,56,52,52), 4,2,58,56,2013,61,
+               'Documented South American youth games: wins over Chile (2011 and 2012), Argentina (2012 and 2013); losses to Argentina (2010 and 2011).'),
+              ('ARG', 52, (48,48,56,56,52,52), 2,3,42,34,2015,62,
+               'Documented youth games: wins over Uruguay (2010 and 2011); losses to Uruguay (2012 and 2013), Chile (2015).'),
+              ('CHL', 46, (45,45,47,47,46,46), 1,2,33,43,2015,53,
+               'Documented youth games: losses to Uruguay (2011 and 2012); win over Argentina (2015).'),
+          ]
+          sources = {
+              'ITA': ['https://italia.fidaf.org/2023/04/08/vincono-gli-americani-ma-e-festa-del-football-al-vigorelli-di-milano/'],
+              'SA': [
+                  'https://www.canal26.com/deportes/2012/12/13/una-si-y-una-no-para-el-football-americano-de-argentina-ante-uruguay-en-silver-bowl/',
+                  'https://www.24horas.cl/deportes/masdeportes/chile-y-uruguay-empatan-en-partido-de-futbol-americano-394423',
+                  'https://spartansuruguay.blogspot.com/2011/12/derrota-de-las-selecciones-uruguayas-en_20.html',
+              ],
+          }
+
+          def read(path):
+              return json.loads(Path(path).read_text(encoding='utf-8'))
+
+          def write(path, data):
+              p = Path(path)
+              p.parent.mkdir(parents=True, exist_ok=True)
+              payload = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
+              if not p.exists() or p.read_text(encoding='utf-8') != payload:
+                  p.write_text(payload, encoding='utf-8')
+
+          def insert(mapping, key, value):
+              if key in mapping:
+                  assert mapping[key] == value, f'Conflicting existing key: {key}'
+              else:
+                  mapping[key] = value
+
+          def register(rows, value):
+              matches = [r for r in rows if r['id'] == value['id']]
+              assert len(matches) <= 1, f'Duplicate ID: {value["id"]}'
+              if matches:
+                  assert matches[0] == value, f'Existing entry differs: {value["id"]}'
+              else:
+                  rows.append(value)
+
+          def forms(value):
+              value = value.strip().lower()
+              return {value, value.replace(' ', '_')}
+
+          senior = read('teams/international/int.json')
+          index = read('catalogs/team_index.json')
+          leagues = read('catalogs/leagues.json')
+          countries = read('catalogs/countries.json')
+          rules = read('catalogs/rulesets.json')
+          browse = read('catalogs/browse.json')
+          assert index['schema'] == 1
+          old_teams = copy.deepcopy(index['teams'])
+          old_lookup = copy.deepcopy(index['lookup'])
+          assert any(r['id'] == RULESET for r in rules['rulesets']), 'Missing AMERICAN ruleset'
+
+          if Path(FILE).exists():
+              catalog = read(FILE)
+              assert catalog['league'] == LEAGUE and catalog['season'] == SEASON
+          else:
+              catalog = {'schema': 1, 'league': LEAGUE, 'season': SEASON,
+                         'default_ruleset': RULESET, 'rating_version': 'NATU21_V1',
+                         'rating_scope': '2026 historical rating snapshot; activity not verified',
+                         'teams': []}
+          assert catalog.get('schema') == 1
+          added = []
+
+          for rank, (cc, overall, units, wins, losses, pf, pa, year, benchmark, note) in enumerate(DATA, 1):
+              matches = [t for t in senior['teams'] if t['code'] == cc]
+              assert len(matches) == 1, f'Expected one senior team for {cc}'
+              s = matches[0]
+              assert overall < s['overall'], f'U21 rating no longer below senior {cc}; review calibration'
+              assert sum(units) == 6 * overall and all(10 <= n <= 200 for n in units)
+              logo = s['logo']
+              assert logo.startswith(ROOT), f'Unexpected logo URL: {logo}'
+              assert Path(logo[len(ROOT):]).is_file(), f'Missing existing logo: {logo}'
+              name = s['name'] + ' U21'
+              tid = f'{LEAGUE}_{cc}'
+              key = f'{tid}_{SEASON}'
+              code = cc + 'U21'
+              aliases = [name, code, tid, key, f'{name} {SEASON}', 'Team ' + name,
+                         s['name'] + ' U-21', s['name'] + ' U 21',
+                         s['name'] + ' Under 21', s['name'] + ' Under-21',
+                         f'{cc} U21', f'{LEAGUE} {s["name"]}']
+              national_games = 0 if cc == 'ITA' else wins + losses
+              team = {
+                  'id': tid, 'code': code, 'name': name, 'aliases': aliases,
+                  'league': LEAGUE, 'country': s['country'], 'season': SEASON,
+                  'continent': s['continent'], 'conference': s['conference'],
+                  'division': 'Under 21', 'team_type': 'national', 'age_group': 'U21',
+                  'flag': s['flag'], 'emoji_name': s.get('emoji_name'),
+                  'emoji_id': s.get('emoji_id'), 'playable': True,
+                  'status': 'provisional', 'activity_status': 'not_verified',
+                  'default_ruleset': RULESET, 'rating_version': 'NATU21_V1',
+                  'rating_status': 'provisional', 'rating_confidence': 'limited',
+                  'rating_basis': note + ' Unit splits estimated; calibrated below senior teams.',
+                  'senior_benchmark_overall': benchmark, 'senior_team_id': s['id'],
+                  'rating_source': 'User-provided historical results and contemporary reporting',
+                  'source_urls': sources['ITA' if cc == 'ITA' else 'SA'],
+                  'overall': overall, 'stats': dict(zip(STATS, units)),
+                  'record_scope': 'Documented samples only; not complete career record',
+                  'source_record': {'wins': wins, 'losses': losses, 'ties': 0,
+                                    'points_for': pf, 'points_against': pa,
+                                    'national_games': national_games,
+                                    'exhibition_games': wins + losses - national_games,
+                                    'total_games': wins + losses},
+                  'last_documented_scored_game_year': year,
+                  'logo': logo, 'logo_source': 'Existing senior GitHub logo',
+                  'international_rank': rank,
+              }
+              register(catalog['teams'], team)
+              position = next(i for i, t in enumerate(catalog['teams']) if t['id'] == tid)
+              entry = {'id': tid, 'name': name, 'code': code, 'league': LEAGUE,
+                       'season': SEASON, 'logo': logo, 'file': FILE, 'position': position}
+              insert(index['teams'], key, entry)
+              for alias in sorted(set().union(*(forms(a) for a in aliases))):
+                  current = index['lookup'].get(alias)
+                  if current:
+                      assert set(current.get('keys', []) + current.get('all_keys', [])) == {key}, f'Search alias collision: {alias}'
+                  else:
+                      index['lookup'][alias] = {'count': 1, 'keys': [key],
+                          'choices': f'{name} ({LEAGUE}, {SEASON}) — `!stats {key}`'}
+              added.append((key, team))
+              # Register country for !teams without touching existing memberships.
+              found = [c for c in countries['countries'] if c['id'] == cc]
+              assert len(found) <= 1, f'Duplicate country: {cc}'
+              if found:
+                  assert found[0]['name'].lower() == s['country'].lower()
+                  if LEAGUE not in found[0]['leagues']:
+                      found[0]['leagues'].append(LEAGUE)
+              else:
+                  countries['countries'].append({
+                      'id': cc, 'name': s['country'], 'aliases': [],
+                      'continent': s['continent'], 'emoji': s['flag'],
+                      'leagues': ['INT', LEAGUE],
+                  })
+
+          register(leagues['leagues'], {
+              'id': LEAGUE, 'name': 'National U21 Teams',
+              'aliases': ['U21', 'National U21', 'Under 21 National Teams', 'International U21'],
+              'category': 'international', 'gender': 'men', 'type': 'outdoor', 'file': FILE,
+          })
+          insert(rules['league_defaults'], LEAGUE, RULESET)
+          assert [t['overall'] for _, t in added] == [72,53,52,46]
+          assert all(index['teams'][k] == v for k,v in old_teams.items())
+          assert all(index['lookup'][k] == v for k,v in old_lookup.items())
+
+          lines = [f'{t["flag"]} `{t["code"]}` — {t["name"]} ({t["overall"]} OVR)'
+                   for t in sorted(catalog['teams'], key=lambda t: (-t['overall'], t['name']))]
+          page = {'title': '🌐 National U21 Teams',
+                  'body': '2026 historical rating snapshot • provisional\n\n' + '\n'.join(lines)}
+          insert(browse['pages'], LEAGUE, page)
+          insert(browse['pages'], f'{LEAGUE}_{SEASON}', page)
+          for alias in ('NATU21', 'U21', 'National U21', 'National U21 Teams',
+                        'Under 21 National Teams', 'International U21'):
+              for form in forms(alias):
+                  insert(browse['aliases'], form, LEAGUE)
+          for alias in (f'{LEAGUE} {SEASON}', f'U21 {SEASON}'):
+              for form in forms(alias):
+                  insert(browse['aliases'], form, f'{LEAGUE}_{SEASON}')
+
+          def append_line(page_id, line):
+              p = browse['pages'][page_id]
+              if line not in p['body'].splitlines():
+                  p['body'] = ('' if p['body'] == 'No countries registered yet.' else p['body'] + '\n') + line
+
+          for page_id in ('ALL', 'INT'):
+              append_line(page_id, '🌐 `!leagues NATU21` — National U21 Teams')
+          for _, t in added:
+              append_line(t['continent'], f'{t["flag"]} {t["country"]} — `!teams {t["country"]}`')
+
+          for path, data in ((FILE, catalog), ('catalogs/team_index.json', index),
+                             ('catalogs/leagues.json', leagues), ('catalogs/countries.json', countries),
+                             ('catalogs/rulesets.json', rules), ('catalogs/browse.json', browse)):
+              write(path, data)
+          print('Installed four U21 entries; existing index entries and aliases preserved.')
+          PY
+
+      - name: Regenerate Smart Search using existing scripts
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/normalize_team_search.py
+          python3 scripts/build_team_search_shards.py
+
+      - name: Validate catalog, search, logos and preservation
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import subprocess
+          from pathlib import Path
+
+          def read(p):
+              return json.loads(Path(p).read_text(encoding='utf-8'))
+
+          def before(p):
+              return json.loads(subprocess.check_output(['git', 'show', f'HEAD:{p}']))
+
+          file = 'teams/international/natu21.json'
+          index_path = 'catalogs/team_index.json'
+          index = read(index_path)
+          previous = before(index_path)
+          catalog = read(file)
+          senior = read('teams/international/int.json')
+          assert senior == before('teams/international/int.json')
+          assert all(index['teams'][k] == v for k,v in previous['teams'].items())
+          # Preserve every old alias's candidate pool, even when normalized choices differ.
+          for a, v in previous['lookup'].items():
+              assert a in index['lookup'], a
+              old = set(v.get('keys', []) + v.get('all_keys', []))
+              new = index['lookup'][a]
+              assert old <= set(new.get('keys', []) + new.get('all_keys', [])), a
+          teams = {t['id']: t for t in catalog['teams']}
+          manifest = read('catalogs/team_search_v1/manifest.json')
+          assert manifest['team_count'] == len(index['teams'])
+          assert manifest['alias_count'] == len(index['lookup'])
+          assert manifest['source_sha256'] == hashlib.sha256(Path(index_path).read_bytes()).hexdigest()
+          def shard(alias):
+              prefix = alias[:2].lower()
+              bucket = prefix if len(prefix) == 2 and prefix.isascii() and prefix.isalnum() else 'other'
+              return read(f'catalogs/team_search_v1/{bucket}.json')
+          for cc, rating in [('ITA',72),('URY',53),('ARG',52),('CHL',46)]:
+              t = teams[f'NATU21_{cc}']
+              s = next(s for s in senior['teams'] if s['code'] == cc)
+              key = f'NATU21_{cc}_2026'
+              entry = index['teams'][key]
+              assert t['overall'] == rating < s['overall']
+              assert t['logo'] == s['logo'] == entry['logo']
+              assert t['default_ruleset'] == 'AMERICAN'
+              assert catalog['teams'][entry['position']] == t
+              assert shard(key)['teams'][key] == entry
+              for alias in (t['name'].lower(), t['name'].lower().replace(' ','_'), t['code'].lower(), key.lower()):
+                  assert index['lookup'][alias]['keys'] == [key], alias
+                  assert shard(alias)['lookup'][alias] == index['lookup'][alias]
+                  assert shard(alias)['teams'][key] == entry
+          for path, field in [('catalogs/leagues.json','leagues'), ('catalogs/countries.json','countries')]:
+              new = {r['id']: r for r in read(path)[field]}
+              for old in before(path)[field]:
+                  if field == 'countries':
+                      assert set(old['leagues']) <= set(new[old['id']]['leagues'])
+                      assert {k:v for k,v in old.items() if k != 'leagues'} == {k:v for k,v in new[old['id']].items() if k != 'leagues'}
+                  else:
+                      assert new[old['id']] == old
+          rules = read('catalogs/rulesets.json')
+          oldrules = before('catalogs/rulesets.json')
+          assert rules['league_defaults']['NATU21'] == 'AMERICAN'
+          assert all(rules['league_defaults'][k] == v for k,v in oldrules['league_defaults'].items())
+          assert rules['rulesets'] == oldrules['rulesets']
+          assert rules['league_season_defaults'] == oldrules['league_season_defaults']
+          assert 'NATU21' in read('catalogs/browse.json')['pages']
+          print('PASS: U21 ranks, senior calibration, logos, direct lookup, aliases, shards, existing teams, and catalog registration.')
+          PY
+
+      - name: Commit validated catalog changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- teams/international/natu21.json catalogs/leagues.json catalogs/countries.json catalogs/rulesets.json catalogs/browse.json catalogs/team_index.json catalogs/team_search_v1
+          if git diff --cached --quiet; then
+            echo "No changes; NATU21 is already installed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add four national U21 teams and regenerate Smart Search"
+          git push origin HEAD:main
