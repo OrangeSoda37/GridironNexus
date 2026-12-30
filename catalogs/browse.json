@@ -3048,7 +3048,24 @@
     "rfl all": "RFL_ALL",
     "rfl_all": "RFL_ALL",
     "regional football league all": "RFL_ALL",
-    "regional_football_league_all": "RFL_ALL"
+    "regional_football_league_all": "RFL_ALL",
+    "wfl 1974": "WFL_1974",
+    "wfl_1974": "WFL_1974",
+    "world football league 1974": "WFL_1974",
+    "world_football_league_1974": "WFL_1974",
+    "wfl 1975": "WFL_1975",
+    "wfl_1975": "WFL_1975",
+    "world football league 1975": "WFL_1975",
+    "world_football_league_1975": "WFL_1975",
+    "wfl": "WFL",
+    "world football league": "WFL",
+    "world_football_league": "WFL",
+    "wfl 1974-1975": "WFL",
+    "wfl_1974-1975": "WFL",
+    "wfl all": "WFL_ALL",
+    "wfl_all": "WFL_ALL",
+    "world football league all": "WFL_ALL",
+    "world_football_league_all": "WFL_ALL"
   },
   "pages": {
     "ALL": {
@@ -6206,6 +6223,22 @@
     "RFL_ALL": {
       "title": "Regional Football League — all teams",
       "body": "`RFL_HOU_1999` — Houston Outlaws (1999) • 109 OVR\n`RFL_MOB_1999` — Mobile Admirals (1999) • 112 OVR\n`RFL_NOL_1999` — New Orleans Thunder (1999) • 86 OVR\n`RFL_OHI_1999` — Ohio Cannon (1999) • 98 OVR\n`RFL_SHV_1999` — Shreveport Knights (1999) • 96 OVR\n`RFL_MIS_1999` — Mississippi Pride (1999) • 101 OVR"
+    },
+    "WFL_1974": {
+      "title": "World Football League — 1974",
+      "body": "🇺🇸 1974 • 14 teams\n\n`WFL_MEM_1974` — Memphis Southmen • 127 OVR • 17-3-0\n`WFL_BAM_1974` — Birmingham Americans • 126 OVR • 15-5-0 🏆\n`WFL_FLA_1974` — Florida Blazers • 123 OVR • 14-6-0\n`WFL_SCS_1974` — Southern California Sun • 117 OVR • 13-7-0\n`WFL_NYS_1974` — New York Stars • 116 OVR • 8-5-0\n`WFL_PHI_1974` — Philadelphia Bell • 112 OVR • 9-11-0\n`WFL_HAW_1974` — The Hawaiians • 110 OVR • 9-11-0\n`WFL_SHV_1974` — Shreveport Steamer • 107 OVR • 4-5-0\n`WFL_CHA_1974` — Charlotte Hornets • 105 OVR • 2-5-0\n`WFL_CFI_1974` — Chicago Fire • 104 OVR • 7-13-0\n`WFL_PST_1974` — Portland Storm • 102 OVR • 7-12-1\n`WFL_JSH_1974` — Jacksonville Sharks • 101 OVR • 4-10-0\n`WFL_HOU_1974` — Houston Texans • 100 OVR • 3-7-1\n`WFL_DET_1974` — Detroit Wheels • 92 OVR • 1-13-0\n\nAMERICAN simulation fallback; WFL historical scoring metadata retained. 12 franchises; 14 city/brand entries. New York (8–5) to Charlotte (2–5), Houston (3–7–1) to Shreveport (4–5). Charlotte played October 3 as the Charlotte Stars, catalogued under its Charlotte identity. September 19 was the relocated Houston franchise’s transition game before the Steamer name was formalized. Detroit and Jacksonville folded after 14 games. Philadelphia replaced Charlotte in the playoffs. Chicago forfeited to Philadelphia 0–2. No score is assigned to cancellations."
+    },
+    "WFL_1975": {
+      "title": "World Football League — 1975",
+      "body": "🇺🇸 1975 • 11 teams\n\n`WFL_BVU_1975` — Birmingham Vulcans • 125 OVR • 9-3-0\n`WFL_MEM_1975` — Memphis Southmen • 124 OVR • 7-4-0\n`WFL_SCS_1975` — Southern California Sun • 116 OVR • 7-5-0\n`WFL_SAW_1975` — San Antonio Wings • 115 OVR • 7-6-0\n`WFL_CHA_1975` — Charlotte Hornets • 113 OVR • 6-5-0\n`WFL_JEX_1975` — Jacksonville Express • 110 OVR • 6-5-0\n`WFL_SHV_1975` — Shreveport Steamer • 108 OVR • 5-7-0\n`WFL_PTH_1975` — Portland Thunder • 106 OVR • 4-7-0\n`WFL_PHI_1975` — Philadelphia Bell • 104 OVR • 4-7-0\n`WFL_HAW_1975` — The Hawaiians • 103 OVR • 4-7-0\n`WFL_CWI_1975` — Chicago Winds • 97 OVR • 1-4-0\n\nAMERICAN simulation fallback; WFL historical scoring metadata retained. 11 clubs; Chicago folded after five games and the league ceased October 22. Birmingham led the standings, but no champion or playoffs were completed. July 26 San Antonio–Charlotte was a regular-season game; other July exhibition games are kept separately."
+    },
+    "WFL": {
+      "title": "World Football League",
+      "body": "🇺🇸 1974–1975 • 19 identities • 25 team-season entries\n\n`!leagues WFL 1974`\n`!leagues WFL 1975`\n`!leagues WFL all`\n\nAMERICAN simulation fallback; WFL scoring differs historically."
+    },
+    "WFL_ALL": {
+      "title": "World Football League — all teams",
+      "body": "`WFL_BAM_1974` — Birmingham Americans (1974) • 126 OVR\n`WFL_CFI_1974` — Chicago Fire (1974) • 104 OVR\n`WFL_DET_1974` — Detroit Wheels (1974) • 92 OVR\n`WFL_FLA_1974` — Florida Blazers (1974) • 123 OVR\n`WFL_CHA_1974` — Charlotte Hornets (1974) • 105 OVR\n`WFL_HOU_1974` — Houston Texans (1974) • 100 OVR\n`WFL_JSH_1974` — Jacksonville Sharks (1974) • 101 OVR\n`WFL_MEM_1974` — Memphis Southmen (1974) • 127 OVR\n`WFL_NYS_1974` — New York Stars (1974) • 116 OVR\n`WFL_PHI_1974` — Philadelphia Bell (1974) • 112 OVR\n`WFL_SCS_1974` — Southern California Sun (1974) • 117 OVR\n`WFL_HAW_1974` — The Hawaiians (1974) • 110 OVR\n`WFL_SHV_1974` — Shreveport Steamer (1974) • 107 OVR\n`WFL_PST_1974` — Portland Storm (1974) • 102 OVR\n`WFL_BVU_1975` — Birmingham Vulcans (1975) • 125 OVR\n`WFL_CWI_1975` — Chicago Winds (1975) • 97 OVR\n`WFL_CHA_1975` — Charlotte Hornets (1975) • 113 OVR\n`WFL_JEX_1975` — Jacksonville Express (1975) • 110 OVR\n`WFL_MEM_1975` — Memphis Southmen (1975) • 124 OVR\n`WFL_PHI_1975` — Philadelphia Bell (1975) • 104 OVR\n`WFL_PTH_1975` — Portland Thunder (1975) • 106 OVR\n`WFL_SAW_1975` — San Antonio Wings (1975) • 115 OVR\n`WFL_SCS_1975` — Southern California Sun (1975) • 116 OVR\n`WFL_HAW_1975` — The Hawaiians (1975) • 103 OVR\n`WFL_SHV_1975` — Shreveport Steamer (1975) • 108 OVR"
     }
   }
 }
