@@ -1,0 +1,312 @@
+name: NATU20 - National U20 teams expansion
+
+'on':
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+
+jobs:
+  expand:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Install U20 catalog without replacing existing teams
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import copy
+          import json
+          from pathlib import Path
+
+          LEAGUE = 'NATU20'
+          SEASON = 2026
+          FILE = 'teams/international/natu20.json'
+          RULESET = 'AMERICAN'
+          ROOT = 'https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+          STATS = ('passing_offense', 'rushing_offense', 'passing_defense',
+                   'rushing_defense', 'special_teams', 'discipline')
+          # Rating snapshot, not an assertion that teams played in 2026.
+          # (team code, senior code, OVR, units, W, L, T, PF, PA, year, senior OVR, evidence confidence, note)
+          DATA = [
+              ('CAN', 'CAN', 100, (102, 102, 101, 101, 98, 96), 3, 0, 0, 157, 29, 2024, 112, 'high', '2024 championship: 110-0 Brazil, 27-20 Austria, 20-9 Japan.'),
+              ('JPN', 'JPN', 94, (96, 94, 94, 94, 94, 92), 2, 1, 0, 100, 46, 2024, 110, 'high', '2024 championship: 50-6 Australia, 41-20 USA, 9-20 Canada.'),
+              ('AUT', 'AUT', 91, (91, 93, 90, 92, 90, 90), 2, 1, 0, 93, 65, 2024, 100, 'high', '2024 championship: 41-13 Canada II, 20-27 Canada, 32-25 USA.'),
+              ('USA', 'USA', 89, (94, 94, 84, 84, 89, 89), 1, 2, 0, 131, 85, 2024, 130, 'high', '2024 championship: 86-12 Panama, 20-41 Japan, 25-32 Austria.'),
+              ('DEU', 'DEU', 86, (82, 82, 90, 90, 86, 86), 1, 0, 1, 36, 20, 2026, 101, 'moderate', 'User-reported 2026 International Bowl exhibitions: 24-8 Team World, 12-12 Team USA selection; not the IFAF USA roster.'),
+              ('MEX', 'MEX', 82, (82, 82, 84, 84, 80, 80), 1, 0, 0, 34, 0, 2024, 93, 'moderate', '2024 Desafio Gridiron Americas: 34-0 Panama; withdrew from world championship.'),
+              ('CAN2', 'CAN', 79, (81, 81, 78, 78, 78, 78), 2, 1, 0, 121, 55, 2024, 112, 'high', '2024 championship: 13-41 Austria, 63-7 Brazil, 45-7 Australia. Separate Canada II selection.'),
+              ('SWE', 'SWE', 74, (74, 74, 74, 74, 74, 74), 0, 0, 0, 0, 0, None, 85, 'low', 'Qualified but withdrew from 2024 U20 championship; 2018 U19 results used only as indirect context, not U20 record.'),
+              ('AUS', 'AUS', 65, (62, 62, 68, 68, 65, 65), 1, 2, 0, 34, 95, 2024, 77, 'high', '2024 championship: 6-50 Japan, 21-0 Panama, 7-45 Canada II.'),
+              ('PAN', 'PAN', 59, (59, 59, 57, 57, 61, 61), 1, 3, 0, 62, 155, 2024, 78, 'moderate', '2024 championship: 12-86 USA, 0-21 Australia, 50-14 Brazil; later 0-34 Mexico.'),
+              ('BRA', 'BRA', 40, (40, 40, 36, 36, 44, 44), 0, 3, 0, 21, 223, 2024, 78, 'high', '2024 championship: 0-110 Canada, 7-63 Canada II, 14-50 Panama.'),
+          ]
+
+          def read(path):
+              return json.loads(Path(path).read_text(encoding='utf-8'))
+
+          def write(path, data):
+              p = Path(path)
+              p.parent.mkdir(parents=True, exist_ok=True)
+              payload = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
+              if not p.exists() or p.read_text(encoding='utf-8') != payload:
+                  p.write_text(payload, encoding='utf-8')
+
+          def insert(mapping, key, value):
+              if key in mapping:
+                  assert mapping[key] == value, f'Conflicting existing key: {key}'
+              else:
+                  mapping[key] = value
+
+          def register(rows, value):
+              matches = [r for r in rows if r['id'] == value['id']]
+              assert len(matches) <= 1, f'Duplicate ID: {value["id"]}'
+              if matches:
+                  assert matches[0] == value, f'Existing entry differs: {value["id"]}'
+              else:
+                  rows.append(value)
+
+          def forms(value):
+              value = value.strip().lower()
+              return {value, value.replace(' ', '_')}
+
+          senior = read('teams/international/int.json')
+          index = read('catalogs/team_index.json')
+          leagues = read('catalogs/leagues.json')
+          countries = read('catalogs/countries.json')
+          rules = read('catalogs/rulesets.json')
+          browse = read('catalogs/browse.json')
+          assert index['schema'] == 1
+          old_teams = copy.deepcopy(index['teams'])
+          old_lookup = copy.deepcopy(index['lookup'])
+          assert any(r['id'] == RULESET for r in rules['rulesets']), 'Missing AMERICAN ruleset'
+
+          if Path(FILE).exists():
+              catalog = read(FILE)
+              assert catalog['league'] == LEAGUE and catalog['season'] == SEASON
+          else:
+              catalog = {'schema': 1, 'league': LEAGUE, 'season': SEASON,
+                         'default_ruleset': RULESET, 'rating_version': 'NATU20_V1',
+                         'rating_scope': '2026 historical rating snapshot; activity not verified',
+                         'teams': []}
+          assert catalog.get('schema') == 1
+          added = []
+
+          for rank, (tc, cc, overall, units, wins, losses, ties, pf, pa, year, benchmark, confidence, note) in enumerate(DATA, 1):
+              matches = [t for t in senior['teams'] if t['code'] == cc]
+              assert len(matches) == 1, f'Expected one senior team for {cc}'
+              s = matches[0]
+              assert overall < s['overall'], f'U20 rating no longer below senior {cc}; review calibration'
+              assert sum(units) == 6 * overall and all(10 <= n <= 200 for n in units)
+              logo = s['logo']
+              assert logo.startswith(ROOT), f'Unexpected logo URL: {logo}'
+              assert Path(logo[len(ROOT):]).is_file(), f'Missing existing logo: {logo}'
+              base_name = 'Canada II' if tc == 'CAN2' else s['name']
+              name = base_name + ' U20'
+              tid = f'{LEAGUE}_{tc}'
+              key = f'{tid}_{SEASON}'
+              code = tc + 'U20'
+              aliases = [name, code, tid, key, f'{name} {SEASON}', 'Team ' + name,
+                         base_name + ' U-20', base_name + ' U 20',
+                         base_name + ' Under 20', base_name + ' Under-20',
+                         f'{tc} U20', f'{LEAGUE} {base_name}']
+              if tc == 'CAN2':
+                  aliases += ['Canada 2 U20', 'Canada B U20', 'CANIIU20']
+              if tc == 'USA':
+                  aliases += ['USA U20', 'US U20']
+              if tc == 'DEU':
+                  aliases += ['GERU20', 'GER U20']
+              total_games = wins + losses + ties
+              national_games = 0 if tc == 'DEU' else total_games
+              team = {
+                  'id': tid, 'code': code, 'name': name, 'aliases': aliases,
+                  'league': LEAGUE, 'country': s['country'], 'season': SEASON,
+                  'continent': s['continent'], 'conference': s['conference'],
+                  'division': 'Under 20', 'team_type': 'national', 'age_group': 'U20',
+                  'flag': s['flag'], 'emoji_name': s.get('emoji_name'),
+                  'emoji_id': s.get('emoji_id'), 'playable': True,
+                  'status': 'provisional', 'activity_status': 'qualified_withdrew' if tc == 'SWE' else 'historical_results',
+                  'default_ruleset': RULESET, 'rating_version': 'NATU20_V1',
+                  'rating_status': 'provisional', 'rating_confidence': confidence,
+                  'rating_basis': note + ' Unit splits estimated; calibrated below senior teams.',
+                  'senior_benchmark_overall': benchmark, 'senior_team_id': s['id'],
+                  'rating_source': '2024 IFAF tournament results, reported Mexico-Panama game, user-provided Germany results; Sweden indirect evidence',
+                  'overall': overall, 'stats': dict(zip(STATS, units)),
+                  'record_scope': 'Documented samples only; not complete career record',
+                  'source_record': {'wins': wins, 'losses': losses, 'ties': ties,
+                                    'points_for': pf, 'points_against': pa,
+                                    'national_games': national_games,
+                                    'exhibition_games': total_games - national_games,
+                                    'total_games': total_games},
+                  'last_documented_scored_game_year': year,
+                  'logo': logo, 'logo_source': 'Existing senior GitHub logo',
+                  'international_rank': rank,
+              }
+              register(catalog['teams'], team)
+              position = next(i for i, t in enumerate(catalog['teams']) if t['id'] == tid)
+              entry = {'id': tid, 'name': name, 'code': code, 'league': LEAGUE,
+                       'season': SEASON, 'logo': logo, 'file': FILE, 'position': position}
+              insert(index['teams'], key, entry)
+              for alias in sorted(set().union(*(forms(a) for a in aliases))):
+                  current = index['lookup'].get(alias)
+                  if current:
+                      assert set(current.get('keys', []) + current.get('all_keys', [])) == {key}, f'Search alias collision: {alias}'
+                  else:
+                      index['lookup'][alias] = {'count': 1, 'keys': [key],
+                          'choices': f'{name} ({LEAGUE}, {SEASON}) — `!stats {key}`'}
+              added.append((key, team))
+              # Register country for !teams without touching existing memberships.
+              found = [c for c in countries['countries'] if c['id'] == cc]
+              assert len(found) <= 1, f'Duplicate country: {cc}'
+              if found:
+                  assert found[0]['name'].lower() == s['country'].lower()
+                  if LEAGUE not in found[0]['leagues']:
+                      found[0]['leagues'].append(LEAGUE)
+              else:
+                  countries['countries'].append({
+                      'id': cc, 'name': s['country'], 'aliases': [],
+                      'continent': s['continent'], 'emoji': s['flag'],
+                      'leagues': ['INT', LEAGUE],
+                  })
+
+          register(leagues['leagues'], {
+              'id': LEAGUE, 'name': 'National U20 Teams',
+              'aliases': ['U20', 'National U20', 'Under 20 National Teams', 'International U20'],
+              'category': 'international', 'gender': 'men', 'type': 'outdoor', 'file': FILE,
+          })
+          insert(rules['league_defaults'], LEAGUE, RULESET)
+          assert [t['overall'] for _, t in added] == [100, 94, 91, 89, 86, 82, 79, 74, 65, 59, 40]
+          assert all(index['teams'][k] == v for k,v in old_teams.items())
+          assert all(index['lookup'][k] == v for k,v in old_lookup.items())
+
+          lines = [f'{t["flag"]} `{t["code"]}` — {t["name"]} ({t["overall"]} OVR)'
+                   for t in sorted(catalog['teams'], key=lambda t: (-t['overall'], t['name']))]
+          page = {'title': '🌐 National U20 Teams',
+                  'body': '2026 historical rating snapshot • provisional\n\n' + '\n'.join(lines)}
+          insert(browse['pages'], LEAGUE, page)
+          insert(browse['pages'], f'{LEAGUE}_{SEASON}', page)
+          for alias in ('NATU20', 'U20', 'National U20', 'National U20 Teams',
+                        'Under 20 National Teams', 'International U20'):
+              for form in forms(alias):
+                  insert(browse['aliases'], form, LEAGUE)
+          for alias in (f'{LEAGUE} {SEASON}', f'U20 {SEASON}'):
+              for form in forms(alias):
+                  insert(browse['aliases'], form, f'{LEAGUE}_{SEASON}')
+
+          def append_line(page_id, line):
+              p = browse['pages'][page_id]
+              if line not in p['body'].splitlines():
+                  p['body'] = ('' if p['body'] == 'No countries registered yet.' else p['body'] + '\n') + line
+
+          for page_id in ('ALL', 'INT'):
+              append_line(page_id, '🌐 `!leagues NATU20` — National U20 Teams')
+          for _, t in added:
+              append_line(t['continent'], f'{t["flag"]} {t["country"]} — `!teams {t["country"]}`')
+
+          for path, data in ((FILE, catalog), ('catalogs/team_index.json', index),
+                             ('catalogs/leagues.json', leagues), ('catalogs/countries.json', countries),
+                             ('catalogs/rulesets.json', rules), ('catalogs/browse.json', browse)):
+              write(path, data)
+          print('Installed eleven U20 entries; existing index entries and aliases preserved.')
+          PY
+
+      - name: Regenerate Smart Search using existing scripts
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/normalize_team_search.py
+          python3 scripts/build_team_search_shards.py
+
+      - name: Validate catalog, search, logos and preservation
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import subprocess
+          from pathlib import Path
+
+          def read(p):
+              return json.loads(Path(p).read_text(encoding='utf-8'))
+
+          def before(p):
+              return json.loads(subprocess.check_output(['git', 'show', f'HEAD:{p}']))
+
+          file = 'teams/international/natu20.json'
+          index_path = 'catalogs/team_index.json'
+          index = read(index_path)
+          previous = before(index_path)
+          catalog = read(file)
+          senior = read('teams/international/int.json')
+          assert senior == before('teams/international/int.json')
+          assert all(index['teams'][k] == v for k,v in previous['teams'].items())
+          # Preserve every old alias's candidate pool, even when normalized choices differ.
+          for a, v in previous['lookup'].items():
+              assert a in index['lookup'], a
+              old = set(v.get('keys', []) + v.get('all_keys', []))
+              new = index['lookup'][a]
+              assert old <= set(new.get('keys', []) + new.get('all_keys', [])), a
+          teams = {t['id']: t for t in catalog['teams']}
+          manifest = read('catalogs/team_search_v1/manifest.json')
+          assert manifest['team_count'] == len(index['teams'])
+          assert manifest['alias_count'] == len(index['lookup'])
+          assert manifest['source_sha256'] == hashlib.sha256(Path(index_path).read_bytes()).hexdigest()
+          def shard(alias):
+              prefix = alias[:2].lower()
+              bucket = prefix if len(prefix) == 2 and prefix.isascii() and prefix.isalnum() else 'other'
+              return read(f'catalogs/team_search_v1/{bucket}.json')
+          for tc, cc, rating in [('CAN', 'CAN', 100), ('JPN', 'JPN', 94), ('AUT', 'AUT', 91), ('USA', 'USA', 89), ('DEU', 'DEU', 86), ('MEX', 'MEX', 82), ('CAN2', 'CAN', 79), ('SWE', 'SWE', 74), ('AUS', 'AUS', 65), ('PAN', 'PAN', 59), ('BRA', 'BRA', 40)]:
+              t = teams[f'NATU20_{tc}']
+              s = next(s for s in senior['teams'] if s['code'] == cc)
+              key = f'NATU20_{tc}_2026'
+              entry = index['teams'][key]
+              assert t['overall'] == rating < s['overall']
+              assert t['logo'] == s['logo'] == entry['logo']
+              assert t['default_ruleset'] == 'AMERICAN'
+              assert catalog['teams'][entry['position']] == t
+              assert shard(key)['teams'][key] == entry
+              for alias in (t['name'].lower(), t['name'].lower().replace(' ','_'), t['code'].lower(), key.lower()):
+                  assert index['lookup'][alias]['keys'] == [key], alias
+                  assert shard(alias)['lookup'][alias] == index['lookup'][alias]
+                  assert shard(alias)['teams'][key] == entry
+          for path, field in [('catalogs/leagues.json','leagues'), ('catalogs/countries.json','countries')]:
+              new = {r['id']: r for r in read(path)[field]}
+              for old in before(path)[field]:
+                  if field == 'countries':
+                      assert set(old['leagues']) <= set(new[old['id']]['leagues'])
+                      assert {k:v for k,v in old.items() if k != 'leagues'} == {k:v for k,v in new[old['id']].items() if k != 'leagues'}
+                  else:
+                      assert new[old['id']] == old
+          rules = read('catalogs/rulesets.json')
+          oldrules = before('catalogs/rulesets.json')
+          assert rules['league_defaults']['NATU20'] == 'AMERICAN'
+          assert all(rules['league_defaults'][k] == v for k,v in oldrules['league_defaults'].items())
+          assert rules['rulesets'] == oldrules['rulesets']
+          assert rules['league_season_defaults'] == oldrules['league_season_defaults']
+          assert 'NATU20' in read('catalogs/browse.json')['pages']
+          print('PASS: U20 ranks, senior calibration, logos, direct lookup, aliases, shards, existing teams, and catalog registration.')
+          PY
+
+      - name: Commit validated catalog changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- teams/international/natu20.json catalogs/leagues.json catalogs/countries.json catalogs/rulesets.json catalogs/browse.json catalogs/team_index.json catalogs/team_search_v1
+          if git diff --cached --quiet; then
+            echo "No changes; NATU20 is already installed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add eleven national U20 teams and regenerate Smart Search"
+          git push origin HEAD:main
