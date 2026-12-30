@@ -1,0 +1,63 @@
+name: CAMP1891 - Walter Camp 1891 ruleset
+'on':
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridironnexus-catalog-update
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Add and validate CAMP1891
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import copy, json
+          from pathlib import Path
+          p = Path("catalogs/rulesets.json")
+          data = json.loads(p.read_text(encoding="utf-8"))
+          assert data["schema"] == 1
+          before = copy.deepcopy(data)
+          existing_ids = ['AMERICAN', 'NCAA', 'CANADIAN', 'SPRING', 'ARENA', 'INDOOR', 'HYBRID', 'CLASSIC', 'CONTINENTAL', 'LONDON1863', 'SIXMAN', 'EIGHTMAN', 'NINEMAN', 'ARENA6', 'ARENA7']
+          assert [r["id"] for r in data["rulesets"][:15]] == existing_ids, "Existing ruleset order changed; review BDFD indices before installing"
+          camp = json.loads('{"id": "CAMP1891", "name": "Walter Camp\'s 1891 Football", "emoji": "🕰️", "quarters": 2, "quarter_minutes": 45, "periods": 2, "period_minutes": 45, "period_label": "half", "players_per_side": 11, "field_yards": 110, "field_width_feet": 160, "downs": 3, "yards_to_first_down": 5, "retreat_yards_to_retain_possession": 20, "halftime_minutes": 10, "forward_pass_allowed": false, "drives_min": 12, "drives_max": 16, "td_chance": 1300, "fg_chance": 1700, "fg_accuracy": 4500, "turnover_chance": 1800, "safety_chance": 100, "rouge_chance": 0, "pat_accuracy": 7500, "two_point_accuracy": 0, "three_point_accuracy": 0, "passing_weight": 0, "rushing_weight": 24, "two_attempt_pct": 0, "touchdown_points": 4, "field_goal_points": 5, "kick_pat_points": 2, "play_pat_points": 0, "play_two_points": 0, "safety_points": 2, "kicking_allowed": true, "conversion_mode": "kick_only", "overtime": "none", "historical_year": 1891, "simulation_notes": "Historical scoring, timing, team size, forward-pass restriction and downs from 1891 guide. Drive counts, scoring chances and weights are modeled estimates. The engine uses four internal drive buckets combined into two displayed halves; no individual downs, yards, punt-outs or time clock are simulated. AFU explicitly adopted intercollegiate rules in 1889; earlier AFU seasons use this as a historical approximation.", "sources": ["https://library.sfo2.cdn.digitaloceanspaces.com/publications/football/guides/SPOFG-1891-Spaldings-Official-Football-Guide-YJHJ4.pdf", "https://www.gutenberg.org/files/39743/39743-h/39743-h.htm", "https://en.wikipedia.org/wiki/American_Football_Union"]}')
+          matches = [i for i,r in enumerate(data["rulesets"]) if r["id"] == "CAMP1891"]
+          if matches:
+              assert matches == [15], "CAMP1891 must be at index 15"
+              assert data["rulesets"][15] == camp, "Existing CAMP1891 differs; review before replacing"
+          else:
+              assert len(data["rulesets"]) == 15, "Index 15 occupied; review BDFD mapping"
+              data["rulesets"].append(camp)
+          assert data["rulesets"][15]["id"] == "CAMP1891"
+          assert data["rulesets"][:15] == before["rulesets"][:15]
+          assert data["league_defaults"].get("AFU", "CAMP1891") == "CAMP1891", "Conflicting AFU default"
+          data["league_defaults"]["AFU"] = "CAMP1891"
+          assert all(data["league_defaults"][k] == v for k,v in before["league_defaults"].items())
+          assert all(data[k] == v for k,v in before.items() if k not in ("rulesets", "league_defaults"))
+          assert camp["touchdown_points"] == 4 and camp["kick_pat_points"] == 2 and camp["field_goal_points"] == 5 and camp["safety_points"] == 2
+          assert camp["periods"] == 2 and camp["period_minutes"] == 45
+          assert camp["passing_weight"] == 0 and not camp["forward_pass_allowed"] and camp["overtime"] == "none"
+          assert camp["drives_min"] <= camp["drives_max"] <= 16
+          if data != before:
+              p.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print("CAMP1891 verified at index 15; existing rulesets and league defaults preserved.")
+          PY
+      - name: Commit only the validated ruleset catalog
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- catalogs/rulesets.json
+          if git diff --cached --quiet; then
+            echo 'CAMP1891 already installed.'
+          else
+            git commit -m 'Add Walter Camp 1891 historical football ruleset'
+            git push origin HEAD:main
+          fi
