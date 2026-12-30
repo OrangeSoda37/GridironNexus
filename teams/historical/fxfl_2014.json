@@ -1,0 +1,380 @@
+{
+  "schema": 1,
+  "league": "FXFL",
+  "name": "Fall Experimental Football League",
+  "country": "USA",
+  "continent": "NA",
+  "season": 2014,
+  "default_ruleset": "AMERICAN",
+  "rating_version": "FXFL_HIST_V1",
+  "rating_status": "estimated",
+  "champion": "FXFL_BKB",
+  "first_place": "FXFL_BKB",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2014_FXFL_season",
+    "https://en.wikipedia.org/wiki/Fall_Experimental_Football_League",
+    "https://en.wikipedia.org/wiki/Texas_Outlaws_(football)"
+  ],
+  "regular_season_games": [
+    {
+      "date": "2014-10-08",
+      "away_team": "FXFL_BOS",
+      "home_team": "FXFL_OMA",
+      "away_score": 18,
+      "home_score": 41
+    },
+    {
+      "date": "2014-10-15",
+      "away_team": "FXFL_BLK",
+      "home_team": "FXFL_OMA",
+      "away_score": 19,
+      "home_score": 20
+    },
+    {
+      "date": "2014-10-15",
+      "away_team": "FXFL_BOS",
+      "home_team": "FXFL_BKB",
+      "away_score": 20,
+      "home_score": 27
+    },
+    {
+      "date": "2014-10-24",
+      "away_team": "FXFL_BLK",
+      "home_team": "FXFL_BOS",
+      "away_score": 10,
+      "home_score": 28
+    },
+    {
+      "date": "2014-10-24",
+      "away_team": "FXFL_OMA",
+      "home_team": "FXFL_BKB",
+      "away_score": 13,
+      "home_score": 15
+    },
+    {
+      "date": "2014-10-31",
+      "away_team": "FXFL_BKB",
+      "home_team": "FXFL_BOS",
+      "away_score": 23,
+      "home_score": 16
+    },
+    {
+      "date": "2014-11-05",
+      "away_team": "FXFL_BOS",
+      "home_team": "FXFL_OMA",
+      "away_score": 8,
+      "home_score": 10
+    },
+    {
+      "date": "2014-11-07",
+      "away_team": "FXFL_BLK",
+      "home_team": "FXFL_BKB",
+      "away_score": 13,
+      "home_score": 26
+    }
+  ],
+  "cancelled_games": [
+    {
+      "date": "2014-11-12",
+      "away_team": "FXFL_BKB",
+      "home_team": "FXFL_OMA",
+      "stage": "regular season",
+      "status": "cancelled"
+    },
+    {
+      "date": "2014-11-26",
+      "away_team": "FXFL_OMA",
+      "home_team": "FXFL_BKB",
+      "stage": "championship",
+      "status": "cancelled"
+    }
+  ],
+  "teams": [
+    {
+      "id": "FXFL_BKB",
+      "code": "BKB",
+      "name": "Brooklyn Bolts",
+      "league": "FXFL",
+      "country": "USA",
+      "continent": "NA",
+      "city": "Brooklyn, New York",
+      "season": 2014,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fxfl/bkb.png",
+      "logo_source": "User-supplied logo",
+      "aliases": [
+        "FXFL_BKB",
+        "FXFL_BKB_2014",
+        "FXFL BKB",
+        "FXFL BKB 2014",
+        "Brooklyn Bolts",
+        "Brooklyn Bolts 2014",
+        "FXFL Brooklyn Bolts",
+        "FXFL Brooklyn Bolts 2014",
+        "Brooklyn",
+        "Brooklyn 2014",
+        "FXFL Brooklyn",
+        "FXFL Brooklyn 2014"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "FXFL_HIST_V1",
+      "rating_basis": "Estimated developmental professional ratings calibrated below existing XFL/AAF catalog averages; standings and game scoring inform relative offense/defense, without measured pass/run splits.",
+      "record": {
+        "wins": 4,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 91,
+        "points_against": 62
+      },
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 91,
+        "points_against": 62
+      },
+      "champion": true,
+      "standings_rank": 1,
+      "stats": {
+        "passing_offense": 117,
+        "rushing_offense": 114,
+        "passing_defense": 114,
+        "rushing_defense": 113,
+        "special_teams": 110,
+        "discipline": 110
+      },
+      "overall": 113
+    },
+    {
+      "id": "FXFL_OMA",
+      "code": "OMA",
+      "name": "Omaha Mammoths",
+      "league": "FXFL",
+      "country": "USA",
+      "continent": "NA",
+      "city": "Omaha, Nebraska",
+      "season": 2014,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fxfl/oma.png",
+      "logo_source": "User-supplied logo",
+      "aliases": [
+        "FXFL_OMA",
+        "FXFL_OMA_2014",
+        "FXFL OMA",
+        "FXFL OMA 2014",
+        "Omaha Mammoths",
+        "Omaha Mammoths 2014",
+        "FXFL Omaha Mammoths",
+        "FXFL Omaha Mammoths 2014",
+        "Omaha",
+        "Omaha 2014",
+        "FXFL Omaha",
+        "FXFL Omaha 2014"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "FXFL_HIST_V1",
+      "rating_basis": "Estimated developmental professional ratings calibrated below existing XFL/AAF catalog averages; standings and game scoring inform relative offense/defense, without measured pass/run splits.",
+      "record": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 84,
+        "points_against": 60
+      },
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 84,
+        "points_against": 60
+      },
+      "champion": false,
+      "standings_rank": 2,
+      "stats": {
+        "passing_offense": 110,
+        "rushing_offense": 110,
+        "passing_defense": 110,
+        "rushing_defense": 109,
+        "special_teams": 104,
+        "discipline": 105
+      },
+      "overall": 108
+    },
+    {
+      "id": "FXFL_BOS",
+      "code": "BOS",
+      "name": "Boston Brawlers",
+      "league": "FXFL",
+      "country": "USA",
+      "continent": "NA",
+      "city": "Boston, Massachusetts",
+      "season": 2014,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fxfl/bos.png",
+      "logo_source": "User-supplied logo",
+      "aliases": [
+        "FXFL_BOS",
+        "FXFL_BOS_2014",
+        "FXFL BOS",
+        "FXFL BOS 2014",
+        "Boston Brawlers",
+        "Boston Brawlers 2014",
+        "FXFL Boston Brawlers",
+        "FXFL Boston Brawlers 2014",
+        "Boston",
+        "Boston 2014",
+        "FXFL Boston",
+        "FXFL Boston 2014"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "FXFL_HIST_V1",
+      "rating_basis": "Estimated developmental professional ratings calibrated below existing XFL/AAF catalog averages; standings and game scoring inform relative offense/defense, without measured pass/run splits.",
+      "record": {
+        "wins": 1,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 90,
+        "points_against": 111
+      },
+      "regular_season_record": {
+        "wins": 1,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 90,
+        "points_against": 111
+      },
+      "champion": false,
+      "standings_rank": 3,
+      "stats": {
+        "passing_offense": 102,
+        "rushing_offense": 100,
+        "passing_defense": 93,
+        "rushing_defense": 95,
+        "special_teams": 99,
+        "discipline": 99
+      },
+      "overall": 98
+    },
+    {
+      "id": "FXFL_BLK",
+      "code": "BLK",
+      "name": "Florida Blacktips",
+      "league": "FXFL",
+      "country": "USA",
+      "continent": "NA",
+      "city": "Traveling team",
+      "season": 2014,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fxfl/blk.png",
+      "logo_source": "User-supplied logo",
+      "aliases": [
+        "FXFL_BLK",
+        "FXFL_BLK_2014",
+        "FXFL BLK",
+        "FXFL BLK 2014",
+        "Florida Blacktips",
+        "Florida Blacktips 2014",
+        "FXFL Florida Blacktips",
+        "FXFL Florida Blacktips 2014",
+        "Blacktips",
+        "Blacktips 2014",
+        "FXFL Blacktips",
+        "FXFL Blacktips 2014",
+        "FXFL FXFL Blacktips",
+        "FXFL FXFL Blacktips 2014",
+        "Miami Blacktips",
+        "Miami Blacktips 2014",
+        "FXFL Miami Blacktips",
+        "FXFL Miami Blacktips 2014"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "FXFL_HIST_V1",
+      "rating_basis": "Estimated developmental professional ratings calibrated below existing XFL/AAF catalog averages; standings and game scoring inform relative offense/defense, without measured pass/run splits.",
+      "record": {
+        "wins": 0,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 42,
+        "points_against": 74
+      },
+      "regular_season_record": {
+        "wins": 0,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 42,
+        "points_against": 74
+      },
+      "champion": false,
+      "standings_rank": 4,
+      "stats": {
+        "passing_offense": 91,
+        "rushing_offense": 92,
+        "passing_defense": 91,
+        "rushing_defense": 93,
+        "special_teams": 96,
+        "discipline": 95
+      },
+      "overall": 93
+    },
+    {
+      "id": "FXFL_TEX",
+      "code": "TEX",
+      "name": "Texas Outlaws",
+      "league": "FXFL",
+      "country": "USA",
+      "continent": "NA",
+      "city": "Austin, Texas",
+      "season": 2014,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fxfl/tex.png",
+      "logo_source": "User-supplied logo",
+      "aliases": [
+        "FXFL_TEX",
+        "FXFL_TEX_2014",
+        "FXFL TEX",
+        "FXFL TEX 2014",
+        "Texas Outlaws",
+        "Texas Outlaws 2014",
+        "FXFL Texas Outlaws",
+        "FXFL Texas Outlaws 2014",
+        "Austin Outlaws",
+        "Austin Outlaws 2014",
+        "FXFL Austin Outlaws",
+        "FXFL Austin Outlaws 2014"
+      ],
+      "playable": true,
+      "status": "hypothetical",
+      "historical_participation": "announced_never_played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "hypothetical",
+      "rating_version": "FXFL_HIST_V1",
+      "rating_basis": "Conservative hypothetical simulation estimate; no games or measured performance.",
+      "record": null,
+      "regular_season_record": null,
+      "champion": false,
+      "standings_rank": null,
+      "stats": {
+        "passing_offense": 79,
+        "rushing_offense": 80,
+        "passing_defense": 78,
+        "rushing_defense": 79,
+        "special_teams": 78,
+        "discipline": 80
+      },
+      "overall": 79,
+      "historical_note": "Announced Austin franchise suspended before 2014 kickoff; never played."
+    }
+  ],
+  "historical_note": "Brooklyn awarded title by regular-season record; scheduled championship canceled."
+}

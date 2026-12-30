@@ -2849,7 +2849,30 @@
     "caafl all": "CAAFL_ALL",
     "caafl_all": "CAAFL_ALL",
     "central asian american football league all": "CAAFL_ALL",
-    "central_asian_american_football_league_all": "CAAFL_ALL"
+    "central_asian_american_football_league_all": "CAAFL_ALL",
+    "fxfl 2014": "FXFL_2014",
+    "fxfl_2014": "FXFL_2014",
+    "fxfl2014": "FXFL_2014",
+    "fall experimental football league 2014": "FXFL_2014",
+    "fall_experimental_football_league_2014": "FXFL_2014",
+    "fxfl 2015": "FXFL_2015",
+    "fxfl_2015": "FXFL_2015",
+    "fxfl2015": "FXFL_2015",
+    "fall experimental football league 2015": "FXFL_2015",
+    "fall_experimental_football_league_2015": "FXFL_2015",
+    "fxfl": "FXFL",
+    "fall experimental football league": "FXFL",
+    "fall_experimental_football_league": "FXFL",
+    "fall experimental league": "FXFL",
+    "fall_experimental_league": "FXFL",
+    "fxfl all": "FXFL_ALL",
+    "fxfl_all": "FXFL_ALL",
+    "fall experimental football league all": "FXFL_ALL",
+    "fall_experimental_football_league_all": "FXFL_ALL",
+    "fxfl never played": "FXFL_NEVER_PLAYED",
+    "fxfl_never_played": "FXFL_NEVER_PLAYED",
+    "fall experimental football league never played": "FXFL_NEVER_PLAYED",
+    "fall_experimental_football_league_never_played": "FXFL_NEVER_PLAYED"
   },
   "pages": {
     "ALL": {
@@ -5887,6 +5910,26 @@
     "CAAFL_ALL": {
       "title": "Central Asian American Football League — all clubs",
       "body": "`CAAFL_TIT_2016` — Almaty Titans • 57 OVR\n`CAAFL_WOL_2016` — Astana Wolves • 46 OVR\n`CAAFL_BAR_2016` — Bishkek Snow Leopards • 32 OVR\n`CAAFL_EAG_2015` — Almaty ITU Eagles • 28 OVR"
+    },
+    "FXFL_2014": {
+      "title": "Fall Experimental Football League — 2014",
+      "body": "`FXFL_BKB_2014` — Brooklyn Bolts • 113 OVR • 4-0 🏆\n`FXFL_OMA_2014` — Omaha Mammoths • 108 OVR • 3-1\n`FXFL_BOS_2014` — Boston Brawlers • 98 OVR • 1-4\n`FXFL_BLK_2014` — Florida Blacktips • 93 OVR • 0-3\n`FXFL_TEX_2014` — Texas Outlaws • 79 OVR • never played • hypothetical"
+    },
+    "FXFL_2015": {
+      "title": "Fall Experimental Football League — 2015",
+      "body": "`FXFL_BKB_2015` — Brooklyn Bolts • 111 OVR • 4-1\n`FXFL_BLK_2015` — Florida Blacktips • 104 OVR • 1-1\n`FXFL_HVF_2015` — Hudson Valley Fort • 91 OVR • 0-3\n`FXFL_MVB_2015` — Mahoning Valley Brawlers • 80 OVR • never played • hypothetical"
+    },
+    "FXFL": {
+      "title": "Fall Experimental Football League",
+      "body": "🇺🇸 United States • Outdoor developmental football\n\n`!leagues FXFL 2015` — 3 played, 1 hypothetical\n`!leagues FXFL 2014` — 4 played, 1 hypothetical\n`!leagues FXFL all` — All seven identities\n`!leagues FXFL never played` — Two hypothetical teams\n\nAMERICAN ruleset."
+    },
+    "FXFL_ALL": {
+      "title": "Fall Experimental Football League — all teams",
+      "body": "`FXFL_BKB_2015` — Brooklyn Bolts • 111 OVR\n`FXFL_OMA_2014` — Omaha Mammoths • 108 OVR\n`FXFL_BLK_2015` — Florida Blacktips • 104 OVR\n`FXFL_BOS_2014` — Boston Brawlers • 98 OVR\n`FXFL_HVF_2015` — Hudson Valley Fort • 91 OVR\n`FXFL_MVB_2015` — Mahoning Valley Brawlers • 80 OVR • hypothetical\n`FXFL_TEX_2014` — Texas Outlaws • 79 OVR • hypothetical"
+    },
+    "FXFL_NEVER_PLAYED": {
+      "title": "Fall Experimental Football League — never played",
+      "body": "`FXFL_TEX_2014` — Texas Outlaws • 79 OVR • hypothetical\n`FXFL_MVB_2015` — Mahoning Valley Brawlers • 80 OVR • hypothetical"
     }
   }
 }

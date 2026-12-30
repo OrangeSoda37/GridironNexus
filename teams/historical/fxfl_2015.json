@@ -1,0 +1,316 @@
+{
+  "schema": 1,
+  "league": "FXFL",
+  "name": "Fall Experimental Football League",
+  "country": "USA",
+  "continent": "NA",
+  "season": 2015,
+  "default_ruleset": "AMERICAN",
+  "rating_version": "FXFL_HIST_V1",
+  "rating_status": "estimated",
+  "champion": null,
+  "first_place": "FXFL_BKB",
+  "sources": [
+    "https://www.oursportscentral.com/services/schedule/fall-experimental-football-league/l-229",
+    "https://en.wikipedia.org/wiki/2015_FXFL_season",
+    "https://metromonthly.wordpress.com/2015/09/28/fall-experimental-football-league-folds-brawlers-franchise-at-eastwood-field/",
+    "https://www.milb.com/news/gcs-136684184"
+  ],
+  "regular_season_games": [
+    {
+      "date": "2015-10-02",
+      "away_team": "FXFL_BLK",
+      "home_team": "FXFL_BKB",
+      "away_score": 29,
+      "home_score": 6
+    },
+    {
+      "date": "2015-10-10",
+      "away_team": "FXFL_BKB",
+      "home_team": "FXFL_HVF",
+      "away_score": 45,
+      "home_score": 23
+    },
+    {
+      "date": "2015-10-17",
+      "away_team": "FXFL_HVF",
+      "home_team": "FXFL_BKB",
+      "away_score": 9,
+      "home_score": 34
+    },
+    {
+      "date": "2015-10-23",
+      "away_team": "FXFL_BKB",
+      "home_team": "FXFL_HVF",
+      "away_score": 30,
+      "home_score": 6
+    },
+    {
+      "date": "2015-10-29",
+      "away_team": "FXFL_BLK",
+      "home_team": "FXFL_BKB",
+      "away_score": 24,
+      "home_score": 31
+    }
+  ],
+  "cancelled_games": [
+    {
+      "date": "2015-10-03",
+      "away_team": "FXFL_HVF",
+      "home_team": "FXFL_MVB",
+      "stage": "regular season",
+      "status": "cancelled"
+    },
+    {
+      "date": "2015-10-15",
+      "away_team": "FXFL_BLK",
+      "home_team": "FXFL_MVB",
+      "stage": "regular season",
+      "status": "cancelled"
+    },
+    {
+      "date": "2015-11-04",
+      "away_team": "FXFL_BKB",
+      "home_team": "FXFL_MVB",
+      "stage": "regular season",
+      "status": "cancelled"
+    },
+    {
+      "date": "2015-11-06",
+      "away_team": "FXFL_BLK",
+      "home_team": "FXFL_HVF",
+      "stage": "regular season",
+      "status": "cancelled"
+    }
+  ],
+  "teams": [
+    {
+      "id": "FXFL_BKB",
+      "code": "BKB",
+      "name": "Brooklyn Bolts",
+      "league": "FXFL",
+      "country": "USA",
+      "continent": "NA",
+      "city": "Brooklyn, New York",
+      "season": 2015,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fxfl/bkb.png",
+      "logo_source": "User-supplied logo",
+      "aliases": [
+        "FXFL_BKB",
+        "FXFL_BKB_2015",
+        "FXFL BKB",
+        "FXFL BKB 2015",
+        "Brooklyn Bolts",
+        "Brooklyn Bolts 2015",
+        "FXFL Brooklyn Bolts",
+        "FXFL Brooklyn Bolts 2015",
+        "Brooklyn",
+        "Brooklyn 2015",
+        "FXFL Brooklyn",
+        "FXFL Brooklyn 2015"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "FXFL_HIST_V1",
+      "rating_basis": "Estimated developmental professional ratings calibrated below existing XFL/AAF catalog averages; standings and game scoring inform relative offense/defense, without measured pass/run splits.",
+      "record": {
+        "wins": 4,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 146,
+        "points_against": 91
+      },
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 146,
+        "points_against": 91
+      },
+      "champion": false,
+      "standings_rank": 1,
+      "stats": {
+        "passing_offense": 116,
+        "rushing_offense": 115,
+        "passing_defense": 109,
+        "rushing_defense": 110,
+        "special_teams": 108,
+        "discipline": 108
+      },
+      "overall": 111
+    },
+    {
+      "id": "FXFL_BLK",
+      "code": "BLK",
+      "name": "Florida Blacktips",
+      "league": "FXFL",
+      "country": "USA",
+      "continent": "NA",
+      "city": "Traveling team",
+      "season": 2015,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fxfl/blk.png",
+      "logo_source": "User-supplied logo",
+      "aliases": [
+        "FXFL_BLK",
+        "FXFL_BLK_2015",
+        "FXFL BLK",
+        "FXFL BLK 2015",
+        "Florida Blacktips",
+        "Florida Blacktips 2015",
+        "FXFL Florida Blacktips",
+        "FXFL Florida Blacktips 2015",
+        "Blacktips",
+        "Blacktips 2015",
+        "FXFL Blacktips",
+        "FXFL Blacktips 2015",
+        "FXFL FXFL Blacktips",
+        "FXFL FXFL Blacktips 2015",
+        "Miami Blacktips",
+        "Miami Blacktips 2015",
+        "FXFL Miami Blacktips",
+        "FXFL Miami Blacktips 2015"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "FXFL_HIST_V1",
+      "rating_basis": "Estimated developmental professional ratings calibrated below existing XFL/AAF catalog averages; standings and game scoring inform relative offense/defense, without measured pass/run splits.",
+      "record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 53,
+        "points_against": 37
+      },
+      "regular_season_record": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 53,
+        "points_against": 37
+      },
+      "champion": false,
+      "standings_rank": 2,
+      "stats": {
+        "passing_offense": 107,
+        "rushing_offense": 104,
+        "passing_defense": 105,
+        "rushing_defense": 106,
+        "special_teams": 100,
+        "discipline": 102
+      },
+      "overall": 104
+    },
+    {
+      "id": "FXFL_HVF",
+      "code": "HVF",
+      "name": "Hudson Valley Fort",
+      "league": "FXFL",
+      "country": "USA",
+      "continent": "NA",
+      "city": "Fishkill, New York",
+      "season": 2015,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fxfl/hvf.png",
+      "logo_source": "User-supplied logo",
+      "aliases": [
+        "FXFL_HVF",
+        "FXFL_HVF_2015",
+        "FXFL HVF",
+        "FXFL HVF 2015",
+        "Hudson Valley Fort",
+        "Hudson Valley Fort 2015",
+        "FXFL Hudson Valley Fort",
+        "FXFL Hudson Valley Fort 2015",
+        "Hudson Valley",
+        "Hudson Valley 2015",
+        "FXFL Hudson Valley",
+        "FXFL Hudson Valley 2015"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "FXFL_HIST_V1",
+      "rating_basis": "Estimated developmental professional ratings calibrated below existing XFL/AAF catalog averages; standings and game scoring inform relative offense/defense, without measured pass/run splits.",
+      "record": {
+        "wins": 0,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 38,
+        "points_against": 109
+      },
+      "regular_season_record": {
+        "wins": 0,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 38,
+        "points_against": 109
+      },
+      "champion": false,
+      "standings_rank": 3,
+      "stats": {
+        "passing_offense": 92,
+        "rushing_offense": 94,
+        "passing_defense": 87,
+        "rushing_defense": 85,
+        "special_teams": 94,
+        "discipline": 94
+      },
+      "overall": 91
+    },
+    {
+      "id": "FXFL_MVB",
+      "code": "MVB",
+      "name": "Mahoning Valley Brawlers",
+      "league": "FXFL",
+      "country": "USA",
+      "continent": "NA",
+      "city": "Niles, Ohio",
+      "season": 2015,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fxfl/mvb.png",
+      "logo_source": "User-supplied logo",
+      "aliases": [
+        "FXFL_MVB",
+        "FXFL_MVB_2015",
+        "FXFL MVB",
+        "FXFL MVB 2015",
+        "Mahoning Valley Brawlers",
+        "Mahoning Valley Brawlers 2015",
+        "FXFL Mahoning Valley Brawlers",
+        "FXFL Mahoning Valley Brawlers 2015",
+        "Mahoning Valley",
+        "Mahoning Valley 2015",
+        "FXFL Mahoning Valley",
+        "FXFL Mahoning Valley 2015"
+      ],
+      "playable": true,
+      "status": "hypothetical",
+      "historical_participation": "announced_never_played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "hypothetical",
+      "rating_version": "FXFL_HIST_V1",
+      "rating_basis": "Conservative hypothetical simulation estimate; no games or measured performance.",
+      "record": null,
+      "regular_season_record": null,
+      "champion": false,
+      "standings_rank": null,
+      "stats": {
+        "passing_offense": 81,
+        "rushing_offense": 80,
+        "passing_defense": 80,
+        "rushing_defense": 79,
+        "special_teams": 79,
+        "discipline": 81
+      },
+      "overall": 80,
+      "historical_note": "Announced relocation of Boston Brawlers; franchise revoked before 2015 kickoff. Separate named identity for simulation."
+    }
+  ],
+  "historical_note": "Brooklyn finished first on win percentage; no title awarded. Blacktips split series with Brooklyn and never faced Hudson Valley."
+}
