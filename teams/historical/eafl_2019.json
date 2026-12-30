@@ -1,0 +1,415 @@
+{
+  "schema": 1,
+  "league": "EAFL",
+  "name": "Emirates American Football League",
+  "country": "United Arab Emirates",
+  "continent": "AS",
+  "season": 2019,
+  "season_label": "2018-19",
+  "default_ruleset": "AMERICAN",
+  "rating_version": "EAFL_HIST_V1",
+  "rating_status": "estimated",
+  "season_status": "completed",
+  "champion": "EAFL_STA",
+  "runner_up": "EAFL_FOX",
+  "sources": [
+    "https://it.wikipedia.org/wiki/Emirates_American_Football_League_2018-2019",
+    "https://it.wikipedia.org/wiki/Campionato_emiratino_di_football_americano"
+  ],
+  "historical_note": "2012-13 Wildcats regular PF 94 reconciled to actual scores, not conflicting club summary 54. 2013-14 Barracudas regular 3-2-1 and 112-97 recovered from season table. Awarded results are retained in standings but excluded from performance ratings.",
+  "regular_season_forfeits": [
+    {
+      "winner": "EAFL_STA",
+      "loser": "EAFL_WIL",
+      "score": "1-0"
+    },
+    {
+      "winner": "EAFL_FOX",
+      "loser": "EAFL_WIL",
+      "score": "1-0"
+    },
+    {
+      "winner": "EAFL_BAR",
+      "loser": "EAFL_WIL",
+      "score": "1-0"
+    },
+    {
+      "winner": "EAFL_FOX",
+      "loser": "EAFL_BAR",
+      "score": "1-0"
+    }
+  ],
+  "postseason_forfeits": [
+    {
+      "winner": "EAFL_FOX",
+      "loser": "EAFL_WIL",
+      "score": "1-0"
+    }
+  ],
+  "teams": [
+    {
+      "id": "EAFL_STA",
+      "code": "STA",
+      "name": "Dubai Stallions",
+      "league": "EAFL",
+      "country": "ARE",
+      "continent": "AS",
+      "city": "Dubai",
+      "franchise_id": "EAFL_STA",
+      "season": 2019,
+      "season_label": "2018-19",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/eafl/sta.png",
+      "logo_source": "User-supplied team logo",
+      "aliases": [
+        "Dubai Stallions",
+        "EAFL_STA",
+        "STA",
+        "EAFL_STA_2019",
+        "EAFL STA",
+        "EAFL STA 2019",
+        "Dubai Stallions 2019",
+        "EAFL Dubai Stallions",
+        "EAFL Dubai Stallions 2019",
+        "EAFL 2019 Dubai Stallions",
+        "Dubai Stallions 2018-19",
+        "Dubai Stallions 2018-2019",
+        "EAFL Dubai Stallions 2018-19",
+        "EAFL Dubai Stallions 2018-2019"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "EAFL_HIST_V1",
+      "rating_basis": "Estimated simulator ratings from documented regular and postseason W-T-L/PF/PA, excluding awarded 1-0 forfeits; 3 neutral prior games, postseason x1.3, championship bonus. Regional amateur scale benchmarked to EFLI, KAFL and CAAFL; passing/rushing splits and special teams/discipline are modeled, not measured.",
+      "rating_confidence": "moderate",
+      "record": {
+        "wins": 7,
+        "ties": 0,
+        "losses": 1,
+        "points_for": 157,
+        "points_against": 92,
+        "games_played": 8
+      },
+      "regular_season_record": {
+        "wins": 7,
+        "ties": 0,
+        "losses": 1,
+        "points_for": 157,
+        "points_against": 92,
+        "games_played": 8
+      },
+      "postseason_record": {
+        "wins": 1,
+        "ties": 0,
+        "losses": 0,
+        "points_for": 12,
+        "points_against": 6,
+        "games_played": 1
+      },
+      "played_regular_season_record": {
+        "wins": 6,
+        "ties": 0,
+        "losses": 1,
+        "points_for": 156,
+        "points_against": 92,
+        "games_played": 7
+      },
+      "played_postseason_record": {
+        "wins": 1,
+        "ties": 0,
+        "losses": 0,
+        "points_for": 12,
+        "points_against": 6,
+        "games_played": 1
+      },
+      "champion": true,
+      "runner_up": false,
+      "postseason_finish": "champion",
+      "overall": 62,
+      "stats": {
+        "passing_offense": 64,
+        "rushing_offense": 64,
+        "passing_defense": 59,
+        "rushing_defense": 59,
+        "special_teams": 62,
+        "discipline": 62
+      },
+      "rating_rank": 1
+    },
+    {
+      "id": "EAFL_FOX",
+      "code": "FOX",
+      "name": "Al Ain Desert Foxes",
+      "league": "EAFL",
+      "country": "ARE",
+      "continent": "AS",
+      "city": "Al Ain",
+      "franchise_id": "EAFL_FOX",
+      "season": 2019,
+      "season_label": "2018-19",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/eafl/fox.png",
+      "logo_source": "User-supplied team logo",
+      "aliases": [
+        "Al Ain Desert Foxes",
+        "EAFL_FOX",
+        "FOX",
+        "EAFL_FOX_2019",
+        "EAFL FOX",
+        "EAFL FOX 2019",
+        "Al Ain Desert Foxes 2019",
+        "EAFL Al Ain Desert Foxes",
+        "EAFL Al Ain Desert Foxes 2019",
+        "EAFL 2019 Al Ain Desert Foxes",
+        "Al Ain Desert Foxes 2018-19",
+        "Al Ain Desert Foxes 2018-2019",
+        "EAFL Al Ain Desert Foxes 2018-19",
+        "EAFL Al Ain Desert Foxes 2018-2019"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "EAFL_HIST_V1",
+      "rating_basis": "Estimated simulator ratings from documented regular and postseason W-T-L/PF/PA, excluding awarded 1-0 forfeits; 3 neutral prior games, postseason x1.3, championship bonus. Regional amateur scale benchmarked to EFLI, KAFL and CAAFL; passing/rushing splits and special teams/discipline are modeled, not measured.",
+      "rating_confidence": "moderate",
+      "record": {
+        "wins": 5,
+        "ties": 0,
+        "losses": 3,
+        "points_for": 118,
+        "points_against": 82,
+        "games_played": 8
+      },
+      "regular_season_record": {
+        "wins": 5,
+        "ties": 0,
+        "losses": 3,
+        "points_for": 118,
+        "points_against": 82,
+        "games_played": 8
+      },
+      "postseason_record": {
+        "wins": 1,
+        "ties": 0,
+        "losses": 1,
+        "points_for": 7,
+        "points_against": 12,
+        "games_played": 2
+      },
+      "played_regular_season_record": {
+        "wins": 3,
+        "ties": 0,
+        "losses": 3,
+        "points_for": 116,
+        "points_against": 82,
+        "games_played": 6
+      },
+      "played_postseason_record": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 1,
+        "points_for": 6,
+        "points_against": 12,
+        "games_played": 1
+      },
+      "champion": false,
+      "runner_up": true,
+      "postseason_finish": "runner_up",
+      "overall": 54,
+      "stats": {
+        "passing_offense": 55,
+        "rushing_offense": 55,
+        "passing_defense": 52,
+        "rushing_defense": 52,
+        "special_teams": 54,
+        "discipline": 54
+      },
+      "rating_rank": 2
+    },
+    {
+      "id": "EAFL_BAR",
+      "code": "BAR",
+      "name": "Dubai Barracudas",
+      "league": "EAFL",
+      "country": "ARE",
+      "continent": "AS",
+      "city": "Dubai",
+      "franchise_id": "EAFL_BAR",
+      "season": 2019,
+      "season_label": "2018-19",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/eafl/bar.png",
+      "logo_source": "User-supplied team logo",
+      "aliases": [
+        "Dubai Barracudas",
+        "EAFL_BAR",
+        "BAR",
+        "EAFL_BAR_2019",
+        "EAFL BAR",
+        "EAFL BAR 2019",
+        "Dubai Barracudas 2019",
+        "EAFL Dubai Barracudas",
+        "EAFL Dubai Barracudas 2019",
+        "EAFL 2019 Dubai Barracudas",
+        "Dubai Barracudas 2018-19",
+        "Dubai Barracudas 2018-2019",
+        "EAFL Dubai Barracudas 2018-19",
+        "EAFL Dubai Barracudas 2018-2019"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "EAFL_HIST_V1",
+      "rating_basis": "Estimated simulator ratings from documented regular and postseason W-T-L/PF/PA, excluding awarded 1-0 forfeits; 3 neutral prior games, postseason x1.3, championship bonus. Regional amateur scale benchmarked to EFLI, KAFL and CAAFL; passing/rushing splits and special teams/discipline are modeled, not measured.",
+      "rating_confidence": "moderate",
+      "record": {
+        "wins": 2,
+        "ties": 0,
+        "losses": 5,
+        "points_for": 65,
+        "points_against": 98,
+        "games_played": 7
+      },
+      "regular_season_record": {
+        "wins": 2,
+        "ties": 0,
+        "losses": 5,
+        "points_for": 65,
+        "points_against": 98,
+        "games_played": 7
+      },
+      "postseason_record": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "points_for": 0,
+        "points_against": 0,
+        "games_played": 0
+      },
+      "played_regular_season_record": {
+        "wins": 1,
+        "ties": 0,
+        "losses": 4,
+        "points_for": 64,
+        "points_against": 97,
+        "games_played": 5
+      },
+      "played_postseason_record": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "points_for": 0,
+        "points_against": 0,
+        "games_played": 0
+      },
+      "champion": false,
+      "runner_up": false,
+      "postseason_finish": "did_not_qualify",
+      "overall": 49,
+      "stats": {
+        "passing_offense": 51,
+        "rushing_offense": 51,
+        "passing_defense": 47,
+        "rushing_defense": 47,
+        "special_teams": 49,
+        "discipline": 49
+      },
+      "rating_rank": 3
+    },
+    {
+      "id": "EAFL_WIL",
+      "code": "WIL",
+      "name": "Abu Dhabi Wildcats",
+      "league": "EAFL",
+      "country": "ARE",
+      "continent": "AS",
+      "city": "Abu Dhabi",
+      "franchise_id": "EAFL_WIL",
+      "season": 2019,
+      "season_label": "2018-19",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/eafl/wil.png",
+      "logo_source": "User-supplied team logo",
+      "aliases": [
+        "Abu Dhabi Wildcats",
+        "EAFL_WIL",
+        "WIL",
+        "EAFL_WIL_2019",
+        "EAFL WIL",
+        "EAFL WIL 2019",
+        "Abu Dhabi Wildcats 2019",
+        "EAFL Abu Dhabi Wildcats",
+        "EAFL Abu Dhabi Wildcats 2019",
+        "EAFL 2019 Abu Dhabi Wildcats",
+        "Abu Dhabi Wildcats 2018-19",
+        "Abu Dhabi Wildcats 2018-2019",
+        "EAFL Abu Dhabi Wildcats 2018-19",
+        "EAFL Abu Dhabi Wildcats 2018-2019"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "EAFL_HIST_V1",
+      "rating_basis": "Estimated simulator ratings from documented regular and postseason W-T-L/PF/PA, excluding awarded 1-0 forfeits; 3 neutral prior games, postseason x1.3, championship bonus. Regional amateur scale benchmarked to EFLI, KAFL and CAAFL; passing/rushing splits and special teams/discipline are modeled, not measured.",
+      "rating_confidence": "moderate",
+      "record": {
+        "wins": 1,
+        "ties": 0,
+        "losses": 6,
+        "points_for": 28,
+        "points_against": 96,
+        "games_played": 7
+      },
+      "regular_season_record": {
+        "wins": 1,
+        "ties": 0,
+        "losses": 6,
+        "points_for": 28,
+        "points_against": 96,
+        "games_played": 7
+      },
+      "postseason_record": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 1,
+        "points_for": 0,
+        "points_against": 1,
+        "games_played": 1
+      },
+      "played_regular_season_record": {
+        "wins": 1,
+        "ties": 0,
+        "losses": 3,
+        "points_for": 28,
+        "points_against": 93,
+        "games_played": 4
+      },
+      "played_postseason_record": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "points_for": 0,
+        "points_against": 0,
+        "games_played": 0
+      },
+      "champion": false,
+      "runner_up": false,
+      "postseason_finish": "semifinalist",
+      "overall": 46,
+      "stats": {
+        "passing_offense": 48,
+        "rushing_offense": 48,
+        "passing_defense": 45,
+        "rushing_defense": 45,
+        "special_teams": 46,
+        "discipline": 46
+      },
+      "rating_rank": 4
+    }
+  ]
+}
