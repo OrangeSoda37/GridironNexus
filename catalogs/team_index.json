@@ -24648,13 +24648,14 @@
       ]
     },
     "par": {
-      "count": 3,
+      "count": 4,
       "keys": [
         "AFLE_PAR_2026",
         "EFA_PAR_2026",
-        "ELF_PAR_2025"
+        "ELF_PAR_2025",
+        "FAM_PAR_2022"
       ],
-      "choices": "Paris Lights (AFLE, 2026) — `!stats AFLE_PAR_2026`\nParis Musketeers (EFA, 2026) — `!stats EFA_PAR_2026`\nParis Musketeers (ELF, 2025) — `!stats ELF_PAR_2025`"
+      "choices": "Paris Lights (AFLE, 2026) — `!stats AFLE_PAR_2026`\nParis Musketeers (EFA, 2026) — `!stats EFA_PAR_2026`\nParis Musketeers (ELF, 2025) — `!stats ELF_PAR_2025`\nParrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
     },
     "elf par": {
       "count": 1,
@@ -27310,7 +27311,7 @@
         "NCAA_FCS_DRKE_2026",
         "NCAA_DII_FRST_2026"
       ],
-      "choices": "Adrian Bulldogs (NCAA_DIII, 2026) — `!stats NCAA_DIII_ADR_2026`\nAlabama A&M Bulldogs (NCAA_FCS, 2026) — `!stats NCAA_FCS_AAMU_2026`\nBarton Bulldogs (NCAA_DII, 2026) — `!stats NCAA_DII_BART_2026`\nBowie State Bulldogs (NCAA_DII, 2026) — `!stats NCAA_DII_BOWE_2026`\nBryant Bulldogs (NCAA_FCS, 2026) — `!stats NCAA_FCS_BRY_2026`\nButler Bulldogs (NCAA_FCS, 2026) — `!stats NCAA_FCS_BTLR_2026`\nConcordia Nebraska Bulldogs (NAIA, 2026) — `!stats NAIA_CUNE_2026`\nDean Bulldogs (NCAA_DIII, 2026) — `!stats NCAA_DIII_DEAN_2026`\nDrake Bulldogs (NCAA_FCS, 2026) — `!stats NCAA_FCS_DRKE_2026`\nFerris State Bulldogs (NCAA_DII, 2026) — `!stats NCAA_DII_FRST_2026`\nShowing 10 of 27 identities. Enter a team name and season or full ID.",
+      "choices": "Adrian Bulldogs (NCAA_DIII, 2026) — `!stats NCAA_DIII_ADR_2026`\nAlabama A&M Bulldogs (NCAA_FCS, 2026) — `!stats NCAA_FCS_AAMU_2026`\nBarton Bulldogs (NCAA_DII, 2026) — `!stats NCAA_DII_BART_2026`\nBowie State Bulldogs (NCAA_DII, 2026) — `!stats NCAA_DII_BOWE_2026`\nBryant Bulldogs (NCAA_FCS, 2026) — `!stats NCAA_FCS_BRY_2026`\nButler Bulldogs (NCAA_FCS, 2026) — `!stats NCAA_FCS_BTLR_2026`\nConcordia Nebraska Bulldogs (NAIA, 2026) — `!stats NAIA_CUNE_2026`\nDean Bulldogs (NCAA_DIII, 2026) — `!stats NCAA_DIII_DEAN_2026`\nDrake Bulldogs (NCAA_FCS, 2026) — `!stats NCAA_FCS_DRKE_2026`\nFerris State Bulldogs (NCAA_DII, 2026) — `!stats NCAA_DII_FRST_2026`\nShowing 10 of 28 identities. Enter a team name and season or full ID.",
       "all_keys": [
         "NCAA_DIII_ADR_2026",
         "NCAA_FCS_AAMU_2026",
@@ -27338,9 +27339,12 @@
         "NCAA_DII_TRST_2026",
         "NAIA_UNI_2026",
         "NCAA_DII_WINU_2026",
-        "NCAA_FCS_YALE_2026"
+        "NCAA_FCS_YALE_2026",
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
       ],
-      "match_count": 27
+      "match_count": 28
     },
     "fresno state bulldogs 2026": {
       "count": 1,
@@ -43946,12 +43950,19 @@
       "choices": "Dallas Pioneros (IFA, 2025) — `!stats IFA_DPI_2025`"
     },
     "pioneros": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IFA_DPI_2025",
+        "FAM_PIO_2022",
         "LFA_PIO_2020"
       ],
-      "choices": "Dallas Pioneros (IFA, 2025) — `!stats IFA_DPI_2025`\nPioneros de Querétaro (LFA, 2020) — `!stats LFA_PIO_2020`"
+      "choices": "Dallas Pioneros (IFA, 2025) — `!stats IFA_DPI_2025`\nPioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`\nPioneros de Querétaro (LFA, 2020) — `!stats LFA_PIO_2020`",
+      "all_keys": [
+        "IFA_DPI_2025",
+        "FAM_PIO_2022",
+        "LFA_PIO_2020",
+        "FAM_PIO_2019"
+      ]
     },
     "ifa dallas pioneros": {
       "count": 1,
@@ -43982,11 +43993,18 @@
       "choices": "Dallas Pioneros (IFA, 2025) — `!stats IFA_DPI_2025`"
     },
     "guadalajara tequileros": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFA_GUT_2025"
+        "IFA_GUT_2025",
+        "FAM_TEQ_2022"
       ],
-      "choices": "Guadalajara Tequileros (IFA, 2025) — `!stats IFA_GUT_2025`"
+      "choices": "Guadalajara Tequileros (IFA, 2025) — `!stats IFA_GUT_2025`\nTequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "IFA_GUT_2025",
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
     },
     "gut": {
       "count": 1,
@@ -43996,11 +44014,18 @@
       "choices": "Guadalajara Tequileros (IFA, 2025) — `!stats IFA_GUT_2025`"
     },
     "tequileros": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFA_GUT_2025"
+        "IFA_GUT_2025",
+        "FAM_TEQ_2022"
       ],
-      "choices": "Guadalajara Tequileros (IFA, 2025) — `!stats IFA_GUT_2025`"
+      "choices": "Guadalajara Tequileros (IFA, 2025) — `!stats IFA_GUT_2025`\nTequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "IFA_GUT_2025",
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
     },
     "ifa guadalajara tequileros": {
       "count": 1,
@@ -88074,12 +88099,19 @@
       "choices": "Marian Knights (NAIA, 2026) — `!stats NAIA_MAR_2026`"
     },
     "mar": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "NAIA_MAR_2026",
-        "INT_MAR_2026"
+        "INT_MAR_2026",
+        "FAM_MAR_2022"
       ],
-      "choices": "Marian Knights (NAIA, 2026) — `!stats NAIA_MAR_2026`\nMorocco (INT, 2026) — `!stats INT_MAR_2026`"
+      "choices": "Marian Knights (NAIA, 2026) — `!stats NAIA_MAR_2026`\nMorocco (INT, 2026) — `!stats INT_MAR_2026`\nMarlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`",
+      "all_keys": [
+        "NAIA_MAR_2026",
+        "INT_MAR_2026",
+        "FAM_MAR_2022",
+        "FAM_MAR_2020"
+      ]
     },
     "naia_mar": {
       "count": 1,
@@ -201684,12 +201716,19 @@
       "choices": "Pittsburgh Outlaws (AIF, 2027) — `!stats AIF_PIT_2027`\nPittsburgh Outlaws (IND, 2024) — `!stats IND_PIO_2024`"
     },
     "pio": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "IND_PIO_2024",
+        "FAM_PIO_2022",
         "LFA_PIO_2020"
       ],
-      "choices": "Pittsburgh Outlaws (IND, 2024) — `!stats IND_PIO_2024`\nPioneros de Querétaro (LFA, 2020) — `!stats LFA_PIO_2020`"
+      "choices": "Pittsburgh Outlaws (IND, 2024) — `!stats IND_PIO_2024`\nPioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`\nPioneros de Querétaro (LFA, 2020) — `!stats LFA_PIO_2020`",
+      "all_keys": [
+        "IND_PIO_2024",
+        "FAM_PIO_2022",
+        "LFA_PIO_2020",
+        "FAM_PIO_2019"
+      ]
     },
     "ind_pio": {
       "count": 1,
@@ -228019,11 +228058,18 @@
       "choices": "Dallas Pioneros (IFA, 2025) — `!stats IFA_DPI_2025`"
     },
     "guadalajara_tequileros": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "IFA_GUT_2025"
+        "IFA_GUT_2025",
+        "FAM_TEQ_2022"
       ],
-      "choices": "Guadalajara Tequileros (IFA, 2025) — `!stats IFA_GUT_2025`"
+      "choices": "Guadalajara Tequileros (IFA, 2025) — `!stats IFA_GUT_2025`\nTequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "IFA_GUT_2025",
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
     },
     "ifa_gut": {
       "count": 1,
@@ -320542,13 +320588,16 @@
       "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`"
     },
     "cen": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "FAM_CEN_2020",
         "AAL_CEN_2019"
       ],
-      "choices": "Carolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`",
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`\nCarolina Energy (AAL, 2019) — `!stats AAL_CEN_2019`",
       "all_keys": [
+        "FAM_CEN_2020",
         "AAL_CEN_2019",
+        "FAM_CEN_2019",
         "AAL_CEN_2018"
       ]
     },
@@ -384227,12 +384276,14 @@
       ]
     },
     "rar": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "FAM_RAR_2022",
         "AIFL_RAR_2006"
       ],
-      "choices": "Raleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`",
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`\nRaleigh Rebels (AIFL, 2006) — `!stats AIFL_RAR_2006`",
       "all_keys": [
+        "FAM_RAR_2022",
         "AIFL_RAR_2006",
         "AIFL_RAR_2005"
       ]
@@ -421507,18 +421558,20 @@
       "choices": "Almaty Titans (KAFL, 2022) — `!stats KAFL_TIT_2022`"
     },
     "tit": {
-      "count": 2,
+      "count": 3,
       "keys": [
         "KAFL_TIT_2026",
+        "FAM_TIT_2019",
         "CAAFL_TIT_2016"
       ],
-      "choices": "Almaty Titans (KAFL, 2026) — `!stats KAFL_TIT_2026`\nAlmaty Titans (CAAFL, 2016) — `!stats CAAFL_TIT_2016`",
+      "choices": "Almaty Titans (KAFL, 2026) — `!stats KAFL_TIT_2026`\nTitanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`\nAlmaty Titans (CAAFL, 2016) — `!stats CAAFL_TIT_2016`",
       "all_keys": [
         "KAFL_TIT_2026",
         "KAFL_TIT_2025",
         "KAFL_TIT_2024",
         "KAFL_TIT_2023",
         "KAFL_TIT_2022",
+        "FAM_TIT_2019",
         "CAAFL_TIT_2016",
         "CAAFL_TIT_2015"
       ]
@@ -486915,11 +486968,17 @@
       "choices": "Pioneros de Querétaro (LFA, 2020) — `!stats LFA_PIO_2020`"
     },
     "pioneros de queretaro": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "FAM_PIO_2022",
         "LFA_PIO_2020"
       ],
-      "choices": "Pioneros de Querétaro (LFA, 2020) — `!stats LFA_PIO_2020`"
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`\nPioneros de Querétaro (LFA, 2020) — `!stats LFA_PIO_2020`",
+      "all_keys": [
+        "FAM_PIO_2022",
+        "LFA_PIO_2020",
+        "FAM_PIO_2019"
+      ]
     },
     "pioneros de queretaro 2020": {
       "count": 1,
@@ -486929,11 +486988,17 @@
       "choices": "Pioneros de Querétaro (LFA, 2020) — `!stats LFA_PIO_2020`"
     },
     "pioneros de querétaro": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "FAM_PIO_2022",
         "LFA_PIO_2020"
       ],
-      "choices": "Pioneros de Querétaro (LFA, 2020) — `!stats LFA_PIO_2020`"
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`\nPioneros de Querétaro (LFA, 2020) — `!stats LFA_PIO_2020`",
+      "all_keys": [
+        "FAM_PIO_2022",
+        "LFA_PIO_2020",
+        "FAM_PIO_2019"
+      ]
     },
     "pioneros de querétaro 2020": {
       "count": 1,
@@ -486950,11 +487015,17 @@
       "choices": "Pioneros de Querétaro (LFA, 2020) — `!stats LFA_PIO_2020`"
     },
     "pioneros_de_queretaro": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "FAM_PIO_2022",
         "LFA_PIO_2020"
       ],
-      "choices": "Pioneros de Querétaro (LFA, 2020) — `!stats LFA_PIO_2020`"
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`\nPioneros de Querétaro (LFA, 2020) — `!stats LFA_PIO_2020`",
+      "all_keys": [
+        "FAM_PIO_2022",
+        "LFA_PIO_2020",
+        "FAM_PIO_2019"
+      ]
     },
     "pioneros_de_queretaro_2020": {
       "count": 1,
@@ -486964,11 +487035,17 @@
       "choices": "Pioneros de Querétaro (LFA, 2020) — `!stats LFA_PIO_2020`"
     },
     "pioneros_de_querétaro": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "FAM_PIO_2022",
         "LFA_PIO_2020"
       ],
-      "choices": "Pioneros de Querétaro (LFA, 2020) — `!stats LFA_PIO_2020`"
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`\nPioneros de Querétaro (LFA, 2020) — `!stats LFA_PIO_2020`",
+      "all_keys": [
+        "FAM_PIO_2022",
+        "LFA_PIO_2020",
+        "FAM_PIO_2019"
+      ]
     },
     "pioneros_de_querétaro_2020": {
       "count": 1,
@@ -489171,17 +489248,20 @@
       "choices": "Galgos de Tijuana (LFA, 2022) — `!stats LFA_GAL_2022`"
     },
     "cau": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "LFA_CAU_2027"
+        "LFA_CAU_2027",
+        "FAM_CAU_2022"
       ],
-      "choices": "Caudillos de Chihuahua (LFA, 2027) — `!stats LFA_CAU_2027`",
+      "choices": "Caudillos de Chihuahua (LFA, 2027) — `!stats LFA_CAU_2027`\nCaudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`",
       "all_keys": [
         "LFA_CAU_2027",
         "LFA_CAU_2026",
         "LFA_CAU_2025",
         "LFA_CAU_2024",
-        "LFA_CAU_2023"
+        "LFA_CAU_2023",
+        "FAM_CAU_2022",
+        "FAM_CAU_2020"
       ]
     },
     "cau 2023": {
@@ -489199,17 +489279,20 @@
       "choices": "Caudillos de Chihuahua (LFA, 2023) — `!stats LFA_CAU_2023`"
     },
     "caudillos": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "LFA_CAU_2027"
+        "LFA_CAU_2027",
+        "FAM_CAU_2022"
       ],
-      "choices": "Caudillos de Chihuahua (LFA, 2027) — `!stats LFA_CAU_2027`",
+      "choices": "Caudillos de Chihuahua (LFA, 2027) — `!stats LFA_CAU_2027`\nCaudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`",
       "all_keys": [
         "LFA_CAU_2027",
         "LFA_CAU_2026",
         "LFA_CAU_2025",
         "LFA_CAU_2024",
-        "LFA_CAU_2023"
+        "LFA_CAU_2023",
+        "FAM_CAU_2022",
+        "FAM_CAU_2020"
       ]
     },
     "caudillos 2023": {
@@ -489220,17 +489303,20 @@
       "choices": "Caudillos de Chihuahua (LFA, 2023) — `!stats LFA_CAU_2023`"
     },
     "caudillos de chihuahua": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "LFA_CAU_2027"
+        "LFA_CAU_2027",
+        "FAM_CAU_2022"
       ],
-      "choices": "Caudillos de Chihuahua (LFA, 2027) — `!stats LFA_CAU_2027`",
+      "choices": "Caudillos de Chihuahua (LFA, 2027) — `!stats LFA_CAU_2027`\nCaudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`",
       "all_keys": [
         "LFA_CAU_2027",
         "LFA_CAU_2026",
         "LFA_CAU_2025",
         "LFA_CAU_2024",
-        "LFA_CAU_2023"
+        "LFA_CAU_2023",
+        "FAM_CAU_2022",
+        "FAM_CAU_2020"
       ]
     },
     "caudillos de chihuahua 2023": {
@@ -489248,17 +489334,20 @@
       "choices": "Caudillos de Chihuahua (LFA, 2023) — `!stats LFA_CAU_2023`"
     },
     "caudillos_de_chihuahua": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "LFA_CAU_2027"
+        "LFA_CAU_2027",
+        "FAM_CAU_2022"
       ],
-      "choices": "Caudillos de Chihuahua (LFA, 2027) — `!stats LFA_CAU_2027`",
+      "choices": "Caudillos de Chihuahua (LFA, 2027) — `!stats LFA_CAU_2027`\nCaudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`",
       "all_keys": [
         "LFA_CAU_2027",
         "LFA_CAU_2026",
         "LFA_CAU_2025",
         "LFA_CAU_2024",
-        "LFA_CAU_2023"
+        "LFA_CAU_2023",
+        "FAM_CAU_2022",
+        "FAM_CAU_2020"
       ]
     },
     "caudillos_de_chihuahua_2023": {
@@ -491201,14 +491290,16 @@
       "choices": "Mexicas de la Ciudad de México (LFA, 2023) — `!stats LFA_MEX_2023`"
     },
     "jef": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "LFA_JEF_2024"
+        "LFA_JEF_2024",
+        "FAM_JEF_2022"
       ],
-      "choices": "Jefes de Ciudad Juárez (LFA, 2024) — `!stats LFA_JEF_2024`",
+      "choices": "Jefes de Ciudad Juárez (LFA, 2024) — `!stats LFA_JEF_2024`\nJefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`",
       "all_keys": [
         "LFA_JEF_2024",
-        "LFA_JEF_2023"
+        "LFA_JEF_2023",
+        "FAM_JEF_2022"
       ]
     },
     "jef 2023": {
@@ -491226,14 +491317,16 @@
       "choices": "Jefes de Ciudad Juárez (LFA, 2023) — `!stats LFA_JEF_2023`"
     },
     "jefes": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "LFA_JEF_2024"
+        "LFA_JEF_2024",
+        "FAM_JEF_2022"
       ],
-      "choices": "Jefes de Ciudad Juárez (LFA, 2024) — `!stats LFA_JEF_2024`",
+      "choices": "Jefes de Ciudad Juárez (LFA, 2024) — `!stats LFA_JEF_2024`\nJefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`",
       "all_keys": [
         "LFA_JEF_2024",
-        "LFA_JEF_2023"
+        "LFA_JEF_2023",
+        "FAM_JEF_2022"
       ]
     },
     "jefes 2023": {
@@ -491244,14 +491337,16 @@
       "choices": "Jefes de Ciudad Juárez (LFA, 2023) — `!stats LFA_JEF_2023`"
     },
     "jefes de ciudad juarez": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "LFA_JEF_2024"
+        "LFA_JEF_2024",
+        "FAM_JEF_2022"
       ],
-      "choices": "Jefes de Ciudad Juárez (LFA, 2024) — `!stats LFA_JEF_2024`",
+      "choices": "Jefes de Ciudad Juárez (LFA, 2024) — `!stats LFA_JEF_2024`\nJefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`",
       "all_keys": [
         "LFA_JEF_2024",
-        "LFA_JEF_2023"
+        "LFA_JEF_2023",
+        "FAM_JEF_2022"
       ]
     },
     "jefes de ciudad juarez 2023": {
@@ -491262,14 +491357,16 @@
       "choices": "Jefes de Ciudad Juárez (LFA, 2023) — `!stats LFA_JEF_2023`"
     },
     "jefes de ciudad juárez": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "LFA_JEF_2024"
+        "LFA_JEF_2024",
+        "FAM_JEF_2022"
       ],
-      "choices": "Jefes de Ciudad Juárez (LFA, 2024) — `!stats LFA_JEF_2024`",
+      "choices": "Jefes de Ciudad Juárez (LFA, 2024) — `!stats LFA_JEF_2024`\nJefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`",
       "all_keys": [
         "LFA_JEF_2024",
-        "LFA_JEF_2023"
+        "LFA_JEF_2023",
+        "FAM_JEF_2022"
       ]
     },
     "jefes de ciudad juárez 2023": {
@@ -491287,14 +491384,16 @@
       "choices": "Jefes de Ciudad Juárez (LFA, 2023) — `!stats LFA_JEF_2023`"
     },
     "jefes_de_ciudad_juarez": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "LFA_JEF_2024"
+        "LFA_JEF_2024",
+        "FAM_JEF_2022"
       ],
-      "choices": "Jefes de Ciudad Juárez (LFA, 2024) — `!stats LFA_JEF_2024`",
+      "choices": "Jefes de Ciudad Juárez (LFA, 2024) — `!stats LFA_JEF_2024`\nJefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`",
       "all_keys": [
         "LFA_JEF_2024",
-        "LFA_JEF_2023"
+        "LFA_JEF_2023",
+        "FAM_JEF_2022"
       ]
     },
     "jefes_de_ciudad_juarez_2023": {
@@ -491305,14 +491404,16 @@
       "choices": "Jefes de Ciudad Juárez (LFA, 2023) — `!stats LFA_JEF_2023`"
     },
     "jefes_de_ciudad_juárez": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "LFA_JEF_2024"
+        "LFA_JEF_2024",
+        "FAM_JEF_2022"
       ],
-      "choices": "Jefes de Ciudad Juárez (LFA, 2024) — `!stats LFA_JEF_2024`",
+      "choices": "Jefes de Ciudad Juárez (LFA, 2024) — `!stats LFA_JEF_2024`\nJefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`",
       "all_keys": [
         "LFA_JEF_2024",
-        "LFA_JEF_2023"
+        "LFA_JEF_2023",
+        "FAM_JEF_2022"
       ]
     },
     "jefes_de_ciudad_juárez_2023": {
@@ -499767,6 +499868,5884 @@
         "LFA_PAN_2027"
       ],
       "choices": "Panteras de la Ciudad de México (LFA, 2027) — `!stats LFA_PAN_2027`"
+    },
+    "fam 2019 pio": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "fam 2019 pioneros": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "fam 2019 pioneros de queretaro": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "fam 2019 pioneros de querétaro": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "fam pio": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`",
+      "all_keys": [
+        "FAM_PIO_2022",
+        "FAM_PIO_2019"
+      ]
+    },
+    "fam pio 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "fam pioneros": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`",
+      "all_keys": [
+        "FAM_PIO_2022",
+        "FAM_PIO_2019"
+      ]
+    },
+    "fam pioneros 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "fam pioneros de queretaro": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`",
+      "all_keys": [
+        "FAM_PIO_2022",
+        "FAM_PIO_2019"
+      ]
+    },
+    "fam pioneros de queretaro 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "fam pioneros de querétaro": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`",
+      "all_keys": [
+        "FAM_PIO_2022",
+        "FAM_PIO_2019"
+      ]
+    },
+    "fam pioneros de querétaro 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "fam_2019_pio": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "fam_2019_pioneros": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "fam_2019_pioneros_de_queretaro": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "fam_2019_pioneros_de_querétaro": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "fam_pio": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`",
+      "all_keys": [
+        "FAM_PIO_2022",
+        "FAM_PIO_2019"
+      ]
+    },
+    "fam_pio_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "fam_pioneros": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`",
+      "all_keys": [
+        "FAM_PIO_2022",
+        "FAM_PIO_2019"
+      ]
+    },
+    "fam_pioneros_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "fam_pioneros_de_queretaro": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`",
+      "all_keys": [
+        "FAM_PIO_2022",
+        "FAM_PIO_2019"
+      ]
+    },
+    "fam_pioneros_de_queretaro_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "fam_pioneros_de_querétaro": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`",
+      "all_keys": [
+        "FAM_PIO_2022",
+        "FAM_PIO_2019"
+      ]
+    },
+    "fam_pioneros_de_querétaro_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "pio 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "pio_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "pioneros 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "pioneros de queretaro 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "pioneros de querétaro 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "pioneros_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "pioneros_de_queretaro_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "pioneros_de_querétaro_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2019"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2019) — `!stats FAM_PIO_2019`"
+    },
+    "cen 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "cen_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "centauros": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`",
+      "all_keys": [
+        "FAM_CEN_2020",
+        "FAM_CEN_2019"
+      ]
+    },
+    "centauros 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "centauros de ciudad juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`",
+      "all_keys": [
+        "FAM_CEN_2020",
+        "FAM_CEN_2019"
+      ]
+    },
+    "centauros de ciudad juarez 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "centauros de ciudad juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`",
+      "all_keys": [
+        "FAM_CEN_2020",
+        "FAM_CEN_2019"
+      ]
+    },
+    "centauros de ciudad juárez 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "centauros_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "centauros_de_ciudad_juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`",
+      "all_keys": [
+        "FAM_CEN_2020",
+        "FAM_CEN_2019"
+      ]
+    },
+    "centauros_de_ciudad_juarez_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "centauros_de_ciudad_juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`",
+      "all_keys": [
+        "FAM_CEN_2020",
+        "FAM_CEN_2019"
+      ]
+    },
+    "centauros_de_ciudad_juárez_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "fam 2019 cen": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "fam 2019 centauros": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "fam 2019 centauros de ciudad juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "fam 2019 centauros de ciudad juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "fam cen": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`",
+      "all_keys": [
+        "FAM_CEN_2020",
+        "FAM_CEN_2019"
+      ]
+    },
+    "fam cen 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "fam centauros": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`",
+      "all_keys": [
+        "FAM_CEN_2020",
+        "FAM_CEN_2019"
+      ]
+    },
+    "fam centauros 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "fam centauros de ciudad juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`",
+      "all_keys": [
+        "FAM_CEN_2020",
+        "FAM_CEN_2019"
+      ]
+    },
+    "fam centauros de ciudad juarez 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "fam centauros de ciudad juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`",
+      "all_keys": [
+        "FAM_CEN_2020",
+        "FAM_CEN_2019"
+      ]
+    },
+    "fam centauros de ciudad juárez 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "fam_2019_cen": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "fam_2019_centauros": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "fam_2019_centauros_de_ciudad_juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "fam_2019_centauros_de_ciudad_juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "fam_cen": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`",
+      "all_keys": [
+        "FAM_CEN_2020",
+        "FAM_CEN_2019"
+      ]
+    },
+    "fam_cen_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "fam_centauros": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`",
+      "all_keys": [
+        "FAM_CEN_2020",
+        "FAM_CEN_2019"
+      ]
+    },
+    "fam_centauros_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "fam_centauros_de_ciudad_juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`",
+      "all_keys": [
+        "FAM_CEN_2020",
+        "FAM_CEN_2019"
+      ]
+    },
+    "fam_centauros_de_ciudad_juarez_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "fam_centauros_de_ciudad_juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`",
+      "all_keys": [
+        "FAM_CEN_2020",
+        "FAM_CEN_2019"
+      ]
+    },
+    "fam_centauros_de_ciudad_juárez_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2019"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2019) — `!stats FAM_CEN_2019`"
+    },
+    "bul": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "bul 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "bul_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "bulldogs 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "bulldogs de naucalpan": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "bulldogs de naucalpan 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "bulldogs edomex": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "bulldogs edomex 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "bulldogs estado de mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "bulldogs estado de mexico 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "bulldogs estado de méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "bulldogs estado de méxico 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "bulldogs_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "bulldogs_de_naucalpan": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "bulldogs_de_naucalpan_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "bulldogs_edomex": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "bulldogs_edomex_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "bulldogs_estado_de_mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "bulldogs_estado_de_mexico_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "bulldogs_estado_de_méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "bulldogs_estado_de_méxico_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam 2019 bul": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam 2019 bulldogs": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam 2019 bulldogs de naucalpan": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam 2019 bulldogs edomex": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam 2019 bulldogs estado de mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam 2019 bulldogs estado de méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam bul": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "fam bul 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam bulldogs": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "fam bulldogs 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam bulldogs de naucalpan": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "fam bulldogs de naucalpan 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam bulldogs edomex": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "fam bulldogs edomex 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam bulldogs estado de mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "fam bulldogs estado de mexico 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam bulldogs estado de méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "fam bulldogs estado de méxico 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam_2019_bul": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam_2019_bulldogs": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam_2019_bulldogs_de_naucalpan": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam_2019_bulldogs_edomex": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam_2019_bulldogs_estado_de_mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam_2019_bulldogs_estado_de_méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam_bul": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "fam_bul_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam_bulldogs": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "fam_bulldogs_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam_bulldogs_de_naucalpan": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "fam_bulldogs_de_naucalpan_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam_bulldogs_edomex": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "fam_bulldogs_edomex_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam_bulldogs_estado_de_mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "fam_bulldogs_estado_de_mexico_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam_bulldogs_estado_de_méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`",
+      "all_keys": [
+        "FAM_BUL_2022",
+        "FAM_BUL_2020",
+        "FAM_BUL_2019"
+      ]
+    },
+    "fam_bulldogs_estado_de_méxico_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2019"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2019) — `!stats FAM_BUL_2019`"
+    },
+    "fam 2019 guadalajara tequileros": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam 2019 teq": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam 2019 tequileros": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam 2019 tequileros de guadalajara": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam 2019 tequileros de jalisco": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam guadalajara tequileros": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
+    },
+    "fam guadalajara tequileros 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam teq": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
+    },
+    "fam teq 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam tequileros": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
+    },
+    "fam tequileros 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam tequileros de guadalajara": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
+    },
+    "fam tequileros de guadalajara 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam tequileros de jalisco": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
+    },
+    "fam tequileros de jalisco 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam_2019_guadalajara_tequileros": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam_2019_teq": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam_2019_tequileros": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam_2019_tequileros_de_guadalajara": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam_2019_tequileros_de_jalisco": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam_guadalajara_tequileros": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
+    },
+    "fam_guadalajara_tequileros_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam_teq": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
+    },
+    "fam_teq_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam_tequileros": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
+    },
+    "fam_tequileros_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam_tequileros_de_guadalajara": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
+    },
+    "fam_tequileros_de_guadalajara_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam_tequileros_de_jalisco": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
+    },
+    "fam_tequileros_de_jalisco_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "guadalajara tequileros 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "guadalajara_tequileros_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "teq": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
+    },
+    "teq 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "teq_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "tequileros 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "tequileros de guadalajara": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
+    },
+    "tequileros de guadalajara 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "tequileros de jalisco": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
+    },
+    "tequileros de jalisco 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "tequileros_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "tequileros_de_guadalajara": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
+    },
+    "tequileros_de_guadalajara_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "tequileros_de_jalisco": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`",
+      "all_keys": [
+        "FAM_TEQ_2022",
+        "FAM_TEQ_2020",
+        "FAM_TEQ_2019"
+      ]
+    },
+    "tequileros_de_jalisco_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2019"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2019) — `!stats FAM_TEQ_2019`"
+    },
+    "fam 2019 tit": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam 2019 titanes": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam 2019 titanes cdmx": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam 2019 titanes de la ciudad de mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam 2019 titanes de la ciudad de méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam tit": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam tit 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam titanes": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam titanes 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam titanes cdmx": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam titanes cdmx 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam titanes de la ciudad de mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam titanes de la ciudad de mexico 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam titanes de la ciudad de méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam titanes de la ciudad de méxico 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam_2019_tit": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam_2019_titanes": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam_2019_titanes_cdmx": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam_2019_titanes_de_la_ciudad_de_mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam_2019_titanes_de_la_ciudad_de_méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam_tit": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam_tit_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam_titanes": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam_titanes_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam_titanes_cdmx": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam_titanes_cdmx_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam_titanes_de_la_ciudad_de_mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam_titanes_de_la_ciudad_de_mexico_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam_titanes_de_la_ciudad_de_méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "fam_titanes_de_la_ciudad_de_méxico_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "tit 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "tit_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "titanes": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "titanes 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "titanes cdmx": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "titanes cdmx 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "titanes de la ciudad de mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "titanes de la ciudad de mexico 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "titanes de la ciudad de méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "titanes de la ciudad de méxico 2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "titanes_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "titanes_cdmx": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "titanes_cdmx_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "titanes_de_la_ciudad_de_mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "titanes_de_la_ciudad_de_mexico_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "titanes_de_la_ciudad_de_méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "titanes_de_la_ciudad_de_méxico_2019": {
+      "count": 1,
+      "keys": [
+        "FAM_TIT_2019"
+      ],
+      "choices": "Titanes de la Ciudad de México (FAM, 2019) — `!stats FAM_TIT_2019`"
+    },
+    "cau 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "cau_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "caudillos 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "caudillos de chihuahua 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "caudillos_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "caudillos_de_chihuahua_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "fam 2020 cau": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "fam 2020 caudillos": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "fam 2020 caudillos de chihuahua": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "fam cau": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`",
+      "all_keys": [
+        "FAM_CAU_2022",
+        "FAM_CAU_2020"
+      ]
+    },
+    "fam cau 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "fam caudillos": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`",
+      "all_keys": [
+        "FAM_CAU_2022",
+        "FAM_CAU_2020"
+      ]
+    },
+    "fam caudillos 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "fam caudillos de chihuahua": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`",
+      "all_keys": [
+        "FAM_CAU_2022",
+        "FAM_CAU_2020"
+      ]
+    },
+    "fam caudillos de chihuahua 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "fam_2020_cau": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "fam_2020_caudillos": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "fam_2020_caudillos_de_chihuahua": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "fam_cau": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`",
+      "all_keys": [
+        "FAM_CAU_2022",
+        "FAM_CAU_2020"
+      ]
+    },
+    "fam_cau_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "fam_caudillos": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`",
+      "all_keys": [
+        "FAM_CAU_2022",
+        "FAM_CAU_2020"
+      ]
+    },
+    "fam_caudillos_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "fam_caudillos_de_chihuahua": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`",
+      "all_keys": [
+        "FAM_CAU_2022",
+        "FAM_CAU_2020"
+      ]
+    },
+    "fam_caudillos_de_chihuahua_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2020"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2020) — `!stats FAM_CAU_2020`"
+    },
+    "fam 2020 guadalajara tequileros": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam 2020 teq": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam 2020 tequileros": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam 2020 tequileros de guadalajara": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam 2020 tequileros de jalisco": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam guadalajara tequileros 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam teq 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam tequileros 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam tequileros de guadalajara 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam tequileros de jalisco 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam_2020_guadalajara_tequileros": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam_2020_teq": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam_2020_tequileros": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam_2020_tequileros_de_guadalajara": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam_2020_tequileros_de_jalisco": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam_guadalajara_tequileros_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam_teq_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam_tequileros_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam_tequileros_de_guadalajara_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "fam_tequileros_de_jalisco_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "guadalajara tequileros 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "guadalajara_tequileros_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "teq 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "teq_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "tequileros 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "tequileros de guadalajara 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "tequileros de jalisco 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "tequileros_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "tequileros_de_guadalajara_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "tequileros_de_jalisco_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2020"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2020) — `!stats FAM_TEQ_2020`"
+    },
+    "bul 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "bul_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "bulldogs 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "bulldogs de naucalpan 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "bulldogs edomex 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "bulldogs estado de mexico 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "bulldogs estado de méxico 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "bulldogs_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "bulldogs_de_naucalpan_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "bulldogs_edomex_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "bulldogs_estado_de_mexico_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "bulldogs_estado_de_méxico_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam 2020 bul": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam 2020 bulldogs": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam 2020 bulldogs de naucalpan": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam 2020 bulldogs edomex": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam 2020 bulldogs estado de mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam 2020 bulldogs estado de méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam bul 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam bulldogs 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam bulldogs de naucalpan 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam bulldogs edomex 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam bulldogs estado de mexico 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam bulldogs estado de méxico 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam_2020_bul": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam_2020_bulldogs": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam_2020_bulldogs_de_naucalpan": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam_2020_bulldogs_edomex": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam_2020_bulldogs_estado_de_mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam_2020_bulldogs_estado_de_méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam_bul_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam_bulldogs_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam_bulldogs_de_naucalpan_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam_bulldogs_edomex_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam_bulldogs_estado_de_mexico_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam_bulldogs_estado_de_méxico_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2020"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2020) — `!stats FAM_BUL_2020`"
+    },
+    "fam 2020 mar": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "fam 2020 marlins": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "fam 2020 marlins de los cabos": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "fam 2020 marlins los cabos": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "fam mar": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`",
+      "all_keys": [
+        "FAM_MAR_2022",
+        "FAM_MAR_2020"
+      ]
+    },
+    "fam mar 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "fam marlins": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`",
+      "all_keys": [
+        "FAM_MAR_2022",
+        "FAM_MAR_2020"
+      ]
+    },
+    "fam marlins 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "fam marlins de los cabos": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`",
+      "all_keys": [
+        "FAM_MAR_2022",
+        "FAM_MAR_2020"
+      ]
+    },
+    "fam marlins de los cabos 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "fam marlins los cabos": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`",
+      "all_keys": [
+        "FAM_MAR_2022",
+        "FAM_MAR_2020"
+      ]
+    },
+    "fam marlins los cabos 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "fam_2020_mar": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "fam_2020_marlins": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "fam_2020_marlins_de_los_cabos": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "fam_2020_marlins_los_cabos": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "fam_mar": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`",
+      "all_keys": [
+        "FAM_MAR_2022",
+        "FAM_MAR_2020"
+      ]
+    },
+    "fam_mar_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "fam_marlins": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`",
+      "all_keys": [
+        "FAM_MAR_2022",
+        "FAM_MAR_2020"
+      ]
+    },
+    "fam_marlins_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "fam_marlins_de_los_cabos": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`",
+      "all_keys": [
+        "FAM_MAR_2022",
+        "FAM_MAR_2020"
+      ]
+    },
+    "fam_marlins_de_los_cabos_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "fam_marlins_los_cabos": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`",
+      "all_keys": [
+        "FAM_MAR_2022",
+        "FAM_MAR_2020"
+      ]
+    },
+    "fam_marlins_los_cabos_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "mar 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "mar_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "marlins": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`",
+      "all_keys": [
+        "FAM_MAR_2022",
+        "FAM_MAR_2020"
+      ]
+    },
+    "marlins 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "marlins de los cabos": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`",
+      "all_keys": [
+        "FAM_MAR_2022",
+        "FAM_MAR_2020"
+      ]
+    },
+    "marlins de los cabos 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "marlins los cabos": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`",
+      "all_keys": [
+        "FAM_MAR_2022",
+        "FAM_MAR_2020"
+      ]
+    },
+    "marlins los cabos 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "marlins_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "marlins_de_los_cabos": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`",
+      "all_keys": [
+        "FAM_MAR_2022",
+        "FAM_MAR_2020"
+      ]
+    },
+    "marlins_de_los_cabos_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "marlins_los_cabos": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`",
+      "all_keys": [
+        "FAM_MAR_2022",
+        "FAM_MAR_2020"
+      ]
+    },
+    "marlins_los_cabos_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2020"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2020) — `!stats FAM_MAR_2020`"
+    },
+    "fam 2020 roj": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam 2020 rojos": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam 2020 rojos cdmx": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam 2020 rojos de la ciudad de mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam 2020 rojos de la ciudad de méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam 2020 rojos de lindavista": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam roj": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam roj 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam rojos": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam rojos 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam rojos cdmx": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam rojos cdmx 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam rojos de la ciudad de mexico": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam rojos de la ciudad de mexico 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam rojos de la ciudad de méxico": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam rojos de la ciudad de méxico 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam rojos de lindavista": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam rojos de lindavista 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_2020_roj": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_2020_rojos": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_2020_rojos_cdmx": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_2020_rojos_de_la_ciudad_de_mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_2020_rojos_de_la_ciudad_de_méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_2020_rojos_de_lindavista": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_roj": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_roj_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_rojos": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_rojos_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_rojos_cdmx": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_rojos_cdmx_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_rojos_de_la_ciudad_de_mexico": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_rojos_de_la_ciudad_de_mexico_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_rojos_de_la_ciudad_de_méxico": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_rojos_de_la_ciudad_de_méxico_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_rojos_de_lindavista": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "fam_rojos_de_lindavista_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "roj": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "roj 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "roj_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos cdmx": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos cdmx 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos de la ciudad de mexico": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos de la ciudad de mexico 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos de la ciudad de méxico": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos de la ciudad de méxico 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos de lindavista": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos de lindavista 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos_cdmx": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos_cdmx_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos_de_la_ciudad_de_mexico": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos_de_la_ciudad_de_mexico_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos_de_la_ciudad_de_méxico": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos_de_la_ciudad_de_méxico_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos_de_lindavista": {
+      "count": 2,
+      "keys": [
+        "FAM_ROJ_2022",
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`\nRojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "rojos_de_lindavista_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2020"
+      ],
+      "choices": "Rojos de Lindavista (FAM, 2020) — `!stats FAM_ROJ_2020`"
+    },
+    "cen 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "cen_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "centauros 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "centauros de ciudad juarez 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "centauros de ciudad juárez 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "centauros_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "centauros_de_ciudad_juarez_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "centauros_de_ciudad_juárez_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam 2020 cen": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam 2020 centauros": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam 2020 centauros de ciudad juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam 2020 centauros de ciudad juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam cen 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam centauros 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam centauros de ciudad juarez 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam centauros de ciudad juárez 2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam_2020_cen": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam_2020_centauros": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam_2020_centauros_de_ciudad_juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam_2020_centauros_de_ciudad_juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam_cen_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam_centauros_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam_centauros_de_ciudad_juarez_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam_centauros_de_ciudad_juárez_2020": {
+      "count": 1,
+      "keys": [
+        "FAM_CEN_2020"
+      ],
+      "choices": "Centauros de Ciudad Juárez (FAM, 2020) — `!stats FAM_CEN_2020`"
+    },
+    "fam 2022 roj": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam 2022 rojos": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam 2022 rojos cdmx": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam 2022 rojos de la ciudad de mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam 2022 rojos de la ciudad de méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam 2022 rojos de lindavista": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam roj 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam rojos 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam rojos cdmx 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam rojos de la ciudad de mexico 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam rojos de la ciudad de méxico 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam rojos de lindavista 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam_2022_roj": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam_2022_rojos": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam_2022_rojos_cdmx": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam_2022_rojos_de_la_ciudad_de_mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam_2022_rojos_de_la_ciudad_de_méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam_2022_rojos_de_lindavista": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam_roj_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam_rojos_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam_rojos_cdmx_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam_rojos_de_la_ciudad_de_mexico_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam_rojos_de_la_ciudad_de_méxico_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam_rojos_de_lindavista_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "roj 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "roj_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "rojos 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "rojos cdmx 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "rojos de la ciudad de mexico 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "rojos de la ciudad de méxico 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "rojos de lindavista 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "rojos_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "rojos_cdmx_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "rojos_de_la_ciudad_de_mexico_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "rojos_de_la_ciudad_de_méxico_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "rojos_de_lindavista_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_ROJ_2022"
+      ],
+      "choices": "Rojos de la Ciudad de México (FAM, 2022) — `!stats FAM_ROJ_2022`"
+    },
+    "fam 2022 par": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam 2022 parrilleros": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam 2022 parrilleros de monterrey": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam 2022 parrilleros mty": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam par": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam par 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam parrilleros": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam parrilleros 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam parrilleros de monterrey": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam parrilleros de monterrey 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam parrilleros mty": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam parrilleros mty 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam_2022_par": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam_2022_parrilleros": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam_2022_parrilleros_de_monterrey": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam_2022_parrilleros_mty": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam_par": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam_par_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam_parrilleros": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam_parrilleros_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam_parrilleros_de_monterrey": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam_parrilleros_de_monterrey_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam_parrilleros_mty": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "fam_parrilleros_mty_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "par 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "par_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "parrilleros": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "parrilleros 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "parrilleros de monterrey": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "parrilleros de monterrey 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "parrilleros mty": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "parrilleros mty 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "parrilleros_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "parrilleros_de_monterrey": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "parrilleros_de_monterrey_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "parrilleros_mty": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "parrilleros_mty_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PAR_2022"
+      ],
+      "choices": "Parrilleros de Monterrey (FAM, 2022) — `!stats FAM_PAR_2022`"
+    },
+    "cau 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "cau_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "caudillos 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "caudillos de chihuahua 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "caudillos_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "caudillos_de_chihuahua_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "fam 2022 cau": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "fam 2022 caudillos": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "fam 2022 caudillos de chihuahua": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "fam cau 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "fam caudillos 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "fam caudillos de chihuahua 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "fam_2022_cau": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "fam_2022_caudillos": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "fam_2022_caudillos_de_chihuahua": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "fam_cau_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "fam_caudillos_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "fam_caudillos_de_chihuahua_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_CAU_2022"
+      ],
+      "choices": "Caudillos de Chihuahua (FAM, 2022) — `!stats FAM_CAU_2022`"
+    },
+    "fam 2022 mar": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "fam 2022 marlins": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "fam 2022 marlins de los cabos": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "fam 2022 marlins los cabos": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "fam mar 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "fam marlins 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "fam marlins de los cabos 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "fam marlins los cabos 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "fam_2022_mar": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "fam_2022_marlins": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "fam_2022_marlins_de_los_cabos": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "fam_2022_marlins_los_cabos": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "fam_mar_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "fam_marlins_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "fam_marlins_de_los_cabos_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "fam_marlins_los_cabos_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "mar 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "mar_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "marlins 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "marlins de los cabos 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "marlins los cabos 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "marlins_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "marlins_de_los_cabos_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "marlins_los_cabos_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_MAR_2022"
+      ],
+      "choices": "Marlins de Los Cabos (FAM, 2022) — `!stats FAM_MAR_2022`"
+    },
+    "fam 2022 guadalajara tequileros": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam 2022 teq": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam 2022 tequileros": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam 2022 tequileros de guadalajara": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam 2022 tequileros de jalisco": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam guadalajara tequileros 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam teq 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam tequileros 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam tequileros de guadalajara 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam tequileros de jalisco 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam_2022_guadalajara_tequileros": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam_2022_teq": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam_2022_tequileros": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam_2022_tequileros_de_guadalajara": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam_2022_tequileros_de_jalisco": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam_guadalajara_tequileros_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam_teq_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam_tequileros_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam_tequileros_de_guadalajara_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam_tequileros_de_jalisco_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "guadalajara tequileros 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "guadalajara_tequileros_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "teq 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "teq_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "tequileros 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "tequileros de guadalajara 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "tequileros de jalisco 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "tequileros_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "tequileros_de_guadalajara_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "tequileros_de_jalisco_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TEQ_2022"
+      ],
+      "choices": "Tequileros de Jalisco (FAM, 2022) — `!stats FAM_TEQ_2022`"
+    },
+    "fam 2022 jef": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam 2022 jefes": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam 2022 jefes de ciudad juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam 2022 jefes de ciudad juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam jef": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam jef 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam jefes": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam jefes 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam jefes de ciudad juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam jefes de ciudad juarez 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam jefes de ciudad juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam jefes de ciudad juárez 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam_2022_jef": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam_2022_jefes": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam_2022_jefes_de_ciudad_juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam_2022_jefes_de_ciudad_juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam_jef": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam_jef_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam_jefes": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam_jefes_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam_jefes_de_ciudad_juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam_jefes_de_ciudad_juarez_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam_jefes_de_ciudad_juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam_jefes_de_ciudad_juárez_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "jef 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "jef_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "jefes 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "jefes de ciudad juarez 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "jefes de ciudad juárez 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "jefes_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "jefes_de_ciudad_juarez_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "jefes_de_ciudad_juárez_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_JEF_2022"
+      ],
+      "choices": "Jefes de Ciudad Juárez (FAM, 2022) — `!stats FAM_JEF_2022`"
+    },
+    "fam 2022 pio": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "fam 2022 pioneros": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "fam 2022 pioneros de queretaro": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "fam 2022 pioneros de querétaro": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "fam pio 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "fam pioneros 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "fam pioneros de queretaro 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "fam pioneros de querétaro 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "fam_2022_pio": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "fam_2022_pioneros": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "fam_2022_pioneros_de_queretaro": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "fam_2022_pioneros_de_querétaro": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "fam_pio_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "fam_pioneros_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "fam_pioneros_de_queretaro_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "fam_pioneros_de_querétaro_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "pio 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "pio_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "pioneros 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "pioneros de queretaro 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "pioneros de querétaro 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "pioneros_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "pioneros_de_queretaro_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "pioneros_de_querétaro_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_PIO_2022"
+      ],
+      "choices": "Pioneros de Querétaro (FAM, 2022) — `!stats FAM_PIO_2022`"
+    },
+    "bul 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "bul_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "bulldogs 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "bulldogs de naucalpan 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "bulldogs edomex 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "bulldogs estado de mexico 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "bulldogs estado de méxico 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "bulldogs_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "bulldogs_de_naucalpan_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "bulldogs_edomex_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "bulldogs_estado_de_mexico_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "bulldogs_estado_de_méxico_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam 2022 bul": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam 2022 bulldogs": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam 2022 bulldogs de naucalpan": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam 2022 bulldogs edomex": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam 2022 bulldogs estado de mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam 2022 bulldogs estado de méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam bul 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam bulldogs 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam bulldogs de naucalpan 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam bulldogs edomex 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam bulldogs estado de mexico 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam bulldogs estado de méxico 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam_2022_bul": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam_2022_bulldogs": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam_2022_bulldogs_de_naucalpan": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam_2022_bulldogs_edomex": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam_2022_bulldogs_estado_de_mexico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam_2022_bulldogs_estado_de_méxico": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam_bul_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam_bulldogs_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam_bulldogs_de_naucalpan_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam_bulldogs_edomex_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam_bulldogs_estado_de_mexico_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam_bulldogs_estado_de_méxico_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_BUL_2022"
+      ],
+      "choices": "Bulldogs de Naucalpan (FAM, 2022) — `!stats FAM_BUL_2022`"
+    },
+    "fam 2022 tib": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam 2022 tiburones": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam 2022 tiburones de cancun": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam 2022 tiburones de cancún": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam tib": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam tib 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam tiburones": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam tiburones 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam tiburones de cancun": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam tiburones de cancun 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam tiburones de cancún": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam tiburones de cancún 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam_2022_tib": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam_2022_tiburones": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam_2022_tiburones_de_cancun": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam_2022_tiburones_de_cancún": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam_tib": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam_tib_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam_tiburones": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam_tiburones_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam_tiburones_de_cancun": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam_tiburones_de_cancun_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam_tiburones_de_cancún": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam_tiburones_de_cancún_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "tib": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "tib 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "tib_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "tiburones": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "tiburones 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "tiburones de cancun": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "tiburones de cancun 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "tiburones de cancún": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "tiburones de cancún 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "tiburones_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "tiburones_de_cancun": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "tiburones_de_cancun_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "tiburones_de_cancún": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "tiburones_de_cancún_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_TIB_2022"
+      ],
+      "choices": "Tiburones de Cancún (FAM, 2022) — `!stats FAM_TIB_2022`"
+    },
+    "fam 2022 rar": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam 2022 raramuris": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam 2022 raramuris ciudad juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam 2022 raramuris de ciudad juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam 2022 raramuris de juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam 2022 rarámuris": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam 2022 rarámuris ciudad juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam 2022 rarámuris de ciudad juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam 2022 rarámuris de juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam rar": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam rar 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam raramuris": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam raramuris 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam raramuris ciudad juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam raramuris ciudad juarez 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam raramuris de ciudad juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam raramuris de ciudad juarez 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam raramuris de juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam raramuris de juarez 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam rarámuris": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam rarámuris 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam rarámuris ciudad juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam rarámuris ciudad juárez 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam rarámuris de ciudad juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam rarámuris de ciudad juárez 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam rarámuris de juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam rarámuris de juárez 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_2022_rar": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_2022_raramuris": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_2022_raramuris_ciudad_juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_2022_raramuris_de_ciudad_juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_2022_raramuris_de_juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_2022_rarámuris": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_2022_rarámuris_ciudad_juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_2022_rarámuris_de_ciudad_juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_2022_rarámuris_de_juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_rar": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_rar_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_raramuris": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_raramuris_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_raramuris_ciudad_juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_raramuris_ciudad_juarez_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_raramuris_de_ciudad_juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_raramuris_de_ciudad_juarez_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_raramuris_de_juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_raramuris_de_juarez_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_rarámuris": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_rarámuris_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_rarámuris_ciudad_juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_rarámuris_ciudad_juárez_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_rarámuris_de_ciudad_juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_rarámuris_de_ciudad_juárez_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_rarámuris_de_juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "fam_rarámuris_de_juárez_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rar 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rar_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "raramuris": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "raramuris 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "raramuris ciudad juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "raramuris ciudad juarez 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "raramuris de ciudad juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "raramuris de ciudad juarez 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "raramuris de juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "raramuris de juarez 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "raramuris_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "raramuris_ciudad_juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "raramuris_ciudad_juarez_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "raramuris_de_ciudad_juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "raramuris_de_ciudad_juarez_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "raramuris_de_juarez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "raramuris_de_juarez_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rarámuris": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rarámuris 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rarámuris ciudad juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rarámuris ciudad juárez 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rarámuris de ciudad juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rarámuris de ciudad juárez 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rarámuris de juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rarámuris de juárez 2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rarámuris_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rarámuris_ciudad_juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rarámuris_ciudad_juárez_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rarámuris_de_ciudad_juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rarámuris_de_ciudad_juárez_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rarámuris_de_juárez": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
+    },
+    "rarámuris_de_juárez_2022": {
+      "count": 1,
+      "keys": [
+        "FAM_RAR_2022"
+      ],
+      "choices": "Rarámuris de Ciudad Juárez (FAM, 2022) — `!stats FAM_RAR_2022`"
     }
   },
   "teams": {
@@ -567539,6 +573518,216 @@
       "season": 2027,
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/lfa/pan.png",
       "file": "teams/historical/lfa_2027.json",
+      "position": 9
+    },
+    "FAM_PIO_2019": {
+      "id": "FAM_PIO",
+      "name": "Pioneros de Querétaro",
+      "code": "PIO",
+      "league": "FAM",
+      "season": 2019,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/lfa/pio.png",
+      "file": "teams/historical/fam_2019.json",
+      "position": 0
+    },
+    "FAM_CEN_2019": {
+      "id": "FAM_CEN",
+      "name": "Centauros de Ciudad Juárez",
+      "code": "CEN",
+      "league": "FAM",
+      "season": 2019,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fam/cen.png",
+      "file": "teams/historical/fam_2019.json",
+      "position": 1
+    },
+    "FAM_BUL_2019": {
+      "id": "FAM_BUL",
+      "name": "Bulldogs de Naucalpan",
+      "code": "BUL",
+      "league": "FAM",
+      "season": 2019,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fam/bul.png",
+      "file": "teams/historical/fam_2019.json",
+      "position": 2
+    },
+    "FAM_TEQ_2019": {
+      "id": "FAM_TEQ",
+      "name": "Tequileros de Jalisco",
+      "code": "TEQ",
+      "league": "FAM",
+      "season": 2019,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifa/Untitled26_20261218193417.png",
+      "file": "teams/historical/fam_2019.json",
+      "position": 3
+    },
+    "FAM_TIT_2019": {
+      "id": "FAM_TIT",
+      "name": "Titanes de la Ciudad de México",
+      "code": "TIT",
+      "league": "FAM",
+      "season": 2019,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fam/tit.png",
+      "file": "teams/historical/fam_2019.json",
+      "position": 4
+    },
+    "FAM_CAU_2020": {
+      "id": "FAM_CAU",
+      "name": "Caudillos de Chihuahua",
+      "code": "CAU",
+      "league": "FAM",
+      "season": 2020,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/lfa/cau.png",
+      "file": "teams/historical/fam_2020.json",
+      "position": 0
+    },
+    "FAM_TEQ_2020": {
+      "id": "FAM_TEQ",
+      "name": "Tequileros de Jalisco",
+      "code": "TEQ",
+      "league": "FAM",
+      "season": 2020,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifa/Untitled26_20261218193417.png",
+      "file": "teams/historical/fam_2020.json",
+      "position": 1
+    },
+    "FAM_BUL_2020": {
+      "id": "FAM_BUL",
+      "name": "Bulldogs de Naucalpan",
+      "code": "BUL",
+      "league": "FAM",
+      "season": 2020,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fam/bul.png",
+      "file": "teams/historical/fam_2020.json",
+      "position": 2
+    },
+    "FAM_MAR_2020": {
+      "id": "FAM_MAR",
+      "name": "Marlins de Los Cabos",
+      "code": "MAR",
+      "league": "FAM",
+      "season": 2020,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fam/mar.png",
+      "file": "teams/historical/fam_2020.json",
+      "position": 3
+    },
+    "FAM_ROJ_2020": {
+      "id": "FAM_ROJ",
+      "name": "Rojos de Lindavista",
+      "code": "ROJ",
+      "league": "FAM",
+      "season": 2020,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/lfa/red.png",
+      "file": "teams/historical/fam_2020.json",
+      "position": 4
+    },
+    "FAM_CEN_2020": {
+      "id": "FAM_CEN",
+      "name": "Centauros de Ciudad Juárez",
+      "code": "CEN",
+      "league": "FAM",
+      "season": 2020,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fam/cen.png",
+      "file": "teams/historical/fam_2020.json",
+      "position": 5
+    },
+    "FAM_ROJ_2022": {
+      "id": "FAM_ROJ",
+      "name": "Rojos de la Ciudad de México",
+      "code": "ROJ",
+      "league": "FAM",
+      "season": 2022,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/lfa/red.png",
+      "file": "teams/historical/fam_2022.json",
+      "position": 0
+    },
+    "FAM_PAR_2022": {
+      "id": "FAM_PAR",
+      "name": "Parrilleros de Monterrey",
+      "code": "PAR",
+      "league": "FAM",
+      "season": 2022,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fam/par.png",
+      "file": "teams/historical/fam_2022.json",
+      "position": 1
+    },
+    "FAM_CAU_2022": {
+      "id": "FAM_CAU",
+      "name": "Caudillos de Chihuahua",
+      "code": "CAU",
+      "league": "FAM",
+      "season": 2022,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/lfa/cau.png",
+      "file": "teams/historical/fam_2022.json",
+      "position": 2
+    },
+    "FAM_MAR_2022": {
+      "id": "FAM_MAR",
+      "name": "Marlins de Los Cabos",
+      "code": "MAR",
+      "league": "FAM",
+      "season": 2022,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fam/mar.png",
+      "file": "teams/historical/fam_2022.json",
+      "position": 3
+    },
+    "FAM_TEQ_2022": {
+      "id": "FAM_TEQ",
+      "name": "Tequileros de Jalisco",
+      "code": "TEQ",
+      "league": "FAM",
+      "season": 2022,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/ifa/Untitled26_20261218193417.png",
+      "file": "teams/historical/fam_2022.json",
+      "position": 4
+    },
+    "FAM_JEF_2022": {
+      "id": "FAM_JEF",
+      "name": "Jefes de Ciudad Juárez",
+      "code": "JEF",
+      "league": "FAM",
+      "season": 2022,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/lfa/jef.png",
+      "file": "teams/historical/fam_2022.json",
+      "position": 5
+    },
+    "FAM_PIO_2022": {
+      "id": "FAM_PIO",
+      "name": "Pioneros de Querétaro",
+      "code": "PIO",
+      "league": "FAM",
+      "season": 2022,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/lfa/pio.png",
+      "file": "teams/historical/fam_2022.json",
+      "position": 6
+    },
+    "FAM_BUL_2022": {
+      "id": "FAM_BUL",
+      "name": "Bulldogs de Naucalpan",
+      "code": "BUL",
+      "league": "FAM",
+      "season": 2022,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fam/bul.png",
+      "file": "teams/historical/fam_2022.json",
+      "position": 7
+    },
+    "FAM_TIB_2022": {
+      "id": "FAM_TIB",
+      "name": "Tiburones de Cancún",
+      "code": "TIB",
+      "league": "FAM",
+      "season": 2022,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fam/tib.png",
+      "file": "teams/historical/fam_2022.json",
+      "position": 8
+    },
+    "FAM_RAR_2022": {
+      "id": "FAM_RAR",
+      "name": "Rarámuris de Ciudad Juárez",
+      "code": "RAR",
+      "league": "FAM",
+      "season": 2022,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/fam/rar.png",
+      "file": "teams/historical/fam_2022.json",
       "position": 9
     }
   }
