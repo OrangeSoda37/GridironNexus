@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "league": "BALT",
+  "name": "Baltic League",
+  "country": "International",
+  "continent": "EU",
+  "season": 2022,
+  "season_label": "2022",
+  "default_ruleset": "AMERICAN",
+  "rating_version": "BALT_HIST_V1",
+  "season_status": "completed",
+  "champion": "Tallinn Kings",
+  "postseason": {
+    "champion": "Tallinn Kings"
+  },
+  "regular_season_games": [],
+  "playoff_games": [
+    {
+      "a": "VIL",
+      "b": "TAL",
+      "score_a": 12,
+      "score_b": 34,
+      "forfeit": false
+    }
+  ],
+  "coverage_note": "2018 game list used instead of conflicting published standings; 2023 incomplete; 2022 and 2026 regular standings only; 2026 updated scores differ from earlier graphic.",
+  "sources": [
+    "https://de.wikipedia.org/wiki/Baltic_League_(American_Football)",
+    "https://it.wikipedia.org/wiki/Baltic_League_2022",
+    "https://www.football-aktuell.de/cgi-bin/aschedule.pl?jahr=2025&rubrik=8069"
+  ],
+  "teams": [
+    {
+      "id": "BALT_TAL",
+      "code": "TAL",
+      "name": "Tallinn Kings",
+      "league": "BALT",
+      "country": "EST",
+      "continent": "EU",
+      "city": "Tallinn",
+      "season": 2022,
+      "season_label": "2022",
+      "franchise_id": "EST_TAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/tal.png",
+      "logo_source": "user supplied",
+      "emoji_name": "balt_tal",
+      "emoji_id": null,
+      "aliases": [
+        "Tallinn Kings",
+        "Tallinn Kings 2022",
+        "BALT_TAL",
+        "BALT_TAL_2022",
+        "BALT Tallinn Kings",
+        "BALT 2022 Tallinn Kings"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "BALT_HIST_V1",
+      "rating_basis": "Estimated from win rate and scoring margin, playoffs included, known forfeits excluded; no measured positional stats.",
+      "regular_season_record": {
+        "wins": 2,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 106,
+        "points_against": 85,
+        "games_played": 4
+      },
+      "champion": true,
+      "postseason": "champion",
+      "overall": 60,
+      "stats": {
+        "passing_offense": 61,
+        "rushing_offense": 62,
+        "passing_defense": 61,
+        "rushing_defense": 62,
+        "special_teams": 58,
+        "discipline": 59
+      },
+      "rating_rank": 1
+    },
+    {
+      "id": "BALT_VIL",
+      "code": "VIL",
+      "name": "Vilnius Iron Wolves",
+      "league": "BALT",
+      "country": "LTU",
+      "continent": "EU",
+      "city": "Vilnius",
+      "season": 2022,
+      "season_label": "2022",
+      "franchise_id": "LTU_VIL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/vil.png",
+      "logo_source": "user supplied",
+      "emoji_name": "balt_vil",
+      "emoji_id": null,
+      "aliases": [
+        "Vilnius Iron Wolves",
+        "Vilnius Iron Wolves 2022",
+        "BALT_VIL",
+        "BALT_VIL_2022",
+        "BALT Vilnius Iron Wolves",
+        "BALT 2022 Vilnius Iron Wolves"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "BALT_HIST_V1",
+      "rating_basis": "Estimated from win rate and scoring margin, playoffs included, known forfeits excluded; no measured positional stats.",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 101,
+        "points_against": 69,
+        "games_played": 4
+      },
+      "champion": false,
+      "postseason": "not champion",
+      "overall": 56,
+      "stats": {
+        "passing_offense": 56,
+        "rushing_offense": 57,
+        "passing_defense": 57,
+        "rushing_defense": 58,
+        "special_teams": 54,
+        "discipline": 55
+      },
+      "rating_rank": 2
+    },
+    {
+      "id": "BALT_KAU",
+      "code": "KAU",
+      "name": "Kaunas Dukes",
+      "league": "BALT",
+      "country": "LTU",
+      "continent": "EU",
+      "city": "Kaunas",
+      "season": 2022,
+      "season_label": "2022",
+      "franchise_id": "LTU_KAU",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/kau.png",
+      "logo_source": "user supplied",
+      "emoji_name": "balt_kau",
+      "emoji_id": null,
+      "aliases": [
+        "Kaunas Dukes",
+        "Kaunas Dukes 2022",
+        "BALT_KAU",
+        "BALT_KAU_2022",
+        "BALT Kaunas Dukes",
+        "BALT 2022 Kaunas Dukes"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "BALT_HIST_V1",
+      "rating_basis": "Estimated from win rate and scoring margin, playoffs included, known forfeits excluded; no measured positional stats.",
+      "regular_season_record": {
+        "wins": 1,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 52,
+        "points_against": 105,
+        "games_played": 4
+      },
+      "champion": false,
+      "postseason": "not champion",
+      "overall": 48,
+      "stats": {
+        "passing_offense": 47,
+        "rushing_offense": 48,
+        "passing_defense": 49,
+        "rushing_defense": 50,
+        "special_teams": 47,
+        "discipline": 48
+      },
+      "rating_rank": 3
+    }
+  ]
+}

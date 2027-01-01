@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "league": "BALT",
+  "name": "Baltic League",
+  "country": "International",
+  "continent": "EU",
+  "season": 2016,
+  "season_label": "2016",
+  "default_ruleset": "AMERICAN",
+  "rating_version": "BALT_HIST_V1",
+  "season_status": "completed",
+  "champion": "Minsk Zubrs",
+  "postseason": {
+    "champion": "Minsk Zubrs"
+  },
+  "regular_season_games": [],
+  "playoff_games": [
+    {
+      "a": "KOT",
+      "b": "LIO",
+      "score_a": 39,
+      "score_b": 0,
+      "forfeit": false
+    },
+    {
+      "a": "KOZ",
+      "b": "ZUB",
+      "score_a": 6,
+      "score_b": 20,
+      "forfeit": false
+    },
+    {
+      "a": "LIO",
+      "b": "KOZ",
+      "score_a": 12,
+      "score_b": 13,
+      "forfeit": false
+    },
+    {
+      "a": "KOT",
+      "b": "ZUB",
+      "score_a": 0,
+      "score_b": 38,
+      "forfeit": false
+    }
+  ],
+  "coverage_note": "2018 game list used instead of conflicting published standings; 2023 incomplete; 2022 and 2026 regular standings only; 2026 updated scores differ from earlier graphic.",
+  "sources": [
+    "https://de.wikipedia.org/wiki/Baltic_League_(American_Football)",
+    "https://it.wikipedia.org/wiki/Baltic_League_2016",
+    "https://www.football-aktuell.de/cgi-bin/aschedule.pl?jahr=2025&rubrik=8069"
+  ],
+  "teams": [
+    {
+      "id": "BALT_ZUB",
+      "code": "ZUB",
+      "name": "Minsk Zubrs",
+      "league": "BALT",
+      "country": "BLR",
+      "continent": "EU",
+      "city": "Minsk",
+      "season": 2016,
+      "season_label": "2016",
+      "franchise_id": "BLR_ZUB",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/zub.png",
+      "logo_source": "user supplied",
+      "emoji_name": "balt_zub",
+      "emoji_id": null,
+      "aliases": [
+        "Minsk Zubrs",
+        "Minsk Zubrs 2016",
+        "BALT_ZUB",
+        "BALT_ZUB_2016",
+        "BALT Minsk Zubrs",
+        "BALT 2016 Minsk Zubrs"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "BALT_HIST_V1",
+      "rating_basis": "Estimated from win rate and scoring margin, playoffs included, known forfeits excluded; no measured positional stats.",
+      "regular_season_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0,
+        "games_played": 0
+      },
+      "champion": true,
+      "postseason": "champion",
+      "overall": 68,
+      "stats": {
+        "passing_offense": 67,
+        "rushing_offense": 68,
+        "passing_defense": 70,
+        "rushing_defense": 71,
+        "special_teams": 64,
+        "discipline": 65
+      },
+      "rating_rank": 1
+    },
+    {
+      "id": "BALT_KOT",
+      "code": "KOT",
+      "name": "Kotka Eagles",
+      "league": "BALT",
+      "country": "FIN",
+      "continent": "EU",
+      "city": "Kotka",
+      "season": 2016,
+      "season_label": "2016",
+      "franchise_id": "FIN_KOT",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/kot.png",
+      "logo_source": "user supplied",
+      "emoji_name": "balt_kot",
+      "emoji_id": null,
+      "aliases": [
+        "Kotka Eagles",
+        "Kotka Eagles 2016",
+        "BALT_KOT",
+        "BALT_KOT_2016",
+        "BALT Kotka Eagles",
+        "BALT 2016 Kotka Eagles"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "BALT_HIST_V1",
+      "rating_basis": "Estimated from win rate and scoring margin, playoffs included, known forfeits excluded; no measured positional stats.",
+      "regular_season_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0,
+        "games_played": 0
+      },
+      "champion": false,
+      "postseason": "not champion",
+      "overall": 54,
+      "stats": {
+        "passing_offense": 53,
+        "rushing_offense": 54,
+        "passing_defense": 55,
+        "rushing_defense": 56,
+        "special_teams": 52,
+        "discipline": 53
+      },
+      "rating_rank": 2
+    },
+    {
+      "id": "BALT_KOZ",
+      "code": "KOZ",
+      "name": "Kozły Poznań",
+      "league": "BALT",
+      "country": "POL",
+      "continent": "EU",
+      "city": "Kozły",
+      "season": 2016,
+      "season_label": "2016",
+      "franchise_id": "POL_KOZ",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/koz.png",
+      "logo_source": "user supplied",
+      "emoji_name": "balt_koz",
+      "emoji_id": null,
+      "aliases": [
+        "Kozły Poznań",
+        "Kozły Poznań 2016",
+        "BALT_KOZ",
+        "BALT_KOZ_2016",
+        "BALT Kozły Poznań",
+        "BALT 2016 Kozły Poznań"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "BALT_HIST_V1",
+      "rating_basis": "Estimated from win rate and scoring margin, playoffs included, known forfeits excluded; no measured positional stats.",
+      "regular_season_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0,
+        "games_played": 0
+      },
+      "champion": false,
+      "postseason": "not champion",
+      "overall": 54,
+      "stats": {
+        "passing_offense": 51,
+        "rushing_offense": 52,
+        "passing_defense": 56,
+        "rushing_defense": 57,
+        "special_teams": 52,
+        "discipline": 53
+      },
+      "rating_rank": 3
+    },
+    {
+      "id": "BALT_LIO",
+      "code": "LIO",
+      "name": "Riga Lions",
+      "league": "BALT",
+      "country": "LVA",
+      "continent": "EU",
+      "city": "Riga",
+      "season": 2016,
+      "season_label": "2016",
+      "franchise_id": "LVA_LIO",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/lio.png",
+      "logo_source": "user supplied",
+      "emoji_name": "balt_lio",
+      "emoji_id": null,
+      "aliases": [
+        "Riga Lions",
+        "Riga Lions 2016",
+        "BALT_LIO",
+        "BALT_LIO_2016",
+        "BALT Riga Lions",
+        "BALT 2016 Riga Lions"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "BALT_HIST_V1",
+      "rating_basis": "Estimated from win rate and scoring margin, playoffs included, known forfeits excluded; no measured positional stats.",
+      "regular_season_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 0,
+        "games_played": 0
+      },
+      "champion": false,
+      "postseason": "not champion",
+      "overall": 44,
+      "stats": {
+        "passing_offense": 42,
+        "rushing_offense": 43,
+        "passing_defense": 46,
+        "rushing_defense": 47,
+        "special_teams": 44,
+        "discipline": 45
+      },
+      "rating_rank": 4
+    }
+  ]
+}

@@ -94993,18 +94993,20 @@
       "choices": "Estonia (INT, 2026) — `!stats INT_EST_2026`"
     },
     "team_estonia": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "INT_EST_2026"
+        "INT_EST_2026",
+        "BALT_EST_2018"
       ],
-      "choices": "Estonia (INT, 2026) — `!stats INT_EST_2026`"
+      "choices": "Estonia (INT, 2026) — `!stats INT_EST_2026`\nTeam Estonia (BALT, 2018) — `!stats BALT_EST_2018`"
     },
     "team estonia": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "INT_EST_2026"
+        "INT_EST_2026",
+        "BALT_EST_2018"
       ],
-      "choices": "Estonia (INT, 2026) — `!stats INT_EST_2026`"
+      "choices": "Estonia (INT, 2026) — `!stats INT_EST_2026`\nTeam Estonia (BALT, 2018) — `!stats BALT_EST_2018`"
     },
     "int_estonia": {
       "count": 1,
@@ -305823,18 +305825,20 @@
       "choices": "Donetsk Scythians (EFL, 1996) — `!stats EFL_DSC_1996`"
     },
     "minsk zubrs": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BALT_ZUB_2016",
         "EFL_MIZ_1996"
       ],
-      "choices": "Minsk Zubrs (EFL, 1996) — `!stats EFL_MIZ_1996`"
+      "choices": "Minsk Zubrs (BALT, 2016) — `!stats BALT_ZUB_2016`\nMinsk Zubrs (EFL, 1996) — `!stats EFL_MIZ_1996`"
     },
     "minsk_zubrs": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "BALT_ZUB_2016",
         "EFL_MIZ_1996"
       ],
-      "choices": "Minsk Zubrs (EFL, 1996) — `!stats EFL_MIZ_1996`"
+      "choices": "Minsk Zubrs (BALT, 2016) — `!stats BALT_ZUB_2016`\nMinsk Zubrs (EFL, 1996) — `!stats EFL_MIZ_1996`"
     },
     "minsk zubrs 1996": {
       "count": 1,
@@ -546888,6 +546892,2149 @@
         "DSDK_DRG_2026"
       ],
       "choices": "Holstebro Dragons (DSDK, 2026) — `!stats DSDK_DRG_2026`"
+    },
+    "balt 2013 tartu titans": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2013"
+      ],
+      "choices": "Tartu Titans (BALT, 2013) — `!stats BALT_TAR_2013`"
+    },
+    "balt tartu titans": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2026"
+      ],
+      "choices": "Tartu Titans (BALT, 2026) — `!stats BALT_TAR_2026`",
+      "all_keys": [
+        "BALT_TAR_2026",
+        "BALT_TAR_2025",
+        "BALT_TAR_2015",
+        "BALT_TAR_2013"
+      ]
+    },
+    "balt_2013_tartu_titans": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2013"
+      ],
+      "choices": "Tartu Titans (BALT, 2013) — `!stats BALT_TAR_2013`"
+    },
+    "balt_tar": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2026"
+      ],
+      "choices": "Tartu Titans (BALT, 2026) — `!stats BALT_TAR_2026`",
+      "all_keys": [
+        "BALT_TAR_2026",
+        "BALT_TAR_2025",
+        "BALT_TAR_2015",
+        "BALT_TAR_2013"
+      ]
+    },
+    "balt_tar_2013": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2013"
+      ],
+      "choices": "Tartu Titans (BALT, 2013) — `!stats BALT_TAR_2013`"
+    },
+    "balt_tartu_titans": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2026"
+      ],
+      "choices": "Tartu Titans (BALT, 2026) — `!stats BALT_TAR_2026`",
+      "all_keys": [
+        "BALT_TAR_2026",
+        "BALT_TAR_2025",
+        "BALT_TAR_2015",
+        "BALT_TAR_2013"
+      ]
+    },
+    "tartu titans": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2026"
+      ],
+      "choices": "Tartu Titans (BALT, 2026) — `!stats BALT_TAR_2026`",
+      "all_keys": [
+        "BALT_TAR_2026",
+        "BALT_TAR_2025",
+        "BALT_TAR_2015",
+        "BALT_TAR_2013"
+      ]
+    },
+    "tartu titans 2013": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2013"
+      ],
+      "choices": "Tartu Titans (BALT, 2013) — `!stats BALT_TAR_2013`"
+    },
+    "tartu_titans": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2026"
+      ],
+      "choices": "Tartu Titans (BALT, 2026) — `!stats BALT_TAR_2026`",
+      "all_keys": [
+        "BALT_TAR_2026",
+        "BALT_TAR_2025",
+        "BALT_TAR_2015",
+        "BALT_TAR_2013"
+      ]
+    },
+    "tartu_titans_2013": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2013"
+      ],
+      "choices": "Tartu Titans (BALT, 2013) — `!stats BALT_TAR_2013`"
+    },
+    "balt 2013 riga mad dogs": {
+      "count": 1,
+      "keys": [
+        "BALT_MAD_2013"
+      ],
+      "choices": "Riga Mad Dogs (BALT, 2013) — `!stats BALT_MAD_2013`"
+    },
+    "balt riga mad dogs": {
+      "count": 1,
+      "keys": [
+        "BALT_MAD_2013"
+      ],
+      "choices": "Riga Mad Dogs (BALT, 2013) — `!stats BALT_MAD_2013`"
+    },
+    "balt_2013_riga_mad_dogs": {
+      "count": 1,
+      "keys": [
+        "BALT_MAD_2013"
+      ],
+      "choices": "Riga Mad Dogs (BALT, 2013) — `!stats BALT_MAD_2013`"
+    },
+    "balt_mad": {
+      "count": 1,
+      "keys": [
+        "BALT_MAD_2013"
+      ],
+      "choices": "Riga Mad Dogs (BALT, 2013) — `!stats BALT_MAD_2013`"
+    },
+    "balt_mad_2013": {
+      "count": 1,
+      "keys": [
+        "BALT_MAD_2013"
+      ],
+      "choices": "Riga Mad Dogs (BALT, 2013) — `!stats BALT_MAD_2013`"
+    },
+    "balt_riga_mad_dogs": {
+      "count": 1,
+      "keys": [
+        "BALT_MAD_2013"
+      ],
+      "choices": "Riga Mad Dogs (BALT, 2013) — `!stats BALT_MAD_2013`"
+    },
+    "riga mad dogs": {
+      "count": 1,
+      "keys": [
+        "BALT_MAD_2013"
+      ],
+      "choices": "Riga Mad Dogs (BALT, 2013) — `!stats BALT_MAD_2013`"
+    },
+    "riga mad dogs 2013": {
+      "count": 1,
+      "keys": [
+        "BALT_MAD_2013"
+      ],
+      "choices": "Riga Mad Dogs (BALT, 2013) — `!stats BALT_MAD_2013`"
+    },
+    "riga_mad_dogs": {
+      "count": 1,
+      "keys": [
+        "BALT_MAD_2013"
+      ],
+      "choices": "Riga Mad Dogs (BALT, 2013) — `!stats BALT_MAD_2013`"
+    },
+    "riga_mad_dogs_2013": {
+      "count": 1,
+      "keys": [
+        "BALT_MAD_2013"
+      ],
+      "choices": "Riga Mad Dogs (BALT, 2013) — `!stats BALT_MAD_2013`"
+    },
+    "balt 2013 saldus warriors": {
+      "count": 1,
+      "keys": [
+        "BALT_SAL_2013"
+      ],
+      "choices": "Saldus Warriors (BALT, 2013) — `!stats BALT_SAL_2013`"
+    },
+    "balt saldus warriors": {
+      "count": 1,
+      "keys": [
+        "BALT_SAL_2013"
+      ],
+      "choices": "Saldus Warriors (BALT, 2013) — `!stats BALT_SAL_2013`"
+    },
+    "balt_2013_saldus_warriors": {
+      "count": 1,
+      "keys": [
+        "BALT_SAL_2013"
+      ],
+      "choices": "Saldus Warriors (BALT, 2013) — `!stats BALT_SAL_2013`"
+    },
+    "balt_sal": {
+      "count": 1,
+      "keys": [
+        "BALT_SAL_2013"
+      ],
+      "choices": "Saldus Warriors (BALT, 2013) — `!stats BALT_SAL_2013`"
+    },
+    "balt_sal_2013": {
+      "count": 1,
+      "keys": [
+        "BALT_SAL_2013"
+      ],
+      "choices": "Saldus Warriors (BALT, 2013) — `!stats BALT_SAL_2013`"
+    },
+    "balt_saldus_warriors": {
+      "count": 1,
+      "keys": [
+        "BALT_SAL_2013"
+      ],
+      "choices": "Saldus Warriors (BALT, 2013) — `!stats BALT_SAL_2013`"
+    },
+    "saldus warriors": {
+      "count": 1,
+      "keys": [
+        "BALT_SAL_2013"
+      ],
+      "choices": "Saldus Warriors (BALT, 2013) — `!stats BALT_SAL_2013`"
+    },
+    "saldus warriors 2013": {
+      "count": 1,
+      "keys": [
+        "BALT_SAL_2013"
+      ],
+      "choices": "Saldus Warriors (BALT, 2013) — `!stats BALT_SAL_2013`"
+    },
+    "saldus_warriors": {
+      "count": 1,
+      "keys": [
+        "BALT_SAL_2013"
+      ],
+      "choices": "Saldus Warriors (BALT, 2013) — `!stats BALT_SAL_2013`"
+    },
+    "saldus_warriors_2013": {
+      "count": 1,
+      "keys": [
+        "BALT_SAL_2013"
+      ],
+      "choices": "Saldus Warriors (BALT, 2013) — `!stats BALT_SAL_2013`"
+    },
+    "balt 2015 tartu titans": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2015"
+      ],
+      "choices": "Tartu Titans (BALT, 2015) — `!stats BALT_TAR_2015`"
+    },
+    "balt_2015_tartu_titans": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2015"
+      ],
+      "choices": "Tartu Titans (BALT, 2015) — `!stats BALT_TAR_2015`"
+    },
+    "balt_tar_2015": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2015"
+      ],
+      "choices": "Tartu Titans (BALT, 2015) — `!stats BALT_TAR_2015`"
+    },
+    "tartu titans 2015": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2015"
+      ],
+      "choices": "Tartu Titans (BALT, 2015) — `!stats BALT_TAR_2015`"
+    },
+    "tartu_titans_2015": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2015"
+      ],
+      "choices": "Tartu Titans (BALT, 2015) — `!stats BALT_TAR_2015`"
+    },
+    "balt 2015 riga lions": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2015"
+      ],
+      "choices": "Riga Lions (BALT, 2015) — `!stats BALT_LIO_2015`"
+    },
+    "balt riga lions": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2018"
+      ],
+      "choices": "Riga Lions (BALT, 2018) — `!stats BALT_LIO_2018`",
+      "all_keys": [
+        "BALT_LIO_2018",
+        "BALT_LIO_2016",
+        "BALT_LIO_2015"
+      ]
+    },
+    "balt_2015_riga_lions": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2015"
+      ],
+      "choices": "Riga Lions (BALT, 2015) — `!stats BALT_LIO_2015`"
+    },
+    "balt_lio": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2018"
+      ],
+      "choices": "Riga Lions (BALT, 2018) — `!stats BALT_LIO_2018`",
+      "all_keys": [
+        "BALT_LIO_2018",
+        "BALT_LIO_2016",
+        "BALT_LIO_2015"
+      ]
+    },
+    "balt_lio_2015": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2015"
+      ],
+      "choices": "Riga Lions (BALT, 2015) — `!stats BALT_LIO_2015`"
+    },
+    "balt_riga_lions": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2018"
+      ],
+      "choices": "Riga Lions (BALT, 2018) — `!stats BALT_LIO_2018`",
+      "all_keys": [
+        "BALT_LIO_2018",
+        "BALT_LIO_2016",
+        "BALT_LIO_2015"
+      ]
+    },
+    "riga lions": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2018"
+      ],
+      "choices": "Riga Lions (BALT, 2018) — `!stats BALT_LIO_2018`",
+      "all_keys": [
+        "BALT_LIO_2018",
+        "BALT_LIO_2016",
+        "BALT_LIO_2015"
+      ]
+    },
+    "riga lions 2015": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2015"
+      ],
+      "choices": "Riga Lions (BALT, 2015) — `!stats BALT_LIO_2015`"
+    },
+    "riga_lions": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2018"
+      ],
+      "choices": "Riga Lions (BALT, 2018) — `!stats BALT_LIO_2018`",
+      "all_keys": [
+        "BALT_LIO_2018",
+        "BALT_LIO_2016",
+        "BALT_LIO_2015"
+      ]
+    },
+    "riga_lions_2015": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2015"
+      ],
+      "choices": "Riga Lions (BALT, 2015) — `!stats BALT_LIO_2015`"
+    },
+    "balt 2015 vitebsk lynxes": {
+      "count": 1,
+      "keys": [
+        "BALT_VIT_2015"
+      ],
+      "choices": "Vitebsk Lynxes (BALT, 2015) — `!stats BALT_VIT_2015`"
+    },
+    "balt vitebsk lynxes": {
+      "count": 1,
+      "keys": [
+        "BALT_VIT_2015"
+      ],
+      "choices": "Vitebsk Lynxes (BALT, 2015) — `!stats BALT_VIT_2015`"
+    },
+    "balt_2015_vitebsk_lynxes": {
+      "count": 1,
+      "keys": [
+        "BALT_VIT_2015"
+      ],
+      "choices": "Vitebsk Lynxes (BALT, 2015) — `!stats BALT_VIT_2015`"
+    },
+    "balt_vit": {
+      "count": 1,
+      "keys": [
+        "BALT_VIT_2015"
+      ],
+      "choices": "Vitebsk Lynxes (BALT, 2015) — `!stats BALT_VIT_2015`"
+    },
+    "balt_vit_2015": {
+      "count": 1,
+      "keys": [
+        "BALT_VIT_2015"
+      ],
+      "choices": "Vitebsk Lynxes (BALT, 2015) — `!stats BALT_VIT_2015`"
+    },
+    "balt_vitebsk_lynxes": {
+      "count": 1,
+      "keys": [
+        "BALT_VIT_2015"
+      ],
+      "choices": "Vitebsk Lynxes (BALT, 2015) — `!stats BALT_VIT_2015`"
+    },
+    "vitebsk lynxes": {
+      "count": 1,
+      "keys": [
+        "BALT_VIT_2015"
+      ],
+      "choices": "Vitebsk Lynxes (BALT, 2015) — `!stats BALT_VIT_2015`"
+    },
+    "vitebsk lynxes 2015": {
+      "count": 1,
+      "keys": [
+        "BALT_VIT_2015"
+      ],
+      "choices": "Vitebsk Lynxes (BALT, 2015) — `!stats BALT_VIT_2015`"
+    },
+    "vitebsk_lynxes": {
+      "count": 1,
+      "keys": [
+        "BALT_VIT_2015"
+      ],
+      "choices": "Vitebsk Lynxes (BALT, 2015) — `!stats BALT_VIT_2015`"
+    },
+    "vitebsk_lynxes_2015": {
+      "count": 1,
+      "keys": [
+        "BALT_VIT_2015"
+      ],
+      "choices": "Vitebsk Lynxes (BALT, 2015) — `!stats BALT_VIT_2015`"
+    },
+    "balt 2015 grodno barbarians": {
+      "count": 1,
+      "keys": [
+        "BALT_GRO_2015"
+      ],
+      "choices": "Grodno Barbarians (BALT, 2015) — `!stats BALT_GRO_2015`"
+    },
+    "balt grodno barbarians": {
+      "count": 1,
+      "keys": [
+        "BALT_GRO_2015"
+      ],
+      "choices": "Grodno Barbarians (BALT, 2015) — `!stats BALT_GRO_2015`"
+    },
+    "balt_2015_grodno_barbarians": {
+      "count": 1,
+      "keys": [
+        "BALT_GRO_2015"
+      ],
+      "choices": "Grodno Barbarians (BALT, 2015) — `!stats BALT_GRO_2015`"
+    },
+    "balt_gro": {
+      "count": 1,
+      "keys": [
+        "BALT_GRO_2015"
+      ],
+      "choices": "Grodno Barbarians (BALT, 2015) — `!stats BALT_GRO_2015`"
+    },
+    "balt_gro_2015": {
+      "count": 1,
+      "keys": [
+        "BALT_GRO_2015"
+      ],
+      "choices": "Grodno Barbarians (BALT, 2015) — `!stats BALT_GRO_2015`"
+    },
+    "balt_grodno_barbarians": {
+      "count": 1,
+      "keys": [
+        "BALT_GRO_2015"
+      ],
+      "choices": "Grodno Barbarians (BALT, 2015) — `!stats BALT_GRO_2015`"
+    },
+    "grodno barbarians": {
+      "count": 1,
+      "keys": [
+        "BALT_GRO_2015"
+      ],
+      "choices": "Grodno Barbarians (BALT, 2015) — `!stats BALT_GRO_2015`"
+    },
+    "grodno barbarians 2015": {
+      "count": 1,
+      "keys": [
+        "BALT_GRO_2015"
+      ],
+      "choices": "Grodno Barbarians (BALT, 2015) — `!stats BALT_GRO_2015`"
+    },
+    "grodno_barbarians": {
+      "count": 1,
+      "keys": [
+        "BALT_GRO_2015"
+      ],
+      "choices": "Grodno Barbarians (BALT, 2015) — `!stats BALT_GRO_2015`"
+    },
+    "grodno_barbarians_2015": {
+      "count": 1,
+      "keys": [
+        "BALT_GRO_2015"
+      ],
+      "choices": "Grodno Barbarians (BALT, 2015) — `!stats BALT_GRO_2015`"
+    },
+    "balt 2015 minsk pagans": {
+      "count": 1,
+      "keys": [
+        "BALT_PAG_2015"
+      ],
+      "choices": "Minsk Pagans (BALT, 2015) — `!stats BALT_PAG_2015`"
+    },
+    "balt minsk pagans": {
+      "count": 1,
+      "keys": [
+        "BALT_PAG_2015"
+      ],
+      "choices": "Minsk Pagans (BALT, 2015) — `!stats BALT_PAG_2015`"
+    },
+    "balt_2015_minsk_pagans": {
+      "count": 1,
+      "keys": [
+        "BALT_PAG_2015"
+      ],
+      "choices": "Minsk Pagans (BALT, 2015) — `!stats BALT_PAG_2015`"
+    },
+    "balt_minsk_pagans": {
+      "count": 1,
+      "keys": [
+        "BALT_PAG_2015"
+      ],
+      "choices": "Minsk Pagans (BALT, 2015) — `!stats BALT_PAG_2015`"
+    },
+    "balt_pag": {
+      "count": 1,
+      "keys": [
+        "BALT_PAG_2015"
+      ],
+      "choices": "Minsk Pagans (BALT, 2015) — `!stats BALT_PAG_2015`"
+    },
+    "balt_pag_2015": {
+      "count": 1,
+      "keys": [
+        "BALT_PAG_2015"
+      ],
+      "choices": "Minsk Pagans (BALT, 2015) — `!stats BALT_PAG_2015`"
+    },
+    "minsk pagans": {
+      "count": 1,
+      "keys": [
+        "BALT_PAG_2015"
+      ],
+      "choices": "Minsk Pagans (BALT, 2015) — `!stats BALT_PAG_2015`"
+    },
+    "minsk pagans 2015": {
+      "count": 1,
+      "keys": [
+        "BALT_PAG_2015"
+      ],
+      "choices": "Minsk Pagans (BALT, 2015) — `!stats BALT_PAG_2015`"
+    },
+    "minsk_pagans": {
+      "count": 1,
+      "keys": [
+        "BALT_PAG_2015"
+      ],
+      "choices": "Minsk Pagans (BALT, 2015) — `!stats BALT_PAG_2015`"
+    },
+    "minsk_pagans_2015": {
+      "count": 1,
+      "keys": [
+        "BALT_PAG_2015"
+      ],
+      "choices": "Minsk Pagans (BALT, 2015) — `!stats BALT_PAG_2015`"
+    },
+    "balt 2016 minsk zubrs": {
+      "count": 1,
+      "keys": [
+        "BALT_ZUB_2016"
+      ],
+      "choices": "Minsk Zubrs (BALT, 2016) — `!stats BALT_ZUB_2016`"
+    },
+    "balt minsk zubrs": {
+      "count": 1,
+      "keys": [
+        "BALT_ZUB_2016"
+      ],
+      "choices": "Minsk Zubrs (BALT, 2016) — `!stats BALT_ZUB_2016`"
+    },
+    "balt_2016_minsk_zubrs": {
+      "count": 1,
+      "keys": [
+        "BALT_ZUB_2016"
+      ],
+      "choices": "Minsk Zubrs (BALT, 2016) — `!stats BALT_ZUB_2016`"
+    },
+    "balt_minsk_zubrs": {
+      "count": 1,
+      "keys": [
+        "BALT_ZUB_2016"
+      ],
+      "choices": "Minsk Zubrs (BALT, 2016) — `!stats BALT_ZUB_2016`"
+    },
+    "balt_zub": {
+      "count": 1,
+      "keys": [
+        "BALT_ZUB_2016"
+      ],
+      "choices": "Minsk Zubrs (BALT, 2016) — `!stats BALT_ZUB_2016`"
+    },
+    "balt_zub_2016": {
+      "count": 1,
+      "keys": [
+        "BALT_ZUB_2016"
+      ],
+      "choices": "Minsk Zubrs (BALT, 2016) — `!stats BALT_ZUB_2016`"
+    },
+    "minsk zubrs 2016": {
+      "count": 1,
+      "keys": [
+        "BALT_ZUB_2016"
+      ],
+      "choices": "Minsk Zubrs (BALT, 2016) — `!stats BALT_ZUB_2016`"
+    },
+    "minsk_zubrs_2016": {
+      "count": 1,
+      "keys": [
+        "BALT_ZUB_2016"
+      ],
+      "choices": "Minsk Zubrs (BALT, 2016) — `!stats BALT_ZUB_2016`"
+    },
+    "balt 2016 kotka eagles": {
+      "count": 1,
+      "keys": [
+        "BALT_KOT_2016"
+      ],
+      "choices": "Kotka Eagles (BALT, 2016) — `!stats BALT_KOT_2016`"
+    },
+    "balt kotka eagles": {
+      "count": 1,
+      "keys": [
+        "BALT_KOT_2016"
+      ],
+      "choices": "Kotka Eagles (BALT, 2016) — `!stats BALT_KOT_2016`"
+    },
+    "balt_2016_kotka_eagles": {
+      "count": 1,
+      "keys": [
+        "BALT_KOT_2016"
+      ],
+      "choices": "Kotka Eagles (BALT, 2016) — `!stats BALT_KOT_2016`"
+    },
+    "balt_kot": {
+      "count": 1,
+      "keys": [
+        "BALT_KOT_2016"
+      ],
+      "choices": "Kotka Eagles (BALT, 2016) — `!stats BALT_KOT_2016`"
+    },
+    "balt_kot_2016": {
+      "count": 1,
+      "keys": [
+        "BALT_KOT_2016"
+      ],
+      "choices": "Kotka Eagles (BALT, 2016) — `!stats BALT_KOT_2016`"
+    },
+    "balt_kotka_eagles": {
+      "count": 1,
+      "keys": [
+        "BALT_KOT_2016"
+      ],
+      "choices": "Kotka Eagles (BALT, 2016) — `!stats BALT_KOT_2016`"
+    },
+    "kotka eagles": {
+      "count": 1,
+      "keys": [
+        "BALT_KOT_2016"
+      ],
+      "choices": "Kotka Eagles (BALT, 2016) — `!stats BALT_KOT_2016`"
+    },
+    "kotka eagles 2016": {
+      "count": 1,
+      "keys": [
+        "BALT_KOT_2016"
+      ],
+      "choices": "Kotka Eagles (BALT, 2016) — `!stats BALT_KOT_2016`"
+    },
+    "kotka_eagles": {
+      "count": 1,
+      "keys": [
+        "BALT_KOT_2016"
+      ],
+      "choices": "Kotka Eagles (BALT, 2016) — `!stats BALT_KOT_2016`"
+    },
+    "kotka_eagles_2016": {
+      "count": 1,
+      "keys": [
+        "BALT_KOT_2016"
+      ],
+      "choices": "Kotka Eagles (BALT, 2016) — `!stats BALT_KOT_2016`"
+    },
+    "balt 2016 kozły poznan": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "balt 2016 kozły poznań": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "balt kozły poznan": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "balt kozły poznań": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "balt_2016_kozły_poznan": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "balt_2016_kozły_poznań": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "balt_koz": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "balt_koz_2016": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "balt_kozły_poznan": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "balt_kozły_poznań": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "kozły poznan": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "kozły poznan 2016": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "kozły poznań": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "kozły poznań 2016": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "kozły_poznan": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "kozły_poznan_2016": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "kozły_poznań": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "kozły_poznań_2016": {
+      "count": 1,
+      "keys": [
+        "BALT_KOZ_2016"
+      ],
+      "choices": "Kozły Poznań (BALT, 2016) — `!stats BALT_KOZ_2016`"
+    },
+    "balt 2016 riga lions": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2016"
+      ],
+      "choices": "Riga Lions (BALT, 2016) — `!stats BALT_LIO_2016`"
+    },
+    "balt_2016_riga_lions": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2016"
+      ],
+      "choices": "Riga Lions (BALT, 2016) — `!stats BALT_LIO_2016`"
+    },
+    "balt_lio_2016": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2016"
+      ],
+      "choices": "Riga Lions (BALT, 2016) — `!stats BALT_LIO_2016`"
+    },
+    "riga lions 2016": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2016"
+      ],
+      "choices": "Riga Lions (BALT, 2016) — `!stats BALT_LIO_2016`"
+    },
+    "riga_lions_2016": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2016"
+      ],
+      "choices": "Riga Lions (BALT, 2016) — `!stats BALT_LIO_2016`"
+    },
+    "balt 2018 riga lions": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2018"
+      ],
+      "choices": "Riga Lions (BALT, 2018) — `!stats BALT_LIO_2018`"
+    },
+    "balt_2018_riga_lions": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2018"
+      ],
+      "choices": "Riga Lions (BALT, 2018) — `!stats BALT_LIO_2018`"
+    },
+    "balt_lio_2018": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2018"
+      ],
+      "choices": "Riga Lions (BALT, 2018) — `!stats BALT_LIO_2018`"
+    },
+    "riga lions 2018": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2018"
+      ],
+      "choices": "Riga Lions (BALT, 2018) — `!stats BALT_LIO_2018`"
+    },
+    "riga_lions_2018": {
+      "count": 1,
+      "keys": [
+        "BALT_LIO_2018"
+      ],
+      "choices": "Riga Lions (BALT, 2018) — `!stats BALT_LIO_2018`"
+    },
+    "balt 2018 team estonia": {
+      "count": 1,
+      "keys": [
+        "BALT_EST_2018"
+      ],
+      "choices": "Team Estonia (BALT, 2018) — `!stats BALT_EST_2018`"
+    },
+    "balt team estonia": {
+      "count": 1,
+      "keys": [
+        "BALT_EST_2018"
+      ],
+      "choices": "Team Estonia (BALT, 2018) — `!stats BALT_EST_2018`"
+    },
+    "balt_2018_team_estonia": {
+      "count": 1,
+      "keys": [
+        "BALT_EST_2018"
+      ],
+      "choices": "Team Estonia (BALT, 2018) — `!stats BALT_EST_2018`"
+    },
+    "balt_est": {
+      "count": 1,
+      "keys": [
+        "BALT_EST_2018"
+      ],
+      "choices": "Team Estonia (BALT, 2018) — `!stats BALT_EST_2018`"
+    },
+    "balt_est_2018": {
+      "count": 1,
+      "keys": [
+        "BALT_EST_2018"
+      ],
+      "choices": "Team Estonia (BALT, 2018) — `!stats BALT_EST_2018`"
+    },
+    "balt_team_estonia": {
+      "count": 1,
+      "keys": [
+        "BALT_EST_2018"
+      ],
+      "choices": "Team Estonia (BALT, 2018) — `!stats BALT_EST_2018`"
+    },
+    "team estonia 2018": {
+      "count": 1,
+      "keys": [
+        "BALT_EST_2018"
+      ],
+      "choices": "Team Estonia (BALT, 2018) — `!stats BALT_EST_2018`"
+    },
+    "team_estonia_2018": {
+      "count": 1,
+      "keys": [
+        "BALT_EST_2018"
+      ],
+      "choices": "Team Estonia (BALT, 2018) — `!stats BALT_EST_2018`"
+    },
+    "balt 2018 vilnius iron wolves": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2018"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2018) — `!stats BALT_VIL_2018`"
+    },
+    "balt vilnius iron wolves": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2026"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2026) — `!stats BALT_VIL_2026`",
+      "all_keys": [
+        "BALT_VIL_2026",
+        "BALT_VIL_2025",
+        "BALT_VIL_2023",
+        "BALT_VIL_2022",
+        "BALT_VIL_2019",
+        "BALT_VIL_2018"
+      ]
+    },
+    "balt_2018_vilnius_iron_wolves": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2018"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2018) — `!stats BALT_VIL_2018`"
+    },
+    "balt_vil": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2026"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2026) — `!stats BALT_VIL_2026`",
+      "all_keys": [
+        "BALT_VIL_2026",
+        "BALT_VIL_2025",
+        "BALT_VIL_2023",
+        "BALT_VIL_2022",
+        "BALT_VIL_2019",
+        "BALT_VIL_2018"
+      ]
+    },
+    "balt_vil_2018": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2018"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2018) — `!stats BALT_VIL_2018`"
+    },
+    "balt_vilnius_iron_wolves": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2026"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2026) — `!stats BALT_VIL_2026`",
+      "all_keys": [
+        "BALT_VIL_2026",
+        "BALT_VIL_2025",
+        "BALT_VIL_2023",
+        "BALT_VIL_2022",
+        "BALT_VIL_2019",
+        "BALT_VIL_2018"
+      ]
+    },
+    "vilnius iron wolves": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2026"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2026) — `!stats BALT_VIL_2026`",
+      "all_keys": [
+        "BALT_VIL_2026",
+        "BALT_VIL_2025",
+        "BALT_VIL_2023",
+        "BALT_VIL_2022",
+        "BALT_VIL_2019",
+        "BALT_VIL_2018"
+      ]
+    },
+    "vilnius iron wolves 2018": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2018"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2018) — `!stats BALT_VIL_2018`"
+    },
+    "vilnius_iron_wolves": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2026"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2026) — `!stats BALT_VIL_2026`",
+      "all_keys": [
+        "BALT_VIL_2026",
+        "BALT_VIL_2025",
+        "BALT_VIL_2023",
+        "BALT_VIL_2022",
+        "BALT_VIL_2019",
+        "BALT_VIL_2018"
+      ]
+    },
+    "vilnius_iron_wolves_2018": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2018"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2018) — `!stats BALT_VIL_2018`"
+    },
+    "balt 2018 kaunas dukes": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2018"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2018) — `!stats BALT_KAU_2018`"
+    },
+    "balt kaunas dukes": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2026"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2026) — `!stats BALT_KAU_2026`",
+      "all_keys": [
+        "BALT_KAU_2026",
+        "BALT_KAU_2025",
+        "BALT_KAU_2022",
+        "BALT_KAU_2019",
+        "BALT_KAU_2018"
+      ]
+    },
+    "balt_2018_kaunas_dukes": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2018"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2018) — `!stats BALT_KAU_2018`"
+    },
+    "balt_kau": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2026"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2026) — `!stats BALT_KAU_2026`",
+      "all_keys": [
+        "BALT_KAU_2026",
+        "BALT_KAU_2025",
+        "BALT_KAU_2022",
+        "BALT_KAU_2019",
+        "BALT_KAU_2018"
+      ]
+    },
+    "balt_kau_2018": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2018"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2018) — `!stats BALT_KAU_2018`"
+    },
+    "balt_kaunas_dukes": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2026"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2026) — `!stats BALT_KAU_2026`",
+      "all_keys": [
+        "BALT_KAU_2026",
+        "BALT_KAU_2025",
+        "BALT_KAU_2022",
+        "BALT_KAU_2019",
+        "BALT_KAU_2018"
+      ]
+    },
+    "kaunas dukes": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2026"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2026) — `!stats BALT_KAU_2026`",
+      "all_keys": [
+        "BALT_KAU_2026",
+        "BALT_KAU_2025",
+        "BALT_KAU_2022",
+        "BALT_KAU_2019",
+        "BALT_KAU_2018"
+      ]
+    },
+    "kaunas dukes 2018": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2018"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2018) — `!stats BALT_KAU_2018`"
+    },
+    "kaunas_dukes": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2026"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2026) — `!stats BALT_KAU_2026`",
+      "all_keys": [
+        "BALT_KAU_2026",
+        "BALT_KAU_2025",
+        "BALT_KAU_2022",
+        "BALT_KAU_2019",
+        "BALT_KAU_2018"
+      ]
+    },
+    "kaunas_dukes_2018": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2018"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2018) — `!stats BALT_KAU_2018`"
+    },
+    "balt 2019 warsaw eagles u21": {
+      "count": 1,
+      "keys": [
+        "BALT_WAR_2019"
+      ],
+      "choices": "Warsaw Eagles U21 (BALT, 2019) — `!stats BALT_WAR_2019`"
+    },
+    "balt warsaw eagles u21": {
+      "count": 1,
+      "keys": [
+        "BALT_WAR_2019"
+      ],
+      "choices": "Warsaw Eagles U21 (BALT, 2019) — `!stats BALT_WAR_2019`"
+    },
+    "balt_2019_warsaw_eagles_u21": {
+      "count": 1,
+      "keys": [
+        "BALT_WAR_2019"
+      ],
+      "choices": "Warsaw Eagles U21 (BALT, 2019) — `!stats BALT_WAR_2019`"
+    },
+    "balt_war": {
+      "count": 1,
+      "keys": [
+        "BALT_WAR_2019"
+      ],
+      "choices": "Warsaw Eagles U21 (BALT, 2019) — `!stats BALT_WAR_2019`"
+    },
+    "balt_war_2019": {
+      "count": 1,
+      "keys": [
+        "BALT_WAR_2019"
+      ],
+      "choices": "Warsaw Eagles U21 (BALT, 2019) — `!stats BALT_WAR_2019`"
+    },
+    "balt_warsaw_eagles_u21": {
+      "count": 1,
+      "keys": [
+        "BALT_WAR_2019"
+      ],
+      "choices": "Warsaw Eagles U21 (BALT, 2019) — `!stats BALT_WAR_2019`"
+    },
+    "warsaw eagles u21": {
+      "count": 1,
+      "keys": [
+        "BALT_WAR_2019"
+      ],
+      "choices": "Warsaw Eagles U21 (BALT, 2019) — `!stats BALT_WAR_2019`"
+    },
+    "warsaw eagles u21 2019": {
+      "count": 1,
+      "keys": [
+        "BALT_WAR_2019"
+      ],
+      "choices": "Warsaw Eagles U21 (BALT, 2019) — `!stats BALT_WAR_2019`"
+    },
+    "warsaw_eagles_u21": {
+      "count": 1,
+      "keys": [
+        "BALT_WAR_2019"
+      ],
+      "choices": "Warsaw Eagles U21 (BALT, 2019) — `!stats BALT_WAR_2019`"
+    },
+    "warsaw_eagles_u21_2019": {
+      "count": 1,
+      "keys": [
+        "BALT_WAR_2019"
+      ],
+      "choices": "Warsaw Eagles U21 (BALT, 2019) — `!stats BALT_WAR_2019`"
+    },
+    "balt 2019 vilnius iron wolves": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2019"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2019) — `!stats BALT_VIL_2019`"
+    },
+    "balt_2019_vilnius_iron_wolves": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2019"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2019) — `!stats BALT_VIL_2019`"
+    },
+    "balt_vil_2019": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2019"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2019) — `!stats BALT_VIL_2019`"
+    },
+    "vilnius iron wolves 2019": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2019"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2019) — `!stats BALT_VIL_2019`"
+    },
+    "vilnius_iron_wolves_2019": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2019"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2019) — `!stats BALT_VIL_2019`"
+    },
+    "balt 2019 kaunas dukes": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2019"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2019) — `!stats BALT_KAU_2019`"
+    },
+    "balt_2019_kaunas_dukes": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2019"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2019) — `!stats BALT_KAU_2019`"
+    },
+    "balt_kau_2019": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2019"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2019) — `!stats BALT_KAU_2019`"
+    },
+    "kaunas dukes 2019": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2019"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2019) — `!stats BALT_KAU_2019`"
+    },
+    "kaunas_dukes_2019": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2019"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2019) — `!stats BALT_KAU_2019`"
+    },
+    "balt 2022 tallinn kings": {
+      "count": 1,
+      "keys": [
+        "BALT_TAL_2022"
+      ],
+      "choices": "Tallinn Kings (BALT, 2022) — `!stats BALT_TAL_2022`"
+    },
+    "balt tallinn kings": {
+      "count": 1,
+      "keys": [
+        "BALT_TAL_2023"
+      ],
+      "choices": "Tallinn Kings (BALT, 2023) — `!stats BALT_TAL_2023`",
+      "all_keys": [
+        "BALT_TAL_2023",
+        "BALT_TAL_2022"
+      ]
+    },
+    "balt_2022_tallinn_kings": {
+      "count": 1,
+      "keys": [
+        "BALT_TAL_2022"
+      ],
+      "choices": "Tallinn Kings (BALT, 2022) — `!stats BALT_TAL_2022`"
+    },
+    "balt_tal": {
+      "count": 1,
+      "keys": [
+        "BALT_TAL_2023"
+      ],
+      "choices": "Tallinn Kings (BALT, 2023) — `!stats BALT_TAL_2023`",
+      "all_keys": [
+        "BALT_TAL_2023",
+        "BALT_TAL_2022"
+      ]
+    },
+    "balt_tal_2022": {
+      "count": 1,
+      "keys": [
+        "BALT_TAL_2022"
+      ],
+      "choices": "Tallinn Kings (BALT, 2022) — `!stats BALT_TAL_2022`"
+    },
+    "balt_tallinn_kings": {
+      "count": 1,
+      "keys": [
+        "BALT_TAL_2023"
+      ],
+      "choices": "Tallinn Kings (BALT, 2023) — `!stats BALT_TAL_2023`",
+      "all_keys": [
+        "BALT_TAL_2023",
+        "BALT_TAL_2022"
+      ]
+    },
+    "tallinn kings": {
+      "count": 1,
+      "keys": [
+        "BALT_TAL_2023"
+      ],
+      "choices": "Tallinn Kings (BALT, 2023) — `!stats BALT_TAL_2023`",
+      "all_keys": [
+        "BALT_TAL_2023",
+        "BALT_TAL_2022"
+      ]
+    },
+    "tallinn kings 2022": {
+      "count": 1,
+      "keys": [
+        "BALT_TAL_2022"
+      ],
+      "choices": "Tallinn Kings (BALT, 2022) — `!stats BALT_TAL_2022`"
+    },
+    "tallinn_kings": {
+      "count": 1,
+      "keys": [
+        "BALT_TAL_2023"
+      ],
+      "choices": "Tallinn Kings (BALT, 2023) — `!stats BALT_TAL_2023`",
+      "all_keys": [
+        "BALT_TAL_2023",
+        "BALT_TAL_2022"
+      ]
+    },
+    "tallinn_kings_2022": {
+      "count": 1,
+      "keys": [
+        "BALT_TAL_2022"
+      ],
+      "choices": "Tallinn Kings (BALT, 2022) — `!stats BALT_TAL_2022`"
+    },
+    "balt 2022 vilnius iron wolves": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2022"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2022) — `!stats BALT_VIL_2022`"
+    },
+    "balt_2022_vilnius_iron_wolves": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2022"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2022) — `!stats BALT_VIL_2022`"
+    },
+    "balt_vil_2022": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2022"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2022) — `!stats BALT_VIL_2022`"
+    },
+    "vilnius iron wolves 2022": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2022"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2022) — `!stats BALT_VIL_2022`"
+    },
+    "vilnius_iron_wolves_2022": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2022"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2022) — `!stats BALT_VIL_2022`"
+    },
+    "balt 2022 kaunas dukes": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2022"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2022) — `!stats BALT_KAU_2022`"
+    },
+    "balt_2022_kaunas_dukes": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2022"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2022) — `!stats BALT_KAU_2022`"
+    },
+    "balt_kau_2022": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2022"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2022) — `!stats BALT_KAU_2022`"
+    },
+    "kaunas dukes 2022": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2022"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2022) — `!stats BALT_KAU_2022`"
+    },
+    "kaunas_dukes_2022": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2022"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2022) — `!stats BALT_KAU_2022`"
+    },
+    "balt 2023 vilnius iron wolves": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2023"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2023) — `!stats BALT_VIL_2023`"
+    },
+    "balt_2023_vilnius_iron_wolves": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2023"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2023) — `!stats BALT_VIL_2023`"
+    },
+    "balt_vil_2023": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2023"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2023) — `!stats BALT_VIL_2023`"
+    },
+    "vilnius iron wolves 2023": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2023"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2023) — `!stats BALT_VIL_2023`"
+    },
+    "vilnius_iron_wolves_2023": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2023"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2023) — `!stats BALT_VIL_2023`"
+    },
+    "balt 2023 tallinn kings": {
+      "count": 1,
+      "keys": [
+        "BALT_TAL_2023"
+      ],
+      "choices": "Tallinn Kings (BALT, 2023) — `!stats BALT_TAL_2023`"
+    },
+    "balt_2023_tallinn_kings": {
+      "count": 1,
+      "keys": [
+        "BALT_TAL_2023"
+      ],
+      "choices": "Tallinn Kings (BALT, 2023) — `!stats BALT_TAL_2023`"
+    },
+    "balt_tal_2023": {
+      "count": 1,
+      "keys": [
+        "BALT_TAL_2023"
+      ],
+      "choices": "Tallinn Kings (BALT, 2023) — `!stats BALT_TAL_2023`"
+    },
+    "tallinn kings 2023": {
+      "count": 1,
+      "keys": [
+        "BALT_TAL_2023"
+      ],
+      "choices": "Tallinn Kings (BALT, 2023) — `!stats BALT_TAL_2023`"
+    },
+    "tallinn_kings_2023": {
+      "count": 1,
+      "keys": [
+        "BALT_TAL_2023"
+      ],
+      "choices": "Tallinn Kings (BALT, 2023) — `!stats BALT_TAL_2023`"
+    },
+    "balt 2023 riga bears": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2023"
+      ],
+      "choices": "Riga Bears (BALT, 2023) — `!stats BALT_BEA_2023`"
+    },
+    "balt riga bears": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2026"
+      ],
+      "choices": "Riga Bears (BALT, 2026) — `!stats BALT_BEA_2026`",
+      "all_keys": [
+        "BALT_BEA_2026",
+        "BALT_BEA_2025",
+        "BALT_BEA_2023"
+      ]
+    },
+    "balt_2023_riga_bears": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2023"
+      ],
+      "choices": "Riga Bears (BALT, 2023) — `!stats BALT_BEA_2023`"
+    },
+    "balt_bea": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2026"
+      ],
+      "choices": "Riga Bears (BALT, 2026) — `!stats BALT_BEA_2026`",
+      "all_keys": [
+        "BALT_BEA_2026",
+        "BALT_BEA_2025",
+        "BALT_BEA_2023"
+      ]
+    },
+    "balt_bea_2023": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2023"
+      ],
+      "choices": "Riga Bears (BALT, 2023) — `!stats BALT_BEA_2023`"
+    },
+    "balt_riga_bears": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2026"
+      ],
+      "choices": "Riga Bears (BALT, 2026) — `!stats BALT_BEA_2026`",
+      "all_keys": [
+        "BALT_BEA_2026",
+        "BALT_BEA_2025",
+        "BALT_BEA_2023"
+      ]
+    },
+    "riga bears": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2026"
+      ],
+      "choices": "Riga Bears (BALT, 2026) — `!stats BALT_BEA_2026`",
+      "all_keys": [
+        "BALT_BEA_2026",
+        "BALT_BEA_2025",
+        "BALT_BEA_2023"
+      ]
+    },
+    "riga bears 2023": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2023"
+      ],
+      "choices": "Riga Bears (BALT, 2023) — `!stats BALT_BEA_2023`"
+    },
+    "riga_bears": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2026"
+      ],
+      "choices": "Riga Bears (BALT, 2026) — `!stats BALT_BEA_2026`",
+      "all_keys": [
+        "BALT_BEA_2026",
+        "BALT_BEA_2025",
+        "BALT_BEA_2023"
+      ]
+    },
+    "riga_bears_2023": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2023"
+      ],
+      "choices": "Riga Bears (BALT, 2023) — `!stats BALT_BEA_2023`"
+    },
+    "balt 2025 tartu titans": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2025"
+      ],
+      "choices": "Tartu Titans (BALT, 2025) — `!stats BALT_TAR_2025`"
+    },
+    "balt_2025_tartu_titans": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2025"
+      ],
+      "choices": "Tartu Titans (BALT, 2025) — `!stats BALT_TAR_2025`"
+    },
+    "balt_tar_2025": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2025"
+      ],
+      "choices": "Tartu Titans (BALT, 2025) — `!stats BALT_TAR_2025`"
+    },
+    "tartu titans 2025": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2025"
+      ],
+      "choices": "Tartu Titans (BALT, 2025) — `!stats BALT_TAR_2025`"
+    },
+    "tartu_titans_2025": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2025"
+      ],
+      "choices": "Tartu Titans (BALT, 2025) — `!stats BALT_TAR_2025`"
+    },
+    "balt 2025 kaunas dukes": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2025"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2025) — `!stats BALT_KAU_2025`"
+    },
+    "balt_2025_kaunas_dukes": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2025"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2025) — `!stats BALT_KAU_2025`"
+    },
+    "balt_kau_2025": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2025"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2025) — `!stats BALT_KAU_2025`"
+    },
+    "kaunas dukes 2025": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2025"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2025) — `!stats BALT_KAU_2025`"
+    },
+    "kaunas_dukes_2025": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2025"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2025) — `!stats BALT_KAU_2025`"
+    },
+    "balt 2025 riga bears": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2025"
+      ],
+      "choices": "Riga Bears (BALT, 2025) — `!stats BALT_BEA_2025`"
+    },
+    "balt_2025_riga_bears": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2025"
+      ],
+      "choices": "Riga Bears (BALT, 2025) — `!stats BALT_BEA_2025`"
+    },
+    "balt_bea_2025": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2025"
+      ],
+      "choices": "Riga Bears (BALT, 2025) — `!stats BALT_BEA_2025`"
+    },
+    "riga bears 2025": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2025"
+      ],
+      "choices": "Riga Bears (BALT, 2025) — `!stats BALT_BEA_2025`"
+    },
+    "riga_bears_2025": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2025"
+      ],
+      "choices": "Riga Bears (BALT, 2025) — `!stats BALT_BEA_2025`"
+    },
+    "balt 2025 vilnius iron wolves": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2025"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2025) — `!stats BALT_VIL_2025`"
+    },
+    "balt_2025_vilnius_iron_wolves": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2025"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2025) — `!stats BALT_VIL_2025`"
+    },
+    "balt_vil_2025": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2025"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2025) — `!stats BALT_VIL_2025`"
+    },
+    "vilnius iron wolves 2025": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2025"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2025) — `!stats BALT_VIL_2025`"
+    },
+    "vilnius_iron_wolves_2025": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2025"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2025) — `!stats BALT_VIL_2025`"
+    },
+    "balt 2025 klaipeda curonians": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2025"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2025) — `!stats BALT_KLA_2025`"
+    },
+    "balt 2025 klaipėda curonians": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2025"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2025) — `!stats BALT_KLA_2025`"
+    },
+    "balt klaipeda curonians": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`",
+      "all_keys": [
+        "BALT_KLA_2026",
+        "BALT_KLA_2025"
+      ]
+    },
+    "balt klaipėda curonians": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`",
+      "all_keys": [
+        "BALT_KLA_2026",
+        "BALT_KLA_2025"
+      ]
+    },
+    "balt_2025_klaipeda_curonians": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2025"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2025) — `!stats BALT_KLA_2025`"
+    },
+    "balt_2025_klaipėda_curonians": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2025"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2025) — `!stats BALT_KLA_2025`"
+    },
+    "balt_kla": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`",
+      "all_keys": [
+        "BALT_KLA_2026",
+        "BALT_KLA_2025"
+      ]
+    },
+    "balt_kla_2025": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2025"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2025) — `!stats BALT_KLA_2025`"
+    },
+    "balt_klaipeda_curonians": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`",
+      "all_keys": [
+        "BALT_KLA_2026",
+        "BALT_KLA_2025"
+      ]
+    },
+    "balt_klaipėda_curonians": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`",
+      "all_keys": [
+        "BALT_KLA_2026",
+        "BALT_KLA_2025"
+      ]
+    },
+    "klaipeda curonians": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`",
+      "all_keys": [
+        "BALT_KLA_2026",
+        "BALT_KLA_2025"
+      ]
+    },
+    "klaipeda curonians 2025": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2025"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2025) — `!stats BALT_KLA_2025`"
+    },
+    "klaipeda_curonians": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`",
+      "all_keys": [
+        "BALT_KLA_2026",
+        "BALT_KLA_2025"
+      ]
+    },
+    "klaipeda_curonians_2025": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2025"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2025) — `!stats BALT_KLA_2025`"
+    },
+    "klaipėda curonians": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`",
+      "all_keys": [
+        "BALT_KLA_2026",
+        "BALT_KLA_2025"
+      ]
+    },
+    "klaipėda curonians 2025": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2025"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2025) — `!stats BALT_KLA_2025`"
+    },
+    "klaipėda_curonians": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`",
+      "all_keys": [
+        "BALT_KLA_2026",
+        "BALT_KLA_2025"
+      ]
+    },
+    "klaipėda_curonians_2025": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2025"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2025) — `!stats BALT_KLA_2025`"
+    },
+    "balt 2026 tartu titans": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2026"
+      ],
+      "choices": "Tartu Titans (BALT, 2026) — `!stats BALT_TAR_2026`"
+    },
+    "balt_2026_tartu_titans": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2026"
+      ],
+      "choices": "Tartu Titans (BALT, 2026) — `!stats BALT_TAR_2026`"
+    },
+    "balt_tar_2026": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2026"
+      ],
+      "choices": "Tartu Titans (BALT, 2026) — `!stats BALT_TAR_2026`"
+    },
+    "tartu titans 2026": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2026"
+      ],
+      "choices": "Tartu Titans (BALT, 2026) — `!stats BALT_TAR_2026`"
+    },
+    "tartu_titans_2026": {
+      "count": 1,
+      "keys": [
+        "BALT_TAR_2026"
+      ],
+      "choices": "Tartu Titans (BALT, 2026) — `!stats BALT_TAR_2026`"
+    },
+    "balt 2026 kaunas dukes": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2026"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2026) — `!stats BALT_KAU_2026`"
+    },
+    "balt_2026_kaunas_dukes": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2026"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2026) — `!stats BALT_KAU_2026`"
+    },
+    "balt_kau_2026": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2026"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2026) — `!stats BALT_KAU_2026`"
+    },
+    "kaunas dukes 2026": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2026"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2026) — `!stats BALT_KAU_2026`"
+    },
+    "kaunas_dukes_2026": {
+      "count": 1,
+      "keys": [
+        "BALT_KAU_2026"
+      ],
+      "choices": "Kaunas Dukes (BALT, 2026) — `!stats BALT_KAU_2026`"
+    },
+    "balt 2026 vilnius iron wolves": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2026"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2026) — `!stats BALT_VIL_2026`"
+    },
+    "balt_2026_vilnius_iron_wolves": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2026"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2026) — `!stats BALT_VIL_2026`"
+    },
+    "balt_vil_2026": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2026"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2026) — `!stats BALT_VIL_2026`"
+    },
+    "vilnius iron wolves 2026": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2026"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2026) — `!stats BALT_VIL_2026`"
+    },
+    "vilnius_iron_wolves_2026": {
+      "count": 1,
+      "keys": [
+        "BALT_VIL_2026"
+      ],
+      "choices": "Vilnius Iron Wolves (BALT, 2026) — `!stats BALT_VIL_2026`"
+    },
+    "balt 2026 riga bears": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2026"
+      ],
+      "choices": "Riga Bears (BALT, 2026) — `!stats BALT_BEA_2026`"
+    },
+    "balt_2026_riga_bears": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2026"
+      ],
+      "choices": "Riga Bears (BALT, 2026) — `!stats BALT_BEA_2026`"
+    },
+    "balt_bea_2026": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2026"
+      ],
+      "choices": "Riga Bears (BALT, 2026) — `!stats BALT_BEA_2026`"
+    },
+    "riga bears 2026": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2026"
+      ],
+      "choices": "Riga Bears (BALT, 2026) — `!stats BALT_BEA_2026`"
+    },
+    "riga_bears_2026": {
+      "count": 1,
+      "keys": [
+        "BALT_BEA_2026"
+      ],
+      "choices": "Riga Bears (BALT, 2026) — `!stats BALT_BEA_2026`"
+    },
+    "balt 2026 klaipeda curonians": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`"
+    },
+    "balt 2026 klaipėda curonians": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`"
+    },
+    "balt_2026_klaipeda_curonians": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`"
+    },
+    "balt_2026_klaipėda_curonians": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`"
+    },
+    "balt_kla_2026": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`"
+    },
+    "klaipeda curonians 2026": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`"
+    },
+    "klaipeda_curonians_2026": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`"
+    },
+    "klaipėda curonians 2026": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`"
+    },
+    "klaipėda_curonians_2026": {
+      "count": 1,
+      "keys": [
+        "BALT_KLA_2026"
+      ],
+      "choices": "Klaipėda Curonians (BALT, 2026) — `!stats BALT_KLA_2026`"
     }
   },
   "teams": {
@@ -618011,6 +620158,356 @@
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/dnl2/drg.png",
       "file": "teams/historical/dsdk_2026.json",
       "position": 3
+    },
+    "BALT_TAR_2013": {
+      "id": "BALT_TAR",
+      "name": "Tartu Titans",
+      "code": "TAR",
+      "league": "BALT",
+      "season": 2013,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/tar.png",
+      "file": "teams/historical/balt_2013.json",
+      "position": 0
+    },
+    "BALT_MAD_2013": {
+      "id": "BALT_MAD",
+      "name": "Riga Mad Dogs",
+      "code": "MAD",
+      "league": "BALT",
+      "season": 2013,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/mad.png",
+      "file": "teams/historical/balt_2013.json",
+      "position": 1
+    },
+    "BALT_SAL_2013": {
+      "id": "BALT_SAL",
+      "name": "Saldus Warriors",
+      "code": "SAL",
+      "league": "BALT",
+      "season": 2013,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/sal.png",
+      "file": "teams/historical/balt_2013.json",
+      "position": 2
+    },
+    "BALT_TAR_2015": {
+      "id": "BALT_TAR",
+      "name": "Tartu Titans",
+      "code": "TAR",
+      "league": "BALT",
+      "season": 2015,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/tar.png",
+      "file": "teams/historical/balt_2015.json",
+      "position": 0
+    },
+    "BALT_LIO_2015": {
+      "id": "BALT_LIO",
+      "name": "Riga Lions",
+      "code": "LIO",
+      "league": "BALT",
+      "season": 2015,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/lio.png",
+      "file": "teams/historical/balt_2015.json",
+      "position": 1
+    },
+    "BALT_VIT_2015": {
+      "id": "BALT_VIT",
+      "name": "Vitebsk Lynxes",
+      "code": "VIT",
+      "league": "BALT",
+      "season": 2015,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/vit.png",
+      "file": "teams/historical/balt_2015.json",
+      "position": 2
+    },
+    "BALT_GRO_2015": {
+      "id": "BALT_GRO",
+      "name": "Grodno Barbarians",
+      "code": "GRO",
+      "league": "BALT",
+      "season": 2015,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/gro.png",
+      "file": "teams/historical/balt_2015.json",
+      "position": 3
+    },
+    "BALT_PAG_2015": {
+      "id": "BALT_PAG",
+      "name": "Minsk Pagans",
+      "code": "PAG",
+      "league": "BALT",
+      "season": 2015,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/pag.png",
+      "file": "teams/historical/balt_2015.json",
+      "position": 4
+    },
+    "BALT_ZUB_2016": {
+      "id": "BALT_ZUB",
+      "name": "Minsk Zubrs",
+      "code": "ZUB",
+      "league": "BALT",
+      "season": 2016,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/zub.png",
+      "file": "teams/historical/balt_2016.json",
+      "position": 0
+    },
+    "BALT_KOT_2016": {
+      "id": "BALT_KOT",
+      "name": "Kotka Eagles",
+      "code": "KOT",
+      "league": "BALT",
+      "season": 2016,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/kot.png",
+      "file": "teams/historical/balt_2016.json",
+      "position": 1
+    },
+    "BALT_KOZ_2016": {
+      "id": "BALT_KOZ",
+      "name": "Kozły Poznań",
+      "code": "KOZ",
+      "league": "BALT",
+      "season": 2016,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/koz.png",
+      "file": "teams/historical/balt_2016.json",
+      "position": 2
+    },
+    "BALT_LIO_2016": {
+      "id": "BALT_LIO",
+      "name": "Riga Lions",
+      "code": "LIO",
+      "league": "BALT",
+      "season": 2016,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/lio.png",
+      "file": "teams/historical/balt_2016.json",
+      "position": 3
+    },
+    "BALT_LIO_2018": {
+      "id": "BALT_LIO",
+      "name": "Riga Lions",
+      "code": "LIO",
+      "league": "BALT",
+      "season": 2018,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/lio.png",
+      "file": "teams/historical/balt_2018.json",
+      "position": 0
+    },
+    "BALT_EST_2018": {
+      "id": "BALT_EST",
+      "name": "Team Estonia",
+      "code": "EST",
+      "league": "BALT",
+      "season": 2018,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/est.png",
+      "file": "teams/historical/balt_2018.json",
+      "position": 1
+    },
+    "BALT_VIL_2018": {
+      "id": "BALT_VIL",
+      "name": "Vilnius Iron Wolves",
+      "code": "VIL",
+      "league": "BALT",
+      "season": 2018,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/vil.png",
+      "file": "teams/historical/balt_2018.json",
+      "position": 2
+    },
+    "BALT_KAU_2018": {
+      "id": "BALT_KAU",
+      "name": "Kaunas Dukes",
+      "code": "KAU",
+      "league": "BALT",
+      "season": 2018,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/kau.png",
+      "file": "teams/historical/balt_2018.json",
+      "position": 3
+    },
+    "BALT_WAR_2019": {
+      "id": "BALT_WAR",
+      "name": "Warsaw Eagles U21",
+      "code": "WAR",
+      "league": "BALT",
+      "season": 2019,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/war.png",
+      "file": "teams/historical/balt_2019.json",
+      "position": 0
+    },
+    "BALT_VIL_2019": {
+      "id": "BALT_VIL",
+      "name": "Vilnius Iron Wolves",
+      "code": "VIL",
+      "league": "BALT",
+      "season": 2019,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/vil.png",
+      "file": "teams/historical/balt_2019.json",
+      "position": 1
+    },
+    "BALT_KAU_2019": {
+      "id": "BALT_KAU",
+      "name": "Kaunas Dukes",
+      "code": "KAU",
+      "league": "BALT",
+      "season": 2019,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/kau.png",
+      "file": "teams/historical/balt_2019.json",
+      "position": 2
+    },
+    "BALT_TAL_2022": {
+      "id": "BALT_TAL",
+      "name": "Tallinn Kings",
+      "code": "TAL",
+      "league": "BALT",
+      "season": 2022,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/tal.png",
+      "file": "teams/historical/balt_2022.json",
+      "position": 0
+    },
+    "BALT_VIL_2022": {
+      "id": "BALT_VIL",
+      "name": "Vilnius Iron Wolves",
+      "code": "VIL",
+      "league": "BALT",
+      "season": 2022,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/vil.png",
+      "file": "teams/historical/balt_2022.json",
+      "position": 1
+    },
+    "BALT_KAU_2022": {
+      "id": "BALT_KAU",
+      "name": "Kaunas Dukes",
+      "code": "KAU",
+      "league": "BALT",
+      "season": 2022,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/kau.png",
+      "file": "teams/historical/balt_2022.json",
+      "position": 2
+    },
+    "BALT_VIL_2023": {
+      "id": "BALT_VIL",
+      "name": "Vilnius Iron Wolves",
+      "code": "VIL",
+      "league": "BALT",
+      "season": 2023,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/vil.png",
+      "file": "teams/historical/balt_2023.json",
+      "position": 0
+    },
+    "BALT_TAL_2023": {
+      "id": "BALT_TAL",
+      "name": "Tallinn Kings",
+      "code": "TAL",
+      "league": "BALT",
+      "season": 2023,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/tal.png",
+      "file": "teams/historical/balt_2023.json",
+      "position": 1
+    },
+    "BALT_BEA_2023": {
+      "id": "BALT_BEA",
+      "name": "Riga Bears",
+      "code": "BEA",
+      "league": "BALT",
+      "season": 2023,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/bea.png",
+      "file": "teams/historical/balt_2023.json",
+      "position": 2
+    },
+    "BALT_TAR_2025": {
+      "id": "BALT_TAR",
+      "name": "Tartu Titans",
+      "code": "TAR",
+      "league": "BALT",
+      "season": 2025,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/tar.png",
+      "file": "teams/historical/balt_2025.json",
+      "position": 0
+    },
+    "BALT_KAU_2025": {
+      "id": "BALT_KAU",
+      "name": "Kaunas Dukes",
+      "code": "KAU",
+      "league": "BALT",
+      "season": 2025,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/kau.png",
+      "file": "teams/historical/balt_2025.json",
+      "position": 1
+    },
+    "BALT_BEA_2025": {
+      "id": "BALT_BEA",
+      "name": "Riga Bears",
+      "code": "BEA",
+      "league": "BALT",
+      "season": 2025,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/bea.png",
+      "file": "teams/historical/balt_2025.json",
+      "position": 2
+    },
+    "BALT_VIL_2025": {
+      "id": "BALT_VIL",
+      "name": "Vilnius Iron Wolves",
+      "code": "VIL",
+      "league": "BALT",
+      "season": 2025,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/vil.png",
+      "file": "teams/historical/balt_2025.json",
+      "position": 3
+    },
+    "BALT_KLA_2025": {
+      "id": "BALT_KLA",
+      "name": "Klaipėda Curonians",
+      "code": "KLA",
+      "league": "BALT",
+      "season": 2025,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/kla.png",
+      "file": "teams/historical/balt_2025.json",
+      "position": 4
+    },
+    "BALT_TAR_2026": {
+      "id": "BALT_TAR",
+      "name": "Tartu Titans",
+      "code": "TAR",
+      "league": "BALT",
+      "season": 2026,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/tar.png",
+      "file": "teams/historical/balt_2026.json",
+      "position": 0
+    },
+    "BALT_KAU_2026": {
+      "id": "BALT_KAU",
+      "name": "Kaunas Dukes",
+      "code": "KAU",
+      "league": "BALT",
+      "season": 2026,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/kau.png",
+      "file": "teams/historical/balt_2026.json",
+      "position": 1
+    },
+    "BALT_VIL_2026": {
+      "id": "BALT_VIL",
+      "name": "Vilnius Iron Wolves",
+      "code": "VIL",
+      "league": "BALT",
+      "season": 2026,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/vil.png",
+      "file": "teams/historical/balt_2026.json",
+      "position": 2
+    },
+    "BALT_BEA_2026": {
+      "id": "BALT_BEA",
+      "name": "Riga Bears",
+      "code": "BEA",
+      "league": "BALT",
+      "season": 2026,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/bea.png",
+      "file": "teams/historical/balt_2026.json",
+      "position": 3
+    },
+    "BALT_KLA_2026": {
+      "id": "BALT_KLA",
+      "name": "Klaipėda Curonians",
+      "code": "KLA",
+      "league": "BALT",
+      "season": 2026,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/kla.png",
+      "file": "teams/historical/balt_2026.json",
+      "position": 4
     }
   }
 }

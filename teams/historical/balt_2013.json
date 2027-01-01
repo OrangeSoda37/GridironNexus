@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "league": "BALT",
+  "name": "Baltic League",
+  "country": "International",
+  "continent": "EU",
+  "season": 2013,
+  "season_label": "2013",
+  "default_ruleset": "AMERICAN",
+  "rating_version": "BALT_HIST_V1",
+  "season_status": "completed",
+  "champion": "Tartu Titans",
+  "postseason": {
+    "champion": "Tartu Titans"
+  },
+  "regular_season_games": [
+    {
+      "a": "MAD",
+      "b": "TAR",
+      "score_a": 0,
+      "score_b": 6,
+      "forfeit": false
+    },
+    {
+      "a": "TAR",
+      "b": "SAL",
+      "score_a": 40,
+      "score_b": 7,
+      "forfeit": false
+    },
+    {
+      "a": "SAL",
+      "b": "MAD",
+      "score_a": 0,
+      "score_b": 44,
+      "forfeit": false
+    },
+    {
+      "a": "TAR",
+      "b": "MAD",
+      "score_a": 14,
+      "score_b": 28,
+      "forfeit": false
+    },
+    {
+      "a": "SAL",
+      "b": "TAR",
+      "score_a": 24,
+      "score_b": 20,
+      "forfeit": false
+    },
+    {
+      "a": "MAD",
+      "b": "SAL",
+      "score_a": 44,
+      "score_b": 0,
+      "forfeit": false
+    }
+  ],
+  "playoff_games": [
+    {
+      "a": "TAR",
+      "b": "MAD",
+      "score_a": 13,
+      "score_b": 0,
+      "forfeit": false
+    }
+  ],
+  "coverage_note": "2018 game list used instead of conflicting published standings; 2023 incomplete; 2022 and 2026 regular standings only; 2026 updated scores differ from earlier graphic.",
+  "sources": [
+    "https://de.wikipedia.org/wiki/Baltic_League_(American_Football)",
+    "https://it.wikipedia.org/wiki/Baltic_League_2013",
+    "https://www.football-aktuell.de/cgi-bin/aschedule.pl?jahr=2025&rubrik=8069"
+  ],
+  "teams": [
+    {
+      "id": "BALT_TAR",
+      "code": "TAR",
+      "name": "Tartu Titans",
+      "league": "BALT",
+      "country": "EST",
+      "continent": "EU",
+      "city": "Tartu",
+      "season": 2013,
+      "season_label": "2013",
+      "franchise_id": "EST_TAR",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/tar.png",
+      "logo_source": "user supplied",
+      "emoji_name": "balt_tar",
+      "emoji_id": null,
+      "aliases": [
+        "Tartu Titans",
+        "Tartu Titans 2013",
+        "BALT_TAR",
+        "BALT_TAR_2013",
+        "BALT Tartu Titans",
+        "BALT 2013 Tartu Titans"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "BALT_HIST_V1",
+      "rating_basis": "Estimated from win rate and scoring margin, playoffs included, known forfeits excluded; no measured positional stats.",
+      "regular_season_record": {
+        "wins": 2,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 80,
+        "points_against": 59,
+        "games_played": 4
+      },
+      "champion": true,
+      "postseason": "champion",
+      "overall": 60,
+      "stats": {
+        "passing_offense": 59,
+        "rushing_offense": 60,
+        "passing_defense": 62,
+        "rushing_defense": 63,
+        "special_teams": 58,
+        "discipline": 59
+      },
+      "rating_rank": 1
+    },
+    {
+      "id": "BALT_MAD",
+      "code": "MAD",
+      "name": "Riga Mad Dogs",
+      "league": "BALT",
+      "country": "LVA",
+      "continent": "EU",
+      "city": "Riga",
+      "season": 2013,
+      "season_label": "2013",
+      "franchise_id": "LVA_MAD",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/mad.png",
+      "logo_source": "user supplied",
+      "emoji_name": "balt_mad",
+      "emoji_id": null,
+      "aliases": [
+        "Riga Mad Dogs",
+        "Riga Mad Dogs 2013",
+        "BALT_MAD",
+        "BALT_MAD_2013",
+        "BALT Riga Mad Dogs",
+        "BALT 2013 Riga Mad Dogs"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "BALT_HIST_V1",
+      "rating_basis": "Estimated from win rate and scoring margin, playoffs included, known forfeits excluded; no measured positional stats.",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 116,
+        "points_against": 20,
+        "games_played": 4
+      },
+      "champion": false,
+      "postseason": "not champion",
+      "overall": 59,
+      "stats": {
+        "passing_offense": 58,
+        "rushing_offense": 59,
+        "passing_defense": 61,
+        "rushing_defense": 62,
+        "special_teams": 56,
+        "discipline": 57
+      },
+      "rating_rank": 2
+    },
+    {
+      "id": "BALT_SAL",
+      "code": "SAL",
+      "name": "Saldus Warriors",
+      "league": "BALT",
+      "country": "LVA",
+      "continent": "EU",
+      "city": "Saldus",
+      "season": 2013,
+      "season_label": "2013",
+      "franchise_id": "LVA_SAL",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/balt/sal.png",
+      "logo_source": "user supplied",
+      "emoji_name": "balt_sal",
+      "emoji_id": null,
+      "aliases": [
+        "Saldus Warriors",
+        "Saldus Warriors 2013",
+        "BALT_SAL",
+        "BALT_SAL_2013",
+        "BALT Saldus Warriors",
+        "BALT 2013 Saldus Warriors"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "BALT_HIST_V1",
+      "rating_basis": "Estimated from win rate and scoring margin, playoffs included, known forfeits excluded; no measured positional stats.",
+      "regular_season_record": {
+        "wins": 1,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 31,
+        "points_against": 148,
+        "games_played": 4
+      },
+      "champion": false,
+      "postseason": "not champion",
+      "overall": 44,
+      "stats": {
+        "passing_offense": 43,
+        "rushing_offense": 44,
+        "passing_defense": 43,
+        "rushing_defense": 44,
+        "special_teams": 44,
+        "discipline": 45
+      },
+      "rating_rank": 3
+    }
+  ]
+}
