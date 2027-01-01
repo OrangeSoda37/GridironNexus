@@ -1,0 +1,430 @@
+name: Russian Championship 2021-2023 Expansion
+'on':
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: gridiron-catalog-expansion
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+      with:
+        ref: main
+    - name: Prepare embedded logo data
+      run: |
+        set -euo pipefail
+        mkdir -p "$RUNNER_TEMP/rus1-logo-data"
+        rm -f "$RUNNER_TEMP/rus1-logo-data/"*.b64
+    - name: Embed MUN logo 1/1
+      run: |
+        set -euo pipefail
+        cat >> "$RUNNER_TEMP/rus1-logo-data/MUN.b64" <<'B64'
+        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
+        B64
+    - name: Embed PST logo 1/1
+      run: |
+        set -euo pipefail
+        cat >> "$RUNNER_TEMP/rus1-logo-data/PST.b64" <<'B64'
+        iVBORw0KGgoAAAANSUhEUgAAAPoAAADXCAMAAAAEALznAAABgFBMVEX+/v4bGhb96wILCgr+9w8gHRklIxgoKCbo6Oc3NzUdIBb89ybY19ZXVlXIx8bu5yl3
+        dnVoaGa3t7aXl5WIiIZISEatpyuoqKfOxyyNiCdMRhna1Ss5NRYcGiHj2yluaCS6tSuZlCdrZhxZVBp5dSWimypDOxeCfCVIRTDCuyzg4N56dBwhHCPl3BtZ
+        VCNjXCNhYF6goZ5jXBvAwL6BfByRihyBgH6ZlhvNxRxBPjPDux1gXl2gnB2qp0a6tByAf36Af4C4uEfX1UMSCyEcICGgn53d1x/g397s50T8+kBfXGV8d1V9
+        f4CAfFCSjEydnUyppB2/v8DAv73Av8DKzEHf5C3f4N7g3+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD+ZkL+AAAAgHRSTlP/////////////////
+        ////////////////////////////////////////////////////////////////////////////////////////////////////AAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHA71SgAAB/ASURBVHja7V0He+M4kjUbgVGkRImiouVstztNh520M5vj5Xz//58cMgEQYJDdwX3D/Xampy3bfEDF
+        V1XAyckvzy/PL88nerKcPtFXBWk+nU4XZdb1maiexSgIQBCE8WyRfyXAJwFgTxDPfJCyWUi+Lh/yx7v6K0A+pzuJEEYM0zdOcV7Qz2AFHSHyydmTRz4DOqYA
+        xA6xn+ifkR8FiyeO/BuA5E6yP+AgbAl9BVrA2ZM98T3HUn0bXa49n7G3ffqUkS/EnoNgspjPlBWrak3jaykXrSd8wm4ul1i/yfT/JCIQzur8niMLPcDJts+f
+        LPIoDhJDwueG/wrDMI4nk8D/PN1tnwKOPNcMGmr8l1wC/wOqpxrKCABl+68GPsjpCp+MdTcVtgbjwINgmj/VTQcTWwnQWPDV/P7JWLesXMxms7vAUnQZuY3D
+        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
+        B64
+    - name: Install Russian Championship seasons
+      run: |
+        set -euo pipefail
+        python3 - <<'PY'
+        NAMES = {'SPA': ('Moscow Spartans', 'Moscow', '0048', 'Спартанцы'), 'SPM': ('Moscow Spartak', 'Moscow', '0060', 'Спартак Москва'), 'PAT': ('Moscow Patriots', 'Moscow', '0051', 'Патриоты'), 'GRI': ('Saint Petersburg Griffins', 'Saint Petersburg', '0056', 'Грифоны'), 'NLE': ('Saint Petersburg Northern Legion', 'Saint Petersburg', '0059', 'Северный Легион'), 'SPB': ('Bryansk Spartak', 'Bryansk', '0050', 'Спартак Брянск'), 'MUN': ('Moscow United', 'Moscow', '0078', 'Юнайтед'), 'PST': ('Perm Steel Tigers', 'Perm', '0082', 'Стальные Тигры')}
+        GROUPS = {2021: [('Superleague', 'SPA 5 0 185 13; GRI 3 2 99 81; PAT 2 3 56 125; SPM 2 3 78 111; NLE 1 4 70 99; PST 2 3 52 111', 'SPA GRI 37 7; SPA PAT 49 0; SPA SPM 38 0; SPA NLE 17 0; SPA PST 44 6; GRI PAT 20 6; GRI SPM 18 24; GRI NLE 34 14; GRI PST 20 0; PAT SPM 16 13; PAT NLE 27 24; PAT PST 7 19; SPM NLE 21 12; SPM PST 20 27; NLE PST 20 0')], 2022: [('Superleague', 'SPA 5 0 157 28; NLE 4 1 140 78; SPM 3 2 90 74; PAT 2 3 108 117; GRI 1 4 104 169; MUN 0 5 32 165', 'SPA NLE 38 6; SPA SPM 23 7; SPA PAT 36 8; SPA GRI 46 7; SPA MUN 14 0; NLE SPM 23 9; NLE PAT 33 24; NLE GRI 48 7; NLE MUN 30 0; SPM PAT 20 7; SPM GRI 21 14; SPM MUN 33 7; PAT GRI 35 22; PAT MUN 34 6; GRI MUN 54 19')], 2023: [('Superleague', 'SPA 5 0 223 8; SPM 4 1 166 41; NLE 3 2 75 93; GRI 2 3 58 116; SPB 1 4 61 158; PAT 0 5 25 192', 'SPA SPM 23 0; SPA NLE 41 0; SPA GRI 40 0; SPA SPB 63 8; SPA PAT 56 0; SPM NLE 28 6; SPM GRI 39 0; SPM SPB 56 6; SPM PAT 43 6; NLE GRI 20 16; NLE SPB 14 8; NLE PAT 35 0; GRI SPB 12 11; GRI PAT 30 6; SPB PAT 28 13')]}
+        PLAYOFFS = {2021: [('championship', 'semifinal', 'SPA SPM 48 0'), ('championship', 'semifinal', 'GRI PAT 10 17'), ('championship', 'final', 'SPA PAT 13 3'), ('championship', 'third_place', 'SPM GRI 13 12')], 2022: [('championship', 'semifinal', 'SPA PAT 25 0'), ('championship', 'semifinal', 'SPM NLE 24 13'), ('championship', 'final', 'SPA SPM 34 0'), ('championship', 'third_place', 'NLE PAT 39 0')], 2023: [('championship', 'semifinal', 'SPA GRI 53 21'), ('championship', 'semifinal', 'SPM NLE 6 16'), ('championship', 'final', 'SPA NLE 34 3'), ('championship', 'third_place', 'SPM GRI 42 13')]}
+        SOURCES = {2021: 'https://fafr.su/tournament/1/tables?round_id=9', 2022: 'https://fafr.su/tournament/14/tables', 2023: 'https://fafr.su/tournament/19/tables'}
+        CHAMPS = {2021: 'SPA', 2022: 'SPA', 2023: 'SPA'}
+        RUNNERS = {2021: 'PAT', 2022: 'SPM', 2023: 'NLE'}
+        LOGO_HASHES = {'MUN': '3df869d30af98d9d06224b2b6601114e7a6c2eae1e1a54ad3ee6a2f13d07f59a', 'PST': 'e075ef145f77314f96fff106fe01fc4554f678a46f295a2849846c79dc848dd1'}
+        import base64,copy,hashlib,json,os
+        from pathlib import Path
+        LEAGUE='RUS1'
+        NAME='Russian American Football Championship'
+        ROOT='https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/'
+        FIELDS=('passing_offense','rushing_offense','passing_defense','rushing_defense','special_teams','discipline')
+        BASIS='Simulation estimates from official regular-season scores, win rate, strength of division and postseason margins. No measured passing/rushing splits, kicking or penalty statistics; those categories are deliberately conservative proxies. Calibrated against existing Baltic, Danish and Hungarian ratings; Same 67-point top-flight prior as 2024–25. Administrative forfeits excluded from the rating sample.'
+        def read(p):
+         return json.loads(Path(p).read_text(encoding='utf8'))
+        def write(p,data):
+         p=Path(p);p.parent.mkdir(parents=True,exist_ok=True)
+         v=json.dumps(data,ensure_ascii=False,indent=2)+'\n'
+         if not p.exists() or p.read_text(encoding='utf8')!=v:p.write_text(v,encoding='utf8')
+        def insert(m,k,v):
+         if k in m:assert m[k]==v,f'Existing entry conflicts: {k}'
+         else:m[k]=v
+        def forms(s):
+         s=s.strip().lower()
+         return {s,s.replace(' ','_')}
+        def addaliases(c,values,key):
+         for a in sorted(set().union(*(forms(v) for v in values))):insert(c['aliases'],a,key)
+        def append_line(c,key,line):
+         if line not in c['pages'][key]['body'].splitlines():c['pages'][key]['body']+='\n'+line
+        def game(s,group,stage='regular'):
+         a,b,p,q=s.split()
+         return dict(team1='RUS1_'+a,team2='RUS1_'+b,score1=int(p),score2=int(q),competition=group,stage=stage,status='played',orientation='table_order')
+        def score_for(g,tid):
+         if g['team1']==tid:return g['score1'],g['score2']
+         if g['team2']==tid:return g['score2'],g['score1']
+         return None
+        def record(games,tid):
+         sc=[s for g in games if (s:=score_for(g,tid)) is not None]
+         return dict(wins=sum(a>b for a,b in sc),losses=sum(a<b for a,b in sc),ties=sum(a==b for a,b in sc),games_played=len(sc),points_for=sum(a for a,b in sc),points_against=sum(b for a,b in sc))
+        def model(year,code,group,rec,regular,playoffs):
+         # Fixed era/competition priors, shrink small samples toward their division mean.
+         prior=67 if year!=2026 else 75 if group=='Balandin Division' else 53 if group=='North Division' else 59
+         n=rec['games_played']; w=rec['wins']; l=rec['losses']
+         gp=[g for g in regular if g['competition']==group]
+         mean=sum(g['score1']+g['score2'] for g in gp)/(2*len(gp))
+         shrink=n/(n+3)
+         off=shrink*(rec['points_for']/n-mean)
+         defense=shrink*(mean-rec['points_against']/n)
+         win=shrink*((w+0.5*rec['ties'])/n-.5)
+         ps=[s for g in playoffs if (s:=score_for(g,'RUS1_'+code)) is not None]
+         # Postseason margin is a small correction; cross-tier playoff blowouts are
+         # not allowed to overrule the level of competition or regular-season sample.
+         post=max(-4,min(4,sum(a-b for a,b in ps)*.12/(len(ps)+1))) if ps else 0
+         bonus=4 if code==CHAMPS[year] else 1.5 if code==RUNNERS[year] else 0
+         if year==2026 and code in ('SUR','URL'):bonus+=2 if code=='SUR' else 1
+         base=prior+14*win+post+bonus
+         v=[base+.92*off,base+.92*off+1,base+.92*defense,base+.92*defense+1,base+.25*(off+defense)-1,base+.25*(off+defense)]
+         return [max(10,min(200,round(x))) for x in v]
+
+        index=read('catalogs/team_index.json');old=copy.deepcopy(index['teams'])
+        leagues=read('catalogs/leagues.json');countries=read('catalogs/countries.json')
+        rules=read('catalogs/rulesets.json');browse=read('catalogs/browse.json');cb=read('catalogs/country_browse.json')
+        assert any(r['id']=='AMERICAN' for r in rules['rulesets'])
+        insert(rules['league_defaults'],LEAGUE,'AMERICAN')
+        for code in LOGO_HASHES:
+         data=base64.b64decode(Path(os.environ['RUNNER_TEMP'],'rus1-logo-data',code+'.b64').read_text().replace('\n',''),validate=True)
+         assert data.startswith(b'\x89PNG\r\n\x1a\n') and hashlib.sha256(data).hexdigest()==LOGO_HASHES[code]
+         p=Path(f'assets/logos/rus1/{code.lower()}.png');p.parent.mkdir(parents=True,exist_ok=True)
+         if p.exists():assert p.read_bytes()==data,f'Logo conflict {p}'
+         else:p.write_bytes(data)
+        assert any(r['id']==LEAGUE for r in leagues['leagues'])
+        for code in NAMES:
+         assert Path(f'assets/logos/rus1/{code.lower()}.png').is_file(), code
+        seen=set();count=0;lines=[]
+        for y in (2024,2025,2026):
+         c=read(f'teams/historical/rus1_{y}.json')
+         seen.update(tuple(t['stats'][f] for f in FIELDS) for t in c['teams'])
+        for year,groups in GROUPS.items():
+         file=f'teams/historical/rus1_{year}.json'
+         regular=[game(g,group) for group,rows,games in groups for g in games.split('; ')]
+         playoffs=[game(g,comp,stage) for comp,stage,g in PLAYOFFS[year]]
+         if year==2021:
+          for g in regular:
+           if g['team2']=='RUS1_PST' and g['team1'] in ('RUS1_GRI','RUS1_NLE'):
+            g['status']='forfeit';g['note']='Administrative 20–0 award after Perm withdrawal'
+         rated_regular=[g for g in regular if g['status']=='played']
+         if year==2026:
+          next(g for g in playoffs if g['team1']=='RUS1_MOT' and g['team2']=='RUS1_SPM')['overtime']=True
+         teams=[]
+         for group,rows,games in groups:
+          for divrank,row in enumerate(rows.split('; '),1):
+           code,w,l,pf,pa=row.split();w,l,pf,pa=map(int,(w,l,pf,pa))
+           name,city,_,russian=NAMES[code];tid=f'RUS1_{code}';key=f'{tid}_{year}'
+           official=russian
+           if year==2022 and code=='PAT':
+            name='Moscow Sechenov / Patriots';official='Сеченов'
+           if year==2025 and code=='MOT':official='Сборная республики Татарстан'
+           if year==2025 and code=='SUR':official='Сборная Челябинской области'
+           aliases=[name,f'{name} {year}',tid,key,f'RUS1 {name}',f'RUS1 {name} {year}',f'RUS1 {year} {name}',f'RUS1 {code} {year}']
+           # Generic Russian club labels need league/city context; avoid stealing short aliases.
+           aliases += [f'{russian} {year}',f'RUS1 {russian}',f'RUS1 {russian} {year}']
+           if code=='MOT' and year==2025:aliases+=['Tatarstan 2025','Republic of Tatarstan 2025',official,official+' 2025']
+           if code=='SUR' and year==2025:aliases+=['Chelyabinsk Region 2025',official,official+' 2025']
+           if code=='MUT':aliases+=['Saint Petersburg MChS','MChS University Team','MUT Saint-Petersburg','Saint Petersburg MChS 2026']
+           if code=='PHX':aliases+=['Penza Phoenixes','Penza Phoenixes 2026']
+           if year==2022 and code=='PAT':
+            aliases+=['Moscow Patriots 2022','Moscow Patriots','Moscow Sechenov','Moscow Sechenov 2022','Sechenov 2022','Sechenov Phoenix Patriots 2022','RUS1 Moscow Patriots 2022']
+           rec=record(regular,tid)
+           assert rec==dict(wins=w,losses=l,ties=0,games_played=w+l,points_for=pf,points_against=pa),(year,code,rec)
+           pc=record([g for g in playoffs if g['competition']=='championship'],tid)
+           regional=record([g for g in playoffs if g['competition']!='championship'],tid)
+           played_rec=record(rated_regular,tid)
+           v=model(year,code,group,played_rec,rated_regular,playoffs)
+           # Avoid equal six-stat vectors across distinct seasons by deterministic
+           # tie-breaking of an unmeasured, low-weight category only when necessary.
+           while tuple(v) in seen:v[-1]+=1
+           seen.add(tuple(v))
+           postseason='champion' if code==CHAMPS[year] else 'runner_up' if code==RUNNERS[year] else 'semifinalist' if any(g['stage']=='semifinal' and g['competition']=='championship' and score_for(g,tid) is not None for g in playoffs) else 'quarterfinalist' if pc['games_played'] else 'not_qualified'
+           regional_finish=None
+           for g in playoffs:
+            if g['competition']=='championship' or (s:=score_for(g,tid)) is None:continue
+            if g['stage']=='final':regional_finish='winner' if s[0]>s[1] else 'runner_up'
+            elif g['stage']=='third_place':regional_finish='third' if s[0]>s[1] else 'fourth'
+            elif regional_finish is None:regional_finish='semifinalist'
+           t=dict(id=tid,code=code,name=name,official_season_name=official,league=LEAGUE,country='RUS',continent='EU',city=city,season=year,season_label=str(year),
+            franchise_id='RUS_'+code,logo=ROOT+f'assets/logos/rus1/{code.lower()}.png',logo_source='user-supplied team logo',emoji_name='rus1_'+code.lower(),emoji_id=None,
+            aliases=sorted(set(aliases)),playable=True,status='historical',default_ruleset='AMERICAN',rating_status='estimated',rating_version='RUS1_HIST_V1',rating_basis=BASIS,
+            division=group,division_rank=divrank,regular_season_record=rec,championship_playoff_record=pc,regional_cup_record=regional,regional_cup_finish=regional_finish,
+            champion=code==CHAMPS[year],postseason=postseason,source=SOURCES[year],overall=round(sum(v)/6),stats=dict(zip(FIELDS,v)))
+           t['on_field_regular_season_record']=played_rec
+           if year==2021 and code=='PST':
+            t['postseason']='withdrew';t['participation_note']='Withdrew after three played games; two official 0–20 forfeits. Official standing points: zero.'
+           if year==2022 and code=='PAT':
+            t['participation_note']='Joint Patriots and Sechenov Phoenix entry under Sechenov name; not a permanent merger.'
+            t['logo_source']='Existing Moscow Patriots crest as proxy for joint 2022 entry'
+            t['identity_source']='https://fafr.su/posts/73'
+           elif code not in LOGO_HASHES:t['logo_source']='Existing GridironNexus club logo'
+           if any(g['stage']=='third_place' and score_for(g,tid) is not None for g in playoffs):
+            g=next(g for g in playoffs if g['stage']=='third_place' and score_for(g,tid) is not None)
+            a,b=score_for(g,tid);t['postseason']='third_place' if a>b else 'fourth_place'
+           teams.append(t)
+         teams.sort(key=lambda t:(-t['overall'],not t['champion'],t['name']))
+         for pos,t in enumerate(teams):
+          t['rating_rank']=pos+1; key=t['id']+'_'+str(year)
+          entry={f:t[f] for f in ('id','name','code','league','season','logo')};entry.update(file=file,position=pos)
+          insert(index['teams'],key,entry)
+          for a in sorted(set().union(*(forms(v) for v in t['aliases']))):
+           e=index['lookup'].get(a,{})
+           keys=sorted(set(e.get('keys',[])+e.get('all_keys',[])+[key]))
+           index['lookup'][a]={'keys':keys,'count':len(keys),'choices':''}
+         cat=dict(schema=1,league=LEAGUE,name=NAME,country='Russia',continent='EU',season=year,season_label=str(year),
+          default_ruleset='AMERICAN',rating_version='RUS1_HIST_V1',season_status='completed',champion='RUS1_'+CHAMPS[year],
+          postseason={'champion':'RUS1_'+CHAMPS[year],'runner_up':'RUS1_'+RUNNERS[year]},regular_season_games=regular,playoff_games=playoffs,
+          coverage_note='Official FAFR Superleague (Russian Championship top division). Match orientation is table order, not necessarily home/away. 2021 table includes two technical forfeits; rating excludes those scores. 2022 Sechenov is the joint Patriots/Sechenov Phoenix entry.',
+          sources=[SOURCES[year]]+({2021:['https://fafr.su/tournament/1/tables','https://fafr.su/team/21/calendar?season_id=1'],2022:['https://fafr.su/posts/73'],2023:['https://fafr.su/tournament/19/tables?round_id=66']}[year]),teams=teams)
+         if Path(file).exists():assert read(file)==cat,f'Existing season conflict {file}'
+         write(file,cat)
+         body=[f'{year} • {len(teams)} playable teams','AMERICAN • estimated simulation ratings','',f'Champion: {NAMES[CHAMPS[year]][0]}','']
+         for t in teams:
+          r=t['regular_season_record'];key=t['id']+'_'+str(year);body.append(f'`{key}` — {t["name"]} | {t["overall"]} OVR | {r["wins"]}-{r["losses"]}'+(' 🏆' if t['champion'] else ''))
+         if year==2026:body+=['','Balandin and regional divisions included.']
+         insert(browse['pages'],f'RUS1_{year}',dict(title=f'RUS1 — {year}',body='\n'.join(body)))
+         addaliases(browse,[f'RUS1 {year}',f'RUS1{year}',f'Russian Championship {year}',f'{NAME} {year}'],f'RUS1_{year}')
+         lines.append(f'`!leagues RUS1 {year}` — {year} ({len(teams)} teams)')
+         count+=len(teams)
+         print(year,[(t['code'],t['overall']) for t in teams])
+        existing=[r for r in leagues['leagues'] if r['id']==LEAGUE]
+        assert len(existing)==1 and existing[0]['file']=='teams/historical/rus1_2026.json'
+        assert LEAGUE in next(c for c in countries['countries'] if c['id']=='RUS')['leagues']
+        page=browse['pages'][LEAGUE]
+        for line in reversed(lines):
+         if line not in page['body'].splitlines():
+          page['body']=page['body'].replace('`!leagues RUS1 2024`',line+'\n`!leagues RUS1 2024`',1)
+        # Rebuild only the season listing; preserve any other text.
+        body=page['body'].splitlines()
+        season_lines=[x for x in body if x.startswith('`!leagues RUS1 ')]
+        ordered=sorted(season_lines,key=lambda x:int(x.split()[2].strip(chr(96))))
+        it=iter(ordered)
+        page['body']='\n'.join(next(it) if x in season_lines else x for x in body)
+        total=sum(v['league']==LEAGUE for v in index['teams'].values())
+        import re
+        page['body']=re.sub(r'AMERICAN • \d+ team-seasons\.',f'AMERICAN • {total} team-seasons.',page['body'])
+        for k in ('EU','ALL'):
+         browse['pages'][k]['body']=browse['pages'][k]['body'].replace('Russian American Football Championship (2024–2026)','Russian American Football Championship (2021–2026)')
+        cb['pages']['RUS']['body']=cb['pages']['RUS']['body'].replace('Russian American Football Championship (2024–2026)','Russian American Football Championship (2021–2026)')
+        assert count==18 and total>=55
+        assert all(index['teams'][k]==v for k,v in old.items())
+        for p,d in [('catalogs/team_index.json',index),('catalogs/leagues.json',leagues),('catalogs/countries.json',countries),('catalogs/rulesets.json',rules),('catalogs/browse.json',browse),('catalogs/country_browse.json',cb)]:write(p,d)
+        print('Installed 18 historical team-seasons and 2 self-contained logos.')
+
+        PY
+    - name: Regenerate existing Smart Search
+      run: |
+        set -euo pipefail
+        python3 scripts/normalize_team_search.py
+        python3 scripts/build_team_search_shards.py
+    - name: Validate RUS1 expansion
+      run: |
+        set -euo pipefail
+        python3 - <<'PY'
+        LOGO_HASHES = {'MUN': '3df869d30af98d9d06224b2b6601114e7a6c2eae1e1a54ad3ee6a2f13d07f59a', 'PST': 'e075ef145f77314f96fff106fe01fc4554f678a46f295a2849846c79dc848dd1'}
+        import json,hashlib,subprocess
+        from pathlib import Path
+        def read(p):return json.loads(Path(p).read_text(encoding='utf8'))
+        idx=read('catalogs/team_index.json');old=json.loads(subprocess.check_output(['git','show','HEAD:catalogs/team_index.json']))
+        assert all(idx['teams'][k]==v for k,v in old['teams'].items())
+        for a,e in old['lookup'].items():
+         assert a in idx['lookup'] and set(e.get('keys',[])+e.get('all_keys',[]))<=set(idx['lookup'][a].get('keys',[])+idx['lookup'][a].get('all_keys',[])),a
+        assert read('catalogs/rulesets.json')['league_defaults']['RUS1']=='AMERICAN'
+        assert 'RUS1' in next(c for c in read('catalogs/countries.json')['countries'] if c['id']=='RUS')['leagues']
+        assert 'RUS1' in read('catalogs/country_browse.json')['pages']['RUS']['body']
+        b=read('catalogs/browse.json');sh=read('catalogs/team_search_v1/ru.json');logos=set();vectors=set()
+        for y,n,champ,regct,postct in [(2021,6,'SPA',15,4),(2022,6,'SPA',15,4),(2023,6,'SPA',15,4)]:
+         p=f'teams/historical/rus1_{y}.json';c=read(p)
+         assert c['champion']==f'RUS1_{champ}' and len(c['teams'])==n
+         assert len(c['regular_season_games'])==regct and len(c['playoff_games'])==postct
+         assert b['aliases'][f'rus1 {y}']==f'RUS1_{y}'
+         assert c['default_ruleset']=='AMERICAN'
+         total=[0,0,0,0]
+         for i,t in enumerate(c['teams']):
+          assert t['season']==y and t['league']=='RUS1' and t['default_ruleset']=='AMERICAN'
+          v=tuple(t['stats'].values());assert len(v)==6 and all(type(x)==int and 10<=x<=200 for x in v) and v not in vectors;vectors.add(v)
+          assert t['overall']==round(sum(v)/6)
+          logo=Path(t['logo'].split('/main/',1)[1]);assert logo.read_bytes().startswith(b'\x89PNG\r\n\x1a\n')
+          if t['code'] in LOGO_HASHES:assert hashlib.sha256(logo.read_bytes()).hexdigest()==LOGO_HASHES[t['code']]
+          logos.add(logo)
+          k=t['id']+'_'+str(y);e=idx['teams'][k];assert e['file']==p and e['position']==i
+          assert idx['lookup'][k.lower()]['keys']==[k] and sh['lookup'][k.lower()]['keys']==[k] and sh['teams'][k]==e
+          r=t['regular_season_record'];assert r['games_played']==r['wins']+r['losses']+r['ties']
+          total=[x+r[f] for x,f in zip(total,['wins','losses','points_for','points_against'])]
+         assert total[0]==total[1]==regct and total[2]==total[3]
+        assert len(vectors)==18 and len(logos)==8
+        assert read('catalogs/team_search_v1/manifest.json')['source_sha256']==hashlib.sha256(Path('catalogs/team_index.json').read_bytes()).hexdigest()
+        print('Verified season records, score totals, 18 unique rating vectors, 8 logo paths, preserved previous team entries and search aliases, and Smart Search.')
+
+        for y in (2024,2025,2026):
+         p=f'teams/historical/rus1_{y}.json'
+         assert Path(p).read_bytes()==subprocess.check_output(['git','show','HEAD:'+p])
+        assert len([v for v in idx['teams'].values() if v['league']=='RUS1'])>=55
+        assert read('teams/historical/rus1_2021.json')['regular_season_games'].count(None)==0
+        assert sum(g['status']=='forfeit' for g in read('teams/historical/rus1_2021.json')['regular_season_games'])==2
+
+        PY
+    - name: Commit validated expansion only
+      run: |
+        set -euo pipefail
+        git config user.name 'github-actions[bot]'
+        git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+        git add -- teams/historical/rus1_2021.json teams/historical/rus1_2022.json teams/historical/rus1_2023.json assets/logos/rus1 catalogs/team_index.json catalogs/leagues.json catalogs/countries.json catalogs/browse.json catalogs/country_browse.json catalogs/rulesets.json catalogs/team_search_v1
+        if git diff --cached --quiet; then
+          echo 'RUS1 already installed; no changes.'
+        else
+          git commit -m 'Add Russian American Football Championship 2021-2023'
+          git push origin HEAD:main
+        fi
