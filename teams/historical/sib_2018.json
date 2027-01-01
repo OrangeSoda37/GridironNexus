@@ -1,0 +1,265 @@
+{
+  "schema": 1,
+  "league": "SIB",
+  "name": "Siberian Football Championship",
+  "country": "Russia",
+  "continent": "EU",
+  "season": 2018,
+  "season_label": "2018",
+  "default_ruleset": "AMERICAN",
+  "rating_version": "SIB_HIST_V1",
+  "season_status": "completed",
+  "champion": "SIB_IWG",
+  "postseason": {
+    "champion": "SIB_IWG",
+    "runner_up": "SIB_TOW"
+  },
+  "regular_season_games": [
+    {
+      "date": "2018-07-01",
+      "city": "Novosibirsk",
+      "home": "SIB_IWG",
+      "away": "SIB_TOW",
+      "home_score": 13,
+      "away_score": 8,
+      "quarters": [
+        [
+          0,
+          2
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "status": "played"
+    },
+    {
+      "date": "2018-07-15",
+      "city": "Tomsk",
+      "home": "SIB_TOW",
+      "away": "SIB_IWG",
+      "home_score": 0,
+      "away_score": 37,
+      "quarters": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "status": "played"
+    },
+    {
+      "date": "2018-08-05",
+      "city": "Kemerovo",
+      "home": "SIB_IWG",
+      "away": "SIB_TOW",
+      "home_score": 33,
+      "away_score": 14,
+      "quarters": [
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "status": "played"
+    },
+    {
+      "date": "2018-08-12",
+      "city": "Tomsk",
+      "home": "SIB_TOW",
+      "away": "SIB_IWG",
+      "home_score": null,
+      "away_score": null,
+      "quarters": null,
+      "status": "canceled"
+    }
+  ],
+  "playoff_games": [
+    {
+      "date": "2018-09-02",
+      "city": "Novosibirsk",
+      "home": "SIB_IWG",
+      "away": "SIB_TOW",
+      "home_score": 17,
+      "away_score": 0,
+      "quarters": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "status": "played",
+      "round": "final"
+    }
+  ],
+  "announced_never_played": [
+    {
+      "name": "Novosibirsk Ravens",
+      "status": "withdrew_before_registration",
+      "playable": false,
+      "source": "https://firstandgoal.ru/2018/06/siberian-championship-2018/"
+    }
+  ],
+  "coverage_note": "Inaugural 2018 edition: three regular-season games played, fourth canceled, one final. No other edition verified. Standard American scoring documented; player count not confirmed. Russia is grouped in EU per the existing catalog.",
+  "sources": [
+    "https://it.wikipedia.org/wiki/Campionato_di_football_americano_della_Siberia_2018",
+    "https://firstandgoal.ru/2018/06/siberian-championship-2018/"
+  ],
+  "teams": [
+    {
+      "id": "SIB_IWG",
+      "code": "IWG",
+      "name": "Novosibirsk Iron Wings",
+      "league": "SIB",
+      "country": "RUS",
+      "continent": "EU",
+      "city": "Novosibirsk",
+      "season": 2018,
+      "season_label": "2018",
+      "franchise_id": "RUS_IWG",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/sib/iwg.png",
+      "logo_source": "user-supplied team logo",
+      "emoji_name": "sib_iwg",
+      "emoji_id": null,
+      "aliases": [
+        "Iron Wings",
+        "Iron Wings 2018",
+        "Novosibirsk Iron Wings",
+        "Novosibirsk Iron Wings 2018",
+        "SIB 2018 Novosibirsk Iron Wings",
+        "SIB IWG",
+        "SIB IWG 2018",
+        "SIB Novosibirsk Iron Wings",
+        "SIB_IWG",
+        "SIB_IWG_2018"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "SIB_HIST_V1",
+      "rating_basis": "Estimated simulation ratings, not measured positional statistics: 2018 regular-season scoring and record, championship, and conservative regional amateur-league calibration.",
+      "regular_season_record": {
+        "wins": 3,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 83,
+        "points_against": 22,
+        "games_played": 3
+      },
+      "champion": true,
+      "postseason": "champion",
+      "source": "https://it.wikipedia.org/wiki/Campionato_di_football_americano_della_Siberia_2018",
+      "overall": 56,
+      "stats": {
+        "passing_offense": 54,
+        "rushing_offense": 57,
+        "passing_defense": 58,
+        "rushing_defense": 59,
+        "special_teams": 55,
+        "discipline": 53
+      },
+      "rating_rank": 1
+    },
+    {
+      "id": "SIB_TOW",
+      "code": "TOW",
+      "name": "Tomsk Warriors",
+      "league": "SIB",
+      "country": "RUS",
+      "continent": "EU",
+      "city": "Tomsk",
+      "season": 2018,
+      "season_label": "2018",
+      "franchise_id": "RUS_TOW",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/sib/tow.png",
+      "logo_source": "user-supplied team logo",
+      "emoji_name": "sib_tow",
+      "emoji_id": null,
+      "aliases": [
+        "SIB 2018 Tomsk Warriors",
+        "SIB TOW",
+        "SIB TOW 2018",
+        "SIB Tomsk Warriors",
+        "SIB_TOW",
+        "SIB_TOW_2018",
+        "Tomsk Golden Warriors",
+        "Tomsk Golden Warriors 2018",
+        "Tomsk Warriors",
+        "Tomsk Warriors 2018"
+      ],
+      "playable": true,
+      "status": "historical",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "SIB_HIST_V1",
+      "rating_basis": "Estimated simulation ratings, not measured positional statistics: 2018 regular-season scoring and record, championship, and conservative regional amateur-league calibration.",
+      "regular_season_record": {
+        "wins": 0,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 22,
+        "points_against": 83,
+        "games_played": 3
+      },
+      "champion": false,
+      "postseason": "runner_up",
+      "source": "https://it.wikipedia.org/wiki/Campionato_di_football_americano_della_Siberia_2018",
+      "overall": 43,
+      "stats": {
+        "passing_offense": 43,
+        "rushing_offense": 44,
+        "passing_defense": 41,
+        "rushing_defense": 42,
+        "special_teams": 44,
+        "discipline": 44
+      },
+      "rating_rank": 2
+    }
+  ]
+}
