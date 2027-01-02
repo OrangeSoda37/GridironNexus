@@ -1,0 +1,352 @@
+{
+  "schema": 1,
+  "league": "TAFL",
+  "name": "Trans American Football League",
+  "country": "USA",
+  "continent": "NA",
+  "season": 1971,
+  "default_ruleset": "AMERICAN",
+  "rating_version": "TAFL_HISTORICAL_V1",
+  "rating_status": "estimated",
+  "champion": "TAFL_SAT",
+  "historical_note": "Historical league (separate era from the 2027 TAFL); 1970 also archived under Texas Football League (TFL).",
+  "sources": [
+    "https://www.profootballarchives.com/1971tafl.html",
+    "https://en.wikipedia.org/wiki/Texas_Football_League",
+    "https://www.profootballarchives.com/1971tafltex.html",
+    "https://www.profootballarchives.com/1971taflsa.html",
+    "https://www.profootballarchives.com/1971taflftw.html",
+    "https://www.profootballarchives.com/1971tafldal.html"
+  ],
+  "source_notes": "Published standings cross-checked with user-supplied Italian football encyclopedia tables; results from Pro Football Archives team schedules. Championship included separately.",
+  "rating_comparison": {
+    "cofl_1969_played_mean": 95.95,
+    "tafl_season_mean": 93.0
+  },
+  "regular_season_games": [
+    {
+      "date": "1971-05-15",
+      "team_a": "TAFL_TEX",
+      "team_b": "TAFL_DAL",
+      "score_a": 26,
+      "score_b": 0
+    },
+    {
+      "date": "1971-05-15",
+      "team_a": "TAFL_SAT",
+      "team_b": "TAFL_FWT",
+      "score_a": 38,
+      "score_b": 7
+    },
+    {
+      "date": "1971-05-22",
+      "team_a": "TAFL_TEX",
+      "team_b": "TAFL_FWT",
+      "score_a": 20,
+      "score_b": 12
+    },
+    {
+      "date": "1971-05-22",
+      "team_a": "TAFL_SAT",
+      "team_b": "TAFL_DAL",
+      "score_a": 28,
+      "score_b": 10
+    },
+    {
+      "date": "1971-05-29",
+      "team_a": "TAFL_TEX",
+      "team_b": "TAFL_SAT",
+      "score_a": 28,
+      "score_b": 24
+    },
+    {
+      "date": "1971-06-01",
+      "team_a": "TAFL_FWT",
+      "team_b": "TAFL_DAL",
+      "score_a": 28,
+      "score_b": 22
+    },
+    {
+      "date": "1971-06-05",
+      "team_a": "TAFL_TEX",
+      "team_b": "TAFL_DAL",
+      "score_a": 48,
+      "score_b": 21
+    },
+    {
+      "date": "1971-06-05",
+      "team_a": "TAFL_SAT",
+      "team_b": "TAFL_FWT",
+      "score_a": 42,
+      "score_b": 28
+    },
+    {
+      "date": "1971-06-12",
+      "team_a": "TAFL_TEX",
+      "team_b": "TAFL_FWT",
+      "score_a": 49,
+      "score_b": 14
+    },
+    {
+      "date": "1971-06-12",
+      "team_a": "TAFL_SAT",
+      "team_b": "TAFL_DAL",
+      "score_a": 42,
+      "score_b": 3
+    }
+  ],
+  "postseason_games": [
+    {
+      "date": "1971-06-19",
+      "winner": "TAFL_SAT",
+      "loser": "TAFL_TEX",
+      "winner_score": 20,
+      "loser_score": 19,
+      "stage": "championship",
+      "overtime": false
+    }
+  ],
+  "teams": [
+    {
+      "id": "TAFL_TEX",
+      "code": "TEX",
+      "name": "Texarkana Titans",
+      "league": "TAFL",
+      "country": "USA",
+      "continent": "NA",
+      "season": 1971,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/cofl_historical/tex.png",
+      "logo_source": "User-supplied historical image; authenticity not independently verified",
+      "aliases": [
+        "Texarkana Titans",
+        "TAFL_TEX",
+        "TAFL_TEX_1971",
+        "Texarkana Titans 1971",
+        "TAFL Texarkana Titans",
+        "TAFL Texarkana Titans 1971",
+        "TAFL 1971 Texarkana Titans",
+        "TAFL TEX 1971",
+        "TAFL TEX"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "TAFL_HISTORICAL_V1",
+      "rating_basis": "Published W-L and scoring margins, championship results, prior season strength, short-season shrinkage; six unit ratings are gameplay estimates.",
+      "record": {
+        "wins": 5,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 171,
+        "points_against": 71,
+        "games_played": 5
+      },
+      "regular_season_record": {
+        "wins": 5,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 171,
+        "points_against": 71,
+        "games_played": 5
+      },
+      "champion": false,
+      "division": "",
+      "league_rank": 1,
+      "stats": {
+        "passing_offense": 107,
+        "rushing_offense": 107,
+        "passing_defense": 107,
+        "rushing_defense": 105,
+        "special_teams": 102,
+        "discipline": 102
+      },
+      "overall": 105,
+      "prior_overall": 102,
+      "previous_team_key": "TAFL_TEX_1970"
+    },
+    {
+      "id": "TAFL_SAT",
+      "code": "SAT",
+      "name": "San Antonio Toros",
+      "league": "TAFL",
+      "country": "USA",
+      "continent": "NA",
+      "season": 1971,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/cofl_historical/sat.png",
+      "logo_source": "User-supplied historical image; authenticity not independently verified",
+      "aliases": [
+        "San Antonio Toros",
+        "TAFL_SAT",
+        "TAFL_SAT_1971",
+        "San Antonio Toros 1971",
+        "TAFL San Antonio Toros",
+        "TAFL San Antonio Toros 1971",
+        "TAFL 1971 San Antonio Toros",
+        "TAFL SAT 1971",
+        "TAFL SAT"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "TAFL_HISTORICAL_V1",
+      "rating_basis": "Published W-L and scoring margins, championship results, prior season strength, short-season shrinkage; six unit ratings are gameplay estimates.",
+      "record": {
+        "wins": 4,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 174,
+        "points_against": 76,
+        "games_played": 5
+      },
+      "regular_season_record": {
+        "wins": 4,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 174,
+        "points_against": 76,
+        "games_played": 5
+      },
+      "champion": true,
+      "division": "",
+      "league_rank": 2,
+      "stats": {
+        "passing_offense": 109,
+        "rushing_offense": 107,
+        "passing_defense": 107,
+        "rushing_defense": 105,
+        "special_teams": 104,
+        "discipline": 104
+      },
+      "overall": 106,
+      "prior_overall": 105,
+      "previous_team_key": "TAFL_SAT_1970"
+    },
+    {
+      "id": "TAFL_FWT",
+      "code": "FWT",
+      "name": "Fort Worth Texans",
+      "league": "TAFL",
+      "country": "USA",
+      "continent": "NA",
+      "season": 1971,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tafl_historical/fwt.png",
+      "logo_source": "User-supplied historical image; authenticity not independently verified",
+      "aliases": [
+        "Fort Worth Texans",
+        "TAFL_FWT",
+        "TAFL_FWT_1971",
+        "Fort Worth Texans 1971",
+        "TAFL Fort Worth Texans",
+        "TAFL Fort Worth Texans 1971",
+        "TAFL 1971 Fort Worth Texans",
+        "TAFL FWT 1971",
+        "TAFL FWT",
+        "Fort Worth Braves 1971",
+        "TAFL Fort Worth Braves 1971",
+        "TAFL FWT 1971"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "TAFL_HISTORICAL_V1",
+      "rating_basis": "Published W-L and scoring margins, championship results, prior season strength, short-season shrinkage; six unit ratings are gameplay estimates.",
+      "record": {
+        "wins": 1,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 89,
+        "points_against": 171,
+        "games_played": 5
+      },
+      "regular_season_record": {
+        "wins": 1,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 89,
+        "points_against": 171,
+        "games_played": 5
+      },
+      "champion": false,
+      "division": "",
+      "league_rank": 3,
+      "stats": {
+        "passing_offense": 85,
+        "rushing_offense": 86,
+        "passing_defense": 84,
+        "rushing_defense": 85,
+        "special_teams": 85,
+        "discipline": 85
+      },
+      "overall": 85,
+      "prior_overall": 99,
+      "previous_team_key": "TAFL_FWB_1970",
+      "historical_note": "Pro Football Archives and the supplied historical table identify the 1971 club as Fort Worth Texans; other sources call it Fort Worth Braves. One entry only."
+    },
+    {
+      "id": "TAFL_DAL",
+      "code": "DAL",
+      "name": "Dallas Rockets",
+      "league": "TAFL",
+      "country": "USA",
+      "continent": "NA",
+      "season": 1971,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/cofl_historical/dal.png",
+      "logo_source": "User-supplied historical image; authenticity not independently verified",
+      "aliases": [
+        "Dallas Rockets",
+        "TAFL_DAL",
+        "TAFL_DAL_1971",
+        "Dallas Rockets 1971",
+        "TAFL Dallas Rockets",
+        "TAFL Dallas Rockets 1971",
+        "TAFL 1971 Dallas Rockets",
+        "TAFL DAL 1971",
+        "TAFL DAL"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "TAFL_HISTORICAL_V1",
+      "rating_basis": "Published W-L and scoring margins, championship results, prior season strength, short-season shrinkage; six unit ratings are gameplay estimates.",
+      "record": {
+        "wins": 0,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 56,
+        "points_against": 172,
+        "games_played": 5
+      },
+      "regular_season_record": {
+        "wins": 0,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 56,
+        "points_against": 172,
+        "games_played": 5
+      },
+      "champion": false,
+      "division": "",
+      "league_rank": 4,
+      "stats": {
+        "passing_offense": 74,
+        "rushing_offense": 76,
+        "passing_defense": 78,
+        "rushing_defense": 76,
+        "special_teams": 76,
+        "discipline": 76
+      },
+      "overall": 76,
+      "prior_overall": 77,
+      "previous_team_key": "TAFL_DAL_1970"
+    }
+  ],
+  "results_note": "Ten regular-season games reconcile exactly with published standings; six earlier exhibition games excluded."
+}

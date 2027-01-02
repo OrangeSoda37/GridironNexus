@@ -42875,6 +42875,8 @@
       "all_keys": [
         "TAFL_SAT_2027",
         "COFL_SAT_2026",
+        "TAFL_SAT_1971",
+        "TAFL_SAT_1970",
         "COFL_SAT_1969"
       ]
     },
@@ -43363,13 +43365,15 @@
       "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`"
     },
     "fort worth braves": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "COFL_FWB_2026"
+        "COFL_FWB_2026",
+        "TAFL_FWB_1970"
       ],
-      "choices": "Fort Worth Braves (COFL, 2026) — `!stats COFL_FWB_2026`",
+      "choices": "Fort Worth Braves (COFL, 2026) — `!stats COFL_FWB_2026`\nFort Worth Braves (TAFL, 1970) — `!stats TAFL_FWB_1970`",
       "all_keys": [
         "COFL_FWB_2026",
+        "TAFL_FWB_1970",
         "COFL_FWB_1969"
       ]
     },
@@ -227610,6 +227614,8 @@
       "all_keys": [
         "TAFL_SAT_2027",
         "COFL_SAT_2026",
+        "TAFL_SAT_1971",
+        "TAFL_SAT_1970",
         "COFL_SAT_1969"
       ]
     },
@@ -227805,13 +227811,15 @@
       "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`"
     },
     "fort_worth_braves": {
-      "count": 1,
+      "count": 2,
       "keys": [
-        "COFL_FWB_2026"
+        "COFL_FWB_2026",
+        "TAFL_FWB_1970"
       ],
-      "choices": "Fort Worth Braves (COFL, 2026) — `!stats COFL_FWB_2026`",
+      "choices": "Fort Worth Braves (COFL, 2026) — `!stats COFL_FWB_2026`\nFort Worth Braves (TAFL, 1970) — `!stats TAFL_FWB_1970`",
       "all_keys": [
         "COFL_FWB_2026",
+        "TAFL_FWB_1970",
         "COFL_FWB_1969"
       ]
     },
@@ -444513,23 +444521,27 @@
       ]
     },
     "omaha mustangs": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "TAFL_OMA_1970",
         "COFL_OMA_1969"
       ],
-      "choices": "Omaha Mustangs (COFL, 1969) — `!stats COFL_OMA_1969`",
+      "choices": "Omaha Mustangs (TAFL, 1970) — `!stats TAFL_OMA_1970`\nOmaha Mustangs (COFL, 1969) — `!stats COFL_OMA_1969`",
       "all_keys": [
+        "TAFL_OMA_1970",
         "COFL_OMA_1969",
         "COFL_OMA_1968"
       ]
     },
     "omaha_mustangs": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "TAFL_OMA_1970",
         "COFL_OMA_1969"
       ],
-      "choices": "Omaha Mustangs (COFL, 1969) — `!stats COFL_OMA_1969`",
+      "choices": "Omaha Mustangs (TAFL, 1970) — `!stats TAFL_OMA_1970`\nOmaha Mustangs (COFL, 1969) — `!stats COFL_OMA_1969`",
       "all_keys": [
+        "TAFL_OMA_1970",
         "COFL_OMA_1969",
         "COFL_OMA_1968"
       ]
@@ -446239,18 +446251,30 @@
       "choices": "Seattle Rangers (COFL, 1969) — `!stats COFL_SEA_1969`"
     },
     "texarkana titans": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "TAFL_TEX_1971",
         "COFL_TEX_1969"
       ],
-      "choices": "Texarkana Titans (COFL, 1969) — `!stats COFL_TEX_1969`"
+      "choices": "Texarkana Titans (TAFL, 1971) — `!stats TAFL_TEX_1971`\nTexarkana Titans (COFL, 1969) — `!stats COFL_TEX_1969`",
+      "all_keys": [
+        "TAFL_TEX_1971",
+        "TAFL_TEX_1970",
+        "COFL_TEX_1969"
+      ]
     },
     "texarkana_titans": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "TAFL_TEX_1971",
         "COFL_TEX_1969"
       ],
-      "choices": "Texarkana Titans (COFL, 1969) — `!stats COFL_TEX_1969`"
+      "choices": "Texarkana Titans (TAFL, 1971) — `!stats TAFL_TEX_1971`\nTexarkana Titans (COFL, 1969) — `!stats COFL_TEX_1969`",
+      "all_keys": [
+        "TAFL_TEX_1971",
+        "TAFL_TEX_1970",
+        "COFL_TEX_1969"
+      ]
     },
     "cofl_tex": {
       "count": 1,
@@ -447282,18 +447306,30 @@
       "choices": "Tri-City Apollos (COFL, 1969) — `!stats COFL_TRI_1969`"
     },
     "dallas rockets": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "TAFL_DAL_1971",
         "COFL_DAL_1969"
       ],
-      "choices": "Dallas Rockets (COFL, 1969) — `!stats COFL_DAL_1969`"
+      "choices": "Dallas Rockets (TAFL, 1971) — `!stats TAFL_DAL_1971`\nDallas Rockets (COFL, 1969) — `!stats COFL_DAL_1969`",
+      "all_keys": [
+        "TAFL_DAL_1971",
+        "TAFL_DAL_1970",
+        "COFL_DAL_1969"
+      ]
     },
     "dallas_rockets": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "TAFL_DAL_1971",
         "COFL_DAL_1969"
       ],
-      "choices": "Dallas Rockets (COFL, 1969) — `!stats COFL_DAL_1969`"
+      "choices": "Dallas Rockets (TAFL, 1971) — `!stats TAFL_DAL_1971`\nDallas Rockets (COFL, 1969) — `!stats COFL_DAL_1969`",
+      "all_keys": [
+        "TAFL_DAL_1971",
+        "TAFL_DAL_1970",
+        "COFL_DAL_1969"
+      ]
     },
     "cofl_dal": {
       "count": 1,
@@ -556589,7 +556625,12 @@
       "keys": [
         "TAFL_SAT_2027"
       ],
-      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`",
+      "all_keys": [
+        "TAFL_SAT_2027",
+        "TAFL_SAT_1971",
+        "TAFL_SAT_1970"
+      ]
     },
     "tafl san antonio toros 2027": {
       "count": 1,
@@ -556603,7 +556644,12 @@
       "keys": [
         "TAFL_SAT_2027"
       ],
-      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`",
+      "all_keys": [
+        "TAFL_SAT_2027",
+        "TAFL_SAT_1971",
+        "TAFL_SAT_1970"
+      ]
     },
     "tafl sat 2027": {
       "count": 1,
@@ -556631,7 +556677,12 @@
       "keys": [
         "TAFL_SAT_2027"
       ],
-      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`",
+      "all_keys": [
+        "TAFL_SAT_2027",
+        "TAFL_SAT_1971",
+        "TAFL_SAT_1970"
+      ]
     },
     "tafl_san_antonio_toros_2027": {
       "count": 1,
@@ -556645,7 +556696,12 @@
       "keys": [
         "TAFL_SAT_2027"
       ],
-      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`",
+      "all_keys": [
+        "TAFL_SAT_2027",
+        "TAFL_SAT_1971",
+        "TAFL_SAT_1970"
+      ]
     },
     "tafl_sat_2027": {
       "count": 1,
@@ -557122,6 +557178,857 @@
         "MISC_NA_TXB_2027"
       ],
       "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "san antonio toros 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_1970"
+      ],
+      "choices": "San Antonio Toros (TAFL, 1970) — `!stats TAFL_SAT_1970`"
+    },
+    "san_antonio_toros_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_1970"
+      ],
+      "choices": "San Antonio Toros (TAFL, 1970) — `!stats TAFL_SAT_1970`"
+    },
+    "tafl 1970 san antonio toros": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_1970"
+      ],
+      "choices": "San Antonio Toros (TAFL, 1970) — `!stats TAFL_SAT_1970`"
+    },
+    "tafl san antonio toros 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_1970"
+      ],
+      "choices": "San Antonio Toros (TAFL, 1970) — `!stats TAFL_SAT_1970`"
+    },
+    "tafl sat 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_1970"
+      ],
+      "choices": "San Antonio Toros (TAFL, 1970) — `!stats TAFL_SAT_1970`"
+    },
+    "tafl_1970_san_antonio_toros": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_1970"
+      ],
+      "choices": "San Antonio Toros (TAFL, 1970) — `!stats TAFL_SAT_1970`"
+    },
+    "tafl_san_antonio_toros_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_1970"
+      ],
+      "choices": "San Antonio Toros (TAFL, 1970) — `!stats TAFL_SAT_1970`"
+    },
+    "tafl_sat_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_1970"
+      ],
+      "choices": "San Antonio Toros (TAFL, 1970) — `!stats TAFL_SAT_1970`"
+    },
+    "tafl 1970 texarkana titans": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1970"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1970) — `!stats TAFL_TEX_1970`"
+    },
+    "tafl tex": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1971"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1971) — `!stats TAFL_TEX_1971`",
+      "all_keys": [
+        "TAFL_TEX_1971",
+        "TAFL_TEX_1970"
+      ]
+    },
+    "tafl tex 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1970"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1970) — `!stats TAFL_TEX_1970`"
+    },
+    "tafl texarkana titans": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1971"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1971) — `!stats TAFL_TEX_1971`",
+      "all_keys": [
+        "TAFL_TEX_1971",
+        "TAFL_TEX_1970"
+      ]
+    },
+    "tafl texarkana titans 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1970"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1970) — `!stats TAFL_TEX_1970`"
+    },
+    "tafl_1970_texarkana_titans": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1970"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1970) — `!stats TAFL_TEX_1970`"
+    },
+    "tafl_tex": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1971"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1971) — `!stats TAFL_TEX_1971`",
+      "all_keys": [
+        "TAFL_TEX_1971",
+        "TAFL_TEX_1970"
+      ]
+    },
+    "tafl_tex_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1970"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1970) — `!stats TAFL_TEX_1970`"
+    },
+    "tafl_texarkana_titans": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1971"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1971) — `!stats TAFL_TEX_1971`",
+      "all_keys": [
+        "TAFL_TEX_1971",
+        "TAFL_TEX_1970"
+      ]
+    },
+    "tafl_texarkana_titans_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1970"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1970) — `!stats TAFL_TEX_1970`"
+    },
+    "texarkana titans 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1970"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1970) — `!stats TAFL_TEX_1970`"
+    },
+    "texarkana_titans_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1970"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1970) — `!stats TAFL_TEX_1970`"
+    },
+    "fort worth braves 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWB_1970"
+      ],
+      "choices": "Fort Worth Braves (TAFL, 1970) — `!stats TAFL_FWB_1970`"
+    },
+    "fort_worth_braves_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWB_1970"
+      ],
+      "choices": "Fort Worth Braves (TAFL, 1970) — `!stats TAFL_FWB_1970`"
+    },
+    "tafl 1970 fort worth braves": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWB_1970"
+      ],
+      "choices": "Fort Worth Braves (TAFL, 1970) — `!stats TAFL_FWB_1970`"
+    },
+    "tafl fort worth braves": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWB_1970"
+      ],
+      "choices": "Fort Worth Braves (TAFL, 1970) — `!stats TAFL_FWB_1970`"
+    },
+    "tafl fort worth braves 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWB_1970"
+      ],
+      "choices": "Fort Worth Braves (TAFL, 1970) — `!stats TAFL_FWB_1970`"
+    },
+    "tafl fwb": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWB_1970"
+      ],
+      "choices": "Fort Worth Braves (TAFL, 1970) — `!stats TAFL_FWB_1970`"
+    },
+    "tafl fwb 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWB_1970"
+      ],
+      "choices": "Fort Worth Braves (TAFL, 1970) — `!stats TAFL_FWB_1970`"
+    },
+    "tafl_1970_fort_worth_braves": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWB_1970"
+      ],
+      "choices": "Fort Worth Braves (TAFL, 1970) — `!stats TAFL_FWB_1970`"
+    },
+    "tafl_fort_worth_braves": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWB_1970"
+      ],
+      "choices": "Fort Worth Braves (TAFL, 1970) — `!stats TAFL_FWB_1970`"
+    },
+    "tafl_fort_worth_braves_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWB_1970"
+      ],
+      "choices": "Fort Worth Braves (TAFL, 1970) — `!stats TAFL_FWB_1970`"
+    },
+    "tafl_fwb": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWB_1970"
+      ],
+      "choices": "Fort Worth Braves (TAFL, 1970) — `!stats TAFL_FWB_1970`"
+    },
+    "tafl_fwb_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWB_1970"
+      ],
+      "choices": "Fort Worth Braves (TAFL, 1970) — `!stats TAFL_FWB_1970`"
+    },
+    "omaha mustangs 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_OMA_1970"
+      ],
+      "choices": "Omaha Mustangs (TAFL, 1970) — `!stats TAFL_OMA_1970`"
+    },
+    "omaha_mustangs_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_OMA_1970"
+      ],
+      "choices": "Omaha Mustangs (TAFL, 1970) — `!stats TAFL_OMA_1970`"
+    },
+    "tafl 1970 omaha mustangs": {
+      "count": 1,
+      "keys": [
+        "TAFL_OMA_1970"
+      ],
+      "choices": "Omaha Mustangs (TAFL, 1970) — `!stats TAFL_OMA_1970`"
+    },
+    "tafl oma": {
+      "count": 1,
+      "keys": [
+        "TAFL_OMA_1970"
+      ],
+      "choices": "Omaha Mustangs (TAFL, 1970) — `!stats TAFL_OMA_1970`"
+    },
+    "tafl oma 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_OMA_1970"
+      ],
+      "choices": "Omaha Mustangs (TAFL, 1970) — `!stats TAFL_OMA_1970`"
+    },
+    "tafl omaha mustangs": {
+      "count": 1,
+      "keys": [
+        "TAFL_OMA_1970"
+      ],
+      "choices": "Omaha Mustangs (TAFL, 1970) — `!stats TAFL_OMA_1970`"
+    },
+    "tafl omaha mustangs 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_OMA_1970"
+      ],
+      "choices": "Omaha Mustangs (TAFL, 1970) — `!stats TAFL_OMA_1970`"
+    },
+    "tafl_1970_omaha_mustangs": {
+      "count": 1,
+      "keys": [
+        "TAFL_OMA_1970"
+      ],
+      "choices": "Omaha Mustangs (TAFL, 1970) — `!stats TAFL_OMA_1970`"
+    },
+    "tafl_oma": {
+      "count": 1,
+      "keys": [
+        "TAFL_OMA_1970"
+      ],
+      "choices": "Omaha Mustangs (TAFL, 1970) — `!stats TAFL_OMA_1970`"
+    },
+    "tafl_oma_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_OMA_1970"
+      ],
+      "choices": "Omaha Mustangs (TAFL, 1970) — `!stats TAFL_OMA_1970`"
+    },
+    "tafl_omaha_mustangs": {
+      "count": 1,
+      "keys": [
+        "TAFL_OMA_1970"
+      ],
+      "choices": "Omaha Mustangs (TAFL, 1970) — `!stats TAFL_OMA_1970`"
+    },
+    "tafl_omaha_mustangs_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_OMA_1970"
+      ],
+      "choices": "Omaha Mustangs (TAFL, 1970) — `!stats TAFL_OMA_1970`"
+    },
+    "bartlesville quick kicks": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "bartlesville quick kicks 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "bartlesville quickicks": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "bartlesville quickicks 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "bartlesville_quick_kicks": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "bartlesville_quick_kicks_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "bartlesville_quickicks": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "bartlesville_quickicks_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "tafl 1970 bartlesville quickicks": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "tafl bar": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "tafl bar 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "tafl bartlesville quickicks": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "tafl bartlesville quickicks 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "tafl_1970_bartlesville_quickicks": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "tafl_bar": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "tafl_bar_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "tafl_bartlesville_quickicks": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "tafl_bartlesville_quickicks_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "tafl_bqk_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_BAR_1970"
+      ],
+      "choices": "Bartlesville Quickicks (TAFL, 1970) — `!stats TAFL_BAR_1970`"
+    },
+    "dallas rockets 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1970"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1970) — `!stats TAFL_DAL_1970`"
+    },
+    "dallas_rockets_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1970"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1970) — `!stats TAFL_DAL_1970`"
+    },
+    "tafl 1970 dallas rockets": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1970"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1970) — `!stats TAFL_DAL_1970`"
+    },
+    "tafl dal": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1971"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1971) — `!stats TAFL_DAL_1971`",
+      "all_keys": [
+        "TAFL_DAL_1971",
+        "TAFL_DAL_1970"
+      ]
+    },
+    "tafl dal 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1970"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1970) — `!stats TAFL_DAL_1970`"
+    },
+    "tafl dallas rockets": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1971"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1971) — `!stats TAFL_DAL_1971`",
+      "all_keys": [
+        "TAFL_DAL_1971",
+        "TAFL_DAL_1970"
+      ]
+    },
+    "tafl dallas rockets 1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1970"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1970) — `!stats TAFL_DAL_1970`"
+    },
+    "tafl_1970_dallas_rockets": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1970"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1970) — `!stats TAFL_DAL_1970`"
+    },
+    "tafl_dal": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1971"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1971) — `!stats TAFL_DAL_1971`",
+      "all_keys": [
+        "TAFL_DAL_1971",
+        "TAFL_DAL_1970"
+      ]
+    },
+    "tafl_dal_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1970"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1970) — `!stats TAFL_DAL_1970`"
+    },
+    "tafl_dallas_rockets": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1971"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1971) — `!stats TAFL_DAL_1971`",
+      "all_keys": [
+        "TAFL_DAL_1971",
+        "TAFL_DAL_1970"
+      ]
+    },
+    "tafl_dallas_rockets_1970": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1970"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1970) — `!stats TAFL_DAL_1970`"
+    },
+    "tafl 1971 texarkana titans": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1971"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1971) — `!stats TAFL_TEX_1971`"
+    },
+    "tafl tex 1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1971"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1971) — `!stats TAFL_TEX_1971`"
+    },
+    "tafl texarkana titans 1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1971"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1971) — `!stats TAFL_TEX_1971`"
+    },
+    "tafl_1971_texarkana_titans": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1971"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1971) — `!stats TAFL_TEX_1971`"
+    },
+    "tafl_tex_1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1971"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1971) — `!stats TAFL_TEX_1971`"
+    },
+    "tafl_texarkana_titans_1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1971"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1971) — `!stats TAFL_TEX_1971`"
+    },
+    "texarkana titans 1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1971"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1971) — `!stats TAFL_TEX_1971`"
+    },
+    "texarkana_titans_1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_TEX_1971"
+      ],
+      "choices": "Texarkana Titans (TAFL, 1971) — `!stats TAFL_TEX_1971`"
+    },
+    "san antonio toros 1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_1971"
+      ],
+      "choices": "San Antonio Toros (TAFL, 1971) — `!stats TAFL_SAT_1971`"
+    },
+    "san_antonio_toros_1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_1971"
+      ],
+      "choices": "San Antonio Toros (TAFL, 1971) — `!stats TAFL_SAT_1971`"
+    },
+    "tafl 1971 san antonio toros": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_1971"
+      ],
+      "choices": "San Antonio Toros (TAFL, 1971) — `!stats TAFL_SAT_1971`"
+    },
+    "tafl san antonio toros 1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_1971"
+      ],
+      "choices": "San Antonio Toros (TAFL, 1971) — `!stats TAFL_SAT_1971`"
+    },
+    "tafl sat 1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_1971"
+      ],
+      "choices": "San Antonio Toros (TAFL, 1971) — `!stats TAFL_SAT_1971`"
+    },
+    "tafl_1971_san_antonio_toros": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_1971"
+      ],
+      "choices": "San Antonio Toros (TAFL, 1971) — `!stats TAFL_SAT_1971`"
+    },
+    "tafl_san_antonio_toros_1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_1971"
+      ],
+      "choices": "San Antonio Toros (TAFL, 1971) — `!stats TAFL_SAT_1971`"
+    },
+    "tafl_sat_1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_1971"
+      ],
+      "choices": "San Antonio Toros (TAFL, 1971) — `!stats TAFL_SAT_1971`"
+    },
+    "fort worth braves 1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "fort worth texans": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "fort worth texans 1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "fort_worth_braves_1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "fort_worth_texans": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "fort_worth_texans_1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "tafl 1971 fort worth texans": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "tafl fort worth braves 1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "tafl fort worth texans": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "tafl fort worth texans 1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "tafl fwt": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "tafl fwt 1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "tafl_1971_fort_worth_texans": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "tafl_fort_worth_braves_1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "tafl_fort_worth_texans": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "tafl_fort_worth_texans_1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "tafl_fwt": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "tafl_fwt_1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_FWT_1971"
+      ],
+      "choices": "Fort Worth Texans (TAFL, 1971) — `!stats TAFL_FWT_1971`"
+    },
+    "dallas rockets 1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1971"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1971) — `!stats TAFL_DAL_1971`"
+    },
+    "dallas_rockets_1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1971"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1971) — `!stats TAFL_DAL_1971`"
+    },
+    "tafl 1971 dallas rockets": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1971"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1971) — `!stats TAFL_DAL_1971`"
+    },
+    "tafl dal 1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1971"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1971) — `!stats TAFL_DAL_1971`"
+    },
+    "tafl dallas rockets 1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1971"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1971) — `!stats TAFL_DAL_1971`"
+    },
+    "tafl_1971_dallas_rockets": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1971"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1971) — `!stats TAFL_DAL_1971`"
+    },
+    "tafl_dal_1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1971"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1971) — `!stats TAFL_DAL_1971`"
+    },
+    "tafl_dallas_rockets_1971": {
+      "count": 1,
+      "keys": [
+        "TAFL_DAL_1971"
+      ],
+      "choices": "Dallas Rockets (TAFL, 1971) — `!stats TAFL_DAL_1971`"
     }
   },
   "teams": {
@@ -629305,6 +630212,106 @@
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/misc/txb.png",
       "file": "teams/historical/misc_na_2027.json",
       "position": 0
+    },
+    "TAFL_SAT_1970": {
+      "id": "TAFL_SAT",
+      "name": "San Antonio Toros",
+      "code": "SAT",
+      "league": "TAFL",
+      "season": 1970,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/cofl_historical/sat.png",
+      "file": "teams/historical/tafl_1970.json",
+      "position": 0
+    },
+    "TAFL_TEX_1970": {
+      "id": "TAFL_TEX",
+      "name": "Texarkana Titans",
+      "code": "TEX",
+      "league": "TAFL",
+      "season": 1970,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/cofl_historical/tex.png",
+      "file": "teams/historical/tafl_1970.json",
+      "position": 1
+    },
+    "TAFL_FWB_1970": {
+      "id": "TAFL_FWB",
+      "name": "Fort Worth Braves",
+      "code": "FWB",
+      "league": "TAFL",
+      "season": 1970,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/cofl_historical/fwb.png",
+      "file": "teams/historical/tafl_1970.json",
+      "position": 2
+    },
+    "TAFL_OMA_1970": {
+      "id": "TAFL_OMA",
+      "name": "Omaha Mustangs",
+      "code": "OMA",
+      "league": "TAFL",
+      "season": 1970,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/cofl_historical/oma.png",
+      "file": "teams/historical/tafl_1970.json",
+      "position": 3
+    },
+    "TAFL_BAR_1970": {
+      "id": "TAFL_BAR",
+      "name": "Bartlesville Quickicks",
+      "code": "BAR",
+      "league": "TAFL",
+      "season": 1970,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tafl_historical/bar.png",
+      "file": "teams/historical/tafl_1970.json",
+      "position": 4
+    },
+    "TAFL_DAL_1970": {
+      "id": "TAFL_DAL",
+      "name": "Dallas Rockets",
+      "code": "DAL",
+      "league": "TAFL",
+      "season": 1970,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/cofl_historical/dal.png",
+      "file": "teams/historical/tafl_1970.json",
+      "position": 5
+    },
+    "TAFL_TEX_1971": {
+      "id": "TAFL_TEX",
+      "name": "Texarkana Titans",
+      "code": "TEX",
+      "league": "TAFL",
+      "season": 1971,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/cofl_historical/tex.png",
+      "file": "teams/historical/tafl_1971.json",
+      "position": 0
+    },
+    "TAFL_SAT_1971": {
+      "id": "TAFL_SAT",
+      "name": "San Antonio Toros",
+      "code": "SAT",
+      "league": "TAFL",
+      "season": 1971,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/cofl_historical/sat.png",
+      "file": "teams/historical/tafl_1971.json",
+      "position": 1
+    },
+    "TAFL_FWT_1971": {
+      "id": "TAFL_FWT",
+      "name": "Fort Worth Texans",
+      "code": "FWT",
+      "league": "TAFL",
+      "season": 1971,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tafl_historical/fwt.png",
+      "file": "teams/historical/tafl_1971.json",
+      "position": 2
+    },
+    "TAFL_DAL_1971": {
+      "id": "TAFL_DAL",
+      "name": "Dallas Rockets",
+      "code": "DAL",
+      "league": "TAFL",
+      "season": 1971,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/cofl_historical/dal.png",
+      "file": "teams/historical/tafl_1971.json",
+      "position": 3
     }
   }
 }
