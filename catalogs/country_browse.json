@@ -55,8 +55,8 @@
     "great britain": "GBR",
     "great_britain": "GBR",
     "uk": "GBR",
-    "england": "GBR",
-    "scotland": "GBR",
+    "england": "ENG",
+    "scotland": "SCO",
     "nld": "NLD",
     "netherlands": "NLD",
     "holland": "NLD",
@@ -84,12 +84,27 @@
     "bul": "BGR",
     "bgr": "BGR",
     "bg": "BGR",
-    "българия": "BGR"
+    "българия": "BGR",
+    "nicaragua": "NIC",
+    "nic": "NIC",
+    "paraguay": "PRY",
+    "pry": "PRY",
+    "united arab emirates": "ARE",
+    "united_arab_emirates": "ARE",
+    "are": "ARE",
+    "sco": "SCO",
+    "eng": "ENG",
+    "wales": "WAL",
+    "wal": "WAL",
+    "portugal": "PRT",
+    "prt": "PRT",
+    "kyrgyzstan": "KGZ",
+    "kgz": "KGZ"
   },
   "pages": {
     "ALL": {
       "title": "🌐 Available Countries",
-      "body": "🇺🇸 United States\n🇨🇦 Canada\n🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams [country]` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`\n🇲🇽 Mexico — `!teams Mexico`\n🇪🇸 Spain — `!teams Spain`\n🇬🇧 United Kingdom — `!teams United Kingdom`\n🇳🇱 Netherlands — `!teams Netherlands`\n🇧🇪 Belgium — `!teams Belgium`\n🇱🇺 Luxembourg — `!teams Luxembourg`\n🇷🇺 Russia — `!teams Russia`\n🇹🇼 Taiwan — `!teams Taiwan`\n🇧🇬 Bulgaria — `!teams Bulgaria`"
+      "body": "🇺🇸 United States\n🇨🇦 Canada\n🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams [country]` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`\n🇲🇽 Mexico — `!teams Mexico`\n🇪🇸 Spain — `!teams Spain`\n🇬🇧 United Kingdom — `!teams United Kingdom`\n🇳🇱 Netherlands — `!teams Netherlands`\n🇧🇪 Belgium — `!teams Belgium`\n🇱🇺 Luxembourg — `!teams Luxembourg`\n🇷🇺 Russia — `!teams Russia`\n🇹🇼 Taiwan — `!teams Taiwan`\n🇧🇬 Bulgaria — `!teams Bulgaria`\n🇳🇮 Nicaragua — `!teams Nicaragua`\n🇵🇾 Paraguay — `!teams Paraguay`\n🇦🇪 United Arab Emirates — `!teams United Arab Emirates`\n🏴 Scotland — `!teams Scotland`\n🏴 England — `!teams England`\n🏴 Wales — `!teams Wales`\n🇵🇹 Portugal — `!teams Portugal`\n🇰🇬 Kyrgyzstan — `!teams Kyrgyzstan`"
     },
     "USA": {
       "title": "🇺🇸 United States Football",
@@ -166,6 +181,38 @@
     "BGR": {
       "title": "🇧🇬 Bulgaria Football",
       "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n`INT` — Bulgaria senior national representative (2021)\n`!stats INT_BUL_2021` — Bulgaria (32 OVR, provisional)"
+    },
+    "NIC": {
+      "title": "🇳🇮 Nicaragua Football",
+      "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n`INT` — Senior national representatives\n`!stats INT_NIC_2026` — Nicaragua (2026, 39 OVR)"
+    },
+    "PRY": {
+      "title": "🇵🇾 Paraguay Football",
+      "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n`INT` — Senior national representatives\n`!stats INT_PAR_2018` — Paraguay (2018, 43 OVR)"
+    },
+    "ARE": {
+      "title": "🇦🇪 United Arab Emirates Football",
+      "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n`INT` — Senior national representatives\n`!stats INT_UAE_2018` — United Arab Emirates (2018, 42 OVR)"
+    },
+    "SCO": {
+      "title": "🏴 Scotland Football",
+      "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n`INT` — Senior national representatives\n`!stats INT_SCO_1999` — Scotland (1999, 65 OVR)"
+    },
+    "ENG": {
+      "title": "🏴 England Football",
+      "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n`INT` — Senior national representatives\n`!stats INT_ENG_1999` — England (1999, 63 OVR)"
+    },
+    "WAL": {
+      "title": "🏴 Wales Football",
+      "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n`INT` — Senior national representatives\n`!stats INT_WAL_1998` — Wales (1998, 52 OVR)"
+    },
+    "PRT": {
+      "title": "🇵🇹 Portugal Football",
+      "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n`INT` — Senior national representatives\n`!stats INT_POR_2025` — Portugal (2025, 45 OVR)"
+    },
+    "KGZ": {
+      "title": "🇰🇬 Kyrgyzstan Football",
+      "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n`INT` — Senior national representatives\n`!stats INT_KGZ_2006` — Kyrgyzstan (2006, 44 OVR)\n`!stats INT_KGZ_2008` — Kyrgyzstan (2008, 39 OVR)\n`!stats INT_KGZ_2009` — Kyrgyzstan (2009, 37 OVR)"
     }
   }
 }
