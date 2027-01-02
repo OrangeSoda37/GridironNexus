@@ -66,6 +66,72 @@
         "discipline": 44
       },
       "overall": 45
+    },
+    {
+      "id": "MISC_ASIA_KPO",
+      "code": "KPO",
+      "name": "Kaohsiung Poseidon",
+      "league": "MISC_ASIA",
+      "country": "TWN",
+      "continent": "AS",
+      "season": 2019,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/twaf/kaohsiung_poseidon.png",
+      "logo_source": "User supplied logo; resized to 320px for repository packaging",
+      "aliases": [
+        "Kaohsiung Poseidon",
+        "Kaohsiung Poseidon 2019",
+        "MISC_ASIA_KPO",
+        "MISC_ASIA_KPO_2019",
+        "MISC_ASIA Kaohsiung Poseidon",
+        "MISC_ASIA Kaohsiung Poseidon 2019",
+        "MISC_ASIA 2019 Kaohsiung Poseidon",
+        "MISC_ASIA KPO 2019",
+        "高雄海神",
+        "高雄海神 2019"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "TWAF_V1",
+      "rating_basis": "Agreed conservative amateur-level simulation rating; six unit ratings are gameplay estimates, not measured statistics.",
+      "record": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "points_for": 0,
+        "points_against": 54,
+        "games_played": 1,
+        "unknown_results": 0
+      },
+      "stats": {
+        "passing_offense": 24,
+        "rushing_offense": 27,
+        "passing_defense": 25,
+        "rushing_defense": 27,
+        "special_teams": 23,
+        "discipline": 30
+      },
+      "overall": 26,
+      "team_type": "club",
+      "age_class": "senior",
+      "historical_note": "Predecessor identity of Kaohsiung Pioneers; no formal 2019 league membership verified. Record is known exhibition only.",
+      "exhibition_games": [
+        {
+          "opponent": "Taipei Predators",
+          "points_for": 0,
+          "points_against": 54,
+          "event": "Friendly",
+          "score_status": "secondary_source",
+          "source": "https://it.wikipedia.org/wiki/Taipei_Predators"
+        }
+      ],
+      "sources": [
+        "https://it.wikipedia.org/wiki/Taipei_Predators",
+        "https://www.sportsv.net/articles/91576"
+      ],
+      "successor_team_key": "TWAF_KP_2022"
     }
   ]
 }

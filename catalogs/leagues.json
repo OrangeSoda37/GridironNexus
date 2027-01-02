@@ -1018,6 +1018,22 @@
       "file": "teams/north_america/mdfl.json",
       "default_ruleset": "AMERICAN",
       "status": "active"
+    },
+    {
+      "id": "TWAF",
+      "name": "Taiwan American Football League",
+      "aliases": [
+        "TWAF",
+        "Taiwan American Football League",
+        "Taiwan Football",
+        "台灣美式足球聯盟"
+      ],
+      "category": "national",
+      "gender": "men",
+      "type": "outdoor",
+      "file": "teams/historical/twaf_2022.json",
+      "status": "historical",
+      "default_ruleset": "AMERICAN"
     }
   ]
 }

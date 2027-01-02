@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "league": "TWAF",
+  "name": "Taiwan American Football League",
+  "country": "TWN",
+  "continent": "AS",
+  "season": 2022,
+  "default_ruleset": "AMERICAN",
+  "rating_version": "TWAF_V1",
+  "rating_status": "estimated",
+  "champion": "TWAF_TP",
+  "historical_note": "Official acronym TAFL; TWAF is the internal non-conflicting code. League founded 2021; 2022 is the documented full-contact season being cataloged, not a claim that the organization ceased thereafter. Two games and champion documented; no separate playoff bracket documented. Flag football excluded.",
+  "sources": [
+    "https://www.sportsv.net/articles/91576",
+    "https://www.youtube.com/watch?v=oaNNtVLLH9c",
+    "https://www.ptt.cc/man/NFL/DE71/DF58/M.1672446647.A.B66.html",
+    "https://mail.posu.com.tw/biao-news/www.biao-news.com/instantly/45235/index.html"
+  ],
+  "regular_season_games": [
+    {
+      "date": "2022-05-28",
+      "team_a": "TWAF_TP",
+      "team_b": "TWAF_KP",
+      "score_a": 40,
+      "score_b": 12
+    },
+    {
+      "date": "2022-12-10",
+      "team_a": "TWAF_KP",
+      "team_b": "TWAF_TP",
+      "score_a": 0,
+      "score_b": 30
+    }
+  ],
+  "postseason_games": [],
+  "teams": [
+    {
+      "id": "TWAF_TP",
+      "code": "TP",
+      "name": "Taipei Predators",
+      "league": "TWAF",
+      "country": "TWN",
+      "continent": "AS",
+      "season": 2022,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/twaf/taipei_predators.png",
+      "logo_source": "User supplied logo; resized to 320px for repository packaging",
+      "aliases": [
+        "Taipei Predators",
+        "Taipei Predators 2022",
+        "TWAF_TP",
+        "TWAF_TP_2022",
+        "TWAF Taipei Predators",
+        "TWAF Taipei Predators 2022",
+        "TWAF 2022 Taipei Predators",
+        "TWAF TP 2022",
+        "台北獵人",
+        "台北獵人 2022"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "TWAF_V1",
+      "rating_basis": "Agreed conservative amateur-level simulation rating; six unit ratings are gameplay estimates, not measured statistics.",
+      "record": {
+        "wins": 2,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 70,
+        "points_against": 12,
+        "games_played": 2,
+        "unknown_results": 0
+      },
+      "stats": {
+        "passing_offense": 53,
+        "rushing_offense": 59,
+        "passing_defense": 55,
+        "rushing_defense": 61,
+        "special_teams": 45,
+        "discipline": 51
+      },
+      "overall": 54,
+      "league_rank": 1,
+      "champion": true,
+      "regular_season_record": {
+        "wins": 2,
+        "losses": 0,
+        "ties": 0,
+        "points_for": 70,
+        "points_against": 12,
+        "games_played": 2,
+        "unknown_results": 0
+      }
+    },
+    {
+      "id": "TWAF_KP",
+      "code": "KP",
+      "name": "Kaohsiung Pioneers",
+      "league": "TWAF",
+      "country": "TWN",
+      "continent": "AS",
+      "season": 2022,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/twaf/kaohsiung_pioneers.png",
+      "logo_source": "User supplied logo; resized to 320px for repository packaging",
+      "aliases": [
+        "Kaohsiung Pioneers",
+        "Kaohsiung Pioneers 2022",
+        "TWAF_KP",
+        "TWAF_KP_2022",
+        "TWAF Kaohsiung Pioneers",
+        "TWAF Kaohsiung Pioneers 2022",
+        "TWAF 2022 Kaohsiung Pioneers",
+        "TWAF KP 2022",
+        "高雄拓荒者",
+        "高雄拓荒者 2022"
+      ],
+      "playable": true,
+      "status": "historical",
+      "historical_participation": "played",
+      "default_ruleset": "AMERICAN",
+      "rating_status": "estimated",
+      "rating_version": "TWAF_V1",
+      "rating_basis": "Agreed conservative amateur-level simulation rating; six unit ratings are gameplay estimates, not measured statistics.",
+      "record": {
+        "wins": 0,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 12,
+        "points_against": 70,
+        "games_played": 2,
+        "unknown_results": 0
+      },
+      "stats": {
+        "passing_offense": 30,
+        "rushing_offense": 35,
+        "passing_defense": 32,
+        "rushing_defense": 38,
+        "special_teams": 30,
+        "discipline": 39
+      },
+      "overall": 34,
+      "league_rank": 2,
+      "champion": false,
+      "regular_season_record": {
+        "wins": 0,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 12,
+        "points_against": 70,
+        "games_played": 2,
+        "unknown_results": 0
+      },
+      "previous_team_key": "MISC_ASIA_KPO_2019",
+      "historical_note": "Formerly Kaohsiung Poseidon, as reported by Sports Vision in January 2022."
+    }
+  ]
+}
