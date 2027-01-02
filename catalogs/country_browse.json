@@ -79,12 +79,17 @@
     "twn": "TWN",
     "tw": "TWN",
     "台灣": "TWN",
-    "臺灣": "TWN"
+    "臺灣": "TWN",
+    "bulgaria": "BGR",
+    "bul": "BGR",
+    "bgr": "BGR",
+    "bg": "BGR",
+    "българия": "BGR"
   },
   "pages": {
     "ALL": {
       "title": "🌐 Available Countries",
-      "body": "🇺🇸 United States\n🇨🇦 Canada\n🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams [country]` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`\n🇲🇽 Mexico — `!teams Mexico`\n🇪🇸 Spain — `!teams Spain`\n🇬🇧 United Kingdom — `!teams United Kingdom`\n🇳🇱 Netherlands — `!teams Netherlands`\n🇧🇪 Belgium — `!teams Belgium`\n🇱🇺 Luxembourg — `!teams Luxembourg`\n🇷🇺 Russia — `!teams Russia`\n🇹🇼 Taiwan — `!teams Taiwan`"
+      "body": "🇺🇸 United States\n🇨🇦 Canada\n🇩🇪 Germany\n🇭🇺 Hungary\n🇦🇹 Austria\n🇨🇿 Czech Republic\n\nUse `!teams [country]` to browse leagues.\n🇧🇦 Bosnia & Herzegovina — `!teams Bosnia`\n🇷🇸 Serbia — `!teams Serbia`\n🇲🇽 Mexico — `!teams Mexico`\n🇪🇸 Spain — `!teams Spain`\n🇬🇧 United Kingdom — `!teams United Kingdom`\n🇳🇱 Netherlands — `!teams Netherlands`\n🇧🇪 Belgium — `!teams Belgium`\n🇱🇺 Luxembourg — `!teams Luxembourg`\n🇷🇺 Russia — `!teams Russia`\n🇹🇼 Taiwan — `!teams Taiwan`\n🇧🇬 Bulgaria — `!teams Bulgaria`"
     },
     "USA": {
       "title": "🇺🇸 United States Football",
@@ -157,6 +162,10 @@
     "TWN": {
       "title": "🇹🇼 Taiwan Football",
       "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n`TWAF` — Taiwan American Football League (2022)\n`MISC_ASIA_KPO_2019` — Kaohsiung Poseidon (2019, independent/friendly)"
+    },
+    "BGR": {
+      "title": "🇧🇬 Bulgaria Football",
+      "body": "**MEN’S FOOTBALL**\n\n**Outdoor Football**\n`INT` — Bulgaria senior national representative (2021)\n`!stats INT_BUL_2021` — Bulgaria (32 OVR, provisional)"
     }
   }
 }

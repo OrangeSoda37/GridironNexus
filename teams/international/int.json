@@ -4598,6 +4598,124 @@
         "exhibition_games": 5,
         "total_games": 5
       }
+    },
+    {
+      "id": "INT_BUL",
+      "code": "BUL",
+      "name": "Bulgaria",
+      "aliases": [
+        "Bulgaria",
+        "Team Bulgaria",
+        "Bulgaria 2021",
+        "Team Bulgaria 2021",
+        "Bulgarian National Team",
+        "Bulgaria National Team",
+        "United Bulgarian Team",
+        "United Bulgarian Team 2021",
+        "BUL",
+        "BGR",
+        "INT Bulgaria",
+        "INT BUL",
+        "INT_BUL",
+        "INT_BUL_2021",
+        "България"
+      ],
+      "league": "INT",
+      "country": "Bulgaria",
+      "season": 2021,
+      "continent": "EU",
+      "conference": "Europe",
+      "division": "International",
+      "team_type": "national",
+      "selection_type": "historical_national_representative",
+      "flag": "🇧🇬",
+      "emoji_name": "int_bul_2021",
+      "emoji_id": null,
+      "playable": true,
+      "status": "historical",
+      "activity_status": "historical",
+      "historical_category": "historical_season",
+      "default_ruleset": "AMERICAN",
+      "rating_version": "INT_BUL_2021_V1",
+      "rating_status": "provisional",
+      "rating_confidence": "provisional",
+      "rating_basis": "Conservative gameplay estimate from two club-opponent defeats, benchmarked below Romania (46) and Georgia (47) in the existing INT catalog; individual stats estimated, not measured.",
+      "rating_source": "https://bfl20.com/teams/bulgaria-national",
+      "source_url": "https://bfl20.com/teams/bulgaria-national",
+      "rating_tier": "E",
+      "overall": 32,
+      "stats": {
+        "passing_offense": 28,
+        "rushing_offense": 30,
+        "passing_defense": 31,
+        "rushing_defense": 33,
+        "special_teams": 34,
+        "discipline": 36
+      },
+      "competition": "Balkan Football League 2021",
+      "competition_group": "B",
+      "group_rank": 3,
+      "champion": false,
+      "record": {
+        "wins": 0,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 6,
+        "points_against": 88,
+        "games_played": 2
+      },
+      "source_record": {
+        "wins": 0,
+        "losses": 2,
+        "ties": 0,
+        "points_for": 6,
+        "points_against": 88,
+        "national_games": 0,
+        "exhibition_games": 2,
+        "total_games": 2
+      },
+      "record_scope": "Documented 2021 BFL club-opponent games, not national-vs-national caps. Legacy exhibition_games field counts non-national opponents; the BFL games were competitive league games, not friendlies. Cancelled match excluded. Zero national_games means none verified in the available sources.",
+      "club_opponent_games": [
+        {
+          "date": "2021-06-20",
+          "opponent": "Bucharest Rebels",
+          "points_for": 6,
+          "points_against": 34,
+          "status": "played",
+          "opponent_type": "club",
+          "source": "https://srbijasport.net/game/595997-bucharest-rebels-united-bulgarian-team"
+        },
+        {
+          "date": "2021-07-03",
+          "opponent": "Belgrade Blue Dragons",
+          "points_for": 0,
+          "points_against": 54,
+          "status": "played",
+          "opponent_type": "club",
+          "source": "https://it.wikipedia.org/wiki/Balkan_Football_League_2021"
+        },
+        {
+          "date": null,
+          "opponent": "Požarevac Pastuvi",
+          "points_for": null,
+          "points_against": null,
+          "status": "cancelled",
+          "opponent_type": "club",
+          "source": "https://it.wikipedia.org/wiki/Balkan_Football_League_2021"
+        }
+      ],
+      "sources": [
+        "https://bfl20.com/teams/bulgaria-national",
+        "https://bfl20.com/history/bfl-2021/results",
+        "https://www.bta.bg/bg/news/bulgaria/41582-Predstoi-litsenzirane-na-Balgarska-federatsiya-po-amerikanski-futbol-sformirane",
+        "https://it.wikipedia.org/wiki/Balkan_Football_League_2021",
+        "https://srbijasport.net/game/595997-bucharest-rebels-united-bulgarian-team"
+      ],
+      "source_record_note": "Alternate results database credits Pastuvi with a win over Bulgaria, but the BFL published standings and competition schedule list only two completed Bulgaria games; disputed/possibly administrative result not included.",
+      "last_documented_scored_game": "2021-07-03",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/international/bul.png",
+      "logo_source": "user_supplied_federation_emblem",
+      "logo_note": "User-supplied federation emblem; historical usage in 2021 not independently established; resized for storage."
     }
   ]
 }
