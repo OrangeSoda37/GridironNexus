@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "league": "MISC_NA",
+  "name": "North American Miscellaneous Teams",
+  "season": 2027,
+  "default_ruleset": "AMERICAN",
+  "rating_status": "provisional",
+  "rating_version": "TAFL_2027_V1",
+  "historical_note": "Miscellaneous playable identities, not an actual league or standings table.",
+  "teams": [
+    {
+      "id": "MISC_NA_TXB",
+      "code": "TXB",
+      "name": "Texas Boyz",
+      "aliases": [
+        "Texas Boyz",
+        "Texas Boyz 2027",
+        "MISC_NA_TXB",
+        "MISC_NA_TXB_2027",
+        "MISC_NA Texas Boyz",
+        "MISC_NA Texas Boyz 2027",
+        "MISC_NA TXB 2027",
+        "MISC_NA 2027 Texas Boyz",
+        "MISC Texas Boyz",
+        "MISC Texas Boyz 2027",
+        "Texas Boyz MISC",
+        "MISC_NA TXB"
+      ],
+      "league": "MISC_NA",
+      "country": "United States",
+      "continent": "NA",
+      "season": 2027,
+      "conference": "",
+      "division": "",
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/misc/txb.png",
+      "logo_source": "User-supplied team logo",
+      "emoji_name": "misc_na_txb",
+      "emoji_id": null,
+      "stats": {
+        "passing_offense": 76,
+        "rushing_offense": 79,
+        "passing_defense": 84,
+        "rushing_defense": 85,
+        "special_teams": 80,
+        "discipline": 82
+      },
+      "overall": 81,
+      "playable": true,
+      "status": "alternate_identity",
+      "rating_status": "provisional",
+      "rating_version": "TAFL_2027_V1",
+      "rating_basis": "Alternate announced brand of Texas Herd; use identical six-stat ratings until playing identity is confirmed. Individual unit ratings are gameplay estimates, not measured statistics.",
+      "default_ruleset": "AMERICAN",
+      "previous_league": "COFL",
+      "previous_team_key": "COFL_TXH_2026",
+      "franchise_id": "USA_TEXAS_HERD_BOYZ",
+      "prior_results": [
+        {
+          "opponent": "Tall City Black Gold",
+          "points_for": 0,
+          "points_against": 26
+        },
+        {
+          "opponent": "Tall City Black Gold",
+          "points_for": 6,
+          "points_against": 44
+        },
+        {
+          "opponent": "Texas Syndicate",
+          "points_for": 6,
+          "points_against": 38
+        }
+      ],
+      "prior_results_note": "2026 CoFL games supplied by user; selected results, not an official full standings table.",
+      "team_type": "alternate_identity",
+      "alternate_of": "TAFL_TXH_2027",
+      "membership_note": "Not an additional TAFL member; separately playable under MISC_NA pending brand confirmation."
+    }
+  ]
+}

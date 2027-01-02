@@ -42866,12 +42866,14 @@
       "choices": "Youngstown State Penguins (NCAA_FCS, 2026) — `!stats NCAA_FCS_YSU_2026`"
     },
     "san antonio toros": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "TAFL_SAT_2027",
         "COFL_SAT_2026"
       ],
-      "choices": "San Antonio Toros (COFL, 2026) — `!stats COFL_SAT_2026`",
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`\nSan Antonio Toros (COFL, 2026) — `!stats COFL_SAT_2026`",
       "all_keys": [
+        "TAFL_SAT_2027",
         "COFL_SAT_2026",
         "COFL_SAT_1969"
       ]
@@ -43010,11 +43012,12 @@
       "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`"
     },
     "texas syndicate": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "TAFL_TXS_2027",
         "COFL_TXS_2026"
       ],
-      "choices": "Texas Syndicate (COFL, 2026) — `!stats COFL_TXS_2026`"
+      "choices": "Texas Syndicate (TAFL, 2027) — `!stats TAFL_TXS_2027`\nTexas Syndicate (COFL, 2026) — `!stats COFL_TXS_2026`"
     },
     "txs": {
       "count": 2,
@@ -43293,12 +43296,13 @@
       "choices": "Milwaukee Silverbacks (COFL, 2027) — `!stats COFL_MIL_2027`"
     },
     "texas herd": {
-      "count": 2,
+      "count": 3,
       "keys": [
+        "TAFL_TXH_2027",
         "COFL_TXH_2026",
         "IFA_TXH_2025"
       ],
-      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`\nTexas Herd (IFA, 2025) — `!stats IFA_TXH_2025`"
+      "choices": "Texas Herd (TAFL, 2027) — `!stats TAFL_TXH_2027`\nTexas Herd (COFL, 2026) — `!stats COFL_TXH_2026`\nTexas Herd (IFA, 2025) — `!stats IFA_TXH_2025`"
     },
     "txh": {
       "count": 2,
@@ -227597,12 +227601,14 @@
       "choices": "Youngstown State Penguins (NCAA_FCS, 2026) — `!stats NCAA_FCS_YSU_2026`"
     },
     "san_antonio_toros": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "TAFL_SAT_2027",
         "COFL_SAT_2026"
       ],
-      "choices": "San Antonio Toros (COFL, 2026) — `!stats COFL_SAT_2026`",
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`\nSan Antonio Toros (COFL, 2026) — `!stats COFL_SAT_2026`",
       "all_keys": [
+        "TAFL_SAT_2027",
         "COFL_SAT_2026",
         "COFL_SAT_1969"
       ]
@@ -227659,11 +227665,12 @@
       "choices": "Ohio Valley Ironmen (COFL, 2026) — `!stats COFL_OVI_2026`"
     },
     "texas_syndicate": {
-      "count": 1,
+      "count": 2,
       "keys": [
+        "TAFL_TXS_2027",
         "COFL_TXS_2026"
       ],
-      "choices": "Texas Syndicate (COFL, 2026) — `!stats COFL_TXS_2026`"
+      "choices": "Texas Syndicate (TAFL, 2027) — `!stats TAFL_TXS_2027`\nTexas Syndicate (COFL, 2026) — `!stats COFL_TXS_2026`"
     },
     "cofl_txs": {
       "count": 1,
@@ -227775,12 +227782,13 @@
       "choices": "Milwaukee Silverbacks (COFL, 2027) — `!stats COFL_MIL_2027`"
     },
     "texas_herd": {
-      "count": 2,
+      "count": 3,
       "keys": [
+        "TAFL_TXH_2027",
         "COFL_TXH_2026",
         "IFA_TXH_2025"
       ],
-      "choices": "Texas Herd (COFL, 2026) — `!stats COFL_TXH_2026`\nTexas Herd (IFA, 2025) — `!stats IFA_TXH_2025`"
+      "choices": "Texas Herd (TAFL, 2027) — `!stats TAFL_TXH_2027`\nTexas Herd (COFL, 2026) — `!stats COFL_TXH_2026`\nTexas Herd (IFA, 2025) — `!stats IFA_TXH_2025`"
     },
     "cofl_txh": {
       "count": 1,
@@ -556554,6 +556562,566 @@
         "RUS1_PAT_2020"
       ],
       "choices": "Moscow Patriots (RUS1, 2020) — `!stats RUS1_PAT_2020`"
+    },
+    "san antonio toros 2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_2027"
+      ],
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+    },
+    "san_antonio_toros_2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_2027"
+      ],
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+    },
+    "tafl 2027 san antonio toros": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_2027"
+      ],
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+    },
+    "tafl san antonio toros": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_2027"
+      ],
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+    },
+    "tafl san antonio toros 2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_2027"
+      ],
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+    },
+    "tafl sat": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_2027"
+      ],
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+    },
+    "tafl sat 2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_2027"
+      ],
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+    },
+    "tafl toros": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_2027"
+      ],
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+    },
+    "tafl_2027_san_antonio_toros": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_2027"
+      ],
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+    },
+    "tafl_san_antonio_toros": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_2027"
+      ],
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+    },
+    "tafl_san_antonio_toros_2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_2027"
+      ],
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+    },
+    "tafl_sat": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_2027"
+      ],
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+    },
+    "tafl_sat_2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_2027"
+      ],
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+    },
+    "tafl_toros": {
+      "count": 1,
+      "keys": [
+        "TAFL_SAT_2027"
+      ],
+      "choices": "San Antonio Toros (TAFL, 2027) — `!stats TAFL_SAT_2027`"
+    },
+    "tafl 2027 texas syndicate": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXS_2027"
+      ],
+      "choices": "Texas Syndicate (TAFL, 2027) — `!stats TAFL_TXS_2027`"
+    },
+    "tafl syndicate": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXS_2027"
+      ],
+      "choices": "Texas Syndicate (TAFL, 2027) — `!stats TAFL_TXS_2027`"
+    },
+    "tafl texas syndicate": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXS_2027"
+      ],
+      "choices": "Texas Syndicate (TAFL, 2027) — `!stats TAFL_TXS_2027`"
+    },
+    "tafl texas syndicate 2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXS_2027"
+      ],
+      "choices": "Texas Syndicate (TAFL, 2027) — `!stats TAFL_TXS_2027`"
+    },
+    "tafl txs": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXS_2027"
+      ],
+      "choices": "Texas Syndicate (TAFL, 2027) — `!stats TAFL_TXS_2027`"
+    },
+    "tafl txs 2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXS_2027"
+      ],
+      "choices": "Texas Syndicate (TAFL, 2027) — `!stats TAFL_TXS_2027`"
+    },
+    "tafl_2027_texas_syndicate": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXS_2027"
+      ],
+      "choices": "Texas Syndicate (TAFL, 2027) — `!stats TAFL_TXS_2027`"
+    },
+    "tafl_syndicate": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXS_2027"
+      ],
+      "choices": "Texas Syndicate (TAFL, 2027) — `!stats TAFL_TXS_2027`"
+    },
+    "tafl_texas_syndicate": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXS_2027"
+      ],
+      "choices": "Texas Syndicate (TAFL, 2027) — `!stats TAFL_TXS_2027`"
+    },
+    "tafl_texas_syndicate_2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXS_2027"
+      ],
+      "choices": "Texas Syndicate (TAFL, 2027) — `!stats TAFL_TXS_2027`"
+    },
+    "tafl_txs": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXS_2027"
+      ],
+      "choices": "Texas Syndicate (TAFL, 2027) — `!stats TAFL_TXS_2027`"
+    },
+    "tafl_txs_2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXS_2027"
+      ],
+      "choices": "Texas Syndicate (TAFL, 2027) — `!stats TAFL_TXS_2027`"
+    },
+    "texas syndicate 2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXS_2027"
+      ],
+      "choices": "Texas Syndicate (TAFL, 2027) — `!stats TAFL_TXS_2027`"
+    },
+    "texas_syndicate_2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXS_2027"
+      ],
+      "choices": "Texas Syndicate (TAFL, 2027) — `!stats TAFL_TXS_2027`"
+    },
+    "tafl 2027 texas herd": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXH_2027"
+      ],
+      "choices": "Texas Herd (TAFL, 2027) — `!stats TAFL_TXH_2027`"
+    },
+    "tafl herd": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXH_2027"
+      ],
+      "choices": "Texas Herd (TAFL, 2027) — `!stats TAFL_TXH_2027`"
+    },
+    "tafl texas herd": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXH_2027"
+      ],
+      "choices": "Texas Herd (TAFL, 2027) — `!stats TAFL_TXH_2027`"
+    },
+    "tafl texas herd 2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXH_2027"
+      ],
+      "choices": "Texas Herd (TAFL, 2027) — `!stats TAFL_TXH_2027`"
+    },
+    "tafl txh": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXH_2027"
+      ],
+      "choices": "Texas Herd (TAFL, 2027) — `!stats TAFL_TXH_2027`"
+    },
+    "tafl txh 2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXH_2027"
+      ],
+      "choices": "Texas Herd (TAFL, 2027) — `!stats TAFL_TXH_2027`"
+    },
+    "tafl_2027_texas_herd": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXH_2027"
+      ],
+      "choices": "Texas Herd (TAFL, 2027) — `!stats TAFL_TXH_2027`"
+    },
+    "tafl_herd": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXH_2027"
+      ],
+      "choices": "Texas Herd (TAFL, 2027) — `!stats TAFL_TXH_2027`"
+    },
+    "tafl_texas_herd": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXH_2027"
+      ],
+      "choices": "Texas Herd (TAFL, 2027) — `!stats TAFL_TXH_2027`"
+    },
+    "tafl_texas_herd_2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXH_2027"
+      ],
+      "choices": "Texas Herd (TAFL, 2027) — `!stats TAFL_TXH_2027`"
+    },
+    "tafl_txh": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXH_2027"
+      ],
+      "choices": "Texas Herd (TAFL, 2027) — `!stats TAFL_TXH_2027`"
+    },
+    "tafl_txh_2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXH_2027"
+      ],
+      "choices": "Texas Herd (TAFL, 2027) — `!stats TAFL_TXH_2027`"
+    },
+    "texas herd 2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXH_2027"
+      ],
+      "choices": "Texas Herd (TAFL, 2027) — `!stats TAFL_TXH_2027`"
+    },
+    "texas_herd_2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_TXH_2027"
+      ],
+      "choices": "Texas Herd (TAFL, 2027) — `!stats TAFL_TXH_2027`"
+    },
+    "abilene gladiators": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "abilene gladiators 2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "abilene_gladiators": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "abilene_gladiators_2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "gladiators 2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "gladiators_2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "tafl 2027 abilene gladiators": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "tafl abg": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "tafl abg 2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "tafl abilene gladiators": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "tafl abilene gladiators 2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "tafl gladiators": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "tafl_2027_abilene_gladiators": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "tafl_abg": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "tafl_abg_2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "tafl_abilene_gladiators": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "tafl_abilene_gladiators_2027": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "tafl_gladiators": {
+      "count": 1,
+      "keys": [
+        "TAFL_ABG_2027"
+      ],
+      "choices": "Abilene Gladiators (TAFL, 2027) — `!stats TAFL_ABG_2027`"
+    },
+    "misc texas boyz": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "misc texas boyz 2027": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "misc_na 2027 texas boyz": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "misc_na texas boyz": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "misc_na texas boyz 2027": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "misc_na txb": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "misc_na txb 2027": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "misc_na_2027_texas_boyz": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "misc_na_texas_boyz": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "misc_na_texas_boyz_2027": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "misc_na_txb": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "misc_na_txb_2027": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "misc_texas_boyz": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "misc_texas_boyz_2027": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "texas boyz": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "texas boyz 2027": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "texas boyz misc": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "texas_boyz": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "texas_boyz_2027": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
+    },
+    "texas_boyz_misc": {
+      "count": 1,
+      "keys": [
+        "MISC_NA_TXB_2027"
+      ],
+      "choices": "Texas Boyz (MISC_NA, 2027) — `!stats MISC_NA_TXB_2027`"
     }
   },
   "teams": {
@@ -628687,6 +629255,56 @@
       "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/rus1/pat.png",
       "file": "teams/historical/rus1_2020.json",
       "position": 4
+    },
+    "TAFL_SAT_2027": {
+      "id": "TAFL_SAT",
+      "name": "San Antonio Toros",
+      "code": "SAT",
+      "league": "TAFL",
+      "season": 2027,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/cofl/cofl_sat.png",
+      "file": "teams/north_america/tafl.json",
+      "position": 0
+    },
+    "TAFL_TXS_2027": {
+      "id": "TAFL_TXS",
+      "name": "Texas Syndicate",
+      "code": "TXS",
+      "league": "TAFL",
+      "season": 2027,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/cofl/cofl_txs.png",
+      "file": "teams/north_america/tafl.json",
+      "position": 1
+    },
+    "TAFL_TXH_2027": {
+      "id": "TAFL_TXH",
+      "name": "Texas Herd",
+      "code": "TXH",
+      "league": "TAFL",
+      "season": 2027,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tafl/txh.png",
+      "file": "teams/north_america/tafl.json",
+      "position": 2
+    },
+    "TAFL_ABG_2027": {
+      "id": "TAFL_ABG",
+      "name": "Abilene Gladiators",
+      "code": "ABG",
+      "league": "TAFL",
+      "season": 2027,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/tafl/abg.png",
+      "file": "teams/north_america/tafl.json",
+      "position": 3
+    },
+    "MISC_NA_TXB_2027": {
+      "id": "MISC_NA_TXB",
+      "name": "Texas Boyz",
+      "code": "TXB",
+      "league": "MISC_NA",
+      "season": 2027,
+      "logo": "https://raw.githubusercontent.com/OrangeSoda37/GridironNexus/main/assets/logos/misc/txb.png",
+      "file": "teams/historical/misc_na_2027.json",
+      "position": 0
     }
   }
 }

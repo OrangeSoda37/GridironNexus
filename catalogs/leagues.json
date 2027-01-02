@@ -772,7 +772,7 @@
       "category": "international",
       "gender": "men",
       "type": "outdoor",
-      "file": "teams/historical/misc_na_2024.json",
+      "file": "teams/historical/misc_na_2027.json",
       "status": "historical"
     },
     {
@@ -989,6 +989,21 @@
         "Russian American Football Championship"
       ],
       "default_ruleset": "AMERICAN"
+    },
+    {
+      "id": "TAFL",
+      "name": "Trans American Football League",
+      "aliases": [
+        "TAFL",
+        "Trans American Football League",
+        "Trans-American Football League"
+      ],
+      "category": "spring",
+      "gender": "men",
+      "type": "outdoor",
+      "file": "teams/north_america/tafl.json",
+      "default_ruleset": "AMERICAN",
+      "status": "active"
     }
   ]
 }
